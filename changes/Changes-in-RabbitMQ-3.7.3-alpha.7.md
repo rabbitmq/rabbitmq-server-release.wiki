@@ -1,0 +1,97 @@
+# Changes since RabbitMQ 3.7.2
+
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.1`:
+
+* rabbitmq-tools.mk: Add `commits-since-release` target ([`4ec7081`](https://github.com/rabbitmq/rabbitmq-common/commit/4ec70815c5a796493329b7804e6bb7ac38d104cb))
+* Introduce rabbit_data_coercion:{to_map/1, to_proplist/1} ([`7317e4d`](https://github.com/rabbitmq/rabbitmq-common/commit/7317e4dad7fbb8e523833b0adf8e258c3b53711a))
+* Travis CI: `stable` was renamed to `v3.6.x` ([`6a9c4c9`](https://github.com/rabbitmq/rabbitmq-common/commit/6a9c4c91e51162297be775c17149b2775c6ad624))
+* rabbitmq-components.mk: Switch base branch to `v3.6.x` ([`1e68e43`](https://github.com/rabbitmq/rabbitmq-common/commit/1e68e437258d34169f462dd03258ca3f1685aa4c))
+* rabbitmq-components.mk: Import changes from `master` ([`837e09b`](https://github.com/rabbitmq/rabbitmq-common/commit/837e09bbc732fbd27952d089025634e0a827ecdb))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.1`:
+
+* Explain the heads in rabbit_auth_backend_internal:user_login_authentication/2. ([`82ed78914`](https://github.com/rabbitmq/rabbitmq-server/commit/82ed78914bf0c121f1ba367c15966b51219e142e))
+* Do not quote RABBITMQ_CTL_ERL_ARGS and ignore shellcheck warning ([`eed0d3955`](https://github.com/rabbitmq/rabbitmq-server/commit/eed0d39554e78af942512f3027d259645ba6305e))
+* Run escript and use RABBITMQ_CTL_ERL_ARGS env variable ([`f2960e445`](https://github.com/rabbitmq/rabbitmq-server/commit/f2960e4452b75cda5763d7b33ffb4013c04f815d))
+* log.rabbit => log.exchange ([`6bd51a015`](https://github.com/rabbitmq/rabbitmq-server/commit/6bd51a0153660d21c1ed9d573ce40d58f7d90af4))
+* Add lager backend that logs to amq.rabbitmq.log ([`946893151`](https://github.com/rabbitmq/rabbitmq-server/commit/9468931517d9e51fc9167d35432f37744c195908))
+
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `v3.7.1`:
+
+* Ignore debug/* ([`318a967`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/318a967b5d7bec5183c42e53599c28b60bb69a13))
+* Support maps as well as proplists when fetching global runtime params ([`7577a31`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7577a312fd42b9a80964fef235b7b9150e6379b6))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.1`:
+
+* Definition import: coerce maps to proplists ([`ae3a3e61`](https://github.com/rabbitmq/rabbitmq-management/commit/ae3a3e6116eeeb104a6611f6ae451ae56b847cd2))
+* As of rabbitmq/rabbitmq-server#1459 amq.rabbitmq.log is no longer declared by default ([`844f8840`](https://github.com/rabbitmq/rabbitmq-management/commit/844f88408046e786a86b3c78cb558a742192b583))
+* rabbit_mgmt_http_SUITE: compute number of pages here ([`103f8c1c`](https://github.com/rabbitmq/rabbitmq-management/commit/103f8c1c00441847d7871ea1c9c7e2fd36d48b69))
+* More rabbit_mgmt_http_SUITE stability improvements ([`ae989792`](https://github.com/rabbitmq/rabbitmq-management/commit/ae989792e24c701d2cda13f93fa2639fd231f89e))
+* As of rabbitmq/rabbitmq-server#1459 amq.rabbitmq.log is no longer declared by default ([`03941207`](https://github.com/rabbitmq/rabbitmq-management/commit/03941207cde7067fe016d2283386b21c17808433))
+* Give stats a chance to refresh in this test, too ([`538e01bb`](https://github.com/rabbitmq/rabbitmq-management/commit/538e01bb243b0cc042a7c08fbbdf31f8b3682580))
+
+## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
+
+Commits since `v3.7.1`:
+
+* Fix node & rows selector post jQuery 1.12 upgrade ([`8dffdad`](https://github.com/rabbitmq/rabbitmq-top/commit/8dffdadc75418c7a7cb21e1ffc5ac7dd8c5f82d6))
+* Travis CI: Update config from rabbitmq-common ([`18e27a1`](https://github.com/rabbitmq/rabbitmq-top/commit/18e27a1c3b9bbc53ba387e56bbe6c6b06be3f173))
+* Update rabbitmq-components.mk ([`b901d9d`](https://github.com/rabbitmq/rabbitmq-top/commit/b901d9d3f667631fd5407a19df1c68827bfb3e57))
+* Update rabbitmq-components.mk ([`33a58d4`](https://github.com/rabbitmq/rabbitmq-top/commit/33a58d44657c157851149afb170164d1f9bf707c))
+
+# Changes since RabbitMQ 3.7.2
+
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.1`:
+
+* rabbitmq-tools.mk: Add `commits-since-release` target ([`4ec7081`](https://github.com/rabbitmq/rabbitmq-common/commit/4ec70815c5a796493329b7804e6bb7ac38d104cb))
+* Introduce rabbit_data_coercion:{to_map/1, to_proplist/1} ([`7317e4d`](https://github.com/rabbitmq/rabbitmq-common/commit/7317e4dad7fbb8e523833b0adf8e258c3b53711a))
+* Travis CI: `stable` was renamed to `v3.6.x` ([`6a9c4c9`](https://github.com/rabbitmq/rabbitmq-common/commit/6a9c4c91e51162297be775c17149b2775c6ad624))
+* rabbitmq-components.mk: Switch base branch to `v3.6.x` ([`1e68e43`](https://github.com/rabbitmq/rabbitmq-common/commit/1e68e437258d34169f462dd03258ca3f1685aa4c))
+* rabbitmq-components.mk: Import changes from `master` ([`837e09b`](https://github.com/rabbitmq/rabbitmq-common/commit/837e09bbc732fbd27952d089025634e0a827ecdb))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.1`:
+
+* Explain the heads in rabbit_auth_backend_internal:user_login_authentication/2. ([`82ed78914`](https://github.com/rabbitmq/rabbitmq-server/commit/82ed78914bf0c121f1ba367c15966b51219e142e))
+* Do not quote RABBITMQ_CTL_ERL_ARGS and ignore shellcheck warning ([`eed0d3955`](https://github.com/rabbitmq/rabbitmq-server/commit/eed0d39554e78af942512f3027d259645ba6305e))
+* Run escript and use RABBITMQ_CTL_ERL_ARGS env variable ([`f2960e445`](https://github.com/rabbitmq/rabbitmq-server/commit/f2960e4452b75cda5763d7b33ffb4013c04f815d))
+* log.rabbit => log.exchange ([`6bd51a015`](https://github.com/rabbitmq/rabbitmq-server/commit/6bd51a0153660d21c1ed9d573ce40d58f7d90af4))
+* Add lager backend that logs to amq.rabbitmq.log ([`946893151`](https://github.com/rabbitmq/rabbitmq-server/commit/9468931517d9e51fc9167d35432f37744c195908))
+
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `v3.7.1`:
+
+* Ignore debug/* ([`318a967`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/318a967b5d7bec5183c42e53599c28b60bb69a13))
+* Support maps as well as proplists when fetching global runtime params ([`7577a31`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7577a312fd42b9a80964fef235b7b9150e6379b6))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.1`:
+
+* Definition import: coerce maps to proplists ([`ae3a3e61`](https://github.com/rabbitmq/rabbitmq-management/commit/ae3a3e6116eeeb104a6611f6ae451ae56b847cd2))
+* As of rabbitmq/rabbitmq-server#1459 amq.rabbitmq.log is no longer declared by default ([`844f8840`](https://github.com/rabbitmq/rabbitmq-management/commit/844f88408046e786a86b3c78cb558a742192b583))
+* rabbit_mgmt_http_SUITE: compute number of pages here ([`103f8c1c`](https://github.com/rabbitmq/rabbitmq-management/commit/103f8c1c00441847d7871ea1c9c7e2fd36d48b69))
+* More rabbit_mgmt_http_SUITE stability improvements ([`ae989792`](https://github.com/rabbitmq/rabbitmq-management/commit/ae989792e24c701d2cda13f93fa2639fd231f89e))
+* As of rabbitmq/rabbitmq-server#1459 amq.rabbitmq.log is no longer declared by default ([`03941207`](https://github.com/rabbitmq/rabbitmq-management/commit/03941207cde7067fe016d2283386b21c17808433))
+* Give stats a chance to refresh in this test, too ([`538e01bb`](https://github.com/rabbitmq/rabbitmq-management/commit/538e01bb243b0cc042a7c08fbbdf31f8b3682580))
+
+## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
+
+Commits since `v3.7.1`:
+
+* Fix node & rows selector post jQuery 1.12 upgrade ([`8dffdad`](https://github.com/rabbitmq/rabbitmq-top/commit/8dffdadc75418c7a7cb21e1ffc5ac7dd8c5f82d6))
+* Travis CI: Update config from rabbitmq-common ([`18e27a1`](https://github.com/rabbitmq/rabbitmq-top/commit/18e27a1c3b9bbc53ba387e56bbe6c6b06be3f173))
+* Update rabbitmq-components.mk ([`b901d9d`](https://github.com/rabbitmq/rabbitmq-top/commit/b901d9d3f667631fd5407a19df1c68827bfb3e57))
+* Update rabbitmq-components.mk ([`33a58d4`](https://github.com/rabbitmq/rabbitmq-top/commit/33a58d44657c157851149afb170164d1f9bf707c))
