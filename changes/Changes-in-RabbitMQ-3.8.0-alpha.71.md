@@ -1,4 +1,3 @@
-make: Entering directory '/tmp/build/7f145585/rabbitmq-server-release'
 # Changes since RabbitMQ 3.7.1-beta.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -372,9 +371,7 @@ Commits since `v3.7.1-beta.1`:
 * Require Erlang 19.3 to install RabbitMQ on windows. ([`58dd6e0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/58dd6e03acd99d2d42ec979f30e9f2bff1f43c0a))
 * upgrade: Testsuite was moved to rabbitmq-ci ([`ea4e78e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ea4e78e5d2be6248a6899bc62f56c154aaca735a))
 * upgrade/upgrade-to-3.8-helpers.sh: Add v3.8.x helper ([`fc560a9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fc560a973ba31bb984306c0a0603e583e7a88cb1))
-make: Leaving directory '/tmp/build/7f145585/rabbitmq-server-release'
 
-make: Entering directory '/tmp/build/7f145585/rabbitmq-server-release'
 # Changes since RabbitMQ 3.7.0
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -804,4 +801,3 @@ Commits since `v3.7.0`:
 * Require Erlang 19.3 to install RabbitMQ on windows. ([`58dd6e0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/58dd6e03acd99d2d42ec979f30e9f2bff1f43c0a))
 * upgrade: Testsuite was moved to rabbitmq-ci ([`ea4e78e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ea4e78e5d2be6248a6899bc62f56c154aaca735a))
 * upgrade/upgrade-to-3.8-helpers.sh: Add v3.8.x helper ([`fc560a9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fc560a973ba31bb984306c0a0603e583e7a88cb1))
-make: Leaving directory '/tmp/build/7f145585/rabbitmq-server-release'
