@@ -14,6 +14,8 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Make sure this user is actually passwordless ([`43c59a2f0`](https://github.com/rabbitmq/rabbitmq-server/commit/43c59a2f05b692e21d4ab6821b04ff6bfce79d23))
+* Improve test coverage for rabbit_auth_backend_internal:set_tags/3 ([`8068b5cbc`](https://github.com/rabbitmq/rabbitmq-server/commit/8068b5cbcfe1d790abd2a0dc58f324736aa0df2f))
 * rabbitmq.conf.example: 3.7.x uses 10 TLS acceptors by default ([`bef969eab`](https://github.com/rabbitmq/rabbitmq-server/commit/bef969eabcd44b5acf358bb67d78cea882fa5f3f))
 * rabbitmq.conf.example: update MQTT keys related to anonymous connections ([`e47387cc1`](https://github.com/rabbitmq/rabbitmq-server/commit/e47387cc1d34ca9948dcffce8eff76aac15aa309))
 * rabbitmq.conf.example: re-arrange and edit logging configuration ([`d3da65445`](https://github.com/rabbitmq/rabbitmq-server/commit/d3da6544595f953652f9765c2879fb1c2339ec5c))
@@ -37,6 +39,8 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Restore option order here ([`feaca0f8`](https://github.com/rabbitmq/rabbitmq-management/commit/feaca0f8f40c0ebbe5c91de12565c5786b2249aa))
+* Set up password dropdown based on user password presence ([`41aa96c0`](https://github.com/rabbitmq/rabbitmq-management/commit/41aa96c007cff9e1c0176a3096e34f3e6925caff))
 * Update user tags when password is cleared ([`e41d580a`](https://github.com/rabbitmq/rabbitmq-management/commit/e41d580a80586087d215244818d96bee62ef49a6))
 * Definition import: coerce maps to proplists ([`ae3a3e61`](https://github.com/rabbitmq/rabbitmq-management/commit/ae3a3e6116eeeb104a6611f6ae451ae56b847cd2))
 * As of rabbitmq/rabbitmq-server#1459 amq.rabbitmq.log is no longer declared by default ([`844f8840`](https://github.com/rabbitmq/rabbitmq-management/commit/844f88408046e786a86b3c78cb558a742192b583))
@@ -44,6 +48,11 @@ Commits since `v3.7.1`:
 * More rabbit_mgmt_http_SUITE stability improvements ([`ae989792`](https://github.com/rabbitmq/rabbitmq-management/commit/ae989792e24c701d2cda13f93fa2639fd231f89e))
 * As of rabbitmq/rabbitmq-server#1459 amq.rabbitmq.log is no longer declared by default ([`03941207`](https://github.com/rabbitmq/rabbitmq-management/commit/03941207cde7067fe016d2283386b21c17808433))
 * Give stats a chance to refresh in this test, too ([`538e01bb`](https://github.com/rabbitmq/rabbitmq-management/commit/538e01bb243b0cc042a7c08fbbdf31f8b3682580))
+* Ensure content-type is only set once ([`95a86710`](https://github.com/rabbitmq/rabbitmq-management/commit/95a86710e93bbd5156393b3b2568ecc6ec35e282))
+* adjust the dropdown width ([`86525f4b`](https://github.com/rabbitmq/rabbitmq-management/commit/86525f4b6bed978a7888f12bc21fbfc2bad78dbb))
+* Travis CI: Update config from rabbitmq-common ([`e1ffddda`](https://github.com/rabbitmq/rabbitmq-management/commit/e1ffddda740a1fcf716ee0a4658509cc82ae4ffd))
+* Update rabbitmq-components.mk ([`63abcd1a`](https://github.com/rabbitmq/rabbitmq-management/commit/63abcd1a9241b0cd0fe6b4ded9963590c9a4c92f))
+* Update rabbitmq-components.mk ([`ce2b5187`](https://github.com/rabbitmq/rabbitmq-management/commit/ce2b5187e420e7d330d74a71c7e75a13d265e988))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
@@ -70,6 +79,8 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Make sure this user is actually passwordless ([`43c59a2f0`](https://github.com/rabbitmq/rabbitmq-server/commit/43c59a2f05b692e21d4ab6821b04ff6bfce79d23))
+* Improve test coverage for rabbit_auth_backend_internal:set_tags/3 ([`8068b5cbc`](https://github.com/rabbitmq/rabbitmq-server/commit/8068b5cbcfe1d790abd2a0dc58f324736aa0df2f))
 * rabbitmq.conf.example: 3.7.x uses 10 TLS acceptors by default ([`bef969eab`](https://github.com/rabbitmq/rabbitmq-server/commit/bef969eabcd44b5acf358bb67d78cea882fa5f3f))
 * rabbitmq.conf.example: update MQTT keys related to anonymous connections ([`e47387cc1`](https://github.com/rabbitmq/rabbitmq-server/commit/e47387cc1d34ca9948dcffce8eff76aac15aa309))
 * rabbitmq.conf.example: re-arrange and edit logging configuration ([`d3da65445`](https://github.com/rabbitmq/rabbitmq-server/commit/d3da6544595f953652f9765c2879fb1c2339ec5c))
@@ -93,6 +104,8 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Restore option order here ([`feaca0f8`](https://github.com/rabbitmq/rabbitmq-management/commit/feaca0f8f40c0ebbe5c91de12565c5786b2249aa))
+* Set up password dropdown based on user password presence ([`41aa96c0`](https://github.com/rabbitmq/rabbitmq-management/commit/41aa96c007cff9e1c0176a3096e34f3e6925caff))
 * Update user tags when password is cleared ([`e41d580a`](https://github.com/rabbitmq/rabbitmq-management/commit/e41d580a80586087d215244818d96bee62ef49a6))
 * Definition import: coerce maps to proplists ([`ae3a3e61`](https://github.com/rabbitmq/rabbitmq-management/commit/ae3a3e6116eeeb104a6611f6ae451ae56b847cd2))
 * As of rabbitmq/rabbitmq-server#1459 amq.rabbitmq.log is no longer declared by default ([`844f8840`](https://github.com/rabbitmq/rabbitmq-management/commit/844f88408046e786a86b3c78cb558a742192b583))
@@ -100,6 +113,11 @@ Commits since `v3.7.1`:
 * More rabbit_mgmt_http_SUITE stability improvements ([`ae989792`](https://github.com/rabbitmq/rabbitmq-management/commit/ae989792e24c701d2cda13f93fa2639fd231f89e))
 * As of rabbitmq/rabbitmq-server#1459 amq.rabbitmq.log is no longer declared by default ([`03941207`](https://github.com/rabbitmq/rabbitmq-management/commit/03941207cde7067fe016d2283386b21c17808433))
 * Give stats a chance to refresh in this test, too ([`538e01bb`](https://github.com/rabbitmq/rabbitmq-management/commit/538e01bb243b0cc042a7c08fbbdf31f8b3682580))
+* Ensure content-type is only set once ([`95a86710`](https://github.com/rabbitmq/rabbitmq-management/commit/95a86710e93bbd5156393b3b2568ecc6ec35e282))
+* adjust the dropdown width ([`86525f4b`](https://github.com/rabbitmq/rabbitmq-management/commit/86525f4b6bed978a7888f12bc21fbfc2bad78dbb))
+* Travis CI: Update config from rabbitmq-common ([`e1ffddda`](https://github.com/rabbitmq/rabbitmq-management/commit/e1ffddda740a1fcf716ee0a4658509cc82ae4ffd))
+* Update rabbitmq-components.mk ([`63abcd1a`](https://github.com/rabbitmq/rabbitmq-management/commit/63abcd1a9241b0cd0fe6b4ded9963590c9a4c92f))
+* Update rabbitmq-components.mk ([`ce2b5187`](https://github.com/rabbitmq/rabbitmq-management/commit/ce2b5187e420e7d330d74a71c7e75a13d265e988))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
