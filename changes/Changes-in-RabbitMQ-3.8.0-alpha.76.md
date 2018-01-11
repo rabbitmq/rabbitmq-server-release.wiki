@@ -211,6 +211,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Restore option order here ([`bbe79ad2`](https://github.com/rabbitmq/rabbitmq-management/commit/bbe79ad2da48431b2d06588e7136dcb2f8663ee5))
 * Set up password dropdown based on user password presence ([`41aa96c0`](https://github.com/rabbitmq/rabbitmq-management/commit/41aa96c007cff9e1c0176a3096e34f3e6925caff))
 * Update user tags when password is cleared ([`13199a58`](https://github.com/rabbitmq/rabbitmq-management/commit/13199a582cbaa8ead7256d9c50460c9702aa2e08))
 * Definition import: coerce maps to proplists ([`ae3a3e61`](https://github.com/rabbitmq/rabbitmq-management/commit/ae3a3e6116eeeb104a6611f6ae451ae56b847cd2))
@@ -644,6 +645,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Restore option order here ([`bbe79ad2`](https://github.com/rabbitmq/rabbitmq-management/commit/bbe79ad2da48431b2d06588e7136dcb2f8663ee5))
 * Set up password dropdown based on user password presence ([`41aa96c0`](https://github.com/rabbitmq/rabbitmq-management/commit/41aa96c007cff9e1c0176a3096e34f3e6925caff))
 * Update user tags when password is cleared ([`13199a58`](https://github.com/rabbitmq/rabbitmq-management/commit/13199a582cbaa8ead7256d9c50460c9702aa2e08))
 * Definition import: coerce maps to proplists ([`ae3a3e61`](https://github.com/rabbitmq/rabbitmq-management/commit/ae3a3e6116eeeb104a6611f6ae451ae56b847cd2))
