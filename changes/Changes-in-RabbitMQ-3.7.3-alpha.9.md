@@ -37,6 +37,7 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Update user tags when password is cleared ([`e41d580a`](https://github.com/rabbitmq/rabbitmq-management/commit/e41d580a80586087d215244818d96bee62ef49a6))
 * Definition import: coerce maps to proplists ([`ae3a3e61`](https://github.com/rabbitmq/rabbitmq-management/commit/ae3a3e6116eeeb104a6611f6ae451ae56b847cd2))
 * As of rabbitmq/rabbitmq-server#1459 amq.rabbitmq.log is no longer declared by default ([`844f8840`](https://github.com/rabbitmq/rabbitmq-management/commit/844f88408046e786a86b3c78cb558a742192b583))
 * rabbit_mgmt_http_SUITE: compute number of pages here ([`103f8c1c`](https://github.com/rabbitmq/rabbitmq-management/commit/103f8c1c00441847d7871ea1c9c7e2fd36d48b69))
@@ -92,6 +93,7 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Update user tags when password is cleared ([`e41d580a`](https://github.com/rabbitmq/rabbitmq-management/commit/e41d580a80586087d215244818d96bee62ef49a6))
 * Definition import: coerce maps to proplists ([`ae3a3e61`](https://github.com/rabbitmq/rabbitmq-management/commit/ae3a3e6116eeeb104a6611f6ae451ae56b847cd2))
 * As of rabbitmq/rabbitmq-server#1459 amq.rabbitmq.log is no longer declared by default ([`844f8840`](https://github.com/rabbitmq/rabbitmq-management/commit/844f88408046e786a86b3c78cb558a742192b583))
 * rabbit_mgmt_http_SUITE: compute number of pages here ([`103f8c1c`](https://github.com/rabbitmq/rabbitmq-management/commit/103f8c1c00441847d7871ea1c9c7e2fd36d48b69))
