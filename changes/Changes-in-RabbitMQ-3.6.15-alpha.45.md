@@ -8,11 +8,12 @@ Commits since `rabbitmq_v3_6_15_rc1`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `rabbitmq_v3_6_15_milestone1`:
+Commits since `rabbitmq_v3_6_15_rc1`:
 
-* Explain the heads in rabbit_auth_backend_internal:user_login_authentication/2. ([`20945a9ba`](https://github.com/rabbitmq/rabbitmq-server/commit/20945a9ba27d4ab35e431bc9552962b92c54ed71))
-* Travis CI: Update config from rabbitmq-common ([`641036fd9`](https://github.com/rabbitmq/rabbitmq-server/commit/641036fd9926f25ba1baa312665eb687c4081b72))
-* Update rabbitmq-components.mk ([`b68dd40f6`](https://github.com/rabbitmq/rabbitmq-server/commit/b68dd40f65430c5bbf216170f3924ea62aae207f))
+* Log message typos ([`a85e8401d`](https://github.com/rabbitmq/rabbitmq-server/commit/a85e8401de2b55dd73e84ff913659b10183ebc9f))
+* Cosmetics ([`962fa1390`](https://github.com/rabbitmq/rabbitmq-server/commit/962fa1390c72b1da7156c9a5494d31a42b8f3cff))
+* Cosmetics ([`39f4e40de`](https://github.com/rabbitmq/rabbitmq-server/commit/39f4e40deb12ab421d5b2a3dd2735a9edbe67e88))
+* Prevent internal authN backend from accepting blank passwords ([`7051a9db1`](https://github.com/rabbitmq/rabbitmq-server/commit/7051a9db1b6451fa07239220f9b96af46704e273))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
@@ -133,12 +134,11 @@ Commits since `rabbitmq_v3_6_15_milestone1`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `rabbitmq_v3_6_15_milestone1`:
+Commits since `rabbitmq_v3_6_15_rc1`:
 
-* Ensure content-type is only set once ([`95a86710`](https://github.com/rabbitmq/rabbitmq-management/commit/95a86710e93bbd5156393b3b2568ecc6ec35e282))
-* adjust the dropdown width ([`86525f4b`](https://github.com/rabbitmq/rabbitmq-management/commit/86525f4b6bed978a7888f12bc21fbfc2bad78dbb))
-* Travis CI: Update config from rabbitmq-common ([`e1ffddda`](https://github.com/rabbitmq/rabbitmq-management/commit/e1ffddda740a1fcf716ee0a4658509cc82ae4ffd))
-* Update rabbitmq-components.mk ([`63abcd1a`](https://github.com/rabbitmq/rabbitmq-management/commit/63abcd1a9241b0cd0fe6b4ded9963590c9a4c92f))
+* Restore option order here ([`00b9bde3`](https://github.com/rabbitmq/rabbitmq-management/commit/00b9bde3ce30c92a0970b38b48b4bf4a8c836fe1))
+* Set up password dropdown based on user password presence ([`41aa96c0`](https://github.com/rabbitmq/rabbitmq-management/commit/41aa96c007cff9e1c0176a3096e34f3e6925caff))
+* Update user tags when password is cleared ([`a716ea21`](https://github.com/rabbitmq/rabbitmq-management/commit/a716ea2157681f512d0799174276475064dda921))
 
 ## [`rabbitmq-management-visualiser`](https://github.com/rabbitmq/rabbitmq-management-visualiser)
 
@@ -219,6 +219,10 @@ Commits since `rabbitmq_v3_6_14`:
 
 Commits since `rabbitmq_v3_6_14`:
 
+* Log message typos ([`a85e8401d`](https://github.com/rabbitmq/rabbitmq-server/commit/a85e8401de2b55dd73e84ff913659b10183ebc9f))
+* Cosmetics ([`962fa1390`](https://github.com/rabbitmq/rabbitmq-server/commit/962fa1390c72b1da7156c9a5494d31a42b8f3cff))
+* Cosmetics ([`39f4e40de`](https://github.com/rabbitmq/rabbitmq-server/commit/39f4e40deb12ab421d5b2a3dd2735a9edbe67e88))
+* Prevent internal authN backend from accepting blank passwords ([`7051a9db1`](https://github.com/rabbitmq/rabbitmq-server/commit/7051a9db1b6451fa07239220f9b96af46704e273))
 * Explain the heads in rabbit_auth_backend_internal:user_login_authentication/2. ([`20945a9ba`](https://github.com/rabbitmq/rabbitmq-server/commit/20945a9ba27d4ab35e431bc9552962b92c54ed71))
 * Travis CI: Update config from rabbitmq-common ([`641036fd9`](https://github.com/rabbitmq/rabbitmq-server/commit/641036fd9926f25ba1baa312665eb687c4081b72))
 * Update rabbitmq-components.mk ([`b68dd40f6`](https://github.com/rabbitmq/rabbitmq-server/commit/b68dd40f65430c5bbf216170f3924ea62aae207f))
@@ -386,6 +390,9 @@ Commits since `rabbitmq_v3_6_13`:
 
 Commits since `rabbitmq_v3_6_14`:
 
+* Restore option order here ([`00b9bde3`](https://github.com/rabbitmq/rabbitmq-management/commit/00b9bde3ce30c92a0970b38b48b4bf4a8c836fe1))
+* Set up password dropdown based on user password presence ([`41aa96c0`](https://github.com/rabbitmq/rabbitmq-management/commit/41aa96c007cff9e1c0176a3096e34f3e6925caff))
+* Update user tags when password is cleared ([`a716ea21`](https://github.com/rabbitmq/rabbitmq-management/commit/a716ea2157681f512d0799174276475064dda921))
 * Ensure content-type is only set once ([`95a86710`](https://github.com/rabbitmq/rabbitmq-management/commit/95a86710e93bbd5156393b3b2568ecc6ec35e282))
 * adjust the dropdown width ([`86525f4b`](https://github.com/rabbitmq/rabbitmq-management/commit/86525f4b6bed978a7888f12bc21fbfc2bad78dbb))
 * Travis CI: Update config from rabbitmq-common ([`e1ffddda`](https://github.com/rabbitmq/rabbitmq-management/commit/e1ffddda740a1fcf716ee0a4658509cc82ae4ffd))
