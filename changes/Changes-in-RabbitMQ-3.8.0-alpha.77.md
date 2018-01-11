@@ -19,9 +19,11 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Make sure this user is actually passwordless ([`ee4e68759`](https://github.com/rabbitmq/rabbitmq-server/commit/ee4e6875904bd0f643880c0de34e6c80a082445f))
 * rabbitmq.conf.example: 3.7.x uses 10 TLS acceptors by default ([`e65d425c4`](https://github.com/rabbitmq/rabbitmq-server/commit/e65d425c45fabc0642405fdd578e99d2c9708405))
 * rabbitmq.conf.example: update MQTT keys related to anonymous connections ([`382e588e9`](https://github.com/rabbitmq/rabbitmq-server/commit/382e588e9fcee030e75dd147be7798a94ceb8360))
 * rabbitmq.conf.example: re-arrange and edit logging configuration ([`a16362a75`](https://github.com/rabbitmq/rabbitmq-server/commit/a16362a75af07dcb75eecf783448d8f85cb0b7f8))
+* Improve test coverage for rabbit_auth_backend_internal:set_tags/3 ([`f5107fb3f`](https://github.com/rabbitmq/rabbitmq-server/commit/f5107fb3f973a7384c0c716f47b55607fc18a602))
 * Log message typos ([`ce827cf68`](https://github.com/rabbitmq/rabbitmq-server/commit/ce827cf68fcbfa845677d1ba0f2c4e0150e1f3bb))
 * Cosmetics ([`9df8a101b`](https://github.com/rabbitmq/rabbitmq-server/commit/9df8a101b3d677fc99c9580a185191f13cc94a5e))
 * Prevent internal authN backend from accepting blank passwords ([`1aa3065cf`](https://github.com/rabbitmq/rabbitmq-server/commit/1aa3065cf8ad1c7ddbd870e3d362b649a652028b))
@@ -402,9 +404,11 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Make sure this user is actually passwordless ([`ee4e68759`](https://github.com/rabbitmq/rabbitmq-server/commit/ee4e6875904bd0f643880c0de34e6c80a082445f))
 * rabbitmq.conf.example: 3.7.x uses 10 TLS acceptors by default ([`e65d425c4`](https://github.com/rabbitmq/rabbitmq-server/commit/e65d425c45fabc0642405fdd578e99d2c9708405))
 * rabbitmq.conf.example: update MQTT keys related to anonymous connections ([`382e588e9`](https://github.com/rabbitmq/rabbitmq-server/commit/382e588e9fcee030e75dd147be7798a94ceb8360))
 * rabbitmq.conf.example: re-arrange and edit logging configuration ([`a16362a75`](https://github.com/rabbitmq/rabbitmq-server/commit/a16362a75af07dcb75eecf783448d8f85cb0b7f8))
+* Improve test coverage for rabbit_auth_backend_internal:set_tags/3 ([`f5107fb3f`](https://github.com/rabbitmq/rabbitmq-server/commit/f5107fb3f973a7384c0c716f47b55607fc18a602))
 * Log message typos ([`ce827cf68`](https://github.com/rabbitmq/rabbitmq-server/commit/ce827cf68fcbfa845677d1ba0f2c4e0150e1f3bb))
 * Cosmetics ([`9df8a101b`](https://github.com/rabbitmq/rabbitmq-server/commit/9df8a101b3d677fc99c9580a185191f13cc94a5e))
 * Prevent internal authN backend from accepting blank passwords ([`1aa3065cf`](https://github.com/rabbitmq/rabbitmq-server/commit/1aa3065cf8ad1c7ddbd870e3d362b649a652028b))
