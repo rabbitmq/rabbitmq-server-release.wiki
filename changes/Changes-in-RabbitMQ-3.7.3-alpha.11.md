@@ -14,6 +14,7 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Temporarily raise log high water mack when node boots ([`b33701345`](https://github.com/rabbitmq/rabbitmq-server/commit/b33701345218207454191afe2242107372a9cace))
 * Make sure this user is actually passwordless ([`43c59a2f0`](https://github.com/rabbitmq/rabbitmq-server/commit/43c59a2f05b692e21d4ab6821b04ff6bfce79d23))
 * Improve test coverage for rabbit_auth_backend_internal:set_tags/3 ([`8068b5cbc`](https://github.com/rabbitmq/rabbitmq-server/commit/8068b5cbcfe1d790abd2a0dc58f324736aa0df2f))
 * rabbitmq.conf.example: 3.7.x uses 10 TLS acceptors by default ([`bef969eab`](https://github.com/rabbitmq/rabbitmq-server/commit/bef969eabcd44b5acf358bb67d78cea882fa5f3f))
@@ -79,6 +80,7 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Temporarily raise log high water mack when node boots ([`b33701345`](https://github.com/rabbitmq/rabbitmq-server/commit/b33701345218207454191afe2242107372a9cace))
 * Make sure this user is actually passwordless ([`43c59a2f0`](https://github.com/rabbitmq/rabbitmq-server/commit/43c59a2f05b692e21d4ab6821b04ff6bfce79d23))
 * Improve test coverage for rabbit_auth_backend_internal:set_tags/3 ([`8068b5cbc`](https://github.com/rabbitmq/rabbitmq-server/commit/8068b5cbcfe1d790abd2a0dc58f324736aa0df2f))
 * rabbitmq.conf.example: 3.7.x uses 10 TLS acceptors by default ([`bef969eab`](https://github.com/rabbitmq/rabbitmq-server/commit/bef969eabcd44b5acf358bb67d78cea882fa5f3f))
