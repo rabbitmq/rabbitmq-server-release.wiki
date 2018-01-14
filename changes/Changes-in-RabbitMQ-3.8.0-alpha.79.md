@@ -338,6 +338,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* add notes for why to need deploy rbac yaml file ([`b61ca03`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b61ca0395095cd4e827f44ec9e91554cce8385bb))
+* Add RBAC configuration to example ([`e022251`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e0222510e5f69b98c21b92fa14db7ee57887daf6))
 * cosmetics ([`e73ba76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e73ba76e1ca2ca47957534295e6d95df86b54c71))
 * cosmetics ([`4773981`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4773981cccaf6dd30fbfca8e0ad92cfc46c77d72))
 * typo numbers ([`db89763`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/db89763db61e34fc53393e7d58fb536b9f726f6d))
@@ -785,6 +787,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* add notes for why to need deploy rbac yaml file ([`b61ca03`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b61ca0395095cd4e827f44ec9e91554cce8385bb))
+* Add RBAC configuration to example ([`e022251`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e0222510e5f69b98c21b92fa14db7ee57887daf6))
 * cosmetics ([`e73ba76`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e73ba76e1ca2ca47957534295e6d95df86b54c71))
 * cosmetics ([`4773981`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4773981cccaf6dd30fbfca8e0ad92cfc46c77d72))
 * typo numbers ([`db89763`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/db89763db61e34fc53393e7d58fb536b9f726f6d))
