@@ -4,6 +4,7 @@
 
 Commits since `v3.7.1`:
 
+* Bump (c) year ([`ffda1dd`](https://github.com/rabbitmq/rabbitmq-common/commit/ffda1ddebe3475f8dfa5f1e6c4f389a56d3771a3))
 * rabbitmq-tools.mk: Add `commits-since-release` target ([`4ec7081`](https://github.com/rabbitmq/rabbitmq-common/commit/4ec70815c5a796493329b7804e6bb7ac38d104cb))
 * Introduce rabbit_data_coercion:{to_map/1, to_proplist/1} ([`7317e4d`](https://github.com/rabbitmq/rabbitmq-common/commit/7317e4dad7fbb8e523833b0adf8e258c3b53711a))
 * Travis CI: The base branch may become v3.8.x one day ([`1c64601`](https://github.com/rabbitmq/rabbitmq-common/commit/1c64601532b78cdc4e103e821851eaf4f8b24fec))
@@ -403,6 +404,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.1`:
 
+* Bump (c) year ([`ffda1dd`](https://github.com/rabbitmq/rabbitmq-common/commit/ffda1ddebe3475f8dfa5f1e6c4f389a56d3771a3))
 * rabbitmq-tools.mk: Add `commits-since-release` target ([`4ec7081`](https://github.com/rabbitmq/rabbitmq-common/commit/4ec70815c5a796493329b7804e6bb7ac38d104cb))
 * Introduce rabbit_data_coercion:{to_map/1, to_proplist/1} ([`7317e4d`](https://github.com/rabbitmq/rabbitmq-common/commit/7317e4dad7fbb8e523833b0adf8e258c3b53711a))
 * Travis CI: The base branch may become v3.8.x one day ([`1c64601`](https://github.com/rabbitmq/rabbitmq-common/commit/1c64601532b78cdc4e103e821851eaf4f8b24fec))
