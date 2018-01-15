@@ -105,8 +105,9 @@ Commits since `v3.7.0`:
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
-Commits since `v3.7.0`:
+Commits since `v3.7.1`:
 
+* Add missing [single value] LDAP config properties to Cuttlefish schema ([`938130a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/938130ad95c98a308b77cd00c5eef4fec9549120))
 * Travis CI: Update config from rabbitmq-common ([`283f833`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/283f8332ccef9f51e6d413e7d25eace89e086fd7))
 * Update rabbitmq-components.mk ([`2a1fac2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2a1fac2f05aa617d79d0152f30282737f45cb7bf))
 
@@ -503,8 +504,9 @@ Commits since `v3.7.0`:
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
-Commits since `v3.7.0`:
+Commits since `v3.7.1`:
 
+* Add missing [single value] LDAP config properties to Cuttlefish schema ([`938130a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/938130ad95c98a308b77cd00c5eef4fec9549120))
 * Travis CI: Update config from rabbitmq-common ([`283f833`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/283f8332ccef9f51e6d413e7d25eace89e086fd7))
 * Update rabbitmq-components.mk ([`2a1fac2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2a1fac2f05aa617d79d0152f30282737f45cb7bf))
 
