@@ -4,6 +4,7 @@
 
 Commits since `rabbitmq_v3_6_15_rc1`:
 
+* Bump (c) year ([`0e74d2e`](https://github.com/rabbitmq/rabbitmq-common/commit/0e74d2e43584f20dd17315258bae1a1657c07a33))
 * rabbitmq-tools.mk: Add `commits-since-release` target ([`4ec7081`](https://github.com/rabbitmq/rabbitmq-common/commit/4ec70815c5a796493329b7804e6bb7ac38d104cb))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
@@ -208,6 +209,7 @@ Commits since `rabbitmq_v3_6_15_milestone1`:
 
 Commits since `rabbitmq_v3_6_14`:
 
+* Bump (c) year ([`0e74d2e`](https://github.com/rabbitmq/rabbitmq-common/commit/0e74d2e43584f20dd17315258bae1a1657c07a33))
 * rabbitmq-tools.mk: Add `commits-since-release` target ([`4ec7081`](https://github.com/rabbitmq/rabbitmq-common/commit/4ec70815c5a796493329b7804e6bb7ac38d104cb))
 * Travis CI: `stable` was renamed to `v3.6.x` ([`6a9c4c9`](https://github.com/rabbitmq/rabbitmq-common/commit/6a9c4c91e51162297be775c17149b2775c6ad624))
 * rabbitmq-components.mk: Switch base branch to `v3.6.x` ([`1e68e43`](https://github.com/rabbitmq/rabbitmq-common/commit/1e68e437258d34169f462dd03258ca3f1685aa4c))
