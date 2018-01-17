@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.2
+# Changes since RabbitMQ 3.7.3-rc.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -149,3 +149,9 @@ Commits since `v3.7.1`:
 * Travis CI: Update config from rabbitmq-common ([`18e27a1`](https://github.com/rabbitmq/rabbitmq-top/commit/18e27a1c3b9bbc53ba387e56bbe6c6b06be3f173))
 * Update rabbitmq-components.mk ([`b901d9d`](https://github.com/rabbitmq/rabbitmq-top/commit/b901d9d3f667631fd5407a19df1c68827bfb3e57))
 * Update rabbitmq-components.mk ([`33a58d4`](https://github.com/rabbitmq/rabbitmq-top/commit/33a58d44657c157851149afb170164d1f9bf707c))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.2`:
+
+* Add package changelog entries for 3.7.3-rc.1 ([`f523c00`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f523c008fe502c61b4f0190009caeaf49156d9d6))
