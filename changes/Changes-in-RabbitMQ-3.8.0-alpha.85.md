@@ -4,6 +4,8 @@
 
 Commits since `v3.7.1`:
 
+* rabbitmq-run.mk: Use plugins from `$(DEPS_DIR)` if `PLUGINS_FROM_DEPS_DIR` is defined ([`c703c78`](https://github.com/rabbitmq/rabbitmq-common/commit/c703c78dd233bf472f6d68fd816a96d7b1a9251a))
+* Bump (c) year ([`0e74d2e`](https://github.com/rabbitmq/rabbitmq-common/commit/0e74d2e43584f20dd17315258bae1a1657c07a33))
 * Bump (c) year ([`ffda1dd`](https://github.com/rabbitmq/rabbitmq-common/commit/ffda1ddebe3475f8dfa5f1e6c4f389a56d3771a3))
 * rabbitmq-tools.mk: Add `commits-since-release` target ([`4ec7081`](https://github.com/rabbitmq/rabbitmq-common/commit/4ec70815c5a796493329b7804e6bb7ac38d104cb))
 * Introduce rabbit_data_coercion:{to_map/1, to_proplist/1} ([`7317e4d`](https://github.com/rabbitmq/rabbitmq-common/commit/7317e4dad7fbb8e523833b0adf8e258c3b53711a))
@@ -406,6 +408,8 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.1`:
 
+* rabbitmq-run.mk: Use plugins from `$(DEPS_DIR)` if `PLUGINS_FROM_DEPS_DIR` is defined ([`c703c78`](https://github.com/rabbitmq/rabbitmq-common/commit/c703c78dd233bf472f6d68fd816a96d7b1a9251a))
+* Bump (c) year ([`0e74d2e`](https://github.com/rabbitmq/rabbitmq-common/commit/0e74d2e43584f20dd17315258bae1a1657c07a33))
 * Bump (c) year ([`ffda1dd`](https://github.com/rabbitmq/rabbitmq-common/commit/ffda1ddebe3475f8dfa5f1e6c4f389a56d3771a3))
 * rabbitmq-tools.mk: Add `commits-since-release` target ([`4ec7081`](https://github.com/rabbitmq/rabbitmq-common/commit/4ec70815c5a796493329b7804e6bb7ac38d104cb))
 * Introduce rabbit_data_coercion:{to_map/1, to_proplist/1} ([`7317e4d`](https://github.com/rabbitmq/rabbitmq-common/commit/7317e4dad7fbb8e523833b0adf8e258c3b53711a))
