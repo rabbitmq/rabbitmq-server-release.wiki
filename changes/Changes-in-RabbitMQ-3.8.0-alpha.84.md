@@ -226,6 +226,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Set selected on the option we want to be the default ([`334ed373`](https://github.com/rabbitmq/rabbitmq-management/commit/334ed373a11c041a3775a9fc76ab6f1cb4693fe4))
+* Make requeue the default option in the Get Messages section to avoid accidentally deleting messages ([`cebe3e21`](https://github.com/rabbitmq/rabbitmq-management/commit/cebe3e211062eddc459e0f11f453644515423b9c))
 * Restore option order here ([`bbe79ad2`](https://github.com/rabbitmq/rabbitmq-management/commit/bbe79ad2da48431b2d06588e7136dcb2f8663ee5))
 * Set up password dropdown based on user password presence ([`41aa96c0`](https://github.com/rabbitmq/rabbitmq-management/commit/41aa96c007cff9e1c0176a3096e34f3e6925caff))
 * Update user tags when password is cleared ([`13199a58`](https://github.com/rabbitmq/rabbitmq-management/commit/13199a582cbaa8ead7256d9c50460c9702aa2e08))
@@ -677,6 +679,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Set selected on the option we want to be the default ([`334ed373`](https://github.com/rabbitmq/rabbitmq-management/commit/334ed373a11c041a3775a9fc76ab6f1cb4693fe4))
+* Make requeue the default option in the Get Messages section to avoid accidentally deleting messages ([`cebe3e21`](https://github.com/rabbitmq/rabbitmq-management/commit/cebe3e211062eddc459e0f11f453644515423b9c))
 * Restore option order here ([`bbe79ad2`](https://github.com/rabbitmq/rabbitmq-management/commit/bbe79ad2da48431b2d06588e7136dcb2f8663ee5))
 * Set up password dropdown based on user password presence ([`41aa96c0`](https://github.com/rabbitmq/rabbitmq-management/commit/41aa96c007cff9e1c0176a3096e34f3e6925caff))
 * Update user tags when password is cleared ([`13199a58`](https://github.com/rabbitmq/rabbitmq-management/commit/13199a582cbaa8ead7256d9c50460c9702aa2e08))
