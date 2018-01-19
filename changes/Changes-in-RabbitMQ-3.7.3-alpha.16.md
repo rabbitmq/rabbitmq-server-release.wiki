@@ -48,22 +48,10 @@ Commits since `v3.7.1`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.7.1`:
+Commits since `v3.7.3-rc.1`:
 
-* Restore option order here ([`feaca0f8`](https://github.com/rabbitmq/rabbitmq-management/commit/feaca0f8f40c0ebbe5c91de12565c5786b2249aa))
-* Set up password dropdown based on user password presence ([`41aa96c0`](https://github.com/rabbitmq/rabbitmq-management/commit/41aa96c007cff9e1c0176a3096e34f3e6925caff))
-* Update user tags when password is cleared ([`e41d580a`](https://github.com/rabbitmq/rabbitmq-management/commit/e41d580a80586087d215244818d96bee62ef49a6))
-* Definition import: coerce maps to proplists ([`ae3a3e61`](https://github.com/rabbitmq/rabbitmq-management/commit/ae3a3e6116eeeb104a6611f6ae451ae56b847cd2))
-* As of rabbitmq/rabbitmq-server#1459 amq.rabbitmq.log is no longer declared by default ([`844f8840`](https://github.com/rabbitmq/rabbitmq-management/commit/844f88408046e786a86b3c78cb558a742192b583))
-* rabbit_mgmt_http_SUITE: compute number of pages here ([`103f8c1c`](https://github.com/rabbitmq/rabbitmq-management/commit/103f8c1c00441847d7871ea1c9c7e2fd36d48b69))
-* More rabbit_mgmt_http_SUITE stability improvements ([`ae989792`](https://github.com/rabbitmq/rabbitmq-management/commit/ae989792e24c701d2cda13f93fa2639fd231f89e))
-* As of rabbitmq/rabbitmq-server#1459 amq.rabbitmq.log is no longer declared by default ([`03941207`](https://github.com/rabbitmq/rabbitmq-management/commit/03941207cde7067fe016d2283386b21c17808433))
-* Give stats a chance to refresh in this test, too ([`538e01bb`](https://github.com/rabbitmq/rabbitmq-management/commit/538e01bb243b0cc042a7c08fbbdf31f8b3682580))
-* Ensure content-type is only set once ([`95a86710`](https://github.com/rabbitmq/rabbitmq-management/commit/95a86710e93bbd5156393b3b2568ecc6ec35e282))
-* adjust the dropdown width ([`86525f4b`](https://github.com/rabbitmq/rabbitmq-management/commit/86525f4b6bed978a7888f12bc21fbfc2bad78dbb))
-* Travis CI: Update config from rabbitmq-common ([`e1ffddda`](https://github.com/rabbitmq/rabbitmq-management/commit/e1ffddda740a1fcf716ee0a4658509cc82ae4ffd))
-* Update rabbitmq-components.mk ([`63abcd1a`](https://github.com/rabbitmq/rabbitmq-management/commit/63abcd1a9241b0cd0fe6b4ded9963590c9a4c92f))
-* Update rabbitmq-components.mk ([`ce2b5187`](https://github.com/rabbitmq/rabbitmq-management/commit/ce2b5187e420e7d330d74a71c7e75a13d265e988))
+* Set selected on the option we want to be the default ([`beb8a825`](https://github.com/rabbitmq/rabbitmq-management/commit/beb8a8253a8330a31cee21816e49b03192a9cc78))
+* Make requeue the default option in the Get Messages section to avoid accidentally deleting messages ([`3d5238dd`](https://github.com/rabbitmq/rabbitmq-management/commit/3d5238dd6588d7bde6a6e2a255f5b76f986185e6))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
@@ -126,6 +114,8 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Set selected on the option we want to be the default ([`beb8a825`](https://github.com/rabbitmq/rabbitmq-management/commit/beb8a8253a8330a31cee21816e49b03192a9cc78))
+* Make requeue the default option in the Get Messages section to avoid accidentally deleting messages ([`3d5238dd`](https://github.com/rabbitmq/rabbitmq-management/commit/3d5238dd6588d7bde6a6e2a255f5b76f986185e6))
 * Restore option order here ([`feaca0f8`](https://github.com/rabbitmq/rabbitmq-management/commit/feaca0f8f40c0ebbe5c91de12565c5786b2249aa))
 * Set up password dropdown based on user password presence ([`41aa96c0`](https://github.com/rabbitmq/rabbitmq-management/commit/41aa96c007cff9e1c0176a3096e34f3e6925caff))
 * Update user tags when password is cleared ([`e41d580a`](https://github.com/rabbitmq/rabbitmq-management/commit/e41d580a80586087d215244818d96bee62ef49a6))
