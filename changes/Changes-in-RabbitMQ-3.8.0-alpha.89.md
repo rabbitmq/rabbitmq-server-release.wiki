@@ -27,8 +27,11 @@ Commits since `v3.7.1`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.1`:
+Commits since `v3.7.3-rc.1`:
 
+* Add a test to check channel interceptor hang. ([`5570b18f5`](https://github.com/rabbitmq/rabbitmq-server/commit/5570b18f5e26096927adffd0c6f2cbcc747ed346))
+* Make sure rabbit_misc:pmap callbacks do not throw. ([`189a452d6`](https://github.com/rabbitmq/rabbitmq-server/commit/189a452d61eae952f86ae0c8a03857730d6b7f87))
+* Update rabbitmq-components.mk ([`affb941c9`](https://github.com/rabbitmq/rabbitmq-server/commit/affb941c94de205c304b8e4ea2dc3270896fe9bc))
 * Update rabbitmq-components.mk ([`d92c1959a`](https://github.com/rabbitmq/rabbitmq-server/commit/d92c1959a6fe7797861c8783465660c4e46bcae8))
 * Revert "Declare a quorum queue using the queue.declare method" ([`b61c1913a`](https://github.com/rabbitmq/rabbitmq-server/commit/b61c1913a65eb73b04a1c535a5deacac73bed33f))
 * Update rabbitmq-components.mk ([`08c53a4cd`](https://github.com/rabbitmq/rabbitmq-server/commit/08c53a4cd1d1c4074004631b046bbbaba9acec3d))
@@ -37,31 +40,18 @@ Commits since `v3.7.1`:
 * Declare a quorum queue using the queue.declare method ([`838656c35`](https://github.com/rabbitmq/rabbitmq-server/commit/838656c351f7259feac79f73545d96f04cc5c2c2))
 * Make sure rabbit_misc:pmap callbacks do not throw. ([`04f0b1359`](https://github.com/rabbitmq/rabbitmq-server/commit/04f0b135931ae699d9fbd7a26ee928347df945c6))
 * Add a README for ./docs ([`0b1417dfe`](https://github.com/rabbitmq/rabbitmq-server/commit/0b1417dfe70ef92121077507d6508a5c7d757bc2))
-* Temporarily raise log high water mack when node boots ([`b33701345`](https://github.com/rabbitmq/rabbitmq-server/commit/b33701345218207454191afe2242107372a9cace))
-* Make sure this user is actually passwordless ([`43c59a2f0`](https://github.com/rabbitmq/rabbitmq-server/commit/43c59a2f05b692e21d4ab6821b04ff6bfce79d23))
+* Add a README for ./docs ([`132d2b0fd`](https://github.com/rabbitmq/rabbitmq-server/commit/132d2b0fd0e2d150a00e25c59b119fa35ab11de6))
 * Make sure this user is actually passwordless ([`ee4e68759`](https://github.com/rabbitmq/rabbitmq-server/commit/ee4e6875904bd0f643880c0de34e6c80a082445f))
-* Improve test coverage for rabbit_auth_backend_internal:set_tags/3 ([`8068b5cbc`](https://github.com/rabbitmq/rabbitmq-server/commit/8068b5cbcfe1d790abd2a0dc58f324736aa0df2f))
-* rabbitmq.conf.example: 3.7.x uses 10 TLS acceptors by default ([`bef969eab`](https://github.com/rabbitmq/rabbitmq-server/commit/bef969eabcd44b5acf358bb67d78cea882fa5f3f))
 * rabbitmq.conf.example: 3.7.x uses 10 TLS acceptors by default ([`e65d425c4`](https://github.com/rabbitmq/rabbitmq-server/commit/e65d425c45fabc0642405fdd578e99d2c9708405))
-* rabbitmq.conf.example: update MQTT keys related to anonymous connections ([`e47387cc1`](https://github.com/rabbitmq/rabbitmq-server/commit/e47387cc1d34ca9948dcffce8eff76aac15aa309))
 * rabbitmq.conf.example: update MQTT keys related to anonymous connections ([`382e588e9`](https://github.com/rabbitmq/rabbitmq-server/commit/382e588e9fcee030e75dd147be7798a94ceb8360))
 * rabbitmq.conf.example: re-arrange and edit logging configuration ([`a16362a75`](https://github.com/rabbitmq/rabbitmq-server/commit/a16362a75af07dcb75eecf783448d8f85cb0b7f8))
-* rabbitmq.conf.example: re-arrange and edit logging configuration ([`d3da65445`](https://github.com/rabbitmq/rabbitmq-server/commit/d3da6544595f953652f9765c2879fb1c2339ec5c))
 * Improve test coverage for rabbit_auth_backend_internal:set_tags/3 ([`f5107fb3f`](https://github.com/rabbitmq/rabbitmq-server/commit/f5107fb3f973a7384c0c716f47b55607fc18a602))
-* Log message typos ([`e091696e1`](https://github.com/rabbitmq/rabbitmq-server/commit/e091696e1e73b5d04efe4d71e0a29b5bd45a9f49))
-* Cosmetics ([`0845abb5a`](https://github.com/rabbitmq/rabbitmq-server/commit/0845abb5ae95fc080bf29b10d91cd3027970749e))
 * Log message typos ([`ce827cf68`](https://github.com/rabbitmq/rabbitmq-server/commit/ce827cf68fcbfa845677d1ba0f2c4e0150e1f3bb))
 * Cosmetics ([`9df8a101b`](https://github.com/rabbitmq/rabbitmq-server/commit/9df8a101b3d677fc99c9580a185191f13cc94a5e))
 * Prevent internal authN backend from accepting blank passwords ([`1aa3065cf`](https://github.com/rabbitmq/rabbitmq-server/commit/1aa3065cf8ad1c7ddbd870e3d362b649a652028b))
-* Prevent internal authN backend from accepting blank passwords ([`bd4047505`](https://github.com/rabbitmq/rabbitmq-server/commit/bd40475057446c841c9531515d452df532841ec0))
 * Explain the heads in rabbit_auth_backend_internal:user_login_authentication/2. ([`d1e52956b`](https://github.com/rabbitmq/rabbitmq-server/commit/d1e52956bb415fd79ee19347504a10640213d829))
-* Explain the heads in rabbit_auth_backend_internal:user_login_authentication/2. ([`82ed78914`](https://github.com/rabbitmq/rabbitmq-server/commit/82ed78914bf0c121f1ba367c15966b51219e142e))
-* Do not quote RABBITMQ_CTL_ERL_ARGS and ignore shellcheck warning ([`eed0d3955`](https://github.com/rabbitmq/rabbitmq-server/commit/eed0d39554e78af942512f3027d259645ba6305e))
 * Do not quote RABBITMQ_CTL_ERL_ARGS and ignore shellcheck warning ([`9c79348ed`](https://github.com/rabbitmq/rabbitmq-server/commit/9c79348ed61d2c803ec4e6aa8153177fed282a18))
-* Run escript and use RABBITMQ_CTL_ERL_ARGS env variable ([`f2960e445`](https://github.com/rabbitmq/rabbitmq-server/commit/f2960e4452b75cda5763d7b33ffb4013c04f815d))
-* log.rabbit => log.exchange ([`6bd51a015`](https://github.com/rabbitmq/rabbitmq-server/commit/6bd51a0153660d21c1ed9d573ce40d58f7d90af4))
 * log.rabbit => log.exchange ([`ccfc92d1d`](https://github.com/rabbitmq/rabbitmq-server/commit/ccfc92d1da51672c354cebc91e5fea31db16c57e))
-* Add lager backend that logs to amq.rabbitmq.log ([`946893151`](https://github.com/rabbitmq/rabbitmq-server/commit/9468931517d9e51fc9167d35432f37744c195908))
 * Add lager backend that logs to amq.rabbitmq.log ([`8c829b2ad`](https://github.com/rabbitmq/rabbitmq-server/commit/8c829b2ad8441d15ff2b11ab6008be49ec221318))
 * Add lager backend that logs to amq.rabbitmq.log ([`2dc428f86`](https://github.com/rabbitmq/rabbitmq-server/commit/2dc428f86f6fe1b73ac75a7f60b601eda68aa012))
 * Travis CI: Update config from rabbitmq-common ([`01687e5ce`](https://github.com/rabbitmq/rabbitmq-server/commit/01687e5ce85369338987824e95e733f0cd525cb7))
@@ -576,6 +566,9 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Add a test to check channel interceptor hang. ([`5570b18f5`](https://github.com/rabbitmq/rabbitmq-server/commit/5570b18f5e26096927adffd0c6f2cbcc747ed346))
+* Make sure rabbit_misc:pmap callbacks do not throw. ([`189a452d6`](https://github.com/rabbitmq/rabbitmq-server/commit/189a452d61eae952f86ae0c8a03857730d6b7f87))
+* Update rabbitmq-components.mk ([`affb941c9`](https://github.com/rabbitmq/rabbitmq-server/commit/affb941c94de205c304b8e4ea2dc3270896fe9bc))
 * Update rabbitmq-components.mk ([`d92c1959a`](https://github.com/rabbitmq/rabbitmq-server/commit/d92c1959a6fe7797861c8783465660c4e46bcae8))
 * Revert "Declare a quorum queue using the queue.declare method" ([`b61c1913a`](https://github.com/rabbitmq/rabbitmq-server/commit/b61c1913a65eb73b04a1c535a5deacac73bed33f))
 * Update rabbitmq-components.mk ([`08c53a4cd`](https://github.com/rabbitmq/rabbitmq-server/commit/08c53a4cd1d1c4074004631b046bbbaba9acec3d))
@@ -584,6 +577,7 @@ Commits since `v3.7.1`:
 * Declare a quorum queue using the queue.declare method ([`838656c35`](https://github.com/rabbitmq/rabbitmq-server/commit/838656c351f7259feac79f73545d96f04cc5c2c2))
 * Make sure rabbit_misc:pmap callbacks do not throw. ([`04f0b1359`](https://github.com/rabbitmq/rabbitmq-server/commit/04f0b135931ae699d9fbd7a26ee928347df945c6))
 * Add a README for ./docs ([`0b1417dfe`](https://github.com/rabbitmq/rabbitmq-server/commit/0b1417dfe70ef92121077507d6508a5c7d757bc2))
+* Add a README for ./docs ([`132d2b0fd`](https://github.com/rabbitmq/rabbitmq-server/commit/132d2b0fd0e2d150a00e25c59b119fa35ab11de6))
 * Temporarily raise log high water mack when node boots ([`b33701345`](https://github.com/rabbitmq/rabbitmq-server/commit/b33701345218207454191afe2242107372a9cace))
 * Make sure this user is actually passwordless ([`43c59a2f0`](https://github.com/rabbitmq/rabbitmq-server/commit/43c59a2f05b692e21d4ab6821b04ff6bfce79d23))
 * Make sure this user is actually passwordless ([`ee4e68759`](https://github.com/rabbitmq/rabbitmq-server/commit/ee4e6875904bd0f643880c0de34e6c80a082445f))
