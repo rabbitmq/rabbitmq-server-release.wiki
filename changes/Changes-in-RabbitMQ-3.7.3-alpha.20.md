@@ -14,6 +14,8 @@ Commits since `v3.7.3-rc.1`:
 
 Commits since `v3.7.3-rc.1`:
 
+* Quick typo fix ([`5b2c9bebf`](https://github.com/rabbitmq/rabbitmq-server/commit/5b2c9bebf06c877bc07656be18dfec85dcf68166))
+* typo ([`d872adc9d`](https://github.com/rabbitmq/rabbitmq-server/commit/d872adc9d4adf63889574ce86685488db201695c))
 * Add a test to check channel interceptor hang. ([`5570b18f5`](https://github.com/rabbitmq/rabbitmq-server/commit/5570b18f5e26096927adffd0c6f2cbcc747ed346))
 * Make sure rabbit_misc:pmap callbacks do not throw. ([`189a452d6`](https://github.com/rabbitmq/rabbitmq-server/commit/189a452d61eae952f86ae0c8a03857730d6b7f87))
 * Update rabbitmq-components.mk ([`affb941c9`](https://github.com/rabbitmq/rabbitmq-server/commit/affb941c94de205c304b8e4ea2dc3270896fe9bc))
@@ -264,6 +266,8 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Quick typo fix ([`5b2c9bebf`](https://github.com/rabbitmq/rabbitmq-server/commit/5b2c9bebf06c877bc07656be18dfec85dcf68166))
+* typo ([`d872adc9d`](https://github.com/rabbitmq/rabbitmq-server/commit/d872adc9d4adf63889574ce86685488db201695c))
 * Add a test to check channel interceptor hang. ([`5570b18f5`](https://github.com/rabbitmq/rabbitmq-server/commit/5570b18f5e26096927adffd0c6f2cbcc747ed346))
 * Make sure rabbit_misc:pmap callbacks do not throw. ([`189a452d6`](https://github.com/rabbitmq/rabbitmq-server/commit/189a452d61eae952f86ae0c8a03857730d6b7f87))
 * Update rabbitmq-components.mk ([`affb941c9`](https://github.com/rabbitmq/rabbitmq-server/commit/affb941c94de205c304b8e4ea2dc3270896fe9bc))
