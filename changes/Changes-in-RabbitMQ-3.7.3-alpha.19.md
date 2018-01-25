@@ -14,6 +14,8 @@ Commits since `v3.7.3-rc.1`:
 
 Commits since `v3.7.3-rc.1`:
 
+* Add a test to check channel interceptor hang. ([`5570b18f5`](https://github.com/rabbitmq/rabbitmq-server/commit/5570b18f5e26096927adffd0c6f2cbcc747ed346))
+* Make sure rabbit_misc:pmap callbacks do not throw. ([`189a452d6`](https://github.com/rabbitmq/rabbitmq-server/commit/189a452d61eae952f86ae0c8a03857730d6b7f87))
 * Update rabbitmq-components.mk ([`affb941c9`](https://github.com/rabbitmq/rabbitmq-server/commit/affb941c94de205c304b8e4ea2dc3270896fe9bc))
 * Add a README for ./docs ([`132d2b0fd`](https://github.com/rabbitmq/rabbitmq-server/commit/132d2b0fd0e2d150a00e25c59b119fa35ab11de6))
 
@@ -262,6 +264,8 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Add a test to check channel interceptor hang. ([`5570b18f5`](https://github.com/rabbitmq/rabbitmq-server/commit/5570b18f5e26096927adffd0c6f2cbcc747ed346))
+* Make sure rabbit_misc:pmap callbacks do not throw. ([`189a452d6`](https://github.com/rabbitmq/rabbitmq-server/commit/189a452d61eae952f86ae0c8a03857730d6b7f87))
 * Update rabbitmq-components.mk ([`affb941c9`](https://github.com/rabbitmq/rabbitmq-server/commit/affb941c94de205c304b8e4ea2dc3270896fe9bc))
 * Add a README for ./docs ([`132d2b0fd`](https://github.com/rabbitmq/rabbitmq-server/commit/132d2b0fd0e2d150a00e25c59b119fa35ab11de6))
 * Temporarily raise log high water mack when node boots ([`b33701345`](https://github.com/rabbitmq/rabbitmq-server/commit/b33701345218207454191afe2242107372a9cace))
