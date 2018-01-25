@@ -1,0 +1,417 @@
+# Changes since RabbitMQ 3.6.15
+
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Revert "ssl_compat: Silence Dialyzer warning about ssl:connection_info/1" ([`bb75c3a`](https://github.com/rabbitmq/rabbitmq-common/commit/bb75c3aecbd0f9e4428a88d76969a58b6d63c411))
+* rabbitmq-components.mk: Sort components alphabetically ([`f4abaa3`](https://github.com/rabbitmq/rabbitmq-common/commit/f4abaa39d934d007ebeba20139d5b6480b668ee4))
+* mk/rabbitmq-components.mk: Add ra as a dependency ([`a2f0b95`](https://github.com/rabbitmq/rabbitmq-common/commit/a2f0b95daccf43c765363febcf8a83a923cde5b2))
+* ssl_compat: Silence Dialyzer warning about ssl:connection_info/1 ([`c9f924c`](https://github.com/rabbitmq/rabbitmq-common/commit/c9f924c136facb755f0605cfdbb2f67407cf4933))
+* rabbitmq-run.mk: Use plugins from `$(DEPS_DIR)` if `PLUGINS_FROM_DEPS_DIR` is defined ([`c703c78`](https://github.com/rabbitmq/rabbitmq-common/commit/c703c78dd233bf472f6d68fd816a96d7b1a9251a))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`cd09a1046`](https://github.com/rabbitmq/rabbitmq-server/commit/cd09a10464ee0dfcafdf45932fb3ed1cbc6c03c0))
+* Update rabbitmq-components.mk ([`b897e758d`](https://github.com/rabbitmq/rabbitmq-server/commit/b897e758d2e7e05bbd180f687194b400130e4cd7))
+* Add a README for ./docs ([`d748e6eed`](https://github.com/rabbitmq/rabbitmq-server/commit/d748e6eed4cf885050a0e828524197b66bdbac68))
+
+## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`51548aa`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/51548aabd8718ae01ba14692c31c225a9d0ccb47))
+* Update rabbitmq-components.mk ([`df36ce2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/df36ce27b49fe925eb64b79b06b10197a3d00b1d))
+
+## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`5bc22cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5bc22cb8aa8d7499096de9cc1e7e55ed309c0ba9))
+* Update rabbitmq-components.mk ([`3cf9621`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3cf9621ff5e2759b9fb19060ed0b2bfa43c1da71))
+
+## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`27d113c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/27d113ca22b71f2e30c3f6fc415ce56a971df44c))
+* Update rabbitmq-components.mk ([`9855fef`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9855fef96642448206fcb7be3edec69fcfdd7270))
+
+## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`f22dc8a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f22dc8a6d4ca7055f264401f1e771f20a568049f))
+* Update rabbitmq-components.mk ([`9279ddc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9279ddc3de431d6b4fa80b16dc17f9e7afbf1feb))
+
+## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`db21036`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/db21036d360bcca04f9e4b11515379daaa4826b2))
+* Update rabbitmq-components.mk ([`40ba4bf`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/40ba4bff0b4dad4e53a63687d696f6f8f722264d))
+
+## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`1cdd841`](https://github.com/rabbitmq/rabbitmq-federation/commit/1cdd841957164c55924a5aad06c8e0b1fdfb8f9a))
+* Update rabbitmq-components.mk ([`05b2bb6`](https://github.com/rabbitmq/rabbitmq-federation/commit/05b2bb6d6223fe3f30c4f55347d77c71bad485cf))
+
+## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`c790d73`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c790d73cf079a79fbe778cc3987eb559e4ed4a79))
+* Update rabbitmq-components.mk ([`6b1774d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6b1774d7d6d02c2a44c1785028c86dd0141144f2))
+
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`c7722dc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c7722dcc94b8591d1b4a8d154d00894ff2de809e))
+* Update rabbitmq-components.mk ([`84100f9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84100f952f8a6a4fc582704df688899c95baa1ac))
+
+## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`df42fb3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/df42fb34acd01c8056e3660c79ea4c7302f33a3d))
+* Update rabbitmq-components.mk ([`080c0d2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/080c0d2b172c6021d837feb5026711c3e457a953))
+
+## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`4e47a20`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4e47a2010b975b7a3938e348272bbc9a656aef0a))
+* Update rabbitmq-components.mk ([`dada835`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dada83519fd878e94052de0df1b6b8e48cb6597c))
+
+## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`59f85b9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/59f85b98dbb366878496a165406687ee587113c1))
+* Update rabbitmq-components.mk ([`26ac799`](https://github.com/rabbitmq/rabbitmq-sharding/commit/26ac799e491f9b414dc73f5caf7c94349c7abcc2))
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`7ef3485`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7ef3485c571614a55cadb78c15a0d3c550685ed7))
+* Update rabbitmq-components.mk ([`655ccf5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/655ccf5d565e58e2f7f9403e0de8a11f89b71cc4))
+
+## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`77eb736`](https://github.com/rabbitmq/rabbitmq-stomp/commit/77eb736060f74d7ed5eeb1071c879970c42d1205))
+* Update rabbitmq-components.mk ([`7ecf00b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7ecf00bcaac4722e0fae9c315e9c8ca7ed3d25da))
+
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`53bbfcc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/53bbfcc1c6dca425a51b8a74383428236b1799e6))
+* Update rabbitmq-components.mk ([`863aa60`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/863aa60e3c905758d95476ba53fcf32e94b5b559))
+
+## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`54d990e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/54d990e87f2bd89098da5ff5f8b25ae0bab59307))
+* Update rabbitmq-components.mk ([`9c512fd`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9c512fd826352d52c0bc13282f58ecc5a017691f))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`286ef3c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/286ef3cf229ca1ee4b273700dc1e17240551cc51))
+* Update rabbitmq-components.mk ([`24d1ce3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/24d1ce3015087f2396a79fb2e36129c46f59e1f0))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`a671899f`](https://github.com/rabbitmq/rabbitmq-management/commit/a671899fb1ab9dc1a68ea33fe57078c468d7197d))
+* Update rabbitmq-components.mk ([`a4a2ff48`](https://github.com/rabbitmq/rabbitmq-management/commit/a4a2ff48df0441f074a005bb84eca69f6ed44f0b))
+
+## [`rabbitmq-management-visualiser`](https://github.com/rabbitmq/rabbitmq-management-visualiser)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`807b696`](https://github.com/rabbitmq/rabbitmq-management-visualiser/commit/807b696edcf2506570a302d17f7b14ca2cfceeb4))
+* Update rabbitmq-components.mk ([`91dd1e8`](https://github.com/rabbitmq/rabbitmq-management-visualiser/commit/91dd1e80ac2b2c4ce1bee79385735c90f6d77007))
+
+## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`f0836d6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f0836d6d90d5d8b7e09001cd408611a98ca2092a))
+* Update rabbitmq-components.mk ([`42fe86a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/42fe86a0788ea2d881338efec4e48ff83525f4f5))
+
+## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`e1c05e8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e1c05e8563bbf34834630145c88ef08fb15c1567))
+* Update rabbitmq-components.mk ([`18bbdd1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/18bbdd10e86ecdea8d426d3715e1b5628a9edd26))
+
+## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`9ef0d5c`](https://github.com/rabbitmq/rabbitmq-top/commit/9ef0d5c3c52f7308c0fc12cde45c143ac1f58b9d))
+* Update rabbitmq-components.mk ([`4ab6b24`](https://github.com/rabbitmq/rabbitmq-top/commit/4ab6b2404daaf0d833955979d1d1459686cb81dc))
+
+## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`7b9a2a0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7b9a2a00888056b49f532d2eaac43de206b83247))
+* Update rabbitmq-components.mk ([`0f04973`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0f0497369d03365ac56c7d349f386a00cb47f369))
+
+## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`4cb0850`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4cb0850f4ea3b8572f6cdd5ddb14e866582d5211))
+* Update rabbitmq-components.mk ([`593b784`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/593b7845ac7050d82441f6fa69f54c7d038b15c7))
+
+## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`9f962ba`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9f962bad68b0ed071900e691a7bcc566ccb609bb))
+* Update rabbitmq-components.mk ([`8e93ecf`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8e93ecf9372dbc2b6427dfeadce1a1f8d74322d4))
+
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`244d3ff`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/244d3fffbda8f580c4c66a075e4df3e2c6eb116a))
+* Update rabbitmq-components.mk ([`c77dde9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c77dde99fa747c05a1bfb422626f00b8195c08b5))
+
+## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`4213aaf`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4213aaf15ecfef7e9daccb905cd4abce688c290d))
+* Update rabbitmq-components.mk ([`b7bef3b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b7bef3b573340cbf417cd8652df57a845f90850b))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`603b66c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/603b66c17888385bc1a6690fa80b5bdd5f2a42c9))
+* Update rabbitmq-components.mk ([`ce85e95`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ce85e95b51474d7cfa8ea1d294ea319adbc65354))
+
+# Changes since RabbitMQ 3.6.15
+
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Revert "ssl_compat: Silence Dialyzer warning about ssl:connection_info/1" ([`bb75c3a`](https://github.com/rabbitmq/rabbitmq-common/commit/bb75c3aecbd0f9e4428a88d76969a58b6d63c411))
+* rabbitmq-components.mk: Sort components alphabetically ([`f4abaa3`](https://github.com/rabbitmq/rabbitmq-common/commit/f4abaa39d934d007ebeba20139d5b6480b668ee4))
+* mk/rabbitmq-components.mk: Add ra as a dependency ([`a2f0b95`](https://github.com/rabbitmq/rabbitmq-common/commit/a2f0b95daccf43c765363febcf8a83a923cde5b2))
+* ssl_compat: Silence Dialyzer warning about ssl:connection_info/1 ([`c9f924c`](https://github.com/rabbitmq/rabbitmq-common/commit/c9f924c136facb755f0605cfdbb2f67407cf4933))
+* rabbitmq-run.mk: Use plugins from `$(DEPS_DIR)` if `PLUGINS_FROM_DEPS_DIR` is defined ([`c703c78`](https://github.com/rabbitmq/rabbitmq-common/commit/c703c78dd233bf472f6d68fd816a96d7b1a9251a))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`cd09a1046`](https://github.com/rabbitmq/rabbitmq-server/commit/cd09a10464ee0dfcafdf45932fb3ed1cbc6c03c0))
+* Update rabbitmq-components.mk ([`b897e758d`](https://github.com/rabbitmq/rabbitmq-server/commit/b897e758d2e7e05bbd180f687194b400130e4cd7))
+* Add a README for ./docs ([`d748e6eed`](https://github.com/rabbitmq/rabbitmq-server/commit/d748e6eed4cf885050a0e828524197b66bdbac68))
+
+## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`51548aa`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/51548aabd8718ae01ba14692c31c225a9d0ccb47))
+* Update rabbitmq-components.mk ([`df36ce2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/df36ce27b49fe925eb64b79b06b10197a3d00b1d))
+
+## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`5bc22cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5bc22cb8aa8d7499096de9cc1e7e55ed309c0ba9))
+* Update rabbitmq-components.mk ([`3cf9621`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3cf9621ff5e2759b9fb19060ed0b2bfa43c1da71))
+
+## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`27d113c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/27d113ca22b71f2e30c3f6fc415ce56a971df44c))
+* Update rabbitmq-components.mk ([`9855fef`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9855fef96642448206fcb7be3edec69fcfdd7270))
+
+## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`f22dc8a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f22dc8a6d4ca7055f264401f1e771f20a568049f))
+* Update rabbitmq-components.mk ([`9279ddc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9279ddc3de431d6b4fa80b16dc17f9e7afbf1feb))
+
+## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`db21036`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/db21036d360bcca04f9e4b11515379daaa4826b2))
+* Update rabbitmq-components.mk ([`40ba4bf`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/40ba4bff0b4dad4e53a63687d696f6f8f722264d))
+
+## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`1cdd841`](https://github.com/rabbitmq/rabbitmq-federation/commit/1cdd841957164c55924a5aad06c8e0b1fdfb8f9a))
+* Update rabbitmq-components.mk ([`05b2bb6`](https://github.com/rabbitmq/rabbitmq-federation/commit/05b2bb6d6223fe3f30c4f55347d77c71bad485cf))
+
+## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`c790d73`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c790d73cf079a79fbe778cc3987eb559e4ed4a79))
+* Update rabbitmq-components.mk ([`6b1774d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6b1774d7d6d02c2a44c1785028c86dd0141144f2))
+
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`c7722dc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c7722dcc94b8591d1b4a8d154d00894ff2de809e))
+* Update rabbitmq-components.mk ([`84100f9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84100f952f8a6a4fc582704df688899c95baa1ac))
+
+## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`df42fb3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/df42fb34acd01c8056e3660c79ea4c7302f33a3d))
+* Update rabbitmq-components.mk ([`080c0d2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/080c0d2b172c6021d837feb5026711c3e457a953))
+
+## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`4e47a20`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4e47a2010b975b7a3938e348272bbc9a656aef0a))
+* Update rabbitmq-components.mk ([`dada835`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dada83519fd878e94052de0df1b6b8e48cb6597c))
+
+## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`59f85b9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/59f85b98dbb366878496a165406687ee587113c1))
+* Update rabbitmq-components.mk ([`26ac799`](https://github.com/rabbitmq/rabbitmq-sharding/commit/26ac799e491f9b414dc73f5caf7c94349c7abcc2))
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`7ef3485`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7ef3485c571614a55cadb78c15a0d3c550685ed7))
+* Update rabbitmq-components.mk ([`655ccf5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/655ccf5d565e58e2f7f9403e0de8a11f89b71cc4))
+
+## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`77eb736`](https://github.com/rabbitmq/rabbitmq-stomp/commit/77eb736060f74d7ed5eeb1071c879970c42d1205))
+* Update rabbitmq-components.mk ([`7ecf00b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7ecf00bcaac4722e0fae9c315e9c8ca7ed3d25da))
+
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`53bbfcc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/53bbfcc1c6dca425a51b8a74383428236b1799e6))
+* Update rabbitmq-components.mk ([`863aa60`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/863aa60e3c905758d95476ba53fcf32e94b5b559))
+
+## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`54d990e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/54d990e87f2bd89098da5ff5f8b25ae0bab59307))
+* Update rabbitmq-components.mk ([`9c512fd`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9c512fd826352d52c0bc13282f58ecc5a017691f))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`286ef3c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/286ef3cf229ca1ee4b273700dc1e17240551cc51))
+* Update rabbitmq-components.mk ([`24d1ce3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/24d1ce3015087f2396a79fb2e36129c46f59e1f0))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`a671899f`](https://github.com/rabbitmq/rabbitmq-management/commit/a671899fb1ab9dc1a68ea33fe57078c468d7197d))
+* Update rabbitmq-components.mk ([`a4a2ff48`](https://github.com/rabbitmq/rabbitmq-management/commit/a4a2ff48df0441f074a005bb84eca69f6ed44f0b))
+
+## [`rabbitmq-management-visualiser`](https://github.com/rabbitmq/rabbitmq-management-visualiser)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`807b696`](https://github.com/rabbitmq/rabbitmq-management-visualiser/commit/807b696edcf2506570a302d17f7b14ca2cfceeb4))
+* Update rabbitmq-components.mk ([`91dd1e8`](https://github.com/rabbitmq/rabbitmq-management-visualiser/commit/91dd1e80ac2b2c4ce1bee79385735c90f6d77007))
+
+## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`f0836d6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f0836d6d90d5d8b7e09001cd408611a98ca2092a))
+* Update rabbitmq-components.mk ([`42fe86a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/42fe86a0788ea2d881338efec4e48ff83525f4f5))
+
+## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`e1c05e8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e1c05e8563bbf34834630145c88ef08fb15c1567))
+* Update rabbitmq-components.mk ([`18bbdd1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/18bbdd10e86ecdea8d426d3715e1b5628a9edd26))
+
+## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`9ef0d5c`](https://github.com/rabbitmq/rabbitmq-top/commit/9ef0d5c3c52f7308c0fc12cde45c143ac1f58b9d))
+* Update rabbitmq-components.mk ([`4ab6b24`](https://github.com/rabbitmq/rabbitmq-top/commit/4ab6b2404daaf0d833955979d1d1459686cb81dc))
+
+## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`7b9a2a0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7b9a2a00888056b49f532d2eaac43de206b83247))
+* Update rabbitmq-components.mk ([`0f04973`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0f0497369d03365ac56c7d349f386a00cb47f369))
+
+## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`4cb0850`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4cb0850f4ea3b8572f6cdd5ddb14e866582d5211))
+* Update rabbitmq-components.mk ([`593b784`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/593b7845ac7050d82441f6fa69f54c7d038b15c7))
+
+## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`9f962ba`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9f962bad68b0ed071900e691a7bcc566ccb609bb))
+* Update rabbitmq-components.mk ([`8e93ecf`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8e93ecf9372dbc2b6427dfeadce1a1f8d74322d4))
+
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`244d3ff`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/244d3fffbda8f580c4c66a075e4df3e2c6eb116a))
+* Update rabbitmq-components.mk ([`c77dde9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c77dde99fa747c05a1bfb422626f00b8195c08b5))
+
+## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`4213aaf`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4213aaf15ecfef7e9daccb905cd4abce688c290d))
+* Update rabbitmq-components.mk ([`b7bef3b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b7bef3b573340cbf417cd8652df57a845f90850b))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `rabbitmq_v3_6_15`:
+
+* Update rabbitmq-components.mk ([`603b66c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/603b66c17888385bc1a6690fa80b5bdd5f2a42c9))
+* Update rabbitmq-components.mk ([`ce85e95`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ce85e95b51474d7cfa8ea1d294ea319adbc65354))
