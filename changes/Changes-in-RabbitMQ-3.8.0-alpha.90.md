@@ -29,8 +29,12 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.3-rc.1`:
 
+* Quick typo fix ([`cbc41fc54`](https://github.com/rabbitmq/rabbitmq-server/commit/cbc41fc54c2e0809e4783fd7fba70b8b11f1002f))
+* Revert "Change rabbit_nodes:all_running/0 behaviour." ([`3dee917b9`](https://github.com/rabbitmq/rabbitmq-server/commit/3dee917b941aa7db267b099e2fbd63267b6b77c0))
 * Add a test to check channel interceptor hang. ([`5570b18f5`](https://github.com/rabbitmq/rabbitmq-server/commit/5570b18f5e26096927adffd0c6f2cbcc747ed346))
 * Make sure rabbit_misc:pmap callbacks do not throw. ([`189a452d6`](https://github.com/rabbitmq/rabbitmq-server/commit/189a452d61eae952f86ae0c8a03857730d6b7f87))
+* Change rabbit_nodes:all_running/0 behaviour. ([`85dcb4986`](https://github.com/rabbitmq/rabbitmq-server/commit/85dcb4986b855f381fdc3f6e106a4e8fd2a1bb11))
+* Make it safier to call RPCs if a supervisor is not started yet. ([`b54e6018e`](https://github.com/rabbitmq/rabbitmq-server/commit/b54e6018eccc72dfa4eb1bb68bd65e64ed382e18))
 * Update rabbitmq-components.mk ([`affb941c9`](https://github.com/rabbitmq/rabbitmq-server/commit/affb941c94de205c304b8e4ea2dc3270896fe9bc))
 * Update rabbitmq-components.mk ([`d92c1959a`](https://github.com/rabbitmq/rabbitmq-server/commit/d92c1959a6fe7797861c8783465660c4e46bcae8))
 * Revert "Declare a quorum queue using the queue.declare method" ([`b61c1913a`](https://github.com/rabbitmq/rabbitmq-server/commit/b61c1913a65eb73b04a1c535a5deacac73bed33f))
@@ -566,8 +570,12 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Quick typo fix ([`cbc41fc54`](https://github.com/rabbitmq/rabbitmq-server/commit/cbc41fc54c2e0809e4783fd7fba70b8b11f1002f))
+* Revert "Change rabbit_nodes:all_running/0 behaviour." ([`3dee917b9`](https://github.com/rabbitmq/rabbitmq-server/commit/3dee917b941aa7db267b099e2fbd63267b6b77c0))
 * Add a test to check channel interceptor hang. ([`5570b18f5`](https://github.com/rabbitmq/rabbitmq-server/commit/5570b18f5e26096927adffd0c6f2cbcc747ed346))
 * Make sure rabbit_misc:pmap callbacks do not throw. ([`189a452d6`](https://github.com/rabbitmq/rabbitmq-server/commit/189a452d61eae952f86ae0c8a03857730d6b7f87))
+* Change rabbit_nodes:all_running/0 behaviour. ([`85dcb4986`](https://github.com/rabbitmq/rabbitmq-server/commit/85dcb4986b855f381fdc3f6e106a4e8fd2a1bb11))
+* Make it safier to call RPCs if a supervisor is not started yet. ([`b54e6018e`](https://github.com/rabbitmq/rabbitmq-server/commit/b54e6018eccc72dfa4eb1bb68bd65e64ed382e18))
 * Update rabbitmq-components.mk ([`affb941c9`](https://github.com/rabbitmq/rabbitmq-server/commit/affb941c94de205c304b8e4ea2dc3270896fe9bc))
 * Update rabbitmq-components.mk ([`d92c1959a`](https://github.com/rabbitmq/rabbitmq-server/commit/d92c1959a6fe7797861c8783465660c4e46bcae8))
 * Revert "Declare a quorum queue using the queue.declare method" ([`b61c1913a`](https://github.com/rabbitmq/rabbitmq-server/commit/b61c1913a65eb73b04a1c535a5deacac73bed33f))
