@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.3-rc.1
+# Changes since RabbitMQ 3.7.3-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -160,9 +160,9 @@ Commits since `v3.7.1`:
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
-Commits since `v3.7.1`:
+Commits since `v3.7.3-rc.2`:
 
-* Update rabbitmq-components.mk ([`a4ea9e9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a4ea9e9c3290ef85fc7ac74a28eae7dd64f86958))
+* Add API endpoint examples ([`20cdfb7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/20cdfb79415edf6a46aa7afa41eefff9b97e5fd3))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
@@ -240,12 +240,6 @@ Commits since `v3.7.2`:
 
 * Update rabbitmq-components.mk ([`757a388`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/757a388477fd20f921807e52c3cf20be00337aa4))
 * Clarify what this plugin is and isn't [ci skip] ([`c2bebb3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c2bebb3b4dcc0bbb4a5e02e6c523b4a3a6911316))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.3-rc.1`:
-
-* Update rabbitmq-components.mk ([`dbdc632`](https://github.com/rabbitmq/rabbitmq-server-release/commit/dbdc63263f089b0ad8d66c28d06d41373ee8bf00))
 
 # Changes since RabbitMQ 3.7.2
 
@@ -451,6 +445,7 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.1`:
 
+* Add API endpoint examples ([`20cdfb7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/20cdfb79415edf6a46aa7afa41eefff9b97e5fd3))
 * Update rabbitmq-components.mk ([`a4ea9e9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a4ea9e9c3290ef85fc7ac74a28eae7dd64f86958))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
@@ -538,5 +533,6 @@ Commits since `v3.7.2`:
 
 Commits since `v3.7.2`:
 
+* Add package changelog entries for 3.7.3-rc.2 ([`6458374`](https://github.com/rabbitmq/rabbitmq-server-release/commit/64583747b0f9721223ac7be54c3f7ec6ba782f28))
 * Update rabbitmq-components.mk ([`dbdc632`](https://github.com/rabbitmq/rabbitmq-server-release/commit/dbdc63263f089b0ad8d66c28d06d41373ee8bf00))
 * Add package changelog entries for 3.7.3-rc.1 ([`f523c00`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f523c008fe502c61b4f0190009caeaf49156d9d6))
