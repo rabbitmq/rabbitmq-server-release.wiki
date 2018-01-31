@@ -117,6 +117,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use gen_server instead of gen_server2 for caches ([`1935427`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/19354274f641b669abeed0c2f619c1eadd049a89))
 * Update rabbitmq-components.mk ([`618dd8f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/618dd8f2c8cb3496555b9285b86237a15314c11b))
 * Update rabbitmq-components.mk ([`ffc5f10`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ffc5f10581334ea733ba3c7cb762cd19597d5909))
 * Improve test error ouput. ([`d30648a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d30648a4e030a31a623cd52ad11b06ae32cdd781))
@@ -735,6 +736,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use gen_server instead of gen_server2 for caches ([`1935427`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/19354274f641b669abeed0c2f619c1eadd049a89))
 * Update rabbitmq-components.mk ([`618dd8f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/618dd8f2c8cb3496555b9285b86237a15314c11b))
 * Update rabbitmq-components.mk ([`ffc5f10`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ffc5f10581334ea733ba3c7cb762cd19597d5909))
 * Improve test error ouput. ([`d30648a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d30648a4e030a31a623cd52ad11b06ae32cdd781))
