@@ -4,6 +4,8 @@
 
 Commits since `v3.7.3`:
 
+* ssl_compat: Restore Dialyzer attribute now that `code_version` works with it ([`babe732`](https://github.com/rabbitmq/rabbitmq-common/commit/babe7325fa51267aaece10dfa9b144b3817c15fb))
+* code_version: Handle `-dialyzer` attributes ([`1193862`](https://github.com/rabbitmq/rabbitmq-common/commit/1193862c8f4902041fc905f45e1cbd38a039dd14))
 * rabbitmq-tools.mk: Move `rabbitmq-components.mk`-related targets there ([`db1c752`](https://github.com/rabbitmq/rabbitmq-common/commit/db1c7529771de0df8cfb14f915d7c67a411e7581))
 * rabbitmq-components.mk: Compare branch names before updating `rabbitmq-components.mk` ([`2a9ff77`](https://github.com/rabbitmq/rabbitmq-common/commit/2a9ff773daa164f5f0f7ae79888104bb2928f9de))
 * Update cowboy to 2.2.2 ([`d16fbf0`](https://github.com/rabbitmq/rabbitmq-common/commit/d16fbf0e227e7aeb4bb94562ef378289cc66549e))
@@ -215,6 +217,8 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Add more Cuttlefish schema tests ([`49d1352`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/49d135204bbf6c539efb1085184ceb836f04f1d7))
+* fix broken schema mappings ([`f9c8cae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f9c8cae5083ef424e3bf90fe6a7b8239443cd183))
 * Update rabbitmq-components.mk ([`8944789`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/89447896863a5b659dcdda7ab7d3cd319475296c))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
@@ -241,6 +245,8 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* ssl_compat: Restore Dialyzer attribute now that `code_version` works with it ([`babe732`](https://github.com/rabbitmq/rabbitmq-common/commit/babe7325fa51267aaece10dfa9b144b3817c15fb))
+* code_version: Handle `-dialyzer` attributes ([`1193862`](https://github.com/rabbitmq/rabbitmq-common/commit/1193862c8f4902041fc905f45e1cbd38a039dd14))
 * rabbitmq-tools.mk: Move `rabbitmq-components.mk`-related targets there ([`db1c752`](https://github.com/rabbitmq/rabbitmq-common/commit/db1c7529771de0df8cfb14f915d7c67a411e7581))
 * rabbitmq-components.mk: Compare branch names before updating `rabbitmq-components.mk` ([`2a9ff77`](https://github.com/rabbitmq/rabbitmq-common/commit/2a9ff773daa164f5f0f7ae79888104bb2928f9de))
 * Update cowboy to 2.2.2 ([`d16fbf0`](https://github.com/rabbitmq/rabbitmq-common/commit/d16fbf0e227e7aeb4bb94562ef378289cc66549e))
@@ -452,6 +458,8 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Add more Cuttlefish schema tests ([`49d1352`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/49d135204bbf6c539efb1085184ceb836f04f1d7))
+* fix broken schema mappings ([`f9c8cae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f9c8cae5083ef424e3bf90fe6a7b8239443cd183))
 * Update rabbitmq-components.mk ([`8944789`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/89447896863a5b659dcdda7ab7d3cd319475296c))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
