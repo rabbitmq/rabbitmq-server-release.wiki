@@ -23,8 +23,12 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Set defaults ([`3f093e20e`](https://github.com/rabbitmq/rabbitmq-server/commit/3f093e20e133aadf342a431ffb17fc7f299b22f1))
+* Add DIST_PORT settings to Windows batch files ([`8b203b3a8`](https://github.com/rabbitmq/rabbitmq-server/commit/8b203b3a8f252bf92edb428b67e63563b5d7410b))
+* Add DIST_PORT settings to Windows batch files ([`0cd2fbdda`](https://github.com/rabbitmq/rabbitmq-server/commit/0cd2fbdda7e9dea7cd651020478d5981e714ad44))
 * Update rabbitmq-components.mk ([`2fbece4d3`](https://github.com/rabbitmq/rabbitmq-server/commit/2fbece4d3c0ebc539ff5adf193dcdf06dbc35df0))
 * Update rabbitmq-components.mk ([`556d5093b`](https://github.com/rabbitmq/rabbitmq-server/commit/556d5093b5f654c276f3b40cacdaabe10864dd42))
+* Set distribution port range for run_escript ([`1e88e56e0`](https://github.com/rabbitmq/rabbitmq-server/commit/1e88e56e07e8d42608e7006c8487a8624ba19999))
 * Revert "Merge rabbitmq/rabbitmq-server#1486 to master" ([`30e221dcd`](https://github.com/rabbitmq/rabbitmq-server/commit/30e221dcdde35ade51ec5ad6b3542cc65f6937c5))
 * Use port 35672 instead of 55672 ([`eb1a45f1b`](https://github.com/rabbitmq/rabbitmq-server/commit/eb1a45f1bc5b84aa6940a3105a8cc4906d9b4e3b))
 * Add a missing line continuation ([`1e6bb9d65`](https://github.com/rabbitmq/rabbitmq-server/commit/1e6bb9d65b632ebc924b56314cdd6a4ec544dc84))
@@ -337,8 +341,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Consistently close tags ([`4dd1827c`](https://github.com/rabbitmq/rabbitmq-management/commit/4dd1827ce153b14df5382f17c3b754df068e8287))
+* Make documents consistent, meta tag must be within head tag ([`eec51c25`](https://github.com/rabbitmq/rabbitmq-management/commit/eec51c254abc9b7563c9993ecc22a73f53b96111))
 * Update rabbitmq-components.mk ([`df80ac37`](https://github.com/rabbitmq/rabbitmq-management/commit/df80ac37db55d3ec12507b9051b0d638a573a755))
 * Update rabbitmq-components.mk ([`882edf88`](https://github.com/rabbitmq/rabbitmq-management/commit/882edf8857f96102c574fbed5028a27e558c3654))
+* HTML content charset ([`9fdddd6a`](https://github.com/rabbitmq/rabbitmq-management/commit/9fdddd6a1afb119030f420b76ce90e53208dae4e))
+* include HTML charset ([`455e396e`](https://github.com/rabbitmq/rabbitmq-management/commit/455e396e59fd73221929a08cf106b31aa58e9329))
 * Update rabbitmq-components.mk ([`44efdcf3`](https://github.com/rabbitmq/rabbitmq-management/commit/44efdcf3823586f4d73e897d471c14bd26bfdce1))
 * Update rabbitmq-components.mk ([`9d1ad547`](https://github.com/rabbitmq/rabbitmq-management/commit/9d1ad547273fa7ae49e698d124d0e3ca4b909fc8))
 * Update rabbitmq-components.mk ([`9109aa34`](https://github.com/rabbitmq/rabbitmq-management/commit/9109aa3426c4860d9dabb7fea3c9cbec53a95616))
@@ -633,8 +641,12 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Set defaults ([`3f093e20e`](https://github.com/rabbitmq/rabbitmq-server/commit/3f093e20e133aadf342a431ffb17fc7f299b22f1))
+* Add DIST_PORT settings to Windows batch files ([`8b203b3a8`](https://github.com/rabbitmq/rabbitmq-server/commit/8b203b3a8f252bf92edb428b67e63563b5d7410b))
+* Add DIST_PORT settings to Windows batch files ([`0cd2fbdda`](https://github.com/rabbitmq/rabbitmq-server/commit/0cd2fbdda7e9dea7cd651020478d5981e714ad44))
 * Update rabbitmq-components.mk ([`2fbece4d3`](https://github.com/rabbitmq/rabbitmq-server/commit/2fbece4d3c0ebc539ff5adf193dcdf06dbc35df0))
 * Update rabbitmq-components.mk ([`556d5093b`](https://github.com/rabbitmq/rabbitmq-server/commit/556d5093b5f654c276f3b40cacdaabe10864dd42))
+* Set distribution port range for run_escript ([`1e88e56e0`](https://github.com/rabbitmq/rabbitmq-server/commit/1e88e56e07e8d42608e7006c8487a8624ba19999))
 * Revert "Merge rabbitmq/rabbitmq-server#1486 to master" ([`30e221dcd`](https://github.com/rabbitmq/rabbitmq-server/commit/30e221dcdde35ade51ec5ad6b3542cc65f6937c5))
 * Use port 35672 instead of 55672 ([`eb1a45f1b`](https://github.com/rabbitmq/rabbitmq-server/commit/eb1a45f1bc5b84aa6940a3105a8cc4906d9b4e3b))
 * Add a missing line continuation ([`1e6bb9d65`](https://github.com/rabbitmq/rabbitmq-server/commit/1e6bb9d65b632ebc924b56314cdd6a4ec544dc84))
@@ -998,8 +1010,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Consistently close tags ([`4dd1827c`](https://github.com/rabbitmq/rabbitmq-management/commit/4dd1827ce153b14df5382f17c3b754df068e8287))
+* Make documents consistent, meta tag must be within head tag ([`eec51c25`](https://github.com/rabbitmq/rabbitmq-management/commit/eec51c254abc9b7563c9993ecc22a73f53b96111))
 * Update rabbitmq-components.mk ([`df80ac37`](https://github.com/rabbitmq/rabbitmq-management/commit/df80ac37db55d3ec12507b9051b0d638a573a755))
 * Update rabbitmq-components.mk ([`882edf88`](https://github.com/rabbitmq/rabbitmq-management/commit/882edf8857f96102c574fbed5028a27e558c3654))
+* HTML content charset ([`9fdddd6a`](https://github.com/rabbitmq/rabbitmq-management/commit/9fdddd6a1afb119030f420b76ce90e53208dae4e))
+* include HTML charset ([`455e396e`](https://github.com/rabbitmq/rabbitmq-management/commit/455e396e59fd73221929a08cf106b31aa58e9329))
 * Update rabbitmq-components.mk ([`44efdcf3`](https://github.com/rabbitmq/rabbitmq-management/commit/44efdcf3823586f4d73e897d471c14bd26bfdce1))
 * Update rabbitmq-components.mk ([`9d1ad547`](https://github.com/rabbitmq/rabbitmq-management/commit/9d1ad547273fa7ae49e698d124d0e3ca4b909fc8))
 * Update rabbitmq-components.mk ([`9109aa34`](https://github.com/rabbitmq/rabbitmq-management/commit/9109aa3426c4860d9dabb7fea3c9cbec53a95616))
