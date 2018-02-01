@@ -200,6 +200,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0-rc.2`:
 
+* Coerce upstream set definition to proplists ([`a64ef0f`](https://github.com/rabbitmq/rabbitmq-federation/commit/a64ef0f2a45312f2df0411b3910c43371a331eb3))
 * Update rabbitmq-components.mk ([`846a4c2`](https://github.com/rabbitmq/rabbitmq-federation/commit/846a4c2b621e69b30dd1fc5608099877c603c250))
 * Update rabbitmq-components.mk ([`6575fe3`](https://github.com/rabbitmq/rabbitmq-federation/commit/6575fe373f9be361e13eab2831e0d93587f1e82d))
 * Update rabbitmq-components.mk ([`ab2ec63`](https://github.com/rabbitmq/rabbitmq-federation/commit/ab2ec630534178956527ca81adc55be2cee92896))
@@ -823,6 +824,7 @@ Commits since `v3.7.0`:
 
 Commits since `rabbitmq_v3_6_13`:
 
+* Coerce upstream set definition to proplists ([`a64ef0f`](https://github.com/rabbitmq/rabbitmq-federation/commit/a64ef0f2a45312f2df0411b3910c43371a331eb3))
 * Update rabbitmq-components.mk ([`846a4c2`](https://github.com/rabbitmq/rabbitmq-federation/commit/846a4c2b621e69b30dd1fc5608099877c603c250))
 * Update rabbitmq-components.mk ([`6575fe3`](https://github.com/rabbitmq/rabbitmq-federation/commit/6575fe373f9be361e13eab2831e0d93587f1e82d))
 * Update rabbitmq-components.mk ([`ab2ec63`](https://github.com/rabbitmq/rabbitmq-federation/commit/ab2ec630534178956527ca81adc55be2cee92896))
