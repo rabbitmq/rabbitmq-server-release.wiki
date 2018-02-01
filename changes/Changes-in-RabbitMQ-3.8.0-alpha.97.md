@@ -4,6 +4,8 @@
 
 Commits since `v3.7.3`:
 
+* ssl_compat: Restore Dialyzer attribute now that `code_version` works with it ([`babe732`](https://github.com/rabbitmq/rabbitmq-common/commit/babe7325fa51267aaece10dfa9b144b3817c15fb))
+* code_version: Handle `-dialyzer` attributes ([`1193862`](https://github.com/rabbitmq/rabbitmq-common/commit/1193862c8f4902041fc905f45e1cbd38a039dd14))
 * rabbitmq-tools.mk: Move `rabbitmq-components.mk`-related targets there ([`db1c752`](https://github.com/rabbitmq/rabbitmq-common/commit/db1c7529771de0df8cfb14f915d7c67a411e7581))
 * rabbitmq-components.mk: Compare branch names before updating `rabbitmq-components.mk` ([`2a9ff77`](https://github.com/rabbitmq/rabbitmq-common/commit/2a9ff773daa164f5f0f7ae79888104bb2928f9de))
 * Update cowboy to 2.2.2 ([`d16fbf0`](https://github.com/rabbitmq/rabbitmq-common/commit/d16fbf0e227e7aeb4bb94562ef378289cc66549e))
@@ -528,11 +530,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add more Cuttlefish schema tests ([`028b1d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/028b1d7ebbcc83337146524f13fe381074bd001a))
 * Update rabbitmq-components.mk ([`a39a1a6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a39a1a62be8c2bab7cb648f629bfb93b2e3d1abe))
 * Update rabbitmq-components.mk ([`0899f4c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0899f4cc9ca0d421e603cce5d46f1482f79d9c00))
 * Update rabbitmq-components.mk ([`a9f9ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a9f9ba5b2835ac0812c43b89e14ded4edb6d66e3))
 * Update rabbitmq-components.mk ([`92b933b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/92b933b929ed82c2982d40369d345a0597c7a864))
 * Update rabbitmq-components.mk ([`f58a9b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f58a9b27fec131dc5095c496a724782d8c7df242))
+* fix broken schema mappings ([`1424153`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/14241534d5e34ace33a3742a21b3438a73e7f2e5))
 * Update rabbitmq-components.mk ([`6ed647f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6ed647f0890b2bfce82527600eae421979c807e1))
 * Update rabbitmq-components.mk ([`4f1226b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4f1226b3a149966def0eb76ec7a4f15f18bf20f3))
 * Clarify what this plugin is and isn't [ci skip] ([`4a88784`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4a887849d64caccd92e993d0dbf09d2adefa5553))
@@ -623,6 +627,8 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.3`:
 
+* ssl_compat: Restore Dialyzer attribute now that `code_version` works with it ([`babe732`](https://github.com/rabbitmq/rabbitmq-common/commit/babe7325fa51267aaece10dfa9b144b3817c15fb))
+* code_version: Handle `-dialyzer` attributes ([`1193862`](https://github.com/rabbitmq/rabbitmq-common/commit/1193862c8f4902041fc905f45e1cbd38a039dd14))
 * rabbitmq-tools.mk: Move `rabbitmq-components.mk`-related targets there ([`db1c752`](https://github.com/rabbitmq/rabbitmq-common/commit/db1c7529771de0df8cfb14f915d7c67a411e7581))
 * rabbitmq-components.mk: Compare branch names before updating `rabbitmq-components.mk` ([`2a9ff77`](https://github.com/rabbitmq/rabbitmq-common/commit/2a9ff773daa164f5f0f7ae79888104bb2928f9de))
 * Update cowboy to 2.2.2 ([`d16fbf0`](https://github.com/rabbitmq/rabbitmq-common/commit/d16fbf0e227e7aeb4bb94562ef378289cc66549e))
@@ -1198,11 +1204,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add more Cuttlefish schema tests ([`028b1d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/028b1d7ebbcc83337146524f13fe381074bd001a))
 * Update rabbitmq-components.mk ([`a39a1a6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a39a1a62be8c2bab7cb648f629bfb93b2e3d1abe))
 * Update rabbitmq-components.mk ([`0899f4c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0899f4cc9ca0d421e603cce5d46f1482f79d9c00))
 * Update rabbitmq-components.mk ([`a9f9ba5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a9f9ba5b2835ac0812c43b89e14ded4edb6d66e3))
 * Update rabbitmq-components.mk ([`92b933b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/92b933b929ed82c2982d40369d345a0597c7a864))
 * Update rabbitmq-components.mk ([`f58a9b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f58a9b27fec131dc5095c496a724782d8c7df242))
+* fix broken schema mappings ([`1424153`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/14241534d5e34ace33a3742a21b3438a73e7f2e5))
 * Update rabbitmq-components.mk ([`6ed647f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6ed647f0890b2bfce82527600eae421979c807e1))
 * Update rabbitmq-components.mk ([`4f1226b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4f1226b3a149966def0eb76ec7a4f15f18bf20f3))
 * Clarify what this plugin is and isn't [ci skip] ([`4a88784`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4a887849d64caccd92e993d0dbf09d2adefa5553))
