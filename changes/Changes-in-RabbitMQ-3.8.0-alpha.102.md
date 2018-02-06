@@ -361,6 +361,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Remove unnecessary call to xmerl_ucs:from_utf8 ([`46b96f6b`](https://github.com/rabbitmq/rabbitmq-management/commit/46b96f6bfe33e0e06daec8e16c3921db6fae7c1d))
 * Add management.path_prefix to Cuttlefish schema ([`0f7b8d3b`](https://github.com/rabbitmq/rabbitmq-management/commit/0f7b8d3b75b04fbb0f6dea2a45e4123780a3b4f0))
 * Consistently close tags ([`4dd1827c`](https://github.com/rabbitmq/rabbitmq-management/commit/4dd1827ce153b14df5382f17c3b754df068e8287))
 * Make documents consistent, meta tag must be within head tag ([`eec51c25`](https://github.com/rabbitmq/rabbitmq-management/commit/eec51c254abc9b7563c9993ecc22a73f53b96111))
@@ -1053,6 +1054,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Remove unnecessary call to xmerl_ucs:from_utf8 ([`46b96f6b`](https://github.com/rabbitmq/rabbitmq-management/commit/46b96f6bfe33e0e06daec8e16c3921db6fae7c1d))
 * Add management.path_prefix to Cuttlefish schema ([`0f7b8d3b`](https://github.com/rabbitmq/rabbitmq-management/commit/0f7b8d3b75b04fbb0f6dea2a45e4123780a3b4f0))
 * Consistently close tags ([`4dd1827c`](https://github.com/rabbitmq/rabbitmq-management/commit/4dd1827ce153b14df5382f17c3b754df068e8287))
 * Make documents consistent, meta tag must be within head tag ([`eec51c25`](https://github.com/rabbitmq/rabbitmq-management/commit/eec51c254abc9b7563c9993ecc22a73f53b96111))
