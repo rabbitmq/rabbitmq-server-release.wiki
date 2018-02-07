@@ -167,6 +167,8 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Manually backport #541 ([`2f463d3d`](https://github.com/rabbitmq/rabbitmq-management/commit/2f463d3d8410deaddf3e65651fa166a184f832a4))
+* Remove unnecessary call to xmerl_ucs:from_utf8 ([`d186ed76`](https://github.com/rabbitmq/rabbitmq-management/commit/d186ed76504581203c63fe10e13c1238e0d5b7e7))
 * Update rabbitmq-components.mk ([`afca84b0`](https://github.com/rabbitmq/rabbitmq-management/commit/afca84b09cfed5a3cbd85bbff20ea1617de2e051))
 * Update rabbitmq-components.mk ([`a671899f`](https://github.com/rabbitmq/rabbitmq-management/commit/a671899fb1ab9dc1a68ea33fe57078c468d7197d))
 * Update rabbitmq-components.mk ([`a4a2ff48`](https://github.com/rabbitmq/rabbitmq-management/commit/a4a2ff48df0441f074a005bb84eca69f6ed44f0b))
@@ -420,6 +422,8 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Manually backport #541 ([`2f463d3d`](https://github.com/rabbitmq/rabbitmq-management/commit/2f463d3d8410deaddf3e65651fa166a184f832a4))
+* Remove unnecessary call to xmerl_ucs:from_utf8 ([`d186ed76`](https://github.com/rabbitmq/rabbitmq-management/commit/d186ed76504581203c63fe10e13c1238e0d5b7e7))
 * Update rabbitmq-components.mk ([`afca84b0`](https://github.com/rabbitmq/rabbitmq-management/commit/afca84b09cfed5a3cbd85bbff20ea1617de2e051))
 * Update rabbitmq-components.mk ([`a671899f`](https://github.com/rabbitmq/rabbitmq-management/commit/a671899fb1ab9dc1a68ea33fe57078c468d7197d))
 * Update rabbitmq-components.mk ([`a4a2ff48`](https://github.com/rabbitmq/rabbitmq-management/commit/a4a2ff48df0441f074a005bb84eca69f6ed44f0b))
