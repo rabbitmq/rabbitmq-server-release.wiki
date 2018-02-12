@@ -40,6 +40,10 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Cosmetics ([`457caeee2`](https://github.com/rabbitmq/rabbitmq-server/commit/457caeee2a7ed231eb8322454d14577c813f1d17))
+* rabbit_router:match_bindings/2 optimize (uses ets:select directly); improves rabbit_exchange_type_headers, should improves rabbitmq_jms_topic_exchange too ([`6ff1fb788`](https://github.com/rabbitmq/rabbitmq-server/commit/6ff1fb788a795a08dd98b5c925e44422886691ad))
+* Example file does not match the correct syntax ([`5b7615cb7`](https://github.com/rabbitmq/rabbitmq-server/commit/5b7615cb7ecfa93856391cdc747a9005b863d0d5))
+* Add delegate_count to Cuttlefish schema ([`fd35b2838`](https://github.com/rabbitmq/rabbitmq-server/commit/fd35b2838cd32af8a0a914666b6418db4283d2bd))
 * Find systemd unit via ps ([`0715e8f45`](https://github.com/rabbitmq/rabbitmq-server/commit/0715e8f45e7e58b5f02b9d9cddd852d29861de14))
 * Set defaults ([`3f093e20e`](https://github.com/rabbitmq/rabbitmq-server/commit/3f093e20e133aadf342a431ffb17fc7f299b22f1))
 * Add DIST_PORT settings to Windows batch files ([`8b203b3a8`](https://github.com/rabbitmq/rabbitmq-server/commit/8b203b3a8f252bf92edb428b67e63563b5d7410b))
@@ -363,6 +367,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Make connection names subdued, same as all other extra properties ([`2d3d3d7c`](https://github.com/rabbitmq/rabbitmq-management/commit/2d3d3d7c95d9d0320a8b74848f10dbb7e5378140))
+* Use consistent & healthy padding for table headers, even when sorting ([`82c6229c`](https://github.com/rabbitmq/rabbitmq-management/commit/82c6229cb798f197610598bd322aeedbbf56da57))
 * 2px 4px as requested ([`47c45100`](https://github.com/rabbitmq/rabbitmq-management/commit/47c45100b925de8b251493330997ba513c9698ce))
 * removing middle alignment and reducing bottom padding to 0 ([`02d8223e`](https://github.com/rabbitmq/rabbitmq-management/commit/02d8223e511b006a9eee35d6c34fba73cb12819f))
 * reverting removing vertical align from all pages and just applying vertical alignment to queue table rows ([`ffd4d990`](https://github.com/rabbitmq/rabbitmq-management/commit/ffd4d990b005275ee334bc9a204f6a31cc063227))
@@ -705,6 +711,10 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Cosmetics ([`457caeee2`](https://github.com/rabbitmq/rabbitmq-server/commit/457caeee2a7ed231eb8322454d14577c813f1d17))
+* rabbit_router:match_bindings/2 optimize (uses ets:select directly); improves rabbit_exchange_type_headers, should improves rabbitmq_jms_topic_exchange too ([`6ff1fb788`](https://github.com/rabbitmq/rabbitmq-server/commit/6ff1fb788a795a08dd98b5c925e44422886691ad))
+* Example file does not match the correct syntax ([`5b7615cb7`](https://github.com/rabbitmq/rabbitmq-server/commit/5b7615cb7ecfa93856391cdc747a9005b863d0d5))
+* Add delegate_count to Cuttlefish schema ([`fd35b2838`](https://github.com/rabbitmq/rabbitmq-server/commit/fd35b2838cd32af8a0a914666b6418db4283d2bd))
 * Find systemd unit via ps ([`0715e8f45`](https://github.com/rabbitmq/rabbitmq-server/commit/0715e8f45e7e58b5f02b9d9cddd852d29861de14))
 * Set defaults ([`3f093e20e`](https://github.com/rabbitmq/rabbitmq-server/commit/3f093e20e133aadf342a431ffb17fc7f299b22f1))
 * Add DIST_PORT settings to Windows batch files ([`8b203b3a8`](https://github.com/rabbitmq/rabbitmq-server/commit/8b203b3a8f252bf92edb428b67e63563b5d7410b))
@@ -1079,6 +1089,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Make connection names subdued, same as all other extra properties ([`2d3d3d7c`](https://github.com/rabbitmq/rabbitmq-management/commit/2d3d3d7c95d9d0320a8b74848f10dbb7e5378140))
+* Use consistent & healthy padding for table headers, even when sorting ([`82c6229c`](https://github.com/rabbitmq/rabbitmq-management/commit/82c6229cb798f197610598bd322aeedbbf56da57))
 * 2px 4px as requested ([`47c45100`](https://github.com/rabbitmq/rabbitmq-management/commit/47c45100b925de8b251493330997ba513c9698ce))
 * removing middle alignment and reducing bottom padding to 0 ([`02d8223e`](https://github.com/rabbitmq/rabbitmq-management/commit/02d8223e511b006a9eee35d6c34fba73cb12819f))
 * reverting removing vertical align from all pages and just applying vertical alignment to queue table rows ([`ffd4d990`](https://github.com/rabbitmq/rabbitmq-management/commit/ffd4d990b005275ee334bc9a204f6a31cc063227))
