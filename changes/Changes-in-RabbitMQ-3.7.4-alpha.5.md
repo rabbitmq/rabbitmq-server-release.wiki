@@ -30,6 +30,7 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* rabbitmq.conf.example: add more tcp_listen_options examples ([`46cf04ba7`](https://github.com/rabbitmq/rabbitmq-server/commit/46cf04ba7ee1c4b3f9cdcbebb889de557c248882))
 * Set defaults ([`3f093e20e`](https://github.com/rabbitmq/rabbitmq-server/commit/3f093e20e133aadf342a431ffb17fc7f299b22f1))
 * Add DIST_PORT settings to Windows batch files ([`8b203b3a8`](https://github.com/rabbitmq/rabbitmq-server/commit/8b203b3a8f252bf92edb428b67e63563b5d7410b))
 * Update rabbitmq-components.mk ([`7de6eabb0`](https://github.com/rabbitmq/rabbitmq-server/commit/7de6eabb0664adaa571de782fe0abe8479bf3052))
@@ -94,6 +95,7 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Coerce upstream definition to a proplist ([`8b0c5db`](https://github.com/rabbitmq/rabbitmq-federation/commit/8b0c5dbbd99df79045e766033f47dd74a98707a2))
 * Coerce upstream set definition to proplists ([`718710b`](https://github.com/rabbitmq/rabbitmq-federation/commit/718710b79ccf3d89c86a280958bd6de5a4c66f9c))
 * Update rabbitmq-components.mk ([`3d02328`](https://github.com/rabbitmq/rabbitmq-federation/commit/3d02328881e153dafbe0b3a045f57b83d6f22edd))
 
@@ -161,6 +163,8 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Manually backport #541 ([`ab9b7e30`](https://github.com/rabbitmq/rabbitmq-management/commit/ab9b7e30908b39bff13d673c3eb2e16571c583f1))
+* Remove unnecessary call to xmerl_ucs:from_utf8 ([`18b6ead5`](https://github.com/rabbitmq/rabbitmq-management/commit/18b6ead540a75b881c4baa27b9f38676922e512c))
 * Add management.path_prefix to Cuttlefish schema ([`ab461235`](https://github.com/rabbitmq/rabbitmq-management/commit/ab4612354e62ba32ef853052a0769e9f193cbbd7))
 * Update rabbitmq-components.mk ([`76e46732`](https://github.com/rabbitmq/rabbitmq-management/commit/76e467322558c72fab8206d00ab056bf31177c1f))
 
@@ -288,6 +292,7 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* rabbitmq.conf.example: add more tcp_listen_options examples ([`46cf04ba7`](https://github.com/rabbitmq/rabbitmq-server/commit/46cf04ba7ee1c4b3f9cdcbebb889de557c248882))
 * Set defaults ([`3f093e20e`](https://github.com/rabbitmq/rabbitmq-server/commit/3f093e20e133aadf342a431ffb17fc7f299b22f1))
 * Add DIST_PORT settings to Windows batch files ([`8b203b3a8`](https://github.com/rabbitmq/rabbitmq-server/commit/8b203b3a8f252bf92edb428b67e63563b5d7410b))
 * Update rabbitmq-components.mk ([`7de6eabb0`](https://github.com/rabbitmq/rabbitmq-server/commit/7de6eabb0664adaa571de782fe0abe8479bf3052))
@@ -352,6 +357,7 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Coerce upstream definition to a proplist ([`8b0c5db`](https://github.com/rabbitmq/rabbitmq-federation/commit/8b0c5dbbd99df79045e766033f47dd74a98707a2))
 * Coerce upstream set definition to proplists ([`718710b`](https://github.com/rabbitmq/rabbitmq-federation/commit/718710b79ccf3d89c86a280958bd6de5a4c66f9c))
 * Update rabbitmq-components.mk ([`3d02328`](https://github.com/rabbitmq/rabbitmq-federation/commit/3d02328881e153dafbe0b3a045f57b83d6f22edd))
 
@@ -419,6 +425,8 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Manually backport #541 ([`ab9b7e30`](https://github.com/rabbitmq/rabbitmq-management/commit/ab9b7e30908b39bff13d673c3eb2e16571c583f1))
+* Remove unnecessary call to xmerl_ucs:from_utf8 ([`18b6ead5`](https://github.com/rabbitmq/rabbitmq-management/commit/18b6ead540a75b881c4baa27b9f38676922e512c))
 * Add management.path_prefix to Cuttlefish schema ([`ab461235`](https://github.com/rabbitmq/rabbitmq-management/commit/ab4612354e62ba32ef853052a0769e9f193cbbd7))
 * Update rabbitmq-components.mk ([`76e46732`](https://github.com/rabbitmq/rabbitmq-management/commit/76e467322558c72fab8206d00ab056bf31177c1f))
 
