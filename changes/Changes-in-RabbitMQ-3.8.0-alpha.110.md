@@ -543,6 +543,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* (c) year ([`25d4893`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/25d4893f2ae1bd17ca3cf6865b566d1e93bf3519))
 * Update rabbitmq-components.mk ([`0f4dd11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0f4dd115029fb0cdbb6b649da262ae7c010cf909))
 * Update rabbitmq-components.mk ([`f52494c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f52494c203d0d80b0e4bde0dd2963dba5147c0f4))
 * Update rabbitmq-components.mk ([`e03eed2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e03eed21d47cf3a4d5d0e3c4e36fdf56a24ca5bc))
@@ -558,6 +559,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Explain how to "install" and enable this plugin ([`e520f89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e520f89c4f28435c164a8ab2bc44699f40d5cdc3))
 * Update rabbitmq-components.mk ([`474ff9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/474ff9e1a55c192ea3bf16beaa114a9669d2c0eb))
 * Update rabbitmq-components.mk ([`78199f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/78199f1b116e7304f879ed591638cd9f7beb66c2))
 * Update rabbitmq-components.mk ([`7784ad1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7784ad17c3d152457df4d1a4ea8397353403f854))
@@ -576,6 +578,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Explain how to "install" this plugin ([`784c8c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/784c8c03beaa7dd2bacfa2b8b611bd814b7b36da))
 * Add more Cuttlefish schema tests ([`028b1d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/028b1d7ebbcc83337146524f13fe381074bd001a))
 * Update rabbitmq-components.mk ([`a39a1a6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a39a1a62be8c2bab7cb648f629bfb93b2e3d1abe))
 * Update rabbitmq-components.mk ([`0899f4c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0899f4cc9ca0d421e603cce5d46f1482f79d9c00))
@@ -603,6 +606,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Link to the peer discovery subsystem announcement post ([`d6773eb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d6773eb727000b1c7989372dd9df7074b1726103))
+* Explain how to "install" this plugin ([`1a26841`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1a268415ecab6c3c3bfc8fe89e3f721517830f19))
 * Update rabbitmq-components.mk ([`2d6b0bd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2d6b0bd8489aa58c835e156cfc5429199eb35a4a))
 * Update rabbitmq-components.mk ([`9e8210d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9e8210dd3621246a1a217bd19dc1061a0d51dc38))
 * Update rabbitmq-components.mk ([`3562996`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/35629965d968370470b86ee12205357ae138d8ee))
@@ -625,6 +630,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Explain how to "install" this plugin ([`f5e8b73`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f5e8b734b70211489807d593c5cb061773bf0bfb))
 * Update rabbitmq-components.mk ([`a94115c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a94115cce59eaae9250d4b95f7e723c8304d2779))
 * Update rabbitmq-components.mk ([`991d1ee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/991d1ee6c6063346504054eda3ab86e82563aea4))
 * Update rabbitmq-components.mk ([`36ea1ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/36ea1adcc8f783e093e18ae6c39310c7cbba67ff))
@@ -1263,6 +1269,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* (c) year ([`25d4893`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/25d4893f2ae1bd17ca3cf6865b566d1e93bf3519))
 * Update rabbitmq-components.mk ([`0f4dd11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0f4dd115029fb0cdbb6b649da262ae7c010cf909))
 * Update rabbitmq-components.mk ([`f52494c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f52494c203d0d80b0e4bde0dd2963dba5147c0f4))
 * Update rabbitmq-components.mk ([`e03eed2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e03eed21d47cf3a4d5d0e3c4e36fdf56a24ca5bc))
@@ -1278,6 +1285,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Explain how to "install" and enable this plugin ([`e520f89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e520f89c4f28435c164a8ab2bc44699f40d5cdc3))
 * Update rabbitmq-components.mk ([`474ff9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/474ff9e1a55c192ea3bf16beaa114a9669d2c0eb))
 * Update rabbitmq-components.mk ([`78199f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/78199f1b116e7304f879ed591638cd9f7beb66c2))
 * Update rabbitmq-components.mk ([`7784ad1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7784ad17c3d152457df4d1a4ea8397353403f854))
@@ -1296,6 +1304,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Explain how to "install" this plugin ([`784c8c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/784c8c03beaa7dd2bacfa2b8b611bd814b7b36da))
 * Add more Cuttlefish schema tests ([`028b1d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/028b1d7ebbcc83337146524f13fe381074bd001a))
 * Update rabbitmq-components.mk ([`a39a1a6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a39a1a62be8c2bab7cb648f629bfb93b2e3d1abe))
 * Update rabbitmq-components.mk ([`0899f4c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0899f4cc9ca0d421e603cce5d46f1482f79d9c00))
@@ -1323,6 +1332,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Link to the peer discovery subsystem announcement post ([`d6773eb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d6773eb727000b1c7989372dd9df7074b1726103))
+* Explain how to "install" this plugin ([`1a26841`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1a268415ecab6c3c3bfc8fe89e3f721517830f19))
 * Update rabbitmq-components.mk ([`2d6b0bd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2d6b0bd8489aa58c835e156cfc5429199eb35a4a))
 * Update rabbitmq-components.mk ([`9e8210d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9e8210dd3621246a1a217bd19dc1061a0d51dc38))
 * Update rabbitmq-components.mk ([`3562996`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/35629965d968370470b86ee12205357ae138d8ee))
@@ -1345,6 +1356,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Explain how to "install" this plugin ([`f5e8b73`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f5e8b734b70211489807d593c5cb061773bf0bfb))
 * Update rabbitmq-components.mk ([`a94115c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a94115cce59eaae9250d4b95f7e723c8304d2779))
 * Update rabbitmq-components.mk ([`991d1ee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/991d1ee6c6063346504054eda3ab86e82563aea4))
 * Update rabbitmq-components.mk ([`36ea1ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/36ea1adcc8f783e093e18ae6c39310c7cbba67ff))
