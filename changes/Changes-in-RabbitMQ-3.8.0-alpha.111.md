@@ -38,31 +38,26 @@ Commits since `v3.7.3`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.3`:
+Commits since `v3.7.4-rc.1`:
 
-* Fix batch file issues with env variables ([`a7bf9cb0a`](https://github.com/rabbitmq/rabbitmq-server/commit/a7bf9cb0abfc55f2190c5f04d3a73625b025dc8b))
-* RABBITMQ_BASE is Windows only ([`633881838`](https://github.com/rabbitmq/rabbitmq-server/commit/633881838302e9b2d6f50287a613b8d9abd3d780))
+* Revert "Final merge of rabbitmq-server-1508 to master" ([`3464acd33`](https://github.com/rabbitmq/rabbitmq-server/commit/3464acd336bad5b1ed869bddd0c1e610ee96712a))
+* Revert "Merge rabbitmq-server-1508 to master" ([`1ccb20e33`](https://github.com/rabbitmq/rabbitmq-server/commit/1ccb20e33c1e30a25e70392a45ec2da6ab0e6078))
+* Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`3c82673d9`](https://github.com/rabbitmq/rabbitmq-server/commit/3c82673d9bf4d143f475ed37632fc44a6c8680b4))
+* Fix line continuation ([`847b118e5`](https://github.com/rabbitmq/rabbitmq-server/commit/847b118e5355277d25b219fe033d471162d43247))
+* Add line continuation ([`ae7799ab0`](https://github.com/rabbitmq/rabbitmq-server/commit/ae7799ab03060bcb666955835f6346e1be79ad45))
+* Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`6bfe5393a`](https://github.com/rabbitmq/rabbitmq-server/commit/6bfe5393ae252d06511599b3e6753d8767af00ab))
 * Cosmetics ([`457caeee2`](https://github.com/rabbitmq/rabbitmq-server/commit/457caeee2a7ed231eb8322454d14577c813f1d17))
 * rabbit_router:match_bindings/2 optimize (uses ets:select directly); improves rabbit_exchange_type_headers, should improves rabbitmq_jms_topic_exchange too ([`6ff1fb788`](https://github.com/rabbitmq/rabbitmq-server/commit/6ff1fb788a795a08dd98b5c925e44422886691ad))
-* Example file does not match the correct syntax ([`1a743bd0a`](https://github.com/rabbitmq/rabbitmq-server/commit/1a743bd0a7ccc4b9ded1624d7a1b10eb1928dce0))
 * Example file does not match the correct syntax ([`5b7615cb7`](https://github.com/rabbitmq/rabbitmq-server/commit/5b7615cb7ecfa93856391cdc747a9005b863d0d5))
 * Add delegate_count to Cuttlefish schema ([`fd35b2838`](https://github.com/rabbitmq/rabbitmq-server/commit/fd35b2838cd32af8a0a914666b6418db4283d2bd))
-* Add delegate_count to Cuttlefish schema ([`b10c633d6`](https://github.com/rabbitmq/rabbitmq-server/commit/b10c633d63872f5fb51508252a5bfab0383df847))
-* rabbitmq.conf.example: add more tcp_listen_options examples ([`46cf04ba7`](https://github.com/rabbitmq/rabbitmq-server/commit/46cf04ba7ee1c4b3f9cdcbebb889de557c248882))
-* Find systemd unit via ps ([`0715e8f45`](https://github.com/rabbitmq/rabbitmq-server/commit/0715e8f45e7e58b5f02b9d9cddd852d29861de14))
-* Set defaults ([`3f093e20e`](https://github.com/rabbitmq/rabbitmq-server/commit/3f093e20e133aadf342a431ffb17fc7f299b22f1))
-* Add DIST_PORT settings to Windows batch files ([`8b203b3a8`](https://github.com/rabbitmq/rabbitmq-server/commit/8b203b3a8f252bf92edb428b67e63563b5d7410b))
 * Add DIST_PORT settings to Windows batch files ([`0cd2fbdda`](https://github.com/rabbitmq/rabbitmq-server/commit/0cd2fbdda7e9dea7cd651020478d5981e714ad44))
-* Update rabbitmq-components.mk ([`7de6eabb0`](https://github.com/rabbitmq/rabbitmq-server/commit/7de6eabb0664adaa571de782fe0abe8479bf3052))
 * Update rabbitmq-components.mk ([`2fbece4d3`](https://github.com/rabbitmq/rabbitmq-server/commit/2fbece4d3c0ebc539ff5adf193dcdf06dbc35df0))
 * Update rabbitmq-components.mk ([`556d5093b`](https://github.com/rabbitmq/rabbitmq-server/commit/556d5093b5f654c276f3b40cacdaabe10864dd42))
-* Set distribution port range for run_escript ([`1e88e56e0`](https://github.com/rabbitmq/rabbitmq-server/commit/1e88e56e07e8d42608e7006c8487a8624ba19999))
 * Revert "Merge rabbitmq/rabbitmq-server#1486 to master" ([`30e221dcd`](https://github.com/rabbitmq/rabbitmq-server/commit/30e221dcdde35ade51ec5ad6b3542cc65f6937c5))
 * Use port 35672 instead of 55672 ([`eb1a45f1b`](https://github.com/rabbitmq/rabbitmq-server/commit/eb1a45f1bc5b84aa6940a3105a8cc4906d9b4e3b))
 * Add a missing line continuation ([`1e6bb9d65`](https://github.com/rabbitmq/rabbitmq-server/commit/1e6bb9d65b632ebc924b56314cdd6a4ec544dc84))
 * Specify dist port range ([`1930b7215`](https://github.com/rabbitmq/rabbitmq-server/commit/1930b72158235e0c7354ab60202a7cf97a2cbb76))
 * README updates ([`2a83799a1`](https://github.com/rabbitmq/rabbitmq-server/commit/2a83799a1d92676e9afe7085dbeba9aa88216736))
-* README updates ([`3d9c66079`](https://github.com/rabbitmq/rabbitmq-server/commit/3d9c660798499d80dc46603502bf160f69521f72))
 * Quick typo fix ([`cbc41fc54`](https://github.com/rabbitmq/rabbitmq-server/commit/cbc41fc54c2e0809e4783fd7fba70b8b11f1002f))
 * Update rabbitmq-components.mk ([`d92c1959a`](https://github.com/rabbitmq/rabbitmq-server/commit/d92c1959a6fe7797861c8783465660c4e46bcae8))
 * Revert "Declare a quorum queue using the queue.declare method" ([`b61c1913a`](https://github.com/rabbitmq/rabbitmq-server/commit/b61c1913a65eb73b04a1c535a5deacac73bed33f))
@@ -715,6 +710,13 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Revert "Final merge of rabbitmq-server-1508 to master" ([`3464acd33`](https://github.com/rabbitmq/rabbitmq-server/commit/3464acd336bad5b1ed869bddd0c1e610ee96712a))
+* Revert "Merge rabbitmq-server-1508 to master" ([`1ccb20e33`](https://github.com/rabbitmq/rabbitmq-server/commit/1ccb20e33c1e30a25e70392a45ec2da6ab0e6078))
+* Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`3c82673d9`](https://github.com/rabbitmq/rabbitmq-server/commit/3c82673d9bf4d143f475ed37632fc44a6c8680b4))
+* Fix line continuation ([`847b118e5`](https://github.com/rabbitmq/rabbitmq-server/commit/847b118e5355277d25b219fe033d471162d43247))
+* Add line continuation ([`ae7799ab0`](https://github.com/rabbitmq/rabbitmq-server/commit/ae7799ab03060bcb666955835f6346e1be79ad45))
+* Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`6bfe5393a`](https://github.com/rabbitmq/rabbitmq-server/commit/6bfe5393ae252d06511599b3e6753d8767af00ab))
+* rabbit_router:match_bindings/2 optimize (uses ets:select directly); improves rabbit_exchange_type_headers, should improves rabbitmq_jms_topic_exchange too ([`2254c8fa3`](https://github.com/rabbitmq/rabbitmq-server/commit/2254c8fa377fb891d7c3c6e2e2e44152eab9fdcf))
 * Fix batch file issues with env variables ([`a7bf9cb0a`](https://github.com/rabbitmq/rabbitmq-server/commit/a7bf9cb0abfc55f2190c5f04d3a73625b025dc8b))
 * RABBITMQ_BASE is Windows only ([`633881838`](https://github.com/rabbitmq/rabbitmq-server/commit/633881838302e9b2d6f50287a613b8d9abd3d780))
 * Cosmetics ([`457caeee2`](https://github.com/rabbitmq/rabbitmq-server/commit/457caeee2a7ed231eb8322454d14577c813f1d17))
