@@ -367,6 +367,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.3`:
 
+* Fixed typo ([`bb3b4152`](https://github.com/rabbitmq/rabbitmq-management/commit/bb3b41528f7ade06eeca5d00d5d8bc11e2100aaf))
 * Ensure definition value is passed as proplist, not map ([`1e53e72b`](https://github.com/rabbitmq/rabbitmq-management/commit/1e53e72bdee3435f0fa4e50bca2206ea6660c9c2))
 * Make connection names subdued, same as all other extra properties ([`2d3d3d7c`](https://github.com/rabbitmq/rabbitmq-management/commit/2d3d3d7c95d9d0320a8b74848f10dbb7e5378140))
 * Use consistent & healthy padding for table headers, even when sorting ([`82c6229c`](https://github.com/rabbitmq/rabbitmq-management/commit/82c6229cb798f197610598bd322aeedbbf56da57))
@@ -1100,6 +1101,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.3`:
 
+* Fixed typo ([`bb3b4152`](https://github.com/rabbitmq/rabbitmq-management/commit/bb3b41528f7ade06eeca5d00d5d8bc11e2100aaf))
 * Ensure definition value is passed as proplist, not map ([`1e53e72b`](https://github.com/rabbitmq/rabbitmq-management/commit/1e53e72bdee3435f0fa4e50bca2206ea6660c9c2))
 * Make connection names subdued, same as all other extra properties ([`2d3d3d7c`](https://github.com/rabbitmq/rabbitmq-management/commit/2d3d3d7c95d9d0320a8b74848f10dbb7e5378140))
 * Use consistent & healthy padding for table headers, even when sorting ([`82c6229c`](https://github.com/rabbitmq/rabbitmq-management/commit/82c6229cb798f197610598bd322aeedbbf56da57))
