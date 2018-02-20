@@ -1,31 +1,5 @@
 # Changes since RabbitMQ 3.7.3
 
-## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
-
-Commits since `v3.7.3`:
-
-* rabbit_net: Ignore Dialyzer warnings in socket_ends() and unwrap_socket() ([`0fd64d7`](https://github.com/rabbitmq/rabbitmq-common/commit/0fd64d76e28696977c716ee712631d176b594038))
-* Explicitly ignore return values we don't care about ([`27a7bd3`](https://github.com/rabbitmq/rabbitmq-common/commit/27a7bd3434b131eef268ff090dc2e70cc774a0c0))
-* lager_forwarder_backend: Fix spec of #state{} ([`9956655`](https://github.com/rabbitmq/rabbitmq-common/commit/995665520267e9122f82175826c842fcd36abe11))
-* rabbitmq-build.mk: Only add rabbitmq-cli to compiler path for plugins ([`774c80d`](https://github.com/rabbitmq/rabbitmq-common/commit/774c80d20383e53e2d81e9c69aa8c44ccf901d3c))
-* vm_memory_monitor: Fix spec of get_cached_process_memory_and_limit() ([`3995541`](https://github.com/rabbitmq/rabbitmq-common/commit/399554191d3ab5f992477b429e86aca9535a2920))
-* gen_server2: Document that terminate() doesn't return ([`fe02fc1`](https://github.com/rabbitmq/rabbitmq-common/commit/fe02fc15d4665d574edd9afd053dc421f9048279))
-* rabbit_core_metrics: Fix return values of several functions ([`5949072`](https://github.com/rabbitmq/rabbitmq-common/commit/5949072a7b06e37f260e8a640aa439b9db3feef2))
-* rabbit_log: Document that handle_damaged_io_system() doesn't return ([`874ebf0`](https://github.com/rabbitmq/rabbitmq-common/commit/874ebf07318aac14242b609fca90ea1a641ba2da))
-* rabbit_misc: Fix specs of rpc_call() and get_gc_info() ([`36c710e`](https://github.com/rabbitmq/rabbitmq-common/commit/36c710e23a07e4c6fdea66d108a75c033dabbfb0))
-* rabbit_heartbeat, rabbit_writer: system_terminate() doesn't return ([`6236426`](https://github.com/rabbitmq/rabbitmq-common/commit/623642617bb84e165e4a889c8e50bb9f58b3922e))
-* supervisor2: #state.dynamics can be 'undefined' ([`04203d5`](https://github.com/rabbitmq/rabbitmq-common/commit/04203d5b5d2768d80107c611619c437d50cc7f48))
-* Explicitly ignore return values we don't care about ([`07e1a97`](https://github.com/rabbitmq/rabbitmq-common/commit/07e1a977954cbea807137a477ac211cb4fc1c620))
-* worker_pool_worker: Fix set_timeout() specifications ([`1fa2945`](https://github.com/rabbitmq/rabbitmq-common/commit/1fa29459b11fba8b7f3bdc212657d6337f791c66))
-* app_utils: Document explicitly anonymous functions which throw exceptions ([`2eb13af`](https://github.com/rabbitmq/rabbitmq-common/commit/2eb13afbcc5f0c776bf4894ef4b963f128713458))
-* .gitignore: Ignore PLT files from Dialyzer ([`1026200`](https://github.com/rabbitmq/rabbitmq-common/commit/102620070dae3c79957e24b540f895f44670cf37))
-* ssl_compat: Restore Dialyzer attribute now that `code_version` works with it ([`babe732`](https://github.com/rabbitmq/rabbitmq-common/commit/babe7325fa51267aaece10dfa9b144b3817c15fb))
-* code_version: Handle `-dialyzer` attributes ([`1193862`](https://github.com/rabbitmq/rabbitmq-common/commit/1193862c8f4902041fc905f45e1cbd38a039dd14))
-* rabbitmq-tools.mk: Move `rabbitmq-components.mk`-related targets there ([`db1c752`](https://github.com/rabbitmq/rabbitmq-common/commit/db1c7529771de0df8cfb14f915d7c67a411e7581))
-* rabbitmq-components.mk: Compare branch names before updating `rabbitmq-components.mk` ([`2a9ff77`](https://github.com/rabbitmq/rabbitmq-common/commit/2a9ff773daa164f5f0f7ae79888104bb2928f9de))
-* Update cowboy to 2.2.2 ([`d16fbf0`](https://github.com/rabbitmq/rabbitmq-common/commit/d16fbf0e227e7aeb4bb94562ef378289cc66549e))
-* Revert "ssl_compat: Silence Dialyzer warning about ssl:connection_info/1" ([`bb75c3a`](https://github.com/rabbitmq/rabbitmq-common/commit/bb75c3aecbd0f9e4428a88d76969a58b6d63c411))
-
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.3`:
@@ -42,12 +16,6 @@ Commits since `v3.7.3`:
 * Update rabbitmq-components.mk ([`7de6eabb0`](https://github.com/rabbitmq/rabbitmq-server/commit/7de6eabb0664adaa571de782fe0abe8479bf3052))
 * Set distribution port range for run_escript ([`1e88e56e0`](https://github.com/rabbitmq/rabbitmq-server/commit/1e88e56e07e8d42608e7006c8487a8624ba19999))
 * README updates ([`3d9c66079`](https://github.com/rabbitmq/rabbitmq-server/commit/3d9c660798499d80dc46603502bf160f69521f72))
-
-## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
-
-Commits since `v3.7.3`:
-
-* Update rabbitmq-components.mk ([`d3dc1b0`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/d3dc1b01672cd3bd31af7dcb4d50c71d8b622b27))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
@@ -167,13 +135,9 @@ Commits since `v3.7.3`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.7.3`:
+Commits since `v3.7.4-rc.1`:
 
-* Ensure definition value is passed as proplist, not map ([`1e53e72b`](https://github.com/rabbitmq/rabbitmq-management/commit/1e53e72bdee3435f0fa4e50bca2206ea6660c9c2))
-* Manually backport #541 ([`ab9b7e30`](https://github.com/rabbitmq/rabbitmq-management/commit/ab9b7e30908b39bff13d673c3eb2e16571c583f1))
-* Remove unnecessary call to xmerl_ucs:from_utf8 ([`18b6ead5`](https://github.com/rabbitmq/rabbitmq-management/commit/18b6ead540a75b881c4baa27b9f38676922e512c))
-* Add management.path_prefix to Cuttlefish schema ([`ab461235`](https://github.com/rabbitmq/rabbitmq-management/commit/ab4612354e62ba32ef853052a0769e9f193cbbd7))
-* Update rabbitmq-components.mk ([`76e46732`](https://github.com/rabbitmq/rabbitmq-management/commit/76e467322558c72fab8206d00ab056bf31177c1f))
+* Fixed typo ([`eb43a761`](https://github.com/rabbitmq/rabbitmq-management/commit/eb43a761e5397c6e7006a2c94103c02520438a9c))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -233,18 +197,21 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* (c) year ([`4655d33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4655d335d196b7641cc16d3ae9f01b0eb47db178))
 * Update rabbitmq-components.mk ([`7ac7fb3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7ac7fb33affe3250b4aaa9be6b80103e1b1f6dda))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
 Commits since `v3.7.3`:
 
+* Explain how to "install" and enable this plugin ([`3f77107`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3f771075d08722fd776fc6ff9e2ebdd98d0dcd79))
 * Update rabbitmq-components.mk ([`896b0d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/896b0d25bd5fcf2d442ed7c6c3b08fd59656493a))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
 Commits since `v3.7.3`:
 
+* Explain how to "install" this plugin ([`d9e37ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d9e37ce194fadd379ccf6b4a4581b1c3126c47c1))
 * Add more Cuttlefish schema tests ([`49d1352`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/49d135204bbf6c539efb1085184ceb836f04f1d7))
 * fix broken schema mappings ([`f9c8cae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f9c8cae5083ef424e3bf90fe6a7b8239443cd183))
 * Update rabbitmq-components.mk ([`8944789`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/89447896863a5b659dcdda7ab7d3cd319475296c))
@@ -253,18 +220,22 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Link to the peer discovery subsystem announcement post ([`2db814a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2db814aa77f1142f79fc7a36ddf73fba4b2bb210))
+* Explain how to "install" this plugin ([`8898539`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/88985396a8e75361bfefd03a6296ca39cd215aff))
 * Update rabbitmq-components.mk ([`f3a058a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f3a058a5cfd4be104ff8ce09004dc628d4f42a5c))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
 Commits since `v3.7.3`:
 
+* Explain how to "install" this plugin ([`2caf8c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2caf8c81cdc67635e3743c01129c93fd7b935103))
 * Update rabbitmq-components.mk ([`4980681`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/498068127559f46d408f2a6b85b6e2e22f260861))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
 Commits since `v3.7.3`:
 
+* Add package changelog entries for 3.7.4-rc.1 ([`114478b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/114478b68515f3de7efbf0013d75f8047c988de9))
 * Update rabbitmq-components.mk ([`a9804e9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a9804e99871281d665a9c2de4fbc34af59708485))
 
 # Changes since RabbitMQ 3.7.3
@@ -438,6 +409,7 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Fixed typo ([`eb43a761`](https://github.com/rabbitmq/rabbitmq-management/commit/eb43a761e5397c6e7006a2c94103c02520438a9c))
 * Ensure definition value is passed as proplist, not map ([`1e53e72b`](https://github.com/rabbitmq/rabbitmq-management/commit/1e53e72bdee3435f0fa4e50bca2206ea6660c9c2))
 * Manually backport #541 ([`ab9b7e30`](https://github.com/rabbitmq/rabbitmq-management/commit/ab9b7e30908b39bff13d673c3eb2e16571c583f1))
 * Remove unnecessary call to xmerl_ucs:from_utf8 ([`18b6ead5`](https://github.com/rabbitmq/rabbitmq-management/commit/18b6ead540a75b881c4baa27b9f38676922e512c))
@@ -502,18 +474,21 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* (c) year ([`4655d33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4655d335d196b7641cc16d3ae9f01b0eb47db178))
 * Update rabbitmq-components.mk ([`7ac7fb3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7ac7fb33affe3250b4aaa9be6b80103e1b1f6dda))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
 Commits since `v3.7.3`:
 
+* Explain how to "install" and enable this plugin ([`3f77107`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3f771075d08722fd776fc6ff9e2ebdd98d0dcd79))
 * Update rabbitmq-components.mk ([`896b0d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/896b0d25bd5fcf2d442ed7c6c3b08fd59656493a))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
 Commits since `v3.7.3`:
 
+* Explain how to "install" this plugin ([`d9e37ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d9e37ce194fadd379ccf6b4a4581b1c3126c47c1))
 * Add more Cuttlefish schema tests ([`49d1352`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/49d135204bbf6c539efb1085184ceb836f04f1d7))
 * fix broken schema mappings ([`f9c8cae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f9c8cae5083ef424e3bf90fe6a7b8239443cd183))
 * Update rabbitmq-components.mk ([`8944789`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/89447896863a5b659dcdda7ab7d3cd319475296c))
@@ -522,16 +497,20 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Link to the peer discovery subsystem announcement post ([`2db814a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2db814aa77f1142f79fc7a36ddf73fba4b2bb210))
+* Explain how to "install" this plugin ([`8898539`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/88985396a8e75361bfefd03a6296ca39cd215aff))
 * Update rabbitmq-components.mk ([`f3a058a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f3a058a5cfd4be104ff8ce09004dc628d4f42a5c))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
 Commits since `v3.7.3`:
 
+* Explain how to "install" this plugin ([`2caf8c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2caf8c81cdc67635e3743c01129c93fd7b935103))
 * Update rabbitmq-components.mk ([`4980681`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/498068127559f46d408f2a6b85b6e2e22f260861))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
 Commits since `v3.7.3`:
 
+* Add package changelog entries for 3.7.4-rc.1 ([`114478b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/114478b68515f3de7efbf0013d75f8047c988de9))
 * Update rabbitmq-components.mk ([`a9804e9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a9804e99871281d665a9c2de4fbc34af59708485))
