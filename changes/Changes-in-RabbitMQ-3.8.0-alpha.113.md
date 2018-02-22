@@ -40,6 +40,8 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.4-rc.1`:
 
+* Ensure RABBITMQ_USE_LONGNAME is set as that is what rabbitmqctl escript reads from the env ([`717dfeea6`](https://github.com/rabbitmq/rabbitmq-server/commit/717dfeea6e40c597c3dd083e9bf8da205a810352))
+* Set node name for rabbit_prelaunch step in Windows scripts ([`5874369cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5874369cd5b8726447a033e1c1e3b262abad1e9a))
 * Revert "Final merge of rabbitmq-server-1508 to master" ([`3464acd33`](https://github.com/rabbitmq/rabbitmq-server/commit/3464acd336bad5b1ed869bddd0c1e610ee96712a))
 * Revert "Merge rabbitmq-server-1508 to master" ([`1ccb20e33`](https://github.com/rabbitmq/rabbitmq-server/commit/1ccb20e33c1e30a25e70392a45ec2da6ab0e6078))
 * Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`3c82673d9`](https://github.com/rabbitmq/rabbitmq-server/commit/3c82673d9bf4d143f475ed37632fc44a6c8680b4))
@@ -711,6 +713,8 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Ensure RABBITMQ_USE_LONGNAME is set as that is what rabbitmqctl escript reads from the env ([`717dfeea6`](https://github.com/rabbitmq/rabbitmq-server/commit/717dfeea6e40c597c3dd083e9bf8da205a810352))
+* Set node name for rabbit_prelaunch step in Windows scripts ([`5874369cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5874369cd5b8726447a033e1c1e3b262abad1e9a))
 * Revert "Final merge of rabbitmq-server-1508 to master" ([`3464acd33`](https://github.com/rabbitmq/rabbitmq-server/commit/3464acd336bad5b1ed869bddd0c1e610ee96712a))
 * Revert "Merge rabbitmq-server-1508 to master" ([`1ccb20e33`](https://github.com/rabbitmq/rabbitmq-server/commit/1ccb20e33c1e30a25e70392a45ec2da6ab0e6078))
 * Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`3c82673d9`](https://github.com/rabbitmq/rabbitmq-server/commit/3c82673d9bf4d143f475ed37632fc44a6c8680b4))
