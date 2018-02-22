@@ -29,6 +29,7 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* RABBITMQ_BASE is Windows only ([`e85f8188c`](https://github.com/rabbitmq/rabbitmq-server/commit/e85f8188c3022c3b294b8da5b9a38b0c89db9735))
 * Update rabbitmq-components.mk ([`3f2809a23`](https://github.com/rabbitmq/rabbitmq-server/commit/3f2809a2366c745713c2e82f0bc4107f803ac8df))
 * README updates ([`62ff453b0`](https://github.com/rabbitmq/rabbitmq-server/commit/62ff453b05317c0f8834976d44f8b95593c39bdf))
 * Update rabbitmq-components.mk ([`cd09a1046`](https://github.com/rabbitmq/rabbitmq-server/commit/cd09a10464ee0dfcafdf45932fb3ed1cbc6c03c0))
@@ -284,6 +285,7 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* RABBITMQ_BASE is Windows only ([`e85f8188c`](https://github.com/rabbitmq/rabbitmq-server/commit/e85f8188c3022c3b294b8da5b9a38b0c89db9735))
 * Update rabbitmq-components.mk ([`3f2809a23`](https://github.com/rabbitmq/rabbitmq-server/commit/3f2809a2366c745713c2e82f0bc4107f803ac8df))
 * README updates ([`62ff453b0`](https://github.com/rabbitmq/rabbitmq-server/commit/62ff453b05317c0f8834976d44f8b95593c39bdf))
 * Update rabbitmq-components.mk ([`cd09a1046`](https://github.com/rabbitmq/rabbitmq-server/commit/cd09a10464ee0dfcafdf45932fb3ed1cbc6c03c0))
