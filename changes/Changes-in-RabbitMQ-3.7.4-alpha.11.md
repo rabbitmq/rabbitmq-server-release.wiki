@@ -2,20 +2,11 @@
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.3`:
+Commits since `v3.7.4-rc.1`:
 
-* rabbit_router:match_bindings/2 optimize (uses ets:select directly); improves rabbit_exchange_type_headers, should improves rabbitmq_jms_topic_exchange too ([`2254c8fa3`](https://github.com/rabbitmq/rabbitmq-server/commit/2254c8fa377fb891d7c3c6e2e2e44152eab9fdcf))
-* Fix batch file issues with env variables ([`a7bf9cb0a`](https://github.com/rabbitmq/rabbitmq-server/commit/a7bf9cb0abfc55f2190c5f04d3a73625b025dc8b))
-* RABBITMQ_BASE is Windows only ([`633881838`](https://github.com/rabbitmq/rabbitmq-server/commit/633881838302e9b2d6f50287a613b8d9abd3d780))
-* Example file does not match the correct syntax ([`1a743bd0a`](https://github.com/rabbitmq/rabbitmq-server/commit/1a743bd0a7ccc4b9ded1624d7a1b10eb1928dce0))
-* Add delegate_count to Cuttlefish schema ([`b10c633d6`](https://github.com/rabbitmq/rabbitmq-server/commit/b10c633d63872f5fb51508252a5bfab0383df847))
-* rabbitmq.conf.example: add more tcp_listen_options examples ([`46cf04ba7`](https://github.com/rabbitmq/rabbitmq-server/commit/46cf04ba7ee1c4b3f9cdcbebb889de557c248882))
-* Find systemd unit via ps ([`0715e8f45`](https://github.com/rabbitmq/rabbitmq-server/commit/0715e8f45e7e58b5f02b9d9cddd852d29861de14))
-* Set defaults ([`3f093e20e`](https://github.com/rabbitmq/rabbitmq-server/commit/3f093e20e133aadf342a431ffb17fc7f299b22f1))
-* Add DIST_PORT settings to Windows batch files ([`8b203b3a8`](https://github.com/rabbitmq/rabbitmq-server/commit/8b203b3a8f252bf92edb428b67e63563b5d7410b))
-* Update rabbitmq-components.mk ([`7de6eabb0`](https://github.com/rabbitmq/rabbitmq-server/commit/7de6eabb0664adaa571de782fe0abe8479bf3052))
-* Set distribution port range for run_escript ([`1e88e56e0`](https://github.com/rabbitmq/rabbitmq-server/commit/1e88e56e07e8d42608e7006c8487a8624ba19999))
-* README updates ([`3d9c66079`](https://github.com/rabbitmq/rabbitmq-server/commit/3d9c660798499d80dc46603502bf160f69521f72))
+* Ensure RABBITMQ_USE_LONGNAME is set as that is what rabbitmqctl escript reads from the env ([`717dfeea6`](https://github.com/rabbitmq/rabbitmq-server/commit/717dfeea6e40c597c3dd083e9bf8da205a810352))
+* Set node name for rabbit_prelaunch step in Windows scripts ([`5874369cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5874369cd5b8726447a033e1c1e3b262abad1e9a))
+* Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`3c82673d9`](https://github.com/rabbitmq/rabbitmq-server/commit/3c82673d9bf4d143f475ed37632fc44a6c8680b4))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
@@ -270,6 +261,9 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Ensure RABBITMQ_USE_LONGNAME is set as that is what rabbitmqctl escript reads from the env ([`717dfeea6`](https://github.com/rabbitmq/rabbitmq-server/commit/717dfeea6e40c597c3dd083e9bf8da205a810352))
+* Set node name for rabbit_prelaunch step in Windows scripts ([`5874369cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5874369cd5b8726447a033e1c1e3b262abad1e9a))
+* Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`3c82673d9`](https://github.com/rabbitmq/rabbitmq-server/commit/3c82673d9bf4d143f475ed37632fc44a6c8680b4))
 * rabbit_router:match_bindings/2 optimize (uses ets:select directly); improves rabbit_exchange_type_headers, should improves rabbitmq_jms_topic_exchange too ([`2254c8fa3`](https://github.com/rabbitmq/rabbitmq-server/commit/2254c8fa377fb891d7c3c6e2e2e44152eab9fdcf))
 * Fix batch file issues with env variables ([`a7bf9cb0a`](https://github.com/rabbitmq/rabbitmq-server/commit/a7bf9cb0abfc55f2190c5f04d3a73625b025dc8b))
 * RABBITMQ_BASE is Windows only ([`633881838`](https://github.com/rabbitmq/rabbitmq-server/commit/633881838302e9b2d6f50287a613b8d9abd3d780))
