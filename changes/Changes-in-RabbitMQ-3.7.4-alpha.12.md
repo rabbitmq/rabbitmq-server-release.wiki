@@ -1,9 +1,19 @@
 # Changes since RabbitMQ 3.7.3
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.4-rc.1`:
+
+* Handle {ongoing_change_to, NewValue} responses from net_kernel:set_net_ticktime/2 ([`c8cf031`](https://github.com/rabbitmq/rabbitmq-common/commit/c8cf031b8f9e84ebca430a47d6f690b1947a6c37))
+
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.4-rc.1`:
 
+* Address minor issues discovered in rabbit_config ([`7bb8c758a`](https://github.com/rabbitmq/rabbitmq-server/commit/7bb8c758a3eb4631b14caa8d637d7a1af8770281))
+* Add 1 or greater validator, since tick time can not be zero ([`4793d6fe0`](https://github.com/rabbitmq/rabbitmq-server/commit/4793d6fe02adcf850b5e80e83238d355fd670926))
+* Add a validator for net_ticktime ([`2830a7ded`](https://github.com/rabbitmq/rabbitmq-server/commit/2830a7ded7ddb99aa2e53c7f23904f0f7d98e12e))
+* Support kernel.net_ticktime in Cuttlefish configuration ([`fdb3e7528`](https://github.com/rabbitmq/rabbitmq-server/commit/fdb3e7528431491e5d8718ef65e28c82efeb898b))
 * Ensure RABBITMQ_USE_LONGNAME is set as that is what rabbitmqctl escript reads from the env ([`717dfeea6`](https://github.com/rabbitmq/rabbitmq-server/commit/717dfeea6e40c597c3dd083e9bf8da205a810352))
 * Set node name for rabbit_prelaunch step in Windows scripts ([`5874369cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5874369cd5b8726447a033e1c1e3b262abad1e9a))
 * Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`3c82673d9`](https://github.com/rabbitmq/rabbitmq-server/commit/3c82673d9bf4d143f475ed37632fc44a6c8680b4))
@@ -43,18 +53,6 @@ Commits since `v3.7.3`:
 Commits since `v3.7.3`:
 
 * Update rabbitmq-components.mk ([`19fa588`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/19fa58819b3491e34250e18731f3f1ec8a58fe1c))
-
-## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
-
-Commits since `v3.7.3`:
-
-* Update rabbitmq-components.mk ([`f91bb25`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f91bb255df73025c9576647c590bafc636e4a15b))
-
-## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
-
-Commits since `v3.7.3`:
-
-* Update rabbitmq-components.mk ([`9bd40a3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9bd40a37d4a1e8f6f2dc6e0cd643d40193b3085a))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
@@ -235,6 +233,7 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Handle {ongoing_change_to, NewValue} responses from net_kernel:set_net_ticktime/2 ([`c8cf031`](https://github.com/rabbitmq/rabbitmq-common/commit/c8cf031b8f9e84ebca430a47d6f690b1947a6c37))
 * rabbit_net: Ignore Dialyzer warnings in socket_ends() and unwrap_socket() ([`0fd64d7`](https://github.com/rabbitmq/rabbitmq-common/commit/0fd64d76e28696977c716ee712631d176b594038))
 * Explicitly ignore return values we don't care about ([`27a7bd3`](https://github.com/rabbitmq/rabbitmq-common/commit/27a7bd3434b131eef268ff090dc2e70cc774a0c0))
 * lager_forwarder_backend: Fix spec of #state{} ([`9956655`](https://github.com/rabbitmq/rabbitmq-common/commit/995665520267e9122f82175826c842fcd36abe11))
@@ -261,6 +260,10 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Address minor issues discovered in rabbit_config ([`7bb8c758a`](https://github.com/rabbitmq/rabbitmq-server/commit/7bb8c758a3eb4631b14caa8d637d7a1af8770281))
+* Add 1 or greater validator, since tick time can not be zero ([`4793d6fe0`](https://github.com/rabbitmq/rabbitmq-server/commit/4793d6fe02adcf850b5e80e83238d355fd670926))
+* Add a validator for net_ticktime ([`2830a7ded`](https://github.com/rabbitmq/rabbitmq-server/commit/2830a7ded7ddb99aa2e53c7f23904f0f7d98e12e))
+* Support kernel.net_ticktime in Cuttlefish configuration ([`fdb3e7528`](https://github.com/rabbitmq/rabbitmq-server/commit/fdb3e7528431491e5d8718ef65e28c82efeb898b))
 * Ensure RABBITMQ_USE_LONGNAME is set as that is what rabbitmqctl escript reads from the env ([`717dfeea6`](https://github.com/rabbitmq/rabbitmq-server/commit/717dfeea6e40c597c3dd083e9bf8da205a810352))
 * Set node name for rabbit_prelaunch step in Windows scripts ([`5874369cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5874369cd5b8726447a033e1c1e3b262abad1e9a))
 * Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`3c82673d9`](https://github.com/rabbitmq/rabbitmq-server/commit/3c82673d9bf4d143f475ed37632fc44a6c8680b4))
