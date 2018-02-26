@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.3
+# Changes since RabbitMQ 3.7.4-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -8,15 +8,20 @@ Commits since `v3.7.4-rc.1`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.4-rc.1`:
+Commits since `v3.7.4-rc.2`:
 
-* Address minor issues discovered in rabbit_config ([`7bb8c758a`](https://github.com/rabbitmq/rabbitmq-server/commit/7bb8c758a3eb4631b14caa8d637d7a1af8770281))
-* Add 1 or greater validator, since tick time can not be zero ([`4793d6fe0`](https://github.com/rabbitmq/rabbitmq-server/commit/4793d6fe02adcf850b5e80e83238d355fd670926))
-* Add a validator for net_ticktime ([`2830a7ded`](https://github.com/rabbitmq/rabbitmq-server/commit/2830a7ded7ddb99aa2e53c7f23904f0f7d98e12e))
-* Support kernel.net_ticktime in Cuttlefish configuration ([`fdb3e7528`](https://github.com/rabbitmq/rabbitmq-server/commit/fdb3e7528431491e5d8718ef65e28c82efeb898b))
-* Ensure RABBITMQ_USE_LONGNAME is set as that is what rabbitmqctl escript reads from the env ([`717dfeea6`](https://github.com/rabbitmq/rabbitmq-server/commit/717dfeea6e40c597c3dd083e9bf8da205a810352))
-* Set node name for rabbit_prelaunch step in Windows scripts ([`5874369cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5874369cd5b8726447a033e1c1e3b262abad1e9a))
-* Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`3c82673d9`](https://github.com/rabbitmq/rabbitmq-server/commit/3c82673d9bf4d143f475ed37632fc44a6c8680b4))
+* Fix default maximum number of Erlang processes ([`512a57bc6`](https://github.com/rabbitmq/rabbitmq-server/commit/512a57bc6173ca9ceb49ed2c86a14d39dd54ccfd))
+* Test RABBITMQ_var vs var behaviour when using rabbitmq-env.conf ([`118b44863`](https://github.com/rabbitmq/rabbitmq-server/commit/118b448631a699736f1380d7990989c7e61f94ff))
+* Ensure SERVER_ERL_ARGS are set on Windows ([`ff5d55a21`](https://github.com/rabbitmq/rabbitmq-server/commit/ff5d55a21b5f2d94e56b0e50c36233211b0dc93d))
+* Variables in rabbitmq-env.conf and rabbitmq-env-conf.bat do not begin with RABBITMQ_, adjust Unix and Windows files accordingly ([`c4b1f36ec`](https://github.com/rabbitmq/rabbitmq-server/commit/c4b1f36ecc57bb3bdb7d319d35abfb95e92c3b7d))
+* Make maximum number of Erlang atoms configurable via env ([`b1e163fd6`](https://github.com/rabbitmq/rabbitmq-server/commit/b1e163fd6f385af03c65dbe421def3597ce01df2))
+* Make maximum number of Erlang processes configurable via env ([`2739b400a`](https://github.com/rabbitmq/rabbitmq-server/commit/2739b400a4500369b1762b0f82b68cf64047e451))
+
+## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
+
+Commits since `v3.7.3`:
+
+* Update rabbitmq-components.mk ([`d3dc1b0`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/d3dc1b01672cd3bd31af7dcb4d50c71d8b622b27))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
@@ -29,12 +34,6 @@ Commits since `v3.7.3`:
 Commits since `v3.7.3`:
 
 * Update rabbitmq-components.mk ([`043a9f3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/043a9f3e8d28f5795ee5e2fb86892c38dc9b3c51))
-
-## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
-
-Commits since `v3.7.3`:
-
-* Update rabbitmq-components.mk ([`dc08058`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dc0805814616ebb220b68c6d5c75fbf57be3d0a7))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
@@ -53,6 +52,18 @@ Commits since `v3.7.3`:
 Commits since `v3.7.3`:
 
 * Update rabbitmq-components.mk ([`19fa588`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/19fa58819b3491e34250e18731f3f1ec8a58fe1c))
+
+## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
+
+Commits since `v3.7.3`:
+
+* Update rabbitmq-components.mk ([`f91bb25`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f91bb255df73025c9576647c590bafc636e4a15b))
+
+## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
+
+Commits since `v3.7.3`:
+
+* Update rabbitmq-components.mk ([`9bd40a3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9bd40a37d4a1e8f6f2dc6e0cd643d40193b3085a))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
@@ -220,13 +231,6 @@ Commits since `v3.7.3`:
 * Explain how to "install" this plugin ([`2caf8c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2caf8c81cdc67635e3743c01129c93fd7b935103))
 * Update rabbitmq-components.mk ([`4980681`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/498068127559f46d408f2a6b85b6e2e22f260861))
 
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.3`:
-
-* Add package changelog entries for 3.7.4-rc.1 ([`114478b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/114478b68515f3de7efbf0013d75f8047c988de9))
-* Update rabbitmq-components.mk ([`a9804e9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a9804e99871281d665a9c2de4fbc34af59708485))
-
 # Changes since RabbitMQ 3.7.3
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -260,6 +264,12 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Fix default maximum number of Erlang processes ([`512a57bc6`](https://github.com/rabbitmq/rabbitmq-server/commit/512a57bc6173ca9ceb49ed2c86a14d39dd54ccfd))
+* Test RABBITMQ_var vs var behaviour when using rabbitmq-env.conf ([`118b44863`](https://github.com/rabbitmq/rabbitmq-server/commit/118b448631a699736f1380d7990989c7e61f94ff))
+* Ensure SERVER_ERL_ARGS are set on Windows ([`ff5d55a21`](https://github.com/rabbitmq/rabbitmq-server/commit/ff5d55a21b5f2d94e56b0e50c36233211b0dc93d))
+* Variables in rabbitmq-env.conf and rabbitmq-env-conf.bat do not begin with RABBITMQ_, adjust Unix and Windows files accordingly ([`c4b1f36ec`](https://github.com/rabbitmq/rabbitmq-server/commit/c4b1f36ecc57bb3bdb7d319d35abfb95e92c3b7d))
+* Make maximum number of Erlang atoms configurable via env ([`b1e163fd6`](https://github.com/rabbitmq/rabbitmq-server/commit/b1e163fd6f385af03c65dbe421def3597ce01df2))
+* Make maximum number of Erlang processes configurable via env ([`2739b400a`](https://github.com/rabbitmq/rabbitmq-server/commit/2739b400a4500369b1762b0f82b68cf64047e451))
 * Address minor issues discovered in rabbit_config ([`7bb8c758a`](https://github.com/rabbitmq/rabbitmq-server/commit/7bb8c758a3eb4631b14caa8d637d7a1af8770281))
 * Add 1 or greater validator, since tick time can not be zero ([`4793d6fe0`](https://github.com/rabbitmq/rabbitmq-server/commit/4793d6fe02adcf850b5e80e83238d355fd670926))
 * Add a validator for net_ticktime ([`2830a7ded`](https://github.com/rabbitmq/rabbitmq-server/commit/2830a7ded7ddb99aa2e53c7f23904f0f7d98e12e))
@@ -509,5 +519,6 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Add package changelog entries for 3.7.4-rc.2 ([`fa96b37`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fa96b37d35b53108cad6f528034a49c4d2284f4e))
 * Add package changelog entries for 3.7.4-rc.1 ([`114478b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/114478b68515f3de7efbf0013d75f8047c988de9))
 * Update rabbitmq-components.mk ([`a9804e9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a9804e99871281d665a9c2de4fbc34af59708485))
