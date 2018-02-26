@@ -4,6 +4,7 @@
 
 Commits since `v3.7.3`:
 
+* Handle {ongoing_change_to, NewValue} responses from net_kernel:set_net_ticktime/2 ([`cf78ab8`](https://github.com/rabbitmq/rabbitmq-common/commit/cf78ab80653e1e5cfe06be79288f83d4cee5798e))
 * rabbit_net: Ignore Dialyzer warnings in socket_ends() and unwrap_socket() ([`0fd64d7`](https://github.com/rabbitmq/rabbitmq-common/commit/0fd64d76e28696977c716ee712631d176b594038))
 * Explicitly ignore return values we don't care about ([`27a7bd3`](https://github.com/rabbitmq/rabbitmq-common/commit/27a7bd3434b131eef268ff090dc2e70cc774a0c0))
 * lager_forwarder_backend: Fix spec of #state{} ([`9956655`](https://github.com/rabbitmq/rabbitmq-common/commit/995665520267e9122f82175826c842fcd36abe11))
@@ -40,6 +41,11 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.4-rc.1`:
 
+* Address minor issues discovered in rabbit_config ([`0f023e97e`](https://github.com/rabbitmq/rabbitmq-server/commit/0f023e97eb712e4989b47cb201a6a4838c985c63))
+* Add 1 or greater validator, since tick time can not be zero ([`4793d6fe0`](https://github.com/rabbitmq/rabbitmq-server/commit/4793d6fe02adcf850b5e80e83238d355fd670926))
+* Add a validator for net_ticktime ([`2830a7ded`](https://github.com/rabbitmq/rabbitmq-server/commit/2830a7ded7ddb99aa2e53c7f23904f0f7d98e12e))
+* Support kernel.net_ticktime in Cuttlefish configuration ([`be6aedf52`](https://github.com/rabbitmq/rabbitmq-server/commit/be6aedf52a96644345626bfc84e09ff9532a0383))
+* Support kernel.net_ticktime in Cuttlefish configuration ([`fdb3e7528`](https://github.com/rabbitmq/rabbitmq-server/commit/fdb3e7528431491e5d8718ef65e28c82efeb898b))
 * Ensure RABBITMQ_USE_LONGNAME is set as that is what rabbitmqctl escript reads from the env ([`717dfeea6`](https://github.com/rabbitmq/rabbitmq-server/commit/717dfeea6e40c597c3dd083e9bf8da205a810352))
 * Set node name for rabbit_prelaunch step in Windows scripts ([`5874369cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5874369cd5b8726447a033e1c1e3b262abad1e9a))
 * Revert "Final merge of rabbitmq-server-1508 to master" ([`3464acd33`](https://github.com/rabbitmq/rabbitmq-server/commit/3464acd336bad5b1ed869bddd0c1e610ee96712a))
@@ -677,6 +683,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.3`:
 
+* Handle {ongoing_change_to, NewValue} responses from net_kernel:set_net_ticktime/2 ([`cf78ab8`](https://github.com/rabbitmq/rabbitmq-common/commit/cf78ab80653e1e5cfe06be79288f83d4cee5798e))
 * rabbit_net: Ignore Dialyzer warnings in socket_ends() and unwrap_socket() ([`0fd64d7`](https://github.com/rabbitmq/rabbitmq-common/commit/0fd64d76e28696977c716ee712631d176b594038))
 * Explicitly ignore return values we don't care about ([`27a7bd3`](https://github.com/rabbitmq/rabbitmq-common/commit/27a7bd3434b131eef268ff090dc2e70cc774a0c0))
 * lager_forwarder_backend: Fix spec of #state{} ([`9956655`](https://github.com/rabbitmq/rabbitmq-common/commit/995665520267e9122f82175826c842fcd36abe11))
@@ -713,6 +720,11 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Address minor issues discovered in rabbit_config ([`0f023e97e`](https://github.com/rabbitmq/rabbitmq-server/commit/0f023e97eb712e4989b47cb201a6a4838c985c63))
+* Add 1 or greater validator, since tick time can not be zero ([`4793d6fe0`](https://github.com/rabbitmq/rabbitmq-server/commit/4793d6fe02adcf850b5e80e83238d355fd670926))
+* Add a validator for net_ticktime ([`2830a7ded`](https://github.com/rabbitmq/rabbitmq-server/commit/2830a7ded7ddb99aa2e53c7f23904f0f7d98e12e))
+* Support kernel.net_ticktime in Cuttlefish configuration ([`be6aedf52`](https://github.com/rabbitmq/rabbitmq-server/commit/be6aedf52a96644345626bfc84e09ff9532a0383))
+* Support kernel.net_ticktime in Cuttlefish configuration ([`fdb3e7528`](https://github.com/rabbitmq/rabbitmq-server/commit/fdb3e7528431491e5d8718ef65e28c82efeb898b))
 * Ensure RABBITMQ_USE_LONGNAME is set as that is what rabbitmqctl escript reads from the env ([`717dfeea6`](https://github.com/rabbitmq/rabbitmq-server/commit/717dfeea6e40c597c3dd083e9bf8da205a810352))
 * Set node name for rabbit_prelaunch step in Windows scripts ([`5874369cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5874369cd5b8726447a033e1c1e3b262abad1e9a))
 * Revert "Final merge of rabbitmq-server-1508 to master" ([`3464acd33`](https://github.com/rabbitmq/rabbitmq-server/commit/3464acd336bad5b1ed869bddd0c1e610ee96712a))
