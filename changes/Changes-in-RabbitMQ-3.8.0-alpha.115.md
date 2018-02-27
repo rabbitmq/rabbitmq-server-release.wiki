@@ -39,18 +39,19 @@ Commits since `v3.7.3`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.4-rc.1`:
+Commits since `v3.7.4-rc.2`:
 
+* Remove merge artifact ([`f38e9c4f4`](https://github.com/rabbitmq/rabbitmq-server/commit/f38e9c4f44892ee6fb4c78d51e7124e20a6de61a))
+* Ensure SERVER_ERL_ARGS are set on Windows ([`ff5d55a21`](https://github.com/rabbitmq/rabbitmq-server/commit/ff5d55a21b5f2d94e56b0e50c36233211b0dc93d))
+* Variables in rabbitmq-env.conf and rabbitmq-env-conf.bat do not begin with RABBITMQ_, adjust Unix and Windows files accordingly ([`c4b1f36ec`](https://github.com/rabbitmq/rabbitmq-server/commit/c4b1f36ecc57bb3bdb7d319d35abfb95e92c3b7d))
+* Make maximum number of Erlang atoms configurable via env ([`c182d5129`](https://github.com/rabbitmq/rabbitmq-server/commit/c182d51294dd560877ad98a250015869b8f8015b))
+* Make maximum number of Erlang processes configurable via env ([`3e7f271a2`](https://github.com/rabbitmq/rabbitmq-server/commit/3e7f271a2f6c49e37170a1169d2c495f4983029b))
+* Make maximum number of Erlang atoms configurable via env ([`b1e163fd6`](https://github.com/rabbitmq/rabbitmq-server/commit/b1e163fd6f385af03c65dbe421def3597ce01df2))
+* Make maximum number of Erlang processes configurable via env ([`2739b400a`](https://github.com/rabbitmq/rabbitmq-server/commit/2739b400a4500369b1762b0f82b68cf64047e451))
 * Address minor issues discovered in rabbit_config ([`0f023e97e`](https://github.com/rabbitmq/rabbitmq-server/commit/0f023e97eb712e4989b47cb201a6a4838c985c63))
-* Add 1 or greater validator, since tick time can not be zero ([`4793d6fe0`](https://github.com/rabbitmq/rabbitmq-server/commit/4793d6fe02adcf850b5e80e83238d355fd670926))
-* Add a validator for net_ticktime ([`2830a7ded`](https://github.com/rabbitmq/rabbitmq-server/commit/2830a7ded7ddb99aa2e53c7f23904f0f7d98e12e))
 * Support kernel.net_ticktime in Cuttlefish configuration ([`be6aedf52`](https://github.com/rabbitmq/rabbitmq-server/commit/be6aedf52a96644345626bfc84e09ff9532a0383))
-* Support kernel.net_ticktime in Cuttlefish configuration ([`fdb3e7528`](https://github.com/rabbitmq/rabbitmq-server/commit/fdb3e7528431491e5d8718ef65e28c82efeb898b))
-* Ensure RABBITMQ_USE_LONGNAME is set as that is what rabbitmqctl escript reads from the env ([`717dfeea6`](https://github.com/rabbitmq/rabbitmq-server/commit/717dfeea6e40c597c3dd083e9bf8da205a810352))
-* Set node name for rabbit_prelaunch step in Windows scripts ([`5874369cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5874369cd5b8726447a033e1c1e3b262abad1e9a))
 * Revert "Final merge of rabbitmq-server-1508 to master" ([`3464acd33`](https://github.com/rabbitmq/rabbitmq-server/commit/3464acd336bad5b1ed869bddd0c1e610ee96712a))
 * Revert "Merge rabbitmq-server-1508 to master" ([`1ccb20e33`](https://github.com/rabbitmq/rabbitmq-server/commit/1ccb20e33c1e30a25e70392a45ec2da6ab0e6078))
-* Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`3c82673d9`](https://github.com/rabbitmq/rabbitmq-server/commit/3c82673d9bf4d143f475ed37632fc44a6c8680b4))
 * Fix line continuation ([`847b118e5`](https://github.com/rabbitmq/rabbitmq-server/commit/847b118e5355277d25b219fe033d471162d43247))
 * Add line continuation ([`ae7799ab0`](https://github.com/rabbitmq/rabbitmq-server/commit/ae7799ab03060bcb666955835f6346e1be79ad45))
 * Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`6bfe5393a`](https://github.com/rabbitmq/rabbitmq-server/commit/6bfe5393ae252d06511599b3e6753d8767af00ab))
@@ -563,6 +564,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* This mechanism should support randomized startup delay ([`82d5517`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/82d5517fdc129b10a46c9b0fc7ad25674d8e1a31))
 * Explain how to "install" and enable this plugin ([`e520f89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e520f89c4f28435c164a8ab2bc44699f40d5cdc3))
 * Update rabbitmq-components.mk ([`474ff9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/474ff9e1a55c192ea3bf16beaa114a9669d2c0eb))
 * Update rabbitmq-components.mk ([`78199f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/78199f1b116e7304f879ed591638cd9f7beb66c2))
@@ -720,7 +722,15 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Remove merge artifact ([`f38e9c4f4`](https://github.com/rabbitmq/rabbitmq-server/commit/f38e9c4f44892ee6fb4c78d51e7124e20a6de61a))
+* Ensure SERVER_ERL_ARGS are set on Windows ([`ff5d55a21`](https://github.com/rabbitmq/rabbitmq-server/commit/ff5d55a21b5f2d94e56b0e50c36233211b0dc93d))
+* Variables in rabbitmq-env.conf and rabbitmq-env-conf.bat do not begin with RABBITMQ_, adjust Unix and Windows files accordingly ([`c4b1f36ec`](https://github.com/rabbitmq/rabbitmq-server/commit/c4b1f36ecc57bb3bdb7d319d35abfb95e92c3b7d))
+* Make maximum number of Erlang atoms configurable via env ([`c182d5129`](https://github.com/rabbitmq/rabbitmq-server/commit/c182d51294dd560877ad98a250015869b8f8015b))
+* Make maximum number of Erlang processes configurable via env ([`3e7f271a2`](https://github.com/rabbitmq/rabbitmq-server/commit/3e7f271a2f6c49e37170a1169d2c495f4983029b))
+* Make maximum number of Erlang atoms configurable via env ([`b1e163fd6`](https://github.com/rabbitmq/rabbitmq-server/commit/b1e163fd6f385af03c65dbe421def3597ce01df2))
+* Make maximum number of Erlang processes configurable via env ([`2739b400a`](https://github.com/rabbitmq/rabbitmq-server/commit/2739b400a4500369b1762b0f82b68cf64047e451))
 * Address minor issues discovered in rabbit_config ([`0f023e97e`](https://github.com/rabbitmq/rabbitmq-server/commit/0f023e97eb712e4989b47cb201a6a4838c985c63))
+* Address minor issues discovered in rabbit_config ([`7bb8c758a`](https://github.com/rabbitmq/rabbitmq-server/commit/7bb8c758a3eb4631b14caa8d637d7a1af8770281))
 * Add 1 or greater validator, since tick time can not be zero ([`4793d6fe0`](https://github.com/rabbitmq/rabbitmq-server/commit/4793d6fe02adcf850b5e80e83238d355fd670926))
 * Add a validator for net_ticktime ([`2830a7ded`](https://github.com/rabbitmq/rabbitmq-server/commit/2830a7ded7ddb99aa2e53c7f23904f0f7d98e12e))
 * Support kernel.net_ticktime in Cuttlefish configuration ([`be6aedf52`](https://github.com/rabbitmq/rabbitmq-server/commit/be6aedf52a96644345626bfc84e09ff9532a0383))
@@ -1305,6 +1315,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* This mechanism should support randomized startup delay ([`82d5517`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/82d5517fdc129b10a46c9b0fc7ad25674d8e1a31))
 * Explain how to "install" and enable this plugin ([`e520f89`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e520f89c4f28435c164a8ab2bc44699f40d5cdc3))
 * Update rabbitmq-components.mk ([`474ff9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/474ff9e1a55c192ea3bf16beaa114a9669d2c0eb))
 * Update rabbitmq-components.mk ([`78199f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/78199f1b116e7304f879ed591638cd9f7beb66c2))
