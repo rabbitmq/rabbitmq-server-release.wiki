@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.4-rc.2
+# Changes since RabbitMQ 3.7.4-rc.3
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -17,12 +17,6 @@ Commits since `v3.7.4-rc.2`:
 * Make maximum number of Erlang atoms configurable via env ([`b1e163fd6`](https://github.com/rabbitmq/rabbitmq-server/commit/b1e163fd6f385af03c65dbe421def3597ce01df2))
 * Make maximum number of Erlang processes configurable via env ([`2739b400a`](https://github.com/rabbitmq/rabbitmq-server/commit/2739b400a4500369b1762b0f82b68cf64047e451))
 
-## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
-
-Commits since `v3.7.3`:
-
-* Update rabbitmq-components.mk ([`d3dc1b0`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/d3dc1b01672cd3bd31af7dcb4d50c71d8b622b27))
-
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
 Commits since `v3.7.3`:
@@ -34,6 +28,12 @@ Commits since `v3.7.3`:
 Commits since `v3.7.3`:
 
 * Update rabbitmq-components.mk ([`043a9f3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/043a9f3e8d28f5795ee5e2fb86892c38dc9b3c51))
+
+## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
+
+Commits since `v3.7.3`:
+
+* Update rabbitmq-components.mk ([`dc08058`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dc0805814616ebb220b68c6d5c75fbf57be3d0a7))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
@@ -202,10 +202,9 @@ Commits since `v3.7.3`:
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
-Commits since `v3.7.3`:
+Commits since `v3.7.4-rc.3`:
 
-* Explain how to "install" and enable this plugin ([`3f77107`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3f771075d08722fd776fc6ff9e2ebdd98d0dcd79))
-* Update rabbitmq-components.mk ([`896b0d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/896b0d25bd5fcf2d442ed7c6c3b08fd59656493a))
+* This mechanism should support randomized startup delay ([`05a9ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/05a9ea45e5ce131f60fec528143fec7b56ceb596))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
@@ -488,6 +487,7 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* This mechanism should support randomized startup delay ([`05a9ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/05a9ea45e5ce131f60fec528143fec7b56ceb596))
 * Explain how to "install" and enable this plugin ([`3f77107`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3f771075d08722fd776fc6ff9e2ebdd98d0dcd79))
 * Update rabbitmq-components.mk ([`896b0d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/896b0d25bd5fcf2d442ed7c6c3b08fd59656493a))
 
@@ -519,6 +519,7 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Add package changelog entries for 3.7.4-rc.3 ([`2dc8b05`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2dc8b059bcead14462749e24a7cc555af6a4c32d))
 * Add package changelog entries for 3.7.4-rc.2 ([`fa96b37`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fa96b37d35b53108cad6f528034a49c4d2284f4e))
 * Add package changelog entries for 3.7.4-rc.1 ([`114478b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/114478b68515f3de7efbf0013d75f8047c988de9))
 * Update rabbitmq-components.mk ([`a9804e9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a9804e99871281d665a9c2de4fbc34af59708485))
