@@ -8,14 +8,10 @@ Commits since `v3.7.4-rc.1`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.4-rc.2`:
+Commits since `v3.7.4-rc.3`:
 
-* Fix default maximum number of Erlang processes ([`512a57bc6`](https://github.com/rabbitmq/rabbitmq-server/commit/512a57bc6173ca9ceb49ed2c86a14d39dd54ccfd))
-* Test RABBITMQ_var vs var behaviour when using rabbitmq-env.conf ([`118b44863`](https://github.com/rabbitmq/rabbitmq-server/commit/118b448631a699736f1380d7990989c7e61f94ff))
-* Ensure SERVER_ERL_ARGS are set on Windows ([`ff5d55a21`](https://github.com/rabbitmq/rabbitmq-server/commit/ff5d55a21b5f2d94e56b0e50c36233211b0dc93d))
-* Variables in rabbitmq-env.conf and rabbitmq-env-conf.bat do not begin with RABBITMQ_, adjust Unix and Windows files accordingly ([`c4b1f36ec`](https://github.com/rabbitmq/rabbitmq-server/commit/c4b1f36ecc57bb3bdb7d319d35abfb95e92c3b7d))
-* Make maximum number of Erlang atoms configurable via env ([`b1e163fd6`](https://github.com/rabbitmq/rabbitmq-server/commit/b1e163fd6f385af03c65dbe421def3597ce01df2))
-* Make maximum number of Erlang processes configurable via env ([`2739b400a`](https://github.com/rabbitmq/rabbitmq-server/commit/2739b400a4500369b1762b0f82b68cf64047e451))
+* Log a message when we fall back to randomized startup delay ([`668425ee1`](https://github.com/rabbitmq/rabbitmq-server/commit/668425ee1796db2310e0761ee09d85923606905c))
+* Correct generated randomized startup delay range key ([`6e9b3d1ba`](https://github.com/rabbitmq/rabbitmq-server/commit/6e9b3d1ba4ada577a370b7cdebfcf699aef07f65))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
@@ -263,6 +259,8 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Log a message when we fall back to randomized startup delay ([`668425ee1`](https://github.com/rabbitmq/rabbitmq-server/commit/668425ee1796db2310e0761ee09d85923606905c))
+* Correct generated randomized startup delay range key ([`6e9b3d1ba`](https://github.com/rabbitmq/rabbitmq-server/commit/6e9b3d1ba4ada577a370b7cdebfcf699aef07f65))
 * Fix default maximum number of Erlang processes ([`512a57bc6`](https://github.com/rabbitmq/rabbitmq-server/commit/512a57bc6173ca9ceb49ed2c86a14d39dd54ccfd))
 * Test RABBITMQ_var vs var behaviour when using rabbitmq-env.conf ([`118b44863`](https://github.com/rabbitmq/rabbitmq-server/commit/118b448631a699736f1380d7990989c7e61f94ff))
 * Ensure SERVER_ERL_ARGS are set on Windows ([`ff5d55a21`](https://github.com/rabbitmq/rabbitmq-server/commit/ff5d55a21b5f2d94e56b0e50c36233211b0dc93d))
