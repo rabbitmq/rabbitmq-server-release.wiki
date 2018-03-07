@@ -4,12 +4,17 @@
 
 Commits since `v3.7.4-rc.4`:
 
+* rabbitmq-early-test.mk: Start common_test node with `-hidden` ([`c67875f`](https://github.com/rabbitmq/rabbitmq-common/commit/c67875f3b11b8625ff0965ca0d7cc637c61a9612))
+* rabbit_misc:is_process_alive(): Consider hidden nodes ([`f3cfec8`](https://github.com/rabbitmq/rabbitmq-common/commit/f3cfec8dbb12afafddaa68d4775275a92e4cb200))
 * Update erlang.mk ([`6ad8854`](https://github.com/rabbitmq/rabbitmq-common/commit/6ad88544eed52592675ad689b1c3c92110071eaa))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.4-rc.4`:
 
+* Wording ([`5a0e47143`](https://github.com/rabbitmq/rabbitmq-server/commit/5a0e47143b18b6ae52326ae40bb9b0b4f6ce1cd1))
+* Test that min-masters counts bound queues but not bindings ([`00958e638`](https://github.com/rabbitmq/rabbitmq-server/commit/00958e638574c9dca189fe5ae8d9def5bf4cf9c3))
+* Make min-masters locator count uniqueue queue names instead of bindings. ([`40f49fa4c`](https://github.com/rabbitmq/rabbitmq-server/commit/40f49fa4cee917b95eb0f154a6b41a4c40d4c856))
 * Handle bump_reduce_memory_use info message ([`b47a77256`](https://github.com/rabbitmq/rabbitmq-server/commit/b47a77256d49b1eff4e72219b7d5e59b82815496))
 * Update erlang.mk ([`7eab12c93`](https://github.com/rabbitmq/rabbitmq-server/commit/7eab12c93e0c04000a4cfcac327fb492d26a9a71))
 
@@ -71,6 +76,7 @@ Commits since `v3.7.4-rc.4`:
 
 Commits since `v3.7.4-rc.4`:
 
+* Swap these tests ([`bc01fdd`](https://github.com/rabbitmq/rabbitmq-federation/commit/bc01fdd5fdb6e1e4c594a7efb730531d722a3f04))
 * Update erlang.mk ([`ea75868`](https://github.com/rabbitmq/rabbitmq-federation/commit/ea758688ade833d471ae491a97a98336035b1303))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
@@ -139,6 +145,13 @@ Commits since `v3.7.4-rc.4`:
 
 Commits since `v3.7.4-rc.4`:
 
+* Wait longer for stats here ([`90a7e85c`](https://github.com/rabbitmq/rabbitmq-management/commit/90a7e85c7cd039adf7d9784c3c6f23659789b6c8))
+* Rework clustering_SUITE ([`6779582d`](https://github.com/rabbitmq/rabbitmq-management/commit/6779582d70ea7cbdad93b7240e9d00a9f93ea366))
+* Accept 201 and 204 responses ([`66b93fff`](https://github.com/rabbitmq/rabbitmq-management/commit/66b93fff9111a5941327f5e351fcfa6bfe22df30))
+* Don't mind leftover messages in this test ([`80ec0e23`](https://github.com/rabbitmq/rabbitmq-management/commit/80ec0e2381b06e64f239823be0efd66f39bdf4cf))
+* Revert "Assert on consumer stats before closing the channel" ([`d5e1a969`](https://github.com/rabbitmq/rabbitmq-management/commit/d5e1a9694faca8a7500bdfe1b48c6f694e7436be))
+* Assert on consumer stats before closing the channel ([`758575a1`](https://github.com/rabbitmq/rabbitmq-management/commit/758575a1b899c2cb0ebc4741f861b1bd4737d5c9))
+* Wait longer for stats refresh ([`55d41df3`](https://github.com/rabbitmq/rabbitmq-management/commit/55d41df38402524f5f9bdbebb3b9406376c0763a))
 * Update erlang.mk ([`d7936139`](https://github.com/rabbitmq/rabbitmq-management/commit/d7936139ff03edf12e8d8d3edff534650ce4f613))
 * Add ha-promote-on-shutdown to policy definition fields ([`6281e82a`](https://github.com/rabbitmq/rabbitmq-management/commit/6281e82a300864bb7fb55c27695adca15b42f138))
 
@@ -238,6 +251,8 @@ Commits since `v3.7.4-rc.4`:
 
 Commits since `v3.7.3`:
 
+* rabbitmq-early-test.mk: Start common_test node with `-hidden` ([`c67875f`](https://github.com/rabbitmq/rabbitmq-common/commit/c67875f3b11b8625ff0965ca0d7cc637c61a9612))
+* rabbit_misc:is_process_alive(): Consider hidden nodes ([`f3cfec8`](https://github.com/rabbitmq/rabbitmq-common/commit/f3cfec8dbb12afafddaa68d4775275a92e4cb200))
 * Update erlang.mk ([`6ad8854`](https://github.com/rabbitmq/rabbitmq-common/commit/6ad88544eed52592675ad689b1c3c92110071eaa))
 * Handle {ongoing_change_to, NewValue} responses from net_kernel:set_net_ticktime/2 ([`c8cf031`](https://github.com/rabbitmq/rabbitmq-common/commit/c8cf031b8f9e84ebca430a47d6f690b1947a6c37))
 * rabbit_net: Ignore Dialyzer warnings in socket_ends() and unwrap_socket() ([`0fd64d7`](https://github.com/rabbitmq/rabbitmq-common/commit/0fd64d76e28696977c716ee712631d176b594038))
@@ -266,6 +281,9 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Wording ([`5a0e47143`](https://github.com/rabbitmq/rabbitmq-server/commit/5a0e47143b18b6ae52326ae40bb9b0b4f6ce1cd1))
+* Test that min-masters counts bound queues but not bindings ([`00958e638`](https://github.com/rabbitmq/rabbitmq-server/commit/00958e638574c9dca189fe5ae8d9def5bf4cf9c3))
+* Make min-masters locator count uniqueue queue names instead of bindings. ([`40f49fa4c`](https://github.com/rabbitmq/rabbitmq-server/commit/40f49fa4cee917b95eb0f154a6b41a4c40d4c856))
 * Handle bump_reduce_memory_use info message ([`b47a77256`](https://github.com/rabbitmq/rabbitmq-server/commit/b47a77256d49b1eff4e72219b7d5e59b82815496))
 * Update erlang.mk ([`7eab12c93`](https://github.com/rabbitmq/rabbitmq-server/commit/7eab12c93e0c04000a4cfcac327fb492d26a9a71))
 * Log a message when we fall back to randomized startup delay ([`668425ee1`](https://github.com/rabbitmq/rabbitmq-server/commit/668425ee1796db2310e0761ee09d85923606905c))
@@ -363,6 +381,7 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Swap these tests ([`bc01fdd`](https://github.com/rabbitmq/rabbitmq-federation/commit/bc01fdd5fdb6e1e4c594a7efb730531d722a3f04))
 * Update erlang.mk ([`ea75868`](https://github.com/rabbitmq/rabbitmq-federation/commit/ea758688ade833d471ae491a97a98336035b1303))
 * Coerce upstream definition to a proplist ([`8b0c5db`](https://github.com/rabbitmq/rabbitmq-federation/commit/8b0c5dbbd99df79045e766033f47dd74a98707a2))
 * Coerce upstream set definition to proplists ([`718710b`](https://github.com/rabbitmq/rabbitmq-federation/commit/718710b79ccf3d89c86a280958bd6de5a4c66f9c))
@@ -444,6 +463,13 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Wait longer for stats here ([`90a7e85c`](https://github.com/rabbitmq/rabbitmq-management/commit/90a7e85c7cd039adf7d9784c3c6f23659789b6c8))
+* Rework clustering_SUITE ([`6779582d`](https://github.com/rabbitmq/rabbitmq-management/commit/6779582d70ea7cbdad93b7240e9d00a9f93ea366))
+* Accept 201 and 204 responses ([`66b93fff`](https://github.com/rabbitmq/rabbitmq-management/commit/66b93fff9111a5941327f5e351fcfa6bfe22df30))
+* Don't mind leftover messages in this test ([`80ec0e23`](https://github.com/rabbitmq/rabbitmq-management/commit/80ec0e2381b06e64f239823be0efd66f39bdf4cf))
+* Revert "Assert on consumer stats before closing the channel" ([`d5e1a969`](https://github.com/rabbitmq/rabbitmq-management/commit/d5e1a9694faca8a7500bdfe1b48c6f694e7436be))
+* Assert on consumer stats before closing the channel ([`758575a1`](https://github.com/rabbitmq/rabbitmq-management/commit/758575a1b899c2cb0ebc4741f861b1bd4737d5c9))
+* Wait longer for stats refresh ([`55d41df3`](https://github.com/rabbitmq/rabbitmq-management/commit/55d41df38402524f5f9bdbebb3b9406376c0763a))
 * Update erlang.mk ([`d7936139`](https://github.com/rabbitmq/rabbitmq-management/commit/d7936139ff03edf12e8d8d3edff534650ce4f613))
 * Add ha-promote-on-shutdown to policy definition fields ([`6281e82a`](https://github.com/rabbitmq/rabbitmq-management/commit/6281e82a300864bb7fb55c27695adca15b42f138))
 * Fixed typo ([`eb43a761`](https://github.com/rabbitmq/rabbitmq-management/commit/eb43a761e5397c6e7006a2c94103c02520438a9c))
