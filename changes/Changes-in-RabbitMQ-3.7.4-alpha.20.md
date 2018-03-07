@@ -145,6 +145,8 @@ Commits since `v3.7.4-rc.4`:
 
 Commits since `v3.7.4-rc.4`:
 
+* Bump stats incremention timeouts ([`82cd3310`](https://github.com/rabbitmq/rabbitmq-management/commit/82cd3310d4cf1a3109a57ea470a9f4ba04781ff9))
+* Support both python2 and python2.7 in this test ([`c77136ef`](https://github.com/rabbitmq/rabbitmq-management/commit/c77136eff96f7a8b6d5307c65ce39f57bb1e6947))
 * Wait longer for stats here ([`90a7e85c`](https://github.com/rabbitmq/rabbitmq-management/commit/90a7e85c7cd039adf7d9784c3c6f23659789b6c8))
 * Rework clustering_SUITE ([`6779582d`](https://github.com/rabbitmq/rabbitmq-management/commit/6779582d70ea7cbdad93b7240e9d00a9f93ea366))
 * Accept 201 and 204 responses ([`66b93fff`](https://github.com/rabbitmq/rabbitmq-management/commit/66b93fff9111a5941327f5e351fcfa6bfe22df30))
@@ -463,6 +465,8 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Bump stats incremention timeouts ([`82cd3310`](https://github.com/rabbitmq/rabbitmq-management/commit/82cd3310d4cf1a3109a57ea470a9f4ba04781ff9))
+* Support both python2 and python2.7 in this test ([`c77136ef`](https://github.com/rabbitmq/rabbitmq-management/commit/c77136eff96f7a8b6d5307c65ce39f57bb1e6947))
 * Wait longer for stats here ([`90a7e85c`](https://github.com/rabbitmq/rabbitmq-management/commit/90a7e85c7cd039adf7d9784c3c6f23659789b6c8))
 * Rework clustering_SUITE ([`6779582d`](https://github.com/rabbitmq/rabbitmq-management/commit/6779582d70ea7cbdad93b7240e9d00a9f93ea366))
 * Accept 201 and 204 responses ([`66b93fff`](https://github.com/rabbitmq/rabbitmq-management/commit/66b93fff9111a5941327f5e351fcfa6bfe22df30))
