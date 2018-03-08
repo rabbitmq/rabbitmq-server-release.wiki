@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.4-rc.4
+# Changes since RabbitMQ 3.7.4
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -145,6 +145,7 @@ Commits since `v3.7.4-rc.4`:
 
 Commits since `v3.7.4-rc.4`:
 
+* Don't depend on transient metrics; use the same counter as everywhere else ([`21ca6584`](https://github.com/rabbitmq/rabbitmq-management/commit/21ca6584ea01920b9a5968022f02bdbac6cad6db))
 * Bump stats incremention timeouts ([`82cd3310`](https://github.com/rabbitmq/rabbitmq-management/commit/82cd3310d4cf1a3109a57ea470a9f4ba04781ff9))
 * Support both python2 and python2.7 in this test ([`c77136ef`](https://github.com/rabbitmq/rabbitmq-management/commit/c77136eff96f7a8b6d5307c65ce39f57bb1e6947))
 * Wait longer for stats here ([`90a7e85c`](https://github.com/rabbitmq/rabbitmq-management/commit/90a7e85c7cd039adf7d9784c3c6f23659789b6c8))
@@ -219,9 +220,9 @@ Commits since `v3.7.4-rc.4`:
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
-Commits since `v3.7.4-rc.4`:
+Commits since `v3.7.4`:
 
-* Update erlang.mk ([`93f08cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/93f08cfb40b7e02f6e5179d3b2f92f22cf71815d))
+* Take all hostnames from an `instancesSet` ([`d4a5141`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d4a51410b8f70c120657ad9923d9349d81edefcc))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
@@ -241,13 +242,7 @@ Commits since `v3.7.4-rc.4`:
 
 * Update erlang.mk ([`9bc4ffb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9bc4ffb04a10887e0447e616390966eebfc36f29))
 
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.4-rc.4`:
-
-* Update erlang.mk ([`3173d28`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3173d288bb4e8c34e466391b2fbaf0fac6b3a90c))
-
-# Changes since RabbitMQ 3.7.3
+# Changes since RabbitMQ 3.7.4
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -465,6 +460,7 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.3`:
 
+* Don't depend on transient metrics; use the same counter as everywhere else ([`21ca6584`](https://github.com/rabbitmq/rabbitmq-management/commit/21ca6584ea01920b9a5968022f02bdbac6cad6db))
 * Bump stats incremention timeouts ([`82cd3310`](https://github.com/rabbitmq/rabbitmq-management/commit/82cd3310d4cf1a3109a57ea470a9f4ba04781ff9))
 * Support both python2 and python2.7 in this test ([`c77136ef`](https://github.com/rabbitmq/rabbitmq-management/commit/c77136eff96f7a8b6d5307c65ce39f57bb1e6947))
 * Wait longer for stats here ([`90a7e85c`](https://github.com/rabbitmq/rabbitmq-management/commit/90a7e85c7cd039adf7d9784c3c6f23659789b6c8))
@@ -556,12 +552,9 @@ Commits since `v3.7.3`:
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
-Commits since `v3.7.3`:
+Commits since `v3.7.4`:
 
-* Update erlang.mk ([`93f08cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/93f08cfb40b7e02f6e5179d3b2f92f22cf71815d))
-* This mechanism should support randomized startup delay ([`05a9ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/05a9ea45e5ce131f60fec528143fec7b56ceb596))
-* Explain how to "install" and enable this plugin ([`3f77107`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3f771075d08722fd776fc6ff9e2ebdd98d0dcd79))
-* Update rabbitmq-components.mk ([`896b0d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/896b0d25bd5fcf2d442ed7c6c3b08fd59656493a))
+* Take all hostnames from an `instancesSet` ([`d4a5141`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d4a51410b8f70c120657ad9923d9349d81edefcc))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
@@ -589,14 +582,3 @@ Commits since `v3.7.3`:
 * Update erlang.mk ([`9bc4ffb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9bc4ffb04a10887e0447e616390966eebfc36f29))
 * Explain how to "install" this plugin ([`2caf8c8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2caf8c81cdc67635e3743c01129c93fd7b935103))
 * Update rabbitmq-components.mk ([`4980681`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/498068127559f46d408f2a6b85b6e2e22f260861))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.3`:
-
-* Update erlang.mk ([`3173d28`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3173d288bb4e8c34e466391b2fbaf0fac6b3a90c))
-* Add package changelog entries for 3.7.4-rc.4 ([`6d86eff`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6d86eff268233854a2158c3d9324a3f3537655bc))
-* Add package changelog entries for 3.7.4-rc.3 ([`2dc8b05`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2dc8b059bcead14462749e24a7cc555af6a4c32d))
-* Add package changelog entries for 3.7.4-rc.2 ([`fa96b37`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fa96b37d35b53108cad6f528034a49c4d2284f4e))
-* Add package changelog entries for 3.7.4-rc.1 ([`114478b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/114478b68515f3de7efbf0013d75f8047c988de9))
-* Update rabbitmq-components.mk ([`a9804e9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a9804e99871281d665a9c2de4fbc34af59708485))
