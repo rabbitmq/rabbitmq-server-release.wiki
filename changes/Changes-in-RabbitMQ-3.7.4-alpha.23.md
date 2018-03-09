@@ -222,6 +222,8 @@ Commits since `v3.7.4-rc.4`:
 
 Commits since `v3.7.4`:
 
+* Explain test prerequisites ([`d854598`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d854598e859b5e15e854abaf53f10caafa2da1cb))
+* integration_SUITE: Initial cluster formation testsuite ([`320b29b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/320b29babd0ff55852813776484c6e25290a7e64))
 * Take all hostnames from an `instancesSet` ([`d4a5141`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d4a51410b8f70c120657ad9923d9349d81edefcc))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
@@ -554,6 +556,8 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.4`:
 
+* Explain test prerequisites ([`d854598`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d854598e859b5e15e854abaf53f10caafa2da1cb))
+* integration_SUITE: Initial cluster formation testsuite ([`320b29b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/320b29babd0ff55852813776484c6e25290a7e64))
 * Take all hostnames from an `instancesSet` ([`d4a5141`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d4a51410b8f70c120657ad9923d9349d81edefcc))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
