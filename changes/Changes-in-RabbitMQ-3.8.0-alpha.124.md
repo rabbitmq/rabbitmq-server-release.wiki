@@ -597,6 +597,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Explain test prerequisites ([`937b196`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/937b1968c25802613389243a0ce7436fe3a96a7e))
+* integration_SUITE: Initial cluster formation testsuite ([`9145c23`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9145c234af0c1a9a6ece24f2cd525af326c8dfbd))
 * Take all hostnames from an `instancesSet` ([`770b0f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/770b0f5cb601fa0cc26f24054c1678a5baf31284))
 * Update erlang.mk ([`6986aca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6986aca86a9210de144d12eb739f20f6397c8a45))
 * This mechanism should support randomized startup delay ([`82d5517`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/82d5517fdc129b10a46c9b0fc7ad25674d8e1a31))
@@ -1318,6 +1320,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Explain test prerequisites ([`937b196`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/937b1968c25802613389243a0ce7436fe3a96a7e))
+* integration_SUITE: Initial cluster formation testsuite ([`9145c23`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9145c234af0c1a9a6ece24f2cd525af326c8dfbd))
 * Take all hostnames from an `instancesSet` ([`770b0f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/770b0f5cb601fa0cc26f24054c1678a5baf31284))
 * Update erlang.mk ([`6986aca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6986aca86a9210de144d12eb739f20f6397c8a45))
 * This mechanism should support randomized startup delay ([`82d5517`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/82d5517fdc129b10a46c9b0fc7ad25674d8e1a31))
