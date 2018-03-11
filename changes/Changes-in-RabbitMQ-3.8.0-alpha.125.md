@@ -567,6 +567,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Compute API endpoint TLD from configured region ([`23dd3a6`](https://github.com/rabbitmq/rabbitmq-aws/commit/23dd3a6dc23b684e3fe7c7bd07ee61367efc6a7c))
 * Update erlang.mk ([`dcad62c`](https://github.com/rabbitmq/rabbitmq-aws/commit/dcad62c3e087296f47ac476af7f5434dc694c8e6))
 * Update rabbitmq-components.mk ([`d8b8fb8`](https://github.com/rabbitmq/rabbitmq-aws/commit/d8b8fb8589bb1ba6a532e69305c285bb32c3a99d))
 * Update rabbitmq-components.mk ([`c7cf7e0`](https://github.com/rabbitmq/rabbitmq-aws/commit/c7cf7e048fedfa1ea2a46cc1ea2d7173da122bb5))
@@ -1290,6 +1291,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Compute API endpoint TLD from configured region ([`23dd3a6`](https://github.com/rabbitmq/rabbitmq-aws/commit/23dd3a6dc23b684e3fe7c7bd07ee61367efc6a7c))
 * Update erlang.mk ([`dcad62c`](https://github.com/rabbitmq/rabbitmq-aws/commit/dcad62c3e087296f47ac476af7f5434dc694c8e6))
 * Update rabbitmq-components.mk ([`d8b8fb8`](https://github.com/rabbitmq/rabbitmq-aws/commit/d8b8fb8589bb1ba6a532e69305c285bb32c3a99d))
 * Update rabbitmq-components.mk ([`c7cf7e0`](https://github.com/rabbitmq/rabbitmq-aws/commit/c7cf7e048fedfa1ea2a46cc1ea2d7173da122bb5))
