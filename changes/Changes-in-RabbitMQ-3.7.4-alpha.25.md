@@ -208,9 +208,9 @@ Commits since `v3.7.4-rc.4`:
 
 ## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
 
-Commits since `v3.7.4-rc.4`:
+Commits since `v3.7.4`:
 
-* Update erlang.mk ([`575c57e`](https://github.com/rabbitmq/rabbitmq-aws/commit/575c57e4a46fed908667181dee63a9808cd25420))
+* Compute API endpoint TLD from configured region ([`7a7160f`](https://github.com/rabbitmq/rabbitmq-aws/commit/7a7160fbabf98f05c6d7f6c7d39ba8a7b1f1678b))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
@@ -539,10 +539,9 @@ Commits since `v3.7.3`:
 
 ## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
 
-Commits since `v3.7.3`:
+Commits since `v3.7.4`:
 
-* Update erlang.mk ([`575c57e`](https://github.com/rabbitmq/rabbitmq-aws/commit/575c57e4a46fed908667181dee63a9808cd25420))
-* Update rabbitmq-components.mk ([`ddfee2b`](https://github.com/rabbitmq/rabbitmq-aws/commit/ddfee2b44fd7217274194e3d0e2a564ca6e48f6c))
+* Compute API endpoint TLD from configured region ([`7a7160f`](https://github.com/rabbitmq/rabbitmq-aws/commit/7a7160fbabf98f05c6d7f6c7d39ba8a7b1f1678b))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
