@@ -194,6 +194,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Explain how to override LDAP server port for running tests locally ([`3c582d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3c582d1eb410e0bd746915a2e774b451477d6366))
+* Correct target directory path in Vagrantfile ([`5e9b56d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5e9b56ddf0c5a4fdc32c7a5fc3d800a4233199b8))
+* A more sensible TESTING.md ([`a3ea113`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3ea113bd3bf7bbdeb9e0609b0494c5e8908647c))
+* README-tests.md => TESTING.md ([`c7b68f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c7b68f059f2843c054dd663e1287289ad9ed5158))
 * Update erlang.mk ([`177ff3b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/177ff3b6686f86883d308ed075380529cdbe18d1))
 * Update rabbitmq-components.mk ([`4a7a279`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4a7a279bddf919b3e2dcc24d06c4a0231e53e6f9))
 * Update rabbitmq-components.mk ([`b61a952`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b61a952380deb1fa7e1a0d0d02f9ad8a6d9c043a))
@@ -917,6 +921,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Explain how to override LDAP server port for running tests locally ([`3c582d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3c582d1eb410e0bd746915a2e774b451477d6366))
+* Correct target directory path in Vagrantfile ([`5e9b56d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5e9b56ddf0c5a4fdc32c7a5fc3d800a4233199b8))
+* A more sensible TESTING.md ([`a3ea113`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3ea113bd3bf7bbdeb9e0609b0494c5e8908647c))
+* README-tests.md => TESTING.md ([`c7b68f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c7b68f059f2843c054dd663e1287289ad9ed5158))
 * Update erlang.mk ([`177ff3b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/177ff3b6686f86883d308ed075380529cdbe18d1))
 * Update rabbitmq-components.mk ([`4a7a279`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4a7a279bddf919b3e2dcc24d06c4a0231e53e6f9))
 * Update rabbitmq-components.mk ([`b61a952`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b61a952380deb1fa7e1a0d0d02f9ad8a6d9c043a))
