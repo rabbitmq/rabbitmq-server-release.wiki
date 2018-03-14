@@ -1,5 +1,11 @@
 # Changes since RabbitMQ 3.7.4
 
+## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
+
+Commits since `v3.7.4`:
+
+* One more doco example ([`c82c0bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c82c0bc30f7e6dde6c1c9c3362c1099fc15a8d80))
+
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
 Commits since `v3.7.4`:
@@ -31,6 +37,12 @@ Commits since `v3.7.4`:
 * Take all hostnames from an `instancesSet` ([`d4a5141`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d4a51410b8f70c120657ad9923d9349d81edefcc))
 
 # Changes since RabbitMQ 3.7.4
+
+## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
+
+Commits since `v3.7.4`:
+
+* One more doco example ([`c82c0bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c82c0bc30f7e6dde6c1c9c3362c1099fc15a8d80))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
