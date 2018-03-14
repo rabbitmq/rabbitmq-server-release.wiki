@@ -1,0 +1,59 @@
+# Changes since RabbitMQ 3.7.4
+
+## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
+
+Commits since `v3.7.4`:
+
+* Correct target directory path in Vagrantfile ([`96988c6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/96988c6b2c6b12fb8c684f283b53550d9969ad57))
+* A more sensible TESTING.md ([`a86b412`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a86b41219939bd347ba888624dca26a00009a626))
+* README-tests.md => TESTING.md ([`0c1f7e3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0c1f7e3a7d7688962d26419d57dde246633b2443))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.4`:
+
+* Don't depend on transient metrics; use the same counter as everywhere else ([`21ca6584`](https://github.com/rabbitmq/rabbitmq-management/commit/21ca6584ea01920b9a5968022f02bdbac6cad6db))
+
+## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
+
+Commits since `v3.7.4`:
+
+* Compute API endpoint TLD from configured region ([`7a7160f`](https://github.com/rabbitmq/rabbitmq-aws/commit/7a7160fbabf98f05c6d7f6c7d39ba8a7b1f1678b))
+
+## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
+
+Commits since `v3.7.4`:
+
+* Explain test prerequisites ([`d854598`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d854598e859b5e15e854abaf53f10caafa2da1cb))
+* integration_SUITE: Initial cluster formation testsuite ([`320b29b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/320b29babd0ff55852813776484c6e25290a7e64))
+* Take all hostnames from an `instancesSet` ([`d4a5141`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d4a51410b8f70c120657ad9923d9349d81edefcc))
+
+# Changes since RabbitMQ 3.7.4
+
+## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
+
+Commits since `v3.7.4`:
+
+* Correct target directory path in Vagrantfile ([`96988c6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/96988c6b2c6b12fb8c684f283b53550d9969ad57))
+* A more sensible TESTING.md ([`a86b412`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a86b41219939bd347ba888624dca26a00009a626))
+* README-tests.md => TESTING.md ([`0c1f7e3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0c1f7e3a7d7688962d26419d57dde246633b2443))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.4`:
+
+* Don't depend on transient metrics; use the same counter as everywhere else ([`21ca6584`](https://github.com/rabbitmq/rabbitmq-management/commit/21ca6584ea01920b9a5968022f02bdbac6cad6db))
+
+## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
+
+Commits since `v3.7.4`:
+
+* Compute API endpoint TLD from configured region ([`7a7160f`](https://github.com/rabbitmq/rabbitmq-aws/commit/7a7160fbabf98f05c6d7f6c7d39ba8a7b1f1678b))
+
+## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
+
+Commits since `v3.7.4`:
+
+* Explain test prerequisites ([`d854598`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d854598e859b5e15e854abaf53f10caafa2da1cb))
+* integration_SUITE: Initial cluster formation testsuite ([`320b29b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/320b29babd0ff55852813776484c6e25290a7e64))
+* Take all hostnames from an `instancesSet` ([`d4a5141`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d4a51410b8f70c120657ad9923d9349d81edefcc))
