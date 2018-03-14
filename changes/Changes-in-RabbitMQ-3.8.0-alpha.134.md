@@ -195,11 +195,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Timeouts are in milliseconds ([`5930962`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5930962466fd3a11c19fc63015340a8f4f34a26c))
 * Recreate LDAP connection and retry on all TCP socket errors ([`04453cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/04453cd417b32d113173e36034a34467e79d7bc5))
 * Explain how to override LDAP server port for running tests locally ([`3c582d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3c582d1eb410e0bd746915a2e774b451477d6366))
 * Correct target directory path in Vagrantfile ([`5e9b56d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5e9b56ddf0c5a4fdc32c7a5fc3d800a4233199b8))
 * A more sensible TESTING.md ([`a3ea113`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3ea113bd3bf7bbdeb9e0609b0494c5e8908647c))
 * README-tests.md => TESTING.md ([`c7b68f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c7b68f059f2843c054dd663e1287289ad9ed5158))
+* Change idle_timeout default to 300 seconds ([`8c0aafe`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8c0aafe3cc2053edbd83a4603ff0de54b6aced67))
 * Update erlang.mk ([`177ff3b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/177ff3b6686f86883d308ed075380529cdbe18d1))
 * Update rabbitmq-components.mk ([`4a7a279`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4a7a279bddf919b3e2dcc24d06c4a0231e53e6f9))
 * Update rabbitmq-components.mk ([`b61a952`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b61a952380deb1fa7e1a0d0d02f9ad8a6d9c043a))
@@ -628,6 +630,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Makefile: Load Erlang.mk early plugins ([`ab79002`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ab790027e7b83f5cfa29423dcd9759456447365b))
 * Update erlang.mk ([`018b1a0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/018b1a0192f86ad4fed5bac39800a780b9f02318))
 * Explain how to "install" this plugin ([`784c8c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/784c8c03beaa7dd2bacfa2b8b611bd814b7b36da))
 * Add more Cuttlefish schema tests ([`028b1d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/028b1d7ebbcc83337146524f13fe381074bd001a))
@@ -682,6 +685,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Makefile: Load Erlang.mk early plugins ([`f3b17a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f3b17a78a35d16eb3ea1e9ef6cad78ff38bd1fc6))
 * Update erlang.mk ([`83ad2be`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/83ad2bef627549ba2193610d7690f0984a706525))
 * Explain how to "install" this plugin ([`f5e8b73`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f5e8b734b70211489807d593c5cb061773bf0bfb))
 * Update rabbitmq-components.mk ([`a94115c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a94115cce59eaae9250d4b95f7e723c8304d2779))
@@ -924,11 +928,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Timeouts are in milliseconds ([`5930962`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5930962466fd3a11c19fc63015340a8f4f34a26c))
 * Recreate LDAP connection and retry on all TCP socket errors ([`04453cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/04453cd417b32d113173e36034a34467e79d7bc5))
 * Explain how to override LDAP server port for running tests locally ([`3c582d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3c582d1eb410e0bd746915a2e774b451477d6366))
 * Correct target directory path in Vagrantfile ([`5e9b56d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5e9b56ddf0c5a4fdc32c7a5fc3d800a4233199b8))
 * A more sensible TESTING.md ([`a3ea113`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3ea113bd3bf7bbdeb9e0609b0494c5e8908647c))
 * README-tests.md => TESTING.md ([`c7b68f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c7b68f059f2843c054dd663e1287289ad9ed5158))
+* Change idle_timeout default to 300 seconds ([`8c0aafe`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8c0aafe3cc2053edbd83a4603ff0de54b6aced67))
 * Update erlang.mk ([`177ff3b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/177ff3b6686f86883d308ed075380529cdbe18d1))
 * Update rabbitmq-components.mk ([`4a7a279`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4a7a279bddf919b3e2dcc24d06c4a0231e53e6f9))
 * Update rabbitmq-components.mk ([`b61a952`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b61a952380deb1fa7e1a0d0d02f9ad8a6d9c043a))
@@ -1358,6 +1364,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Makefile: Load Erlang.mk early plugins ([`ab79002`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ab790027e7b83f5cfa29423dcd9759456447365b))
 * Update erlang.mk ([`018b1a0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/018b1a0192f86ad4fed5bac39800a780b9f02318))
 * Explain how to "install" this plugin ([`784c8c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/784c8c03beaa7dd2bacfa2b8b611bd814b7b36da))
 * Add more Cuttlefish schema tests ([`028b1d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/028b1d7ebbcc83337146524f13fe381074bd001a))
@@ -1412,6 +1419,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Makefile: Load Erlang.mk early plugins ([`f3b17a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f3b17a78a35d16eb3ea1e9ef6cad78ff38bd1fc6))
 * Update erlang.mk ([`83ad2be`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/83ad2bef627549ba2193610d7690f0984a706525))
 * Explain how to "install" this plugin ([`f5e8b73`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f5e8b734b70211489807d593c5cb061773bf0bfb))
 * Update rabbitmq-components.mk ([`a94115c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a94115cce59eaae9250d4b95f7e723c8304d2779))
