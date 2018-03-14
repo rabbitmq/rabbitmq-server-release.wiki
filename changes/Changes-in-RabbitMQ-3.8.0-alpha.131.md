@@ -160,6 +160,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* One more doco example ([`1b8acc5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1b8acc5dfd7b5224cbf1d66bc94f93679fcd88a1))
 * Update erlang.mk ([`40adc83`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/40adc83c0a0a989993d901e03f66a64147e6346e))
 * Use gen_server instead of gen_server2 for caches ([`1935427`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/19354274f641b669abeed0c2f619c1eadd049a89))
 * Update rabbitmq-components.mk ([`618dd8f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/618dd8f2c8cb3496555b9285b86237a15314c11b))
@@ -888,6 +889,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* One more doco example ([`1b8acc5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1b8acc5dfd7b5224cbf1d66bc94f93679fcd88a1))
 * Update erlang.mk ([`40adc83`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/40adc83c0a0a989993d901e03f66a64147e6346e))
 * Use gen_server instead of gen_server2 for caches ([`1935427`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/19354274f641b669abeed0c2f619c1eadd049a89))
 * Update rabbitmq-components.mk ([`618dd8f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/618dd8f2c8cb3496555b9285b86237a15314c11b))
