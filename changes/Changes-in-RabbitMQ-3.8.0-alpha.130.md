@@ -194,6 +194,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Recreate LDAP connection and retry on all TCP socket errors ([`04453cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/04453cd417b32d113173e36034a34467e79d7bc5))
 * Explain how to override LDAP server port for running tests locally ([`3c582d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3c582d1eb410e0bd746915a2e774b451477d6366))
 * Correct target directory path in Vagrantfile ([`5e9b56d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5e9b56ddf0c5a4fdc32c7a5fc3d800a4233199b8))
 * A more sensible TESTING.md ([`a3ea113`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3ea113bd3bf7bbdeb9e0609b0494c5e8908647c))
@@ -921,6 +922,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Recreate LDAP connection and retry on all TCP socket errors ([`04453cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/04453cd417b32d113173e36034a34467e79d7bc5))
 * Explain how to override LDAP server port for running tests locally ([`3c582d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3c582d1eb410e0bd746915a2e774b451477d6366))
 * Correct target directory path in Vagrantfile ([`5e9b56d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5e9b56ddf0c5a4fdc32c7a5fc3d800a4233199b8))
 * A more sensible TESTING.md ([`a3ea113`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3ea113bd3bf7bbdeb9e0609b0494c5e8908647c))
