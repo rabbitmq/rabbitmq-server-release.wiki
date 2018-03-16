@@ -1,5 +1,17 @@
 # Changes since RabbitMQ 3.7.4
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.4`:
+
+* Check process before getting amqp_params ([`b220b4a`](https://github.com/rabbitmq/rabbitmq-common/commit/b220b4acbdda80bdc72d6ba0081c83213996c030))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.4`:
+
+* Check process before getting amqp_params ([`5b5b06be3`](https://github.com/rabbitmq/rabbitmq-server/commit/5b5b06be3b9dde1032d366744da653acbb444b61))
+
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
 Commits since `v3.7.4`:
@@ -37,6 +49,18 @@ Commits since `v3.7.4`:
 * Take all hostnames from an `instancesSet` ([`d4a5141`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d4a51410b8f70c120657ad9923d9349d81edefcc))
 
 # Changes since RabbitMQ 3.7.4
+
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.4`:
+
+* Check process before getting amqp_params ([`b220b4a`](https://github.com/rabbitmq/rabbitmq-common/commit/b220b4acbdda80bdc72d6ba0081c83213996c030))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.4`:
+
+* Check process before getting amqp_params ([`5b5b06be3`](https://github.com/rabbitmq/rabbitmq-server/commit/5b5b06be3b9dde1032d366744da653acbb444b61))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
