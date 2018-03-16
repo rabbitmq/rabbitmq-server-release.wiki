@@ -10,6 +10,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Add special case in handle_other for normal TCP port exit ([`fbddd66e9`](https://github.com/rabbitmq/rabbitmq-server/commit/fbddd66e964eaca136b8e3f147df7b9f3790fdce))
 * Wording, compile from scratch ([`0e57c034e`](https://github.com/rabbitmq/rabbitmq-server/commit/0e57c034e31fe7f5ad6f05f144afa38f24a0676d))
 * Make error message when refusing to delete non-empty message less radical. ([`e06da65ff`](https://github.com/rabbitmq/rabbitmq-server/commit/e06da65ff3f25ad622fcf777b0a8a146d2bcddbd))
 * Force-delete queues, which have no live master or slave processes. ([`97db801ae`](https://github.com/rabbitmq/rabbitmq-server/commit/97db801ae37b610b69c232e2333daa3f6ce75b61))
@@ -63,6 +64,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Add special case in handle_other for normal TCP port exit ([`fbddd66e9`](https://github.com/rabbitmq/rabbitmq-server/commit/fbddd66e964eaca136b8e3f147df7b9f3790fdce))
 * Wording, compile from scratch ([`0e57c034e`](https://github.com/rabbitmq/rabbitmq-server/commit/0e57c034e31fe7f5ad6f05f144afa38f24a0676d))
 * Make error message when refusing to delete non-empty message less radical. ([`e06da65ff`](https://github.com/rabbitmq/rabbitmq-server/commit/e06da65ff3f25ad622fcf777b0a8a146d2bcddbd))
 * Force-delete queues, which have no live master or slave processes. ([`97db801ae`](https://github.com/rabbitmq/rabbitmq-server/commit/97db801ae37b610b69c232e2333daa3f6ce75b61))
