@@ -10,6 +10,14 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Make is_booted function compatible with pre-3.7.4 remote nodes ([`4f3131053`](https://github.com/rabbitmq/rabbitmq-server/commit/4f3131053eb80d11787c4772e421507a653354cc))
+* Check that default vhost is started on all nodes after restart ([`5d88f5a40`](https://github.com/rabbitmq/rabbitmq-server/commit/5d88f5a4064d310333f2a1df6253a76dd2aaee04))
+* Compile from scratch ([`539ed2d97`](https://github.com/rabbitmq/rabbitmq-server/commit/539ed2d9708d70dd299d4e5cab4d61b7cb3157e9))
+* Include current node to the to-start list ([`fb0f71b3e`](https://github.com/rabbitmq/rabbitmq-server/commit/fb0f71b3e5523e7a0f0e4348d44cc14f0bc1ebdc))
+* Wording ([`06afc7fe3`](https://github.com/rabbitmq/rabbitmq-server/commit/06afc7fe367e2635221b96ec5081b811c5883211))
+* Clarify ([`b7a756c5e`](https://github.com/rabbitmq/rabbitmq-server/commit/b7a756c5ec573c88582a8a713920b762b1cb2d4c))
+* Test concurrent application start with no data. ([`854c89049`](https://github.com/rabbitmq/rabbitmq-server/commit/854c89049219d5c1cc954b952dd0f1305583f239))
+* Do not try to start a vhost supervisors on not fully booted nodes. ([`1aa737b71`](https://github.com/rabbitmq/rabbitmq-server/commit/1aa737b714595f219baf86bd2ddfe9bbf6730134))
 * Add special case in handle_other for normal TCP port exit ([`fbddd66e9`](https://github.com/rabbitmq/rabbitmq-server/commit/fbddd66e964eaca136b8e3f147df7b9f3790fdce))
 * Wording, compile from scratch ([`0e57c034e`](https://github.com/rabbitmq/rabbitmq-server/commit/0e57c034e31fe7f5ad6f05f144afa38f24a0676d))
 * Make error message when refusing to delete non-empty message less radical. ([`e06da65ff`](https://github.com/rabbitmq/rabbitmq-server/commit/e06da65ff3f25ad622fcf777b0a8a146d2bcddbd))
@@ -21,6 +29,12 @@ Commits since `v3.7.4`:
 Commits since `v3.7.4`:
 
 * One more doco example ([`c82c0bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c82c0bc30f7e6dde6c1c9c3362c1099fc15a8d80))
+
+## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
+
+Commits since `v3.7.4`:
+
+* README edits, references #65 ([`be097b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/be097b27f2436a4ba499699601ac6879577bfcb0))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
@@ -64,6 +78,14 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Make is_booted function compatible with pre-3.7.4 remote nodes ([`4f3131053`](https://github.com/rabbitmq/rabbitmq-server/commit/4f3131053eb80d11787c4772e421507a653354cc))
+* Check that default vhost is started on all nodes after restart ([`5d88f5a40`](https://github.com/rabbitmq/rabbitmq-server/commit/5d88f5a4064d310333f2a1df6253a76dd2aaee04))
+* Compile from scratch ([`539ed2d97`](https://github.com/rabbitmq/rabbitmq-server/commit/539ed2d9708d70dd299d4e5cab4d61b7cb3157e9))
+* Include current node to the to-start list ([`fb0f71b3e`](https://github.com/rabbitmq/rabbitmq-server/commit/fb0f71b3e5523e7a0f0e4348d44cc14f0bc1ebdc))
+* Wording ([`06afc7fe3`](https://github.com/rabbitmq/rabbitmq-server/commit/06afc7fe367e2635221b96ec5081b811c5883211))
+* Clarify ([`b7a756c5e`](https://github.com/rabbitmq/rabbitmq-server/commit/b7a756c5ec573c88582a8a713920b762b1cb2d4c))
+* Test concurrent application start with no data. ([`854c89049`](https://github.com/rabbitmq/rabbitmq-server/commit/854c89049219d5c1cc954b952dd0f1305583f239))
+* Do not try to start a vhost supervisors on not fully booted nodes. ([`1aa737b71`](https://github.com/rabbitmq/rabbitmq-server/commit/1aa737b714595f219baf86bd2ddfe9bbf6730134))
 * Add special case in handle_other for normal TCP port exit ([`fbddd66e9`](https://github.com/rabbitmq/rabbitmq-server/commit/fbddd66e964eaca136b8e3f147df7b9f3790fdce))
 * Wording, compile from scratch ([`0e57c034e`](https://github.com/rabbitmq/rabbitmq-server/commit/0e57c034e31fe7f5ad6f05f144afa38f24a0676d))
 * Make error message when refusing to delete non-empty message less radical. ([`e06da65ff`](https://github.com/rabbitmq/rabbitmq-server/commit/e06da65ff3f25ad622fcf777b0a8a146d2bcddbd))
@@ -75,6 +97,12 @@ Commits since `v3.7.4`:
 Commits since `v3.7.4`:
 
 * One more doco example ([`c82c0bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c82c0bc30f7e6dde6c1c9c3362c1099fc15a8d80))
+
+## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
+
+Commits since `v3.7.4`:
+
+* README edits, references #65 ([`be097b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/be097b27f2436a4ba499699601ac6879577bfcb0))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
