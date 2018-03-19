@@ -40,6 +40,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Timeouts are in milliseconds ([`9df989d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9df989d0cc302f30491bedd9ec5333eae7adc5d6))
+* Change idle_timeout default to 300 seconds ([`61a1682`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/61a1682669b638e5947f06deebdcac5c314ecbf2))
 * Recreate LDAP connection and retry on all TCP socket errors ([`ce033b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ce033b8c7828088549d0b1cf00b078d147af5e84))
 * Explain how to override LDAP server port for running tests locally ([`a6a5667`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a6a5667329937f50f65078f5b1c41e83d4facf61))
 * Correct target directory path in Vagrantfile ([`96988c6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/96988c6b2c6b12fb8c684f283b53550d9969ad57))
@@ -108,6 +110,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Timeouts are in milliseconds ([`9df989d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9df989d0cc302f30491bedd9ec5333eae7adc5d6))
+* Change idle_timeout default to 300 seconds ([`61a1682`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/61a1682669b638e5947f06deebdcac5c314ecbf2))
 * Recreate LDAP connection and retry on all TCP socket errors ([`ce033b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ce033b8c7828088549d0b1cf00b078d147af5e84))
 * Explain how to override LDAP server port for running tests locally ([`a6a5667`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a6a5667329937f50f65078f5b1c41e83d4facf61))
 * Correct target directory path in Vagrantfile ([`96988c6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/96988c6b2c6b12fb8c684f283b53550d9969ad57))
