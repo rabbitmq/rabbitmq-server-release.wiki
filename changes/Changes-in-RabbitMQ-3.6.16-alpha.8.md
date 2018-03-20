@@ -4,6 +4,8 @@
 
 Commits since `rabbitmq_v3_6_15`:
 
+* rabbitmq-early-test.mk: Start common_test node with `-hidden` ([`326851b`](https://github.com/rabbitmq/rabbitmq-common/commit/326851b4f67259c025987479a8e65fe2d9294dba))
+* rabbit_misc:is_process_alive(): Consider hidden nodes ([`dd32037`](https://github.com/rabbitmq/rabbitmq-common/commit/dd3203711b41a39a4a5f997db54091422e317eb3))
 * Update erlang.mk ([`9ff69ce`](https://github.com/rabbitmq/rabbitmq-common/commit/9ff69ce68b20682f8c78a919199f75b09d2095a5))
 * vm_memory_monitor: Fix spec of get_cached_process_memory_and_limit() ([`3995541`](https://github.com/rabbitmq/rabbitmq-common/commit/399554191d3ab5f992477b429e86aca9535a2920))
 * gen_server2: Document that terminate() doesn't return ([`fe02fc1`](https://github.com/rabbitmq/rabbitmq-common/commit/fe02fc15d4665d574edd9afd053dc421f9048279))
@@ -30,6 +32,15 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Add special case in handle_other for normal TCP port exit ([`4cae02d29`](https://github.com/rabbitmq/rabbitmq-server/commit/4cae02d29147898cd93f063e3dd3a4e4251f0474))
+* Fixes after cherry-picking delete-dead-queue ([`09e25a971`](https://github.com/rabbitmq/rabbitmq-server/commit/09e25a97120a242f0cf85ab3ea040d38bfd1b125))
+* Wording, compile from scratch ([`4a49b177f`](https://github.com/rabbitmq/rabbitmq-server/commit/4a49b177f5bffd1002d8069fcf7367be9b5e6c29))
+* Make error message when refusing to delete non-empty message less radical. ([`478259aff`](https://github.com/rabbitmq/rabbitmq-server/commit/478259aff4bd8973b86bf4d85044396cef7e486d))
+* Force-delete queues, which have no live master or slave processes. ([`6dbfcf506`](https://github.com/rabbitmq/rabbitmq-server/commit/6dbfcf5069d78591215d3e20883e4397e8a299e0))
+* In 3.6.x functions don't take the acting user argument ([`1e89e3d8c`](https://github.com/rabbitmq/rabbitmq-server/commit/1e89e3d8c7cd3b284f8cec44091e4569786f8fb9))
+* Wording ([`7fde17c10`](https://github.com/rabbitmq/rabbitmq-server/commit/7fde17c10d9456b248e11d567e30644d3ea9bca2))
+* Test that min-masters counts bound queues but not bindings ([`38f4f12b2`](https://github.com/rabbitmq/rabbitmq-server/commit/38f4f12b220d51e7719c84a60e730be2c9fab6cc))
+* Make min-masters locator count uniqueue queue names instead of bindings. ([`99f3fac80`](https://github.com/rabbitmq/rabbitmq-server/commit/99f3fac8005b83efa52d850fd32ef8afe125df15))
 * Update erlang.mk ([`a6e91e8eb`](https://github.com/rabbitmq/rabbitmq-server/commit/a6e91e8eb3a0b6203cfaad33a03444d889bf541b))
 * RABBITMQ_BASE is Windows only ([`e85f8188c`](https://github.com/rabbitmq/rabbitmq-server/commit/e85f8188c3022c3b294b8da5b9a38b0c89db9735))
 * Update rabbitmq-components.mk ([`3f2809a23`](https://github.com/rabbitmq/rabbitmq-server/commit/3f2809a2366c745713c2e82f0bc4107f803ac8df))
@@ -187,6 +198,8 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Increase stats waiting time in tests. ([`8e1ee505`](https://github.com/rabbitmq/rabbitmq-management/commit/8e1ee505c6c05793997c3ab512afad3104cd50cc))
+* Support both python2 and python2.7 in this test ([`0aea13f5`](https://github.com/rabbitmq/rabbitmq-management/commit/0aea13f5aab831bb9ffaf449775fab145dcf8015))
 * Add ha-promote-on-shutdown to policy definition fields ([`03745838`](https://github.com/rabbitmq/rabbitmq-management/commit/037458384cacf73599a8d7ca2f26c0ab973ee1bf))
 * Update erlang.mk ([`a5c3306b`](https://github.com/rabbitmq/rabbitmq-management/commit/a5c3306bf943ef51a4d2c6a72576dd5fb050bce2))
 * Manually backport #541 ([`2f463d3d`](https://github.com/rabbitmq/rabbitmq-management/commit/2f463d3d8410deaddf3e65651fa166a184f832a4))
@@ -291,6 +304,8 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* rabbitmq-early-test.mk: Start common_test node with `-hidden` ([`326851b`](https://github.com/rabbitmq/rabbitmq-common/commit/326851b4f67259c025987479a8e65fe2d9294dba))
+* rabbit_misc:is_process_alive(): Consider hidden nodes ([`dd32037`](https://github.com/rabbitmq/rabbitmq-common/commit/dd3203711b41a39a4a5f997db54091422e317eb3))
 * Update erlang.mk ([`9ff69ce`](https://github.com/rabbitmq/rabbitmq-common/commit/9ff69ce68b20682f8c78a919199f75b09d2095a5))
 * vm_memory_monitor: Fix spec of get_cached_process_memory_and_limit() ([`3995541`](https://github.com/rabbitmq/rabbitmq-common/commit/399554191d3ab5f992477b429e86aca9535a2920))
 * gen_server2: Document that terminate() doesn't return ([`fe02fc1`](https://github.com/rabbitmq/rabbitmq-common/commit/fe02fc15d4665d574edd9afd053dc421f9048279))
@@ -317,6 +332,15 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Add special case in handle_other for normal TCP port exit ([`4cae02d29`](https://github.com/rabbitmq/rabbitmq-server/commit/4cae02d29147898cd93f063e3dd3a4e4251f0474))
+* Fixes after cherry-picking delete-dead-queue ([`09e25a971`](https://github.com/rabbitmq/rabbitmq-server/commit/09e25a97120a242f0cf85ab3ea040d38bfd1b125))
+* Wording, compile from scratch ([`4a49b177f`](https://github.com/rabbitmq/rabbitmq-server/commit/4a49b177f5bffd1002d8069fcf7367be9b5e6c29))
+* Make error message when refusing to delete non-empty message less radical. ([`478259aff`](https://github.com/rabbitmq/rabbitmq-server/commit/478259aff4bd8973b86bf4d85044396cef7e486d))
+* Force-delete queues, which have no live master or slave processes. ([`6dbfcf506`](https://github.com/rabbitmq/rabbitmq-server/commit/6dbfcf5069d78591215d3e20883e4397e8a299e0))
+* In 3.6.x functions don't take the acting user argument ([`1e89e3d8c`](https://github.com/rabbitmq/rabbitmq-server/commit/1e89e3d8c7cd3b284f8cec44091e4569786f8fb9))
+* Wording ([`7fde17c10`](https://github.com/rabbitmq/rabbitmq-server/commit/7fde17c10d9456b248e11d567e30644d3ea9bca2))
+* Test that min-masters counts bound queues but not bindings ([`38f4f12b2`](https://github.com/rabbitmq/rabbitmq-server/commit/38f4f12b220d51e7719c84a60e730be2c9fab6cc))
+* Make min-masters locator count uniqueue queue names instead of bindings. ([`99f3fac80`](https://github.com/rabbitmq/rabbitmq-server/commit/99f3fac8005b83efa52d850fd32ef8afe125df15))
 * Update erlang.mk ([`a6e91e8eb`](https://github.com/rabbitmq/rabbitmq-server/commit/a6e91e8eb3a0b6203cfaad33a03444d889bf541b))
 * RABBITMQ_BASE is Windows only ([`e85f8188c`](https://github.com/rabbitmq/rabbitmq-server/commit/e85f8188c3022c3b294b8da5b9a38b0c89db9735))
 * Update rabbitmq-components.mk ([`3f2809a23`](https://github.com/rabbitmq/rabbitmq-server/commit/3f2809a2366c745713c2e82f0bc4107f803ac8df))
@@ -474,6 +498,8 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Increase stats waiting time in tests. ([`8e1ee505`](https://github.com/rabbitmq/rabbitmq-management/commit/8e1ee505c6c05793997c3ab512afad3104cd50cc))
+* Support both python2 and python2.7 in this test ([`0aea13f5`](https://github.com/rabbitmq/rabbitmq-management/commit/0aea13f5aab831bb9ffaf449775fab145dcf8015))
 * Add ha-promote-on-shutdown to policy definition fields ([`03745838`](https://github.com/rabbitmq/rabbitmq-management/commit/037458384cacf73599a8d7ca2f26c0ab973ee1bf))
 * Update erlang.mk ([`a5c3306b`](https://github.com/rabbitmq/rabbitmq-management/commit/a5c3306bf943ef51a4d2c6a72576dd5fb050bce2))
 * Manually backport #541 ([`2f463d3d`](https://github.com/rabbitmq/rabbitmq-management/commit/2f463d3d8410deaddf3e65651fa166a184f832a4))
