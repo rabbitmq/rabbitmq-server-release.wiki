@@ -40,6 +40,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Ninja fix for #86 ([`a88e47b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a88e47bba8a84534052b91b6418b4e00ae3f0f41))
 * Timeouts are in milliseconds ([`9df989d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9df989d0cc302f30491bedd9ec5333eae7adc5d6))
 * Change idle_timeout default to 300 seconds ([`61a1682`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/61a1682669b638e5947f06deebdcac5c314ecbf2))
 * Recreate LDAP connection and retry on all TCP socket errors ([`ce033b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ce033b8c7828088549d0b1cf00b078d147af5e84))
@@ -64,6 +65,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Makefile: Load Erlang.mk early plugins ([`e2d11ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e2d11ec57a1f8296d4422d7539b3da2ea70b363b))
 * Explain test prerequisites ([`d854598`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d854598e859b5e15e854abaf53f10caafa2da1cb))
 * integration_SUITE: Initial cluster formation testsuite ([`320b29b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/320b29babd0ff55852813776484c6e25290a7e64))
 * Take all hostnames from an `instancesSet` ([`d4a5141`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d4a51410b8f70c120657ad9923d9349d81edefcc))
@@ -110,6 +112,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Ninja fix for #86 ([`a88e47b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a88e47bba8a84534052b91b6418b4e00ae3f0f41))
 * Timeouts are in milliseconds ([`9df989d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9df989d0cc302f30491bedd9ec5333eae7adc5d6))
 * Change idle_timeout default to 300 seconds ([`61a1682`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/61a1682669b638e5947f06deebdcac5c314ecbf2))
 * Recreate LDAP connection and retry on all TCP socket errors ([`ce033b8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ce033b8c7828088549d0b1cf00b078d147af5e84))
@@ -134,6 +137,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Makefile: Load Erlang.mk early plugins ([`e2d11ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e2d11ec57a1f8296d4422d7539b3da2ea70b363b))
 * Explain test prerequisites ([`d854598`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d854598e859b5e15e854abaf53f10caafa2da1cb))
 * integration_SUITE: Initial cluster formation testsuite ([`320b29b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/320b29babd0ff55852813776484c6e25290a7e64))
 * Take all hostnames from an `instancesSet` ([`d4a5141`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d4a51410b8f70c120657ad9923d9349d81edefcc))
