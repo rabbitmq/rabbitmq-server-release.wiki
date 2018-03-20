@@ -2,36 +2,17 @@
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.7.3`:
+Commits since `v3.7.4-rc.4`:
 
 * rabbitmq-early-test.mk: Start common_test node with `-hidden` ([`72d555d`](https://github.com/rabbitmq/rabbitmq-common/commit/72d555d41495e7e8605e76e4d802bde11d3203f9))
 * rabbit_misc:is_process_alive(): Consider hidden nodes ([`0445471`](https://github.com/rabbitmq/rabbitmq-common/commit/04454710b67bcc16a375621fdaf52c5839a7e006))
+* Check process before getting amqp_params ([`b220b4a`](https://github.com/rabbitmq/rabbitmq-common/commit/b220b4acbdda80bdc72d6ba0081c83213996c030))
 * Revert "rabbitmq-early-test.mk: Start common_test node with `-hidden`" ([`7a05806`](https://github.com/rabbitmq/rabbitmq-common/commit/7a058063476aa04e18c895641e642406e7564db7))
 * rabbitmq-early-test.mk: Start common_test node with `-hidden` ([`4f9828b`](https://github.com/rabbitmq/rabbitmq-common/commit/4f9828b36f608e8fd97f49ed82d0c01f9aed6ce4))
 * Update erlang.mk ([`09e1324`](https://github.com/rabbitmq/rabbitmq-common/commit/09e1324400d20e72b86ee81d75e99dec97e0565b))
+* Update erlang.mk ([`6ad8854`](https://github.com/rabbitmq/rabbitmq-common/commit/6ad88544eed52592675ad689b1c3c92110071eaa))
 * Update erlang.mk ([`9ff69ce`](https://github.com/rabbitmq/rabbitmq-common/commit/9ff69ce68b20682f8c78a919199f75b09d2095a5))
 * Handle {ongoing_change_to, NewValue} responses from net_kernel:set_net_ticktime/2 ([`cf78ab8`](https://github.com/rabbitmq/rabbitmq-common/commit/cf78ab80653e1e5cfe06be79288f83d4cee5798e))
-* rabbit_net: Ignore Dialyzer warnings in socket_ends() and unwrap_socket() ([`0fd64d7`](https://github.com/rabbitmq/rabbitmq-common/commit/0fd64d76e28696977c716ee712631d176b594038))
-* Explicitly ignore return values we don't care about ([`27a7bd3`](https://github.com/rabbitmq/rabbitmq-common/commit/27a7bd3434b131eef268ff090dc2e70cc774a0c0))
-* lager_forwarder_backend: Fix spec of #state{} ([`9956655`](https://github.com/rabbitmq/rabbitmq-common/commit/995665520267e9122f82175826c842fcd36abe11))
-* rabbitmq-build.mk: Only add rabbitmq-cli to compiler path for plugins ([`774c80d`](https://github.com/rabbitmq/rabbitmq-common/commit/774c80d20383e53e2d81e9c69aa8c44ccf901d3c))
-* vm_memory_monitor: Fix spec of get_cached_process_memory_and_limit() ([`3995541`](https://github.com/rabbitmq/rabbitmq-common/commit/399554191d3ab5f992477b429e86aca9535a2920))
-* gen_server2: Document that terminate() doesn't return ([`fe02fc1`](https://github.com/rabbitmq/rabbitmq-common/commit/fe02fc15d4665d574edd9afd053dc421f9048279))
-* rabbit_core_metrics: Fix return values of several functions ([`5949072`](https://github.com/rabbitmq/rabbitmq-common/commit/5949072a7b06e37f260e8a640aa439b9db3feef2))
-* rabbit_log: Document that handle_damaged_io_system() doesn't return ([`874ebf0`](https://github.com/rabbitmq/rabbitmq-common/commit/874ebf07318aac14242b609fca90ea1a641ba2da))
-* rabbit_misc: Fix specs of rpc_call() and get_gc_info() ([`36c710e`](https://github.com/rabbitmq/rabbitmq-common/commit/36c710e23a07e4c6fdea66d108a75c033dabbfb0))
-* rabbit_heartbeat, rabbit_writer: system_terminate() doesn't return ([`6236426`](https://github.com/rabbitmq/rabbitmq-common/commit/623642617bb84e165e4a889c8e50bb9f58b3922e))
-* supervisor2: #state.dynamics can be 'undefined' ([`04203d5`](https://github.com/rabbitmq/rabbitmq-common/commit/04203d5b5d2768d80107c611619c437d50cc7f48))
-* Explicitly ignore return values we don't care about ([`07e1a97`](https://github.com/rabbitmq/rabbitmq-common/commit/07e1a977954cbea807137a477ac211cb4fc1c620))
-* worker_pool_worker: Fix set_timeout() specifications ([`1fa2945`](https://github.com/rabbitmq/rabbitmq-common/commit/1fa29459b11fba8b7f3bdc212657d6337f791c66))
-* app_utils: Document explicitly anonymous functions which throw exceptions ([`2eb13af`](https://github.com/rabbitmq/rabbitmq-common/commit/2eb13afbcc5f0c776bf4894ef4b963f128713458))
-* .gitignore: Ignore PLT files from Dialyzer ([`1026200`](https://github.com/rabbitmq/rabbitmq-common/commit/102620070dae3c79957e24b540f895f44670cf37))
-* ssl_compat: Restore Dialyzer attribute now that `code_version` works with it ([`babe732`](https://github.com/rabbitmq/rabbitmq-common/commit/babe7325fa51267aaece10dfa9b144b3817c15fb))
-* code_version: Handle `-dialyzer` attributes ([`1193862`](https://github.com/rabbitmq/rabbitmq-common/commit/1193862c8f4902041fc905f45e1cbd38a039dd14))
-* rabbitmq-tools.mk: Move `rabbitmq-components.mk`-related targets there ([`db1c752`](https://github.com/rabbitmq/rabbitmq-common/commit/db1c7529771de0df8cfb14f915d7c67a411e7581))
-* rabbitmq-components.mk: Compare branch names before updating `rabbitmq-components.mk` ([`2a9ff77`](https://github.com/rabbitmq/rabbitmq-common/commit/2a9ff773daa164f5f0f7ae79888104bb2928f9de))
-* Update cowboy to 2.2.2 ([`d16fbf0`](https://github.com/rabbitmq/rabbitmq-common/commit/d16fbf0e227e7aeb4bb94562ef378289cc66549e))
-* Revert "ssl_compat: Silence Dialyzer warning about ssl:connection_info/1" ([`bb75c3a`](https://github.com/rabbitmq/rabbitmq-common/commit/bb75c3aecbd0f9e4428a88d76969a58b6d63c411))
 * .gitignore: Ignore PLT files ([`3aa619e`](https://github.com/rabbitmq/rabbitmq-common/commit/3aa619e9ef81cfe6db0c776e6cd829ce234a7881))
 * rabbitmq-components.mk: Fix $(possible_base_rmq_ref) value ([`8bd8ce9`](https://github.com/rabbitmq/rabbitmq-common/commit/8bd8ce9151dfc85d7b82e54e4abf0fb9b963b05c))
 * Revert "Extend amqqueue record to include queue type" ([`e564cb3`](https://github.com/rabbitmq/rabbitmq-common/commit/e564cb3922215a562314c4f1edaee8535ad3f8a0))
@@ -47,8 +28,21 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.4`:
 
+* Make is_booted function compatible with pre-3.7.4 remote nodes ([`fc8abae47`](https://github.com/rabbitmq/rabbitmq-server/commit/fc8abae47427eb9ae4347177cc23dd9d4e10ba35))
+* Check that default vhost is started on all nodes after restart ([`92df428dd`](https://github.com/rabbitmq/rabbitmq-server/commit/92df428dd6f46aaf6ed69ffa9f79da37ed8aefe5))
+* Compile from scratch ([`117ad73be`](https://github.com/rabbitmq/rabbitmq-server/commit/117ad73be2557e93bb9cc9bbe123337aaa98c192))
+* Include current node to the to-start list ([`1ef32474b`](https://github.com/rabbitmq/rabbitmq-server/commit/1ef32474b0bd414e157411df17744f5fc7e3e5a6))
+* Wording ([`a4cb92a27`](https://github.com/rabbitmq/rabbitmq-server/commit/a4cb92a27dd93903417e2de59abb9bb9dff77571))
+* Clarify ([`f14bf763e`](https://github.com/rabbitmq/rabbitmq-server/commit/f14bf763ebdff5524d43e214ef9ced817939e088))
+* Test concurrent application start with no data. ([`8b6d0ef74`](https://github.com/rabbitmq/rabbitmq-server/commit/8b6d0ef7450754d47335e6fd5267236b957a0870))
+* Do not try to start a vhost supervisors on not fully booted nodes. ([`52d0c1aed`](https://github.com/rabbitmq/rabbitmq-server/commit/52d0c1aed0d5b532765d6efd0ed92b393d821322))
+* Add special case in handle_other for normal TCP port exit ([`e8d492b75`](https://github.com/rabbitmq/rabbitmq-server/commit/e8d492b75e5c5f6c70f9ea8290a0c8a06362181a))
+* Wording, compile from scratch ([`b30ae2f90`](https://github.com/rabbitmq/rabbitmq-server/commit/b30ae2f90c27c52c4e9db5f3845d37e441c6e371))
+* Make error message when refusing to delete non-empty message less radical. ([`a82bdadc0`](https://github.com/rabbitmq/rabbitmq-server/commit/a82bdadc031bab0f607e5182a5b7325107386202))
+* Force-delete queues, which have no live master or slave processes. ([`3e7bd564b`](https://github.com/rabbitmq/rabbitmq-server/commit/3e7bd564bda36c1bbb9e3b59b61509d0982a88ec))
 * Test that min-masters counts bound queues but not bindings ([`660c2c414`](https://github.com/rabbitmq/rabbitmq-server/commit/660c2c414f0697355d16a068b96fa0284a5ff927))
 * Make min-masters locator count uniqueue queue names instead of bindings. ([`1d413eac8`](https://github.com/rabbitmq/rabbitmq-server/commit/1d413eac80c2adb6844b82c8ce57e21a04a55b04))
+* Check process before getting amqp_params ([`5b5b06be3`](https://github.com/rabbitmq/rabbitmq-server/commit/5b5b06be3b9dde1032d366744da653acbb444b61))
 * Update erlang.mk ([`3c5b279fc`](https://github.com/rabbitmq/rabbitmq-server/commit/3c5b279fcf5943e60efac551c9f0ee297d614d07))
 * Log a message when we fall back to randomized startup delay ([`92b1de663`](https://github.com/rabbitmq/rabbitmq-server/commit/92b1de6630d299415feb4fe863d5db0b06142e8d))
 * Correct generated randomized startup delay range key ([`a92f15030`](https://github.com/rabbitmq/rabbitmq-server/commit/a92f15030b7a5c8fd70fa4eb1da64ef23cc8f575))
@@ -177,6 +171,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* README edits, references #65 ([`8dacb2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8dacb2d22cc9b395cc8219d407a4d1e5bb731697))
 * Update erlang.mk ([`f9a0ba4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f9a0ba4c0b9be04b18f849920358838e0d6d6ee6))
 * Update rabbitmq-components.mk ([`f4a4c7e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f4a4c7e6a44a289e465203ba7a5a0a8893e31b45))
 * Update rabbitmq-components.mk ([`2ae3c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2ae3c81cfdd9a765f1019ac1a06793c734b0e224))
@@ -195,6 +190,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Ninja fix for #86 ([`075ad82`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/075ad823ada316c75e808f7e77396e668acaf9cc))
 * Timeouts are in milliseconds ([`5930962`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5930962466fd3a11c19fc63015340a8f4f34a26c))
 * Recreate LDAP connection and retry on all TCP socket errors ([`04453cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/04453cd417b32d113173e36034a34467e79d7bc5))
 * Explain how to override LDAP server port for running tests locally ([`3c582d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3c582d1eb410e0bd746915a2e774b451477d6366))
@@ -606,6 +602,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Makefile: Load Erlang.mk early plugins ([`05b0cf2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/05b0cf20ac1bdea9d662d346dd22e3362fef12ec))
 * Explain test prerequisites ([`937b196`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/937b1968c25802613389243a0ce7436fe3a96a7e))
 * integration_SUITE: Initial cluster formation testsuite ([`9145c23`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9145c234af0c1a9a6ece24f2cd525af326c8dfbd))
 * Take all hostnames from an `instancesSet` ([`770b0f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/770b0f5cb601fa0cc26f24054c1678a5baf31284))
@@ -739,10 +736,13 @@ Commits since `v3.7.3`:
 
 * rabbitmq-early-test.mk: Start common_test node with `-hidden` ([`72d555d`](https://github.com/rabbitmq/rabbitmq-common/commit/72d555d41495e7e8605e76e4d802bde11d3203f9))
 * rabbit_misc:is_process_alive(): Consider hidden nodes ([`0445471`](https://github.com/rabbitmq/rabbitmq-common/commit/04454710b67bcc16a375621fdaf52c5839a7e006))
+* Check process before getting amqp_params ([`b220b4a`](https://github.com/rabbitmq/rabbitmq-common/commit/b220b4acbdda80bdc72d6ba0081c83213996c030))
 * Revert "rabbitmq-early-test.mk: Start common_test node with `-hidden`" ([`7a05806`](https://github.com/rabbitmq/rabbitmq-common/commit/7a058063476aa04e18c895641e642406e7564db7))
 * rabbitmq-early-test.mk: Start common_test node with `-hidden` ([`4f9828b`](https://github.com/rabbitmq/rabbitmq-common/commit/4f9828b36f608e8fd97f49ed82d0c01f9aed6ce4))
 * Update erlang.mk ([`09e1324`](https://github.com/rabbitmq/rabbitmq-common/commit/09e1324400d20e72b86ee81d75e99dec97e0565b))
+* Update erlang.mk ([`6ad8854`](https://github.com/rabbitmq/rabbitmq-common/commit/6ad88544eed52592675ad689b1c3c92110071eaa))
 * Update erlang.mk ([`9ff69ce`](https://github.com/rabbitmq/rabbitmq-common/commit/9ff69ce68b20682f8c78a919199f75b09d2095a5))
+* Handle {ongoing_change_to, NewValue} responses from net_kernel:set_net_ticktime/2 ([`c8cf031`](https://github.com/rabbitmq/rabbitmq-common/commit/c8cf031b8f9e84ebca430a47d6f690b1947a6c37))
 * Handle {ongoing_change_to, NewValue} responses from net_kernel:set_net_ticktime/2 ([`cf78ab8`](https://github.com/rabbitmq/rabbitmq-common/commit/cf78ab80653e1e5cfe06be79288f83d4cee5798e))
 * rabbit_net: Ignore Dialyzer warnings in socket_ends() and unwrap_socket() ([`0fd64d7`](https://github.com/rabbitmq/rabbitmq-common/commit/0fd64d76e28696977c716ee712631d176b594038))
 * Explicitly ignore return values we don't care about ([`27a7bd3`](https://github.com/rabbitmq/rabbitmq-common/commit/27a7bd3434b131eef268ff090dc2e70cc774a0c0))
@@ -780,8 +780,21 @@ Commits since `v3.7.3`:
 
 Commits since `v3.7.4`:
 
+* Make is_booted function compatible with pre-3.7.4 remote nodes ([`fc8abae47`](https://github.com/rabbitmq/rabbitmq-server/commit/fc8abae47427eb9ae4347177cc23dd9d4e10ba35))
+* Check that default vhost is started on all nodes after restart ([`92df428dd`](https://github.com/rabbitmq/rabbitmq-server/commit/92df428dd6f46aaf6ed69ffa9f79da37ed8aefe5))
+* Compile from scratch ([`117ad73be`](https://github.com/rabbitmq/rabbitmq-server/commit/117ad73be2557e93bb9cc9bbe123337aaa98c192))
+* Include current node to the to-start list ([`1ef32474b`](https://github.com/rabbitmq/rabbitmq-server/commit/1ef32474b0bd414e157411df17744f5fc7e3e5a6))
+* Wording ([`a4cb92a27`](https://github.com/rabbitmq/rabbitmq-server/commit/a4cb92a27dd93903417e2de59abb9bb9dff77571))
+* Clarify ([`f14bf763e`](https://github.com/rabbitmq/rabbitmq-server/commit/f14bf763ebdff5524d43e214ef9ced817939e088))
+* Test concurrent application start with no data. ([`8b6d0ef74`](https://github.com/rabbitmq/rabbitmq-server/commit/8b6d0ef7450754d47335e6fd5267236b957a0870))
+* Do not try to start a vhost supervisors on not fully booted nodes. ([`52d0c1aed`](https://github.com/rabbitmq/rabbitmq-server/commit/52d0c1aed0d5b532765d6efd0ed92b393d821322))
+* Add special case in handle_other for normal TCP port exit ([`e8d492b75`](https://github.com/rabbitmq/rabbitmq-server/commit/e8d492b75e5c5f6c70f9ea8290a0c8a06362181a))
+* Wording, compile from scratch ([`b30ae2f90`](https://github.com/rabbitmq/rabbitmq-server/commit/b30ae2f90c27c52c4e9db5f3845d37e441c6e371))
+* Make error message when refusing to delete non-empty message less radical. ([`a82bdadc0`](https://github.com/rabbitmq/rabbitmq-server/commit/a82bdadc031bab0f607e5182a5b7325107386202))
+* Force-delete queues, which have no live master or slave processes. ([`3e7bd564b`](https://github.com/rabbitmq/rabbitmq-server/commit/3e7bd564bda36c1bbb9e3b59b61509d0982a88ec))
 * Test that min-masters counts bound queues but not bindings ([`660c2c414`](https://github.com/rabbitmq/rabbitmq-server/commit/660c2c414f0697355d16a068b96fa0284a5ff927))
 * Make min-masters locator count uniqueue queue names instead of bindings. ([`1d413eac8`](https://github.com/rabbitmq/rabbitmq-server/commit/1d413eac80c2adb6844b82c8ce57e21a04a55b04))
+* Check process before getting amqp_params ([`5b5b06be3`](https://github.com/rabbitmq/rabbitmq-server/commit/5b5b06be3b9dde1032d366744da653acbb444b61))
 * Update erlang.mk ([`3c5b279fc`](https://github.com/rabbitmq/rabbitmq-server/commit/3c5b279fcf5943e60efac551c9f0ee297d614d07))
 * Log a message when we fall back to randomized startup delay ([`92b1de663`](https://github.com/rabbitmq/rabbitmq-server/commit/92b1de6630d299415feb4fe863d5db0b06142e8d))
 * Correct generated randomized startup delay range key ([`a92f15030`](https://github.com/rabbitmq/rabbitmq-server/commit/a92f15030b7a5c8fd70fa4eb1da64ef23cc8f575))
@@ -910,6 +923,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* README edits, references #65 ([`8dacb2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8dacb2d22cc9b395cc8219d407a4d1e5bb731697))
 * Update erlang.mk ([`f9a0ba4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f9a0ba4c0b9be04b18f849920358838e0d6d6ee6))
 * Update rabbitmq-components.mk ([`f4a4c7e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f4a4c7e6a44a289e465203ba7a5a0a8893e31b45))
 * Update rabbitmq-components.mk ([`2ae3c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2ae3c81cfdd9a765f1019ac1a06793c734b0e224))
@@ -928,6 +942,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Ninja fix for #86 ([`075ad82`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/075ad823ada316c75e808f7e77396e668acaf9cc))
 * Timeouts are in milliseconds ([`5930962`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5930962466fd3a11c19fc63015340a8f4f34a26c))
 * Recreate LDAP connection and retry on all TCP socket errors ([`04453cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/04453cd417b32d113173e36034a34467e79d7bc5))
 * Explain how to override LDAP server port for running tests locally ([`3c582d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3c582d1eb410e0bd746915a2e774b451477d6366))
@@ -1340,6 +1355,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Makefile: Load Erlang.mk early plugins ([`05b0cf2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/05b0cf20ac1bdea9d662d346dd22e3362fef12ec))
 * Explain test prerequisites ([`937b196`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/937b1968c25802613389243a0ce7436fe3a96a7e))
 * integration_SUITE: Initial cluster formation testsuite ([`9145c23`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9145c234af0c1a9a6ece24f2cd525af326c8dfbd))
 * Take all hostnames from an `instancesSet` ([`770b0f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/770b0f5cb601fa0cc26f24054c1678a5baf31284))
