@@ -40,6 +40,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Make it possible to configure TLS options via auth_ldap.ssl_options ([`353bed5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/353bed5852ad9a010dcb015b881a9971feac479f))
+* Make it possible to configure group_lookup_base via new style config file ([`6828b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6828b45b20ea579e15fa066b28263face9b5f004))
 * Ninja fix for #86 ([`a88e47b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a88e47bba8a84534052b91b6418b4e00ae3f0f41))
 * Timeouts are in milliseconds ([`9df989d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9df989d0cc302f30491bedd9ec5333eae7adc5d6))
 * Change idle_timeout default to 300 seconds ([`61a1682`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/61a1682669b638e5947f06deebdcac5c314ecbf2))
@@ -112,6 +114,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Make it possible to configure TLS options via auth_ldap.ssl_options ([`353bed5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/353bed5852ad9a010dcb015b881a9971feac479f))
+* Make it possible to configure group_lookup_base via new style config file ([`6828b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6828b45b20ea579e15fa066b28263face9b5f004))
 * Ninja fix for #86 ([`a88e47b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a88e47bba8a84534052b91b6418b4e00ae3f0f41))
 * Timeouts are in milliseconds ([`9df989d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9df989d0cc302f30491bedd9ec5333eae7adc5d6))
 * Change idle_timeout default to 300 seconds ([`61a1682`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/61a1682669b638e5947f06deebdcac5c314ecbf2))
