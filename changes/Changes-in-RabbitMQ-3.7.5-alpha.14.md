@@ -10,6 +10,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Improve background_gc docs in example config files ([`5f7b7cd66`](https://github.com/rabbitmq/rabbitmq-server/commit/5f7b7cd66b9c0274e7b0b52494f320da7b5798fb))
 * Make is_booted function compatible with pre-3.7.4 remote nodes ([`4f3131053`](https://github.com/rabbitmq/rabbitmq-server/commit/4f3131053eb80d11787c4772e421507a653354cc))
 * Check that default vhost is started on all nodes after restart ([`5d88f5a40`](https://github.com/rabbitmq/rabbitmq-server/commit/5d88f5a4064d310333f2a1df6253a76dd2aaee04))
 * Compile from scratch ([`539ed2d97`](https://github.com/rabbitmq/rabbitmq-server/commit/539ed2d9708d70dd299d4e5cab4d61b7cb3157e9))
@@ -56,6 +57,12 @@ Commits since `v3.7.4`:
 Commits since `v3.7.4`:
 
 * Don't depend on transient metrics; use the same counter as everywhere else ([`21ca6584`](https://github.com/rabbitmq/rabbitmq-management/commit/21ca6584ea01920b9a5968022f02bdbac6cad6db))
+
+## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
+
+Commits since `v3.7.4`:
+
+* Add support for a listener configuration parameter that uses the cuttlefish ip datatype, and associated tests ([`080da9e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/080da9efe41c0fd0482dbdf209d07f75ba8a5ed0))
 
 ## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
 
@@ -84,6 +91,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Improve background_gc docs in example config files ([`5f7b7cd66`](https://github.com/rabbitmq/rabbitmq-server/commit/5f7b7cd66b9c0274e7b0b52494f320da7b5798fb))
 * Make is_booted function compatible with pre-3.7.4 remote nodes ([`4f3131053`](https://github.com/rabbitmq/rabbitmq-server/commit/4f3131053eb80d11787c4772e421507a653354cc))
 * Check that default vhost is started on all nodes after restart ([`5d88f5a40`](https://github.com/rabbitmq/rabbitmq-server/commit/5d88f5a4064d310333f2a1df6253a76dd2aaee04))
 * Compile from scratch ([`539ed2d97`](https://github.com/rabbitmq/rabbitmq-server/commit/539ed2d9708d70dd299d4e5cab4d61b7cb3157e9))
@@ -130,6 +138,12 @@ Commits since `v3.7.4`:
 Commits since `v3.7.4`:
 
 * Don't depend on transient metrics; use the same counter as everywhere else ([`21ca6584`](https://github.com/rabbitmq/rabbitmq-management/commit/21ca6584ea01920b9a5968022f02bdbac6cad6db))
+
+## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
+
+Commits since `v3.7.4`:
+
+* Add support for a listener configuration parameter that uses the cuttlefish ip datatype, and associated tests ([`080da9e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/080da9efe41c0fd0482dbdf209d07f75ba8a5ed0))
 
 ## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
 
