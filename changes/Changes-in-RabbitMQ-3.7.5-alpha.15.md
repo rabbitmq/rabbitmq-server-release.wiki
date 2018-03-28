@@ -64,6 +64,13 @@ Commits since `v3.7.4`:
 
 * Add support for a listener configuration parameter that uses the cuttlefish ip datatype, and associated tests ([`080da9e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/080da9efe41c0fd0482dbdf209d07f75ba8a5ed0))
 
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `v3.7.4`:
+
+* Remove an unused default key ([`bfb335d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bfb335d2ac54965f68cdc8b2aaa8af59dfb6ec51))
+* Begin updating schema tests ([`a360799`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a360799809eb554dd00b945b11372747a6fa2bee))
+
 ## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
 
 Commits since `v3.7.4`:
@@ -144,6 +151,13 @@ Commits since `v3.7.4`:
 Commits since `v3.7.4`:
 
 * Add support for a listener configuration parameter that uses the cuttlefish ip datatype, and associated tests ([`080da9e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/080da9efe41c0fd0482dbdf209d07f75ba8a5ed0))
+
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `v3.7.4`:
+
+* Remove an unused default key ([`bfb335d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bfb335d2ac54965f68cdc8b2aaa8af59dfb6ec51))
+* Begin updating schema tests ([`a360799`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a360799809eb554dd00b945b11372747a6fa2bee))
 
 ## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
 
