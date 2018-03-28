@@ -10,6 +10,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Remove a test that need reworking to be more predictable ([`75d5193a3`](https://github.com/rabbitmq/rabbitmq-server/commit/75d5193a3f5d32038e3a3af45cc77e82793bdfcf))
 * Improve background_gc docs in example config files ([`5f7b7cd66`](https://github.com/rabbitmq/rabbitmq-server/commit/5f7b7cd66b9c0274e7b0b52494f320da7b5798fb))
 * Make is_booted function compatible with pre-3.7.4 remote nodes ([`4f3131053`](https://github.com/rabbitmq/rabbitmq-server/commit/4f3131053eb80d11787c4772e421507a653354cc))
 * Check that default vhost is started on all nodes after restart ([`5d88f5a40`](https://github.com/rabbitmq/rabbitmq-server/commit/5d88f5a4064d310333f2a1df6253a76dd2aaee04))
@@ -98,6 +99,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Remove a test that need reworking to be more predictable ([`75d5193a3`](https://github.com/rabbitmq/rabbitmq-server/commit/75d5193a3f5d32038e3a3af45cc77e82793bdfcf))
 * Improve background_gc docs in example config files ([`5f7b7cd66`](https://github.com/rabbitmq/rabbitmq-server/commit/5f7b7cd66b9c0274e7b0b52494f320da7b5798fb))
 * Make is_booted function compatible with pre-3.7.4 remote nodes ([`4f3131053`](https://github.com/rabbitmq/rabbitmq-server/commit/4f3131053eb80d11787c4772e421507a653354cc))
 * Check that default vhost is started on all nodes after restart ([`5d88f5a40`](https://github.com/rabbitmq/rabbitmq-server/commit/5d88f5a4064d310333f2a1df6253a76dd2aaee04))
