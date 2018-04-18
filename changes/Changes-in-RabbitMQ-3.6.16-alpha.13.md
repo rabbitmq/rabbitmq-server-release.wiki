@@ -4,6 +4,9 @@
 
 Commits since `rabbitmq_v3_6_15`:
 
+* rabbitmq-tools.mk: New targets to print Git repoository URLs ([`4f4d4cb`](https://github.com/rabbitmq/rabbitmq-common/commit/4f4d4cbca026b740c4b50064a9bcc7e40a79014d))
+* Travis CI: Test against Erlang 20.3 instead of 20.1 ([`878b08c`](https://github.com/rabbitmq/rabbitmq-common/commit/878b08c8fc72375aa72208851a40bc93c794a475))
+* Travis CI: Don't send notifications for successful builds ([`6f7937d`](https://github.com/rabbitmq/rabbitmq-common/commit/6f7937d8a5ddc4e20ff89ddde2ebf5986353b40e))
 * rabbitmq-early-test.mk: Start common_test node with `-hidden` ([`326851b`](https://github.com/rabbitmq/rabbitmq-common/commit/326851b4f67259c025987479a8e65fe2d9294dba))
 * rabbit_misc:is_process_alive(): Consider hidden nodes ([`dd32037`](https://github.com/rabbitmq/rabbitmq-common/commit/dd3203711b41a39a4a5f997db54091422e317eb3))
 * Update erlang.mk ([`9ff69ce`](https://github.com/rabbitmq/rabbitmq-common/commit/9ff69ce68b20682f8c78a919199f75b09d2095a5))
@@ -62,6 +65,17 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Log this as a warning ([`5bb4894`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5bb489456d945ec47f73f09c1446006641e3ec51))
+* Extract a constant ([`2664993`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2664993dcb51c574bc8a9c1eae0fbbfd2824d643))
+* Handle gen_tcp errors here, too ([`6e06923`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6e069233888edebb6ed26cd9ecf67ea58dcfd9d0))
+* Retry LDAP operations on eldap reported connection errors ([`b87412f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b87412f766d1bc201bf8a59e8abd495299c722e8))
+* Timeouts are in milliseconds ([`e035247`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e035247e3f42e9298b921492dff9847e46050add))
+* Recreate LDAP connection and retry on all TCP socket errors ([`3cd96b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3cd96b4a482f59acc2e75a811f463e9619aa5d31))
+* Explain how to override LDAP server port for running tests locally ([`fb25aa5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fb25aa5fcd24ed52964d5b11742c1c475b653dde))
+* Hide LDAP error from clients ([`df43a55`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/df43a55fb7769106f9bfb1eb9391656da1efefa5))
+* Correct target directory path in Vagrantfile ([`c476e2f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c476e2f7d61958cb0d22cb5beb16dd747a0ec6ea))
+* A more sensible TESTING.md ([`684703f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/684703f080777d261d1129248e00838e56e6465f))
+* README-tests.md => TESTING.md ([`83116bb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/83116bb782bfeb76b3c6360857c721ea360d6b0c))
 * Update erlang.mk ([`a3aa096`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3aa096ffc46ea2daa224cfb359e21445d09552c))
 * Update rabbitmq-components.mk ([`50ae435`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/50ae435a79dd672e5fdd9ce5929517fb36eb82ca))
 * Update rabbitmq-components.mk ([`5bc22cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5bc22cb8aa8d7499096de9cc1e7e55ed309c0ba9))
@@ -116,6 +130,7 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Makefile: Do not hard-code the supposed name of GNU Make's executable ([`22cf606`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/22cf6066ed7b114f5f1b39d2fca96d48db3b858b))
 * Update erlang.mk ([`72ba82d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/72ba82d26e5a361af8fda5e3c87c134c26221f89))
 * Update rabbitmq-components.mk ([`d00ee7d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d00ee7dff3ab0bb254d7e67da05033fb50281b2b))
 * Update rabbitmq-components.mk ([`c7722dc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c7722dcc94b8591d1b4a8d154d00894ff2de809e))
@@ -304,6 +319,9 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* rabbitmq-tools.mk: New targets to print Git repoository URLs ([`4f4d4cb`](https://github.com/rabbitmq/rabbitmq-common/commit/4f4d4cbca026b740c4b50064a9bcc7e40a79014d))
+* Travis CI: Test against Erlang 20.3 instead of 20.1 ([`878b08c`](https://github.com/rabbitmq/rabbitmq-common/commit/878b08c8fc72375aa72208851a40bc93c794a475))
+* Travis CI: Don't send notifications for successful builds ([`6f7937d`](https://github.com/rabbitmq/rabbitmq-common/commit/6f7937d8a5ddc4e20ff89ddde2ebf5986353b40e))
 * rabbitmq-early-test.mk: Start common_test node with `-hidden` ([`326851b`](https://github.com/rabbitmq/rabbitmq-common/commit/326851b4f67259c025987479a8e65fe2d9294dba))
 * rabbit_misc:is_process_alive(): Consider hidden nodes ([`dd32037`](https://github.com/rabbitmq/rabbitmq-common/commit/dd3203711b41a39a4a5f997db54091422e317eb3))
 * Update erlang.mk ([`9ff69ce`](https://github.com/rabbitmq/rabbitmq-common/commit/9ff69ce68b20682f8c78a919199f75b09d2095a5))
@@ -362,6 +380,17 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Log this as a warning ([`5bb4894`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5bb489456d945ec47f73f09c1446006641e3ec51))
+* Extract a constant ([`2664993`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2664993dcb51c574bc8a9c1eae0fbbfd2824d643))
+* Handle gen_tcp errors here, too ([`6e06923`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6e069233888edebb6ed26cd9ecf67ea58dcfd9d0))
+* Retry LDAP operations on eldap reported connection errors ([`b87412f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b87412f766d1bc201bf8a59e8abd495299c722e8))
+* Timeouts are in milliseconds ([`e035247`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e035247e3f42e9298b921492dff9847e46050add))
+* Recreate LDAP connection and retry on all TCP socket errors ([`3cd96b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3cd96b4a482f59acc2e75a811f463e9619aa5d31))
+* Explain how to override LDAP server port for running tests locally ([`fb25aa5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fb25aa5fcd24ed52964d5b11742c1c475b653dde))
+* Hide LDAP error from clients ([`df43a55`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/df43a55fb7769106f9bfb1eb9391656da1efefa5))
+* Correct target directory path in Vagrantfile ([`c476e2f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c476e2f7d61958cb0d22cb5beb16dd747a0ec6ea))
+* A more sensible TESTING.md ([`684703f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/684703f080777d261d1129248e00838e56e6465f))
+* README-tests.md => TESTING.md ([`83116bb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/83116bb782bfeb76b3c6360857c721ea360d6b0c))
 * Update erlang.mk ([`a3aa096`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3aa096ffc46ea2daa224cfb359e21445d09552c))
 * Update rabbitmq-components.mk ([`50ae435`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/50ae435a79dd672e5fdd9ce5929517fb36eb82ca))
 * Update rabbitmq-components.mk ([`5bc22cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5bc22cb8aa8d7499096de9cc1e7e55ed309c0ba9))
@@ -416,6 +445,7 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Makefile: Do not hard-code the supposed name of GNU Make's executable ([`22cf606`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/22cf6066ed7b114f5f1b39d2fca96d48db3b858b))
 * Update erlang.mk ([`72ba82d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/72ba82d26e5a361af8fda5e3c87c134c26221f89))
 * Update rabbitmq-components.mk ([`d00ee7d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d00ee7dff3ab0bb254d7e67da05033fb50281b2b))
 * Update rabbitmq-components.mk ([`c7722dc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c7722dcc94b8591d1b4a8d154d00894ff2de809e))
