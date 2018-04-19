@@ -4,6 +4,7 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* rabbitmq-tools.mk: New targets to print Git repoository URLs ([`6b0f113`](https://github.com/rabbitmq/rabbitmq-common/commit/6b0f1138bb5c22c746833aed5c20e1b8aaf02f06))
 * Update erlang.mk ([`b3758d8`](https://github.com/rabbitmq/rabbitmq-common/commit/b3758d8bc953f9a463a1298ea562bf9ff379dae8))
 * rabbitmq-components.mk: Update other third-party dependencies ([`a4ab405`](https://github.com/rabbitmq/rabbitmq-common/commit/a4ab4053f0ab9579c1948150d6dbd10982274830))
 * rabbitmq-components.mk: Update Ranch to 1.5.0 ([`5937d68`](https://github.com/rabbitmq/rabbitmq-common/commit/5937d6841452891ac3141bc300b3216904d958a5))
@@ -971,6 +972,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-tools.mk: New targets to print Git repoository URLs ([`6b0f113`](https://github.com/rabbitmq/rabbitmq-common/commit/6b0f1138bb5c22c746833aed5c20e1b8aaf02f06))
 * Update erlang.mk ([`b3758d8`](https://github.com/rabbitmq/rabbitmq-common/commit/b3758d8bc953f9a463a1298ea562bf9ff379dae8))
 * rabbitmq-components.mk: Update other third-party dependencies ([`a4ab405`](https://github.com/rabbitmq/rabbitmq-common/commit/a4ab4053f0ab9579c1948150d6dbd10982274830))
 * rabbitmq-components.mk: Update Ranch to 1.5.0 ([`5937d68`](https://github.com/rabbitmq/rabbitmq-common/commit/5937d6841452891ac3141bc300b3216904d958a5))
