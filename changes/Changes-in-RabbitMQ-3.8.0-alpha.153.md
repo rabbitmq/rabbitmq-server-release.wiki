@@ -4,6 +4,7 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* Export rabbit_net:hostname/0 ([`83ba37e`](https://github.com/rabbitmq/rabbitmq-common/commit/83ba37ef5428f8334f1885558743bd37ff020b72))
 * rabbitmq-tools.mk: New targets to print Git repoository URLs ([`6b0f113`](https://github.com/rabbitmq/rabbitmq-common/commit/6b0f1138bb5c22c746833aed5c20e1b8aaf02f06))
 * Update erlang.mk ([`b3758d8`](https://github.com/rabbitmq/rabbitmq-common/commit/b3758d8bc953f9a463a1298ea562bf9ff379dae8))
 * rabbitmq-components.mk: Update other third-party dependencies ([`a4ab405`](https://github.com/rabbitmq/rabbitmq-common/commit/a4ab4053f0ab9579c1948150d6dbd10982274830))
@@ -45,6 +46,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Use rabbit_net:hostname ([`d7c04865a`](https://github.com/rabbitmq/rabbitmq-server/commit/d7c04865a0d8aa533dc6b9dd154976afd49cd528))
 * Make it possible for peer discovery backends to provide their own RSD range ([`e840323bc`](https://github.com/rabbitmq/rabbitmq-server/commit/e840323bc49db4e4e378cf7b95bacabe2f40d1c8))
 * Update erlang.mk ([`a267d6bc0`](https://github.com/rabbitmq/rabbitmq-server/commit/a267d6bc0b02eff60efed677027c6db392be726b))
 * Update rabbitmq-components.mk ([`5a6dc70cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5a6dc70cde54566bafc630b4febf3627d0adf725))
@@ -939,6 +941,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1-beta.1`:
 
+* Makefile: Move `--no-recursion` before `-T` ([`9e7e96b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e7e96b9c91dbb948ae3499e8a2608585b0081f1))
+* Makefile: Pass `--only prod` to `mix deps.get` ([`2abd907`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2abd907e4258e08a37541df11733ca95adf4f29a))
 * Update erlang.mk ([`a26bfb4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a26bfb44d50bf10bf2ce18557a47cf7168cb3f87))
 * Update rabbitmq-components.mk ([`c1aebc0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c1aebc03ad2570bc9b46e59655a5ed6d69d4a211))
 * Update rabbitmq-components.mk ([`0599fdf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0599fdfa44a84dbc2e90c5efbdcb682eb6bac0a6))
@@ -972,6 +976,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.4`:
 
+* Export rabbit_net:hostname/0 ([`83ba37e`](https://github.com/rabbitmq/rabbitmq-common/commit/83ba37ef5428f8334f1885558743bd37ff020b72))
 * rabbitmq-tools.mk: New targets to print Git repoository URLs ([`6b0f113`](https://github.com/rabbitmq/rabbitmq-common/commit/6b0f1138bb5c22c746833aed5c20e1b8aaf02f06))
 * Update erlang.mk ([`b3758d8`](https://github.com/rabbitmq/rabbitmq-common/commit/b3758d8bc953f9a463a1298ea562bf9ff379dae8))
 * rabbitmq-components.mk: Update other third-party dependencies ([`a4ab405`](https://github.com/rabbitmq/rabbitmq-common/commit/a4ab4053f0ab9579c1948150d6dbd10982274830))
@@ -1014,6 +1019,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Use rabbit_net:hostname ([`d7c04865a`](https://github.com/rabbitmq/rabbitmq-server/commit/d7c04865a0d8aa533dc6b9dd154976afd49cd528))
 * Make it possible for peer discovery backends to provide their own RSD range ([`e840323bc`](https://github.com/rabbitmq/rabbitmq-server/commit/e840323bc49db4e4e378cf7b95bacabe2f40d1c8))
 * Update erlang.mk ([`a267d6bc0`](https://github.com/rabbitmq/rabbitmq-server/commit/a267d6bc0b02eff60efed677027c6db392be726b))
 * Update rabbitmq-components.mk ([`5a6dc70cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5a6dc70cde54566bafc630b4febf3627d0adf725))
@@ -1910,6 +1916,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Makefile: Move `--no-recursion` before `-T` ([`9e7e96b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e7e96b9c91dbb948ae3499e8a2608585b0081f1))
+* Makefile: Pass `--only prod` to `mix deps.get` ([`2abd907`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2abd907e4258e08a37541df11733ca95adf4f29a))
 * Update erlang.mk ([`a26bfb4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a26bfb44d50bf10bf2ce18557a47cf7168cb3f87))
 * Update rabbitmq-components.mk ([`c1aebc0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c1aebc03ad2570bc9b46e59655a5ed6d69d4a211))
 * Update rabbitmq-components.mk ([`0599fdf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0599fdfa44a84dbc2e90c5efbdcb682eb6bac0a6))
