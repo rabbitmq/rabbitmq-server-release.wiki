@@ -4,6 +4,8 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* Export rabbit_net:hostname/0 ([`dedb604`](https://github.com/rabbitmq/rabbitmq-common/commit/dedb604d3e394bb003e8c9faae0190c82b44c1c5))
+* rabbitmq-tools.mk: New targets to print Git repoository URLs ([`3a09453`](https://github.com/rabbitmq/rabbitmq-common/commit/3a09453f50d987b65ff903a0d0848d87f72db333))
 * Update erlang.mk ([`989cf2d`](https://github.com/rabbitmq/rabbitmq-common/commit/989cf2debf996e274587c8db15cebf0690365a0f))
 * rabbitmq-components.mk: Update Ranch to 1.5.0 ([`bba3c06`](https://github.com/rabbitmq/rabbitmq-common/commit/bba3c06573f889820d57dedac5290c2ee161e922))
 * rabbit_event: Add `gen_event:start_link/2` to `-ignore_xref()` ([`dc559da`](https://github.com/rabbitmq/rabbitmq-common/commit/dc559da7acbb88cbb142c4e6044157c010e5b35e))
@@ -21,6 +23,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Use rabbit_net:hostname ([`240f52aa3`](https://github.com/rabbitmq/rabbitmq-server/commit/240f52aa37dc0924b2a265b5ae29b133f9c860ed))
 * Update erlang.mk ([`b29927ee6`](https://github.com/rabbitmq/rabbitmq-server/commit/b29927ee6e9c6462673bd18745db586674c65e35))
 * Update rabbitmq-components.mk ([`ab326d0af`](https://github.com/rabbitmq/rabbitmq-server/commit/ab326d0afc60067b0c19dde19ce2bdb055910f3d))
 * Cuttlefish schema: wording ([`1d908fe1e`](https://github.com/rabbitmq/rabbitmq-server/commit/1d908fe1e21333bd3c3693c5b70aff445ad88701))
@@ -333,6 +336,8 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Makefile: Move `--no-recursion` before `-T` ([`b91a914`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b91a9147d3376555678dbca863b3e5ac367a3d46))
+* Makefile: Pass `--only prod` to `mix deps.get` ([`d657af6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d657af62b0376f360e3f9518be1a14fc08dcdf49))
 * Reflect the Elixir 1.6.0+ requirement in control file ([`1b4c0e1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1b4c0e1ed2692d6b5e2df25631b3b50e30b4abfa))
 * Update erlang.mk ([`70e92d0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/70e92d0a8b6ce230922f0d595769c207d17e1a3f))
 * Update rabbitmq-components.mk ([`ed1db50`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ed1db5013ffe62552f3dd9377545f65f730f94e2))
@@ -343,6 +348,8 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Export rabbit_net:hostname/0 ([`dedb604`](https://github.com/rabbitmq/rabbitmq-common/commit/dedb604d3e394bb003e8c9faae0190c82b44c1c5))
+* rabbitmq-tools.mk: New targets to print Git repoository URLs ([`3a09453`](https://github.com/rabbitmq/rabbitmq-common/commit/3a09453f50d987b65ff903a0d0848d87f72db333))
 * Update erlang.mk ([`989cf2d`](https://github.com/rabbitmq/rabbitmq-common/commit/989cf2debf996e274587c8db15cebf0690365a0f))
 * rabbitmq-components.mk: Update Ranch to 1.5.0 ([`bba3c06`](https://github.com/rabbitmq/rabbitmq-common/commit/bba3c06573f889820d57dedac5290c2ee161e922))
 * rabbit_event: Add `gen_event:start_link/2` to `-ignore_xref()` ([`dc559da`](https://github.com/rabbitmq/rabbitmq-common/commit/dc559da7acbb88cbb142c4e6044157c010e5b35e))
@@ -361,6 +368,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Use rabbit_net:hostname ([`240f52aa3`](https://github.com/rabbitmq/rabbitmq-server/commit/240f52aa37dc0924b2a265b5ae29b133f9c860ed))
 * Update erlang.mk ([`b29927ee6`](https://github.com/rabbitmq/rabbitmq-server/commit/b29927ee6e9c6462673bd18745db586674c65e35))
 * Update rabbitmq-components.mk ([`ab326d0af`](https://github.com/rabbitmq/rabbitmq-server/commit/ab326d0afc60067b0c19dde19ce2bdb055910f3d))
 * Cuttlefish schema: wording ([`1d908fe1e`](https://github.com/rabbitmq/rabbitmq-server/commit/1d908fe1e21333bd3c3693c5b70aff445ad88701))
@@ -709,6 +717,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Makefile: Move `--no-recursion` before `-T` ([`b91a914`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b91a9147d3376555678dbca863b3e5ac367a3d46))
+* Makefile: Pass `--only prod` to `mix deps.get` ([`d657af6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d657af62b0376f360e3f9518be1a14fc08dcdf49))
 * Reflect the Elixir 1.6.0+ requirement in control file ([`1b4c0e1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1b4c0e1ed2692d6b5e2df25631b3b50e30b4abfa))
 * Update erlang.mk ([`70e92d0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/70e92d0a8b6ce230922f0d595769c207d17e1a3f))
 * Update rabbitmq-components.mk ([`ed1db50`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ed1db5013ffe62552f3dd9377545f65f730f94e2))
