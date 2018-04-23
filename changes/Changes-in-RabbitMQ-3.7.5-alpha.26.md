@@ -42,6 +42,9 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.5-beta.2`:
 
+* tidy up ([`91fd922`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/91fd9224580d9901d18ba4655fb375e5755b6a81))
+* User larger symbol type for arrays ([`e650dc8`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/e650dc85171bb42851e83778e62143eac926311b))
+* Fix array serialization ([`143d4d1`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/143d4d15656f790c66efb3338655bbfeacfca122))
 * Travis CI: Update config from rabbitmq-common ([`7f28f92`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/7f28f92eaaf82774dd6a9dbd03851c18df276777))
 * Update erlang.mk ([`8625e06`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/8625e06d9f12e5b1d8345537ddd73620605b669b))
 * Update rabbitmq-components.mk ([`a000fd2`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/a000fd27eae75a493979177d2be5c1aac2afab5e))
@@ -402,6 +405,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* tidy up ([`91fd922`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/91fd9224580d9901d18ba4655fb375e5755b6a81))
+* User larger symbol type for arrays ([`e650dc8`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/e650dc85171bb42851e83778e62143eac926311b))
+* Fix array serialization ([`143d4d1`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/143d4d15656f790c66efb3338655bbfeacfca122))
 * Travis CI: Update config from rabbitmq-common ([`7f28f92`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/7f28f92eaaf82774dd6a9dbd03851c18df276777))
 * Update erlang.mk ([`8625e06`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/8625e06d9f12e5b1d8345537ddd73620605b669b))
 * Update rabbitmq-components.mk ([`a000fd2`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/a000fd27eae75a493979177d2be5c1aac2afab5e))
