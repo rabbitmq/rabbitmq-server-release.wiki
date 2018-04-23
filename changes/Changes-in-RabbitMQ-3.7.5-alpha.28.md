@@ -53,6 +53,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Make compatible with amqp10_common changes ([`edcc495`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/edcc495335d52af9b84012a9d12d7a18169527c4))
 * Update erlang.mk ([`3755ca9`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3755ca902a8b1751272bcd135fe21b432fed2a02))
 * Update rabbitmq-components.mk ([`d3d7099`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/d3d70990c7b20e4f5a740cbcafa0f737fd599fe6))
 
@@ -60,6 +61,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Tolerate the modified outcome ([`ea03fe3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ea03fe3a9af49b57ab4622cc19cba6af0728848c))
 * Travis CI: Update config from rabbitmq-common ([`161d5d1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/161d5d12bb9e773cd6c9d2b693fa68c08f6a11fb))
 * Update erlang.mk ([`fb8d2f6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fb8d2f664ccec88961f9063a8fee084c3d39e14a))
 * Update rabbitmq-components.mk ([`48e86a8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/48e86a87164ba241a3b221721bc74dd8c8c97fa6))
@@ -416,6 +418,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Make compatible with amqp10_common changes ([`edcc495`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/edcc495335d52af9b84012a9d12d7a18169527c4))
 * Update erlang.mk ([`3755ca9`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3755ca902a8b1751272bcd135fe21b432fed2a02))
 * Update rabbitmq-components.mk ([`d3d7099`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/d3d70990c7b20e4f5a740cbcafa0f737fd599fe6))
 
@@ -423,6 +426,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Tolerate the modified outcome ([`ea03fe3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ea03fe3a9af49b57ab4622cc19cba6af0728848c))
 * Travis CI: Update config from rabbitmq-common ([`161d5d1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/161d5d12bb9e773cd6c9d2b693fa68c08f6a11fb))
 * Update erlang.mk ([`fb8d2f6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fb8d2f664ccec88961f9063a8fee084c3d39e14a))
 * Update rabbitmq-components.mk ([`48e86a8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/48e86a87164ba241a3b221721bc74dd8c8c97fa6))
