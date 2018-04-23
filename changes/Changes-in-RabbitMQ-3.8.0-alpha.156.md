@@ -165,6 +165,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* tidy up ([`b8434a8`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/b8434a8b3a58c804ee37b49824a0fb1688b544ab))
+* User larger symbol type for arrays ([`8b1d25c`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/8b1d25cc26112804fd22171166d5cb12ea2010c1))
+* Fix array serialization ([`c85a793`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/c85a793d2c5464eb4eb0c706f7916658eb834c01))
 * Update erlang.mk ([`aecce06`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/aecce06439aeae09cd5660086b6ec87e4813ef09))
 * Update rabbitmq-components.mk ([`93d00ea`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/93d00eaee389524f53349b8661743b0b53e23022))
 * Update rabbitmq-components.mk ([`e0bf08a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/e0bf08ab959cb3a3c770bf192a64e8e6dfbc18e6))
@@ -184,6 +187,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Make compatible with amqp10_common changes ([`9afa152`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/9afa152b7306bd594d8b0b4b295a5d97aab91b58))
 * Update erlang.mk ([`ccc0047`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/ccc004782fb58c1a57895e0d07f0dcab9236c424))
 * Update rabbitmq-components.mk ([`c413e6e`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/c413e6ecc17d26e0164d128bc6672fde5deb2d46))
 * Update rabbitmq-components.mk ([`26506da`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/26506daba24f8ecae20bd1497a20d7d9e992c55e))
@@ -215,6 +219,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Tolerate the modified outcome ([`57ea46d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/57ea46deedf148bcbea66c4526db2661ae770fbd))
 * Update erlang.mk ([`b02beff`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b02beff77d2aebb747c475590a99eb9e6a468b9c))
 * Update rabbitmq-components.mk ([`2a301f2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2a301f2b7bb9d9f8cbcd075252512f23cdd27273))
 * Update rabbitmq-components.mk ([`47b26f2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/47b26f26b0b67e13d3f002895544275d6f8cc602))
@@ -1138,6 +1143,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* tidy up ([`b8434a8`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/b8434a8b3a58c804ee37b49824a0fb1688b544ab))
+* User larger symbol type for arrays ([`8b1d25c`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/8b1d25cc26112804fd22171166d5cb12ea2010c1))
+* Fix array serialization ([`c85a793`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/c85a793d2c5464eb4eb0c706f7916658eb834c01))
 * Update erlang.mk ([`aecce06`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/aecce06439aeae09cd5660086b6ec87e4813ef09))
 * Update rabbitmq-components.mk ([`93d00ea`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/93d00eaee389524f53349b8661743b0b53e23022))
 * Update rabbitmq-components.mk ([`e0bf08a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/e0bf08ab959cb3a3c770bf192a64e8e6dfbc18e6))
@@ -1157,6 +1165,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Make compatible with amqp10_common changes ([`9afa152`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/9afa152b7306bd594d8b0b4b295a5d97aab91b58))
 * Update erlang.mk ([`ccc0047`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/ccc004782fb58c1a57895e0d07f0dcab9236c424))
 * Update rabbitmq-components.mk ([`c413e6e`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/c413e6ecc17d26e0164d128bc6672fde5deb2d46))
 * Update rabbitmq-components.mk ([`26506da`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/26506daba24f8ecae20bd1497a20d7d9e992c55e))
@@ -1188,6 +1197,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Tolerate the modified outcome ([`57ea46d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/57ea46deedf148bcbea66c4526db2661ae770fbd))
 * Update erlang.mk ([`b02beff`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b02beff77d2aebb747c475590a99eb9e6a468b9c))
 * Update rabbitmq-components.mk ([`2a301f2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2a301f2b7bb9d9f8cbcd075252512f23cdd27273))
 * Update rabbitmq-components.mk ([`47b26f2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/47b26f26b0b67e13d3f002895544275d6f8cc602))
