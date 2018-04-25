@@ -223,6 +223,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Add helpers for ha-promote-on-failure policy ([`faac9da6`](https://github.com/rabbitmq/rabbitmq-management/commit/faac9da60b00424b5114654d78a37bb8cfb9cf35))
 * Ensure stats documentation uses correct field names ([`e86909c4`](https://github.com/rabbitmq/rabbitmq-management/commit/e86909c45ef764ce483ce0f2c84c56deb984b148))
 * Travis CI: Update config from rabbitmq-common ([`1638993c`](https://github.com/rabbitmq/rabbitmq-management/commit/1638993cd6727f8666b279cbce94ee7db88d584f))
 * Update erlang.mk ([`789101ac`](https://github.com/rabbitmq/rabbitmq-management/commit/789101acc57a5a6b5e9ff4dd0ec2fec5ce4852d5))
@@ -601,6 +602,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Add helpers for ha-promote-on-failure policy ([`faac9da6`](https://github.com/rabbitmq/rabbitmq-management/commit/faac9da60b00424b5114654d78a37bb8cfb9cf35))
 * Ensure stats documentation uses correct field names ([`e86909c4`](https://github.com/rabbitmq/rabbitmq-management/commit/e86909c45ef764ce483ce0f2c84c56deb984b148))
 * Travis CI: Update config from rabbitmq-common ([`1638993c`](https://github.com/rabbitmq/rabbitmq-management/commit/1638993cd6727f8666b279cbce94ee7db88d584f))
 * Update erlang.mk ([`789101ac`](https://github.com/rabbitmq/rabbitmq-management/commit/789101acc57a5a6b5e9ff4dd0ec2fec5ce4852d5))
