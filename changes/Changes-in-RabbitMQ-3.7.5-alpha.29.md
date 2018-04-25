@@ -23,6 +23,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Handle bump_reduce_memory_use non-true case ([`6bd794aa4`](https://github.com/rabbitmq/rabbitmq-server/commit/6bd794aa4e6caafa722f2878ea87864998011a45))
 * Use rabbit_net:hostname ([`240f52aa3`](https://github.com/rabbitmq/rabbitmq-server/commit/240f52aa37dc0924b2a265b5ae29b133f9c860ed))
 * Update erlang.mk ([`b29927ee6`](https://github.com/rabbitmq/rabbitmq-server/commit/b29927ee6e9c6462673bd18745db586674c65e35))
 * Update rabbitmq-components.mk ([`ab326d0af`](https://github.com/rabbitmq/rabbitmq-server/commit/ab326d0afc60067b0c19dde19ce2bdb055910f3d))
@@ -373,6 +374,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Handle bump_reduce_memory_use non-true case ([`6bd794aa4`](https://github.com/rabbitmq/rabbitmq-server/commit/6bd794aa4e6caafa722f2878ea87864998011a45))
 * Use rabbit_net:hostname ([`240f52aa3`](https://github.com/rabbitmq/rabbitmq-server/commit/240f52aa37dc0924b2a265b5ae29b133f9c860ed))
 * Update erlang.mk ([`b29927ee6`](https://github.com/rabbitmq/rabbitmq-server/commit/b29927ee6e9c6462673bd18745db586674c65e35))
 * Update rabbitmq-components.mk ([`ab326d0af`](https://github.com/rabbitmq/rabbitmq-server/commit/ab326d0afc60067b0c19dde19ce2bdb055910f3d))
