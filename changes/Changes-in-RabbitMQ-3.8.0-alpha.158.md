@@ -46,6 +46,8 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Fix a typo ([`c92eb7ad5`](https://github.com/rabbitmq/rabbitmq-server/commit/c92eb7ad540fa43f10612ea8c97e72a6f2128c4f))
+* Handle bump_reduce_memory_use non-true case ([`f2a7479a7`](https://github.com/rabbitmq/rabbitmq-server/commit/f2a7479a71fb1cc0cbfeb5c1849976db9410f523))
 * Use rabbit_net:hostname ([`d7c04865a`](https://github.com/rabbitmq/rabbitmq-server/commit/d7c04865a0d8aa533dc6b9dd154976afd49cd528))
 * Make it possible for peer discovery backends to provide their own RSD range ([`e840323bc`](https://github.com/rabbitmq/rabbitmq-server/commit/e840323bc49db4e4e378cf7b95bacabe2f40d1c8))
 * Update erlang.mk ([`a267d6bc0`](https://github.com/rabbitmq/rabbitmq-server/commit/a267d6bc0b02eff60efed677027c6db392be726b))
@@ -577,6 +579,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Add helpers for ha-promote-on-failure policy ([`10d418b5`](https://github.com/rabbitmq/rabbitmq-management/commit/10d418b5cb46ab5b0fa2fb56a365fd12844f91d2))
 * Ensure stats documentation uses correct field names ([`03e16666`](https://github.com/rabbitmq/rabbitmq-management/commit/03e1666691472d9a43109eb5889676120b96d2fe))
 * Travis CI: Update config from rabbitmq-common ([`1638993c`](https://github.com/rabbitmq/rabbitmq-management/commit/1638993cd6727f8666b279cbce94ee7db88d584f))
 * Update erlang.mk ([`789101ac`](https://github.com/rabbitmq/rabbitmq-management/commit/789101acc57a5a6b5e9ff4dd0ec2fec5ce4852d5))
@@ -1024,6 +1027,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Fix a typo ([`c92eb7ad5`](https://github.com/rabbitmq/rabbitmq-server/commit/c92eb7ad540fa43f10612ea8c97e72a6f2128c4f))
+* Handle bump_reduce_memory_use non-true case ([`f2a7479a7`](https://github.com/rabbitmq/rabbitmq-server/commit/f2a7479a71fb1cc0cbfeb5c1849976db9410f523))
 * Use rabbit_net:hostname ([`d7c04865a`](https://github.com/rabbitmq/rabbitmq-server/commit/d7c04865a0d8aa533dc6b9dd154976afd49cd528))
 * Make it possible for peer discovery backends to provide their own RSD range ([`e840323bc`](https://github.com/rabbitmq/rabbitmq-server/commit/e840323bc49db4e4e378cf7b95bacabe2f40d1c8))
 * Update erlang.mk ([`a267d6bc0`](https://github.com/rabbitmq/rabbitmq-server/commit/a267d6bc0b02eff60efed677027c6db392be726b))
@@ -1556,6 +1561,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Add helpers for ha-promote-on-failure policy ([`10d418b5`](https://github.com/rabbitmq/rabbitmq-management/commit/10d418b5cb46ab5b0fa2fb56a365fd12844f91d2))
 * Ensure stats documentation uses correct field names ([`03e16666`](https://github.com/rabbitmq/rabbitmq-management/commit/03e1666691472d9a43109eb5889676120b96d2fe))
 * Travis CI: Update config from rabbitmq-common ([`1638993c`](https://github.com/rabbitmq/rabbitmq-management/commit/1638993cd6727f8666b279cbce94ee7db88d584f))
 * Update erlang.mk ([`789101ac`](https://github.com/rabbitmq/rabbitmq-management/commit/789101acc57a5a6b5e9ff4dd0ec2fec5ce4852d5))
