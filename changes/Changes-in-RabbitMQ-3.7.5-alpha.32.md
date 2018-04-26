@@ -23,6 +23,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Revert "Introduce a new policy: ha-promote-on-failure (always by default)" ([`77cba3b24`](https://github.com/rabbitmq/rabbitmq-server/commit/77cba3b246cbe2df1d6ff746ba1dc183015518f1))
 * Do not mention gm_deaths in error message. ([`fc77a2cbb`](https://github.com/rabbitmq/rabbitmq-server/commit/fc77a2cbb49ea57a8d7aa79eb5f19a6026361302))
 * Test that ha-promote-on-failure takes precedence over ha-promote-on-shutdown ([`d539677e1`](https://github.com/rabbitmq/rabbitmq-server/commit/d539677e198d0fcf3d05b6cfd80117e306690965))
 * Test for ha-promote-on-failure policy key ([`64b488189`](https://github.com/rabbitmq/rabbitmq-server/commit/64b488189da35fb2d162cdd97198181ff7016fd5))
@@ -380,6 +381,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Revert "Introduce a new policy: ha-promote-on-failure (always by default)" ([`77cba3b24`](https://github.com/rabbitmq/rabbitmq-server/commit/77cba3b246cbe2df1d6ff746ba1dc183015518f1))
 * Do not mention gm_deaths in error message. ([`fc77a2cbb`](https://github.com/rabbitmq/rabbitmq-server/commit/fc77a2cbb49ea57a8d7aa79eb5f19a6026361302))
 * Test that ha-promote-on-failure takes precedence over ha-promote-on-shutdown ([`d539677e1`](https://github.com/rabbitmq/rabbitmq-server/commit/d539677e198d0fcf3d05b6cfd80117e306690965))
 * Test for ha-promote-on-failure policy key ([`64b488189`](https://github.com/rabbitmq/rabbitmq-server/commit/64b488189da35fb2d162cdd97198181ff7016fd5))
