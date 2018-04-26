@@ -46,6 +46,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* One more place where a map definition must be converted to proplist before validation ([`178889950`](https://github.com/rabbitmq/rabbitmq-server/commit/178889950703434a337464d6ef08bcb6eeee31b5))
 * Fix a typo ([`c92eb7ad5`](https://github.com/rabbitmq/rabbitmq-server/commit/c92eb7ad540fa43f10612ea8c97e72a6f2128c4f))
 * Handle bump_reduce_memory_use non-true case ([`f2a7479a7`](https://github.com/rabbitmq/rabbitmq-server/commit/f2a7479a71fb1cc0cbfeb5c1849976db9410f523))
 * Use rabbit_net:hostname ([`d7c04865a`](https://github.com/rabbitmq/rabbitmq-server/commit/d7c04865a0d8aa533dc6b9dd154976afd49cd528))
@@ -584,6 +585,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Make sure import failures trigger Common Test failures ([`edd9cff4`](https://github.com/rabbitmq/rabbitmq-management/commit/edd9cff4e6f37b5d0adfbae927ebbb46483ae2c1))
+* Add a test case for #565. ([`de260867`](https://github.com/rabbitmq/rabbitmq-management/commit/de260867a6dd42152928c3a825a26db8e5d40194))
 * Add helpers for ha-promote-on-failure policy ([`10d418b5`](https://github.com/rabbitmq/rabbitmq-management/commit/10d418b5cb46ab5b0fa2fb56a365fd12844f91d2))
 * Ensure stats documentation uses correct field names ([`03e16666`](https://github.com/rabbitmq/rabbitmq-management/commit/03e1666691472d9a43109eb5889676120b96d2fe))
 * Travis CI: Update config from rabbitmq-common ([`1638993c`](https://github.com/rabbitmq/rabbitmq-management/commit/1638993cd6727f8666b279cbce94ee7db88d584f))
@@ -1032,6 +1035,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* One more place where a map definition must be converted to proplist before validation ([`178889950`](https://github.com/rabbitmq/rabbitmq-server/commit/178889950703434a337464d6ef08bcb6eeee31b5))
 * Fix a typo ([`c92eb7ad5`](https://github.com/rabbitmq/rabbitmq-server/commit/c92eb7ad540fa43f10612ea8c97e72a6f2128c4f))
 * Handle bump_reduce_memory_use non-true case ([`f2a7479a7`](https://github.com/rabbitmq/rabbitmq-server/commit/f2a7479a71fb1cc0cbfeb5c1849976db9410f523))
 * Use rabbit_net:hostname ([`d7c04865a`](https://github.com/rabbitmq/rabbitmq-server/commit/d7c04865a0d8aa533dc6b9dd154976afd49cd528))
@@ -1571,6 +1575,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Make sure import failures trigger Common Test failures ([`edd9cff4`](https://github.com/rabbitmq/rabbitmq-management/commit/edd9cff4e6f37b5d0adfbae927ebbb46483ae2c1))
+* Add a test case for #565. ([`de260867`](https://github.com/rabbitmq/rabbitmq-management/commit/de260867a6dd42152928c3a825a26db8e5d40194))
 * Add helpers for ha-promote-on-failure policy ([`10d418b5`](https://github.com/rabbitmq/rabbitmq-management/commit/10d418b5cb46ab5b0fa2fb56a365fd12844f91d2))
 * Ensure stats documentation uses correct field names ([`03e16666`](https://github.com/rabbitmq/rabbitmq-management/commit/03e1666691472d9a43109eb5889676120b96d2fe))
 * Travis CI: Update config from rabbitmq-common ([`1638993c`](https://github.com/rabbitmq/rabbitmq-management/commit/1638993cd6727f8666b279cbce94ee7db88d584f))
