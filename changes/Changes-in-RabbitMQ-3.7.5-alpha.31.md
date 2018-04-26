@@ -23,6 +23,11 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Do not mention gm_deaths in error message. ([`fc77a2cbb`](https://github.com/rabbitmq/rabbitmq-server/commit/fc77a2cbb49ea57a8d7aa79eb5f19a6026361302))
+* Test that ha-promote-on-failure takes precedence over ha-promote-on-shutdown ([`d539677e1`](https://github.com/rabbitmq/rabbitmq-server/commit/d539677e198d0fcf3d05b6cfd80117e306690965))
+* Test for ha-promote-on-failure policy key ([`64b488189`](https://github.com/rabbitmq/rabbitmq-server/commit/64b488189da35fb2d162cdd97198181ff7016fd5))
+* Introduce a new policy: ha-promote-on-failure (always by default) ([`e37705bb8`](https://github.com/rabbitmq/rabbitmq-server/commit/e37705bb8d8c6fed6007d2d14cc83e9f129e8423))
+* Fix a typo ([`916121882`](https://github.com/rabbitmq/rabbitmq-server/commit/916121882d423df2e60846ed62947608d551452a))
 * Handle bump_reduce_memory_use non-true case ([`6bd794aa4`](https://github.com/rabbitmq/rabbitmq-server/commit/6bd794aa4e6caafa722f2878ea87864998011a45))
 * Use rabbit_net:hostname ([`240f52aa3`](https://github.com/rabbitmq/rabbitmq-server/commit/240f52aa37dc0924b2a265b5ae29b133f9c860ed))
 * Update erlang.mk ([`b29927ee6`](https://github.com/rabbitmq/rabbitmq-server/commit/b29927ee6e9c6462673bd18745db586674c65e35))
@@ -375,6 +380,11 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Do not mention gm_deaths in error message. ([`fc77a2cbb`](https://github.com/rabbitmq/rabbitmq-server/commit/fc77a2cbb49ea57a8d7aa79eb5f19a6026361302))
+* Test that ha-promote-on-failure takes precedence over ha-promote-on-shutdown ([`d539677e1`](https://github.com/rabbitmq/rabbitmq-server/commit/d539677e198d0fcf3d05b6cfd80117e306690965))
+* Test for ha-promote-on-failure policy key ([`64b488189`](https://github.com/rabbitmq/rabbitmq-server/commit/64b488189da35fb2d162cdd97198181ff7016fd5))
+* Introduce a new policy: ha-promote-on-failure (always by default) ([`e37705bb8`](https://github.com/rabbitmq/rabbitmq-server/commit/e37705bb8d8c6fed6007d2d14cc83e9f129e8423))
+* Fix a typo ([`916121882`](https://github.com/rabbitmq/rabbitmq-server/commit/916121882d423df2e60846ed62947608d551452a))
 * Handle bump_reduce_memory_use non-true case ([`6bd794aa4`](https://github.com/rabbitmq/rabbitmq-server/commit/6bd794aa4e6caafa722f2878ea87864998011a45))
 * Use rabbit_net:hostname ([`240f52aa3`](https://github.com/rabbitmq/rabbitmq-server/commit/240f52aa37dc0924b2a265b5ae29b133f9c860ed))
 * Update erlang.mk ([`b29927ee6`](https://github.com/rabbitmq/rabbitmq-server/commit/b29927ee6e9c6462673bd18745db586674c65e35))
