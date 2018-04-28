@@ -4,6 +4,12 @@
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Add an xref ignore in hope to fix CI on R16B03 ([`5986003`](https://github.com/rabbitmq/rabbitmq-common/commit/5986003167b025ab388049e72c74a981206c8d9f))
+* Fix Erlang 19.3 support ([`406f74f`](https://github.com/rabbitmq/rabbitmq-common/commit/406f74f89d0c71cffcafa02e3324351033cd4d72))
+* Use ETS operations that are available in Erlang 19.3 ([`b779cb2`](https://github.com/rabbitmq/rabbitmq-common/commit/b779cb2b03b80992b0028d10a002336a6a1c2e35))
+* Always run a full GC on rabbit_event ([`21c5820`](https://github.com/rabbitmq/rabbitmq-common/commit/21c58201b0fe3b24507dba69e7842b8ebed4d8f6))
+* Build smaller match spec conditions rather than a single big one ([`3269a88`](https://github.com/rabbitmq/rabbitmq-common/commit/3269a88c44d40d082bd7c6f94177ca602b8021dc))
+* Delete metrics for all deleted queues in 4 ETS operations ([`01f9ba6`](https://github.com/rabbitmq/rabbitmq-common/commit/01f9ba67c9d124700394cf3e2ad51aad922d2d75))
 * rabbitmq-tools.mk: New targets to print Git repoository URLs ([`4f4d4cb`](https://github.com/rabbitmq/rabbitmq-common/commit/4f4d4cbca026b740c4b50064a9bcc7e40a79014d))
 * Travis CI: Test against Erlang 20.3 instead of 20.1 ([`878b08c`](https://github.com/rabbitmq/rabbitmq-common/commit/878b08c8fc72375aa72208851a40bc93c794a475))
 * Travis CI: Don't send notifications for successful builds ([`6f7937d`](https://github.com/rabbitmq/rabbitmq-common/commit/6f7937d8a5ddc4e20ff89ddde2ebf5986353b40e))
@@ -35,6 +41,10 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Unused variable. ([`9ced45472`](https://github.com/rabbitmq/rabbitmq-server/commit/9ced454725339fa7adcee70ae93b09675c3e1612))
+* Do not try to stop all slaves from slave process. Stop it and let another be promoted ([`5ba742925`](https://github.com/rabbitmq/rabbitmq-server/commit/5ba7429252f4dca93095402c208326374f4cf536))
+* Revert "Revert "Introduce a new policy: ha-promote-on-failure (always by default)"" ([`0124136c0`](https://github.com/rabbitmq/rabbitmq-server/commit/0124136c0ad6559631ba8cb7739a89753817eddf))
+* Revert "Introduce a new policy: ha-promote-on-failure (always by default)" ([`19ac14598`](https://github.com/rabbitmq/rabbitmq-server/commit/19ac1459869d025324915d71fc94d8eae92f1d8a))
 * Variable name ([`79b9f6d09`](https://github.com/rabbitmq/rabbitmq-server/commit/79b9f6d0949c0c568945e409fec65788328850b4))
 * Do not mention gm_deaths in error message. ([`a0424beef`](https://github.com/rabbitmq/rabbitmq-server/commit/a0424beef702106d58a122ba4a0b56175be80004))
 * Test that ha-promote-on-failure takes precedence over ha-promote-on-shutdown ([`79497fc3b`](https://github.com/rabbitmq/rabbitmq-server/commit/79497fc3b3ca741e5ffd5a592bc3b4ff8a8d94c9))
@@ -326,6 +336,12 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Add an xref ignore in hope to fix CI on R16B03 ([`5986003`](https://github.com/rabbitmq/rabbitmq-common/commit/5986003167b025ab388049e72c74a981206c8d9f))
+* Fix Erlang 19.3 support ([`406f74f`](https://github.com/rabbitmq/rabbitmq-common/commit/406f74f89d0c71cffcafa02e3324351033cd4d72))
+* Use ETS operations that are available in Erlang 19.3 ([`b779cb2`](https://github.com/rabbitmq/rabbitmq-common/commit/b779cb2b03b80992b0028d10a002336a6a1c2e35))
+* Always run a full GC on rabbit_event ([`21c5820`](https://github.com/rabbitmq/rabbitmq-common/commit/21c58201b0fe3b24507dba69e7842b8ebed4d8f6))
+* Build smaller match spec conditions rather than a single big one ([`3269a88`](https://github.com/rabbitmq/rabbitmq-common/commit/3269a88c44d40d082bd7c6f94177ca602b8021dc))
+* Delete metrics for all deleted queues in 4 ETS operations ([`01f9ba6`](https://github.com/rabbitmq/rabbitmq-common/commit/01f9ba67c9d124700394cf3e2ad51aad922d2d75))
 * rabbitmq-tools.mk: New targets to print Git repoository URLs ([`4f4d4cb`](https://github.com/rabbitmq/rabbitmq-common/commit/4f4d4cbca026b740c4b50064a9bcc7e40a79014d))
 * Travis CI: Test against Erlang 20.3 instead of 20.1 ([`878b08c`](https://github.com/rabbitmq/rabbitmq-common/commit/878b08c8fc72375aa72208851a40bc93c794a475))
 * Travis CI: Don't send notifications for successful builds ([`6f7937d`](https://github.com/rabbitmq/rabbitmq-common/commit/6f7937d8a5ddc4e20ff89ddde2ebf5986353b40e))
@@ -357,6 +373,10 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Unused variable. ([`9ced45472`](https://github.com/rabbitmq/rabbitmq-server/commit/9ced454725339fa7adcee70ae93b09675c3e1612))
+* Do not try to stop all slaves from slave process. Stop it and let another be promoted ([`5ba742925`](https://github.com/rabbitmq/rabbitmq-server/commit/5ba7429252f4dca93095402c208326374f4cf536))
+* Revert "Revert "Introduce a new policy: ha-promote-on-failure (always by default)"" ([`0124136c0`](https://github.com/rabbitmq/rabbitmq-server/commit/0124136c0ad6559631ba8cb7739a89753817eddf))
+* Revert "Introduce a new policy: ha-promote-on-failure (always by default)" ([`19ac14598`](https://github.com/rabbitmq/rabbitmq-server/commit/19ac1459869d025324915d71fc94d8eae92f1d8a))
 * Variable name ([`79b9f6d09`](https://github.com/rabbitmq/rabbitmq-server/commit/79b9f6d0949c0c568945e409fec65788328850b4))
 * Do not mention gm_deaths in error message. ([`a0424beef`](https://github.com/rabbitmq/rabbitmq-server/commit/a0424beef702106d58a122ba4a0b56175be80004))
 * Test that ha-promote-on-failure takes precedence over ha-promote-on-shutdown ([`79497fc3b`](https://github.com/rabbitmq/rabbitmq-server/commit/79497fc3b3ca741e5ffd5a592bc3b4ff8a8d94c9))
