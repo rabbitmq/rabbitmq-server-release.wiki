@@ -35,6 +35,11 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Variable name ([`79b9f6d09`](https://github.com/rabbitmq/rabbitmq-server/commit/79b9f6d0949c0c568945e409fec65788328850b4))
+* Do not mention gm_deaths in error message. ([`a0424beef`](https://github.com/rabbitmq/rabbitmq-server/commit/a0424beef702106d58a122ba4a0b56175be80004))
+* Test that ha-promote-on-failure takes precedence over ha-promote-on-shutdown ([`79497fc3b`](https://github.com/rabbitmq/rabbitmq-server/commit/79497fc3b3ca741e5ffd5a592bc3b4ff8a8d94c9))
+* Test for ha-promote-on-failure policy key ([`46cecf31d`](https://github.com/rabbitmq/rabbitmq-server/commit/46cecf31d01e2a7d7effadb598aab3944a14a31d))
+* Introduce a new policy: ha-promote-on-failure (always by default) ([`1183a3ae1`](https://github.com/rabbitmq/rabbitmq-server/commit/1183a3ae151ad0a631ebf860e6c632b1de562c3f))
 * Add special case in handle_other for normal TCP port exit ([`4cae02d29`](https://github.com/rabbitmq/rabbitmq-server/commit/4cae02d29147898cd93f063e3dd3a4e4251f0474))
 * Fixes after cherry-picking delete-dead-queue ([`09e25a971`](https://github.com/rabbitmq/rabbitmq-server/commit/09e25a97120a242f0cf85ab3ea040d38bfd1b125))
 * Wording, compile from scratch ([`4a49b177f`](https://github.com/rabbitmq/rabbitmq-server/commit/4a49b177f5bffd1002d8069fcf7367be9b5e6c29))
@@ -213,6 +218,7 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Add helpers for ha-promote-on-failure policy ([`fa245466`](https://github.com/rabbitmq/rabbitmq-management/commit/fa2454667fe034d51a79747a9c52600b789da4b9))
 * Increase stats waiting time in tests. ([`8e1ee505`](https://github.com/rabbitmq/rabbitmq-management/commit/8e1ee505c6c05793997c3ab512afad3104cd50cc))
 * Support both python2 and python2.7 in this test ([`0aea13f5`](https://github.com/rabbitmq/rabbitmq-management/commit/0aea13f5aab831bb9ffaf449775fab145dcf8015))
 * Add ha-promote-on-shutdown to policy definition fields ([`03745838`](https://github.com/rabbitmq/rabbitmq-management/commit/037458384cacf73599a8d7ca2f26c0ab973ee1bf))
@@ -308,6 +314,7 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Makefile: Move `--no-recursion` before `-T` ([`18b6e05`](https://github.com/rabbitmq/rabbitmq-server-release/commit/18b6e05b04a4345ac56d19e67d9d404fbfbdde1e))
 * Update erlang.mk ([`3ac0772`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3ac0772e5213196111d79a8cd80b0d14e2168614))
 * Update rabbitmq-components.mk ([`2975032`](https://github.com/rabbitmq/rabbitmq-server-release/commit/29750324935e41da5125093a7b961ca3cf58ff1c))
 * Update rabbitmq-components.mk ([`603b66c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/603b66c17888385bc1a6690fa80b5bdd5f2a42c9))
@@ -350,6 +357,11 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Variable name ([`79b9f6d09`](https://github.com/rabbitmq/rabbitmq-server/commit/79b9f6d0949c0c568945e409fec65788328850b4))
+* Do not mention gm_deaths in error message. ([`a0424beef`](https://github.com/rabbitmq/rabbitmq-server/commit/a0424beef702106d58a122ba4a0b56175be80004))
+* Test that ha-promote-on-failure takes precedence over ha-promote-on-shutdown ([`79497fc3b`](https://github.com/rabbitmq/rabbitmq-server/commit/79497fc3b3ca741e5ffd5a592bc3b4ff8a8d94c9))
+* Test for ha-promote-on-failure policy key ([`46cecf31d`](https://github.com/rabbitmq/rabbitmq-server/commit/46cecf31d01e2a7d7effadb598aab3944a14a31d))
+* Introduce a new policy: ha-promote-on-failure (always by default) ([`1183a3ae1`](https://github.com/rabbitmq/rabbitmq-server/commit/1183a3ae151ad0a631ebf860e6c632b1de562c3f))
 * Add special case in handle_other for normal TCP port exit ([`4cae02d29`](https://github.com/rabbitmq/rabbitmq-server/commit/4cae02d29147898cd93f063e3dd3a4e4251f0474))
 * Fixes after cherry-picking delete-dead-queue ([`09e25a971`](https://github.com/rabbitmq/rabbitmq-server/commit/09e25a97120a242f0cf85ab3ea040d38bfd1b125))
 * Wording, compile from scratch ([`4a49b177f`](https://github.com/rabbitmq/rabbitmq-server/commit/4a49b177f5bffd1002d8069fcf7367be9b5e6c29))
@@ -528,6 +540,7 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Add helpers for ha-promote-on-failure policy ([`fa245466`](https://github.com/rabbitmq/rabbitmq-management/commit/fa2454667fe034d51a79747a9c52600b789da4b9))
 * Increase stats waiting time in tests. ([`8e1ee505`](https://github.com/rabbitmq/rabbitmq-management/commit/8e1ee505c6c05793997c3ab512afad3104cd50cc))
 * Support both python2 and python2.7 in this test ([`0aea13f5`](https://github.com/rabbitmq/rabbitmq-management/commit/0aea13f5aab831bb9ffaf449775fab145dcf8015))
 * Add ha-promote-on-shutdown to policy definition fields ([`03745838`](https://github.com/rabbitmq/rabbitmq-management/commit/037458384cacf73599a8d7ca2f26c0ab973ee1bf))
@@ -623,6 +636,7 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Makefile: Move `--no-recursion` before `-T` ([`18b6e05`](https://github.com/rabbitmq/rabbitmq-server-release/commit/18b6e05b04a4345ac56d19e67d9d404fbfbdde1e))
 * Update erlang.mk ([`3ac0772`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3ac0772e5213196111d79a8cd80b0d14e2168614))
 * Update rabbitmq-components.mk ([`2975032`](https://github.com/rabbitmq/rabbitmq-server-release/commit/29750324935e41da5125093a7b961ca3cf58ff1c))
 * Update rabbitmq-components.mk ([`603b66c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/603b66c17888385bc1a6690fa80b5bdd5f2a42c9))
