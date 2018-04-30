@@ -46,6 +46,8 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Unused variable. ([`400530888`](https://github.com/rabbitmq/rabbitmq-server/commit/4005308884aabbcf426c17f8e72f459211e96dcd))
+* Do not try to stop all slaves from slave process. Stop it and let another be promoted ([`ca8dee1ec`](https://github.com/rabbitmq/rabbitmq-server/commit/ca8dee1ec41083f6abfe59b92a707221f5f65ed8))
 * One more place where a map definition must be converted to proplist before validation ([`178889950`](https://github.com/rabbitmq/rabbitmq-server/commit/178889950703434a337464d6ef08bcb6eeee31b5))
 * Fix a typo ([`c92eb7ad5`](https://github.com/rabbitmq/rabbitmq-server/commit/c92eb7ad540fa43f10612ea8c97e72a6f2128c4f))
 * Handle bump_reduce_memory_use non-true case ([`f2a7479a7`](https://github.com/rabbitmq/rabbitmq-server/commit/f2a7479a71fb1cc0cbfeb5c1849976db9410f523))
@@ -567,6 +569,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Skip SNI option to avoid recursive TLS option formatting ([`8074ceb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8074ceba0d5f2e3e270ce02bf9e4f588d769779a))
+* rabbit_mgmt_format: Convert `sni_hosts` to something compatible with jsx ([`bd52595`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bd5259599d4504911449b2dcd49d5eb69ac1f41d))
 * Update erlang.mk ([`b865536`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b865536792232e694edc6b46e3cf216dbe1204ed))
 * Update rabbitmq-components.mk ([`882a678`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/882a678dcb4900a5539c3a2e83f6b210fc53224a))
 * Update rabbitmq-components.mk ([`22ba319`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/22ba3199a52b232356cb7f905763635c9cd8a302))
@@ -1035,6 +1039,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Unused variable. ([`400530888`](https://github.com/rabbitmq/rabbitmq-server/commit/4005308884aabbcf426c17f8e72f459211e96dcd))
+* Do not try to stop all slaves from slave process. Stop it and let another be promoted ([`ca8dee1ec`](https://github.com/rabbitmq/rabbitmq-server/commit/ca8dee1ec41083f6abfe59b92a707221f5f65ed8))
 * One more place where a map definition must be converted to proplist before validation ([`178889950`](https://github.com/rabbitmq/rabbitmq-server/commit/178889950703434a337464d6ef08bcb6eeee31b5))
 * Fix a typo ([`c92eb7ad5`](https://github.com/rabbitmq/rabbitmq-server/commit/c92eb7ad540fa43f10612ea8c97e72a6f2128c4f))
 * Handle bump_reduce_memory_use non-true case ([`f2a7479a7`](https://github.com/rabbitmq/rabbitmq-server/commit/f2a7479a71fb1cc0cbfeb5c1849976db9410f523))
@@ -1557,6 +1563,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Skip SNI option to avoid recursive TLS option formatting ([`8074ceb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8074ceba0d5f2e3e270ce02bf9e4f588d769779a))
+* rabbit_mgmt_format: Convert `sni_hosts` to something compatible with jsx ([`bd52595`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bd5259599d4504911449b2dcd49d5eb69ac1f41d))
 * Update erlang.mk ([`b865536`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b865536792232e694edc6b46e3cf216dbe1204ed))
 * Update rabbitmq-components.mk ([`882a678`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/882a678dcb4900a5539c3a2e83f6b210fc53224a))
 * Update rabbitmq-components.mk ([`22ba319`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/22ba3199a52b232356cb7f905763635c9cd8a302))
