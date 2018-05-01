@@ -8,6 +8,12 @@ Commits since `v3.7.5-beta.3`:
 * Do not try to stop all slaves from slave process. Stop it and let another be promoted ([`11d03211c`](https://github.com/rabbitmq/rabbitmq-server/commit/11d03211cac7ee4159d70d5a2164f32c91398eac))
 * Revert "Revert "Introduce a new policy: ha-promote-on-failure (always by default)"" ([`3b78ad6d8`](https://github.com/rabbitmq/rabbitmq-server/commit/3b78ad6d83a0be8ba74c226de6d36844aa5b0972))
 
+## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
+
+Commits since `v3.7.5-beta.3`:
+
+* Coerce upstream set element to a proplist ([`4267dc3`](https://github.com/rabbitmq/rabbitmq-federation/commit/4267dc31dcc34a1033797bd51a241f46ca8b6fe6))
+
 # Changes since RabbitMQ 3.7.4
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -172,6 +178,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Coerce upstream set element to a proplist ([`4267dc3`](https://github.com/rabbitmq/rabbitmq-federation/commit/4267dc31dcc34a1033797bd51a241f46ca8b6fe6))
 * Update erlang.mk ([`e98555a`](https://github.com/rabbitmq/rabbitmq-federation/commit/e98555a21a1d33a990f47d076fc73d0cbb0d8389))
 * Update rabbitmq-components.mk ([`91b2966`](https://github.com/rabbitmq/rabbitmq-federation/commit/91b2966950581e490aeda80a75f866e8fb2ecbf3))
 * Travis CI: Update config from rabbitmq-common ([`55c6cdc`](https://github.com/rabbitmq/rabbitmq-federation/commit/55c6cdc77d1092c4fae502692a4f9668627d749d))
