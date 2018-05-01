@@ -4,6 +4,8 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* rabbit_misc:pget/{2,3}: support maps ([`00d50f0`](https://github.com/rabbitmq/rabbitmq-common/commit/00d50f0afc80e12067caf48dc9a5a2acd347076c))
+* rabbit_misc:pget/{2,3}: move spec to the defition, use modern list type signature ([`32ba560`](https://github.com/rabbitmq/rabbitmq-common/commit/32ba560156e733c2ed10212d6ba65ff0da8bae96))
 * Export rabbit_net:hostname/0 ([`83ba37e`](https://github.com/rabbitmq/rabbitmq-common/commit/83ba37ef5428f8334f1885558743bd37ff020b72))
 * rabbitmq-tools.mk: New targets to print Git repoository URLs ([`6b0f113`](https://github.com/rabbitmq/rabbitmq-common/commit/6b0f1138bb5c22c746833aed5c20e1b8aaf02f06))
 * Update erlang.mk ([`b3758d8`](https://github.com/rabbitmq/rabbitmq-common/commit/b3758d8bc953f9a463a1298ea562bf9ff379dae8))
@@ -376,6 +378,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Coerce upstream set element to a proplist ([`cb33a5c`](https://github.com/rabbitmq/rabbitmq-federation/commit/cb33a5cd86eb864699bfffb3c390f56eab50748e))
 * Update erlang.mk ([`2510cbf`](https://github.com/rabbitmq/rabbitmq-federation/commit/2510cbf0ea3cb7b9fcf3b5db0f4a3655274e1886))
 * Update rabbitmq-components.mk ([`203f45e`](https://github.com/rabbitmq/rabbitmq-federation/commit/203f45ead16633538df574906be53ce768771b58))
 * Update rabbitmq-components.mk ([`78dd1c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/78dd1c306dcb04137c4713a2d4da82138f6ef40c))
@@ -996,6 +999,8 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.4`:
 
+* rabbit_misc:pget/{2,3}: support maps ([`00d50f0`](https://github.com/rabbitmq/rabbitmq-common/commit/00d50f0afc80e12067caf48dc9a5a2acd347076c))
+* rabbit_misc:pget/{2,3}: move spec to the defition, use modern list type signature ([`32ba560`](https://github.com/rabbitmq/rabbitmq-common/commit/32ba560156e733c2ed10212d6ba65ff0da8bae96))
 * Export rabbit_net:hostname/0 ([`83ba37e`](https://github.com/rabbitmq/rabbitmq-common/commit/83ba37ef5428f8334f1885558743bd37ff020b72))
 * rabbitmq-tools.mk: New targets to print Git repoository URLs ([`6b0f113`](https://github.com/rabbitmq/rabbitmq-common/commit/6b0f1138bb5c22c746833aed5c20e1b8aaf02f06))
 * Update erlang.mk ([`b3758d8`](https://github.com/rabbitmq/rabbitmq-common/commit/b3758d8bc953f9a463a1298ea562bf9ff379dae8))
@@ -1369,6 +1374,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Coerce upstream set element to a proplist ([`cb33a5c`](https://github.com/rabbitmq/rabbitmq-federation/commit/cb33a5cd86eb864699bfffb3c390f56eab50748e))
 * Update erlang.mk ([`2510cbf`](https://github.com/rabbitmq/rabbitmq-federation/commit/2510cbf0ea3cb7b9fcf3b5db0f4a3655274e1886))
 * Update rabbitmq-components.mk ([`203f45e`](https://github.com/rabbitmq/rabbitmq-federation/commit/203f45ead16633538df574906be53ce768771b58))
 * Update rabbitmq-components.mk ([`78dd1c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/78dd1c306dcb04137c4713a2d4da82138f6ef40c))
