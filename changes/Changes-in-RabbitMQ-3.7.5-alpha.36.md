@@ -22,6 +22,13 @@ Commits since `v3.7.5-beta.3`:
 
 * Coerce upstream set element to a proplist ([`4267dc3`](https://github.com/rabbitmq/rabbitmq-federation/commit/4267dc31dcc34a1033797bd51a241f46ca8b6fe6))
 
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.5-beta.3`:
+
+* Skip SNI option to avoid recursive TLS option formatting ([`42ccce9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/42ccce9bc753c229b368f9bed0f63e0c2454c85e))
+* rabbit_mgmt_format: Convert `sni_hosts` to something compatible with jsx ([`03e4eeb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/03e4eebd5acd31ff77481ebd2667cecdf5ef4c01))
+
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.7.5-beta.3`:
@@ -287,6 +294,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Skip SNI option to avoid recursive TLS option formatting ([`42ccce9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/42ccce9bc753c229b368f9bed0f63e0c2454c85e))
+* rabbit_mgmt_format: Convert `sni_hosts` to something compatible with jsx ([`03e4eeb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/03e4eebd5acd31ff77481ebd2667cecdf5ef4c01))
 * Travis CI: Update config from rabbitmq-common ([`1dbfff0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1dbfff0384b9f0abd6079958eb2de85c4ab8bc54))
 * Update erlang.mk ([`4118cf7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4118cf737cb0769452d34b994a2cf4345999e44e))
 * Update rabbitmq-components.mk ([`9f16d61`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9f16d617815200ca72f13057fd6a1de3c7cb4ed3))
