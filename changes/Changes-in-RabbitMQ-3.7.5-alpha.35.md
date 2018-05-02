@@ -1,9 +1,17 @@
 # Changes since RabbitMQ 3.7.5-beta.3
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.5-beta.3`:
+
+* rabbit_misc:pget/{2,3}: support maps ([`36313c2`](https://github.com/rabbitmq/rabbitmq-common/commit/36313c232837ab196b5a6f279262e7aee0f8799d))
+* rabbit_misc:pget/{2,3}: move spec to the defition, use modern list type signature ([`b83573e`](https://github.com/rabbitmq/rabbitmq-common/commit/b83573e55e0e6a9a02269003c0ff69c1673ee509))
+
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.5-beta.3`:
 
+* One more place where a map definition must be converted to proplist before validation ([`069e58ba5`](https://github.com/rabbitmq/rabbitmq-server/commit/069e58ba5c379639a6acce5ebe44877a7f985e17))
 * Unused variable. ([`232208ba9`](https://github.com/rabbitmq/rabbitmq-server/commit/232208ba9a09fbd22c1aed0b384eaf9243dbfdc4))
 * Do not try to stop all slaves from slave process. Stop it and let another be promoted ([`11d03211c`](https://github.com/rabbitmq/rabbitmq-server/commit/11d03211cac7ee4159d70d5a2164f32c91398eac))
 * Revert "Revert "Introduce a new policy: ha-promote-on-failure (always by default)"" ([`3b78ad6d8`](https://github.com/rabbitmq/rabbitmq-server/commit/3b78ad6d83a0be8ba74c226de6d36844aa5b0972))
@@ -14,12 +22,21 @@ Commits since `v3.7.5-beta.3`:
 
 * Coerce upstream set element to a proplist ([`4267dc3`](https://github.com/rabbitmq/rabbitmq-federation/commit/4267dc31dcc34a1033797bd51a241f46ca8b6fe6))
 
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.5-beta.3`:
+
+* Make sure import failures trigger Common Test failures ([`e4bb8967`](https://github.com/rabbitmq/rabbitmq-management/commit/e4bb8967a4421657b51012a8023994d315ed0b32))
+* Add a test case for #565. ([`979ccb4d`](https://github.com/rabbitmq/rabbitmq-management/commit/979ccb4d30cd5f80e965ab2bc0cc408e49b8bb08))
+
 # Changes since RabbitMQ 3.7.4
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
 Commits since `v3.7.4`:
 
+* rabbit_misc:pget/{2,3}: support maps ([`36313c2`](https://github.com/rabbitmq/rabbitmq-common/commit/36313c232837ab196b5a6f279262e7aee0f8799d))
+* rabbit_misc:pget/{2,3}: move spec to the defition, use modern list type signature ([`b83573e`](https://github.com/rabbitmq/rabbitmq-common/commit/b83573e55e0e6a9a02269003c0ff69c1673ee509))
 * Export rabbit_net:hostname/0 ([`dedb604`](https://github.com/rabbitmq/rabbitmq-common/commit/dedb604d3e394bb003e8c9faae0190c82b44c1c5))
 * rabbitmq-tools.mk: New targets to print Git repoository URLs ([`3a09453`](https://github.com/rabbitmq/rabbitmq-common/commit/3a09453f50d987b65ff903a0d0848d87f72db333))
 * Update erlang.mk ([`989cf2d`](https://github.com/rabbitmq/rabbitmq-common/commit/989cf2debf996e274587c8db15cebf0690365a0f))
@@ -40,6 +57,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* One more place where a map definition must be converted to proplist before validation ([`069e58ba5`](https://github.com/rabbitmq/rabbitmq-server/commit/069e58ba5c379639a6acce5ebe44877a7f985e17))
 * Unused variable. ([`232208ba9`](https://github.com/rabbitmq/rabbitmq-server/commit/232208ba9a09fbd22c1aed0b384eaf9243dbfdc4))
 * Do not try to stop all slaves from slave process. Stop it and let another be promoted ([`11d03211c`](https://github.com/rabbitmq/rabbitmq-server/commit/11d03211cac7ee4159d70d5a2164f32c91398eac))
 * Revert "Revert "Introduce a new policy: ha-promote-on-failure (always by default)"" ([`3b78ad6d8`](https://github.com/rabbitmq/rabbitmq-server/commit/3b78ad6d83a0be8ba74c226de6d36844aa5b0972))
@@ -277,6 +295,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Make sure import failures trigger Common Test failures ([`e4bb8967`](https://github.com/rabbitmq/rabbitmq-management/commit/e4bb8967a4421657b51012a8023994d315ed0b32))
+* Add a test case for #565. ([`979ccb4d`](https://github.com/rabbitmq/rabbitmq-management/commit/979ccb4d30cd5f80e965ab2bc0cc408e49b8bb08))
 * Add helpers for ha-promote-on-failure policy ([`faac9da6`](https://github.com/rabbitmq/rabbitmq-management/commit/faac9da60b00424b5114654d78a37bb8cfb9cf35))
 * Ensure stats documentation uses correct field names ([`e86909c4`](https://github.com/rabbitmq/rabbitmq-management/commit/e86909c45ef764ce483ce0f2c84c56deb984b148))
 * Travis CI: Update config from rabbitmq-common ([`1638993c`](https://github.com/rabbitmq/rabbitmq-management/commit/1638993cd6727f8666b279cbce94ee7db88d584f))
