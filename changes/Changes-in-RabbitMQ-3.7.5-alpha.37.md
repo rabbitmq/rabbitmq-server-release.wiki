@@ -1,40 +1,11 @@
-# Changes since RabbitMQ 3.7.5-beta.3
-
-## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
-
-Commits since `v3.7.5-beta.3`:
-
-* rabbit_misc:pget/{2,3}: support maps ([`36313c2`](https://github.com/rabbitmq/rabbitmq-common/commit/36313c232837ab196b5a6f279262e7aee0f8799d))
-* rabbit_misc:pget/{2,3}: move spec to the defition, use modern list type signature ([`b83573e`](https://github.com/rabbitmq/rabbitmq-common/commit/b83573e55e0e6a9a02269003c0ff69c1673ee509))
-
-## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
-
-Commits since `v3.7.5-beta.3`:
-
-* One more place where a map definition must be converted to proplist before validation ([`069e58ba5`](https://github.com/rabbitmq/rabbitmq-server/commit/069e58ba5c379639a6acce5ebe44877a7f985e17))
-* Unused variable. ([`232208ba9`](https://github.com/rabbitmq/rabbitmq-server/commit/232208ba9a09fbd22c1aed0b384eaf9243dbfdc4))
-* Do not try to stop all slaves from slave process. Stop it and let another be promoted ([`11d03211c`](https://github.com/rabbitmq/rabbitmq-server/commit/11d03211cac7ee4159d70d5a2164f32c91398eac))
-* Revert "Revert "Introduce a new policy: ha-promote-on-failure (always by default)"" ([`3b78ad6d8`](https://github.com/rabbitmq/rabbitmq-server/commit/3b78ad6d83a0be8ba74c226de6d36844aa5b0972))
-
-## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
-
-Commits since `v3.7.5-beta.3`:
-
-* Coerce upstream set element to a proplist ([`4267dc3`](https://github.com/rabbitmq/rabbitmq-federation/commit/4267dc31dcc34a1033797bd51a241f46ca8b6fe6))
-
-## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
-
-Commits since `v3.7.5-beta.3`:
-
-* Skip SNI option to avoid recursive TLS option formatting ([`42ccce9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/42ccce9bc753c229b368f9bed0f63e0c2454c85e))
-* rabbit_mgmt_format: Convert `sni_hosts` to something compatible with jsx ([`03e4eeb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/03e4eebd5acd31ff77481ebd2667cecdf5ef4c01))
+# Changes since RabbitMQ 3.7.5-rc.1
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.7.5-beta.3`:
+Commits since `v3.7.5-rc.1`:
 
-* Make sure import failures trigger Common Test failures ([`e4bb8967`](https://github.com/rabbitmq/rabbitmq-management/commit/e4bb8967a4421657b51012a8023994d315ed0b32))
-* Add a test case for #565. ([`979ccb4d`](https://github.com/rabbitmq/rabbitmq-management/commit/979ccb4d30cd5f80e965ab2bc0cc408e49b8bb08))
+* Use assertEqual in rabbitmqadmin tests ([`e2362de1`](https://github.com/rabbitmq/rabbitmq-management/commit/e2362de159c1cea8570f08456e9c2b23c9509780))
+* A more explicit version of #569 by @pjmyburg ([`7dcf98dd`](https://github.com/rabbitmq/rabbitmq-management/commit/7dcf98dd58abf84e84cc8fee7fa57cbd7ffe4a57))
 
 # Changes since RabbitMQ 3.7.4
 
@@ -304,6 +275,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Use assertEqual in rabbitmqadmin tests ([`e2362de1`](https://github.com/rabbitmq/rabbitmq-management/commit/e2362de159c1cea8570f08456e9c2b23c9509780))
+* A more explicit version of #569 by @pjmyburg ([`7dcf98dd`](https://github.com/rabbitmq/rabbitmq-management/commit/7dcf98dd58abf84e84cc8fee7fa57cbd7ffe4a57))
 * Make sure import failures trigger Common Test failures ([`e4bb8967`](https://github.com/rabbitmq/rabbitmq-management/commit/e4bb8967a4421657b51012a8023994d315ed0b32))
 * Add a test case for #565. ([`979ccb4d`](https://github.com/rabbitmq/rabbitmq-management/commit/979ccb4d30cd5f80e965ab2bc0cc408e49b8bb08))
 * Add helpers for ha-promote-on-failure policy ([`faac9da6`](https://github.com/rabbitmq/rabbitmq-management/commit/faac9da60b00424b5114654d78a37bb8cfb9cf35))
@@ -435,6 +408,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Add package changelog entries for 3.7.5-rc.1 ([`c46794a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c46794a1b544548885340df920f1197b8a0264c5))
 * Add package changelog entries for 3.7.5-beta.3 ([`f529621`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f529621925b6321e78468c806c601c41378e606c))
 * Makefile: Move `--no-recursion` before `-T` ([`b91a914`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b91a9147d3376555678dbca863b3e5ac367a3d46))
 * Makefile: Pass `--only prod` to `mix deps.get` ([`d657af6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d657af62b0376f360e3f9518be1a14fc08dcdf49))
