@@ -490,6 +490,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fix bug generating AMQP 0.9.1 connection name. ([`fefe1a2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fefe1a2af4f9f148a3db44a2d4d007958dceed77))
 * Update erlang.mk ([`e5e1cc9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e5e1cc92b9be8374141f7d00518d97138f03e272))
 * Update rabbitmq-components.mk ([`51891b6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/51891b636c22cebcd9531a3799b52521706c1253))
 * Update rabbitmq-components.mk ([`752c378`](https://github.com/rabbitmq/rabbitmq-shovel/commit/752c37897fbeede86ac3ab4453e1f71786522e27))
@@ -592,6 +593,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Use assertEqual in rabbitmqadmin tests ([`01c266b1`](https://github.com/rabbitmq/rabbitmq-management/commit/01c266b153362a9e1045fa9f433efe62fce5f660))
+* A more explicit version of #569 by @pjmyburg ([`80deca3f`](https://github.com/rabbitmq/rabbitmq-management/commit/80deca3f2fa8caaa92f956a8533dc13a296fe1fb))
+* only call maybe_utf8 if val is not None ([`8c95c870`](https://github.com/rabbitmq/rabbitmq-management/commit/8c95c870d7df40f1030ec928aefb79e52e3df8fe))
 * Make sure import failures trigger Common Test failures ([`edd9cff4`](https://github.com/rabbitmq/rabbitmq-management/commit/edd9cff4e6f37b5d0adfbae927ebbb46483ae2c1))
 * Add a test case for #565. ([`de260867`](https://github.com/rabbitmq/rabbitmq-management/commit/de260867a6dd42152928c3a825a26db8e5d40194))
 * Add helpers for ha-promote-on-failure policy ([`10d418b5`](https://github.com/rabbitmq/rabbitmq-management/commit/10d418b5cb46ab5b0fa2fb56a365fd12844f91d2))
@@ -1486,6 +1490,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fix bug generating AMQP 0.9.1 connection name. ([`fefe1a2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fefe1a2af4f9f148a3db44a2d4d007958dceed77))
 * Update erlang.mk ([`e5e1cc9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e5e1cc92b9be8374141f7d00518d97138f03e272))
 * Update rabbitmq-components.mk ([`51891b6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/51891b636c22cebcd9531a3799b52521706c1253))
 * Update rabbitmq-components.mk ([`752c378`](https://github.com/rabbitmq/rabbitmq-shovel/commit/752c37897fbeede86ac3ab4453e1f71786522e27))
@@ -1589,6 +1594,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Use assertEqual in rabbitmqadmin tests ([`01c266b1`](https://github.com/rabbitmq/rabbitmq-management/commit/01c266b153362a9e1045fa9f433efe62fce5f660))
+* A more explicit version of #569 by @pjmyburg ([`80deca3f`](https://github.com/rabbitmq/rabbitmq-management/commit/80deca3f2fa8caaa92f956a8533dc13a296fe1fb))
+* only call maybe_utf8 if val is not None ([`8c95c870`](https://github.com/rabbitmq/rabbitmq-management/commit/8c95c870d7df40f1030ec928aefb79e52e3df8fe))
 * Make sure import failures trigger Common Test failures ([`edd9cff4`](https://github.com/rabbitmq/rabbitmq-management/commit/edd9cff4e6f37b5d0adfbae927ebbb46483ae2c1))
 * Add a test case for #565. ([`de260867`](https://github.com/rabbitmq/rabbitmq-management/commit/de260867a6dd42152928c3a825a26db8e5d40194))
 * Add helpers for ha-promote-on-failure policy ([`10d418b5`](https://github.com/rabbitmq/rabbitmq-management/commit/10d418b5cb46ab5b0fa2fb56a365fd12844f91d2))
