@@ -587,6 +587,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fix bug generating AMQP 0.9.1 connection name. ([`fefe1a2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fefe1a2af4f9f148a3db44a2d4d007958dceed77))
 * Update erlang.mk ([`e5e1cc9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e5e1cc92b9be8374141f7d00518d97138f03e272))
 * Update rabbitmq-components.mk ([`51891b6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/51891b636c22cebcd9531a3799b52521706c1253))
 * Update rabbitmq-components.mk ([`752c378`](https://github.com/rabbitmq/rabbitmq-shovel/commit/752c37897fbeede86ac3ab4453e1f71786522e27))
@@ -1682,6 +1683,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fix bug generating AMQP 0.9.1 connection name. ([`fefe1a2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fefe1a2af4f9f148a3db44a2d4d007958dceed77))
 * Update erlang.mk ([`e5e1cc9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e5e1cc92b9be8374141f7d00518d97138f03e272))
 * Update rabbitmq-components.mk ([`51891b6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/51891b636c22cebcd9531a3799b52521706c1253))
 * Update rabbitmq-components.mk ([`752c378`](https://github.com/rabbitmq/rabbitmq-shovel/commit/752c37897fbeede86ac3ab4453e1f71786522e27))
