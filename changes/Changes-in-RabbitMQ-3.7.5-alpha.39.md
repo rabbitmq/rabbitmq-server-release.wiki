@@ -1,5 +1,18 @@
 # Changes since RabbitMQ 3.7.5-rc.1
 
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.5-rc.1`:
+
+* Use 2047 ([`835d6d731`](https://github.com/rabbitmq/rabbitmq-server/commit/835d6d73135368f46a08dbb2c19179e0051a2c8a))
+* Change channel_max default to 2048 ([`3656776ff`](https://github.com/rabbitmq/rabbitmq-server/commit/3656776ff144538cfdcf763c94ddf742a5f9a02b))
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `v3.7.5-rc.1`:
+
+* Fix bug generating AMQP 0.9.1 connection name. ([`eb89a33`](https://github.com/rabbitmq/rabbitmq-shovel/commit/eb89a3344d025035c0dbece2ad96b292184e2751))
+
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.7.5-rc.1`:
@@ -35,6 +48,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Use 2047 ([`835d6d731`](https://github.com/rabbitmq/rabbitmq-server/commit/835d6d73135368f46a08dbb2c19179e0051a2c8a))
+* Change channel_max default to 2048 ([`3656776ff`](https://github.com/rabbitmq/rabbitmq-server/commit/3656776ff144538cfdcf763c94ddf742a5f9a02b))
 * One more place where a map definition must be converted to proplist before validation ([`069e58ba5`](https://github.com/rabbitmq/rabbitmq-server/commit/069e58ba5c379639a6acce5ebe44877a7f985e17))
 * Unused variable. ([`232208ba9`](https://github.com/rabbitmq/rabbitmq-server/commit/232208ba9a09fbd22c1aed0b384eaf9243dbfdc4))
 * Do not try to stop all slaves from slave process. Stop it and let another be promoted ([`11d03211c`](https://github.com/rabbitmq/rabbitmq-server/commit/11d03211cac7ee4159d70d5a2164f32c91398eac))
@@ -226,6 +241,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Fix bug generating AMQP 0.9.1 connection name. ([`eb89a33`](https://github.com/rabbitmq/rabbitmq-shovel/commit/eb89a3344d025035c0dbece2ad96b292184e2751))
 * Travis CI: Update config from rabbitmq-common ([`9f73bfd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9f73bfdd165b582a494f15c221b1abc84480b629))
 * Update erlang.mk ([`d36a6fd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d36a6fd25bed53124363d0ce9b29d9c425675a27))
 * Update rabbitmq-components.mk ([`0d675f0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0d675f0bf4970d055cfb1bd72d7fce9e4cb5a413))
