@@ -58,6 +58,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Delete queue_metrics on leader change. ([`ecb7505d9`](https://github.com/rabbitmq/rabbitmq-server/commit/ecb7505d9b8b8f25aa7ed005572a200b820d025b))
 * Whitelist quorum directory in is_virgin_node ([`017d3a728`](https://github.com/rabbitmq/rabbitmq-server/commit/017d3a728689dab8cc783670104f7e5612bc7167))
 * Publish consumers metric for quorum queues ([`9b4fb2be0`](https://github.com/rabbitmq/rabbitmq-server/commit/9b4fb2be02fb055a2335aca74a59d6ed513ecb53))
 * Support quorum pids on rabbit_mnesia:is_process_alive ([`61efed30d`](https://github.com/rabbitmq/rabbitmq-server/commit/61efed30d791f052dc38b2fc73f409c49ded0100))
@@ -691,6 +692,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Ensure connection is closed for quorum queue test ([`46378dfd`](https://github.com/rabbitmq/rabbitmq-management/commit/46378dfd067c04f269b2f59b4d56b58b948a3553))
+* Test metrics removal on queue delete for quorum queues ([`4188626c`](https://github.com/rabbitmq/rabbitmq-management/commit/4188626c91b320a605f0e0536b1f5a26602f45f3))
 * Make sure import failures trigger Common Test failures ([`edd9cff4`](https://github.com/rabbitmq/rabbitmq-management/commit/edd9cff4e6f37b5d0adfbae927ebbb46483ae2c1))
 * Add a test case for #565. ([`de260867`](https://github.com/rabbitmq/rabbitmq-management/commit/de260867a6dd42152928c3a825a26db8e5d40194))
 * Add helpers for ha-promote-on-failure policy ([`10d418b5`](https://github.com/rabbitmq/rabbitmq-management/commit/10d418b5cb46ab5b0fa2fb56a365fd12844f91d2))
@@ -1154,6 +1157,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Delete queue_metrics on leader change. ([`ecb7505d9`](https://github.com/rabbitmq/rabbitmq-server/commit/ecb7505d9b8b8f25aa7ed005572a200b820d025b))
 * Whitelist quorum directory in is_virgin_node ([`017d3a728`](https://github.com/rabbitmq/rabbitmq-server/commit/017d3a728689dab8cc783670104f7e5612bc7167))
 * Publish consumers metric for quorum queues ([`9b4fb2be0`](https://github.com/rabbitmq/rabbitmq-server/commit/9b4fb2be02fb055a2335aca74a59d6ed513ecb53))
 * Support quorum pids on rabbit_mnesia:is_process_alive ([`61efed30d`](https://github.com/rabbitmq/rabbitmq-server/commit/61efed30d791f052dc38b2fc73f409c49ded0100))
@@ -1788,6 +1792,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Ensure connection is closed for quorum queue test ([`46378dfd`](https://github.com/rabbitmq/rabbitmq-management/commit/46378dfd067c04f269b2f59b4d56b58b948a3553))
+* Test metrics removal on queue delete for quorum queues ([`4188626c`](https://github.com/rabbitmq/rabbitmq-management/commit/4188626c91b320a605f0e0536b1f5a26602f45f3))
 * Make sure import failures trigger Common Test failures ([`edd9cff4`](https://github.com/rabbitmq/rabbitmq-management/commit/edd9cff4e6f37b5d0adfbae927ebbb46483ae2c1))
 * Add a test case for #565. ([`de260867`](https://github.com/rabbitmq/rabbitmq-management/commit/de260867a6dd42152928c3a825a26db8e5d40194))
 * Add helpers for ha-promote-on-failure policy ([`10d418b5`](https://github.com/rabbitmq/rabbitmq-management/commit/10d418b5cb46ab5b0fa2fb56a365fd12844f91d2))
