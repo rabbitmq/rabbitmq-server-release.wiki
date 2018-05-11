@@ -58,6 +58,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Report cluster status in quorum queue infos. New per node status command. ([`bbdece878`](https://github.com/rabbitmq/rabbitmq-server/commit/bbdece8780648c765bd8c6b2a726c92f23fb9d3d))
 * Delete queue_metrics on leader change. ([`ecb7505d9`](https://github.com/rabbitmq/rabbitmq-server/commit/ecb7505d9b8b8f25aa7ed005572a200b820d025b))
 * Whitelist quorum directory in is_virgin_node ([`017d3a728`](https://github.com/rabbitmq/rabbitmq-server/commit/017d3a728689dab8cc783670104f7e5612bc7167))
 * Publish consumers metric for quorum queues ([`9b4fb2be0`](https://github.com/rabbitmq/rabbitmq-server/commit/9b4fb2be02fb055a2335aca74a59d6ed513ecb53))
@@ -1157,6 +1158,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Report cluster status in quorum queue infos. New per node status command. ([`bbdece878`](https://github.com/rabbitmq/rabbitmq-server/commit/bbdece8780648c765bd8c6b2a726c92f23fb9d3d))
 * Delete queue_metrics on leader change. ([`ecb7505d9`](https://github.com/rabbitmq/rabbitmq-server/commit/ecb7505d9b8b8f25aa7ed005572a200b820d025b))
 * Whitelist quorum directory in is_virgin_node ([`017d3a728`](https://github.com/rabbitmq/rabbitmq-server/commit/017d3a728689dab8cc783670104f7e5612bc7167))
 * Publish consumers metric for quorum queues ([`9b4fb2be0`](https://github.com/rabbitmq/rabbitmq-server/commit/9b4fb2be02fb055a2335aca74a59d6ed513ecb53))
