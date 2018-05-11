@@ -4,6 +4,7 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* remove quorum_mapping table ([`0c2125d`](https://github.com/rabbitmq/rabbitmq-common/commit/0c2125d03d5a598bd76bab745b5461dad26ac4a3))
 * Export block/unblock for flow control ([`869a46f`](https://github.com/rabbitmq/rabbitmq-common/commit/869a46f287dd832ccac72b3cde7799a5068b44a7))
 * rabbit_misc:pget/{2,3}: support maps ([`00d50f0`](https://github.com/rabbitmq/rabbitmq-common/commit/00d50f0afc80e12067caf48dc9a5a2acd347076c))
 * rabbit_misc:pget/{2,3}: move spec to the defition, use modern list type signature ([`32ba560`](https://github.com/rabbitmq/rabbitmq-common/commit/32ba560156e733c2ed10212d6ba65ff0da8bae96))
@@ -58,6 +59,8 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Fix xref issue ([`db707f0fb`](https://github.com/rabbitmq/rabbitmq-server/commit/db707f0fbcd92f96fda2c8628514def5081fa207))
+* Remove quorum_mapping table ([`2af3b6fd0`](https://github.com/rabbitmq/rabbitmq-server/commit/2af3b6fd0f65acfdf3169e2b6b0d48c531338dd3))
 * Report cluster status in quorum queue infos. New per node status command. ([`bbdece878`](https://github.com/rabbitmq/rabbitmq-server/commit/bbdece8780648c765bd8c6b2a726c92f23fb9d3d))
 * Delete queue_metrics on leader change. ([`ecb7505d9`](https://github.com/rabbitmq/rabbitmq-server/commit/ecb7505d9b8b8f25aa7ed005572a200b820d025b))
 * Whitelist quorum directory in is_virgin_node ([`017d3a728`](https://github.com/rabbitmq/rabbitmq-server/commit/017d3a728689dab8cc783670104f7e5612bc7167))
@@ -1103,6 +1106,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.4`:
 
+* remove quorum_mapping table ([`0c2125d`](https://github.com/rabbitmq/rabbitmq-common/commit/0c2125d03d5a598bd76bab745b5461dad26ac4a3))
 * Export block/unblock for flow control ([`869a46f`](https://github.com/rabbitmq/rabbitmq-common/commit/869a46f287dd832ccac72b3cde7799a5068b44a7))
 * rabbit_misc:pget/{2,3}: support maps ([`00d50f0`](https://github.com/rabbitmq/rabbitmq-common/commit/00d50f0afc80e12067caf48dc9a5a2acd347076c))
 * rabbit_misc:pget/{2,3}: move spec to the defition, use modern list type signature ([`32ba560`](https://github.com/rabbitmq/rabbitmq-common/commit/32ba560156e733c2ed10212d6ba65ff0da8bae96))
@@ -1158,6 +1162,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Fix xref issue ([`db707f0fb`](https://github.com/rabbitmq/rabbitmq-server/commit/db707f0fbcd92f96fda2c8628514def5081fa207))
+* Remove quorum_mapping table ([`2af3b6fd0`](https://github.com/rabbitmq/rabbitmq-server/commit/2af3b6fd0f65acfdf3169e2b6b0d48c531338dd3))
 * Report cluster status in quorum queue infos. New per node status command. ([`bbdece878`](https://github.com/rabbitmq/rabbitmq-server/commit/bbdece8780648c765bd8c6b2a726c92f23fb9d3d))
 * Delete queue_metrics on leader change. ([`ecb7505d9`](https://github.com/rabbitmq/rabbitmq-server/commit/ecb7505d9b8b8f25aa7ed005572a200b820d025b))
 * Whitelist quorum directory in is_virgin_node ([`017d3a728`](https://github.com/rabbitmq/rabbitmq-server/commit/017d3a728689dab8cc783670104f7e5612bc7167))
