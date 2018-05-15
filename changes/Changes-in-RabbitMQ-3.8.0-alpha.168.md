@@ -4,6 +4,7 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* Introduce MAX_SUPPORTED_PRIORITY ([`f0d5e0a`](https://github.com/rabbitmq/rabbitmq-common/commit/f0d5e0aa6933d982704269b4d2f3e00a3cce4f13))
 * rabbit_misc:pget/{2,3}: support maps ([`00d50f0`](https://github.com/rabbitmq/rabbitmq-common/commit/00d50f0afc80e12067caf48dc9a5a2acd347076c))
 * rabbit_misc:pget/{2,3}: move spec to the defition, use modern list type signature ([`32ba560`](https://github.com/rabbitmq/rabbitmq-common/commit/32ba560156e733c2ed10212d6ba65ff0da8bae96))
 * Export rabbit_net:hostname/0 ([`83ba37e`](https://github.com/rabbitmq/rabbitmq-common/commit/83ba37ef5428f8334f1885558743bd37ff020b72))
@@ -48,6 +49,15 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Use MAX_SUPPORTED_PRIORITY constant for argument validation ([`75cee2c11`](https://github.com/rabbitmq/rabbitmq-server/commit/75cee2c119fe257cf70e876955c9bb201a9d2b38))
+* Follow-up to 08168de6b0c3c4d7f6429f2c3d098e5080ff7b1a ([`9f9a414be`](https://github.com/rabbitmq/rabbitmq-server/commit/9f9a414bef538f86f64b79eb46f60cd5d2c0483a))
+* Revert "Take policy-configured max-priority into account" ([`08168de6b`](https://github.com/rabbitmq/rabbitmq-server/commit/08168de6b0c3c4d7f6429f2c3d098e5080ff7b1a))
+* Use the constant across the board ([`44500061d`](https://github.com/rabbitmq/rabbitmq-server/commit/44500061d465a8552a07af5a3a519d2263f94f8a))
+* Take policy-configured max-priority into account ([`f5aa1fbe0`](https://github.com/rabbitmq/rabbitmq-server/commit/f5aa1fbe043395806d9b9ed8780892924431466c))
+* Reject max-priority arguments >= 256 ([`08636f98c`](https://github.com/rabbitmq/rabbitmq-server/commit/08636f98cef491c62bf67d6b865333d65f0d3b9f))
+* Make policy validation aware of the max-priority argument ([`54c9b8583`](https://github.com/rabbitmq/rabbitmq-server/commit/54c9b85836199597fb3b633fdeb2d725ab9d45ad))
+* Use 2047 ([`7a3898110`](https://github.com/rabbitmq/rabbitmq-server/commit/7a3898110e9bd76fc42f51c3e7eba78135ac9e0f))
+* Change channel_max default to 2048 ([`1eb80a11b`](https://github.com/rabbitmq/rabbitmq-server/commit/1eb80a11bd13dc79f0a27af4de6a14e31093b1b8))
 * Unused variable. ([`400530888`](https://github.com/rabbitmq/rabbitmq-server/commit/4005308884aabbcf426c17f8e72f459211e96dcd))
 * Do not try to stop all slaves from slave process. Stop it and let another be promoted ([`ca8dee1ec`](https://github.com/rabbitmq/rabbitmq-server/commit/ca8dee1ec41083f6abfe59b92a707221f5f65ed8))
 * One more place where a map definition must be converted to proplist before validation ([`178889950`](https://github.com/rabbitmq/rabbitmq-server/commit/178889950703434a337464d6ef08bcb6eeee31b5))
@@ -1003,6 +1013,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.4`:
 
+* Introduce MAX_SUPPORTED_PRIORITY ([`f0d5e0a`](https://github.com/rabbitmq/rabbitmq-common/commit/f0d5e0aa6933d982704269b4d2f3e00a3cce4f13))
 * rabbit_misc:pget/{2,3}: support maps ([`00d50f0`](https://github.com/rabbitmq/rabbitmq-common/commit/00d50f0afc80e12067caf48dc9a5a2acd347076c))
 * rabbit_misc:pget/{2,3}: move spec to the defition, use modern list type signature ([`32ba560`](https://github.com/rabbitmq/rabbitmq-common/commit/32ba560156e733c2ed10212d6ba65ff0da8bae96))
 * Export rabbit_net:hostname/0 ([`83ba37e`](https://github.com/rabbitmq/rabbitmq-common/commit/83ba37ef5428f8334f1885558743bd37ff020b72))
@@ -1048,6 +1059,15 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Use MAX_SUPPORTED_PRIORITY constant for argument validation ([`75cee2c11`](https://github.com/rabbitmq/rabbitmq-server/commit/75cee2c119fe257cf70e876955c9bb201a9d2b38))
+* Follow-up to 08168de6b0c3c4d7f6429f2c3d098e5080ff7b1a ([`9f9a414be`](https://github.com/rabbitmq/rabbitmq-server/commit/9f9a414bef538f86f64b79eb46f60cd5d2c0483a))
+* Revert "Take policy-configured max-priority into account" ([`08168de6b`](https://github.com/rabbitmq/rabbitmq-server/commit/08168de6b0c3c4d7f6429f2c3d098e5080ff7b1a))
+* Use the constant across the board ([`44500061d`](https://github.com/rabbitmq/rabbitmq-server/commit/44500061d465a8552a07af5a3a519d2263f94f8a))
+* Take policy-configured max-priority into account ([`f5aa1fbe0`](https://github.com/rabbitmq/rabbitmq-server/commit/f5aa1fbe043395806d9b9ed8780892924431466c))
+* Reject max-priority arguments >= 256 ([`08636f98c`](https://github.com/rabbitmq/rabbitmq-server/commit/08636f98cef491c62bf67d6b865333d65f0d3b9f))
+* Make policy validation aware of the max-priority argument ([`54c9b8583`](https://github.com/rabbitmq/rabbitmq-server/commit/54c9b85836199597fb3b633fdeb2d725ab9d45ad))
+* Use 2047 ([`7a3898110`](https://github.com/rabbitmq/rabbitmq-server/commit/7a3898110e9bd76fc42f51c3e7eba78135ac9e0f))
+* Change channel_max default to 2048 ([`1eb80a11b`](https://github.com/rabbitmq/rabbitmq-server/commit/1eb80a11bd13dc79f0a27af4de6a14e31093b1b8))
 * Unused variable. ([`400530888`](https://github.com/rabbitmq/rabbitmq-server/commit/4005308884aabbcf426c17f8e72f459211e96dcd))
 * Do not try to stop all slaves from slave process. Stop it and let another be promoted ([`ca8dee1ec`](https://github.com/rabbitmq/rabbitmq-server/commit/ca8dee1ec41083f6abfe59b92a707221f5f65ed8))
 * One more place where a map definition must be converted to proplist before validation ([`178889950`](https://github.com/rabbitmq/rabbitmq-server/commit/178889950703434a337464d6ef08bcb6eeee31b5))
