@@ -59,6 +59,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* fix unused variable ([`cca778f35`](https://github.com/rabbitmq/rabbitmq-server/commit/cca778f35355e4341ed3aeec266f0e39c4211e65))
 * Provide quorum members information in stats ([`5c13645f6`](https://github.com/rabbitmq/rabbitmq-server/commit/5c13645f6b07772609eab9fd1ddc38ee29ba5531))
 * Fix xref issue ([`db707f0fb`](https://github.com/rabbitmq/rabbitmq-server/commit/db707f0fbcd92f96fda2c8628514def5081fa207))
 * Remove quorum_mapping table ([`2af3b6fd0`](https://github.com/rabbitmq/rabbitmq-server/commit/2af3b6fd0f65acfdf3169e2b6b0d48c531338dd3))
@@ -1167,6 +1168,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* fix unused variable ([`cca778f35`](https://github.com/rabbitmq/rabbitmq-server/commit/cca778f35355e4341ed3aeec266f0e39c4211e65))
 * Provide quorum members information in stats ([`5c13645f6`](https://github.com/rabbitmq/rabbitmq-server/commit/5c13645f6b07772609eab9fd1ddc38ee29ba5531))
 * Fix xref issue ([`db707f0fb`](https://github.com/rabbitmq/rabbitmq-server/commit/db707f0fbcd92f96fda2c8628514def5081fa207))
 * Remove quorum_mapping table ([`2af3b6fd0`](https://github.com/rabbitmq/rabbitmq-server/commit/2af3b6fd0f65acfdf3169e2b6b0d48c531338dd3))
