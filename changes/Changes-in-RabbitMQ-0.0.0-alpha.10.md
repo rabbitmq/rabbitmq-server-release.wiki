@@ -371,6 +371,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Manually apply #68 with reduced duplication ([`a908eff`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a908effd7bc366f3f902dcc3dd2a3e1f592dce8a))
 * Ensure that BOM is not sent in UTF8-encoded response ([`7fdc019`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7fdc01916ac61d787f5223ed2c60b176348c3fca))
 * Update erlang.mk ([`90c2589`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/90c2589369ad814d3fa5686dda45e01320a97bf4))
 * Update rabbitmq-components.mk ([`96b97a9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/96b97a97a65c130503c232af9e923815b155c528))
@@ -1474,6 +1475,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Manually apply #68 with reduced duplication ([`a908eff`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a908effd7bc366f3f902dcc3dd2a3e1f592dce8a))
 * Ensure that BOM is not sent in UTF8-encoded response ([`7fdc019`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7fdc01916ac61d787f5223ed2c60b176348c3fca))
 * Update erlang.mk ([`90c2589`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/90c2589369ad814d3fa5686dda45e01320a97bf4))
 * Update rabbitmq-components.mk ([`96b97a9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/96b97a97a65c130503c232af9e923815b155c528))
