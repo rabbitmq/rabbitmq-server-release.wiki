@@ -59,6 +59,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* quorum queue multiple declare handling ([`79c9bd201`](https://github.com/rabbitmq/rabbitmq-server/commit/79c9bd201e1eac006a42bd162e7c86df96496629))
 * fix unused variable ([`cca778f35`](https://github.com/rabbitmq/rabbitmq-server/commit/cca778f35355e4341ed3aeec266f0e39c4211e65))
 * Provide quorum members information in stats ([`5c13645f6`](https://github.com/rabbitmq/rabbitmq-server/commit/5c13645f6b07772609eab9fd1ddc38ee29ba5531))
 * Fix xref issue ([`db707f0fb`](https://github.com/rabbitmq/rabbitmq-server/commit/db707f0fbcd92f96fda2c8628514def5081fa207))
@@ -1168,6 +1169,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* quorum queue multiple declare handling ([`79c9bd201`](https://github.com/rabbitmq/rabbitmq-server/commit/79c9bd201e1eac006a42bd162e7c86df96496629))
 * fix unused variable ([`cca778f35`](https://github.com/rabbitmq/rabbitmq-server/commit/cca778f35355e4341ed3aeec266f0e39c4211e65))
 * Provide quorum members information in stats ([`5c13645f6`](https://github.com/rabbitmq/rabbitmq-server/commit/5c13645f6b07772609eab9fd1ddc38ee29ba5531))
 * Fix xref issue ([`db707f0fb`](https://github.com/rabbitmq/rabbitmq-server/commit/db707f0fbcd92f96fda2c8628514def5081fa207))
