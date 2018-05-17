@@ -1,0 +1,43 @@
+# Changes since RabbitMQ 3.7.5
+
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.5`:
+
+* Introduce MAX_SUPPORTED_PRIORITY ([`f9cc1c3`](https://github.com/rabbitmq/rabbitmq-common/commit/f9cc1c372b6dd64ac942fcdbb5b672775430b643))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.5`:
+
+* Typo/weird wording ([`ad5abba68`](https://github.com/rabbitmq/rabbitmq-server/commit/ad5abba68c3c335a856ade2a2a38ba2c1de871fa))
+* Remove two files that were not meant to be committed in ee9a02429 ([`20de46c1d`](https://github.com/rabbitmq/rabbitmq-server/commit/20de46c1df013874147835ac8bdc1e707ac95030))
+* Use MAX_SUPPORTED_PRIORITY constant for argument validation ([`ee9a02429`](https://github.com/rabbitmq/rabbitmq-server/commit/ee9a0242967a23a6a47bc3f068a1505f4437cb24))
+* Follow-up to 08168de6b0c3c4d7f6429f2c3d098e5080ff7b1a ([`f56540872`](https://github.com/rabbitmq/rabbitmq-server/commit/f56540872404ee57b2cd0fd9a15b3696ac141a62))
+* Revert "Take policy-configured max-priority into account" ([`e1507ea5f`](https://github.com/rabbitmq/rabbitmq-server/commit/e1507ea5f2b109fe6660455b8a3ac95781eebf1e))
+* Use the constant across the board ([`5a9a69faa`](https://github.com/rabbitmq/rabbitmq-server/commit/5a9a69faa7174cd59cdddaaf32943b61d7a4f25d))
+* Take policy-configured max-priority into account ([`ec545c36e`](https://github.com/rabbitmq/rabbitmq-server/commit/ec545c36eb640fc12c1fbe831673f8b46c885a01))
+* Reject max-priority arguments >= 256 ([`6f834099c`](https://github.com/rabbitmq/rabbitmq-server/commit/6f834099c6b69432b355a3bbe419e34dfa76ee18))
+* Make policy validation aware of the max-priority argument ([`5e2d1407e`](https://github.com/rabbitmq/rabbitmq-server/commit/5e2d1407eb72de027c83e5fdb4cfe86875eb4ecc))
+
+# Changes since RabbitMQ 3.7.5
+
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.5`:
+
+* Introduce MAX_SUPPORTED_PRIORITY ([`f9cc1c3`](https://github.com/rabbitmq/rabbitmq-common/commit/f9cc1c372b6dd64ac942fcdbb5b672775430b643))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.5`:
+
+* Typo/weird wording ([`ad5abba68`](https://github.com/rabbitmq/rabbitmq-server/commit/ad5abba68c3c335a856ade2a2a38ba2c1de871fa))
+* Remove two files that were not meant to be committed in ee9a02429 ([`20de46c1d`](https://github.com/rabbitmq/rabbitmq-server/commit/20de46c1df013874147835ac8bdc1e707ac95030))
+* Use MAX_SUPPORTED_PRIORITY constant for argument validation ([`ee9a02429`](https://github.com/rabbitmq/rabbitmq-server/commit/ee9a0242967a23a6a47bc3f068a1505f4437cb24))
+* Follow-up to 08168de6b0c3c4d7f6429f2c3d098e5080ff7b1a ([`f56540872`](https://github.com/rabbitmq/rabbitmq-server/commit/f56540872404ee57b2cd0fd9a15b3696ac141a62))
+* Revert "Take policy-configured max-priority into account" ([`e1507ea5f`](https://github.com/rabbitmq/rabbitmq-server/commit/e1507ea5f2b109fe6660455b8a3ac95781eebf1e))
+* Use the constant across the board ([`5a9a69faa`](https://github.com/rabbitmq/rabbitmq-server/commit/5a9a69faa7174cd59cdddaaf32943b61d7a4f25d))
+* Take policy-configured max-priority into account ([`ec545c36e`](https://github.com/rabbitmq/rabbitmq-server/commit/ec545c36eb640fc12c1fbe831673f8b46c885a01))
+* Reject max-priority arguments >= 256 ([`6f834099c`](https://github.com/rabbitmq/rabbitmq-server/commit/6f834099c6b69432b355a3bbe419e34dfa76ee18))
+* Make policy validation aware of the max-priority argument ([`5e2d1407e`](https://github.com/rabbitmq/rabbitmq-server/commit/5e2d1407eb72de027c83e5fdb4cfe86875eb4ecc))
