@@ -702,6 +702,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Use red colour for warnings ([`5d7e978c`](https://github.com/rabbitmq/rabbitmq-management/commit/5d7e978c339abef1a28afea65bd6a36144790202))
 * Display members and online information for quorum queues ([`8a8b1b68`](https://github.com/rabbitmq/rabbitmq-management/commit/8a8b1b68b4887889acfb231e220443d1337f9493))
 * Ensure connection is closed for quorum queue test ([`46378dfd`](https://github.com/rabbitmq/rabbitmq-management/commit/46378dfd067c04f269b2f59b4d56b58b948a3553))
 * Test metrics removal on queue delete for quorum queues ([`4188626c`](https://github.com/rabbitmq/rabbitmq-management/commit/4188626c91b320a605f0e0536b1f5a26602f45f3))
@@ -1813,6 +1814,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Use red colour for warnings ([`5d7e978c`](https://github.com/rabbitmq/rabbitmq-management/commit/5d7e978c339abef1a28afea65bd6a36144790202))
 * Display members and online information for quorum queues ([`8a8b1b68`](https://github.com/rabbitmq/rabbitmq-management/commit/8a8b1b68b4887889acfb231e220443d1337f9493))
 * Ensure connection is closed for quorum queue test ([`46378dfd`](https://github.com/rabbitmq/rabbitmq-management/commit/46378dfd067c04f269b2f59b4d56b58b948a3553))
 * Test metrics removal on queue delete for quorum queues ([`4188626c`](https://github.com/rabbitmq/rabbitmq-management/commit/4188626c91b320a605f0e0536b1f5a26602f45f3))
