@@ -371,6 +371,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add a second user to the Spring Boot example ([`d3844d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d3844d439ea2ec9b72867d5d62920ca6a87183b6))
 * Manually apply #68 with reduced duplication ([`a908eff`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a908effd7bc366f3f902dcc3dd2a3e1f592dce8a))
 * Ensure that BOM is not sent in UTF8-encoded response ([`7fdc019`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7fdc01916ac61d787f5223ed2c60b176348c3fca))
 * Update erlang.mk ([`90c2589`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/90c2589369ad814d3fa5686dda45e01320a97bf4))
@@ -1475,6 +1476,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add a second user to the Spring Boot example ([`d3844d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d3844d439ea2ec9b72867d5d62920ca6a87183b6))
 * Manually apply #68 with reduced duplication ([`a908eff`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a908effd7bc366f3f902dcc3dd2a3e1f592dce8a))
 * Ensure that BOM is not sent in UTF8-encoded response ([`7fdc019`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7fdc01916ac61d787f5223ed2c60b176348c3fca))
 * Update erlang.mk ([`90c2589`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/90c2589369ad814d3fa5686dda45e01320a97bf4))
