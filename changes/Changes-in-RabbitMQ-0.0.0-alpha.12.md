@@ -59,6 +59,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Provide quorum members information in stats ([`5c13645f6`](https://github.com/rabbitmq/rabbitmq-server/commit/5c13645f6b07772609eab9fd1ddc38ee29ba5531))
 * Fix xref issue ([`db707f0fb`](https://github.com/rabbitmq/rabbitmq-server/commit/db707f0fbcd92f96fda2c8628514def5081fa207))
 * Remove quorum_mapping table ([`2af3b6fd0`](https://github.com/rabbitmq/rabbitmq-server/commit/2af3b6fd0f65acfdf3169e2b6b0d48c531338dd3))
 * Report cluster status in quorum queue infos. New per node status command. ([`bbdece878`](https://github.com/rabbitmq/rabbitmq-server/commit/bbdece8780648c765bd8c6b2a726c92f23fb9d3d))
@@ -677,6 +678,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Retrieve quorum status from amqqueue record ([`1e74f46`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1e74f46420d652a9f0b9049b5efd39e30501acf0))
 * Skip SNI option to avoid recursive TLS option formatting ([`8074ceb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8074ceba0d5f2e3e270ce02bf9e4f588d769779a))
 * rabbit_mgmt_format: Convert `sni_hosts` to something compatible with jsx ([`bd52595`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bd5259599d4504911449b2dcd49d5eb69ac1f41d))
 * Format follower/leader details into mirroring format ([`f233127`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f2331278710c76a6007cb075ea75493419e02c89))
@@ -698,6 +700,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Display members and online information for quorum queues ([`8a8b1b68`](https://github.com/rabbitmq/rabbitmq-management/commit/8a8b1b68b4887889acfb231e220443d1337f9493))
 * Ensure connection is closed for quorum queue test ([`46378dfd`](https://github.com/rabbitmq/rabbitmq-management/commit/46378dfd067c04f269b2f59b4d56b58b948a3553))
 * Test metrics removal on queue delete for quorum queues ([`4188626c`](https://github.com/rabbitmq/rabbitmq-management/commit/4188626c91b320a605f0e0536b1f5a26602f45f3))
 * Make sure import failures trigger Common Test failures ([`edd9cff4`](https://github.com/rabbitmq/rabbitmq-management/commit/edd9cff4e6f37b5d0adfbae927ebbb46483ae2c1))
@@ -1164,6 +1167,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Provide quorum members information in stats ([`5c13645f6`](https://github.com/rabbitmq/rabbitmq-server/commit/5c13645f6b07772609eab9fd1ddc38ee29ba5531))
 * Fix xref issue ([`db707f0fb`](https://github.com/rabbitmq/rabbitmq-server/commit/db707f0fbcd92f96fda2c8628514def5081fa207))
 * Remove quorum_mapping table ([`2af3b6fd0`](https://github.com/rabbitmq/rabbitmq-server/commit/2af3b6fd0f65acfdf3169e2b6b0d48c531338dd3))
 * Report cluster status in quorum queue infos. New per node status command. ([`bbdece878`](https://github.com/rabbitmq/rabbitmq-server/commit/bbdece8780648c765bd8c6b2a726c92f23fb9d3d))
@@ -1783,6 +1787,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Retrieve quorum status from amqqueue record ([`1e74f46`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1e74f46420d652a9f0b9049b5efd39e30501acf0))
 * Skip SNI option to avoid recursive TLS option formatting ([`8074ceb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8074ceba0d5f2e3e270ce02bf9e4f588d769779a))
 * rabbit_mgmt_format: Convert `sni_hosts` to something compatible with jsx ([`bd52595`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bd5259599d4504911449b2dcd49d5eb69ac1f41d))
 * Format follower/leader details into mirroring format ([`f233127`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f2331278710c76a6007cb075ea75493419e02c89))
@@ -1804,6 +1809,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Display members and online information for quorum queues ([`8a8b1b68`](https://github.com/rabbitmq/rabbitmq-management/commit/8a8b1b68b4887889acfb231e220443d1337f9493))
 * Ensure connection is closed for quorum queue test ([`46378dfd`](https://github.com/rabbitmq/rabbitmq-management/commit/46378dfd067c04f269b2f59b4d56b58b948a3553))
 * Test metrics removal on queue delete for quorum queues ([`4188626c`](https://github.com/rabbitmq/rabbitmq-management/commit/4188626c91b320a605f0e0536b1f5a26602f45f3))
 * Make sure import failures trigger Common Test failures ([`edd9cff4`](https://github.com/rabbitmq/rabbitmq-management/commit/edd9cff4e6f37b5d0adfbae927ebbb46483ae2c1))
