@@ -10,6 +10,9 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Ignore lock kind argument when dirty-deleting a route ([`00701a634`](https://github.com/rabbitmq/rabbitmq-server/commit/00701a634b333b23285a66e5d362ba81db7ab0af))
+* Do dirty deletes when cleaning up bindings. ([`1285461d6`](https://github.com/rabbitmq/rabbitmq-server/commit/1285461d661a4c50bcd9beff551f35ed72353a29))
+* Do not lock entire routing table when cleaning up bindings. ([`1ac833f92`](https://github.com/rabbitmq/rabbitmq-server/commit/1ac833f92ae604044df7e0eb08864e13a209e658))
 * Typo/weird wording ([`ad5abba68`](https://github.com/rabbitmq/rabbitmq-server/commit/ad5abba68c3c335a856ade2a2a38ba2c1de871fa))
 * Remove two files that were not meant to be committed in ee9a02429 ([`20de46c1d`](https://github.com/rabbitmq/rabbitmq-server/commit/20de46c1df013874147835ac8bdc1e707ac95030))
 * Use MAX_SUPPORTED_PRIORITY constant for argument validation ([`ee9a02429`](https://github.com/rabbitmq/rabbitmq-server/commit/ee9a0242967a23a6a47bc3f068a1505f4437cb24))
@@ -19,6 +22,12 @@ Commits since `v3.7.5`:
 * Take policy-configured max-priority into account ([`ec545c36e`](https://github.com/rabbitmq/rabbitmq-server/commit/ec545c36eb640fc12c1fbe831673f8b46c885a01))
 * Reject max-priority arguments >= 256 ([`6f834099c`](https://github.com/rabbitmq/rabbitmq-server/commit/6f834099c6b69432b355a3bbe419e34dfa76ee18))
 * Make policy validation aware of the max-priority argument ([`5e2d1407e`](https://github.com/rabbitmq/rabbitmq-server/commit/5e2d1407eb72de027c83e5fdb4cfe86875eb4ecc))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.5`:
+
+* Only try to set permissions for existing internal users ([`e60b4d5b`](https://github.com/rabbitmq/rabbitmq-management/commit/e60b4d5bd3c3a5b104372d626346736991bae1d3))
 
 # Changes since RabbitMQ 3.7.5
 
@@ -32,6 +41,9 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Ignore lock kind argument when dirty-deleting a route ([`00701a634`](https://github.com/rabbitmq/rabbitmq-server/commit/00701a634b333b23285a66e5d362ba81db7ab0af))
+* Do dirty deletes when cleaning up bindings. ([`1285461d6`](https://github.com/rabbitmq/rabbitmq-server/commit/1285461d661a4c50bcd9beff551f35ed72353a29))
+* Do not lock entire routing table when cleaning up bindings. ([`1ac833f92`](https://github.com/rabbitmq/rabbitmq-server/commit/1ac833f92ae604044df7e0eb08864e13a209e658))
 * Typo/weird wording ([`ad5abba68`](https://github.com/rabbitmq/rabbitmq-server/commit/ad5abba68c3c335a856ade2a2a38ba2c1de871fa))
 * Remove two files that were not meant to be committed in ee9a02429 ([`20de46c1d`](https://github.com/rabbitmq/rabbitmq-server/commit/20de46c1df013874147835ac8bdc1e707ac95030))
 * Use MAX_SUPPORTED_PRIORITY constant for argument validation ([`ee9a02429`](https://github.com/rabbitmq/rabbitmq-server/commit/ee9a0242967a23a6a47bc3f068a1505f4437cb24))
@@ -41,3 +53,9 @@ Commits since `v3.7.5`:
 * Take policy-configured max-priority into account ([`ec545c36e`](https://github.com/rabbitmq/rabbitmq-server/commit/ec545c36eb640fc12c1fbe831673f8b46c885a01))
 * Reject max-priority arguments >= 256 ([`6f834099c`](https://github.com/rabbitmq/rabbitmq-server/commit/6f834099c6b69432b355a3bbe419e34dfa76ee18))
 * Make policy validation aware of the max-priority argument ([`5e2d1407e`](https://github.com/rabbitmq/rabbitmq-server/commit/5e2d1407eb72de027c83e5fdb4cfe86875eb4ecc))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.5`:
+
+* Only try to set permissions for existing internal users ([`e60b4d5b`](https://github.com/rabbitmq/rabbitmq-management/commit/e60b4d5bd3c3a5b104372d626346736991bae1d3))
