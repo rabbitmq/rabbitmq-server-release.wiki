@@ -59,6 +59,8 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* fixup cherry pick ([`7296bf390`](https://github.com/rabbitmq/rabbitmq-server/commit/7296bf39042cab9621ac7663a4f8340669f37820))
+* recover another part of commit ([`e604e3398`](https://github.com/rabbitmq/rabbitmq-server/commit/e604e3398953f0c1a08e640ab419ecd74b2f411c))
 * Restore lost changes ([`d78ec969d`](https://github.com/rabbitmq/rabbitmq-server/commit/d78ec969da2e627b76fe9fd123e7ae14057f502d))
 * Return an error when declaring exclusive/auto-delete quorum queue ([`a4b9e671d`](https://github.com/rabbitmq/rabbitmq-server/commit/a4b9e671dec7be303dd425dfd297d19d688105aa))
 * quorum queue multiple declare handling ([`79c9bd201`](https://github.com/rabbitmq/rabbitmq-server/commit/79c9bd201e1eac006a42bd162e7c86df96496629))
@@ -1172,6 +1174,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* fixup cherry pick ([`7296bf390`](https://github.com/rabbitmq/rabbitmq-server/commit/7296bf39042cab9621ac7663a4f8340669f37820))
+* recover another part of commit ([`e604e3398`](https://github.com/rabbitmq/rabbitmq-server/commit/e604e3398953f0c1a08e640ab419ecd74b2f411c))
 * Restore lost changes ([`d78ec969d`](https://github.com/rabbitmq/rabbitmq-server/commit/d78ec969da2e627b76fe9fd123e7ae14057f502d))
 * Return an error when declaring exclusive/auto-delete quorum queue ([`a4b9e671d`](https://github.com/rabbitmq/rabbitmq-server/commit/a4b9e671dec7be303dd425dfd297d19d688105aa))
 * quorum queue multiple declare handling ([`79c9bd201`](https://github.com/rabbitmq/rabbitmq-server/commit/79c9bd201e1eac006a42bd162e7c86df96496629))
