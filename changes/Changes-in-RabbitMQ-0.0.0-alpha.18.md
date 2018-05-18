@@ -59,6 +59,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Restore lost changes ([`d78ec969d`](https://github.com/rabbitmq/rabbitmq-server/commit/d78ec969da2e627b76fe9fd123e7ae14057f502d))
 * Return an error when declaring exclusive/auto-delete quorum queue ([`a4b9e671d`](https://github.com/rabbitmq/rabbitmq-server/commit/a4b9e671dec7be303dd425dfd297d19d688105aa))
 * quorum queue multiple declare handling ([`79c9bd201`](https://github.com/rabbitmq/rabbitmq-server/commit/79c9bd201e1eac006a42bd162e7c86df96496629))
 * fix unused variable ([`cca778f35`](https://github.com/rabbitmq/rabbitmq-server/commit/cca778f35355e4341ed3aeec266f0e39c4211e65))
@@ -1171,6 +1172,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Restore lost changes ([`d78ec969d`](https://github.com/rabbitmq/rabbitmq-server/commit/d78ec969da2e627b76fe9fd123e7ae14057f502d))
 * Return an error when declaring exclusive/auto-delete quorum queue ([`a4b9e671d`](https://github.com/rabbitmq/rabbitmq-server/commit/a4b9e671dec7be303dd425dfd297d19d688105aa))
 * quorum queue multiple declare handling ([`79c9bd201`](https://github.com/rabbitmq/rabbitmq-server/commit/79c9bd201e1eac006a42bd162e7c86df96496629))
 * fix unused variable ([`cca778f35`](https://github.com/rabbitmq/rabbitmq-server/commit/cca778f35355e4341ed3aeec266f0e39c4211e65))
