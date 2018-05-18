@@ -49,10 +49,15 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Typo/weird wording ([`c39524625`](https://github.com/rabbitmq/rabbitmq-server/commit/c39524625d0f3dc3cb46b9737093144ee6b21114))
+* Remove two files that were not meant to be committed in ee9a02429 ([`88d51fae8`](https://github.com/rabbitmq/rabbitmq-server/commit/88d51fae8929fbb8a9634825b6342c4aba237b55))
 * Use MAX_SUPPORTED_PRIORITY constant for argument validation ([`75cee2c11`](https://github.com/rabbitmq/rabbitmq-server/commit/75cee2c119fe257cf70e876955c9bb201a9d2b38))
+* Ignore lock kind argument when dirty-deleting a route ([`1709368d2`](https://github.com/rabbitmq/rabbitmq-server/commit/1709368d2aa2d6aa3e70339cd391dad1c1858e47))
 * Follow-up to 08168de6b0c3c4d7f6429f2c3d098e5080ff7b1a ([`9f9a414be`](https://github.com/rabbitmq/rabbitmq-server/commit/9f9a414bef538f86f64b79eb46f60cd5d2c0483a))
 * Revert "Take policy-configured max-priority into account" ([`08168de6b`](https://github.com/rabbitmq/rabbitmq-server/commit/08168de6b0c3c4d7f6429f2c3d098e5080ff7b1a))
+* Do dirty deletes when cleaning up bindings. ([`7705d4e68`](https://github.com/rabbitmq/rabbitmq-server/commit/7705d4e682b780575b6697d30781e0a9493b0db6))
 * Use the constant across the board ([`44500061d`](https://github.com/rabbitmq/rabbitmq-server/commit/44500061d465a8552a07af5a3a519d2263f94f8a))
+* Do not lock entire routing table when cleaning up bindings. ([`5cdee1530`](https://github.com/rabbitmq/rabbitmq-server/commit/5cdee1530d5002b316b80f488a5d87417e1d0db0))
 * Take policy-configured max-priority into account ([`f5aa1fbe0`](https://github.com/rabbitmq/rabbitmq-server/commit/f5aa1fbe043395806d9b9ed8780892924431466c))
 * Reject max-priority arguments >= 256 ([`08636f98c`](https://github.com/rabbitmq/rabbitmq-server/commit/08636f98cef491c62bf67d6b865333d65f0d3b9f))
 * Make policy validation aware of the max-priority argument ([`54c9b8583`](https://github.com/rabbitmq/rabbitmq-server/commit/54c9b85836199597fb3b633fdeb2d725ab9d45ad))
@@ -279,6 +284,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add a second user to the Spring Boot example ([`d3844d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d3844d439ea2ec9b72867d5d62920ca6a87183b6))
+* Manually apply #68 with reduced duplication ([`a908eff`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a908effd7bc366f3f902dcc3dd2a3e1f592dce8a))
 * Ensure that BOM is not sent in UTF8-encoded response ([`7fdc019`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7fdc01916ac61d787f5223ed2c60b176348c3fca))
 * Update erlang.mk ([`90c2589`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/90c2589369ad814d3fa5686dda45e01320a97bf4))
 * Update rabbitmq-components.mk ([`96b97a9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/96b97a97a65c130503c232af9e923815b155c528))
@@ -603,6 +610,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Use red colour ([`4d635db2`](https://github.com/rabbitmq/rabbitmq-management/commit/4d635db2675aba47765259bacecc0e8569f3aa34))
+* Use hex instead of colour name in abbr warnings ([`4bd74b3b`](https://github.com/rabbitmq/rabbitmq-management/commit/4bd74b3b4049d7311d2a7f98fedee2f3f1ff2119))
+* Only try to set permissions for existing internal users ([`1f0a56ac`](https://github.com/rabbitmq/rabbitmq-management/commit/1f0a56ac327967ec97ba4eb37dc4a4b3c5e36c21))
 * Use assertEqual in rabbitmqadmin tests ([`01c266b1`](https://github.com/rabbitmq/rabbitmq-management/commit/01c266b153362a9e1045fa9f433efe62fce5f660))
 * A more explicit version of #569 by @pjmyburg ([`80deca3f`](https://github.com/rabbitmq/rabbitmq-management/commit/80deca3f2fa8caaa92f956a8533dc13a296fe1fb))
 * only call maybe_utf8 if val is not None ([`8c95c870`](https://github.com/rabbitmq/rabbitmq-management/commit/8c95c870d7df40f1030ec928aefb79e52e3df8fe))
@@ -1059,10 +1069,15 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Typo/weird wording ([`c39524625`](https://github.com/rabbitmq/rabbitmq-server/commit/c39524625d0f3dc3cb46b9737093144ee6b21114))
+* Remove two files that were not meant to be committed in ee9a02429 ([`88d51fae8`](https://github.com/rabbitmq/rabbitmq-server/commit/88d51fae8929fbb8a9634825b6342c4aba237b55))
 * Use MAX_SUPPORTED_PRIORITY constant for argument validation ([`75cee2c11`](https://github.com/rabbitmq/rabbitmq-server/commit/75cee2c119fe257cf70e876955c9bb201a9d2b38))
+* Ignore lock kind argument when dirty-deleting a route ([`1709368d2`](https://github.com/rabbitmq/rabbitmq-server/commit/1709368d2aa2d6aa3e70339cd391dad1c1858e47))
 * Follow-up to 08168de6b0c3c4d7f6429f2c3d098e5080ff7b1a ([`9f9a414be`](https://github.com/rabbitmq/rabbitmq-server/commit/9f9a414bef538f86f64b79eb46f60cd5d2c0483a))
 * Revert "Take policy-configured max-priority into account" ([`08168de6b`](https://github.com/rabbitmq/rabbitmq-server/commit/08168de6b0c3c4d7f6429f2c3d098e5080ff7b1a))
+* Do dirty deletes when cleaning up bindings. ([`7705d4e68`](https://github.com/rabbitmq/rabbitmq-server/commit/7705d4e682b780575b6697d30781e0a9493b0db6))
 * Use the constant across the board ([`44500061d`](https://github.com/rabbitmq/rabbitmq-server/commit/44500061d465a8552a07af5a3a519d2263f94f8a))
+* Do not lock entire routing table when cleaning up bindings. ([`5cdee1530`](https://github.com/rabbitmq/rabbitmq-server/commit/5cdee1530d5002b316b80f488a5d87417e1d0db0))
 * Take policy-configured max-priority into account ([`f5aa1fbe0`](https://github.com/rabbitmq/rabbitmq-server/commit/f5aa1fbe043395806d9b9ed8780892924431466c))
 * Reject max-priority arguments >= 256 ([`08636f98c`](https://github.com/rabbitmq/rabbitmq-server/commit/08636f98cef491c62bf67d6b865333d65f0d3b9f))
 * Make policy validation aware of the max-priority argument ([`54c9b8583`](https://github.com/rabbitmq/rabbitmq-server/commit/54c9b85836199597fb3b633fdeb2d725ab9d45ad))
@@ -1289,6 +1304,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add a second user to the Spring Boot example ([`d3844d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d3844d439ea2ec9b72867d5d62920ca6a87183b6))
+* Manually apply #68 with reduced duplication ([`a908eff`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a908effd7bc366f3f902dcc3dd2a3e1f592dce8a))
 * Ensure that BOM is not sent in UTF8-encoded response ([`7fdc019`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7fdc01916ac61d787f5223ed2c60b176348c3fca))
 * Update erlang.mk ([`90c2589`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/90c2589369ad814d3fa5686dda45e01320a97bf4))
 * Update rabbitmq-components.mk ([`96b97a9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/96b97a97a65c130503c232af9e923815b155c528))
@@ -1614,6 +1631,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Use red colour ([`4d635db2`](https://github.com/rabbitmq/rabbitmq-management/commit/4d635db2675aba47765259bacecc0e8569f3aa34))
+* Use hex instead of colour name in abbr warnings ([`4bd74b3b`](https://github.com/rabbitmq/rabbitmq-management/commit/4bd74b3b4049d7311d2a7f98fedee2f3f1ff2119))
+* Only try to set permissions for existing internal users ([`1f0a56ac`](https://github.com/rabbitmq/rabbitmq-management/commit/1f0a56ac327967ec97ba4eb37dc4a4b3c5e36c21))
 * Use assertEqual in rabbitmqadmin tests ([`01c266b1`](https://github.com/rabbitmq/rabbitmq-management/commit/01c266b153362a9e1045fa9f433efe62fce5f660))
 * A more explicit version of #569 by @pjmyburg ([`80deca3f`](https://github.com/rabbitmq/rabbitmq-management/commit/80deca3f2fa8caaa92f956a8533dc13a296fe1fb))
 * only call maybe_utf8 if val is not None ([`8c95c870`](https://github.com/rabbitmq/rabbitmq-management/commit/8c95c870d7df40f1030ec928aefb79e52e3df8fe))
