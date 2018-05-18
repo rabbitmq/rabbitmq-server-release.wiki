@@ -49,6 +49,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Bring back transactional match_object for bindings cleanup. ([`d0423f958`](https://github.com/rabbitmq/rabbitmq-server/commit/d0423f958599cba5148864997aa8446c873dad00))
 * Typo/weird wording ([`c39524625`](https://github.com/rabbitmq/rabbitmq-server/commit/c39524625d0f3dc3cb46b9737093144ee6b21114))
 * Remove two files that were not meant to be committed in ee9a02429 ([`88d51fae8`](https://github.com/rabbitmq/rabbitmq-server/commit/88d51fae8929fbb8a9634825b6342c4aba237b55))
 * Use MAX_SUPPORTED_PRIORITY constant for argument validation ([`75cee2c11`](https://github.com/rabbitmq/rabbitmq-server/commit/75cee2c119fe257cf70e876955c9bb201a9d2b38))
@@ -1069,6 +1070,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Bring back transactional match_object for bindings cleanup. ([`d0423f958`](https://github.com/rabbitmq/rabbitmq-server/commit/d0423f958599cba5148864997aa8446c873dad00))
 * Typo/weird wording ([`c39524625`](https://github.com/rabbitmq/rabbitmq-server/commit/c39524625d0f3dc3cb46b9737093144ee6b21114))
 * Remove two files that were not meant to be committed in ee9a02429 ([`88d51fae8`](https://github.com/rabbitmq/rabbitmq-server/commit/88d51fae8929fbb8a9634825b6342c4aba237b55))
 * Use MAX_SUPPORTED_PRIORITY constant for argument validation ([`75cee2c11`](https://github.com/rabbitmq/rabbitmq-server/commit/75cee2c119fe257cf70e876955c9bb201a9d2b38))
