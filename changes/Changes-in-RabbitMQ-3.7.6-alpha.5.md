@@ -10,6 +10,7 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Bring back transactional match_object for bindings cleanup. ([`7daf09214`](https://github.com/rabbitmq/rabbitmq-server/commit/7daf09214b0817cbe36b86e685cbc68de1b4ae8b))
 * Ignore lock kind argument when dirty-deleting a route ([`00701a634`](https://github.com/rabbitmq/rabbitmq-server/commit/00701a634b333b23285a66e5d362ba81db7ab0af))
 * Do dirty deletes when cleaning up bindings. ([`1285461d6`](https://github.com/rabbitmq/rabbitmq-server/commit/1285461d661a4c50bcd9beff551f35ed72353a29))
 * Do not lock entire routing table when cleaning up bindings. ([`1ac833f92`](https://github.com/rabbitmq/rabbitmq-server/commit/1ac833f92ae604044df7e0eb08864e13a209e658))
@@ -27,6 +28,8 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Use red colour ([`e951b8ef`](https://github.com/rabbitmq/rabbitmq-management/commit/e951b8ef50fcb9caaa0aa8c2ab042a00048e6080))
+* Use hex instead of colour name in abbr warnings ([`d049aa1c`](https://github.com/rabbitmq/rabbitmq-management/commit/d049aa1cda02da8ac5eab2a4c84f405e7f760d96))
 * Only try to set permissions for existing internal users ([`e60b4d5b`](https://github.com/rabbitmq/rabbitmq-management/commit/e60b4d5bd3c3a5b104372d626346736991bae1d3))
 
 # Changes since RabbitMQ 3.7.5
@@ -41,6 +44,7 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Bring back transactional match_object for bindings cleanup. ([`7daf09214`](https://github.com/rabbitmq/rabbitmq-server/commit/7daf09214b0817cbe36b86e685cbc68de1b4ae8b))
 * Ignore lock kind argument when dirty-deleting a route ([`00701a634`](https://github.com/rabbitmq/rabbitmq-server/commit/00701a634b333b23285a66e5d362ba81db7ab0af))
 * Do dirty deletes when cleaning up bindings. ([`1285461d6`](https://github.com/rabbitmq/rabbitmq-server/commit/1285461d661a4c50bcd9beff551f35ed72353a29))
 * Do not lock entire routing table when cleaning up bindings. ([`1ac833f92`](https://github.com/rabbitmq/rabbitmq-server/commit/1ac833f92ae604044df7e0eb08864e13a209e658))
@@ -58,4 +62,6 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Use red colour ([`e951b8ef`](https://github.com/rabbitmq/rabbitmq-management/commit/e951b8ef50fcb9caaa0aa8c2ab042a00048e6080))
+* Use hex instead of colour name in abbr warnings ([`d049aa1c`](https://github.com/rabbitmq/rabbitmq-management/commit/d049aa1cda02da8ac5eab2a4c84f405e7f760d96))
 * Only try to set permissions for existing internal users ([`e60b4d5b`](https://github.com/rabbitmq/rabbitmq-management/commit/e60b4d5bd3c3a5b104372d626346736991bae1d3))
