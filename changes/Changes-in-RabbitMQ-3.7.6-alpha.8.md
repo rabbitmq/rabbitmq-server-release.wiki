@@ -42,6 +42,11 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Using quote() instead of quote_plus() ([`e2d97d0c`](https://github.com/rabbitmq/rabbitmq-management/commit/e2d97d0c66241720f0125f522333fe99c9be3e7f))
+* Replaced '+' encoded space with "%20" ([`587f3b41`](https://github.com/rabbitmq/rabbitmq-management/commit/587f3b418fd79a65a8291c2ed68aa14037afa726))
+* Fixed quote() breaking 'list' subcommand ([`dae30603`](https://github.com/rabbitmq/rabbitmq-management/commit/dae30603a647af0311a729fe20ddc7155aedcc29))
+* Replaced quote_plus() with quote() ([`4408cfed`](https://github.com/rabbitmq/rabbitmq-management/commit/4408cfedaf913ede93c1da732cefe146838672db))
+* Fix to replace encoded space as '%20' instead of '+' ([`0969decc`](https://github.com/rabbitmq/rabbitmq-management/commit/0969decc20aa04d2354c3d221379fc14bcce1e58))
 * Use red colour ([`e951b8ef`](https://github.com/rabbitmq/rabbitmq-management/commit/e951b8ef50fcb9caaa0aa8c2ab042a00048e6080))
 * Use hex instead of colour name in abbr warnings ([`d049aa1c`](https://github.com/rabbitmq/rabbitmq-management/commit/d049aa1cda02da8ac5eab2a4c84f405e7f760d96))
 * Only try to set permissions for existing internal users ([`e60b4d5b`](https://github.com/rabbitmq/rabbitmq-management/commit/e60b4d5bd3c3a5b104372d626346736991bae1d3))
@@ -90,6 +95,11 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Using quote() instead of quote_plus() ([`e2d97d0c`](https://github.com/rabbitmq/rabbitmq-management/commit/e2d97d0c66241720f0125f522333fe99c9be3e7f))
+* Replaced '+' encoded space with "%20" ([`587f3b41`](https://github.com/rabbitmq/rabbitmq-management/commit/587f3b418fd79a65a8291c2ed68aa14037afa726))
+* Fixed quote() breaking 'list' subcommand ([`dae30603`](https://github.com/rabbitmq/rabbitmq-management/commit/dae30603a647af0311a729fe20ddc7155aedcc29))
+* Replaced quote_plus() with quote() ([`4408cfed`](https://github.com/rabbitmq/rabbitmq-management/commit/4408cfedaf913ede93c1da732cefe146838672db))
+* Fix to replace encoded space as '%20' instead of '+' ([`0969decc`](https://github.com/rabbitmq/rabbitmq-management/commit/0969decc20aa04d2354c3d221379fc14bcce1e58))
 * Use red colour ([`e951b8ef`](https://github.com/rabbitmq/rabbitmq-management/commit/e951b8ef50fcb9caaa0aa8c2ab042a00048e6080))
 * Use hex instead of colour name in abbr warnings ([`d049aa1c`](https://github.com/rabbitmq/rabbitmq-management/commit/d049aa1cda02da8ac5eab2a4c84f405e7f760d96))
 * Only try to set permissions for existing internal users ([`e60b4d5b`](https://github.com/rabbitmq/rabbitmq-management/commit/e60b4d5bd3c3a5b104372d626346736991bae1d3))
