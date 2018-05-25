@@ -24,6 +24,12 @@ Commits since `v3.7.5`:
 * Reject max-priority arguments >= 256 ([`6f834099c`](https://github.com/rabbitmq/rabbitmq-server/commit/6f834099c6b69432b355a3bbe419e34dfa76ee18))
 * Make policy validation aware of the max-priority argument ([`5e2d1407e`](https://github.com/rabbitmq/rabbitmq-server/commit/5e2d1407eb72de027c83e5fdb4cfe86875eb4ecc))
 
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.5`:
+
+* Force events refresh when the management plugin is enabled ([`bc30a04`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bc30a04233e964662bb22779815f892cdb270172))
+
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.7.5`:
@@ -57,6 +63,12 @@ Commits since `v3.7.5`:
 * Take policy-configured max-priority into account ([`ec545c36e`](https://github.com/rabbitmq/rabbitmq-server/commit/ec545c36eb640fc12c1fbe831673f8b46c885a01))
 * Reject max-priority arguments >= 256 ([`6f834099c`](https://github.com/rabbitmq/rabbitmq-server/commit/6f834099c6b69432b355a3bbe419e34dfa76ee18))
 * Make policy validation aware of the max-priority argument ([`5e2d1407e`](https://github.com/rabbitmq/rabbitmq-server/commit/5e2d1407eb72de027c83e5fdb4cfe86875eb4ecc))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.5`:
+
+* Force events refresh when the management plugin is enabled ([`bc30a04`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bc30a04233e964662bb22779815f892cdb270172))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
