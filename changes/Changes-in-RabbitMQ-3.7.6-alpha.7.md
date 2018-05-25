@@ -10,6 +10,14 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Syslog formatter is different from e.g. the file one now, update the tests ([`d7e400fb8`](https://github.com/rabbitmq/rabbitmq-server/commit/d7e400fb8304e980fd916ba4d40db059c47eb52b))
+* Make syslog a proper dependency of rabbit application, just like lager. ([`c2b653092`](https://github.com/rabbitmq/rabbitmq-server/commit/c2b653092ff7572a046bce1fcf95d5e750a01dd2))
+* Remove date and time from lager formatter when logging to syslog. ([`2eb67e131`](https://github.com/rabbitmq/rabbitmq-server/commit/2eb67e1317db72ad5e7cab8e5fc23957f60d4f14))
+* Pin syslog library version to 3.4.2 ([`e74103b6d`](https://github.com/rabbitmq/rabbitmq-server/commit/e74103b6de36a18dbc2283740dbaf40a3523304c))
+* Fix syslog config translation tests. ([`9875f4185`](https://github.com/rabbitmq/rabbitmq-server/commit/9875f4185d21abaf7b90bd45aba33200ff5c9f34))
+* Do not parse syslog IP in schema transformer. String IPs are supported anyway. ([`d801b0d31`](https://github.com/rabbitmq/rabbitmq-server/commit/d801b0d31a84f8d5cc394394c7b5fffb0bcca570))
+* Cuttlefish schema to configure syslog application. ([`a9310d303`](https://github.com/rabbitmq/rabbitmq-server/commit/a9310d303e4bbbacd9501a83fdf39f8921516a43))
+* Integrate syslog library into rabbitmq logging ([`3e2025d78`](https://github.com/rabbitmq/rabbitmq-server/commit/3e2025d78c493282701a62c686c02303c8b91363))
 * Bring back transactional match_object for bindings cleanup. ([`7daf09214`](https://github.com/rabbitmq/rabbitmq-server/commit/7daf09214b0817cbe36b86e685cbc68de1b4ae8b))
 * Ignore lock kind argument when dirty-deleting a route ([`00701a634`](https://github.com/rabbitmq/rabbitmq-server/commit/00701a634b333b23285a66e5d362ba81db7ab0af))
 * Do dirty deletes when cleaning up bindings. ([`1285461d6`](https://github.com/rabbitmq/rabbitmq-server/commit/1285461d661a4c50bcd9beff551f35ed72353a29))
@@ -50,6 +58,14 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Syslog formatter is different from e.g. the file one now, update the tests ([`d7e400fb8`](https://github.com/rabbitmq/rabbitmq-server/commit/d7e400fb8304e980fd916ba4d40db059c47eb52b))
+* Make syslog a proper dependency of rabbit application, just like lager. ([`c2b653092`](https://github.com/rabbitmq/rabbitmq-server/commit/c2b653092ff7572a046bce1fcf95d5e750a01dd2))
+* Remove date and time from lager formatter when logging to syslog. ([`2eb67e131`](https://github.com/rabbitmq/rabbitmq-server/commit/2eb67e1317db72ad5e7cab8e5fc23957f60d4f14))
+* Pin syslog library version to 3.4.2 ([`e74103b6d`](https://github.com/rabbitmq/rabbitmq-server/commit/e74103b6de36a18dbc2283740dbaf40a3523304c))
+* Fix syslog config translation tests. ([`9875f4185`](https://github.com/rabbitmq/rabbitmq-server/commit/9875f4185d21abaf7b90bd45aba33200ff5c9f34))
+* Do not parse syslog IP in schema transformer. String IPs are supported anyway. ([`d801b0d31`](https://github.com/rabbitmq/rabbitmq-server/commit/d801b0d31a84f8d5cc394394c7b5fffb0bcca570))
+* Cuttlefish schema to configure syslog application. ([`a9310d303`](https://github.com/rabbitmq/rabbitmq-server/commit/a9310d303e4bbbacd9501a83fdf39f8921516a43))
+* Integrate syslog library into rabbitmq logging ([`3e2025d78`](https://github.com/rabbitmq/rabbitmq-server/commit/3e2025d78c493282701a62c686c02303c8b91363))
 * Bring back transactional match_object for bindings cleanup. ([`7daf09214`](https://github.com/rabbitmq/rabbitmq-server/commit/7daf09214b0817cbe36b86e685cbc68de1b4ae8b))
 * Ignore lock kind argument when dirty-deleting a route ([`00701a634`](https://github.com/rabbitmq/rabbitmq-server/commit/00701a634b333b23285a66e5d362ba81db7ab0af))
 * Do dirty deletes when cleaning up bindings. ([`1285461d6`](https://github.com/rabbitmq/rabbitmq-server/commit/1285461d661a4c50bcd9beff551f35ed72353a29))
