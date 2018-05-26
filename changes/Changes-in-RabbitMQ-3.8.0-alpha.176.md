@@ -49,9 +49,20 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Restore Erlang/OTP 19.3 compatibility ([`1e97bce7c`](https://github.com/rabbitmq/rabbitmq-server/commit/1e97bce7cdf0b7e55198ebddaf910207c9bbf158))
+* Clarify what MPL version is used, references #1609 ([`dd186dbf5`](https://github.com/rabbitmq/rabbitmq-server/commit/dd186dbf5e8cfa9b6b3efe4902fb27a07463b751))
+* Introduce rabbit_vhost:await_running_on_all_nodes/2 ([`f7fc5b1f2`](https://github.com/rabbitmq/rabbitmq-server/commit/f7fc5b1f28d2bf6f02d20a20042e4d75e5b2247f))
+* Syslog formatter is different from e.g. the file one now, update the tests ([`e8920ec0c`](https://github.com/rabbitmq/rabbitmq-server/commit/e8920ec0c59639c325f18ec7a9b9aa2999aa2c80))
+* Make syslog a proper dependency of rabbit application, just like lager. ([`c526e453d`](https://github.com/rabbitmq/rabbitmq-server/commit/c526e453d3749f8d3b91601aa3376d867eb5c3b4))
+* Remove date and time from lager formatter when logging to syslog. ([`66c1179d2`](https://github.com/rabbitmq/rabbitmq-server/commit/66c1179d2c6e74e25481397de3c6e251904c0110))
+* Pin syslog library version to 3.4.2 ([`9eb0dfd67`](https://github.com/rabbitmq/rabbitmq-server/commit/9eb0dfd6727a1737b2844c105b05e17e13abae2e))
+* Fix syslog config translation tests. ([`1b38416a2`](https://github.com/rabbitmq/rabbitmq-server/commit/1b38416a20f7b078aefd8defabf40bcaed5aa79a))
 * Bring back transactional match_object for bindings cleanup. ([`d0423f958`](https://github.com/rabbitmq/rabbitmq-server/commit/d0423f958599cba5148864997aa8446c873dad00))
+* Do not parse syslog IP in schema transformer. String IPs are supported anyway. ([`0f626e08e`](https://github.com/rabbitmq/rabbitmq-server/commit/0f626e08eb4a70d1674668c82c2a55fdcf59c17d))
+* Cuttlefish schema to configure syslog application. ([`0fe242274`](https://github.com/rabbitmq/rabbitmq-server/commit/0fe2422741d1c726de1564b8c4aa9a909191b8b0))
 * Typo/weird wording ([`c39524625`](https://github.com/rabbitmq/rabbitmq-server/commit/c39524625d0f3dc3cb46b9737093144ee6b21114))
 * Remove two files that were not meant to be committed in ee9a02429 ([`88d51fae8`](https://github.com/rabbitmq/rabbitmq-server/commit/88d51fae8929fbb8a9634825b6342c4aba237b55))
+* Integrate syslog library into rabbitmq logging ([`b89f9cb4d`](https://github.com/rabbitmq/rabbitmq-server/commit/b89f9cb4d8f42187581a46a4f9a650b9a11ed36e))
 * Use MAX_SUPPORTED_PRIORITY constant for argument validation ([`75cee2c11`](https://github.com/rabbitmq/rabbitmq-server/commit/75cee2c119fe257cf70e876955c9bb201a9d2b38))
 * Ignore lock kind argument when dirty-deleting a route ([`1709368d2`](https://github.com/rabbitmq/rabbitmq-server/commit/1709368d2aa2d6aa3e70339cd391dad1c1858e47))
 * Follow-up to 08168de6b0c3c4d7f6429f2c3d098e5080ff7b1a ([`9f9a414be`](https://github.com/rabbitmq/rabbitmq-server/commit/9f9a414bef538f86f64b79eb46f60cd5d2c0483a))
@@ -591,6 +602,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Force events refresh when the management plugin is enabled ([`356c83f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/356c83f14714aeb117b103e80a8eddb3ba49531d))
 * Skip SNI option to avoid recursive TLS option formatting ([`8074ceb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8074ceba0d5f2e3e270ce02bf9e4f588d769779a))
 * rabbit_mgmt_format: Convert `sni_hosts` to something compatible with jsx ([`bd52595`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bd5259599d4504911449b2dcd49d5eb69ac1f41d))
 * Update erlang.mk ([`b865536`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b865536792232e694edc6b46e3cf216dbe1204ed))
@@ -611,6 +623,17 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Make sure internal_server_error/4 is exported ([`9e3a12c7`](https://github.com/rabbitmq/rabbitmq-management/commit/9e3a12c75c03c6e05b993c0b643efd7e6a84c92b))
+* Naming ([`131f68d2`](https://github.com/rabbitmq/rabbitmq-management/commit/131f68d242f6b41f86c63f3f54b583d274dd30ff))
+* Return result from waiting for vhost to start in put_vhost function. ([`0ea7cf18`](https://github.com/rabbitmq/rabbitmq-management/commit/0ea7cf18a87c7085c0e1f28c18c6ed4d3fedc57b))
+* Using quote() instead of quote_plus() ([`893ae58f`](https://github.com/rabbitmq/rabbitmq-management/commit/893ae58f636c6de669b1a12517668cf3bc5a1272))
+* Replaced '+' encoded space with "%20" ([`b806a04a`](https://github.com/rabbitmq/rabbitmq-management/commit/b806a04a0ed18cdffea6134daa6798b2c621e076))
+* Fixed quote() breaking 'list' subcommand ([`6d57ff6d`](https://github.com/rabbitmq/rabbitmq-management/commit/6d57ff6d57870573244bbf76a0d979d77b25242f))
+* Replaced quote_plus() with quote() ([`d89e7980`](https://github.com/rabbitmq/rabbitmq-management/commit/d89e7980af20174f1ab4d715b64c37c889123ac0))
+* Fix to replace encoded space as '%20' instead of '+' ([`2ddff098`](https://github.com/rabbitmq/rabbitmq-management/commit/2ddff098f1c5ef90123ad7f99038d1f45c687394))
+* Update tests to fail in more informative ways ([`b5c43860`](https://github.com/rabbitmq/rabbitmq-management/commit/b5c4386011dd9ae20758a17bb86e609f03ecc8a7))
+* Update tracing settings even when the vhost does not exist ([`ed36ca5d`](https://github.com/rabbitmq/rabbitmq-management/commit/ed36ca5d6a8081dfce5eed92e0b0b4cce4bef8b2))
+* Await for virtual host to fully initialise on all nodes when it is added ([`1e85443a`](https://github.com/rabbitmq/rabbitmq-management/commit/1e85443ac6af1e41f33cb65c77488c3ce87b422c))
 * Use red colour ([`4d635db2`](https://github.com/rabbitmq/rabbitmq-management/commit/4d635db2675aba47765259bacecc0e8569f3aa34))
 * Use hex instead of colour name in abbr warnings ([`4bd74b3b`](https://github.com/rabbitmq/rabbitmq-management/commit/4bd74b3b4049d7311d2a7f98fedee2f3f1ff2119))
 * Only try to set permissions for existing internal users ([`1f0a56ac`](https://github.com/rabbitmq/rabbitmq-management/commit/1f0a56ac327967ec97ba4eb37dc4a4b3c5e36c21))
@@ -1070,9 +1093,20 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Restore Erlang/OTP 19.3 compatibility ([`1e97bce7c`](https://github.com/rabbitmq/rabbitmq-server/commit/1e97bce7cdf0b7e55198ebddaf910207c9bbf158))
+* Clarify what MPL version is used, references #1609 ([`dd186dbf5`](https://github.com/rabbitmq/rabbitmq-server/commit/dd186dbf5e8cfa9b6b3efe4902fb27a07463b751))
+* Introduce rabbit_vhost:await_running_on_all_nodes/2 ([`f7fc5b1f2`](https://github.com/rabbitmq/rabbitmq-server/commit/f7fc5b1f28d2bf6f02d20a20042e4d75e5b2247f))
+* Syslog formatter is different from e.g. the file one now, update the tests ([`e8920ec0c`](https://github.com/rabbitmq/rabbitmq-server/commit/e8920ec0c59639c325f18ec7a9b9aa2999aa2c80))
+* Make syslog a proper dependency of rabbit application, just like lager. ([`c526e453d`](https://github.com/rabbitmq/rabbitmq-server/commit/c526e453d3749f8d3b91601aa3376d867eb5c3b4))
+* Remove date and time from lager formatter when logging to syslog. ([`66c1179d2`](https://github.com/rabbitmq/rabbitmq-server/commit/66c1179d2c6e74e25481397de3c6e251904c0110))
+* Pin syslog library version to 3.4.2 ([`9eb0dfd67`](https://github.com/rabbitmq/rabbitmq-server/commit/9eb0dfd6727a1737b2844c105b05e17e13abae2e))
+* Fix syslog config translation tests. ([`1b38416a2`](https://github.com/rabbitmq/rabbitmq-server/commit/1b38416a20f7b078aefd8defabf40bcaed5aa79a))
 * Bring back transactional match_object for bindings cleanup. ([`d0423f958`](https://github.com/rabbitmq/rabbitmq-server/commit/d0423f958599cba5148864997aa8446c873dad00))
+* Do not parse syslog IP in schema transformer. String IPs are supported anyway. ([`0f626e08e`](https://github.com/rabbitmq/rabbitmq-server/commit/0f626e08eb4a70d1674668c82c2a55fdcf59c17d))
+* Cuttlefish schema to configure syslog application. ([`0fe242274`](https://github.com/rabbitmq/rabbitmq-server/commit/0fe2422741d1c726de1564b8c4aa9a909191b8b0))
 * Typo/weird wording ([`c39524625`](https://github.com/rabbitmq/rabbitmq-server/commit/c39524625d0f3dc3cb46b9737093144ee6b21114))
 * Remove two files that were not meant to be committed in ee9a02429 ([`88d51fae8`](https://github.com/rabbitmq/rabbitmq-server/commit/88d51fae8929fbb8a9634825b6342c4aba237b55))
+* Integrate syslog library into rabbitmq logging ([`b89f9cb4d`](https://github.com/rabbitmq/rabbitmq-server/commit/b89f9cb4d8f42187581a46a4f9a650b9a11ed36e))
 * Use MAX_SUPPORTED_PRIORITY constant for argument validation ([`75cee2c11`](https://github.com/rabbitmq/rabbitmq-server/commit/75cee2c119fe257cf70e876955c9bb201a9d2b38))
 * Ignore lock kind argument when dirty-deleting a route ([`1709368d2`](https://github.com/rabbitmq/rabbitmq-server/commit/1709368d2aa2d6aa3e70339cd391dad1c1858e47))
 * Follow-up to 08168de6b0c3c4d7f6429f2c3d098e5080ff7b1a ([`9f9a414be`](https://github.com/rabbitmq/rabbitmq-server/commit/9f9a414bef538f86f64b79eb46f60cd5d2c0483a))
@@ -1613,6 +1647,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Force events refresh when the management plugin is enabled ([`356c83f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/356c83f14714aeb117b103e80a8eddb3ba49531d))
 * Skip SNI option to avoid recursive TLS option formatting ([`8074ceb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8074ceba0d5f2e3e270ce02bf9e4f588d769779a))
 * rabbit_mgmt_format: Convert `sni_hosts` to something compatible with jsx ([`bd52595`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bd5259599d4504911449b2dcd49d5eb69ac1f41d))
 * Update erlang.mk ([`b865536`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b865536792232e694edc6b46e3cf216dbe1204ed))
@@ -1633,6 +1668,17 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Make sure internal_server_error/4 is exported ([`9e3a12c7`](https://github.com/rabbitmq/rabbitmq-management/commit/9e3a12c75c03c6e05b993c0b643efd7e6a84c92b))
+* Naming ([`131f68d2`](https://github.com/rabbitmq/rabbitmq-management/commit/131f68d242f6b41f86c63f3f54b583d274dd30ff))
+* Return result from waiting for vhost to start in put_vhost function. ([`0ea7cf18`](https://github.com/rabbitmq/rabbitmq-management/commit/0ea7cf18a87c7085c0e1f28c18c6ed4d3fedc57b))
+* Using quote() instead of quote_plus() ([`893ae58f`](https://github.com/rabbitmq/rabbitmq-management/commit/893ae58f636c6de669b1a12517668cf3bc5a1272))
+* Replaced '+' encoded space with "%20" ([`b806a04a`](https://github.com/rabbitmq/rabbitmq-management/commit/b806a04a0ed18cdffea6134daa6798b2c621e076))
+* Fixed quote() breaking 'list' subcommand ([`6d57ff6d`](https://github.com/rabbitmq/rabbitmq-management/commit/6d57ff6d57870573244bbf76a0d979d77b25242f))
+* Replaced quote_plus() with quote() ([`d89e7980`](https://github.com/rabbitmq/rabbitmq-management/commit/d89e7980af20174f1ab4d715b64c37c889123ac0))
+* Fix to replace encoded space as '%20' instead of '+' ([`2ddff098`](https://github.com/rabbitmq/rabbitmq-management/commit/2ddff098f1c5ef90123ad7f99038d1f45c687394))
+* Update tests to fail in more informative ways ([`b5c43860`](https://github.com/rabbitmq/rabbitmq-management/commit/b5c4386011dd9ae20758a17bb86e609f03ecc8a7))
+* Update tracing settings even when the vhost does not exist ([`ed36ca5d`](https://github.com/rabbitmq/rabbitmq-management/commit/ed36ca5d6a8081dfce5eed92e0b0b4cce4bef8b2))
+* Await for virtual host to fully initialise on all nodes when it is added ([`1e85443a`](https://github.com/rabbitmq/rabbitmq-management/commit/1e85443ac6af1e41f33cb65c77488c3ce87b422c))
 * Use red colour ([`4d635db2`](https://github.com/rabbitmq/rabbitmq-management/commit/4d635db2675aba47765259bacecc0e8569f3aa34))
 * Use hex instead of colour name in abbr warnings ([`4bd74b3b`](https://github.com/rabbitmq/rabbitmq-management/commit/4bd74b3b4049d7311d2a7f98fedee2f3f1ff2119))
 * Only try to set permissions for existing internal users ([`1f0a56ac`](https://github.com/rabbitmq/rabbitmq-management/commit/1f0a56ac327967ec97ba4eb37dc4a4b3c5e36c21))
