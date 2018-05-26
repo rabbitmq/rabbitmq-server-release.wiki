@@ -45,6 +45,7 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Make sure internal_server_error/4 is exported ([`ebcd498c`](https://github.com/rabbitmq/rabbitmq-management/commit/ebcd498c3385a34664005a35f7f4834add7610fc))
 * Using quote() instead of quote_plus() ([`e2d97d0c`](https://github.com/rabbitmq/rabbitmq-management/commit/e2d97d0c66241720f0125f522333fe99c9be3e7f))
 * Replaced '+' encoded space with "%20" ([`587f3b41`](https://github.com/rabbitmq/rabbitmq-management/commit/587f3b418fd79a65a8291c2ed68aa14037afa726))
 * Fixed quote() breaking 'list' subcommand ([`dae30603`](https://github.com/rabbitmq/rabbitmq-management/commit/dae30603a647af0311a729fe20ddc7155aedcc29))
@@ -101,6 +102,7 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Make sure internal_server_error/4 is exported ([`ebcd498c`](https://github.com/rabbitmq/rabbitmq-management/commit/ebcd498c3385a34664005a35f7f4834add7610fc))
 * Using quote() instead of quote_plus() ([`e2d97d0c`](https://github.com/rabbitmq/rabbitmq-management/commit/e2d97d0c66241720f0125f522333fe99c9be3e7f))
 * Replaced '+' encoded space with "%20" ([`587f3b41`](https://github.com/rabbitmq/rabbitmq-management/commit/587f3b418fd79a65a8291c2ed68aa14037afa726))
 * Fixed quote() breaking 'list' subcommand ([`dae30603`](https://github.com/rabbitmq/rabbitmq-management/commit/dae30603a647af0311a729fe20ddc7155aedcc29))
