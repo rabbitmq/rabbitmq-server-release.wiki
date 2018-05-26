@@ -10,6 +10,9 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Restore Erlang/OTP 19.3 compatibility ([`f6b942beb`](https://github.com/rabbitmq/rabbitmq-server/commit/f6b942beb9d792a2e298fc7172348dbaa4b7aa38))
+* Clarify what MPL version is used, references #1609 ([`bda2834e7`](https://github.com/rabbitmq/rabbitmq-server/commit/bda2834e7a18a5089a11b23734985616c3a9abe8))
+* Introduce rabbit_vhost:await_running_on_all_nodes/2 ([`128f0063d`](https://github.com/rabbitmq/rabbitmq-server/commit/128f0063d8b19a6465bf76c641a060f6efb19ddc))
 * Syslog formatter is different from e.g. the file one now, update the tests ([`d7e400fb8`](https://github.com/rabbitmq/rabbitmq-server/commit/d7e400fb8304e980fd916ba4d40db059c47eb52b))
 * Make syslog a proper dependency of rabbit application, just like lager. ([`c2b653092`](https://github.com/rabbitmq/rabbitmq-server/commit/c2b653092ff7572a046bce1fcf95d5e750a01dd2))
 * Remove date and time from lager formatter when logging to syslog. ([`2eb67e131`](https://github.com/rabbitmq/rabbitmq-server/commit/2eb67e1317db72ad5e7cab8e5fc23957f60d4f14))
@@ -63,6 +66,9 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Restore Erlang/OTP 19.3 compatibility ([`f6b942beb`](https://github.com/rabbitmq/rabbitmq-server/commit/f6b942beb9d792a2e298fc7172348dbaa4b7aa38))
+* Clarify what MPL version is used, references #1609 ([`bda2834e7`](https://github.com/rabbitmq/rabbitmq-server/commit/bda2834e7a18a5089a11b23734985616c3a9abe8))
+* Introduce rabbit_vhost:await_running_on_all_nodes/2 ([`128f0063d`](https://github.com/rabbitmq/rabbitmq-server/commit/128f0063d8b19a6465bf76c641a060f6efb19ddc))
 * Syslog formatter is different from e.g. the file one now, update the tests ([`d7e400fb8`](https://github.com/rabbitmq/rabbitmq-server/commit/d7e400fb8304e980fd916ba4d40db059c47eb52b))
 * Make syslog a proper dependency of rabbit application, just like lager. ([`c2b653092`](https://github.com/rabbitmq/rabbitmq-server/commit/c2b653092ff7572a046bce1fcf95d5e750a01dd2))
 * Remove date and time from lager formatter when logging to syslog. ([`2eb67e131`](https://github.com/rabbitmq/rabbitmq-server/commit/2eb67e1317db72ad5e7cab8e5fc23957f60d4f14))
