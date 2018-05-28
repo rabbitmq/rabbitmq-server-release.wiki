@@ -983,6 +983,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add test for etcd_prefix and cluster_name ([`5581e70`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5581e704a4a3231e012166ec952f3348250d20d7))
 * Update erlang.mk ([`cce8da3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cce8da3e1aa067dd83ef0eb33e5a855c50f1bd10))
 * Update rabbitmq-components.mk ([`03b601d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/03b601d8e0355fd4d06e3e5fc679be4648980ea0))
 * Update rabbitmq-components.mk ([`568560d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/568560dab39de2bb844e733c541f050593ba3d08))
@@ -2029,6 +2030,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add test for etcd_prefix and cluster_name ([`5581e70`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5581e704a4a3231e012166ec952f3348250d20d7))
 * Update erlang.mk ([`cce8da3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cce8da3e1aa067dd83ef0eb33e5a855c50f1bd10))
 * Update rabbitmq-components.mk ([`03b601d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/03b601d8e0355fd4d06e3e5fc679be4648980ea0))
 * Update rabbitmq-components.mk ([`568560d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/568560dab39de2bb844e733c541f050593ba3d08))
