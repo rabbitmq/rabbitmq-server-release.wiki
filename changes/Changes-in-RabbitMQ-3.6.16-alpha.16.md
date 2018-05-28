@@ -228,6 +228,16 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Ensure stats documentation uses correct field names ([`ab83019b`](https://github.com/rabbitmq/rabbitmq-management/commit/ab83019b702b27185615730492de736a0882fbb5))
+* Use assertEqual in rabbitmqadmin tests ([`f06ba945`](https://github.com/rabbitmq/rabbitmq-management/commit/f06ba94544acb577085581bad4ffbc431673816c))
+* A more explicit version of #569 by @pjmyburg ([`09ab7522`](https://github.com/rabbitmq/rabbitmq-management/commit/09ab7522846464f15237d5e801258d93f40b9d46))
+* only call maybe_utf8 if val is not None ([`77e364b6`](https://github.com/rabbitmq/rabbitmq-management/commit/77e364b601c2cdc2d7cb9ff0ee39c03fee830341))
+* Use hex instead of colour name in abbr warnings ([`645caa50`](https://github.com/rabbitmq/rabbitmq-management/commit/645caa504345349b1734e51bc2ce6ca4aedb8b78))
+* Using quote() instead of quote_plus() ([`4bfbba9c`](https://github.com/rabbitmq/rabbitmq-management/commit/4bfbba9c518e596cd271d7ed477df0150e38f0df))
+* Replaced '+' encoded space with "%20" ([`8ba94ea7`](https://github.com/rabbitmq/rabbitmq-management/commit/8ba94ea78894811444207a86b44698aee94cb716))
+* Fixed quote() breaking 'list' subcommand ([`323e9d05`](https://github.com/rabbitmq/rabbitmq-management/commit/323e9d050f577e9e6a2f99c8641108925e054e83))
+* Replaced quote_plus() with quote() ([`9cf57a3d`](https://github.com/rabbitmq/rabbitmq-management/commit/9cf57a3dbb4f51270364412aa3d57d0e5a15573e))
+* Fix to replace encoded space as '%20' instead of '+' ([`b18488f5`](https://github.com/rabbitmq/rabbitmq-management/commit/b18488f59bdcf9298cb9f7661cb8a8ee0fc7274e))
 * Add helpers for ha-promote-on-failure policy ([`fa245466`](https://github.com/rabbitmq/rabbitmq-management/commit/fa2454667fe034d51a79747a9c52600b789da4b9))
 * Increase stats waiting time in tests. ([`8e1ee505`](https://github.com/rabbitmq/rabbitmq-management/commit/8e1ee505c6c05793997c3ab512afad3104cd50cc))
 * Support both python2 and python2.7 in this test ([`0aea13f5`](https://github.com/rabbitmq/rabbitmq-management/commit/0aea13f5aab831bb9ffaf449775fab145dcf8015))
@@ -560,6 +570,16 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Ensure stats documentation uses correct field names ([`ab83019b`](https://github.com/rabbitmq/rabbitmq-management/commit/ab83019b702b27185615730492de736a0882fbb5))
+* Use assertEqual in rabbitmqadmin tests ([`f06ba945`](https://github.com/rabbitmq/rabbitmq-management/commit/f06ba94544acb577085581bad4ffbc431673816c))
+* A more explicit version of #569 by @pjmyburg ([`09ab7522`](https://github.com/rabbitmq/rabbitmq-management/commit/09ab7522846464f15237d5e801258d93f40b9d46))
+* only call maybe_utf8 if val is not None ([`77e364b6`](https://github.com/rabbitmq/rabbitmq-management/commit/77e364b601c2cdc2d7cb9ff0ee39c03fee830341))
+* Use hex instead of colour name in abbr warnings ([`645caa50`](https://github.com/rabbitmq/rabbitmq-management/commit/645caa504345349b1734e51bc2ce6ca4aedb8b78))
+* Using quote() instead of quote_plus() ([`4bfbba9c`](https://github.com/rabbitmq/rabbitmq-management/commit/4bfbba9c518e596cd271d7ed477df0150e38f0df))
+* Replaced '+' encoded space with "%20" ([`8ba94ea7`](https://github.com/rabbitmq/rabbitmq-management/commit/8ba94ea78894811444207a86b44698aee94cb716))
+* Fixed quote() breaking 'list' subcommand ([`323e9d05`](https://github.com/rabbitmq/rabbitmq-management/commit/323e9d050f577e9e6a2f99c8641108925e054e83))
+* Replaced quote_plus() with quote() ([`9cf57a3d`](https://github.com/rabbitmq/rabbitmq-management/commit/9cf57a3dbb4f51270364412aa3d57d0e5a15573e))
+* Fix to replace encoded space as '%20' instead of '+' ([`b18488f5`](https://github.com/rabbitmq/rabbitmq-management/commit/b18488f59bdcf9298cb9f7661cb8a8ee0fc7274e))
 * Add helpers for ha-promote-on-failure policy ([`fa245466`](https://github.com/rabbitmq/rabbitmq-management/commit/fa2454667fe034d51a79747a9c52600b789da4b9))
 * Increase stats waiting time in tests. ([`8e1ee505`](https://github.com/rabbitmq/rabbitmq-management/commit/8e1ee505c6c05793997c3ab512afad3104cd50cc))
 * Support both python2 and python2.7 in this test ([`0aea13f5`](https://github.com/rabbitmq/rabbitmq-management/commit/0aea13f5aab831bb9ffaf449775fab145dcf8015))
