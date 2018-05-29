@@ -10,6 +10,9 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Add connection name to connection created/closed events if necessary ([`506fb8140`](https://github.com/rabbitmq/rabbitmq-server/commit/506fb8140125195d6587f013db830d2ac32841e9))
+* Add connection_user_provided_name to connection created/closed events ([`33d0e128b`](https://github.com/rabbitmq/rabbitmq-server/commit/33d0e128bf7dec7a2b9ceb242603588c65f35a74))
+* Add client properties to connection.closed events ([`73c759058`](https://github.com/rabbitmq/rabbitmq-server/commit/73c759058509df3b60afe539fd6823dda0a82ff5))
 * Restore Erlang/OTP 19.3 compatibility ([`f6b942beb`](https://github.com/rabbitmq/rabbitmq-server/commit/f6b942beb9d792a2e298fc7172348dbaa4b7aa38))
 * Clarify what MPL version is used, references #1609 ([`bda2834e7`](https://github.com/rabbitmq/rabbitmq-server/commit/bda2834e7a18a5089a11b23734985616c3a9abe8))
 * Introduce rabbit_vhost:await_running_on_all_nodes/2 ([`128f0063d`](https://github.com/rabbitmq/rabbitmq-server/commit/128f0063d8b19a6465bf76c641a060f6efb19ddc))
@@ -54,6 +57,19 @@ Commits since `v3.7.5`:
 * Use red colour ([`e951b8ef`](https://github.com/rabbitmq/rabbitmq-management/commit/e951b8ef50fcb9caaa0aa8c2ab042a00048e6080))
 * Use hex instead of colour name in abbr warnings ([`d049aa1c`](https://github.com/rabbitmq/rabbitmq-management/commit/d049aa1cda02da8ac5eab2a4c84f405e7f760d96))
 * Only try to set permissions for existing internal users ([`e60b4d5b`](https://github.com/rabbitmq/rabbitmq-management/commit/e60b4d5bd3c3a5b104372d626346736991bae1d3))
+
+## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
+
+Commits since `v3.7.5`:
+
+* Explicitly state that this is just an example ([`909b9a6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/909b9a60a0a4bd739d36a386b784c4543dd2f06d))
+* Update example liveness probe frequency ([`77de775`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/77de7756f2703275b2e2a2a9fa713d89d3097d56))
+
+## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
+
+Commits since `v3.7.5`:
+
+* Add test for etcd_prefix and cluster_name ([`c93a581`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c93a581e32d90a1e46bbb52feb563920ab379c88))
 
 # Changes since RabbitMQ 3.7.5
 
@@ -67,6 +83,9 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Add connection name to connection created/closed events if necessary ([`506fb8140`](https://github.com/rabbitmq/rabbitmq-server/commit/506fb8140125195d6587f013db830d2ac32841e9))
+* Add connection_user_provided_name to connection created/closed events ([`33d0e128b`](https://github.com/rabbitmq/rabbitmq-server/commit/33d0e128bf7dec7a2b9ceb242603588c65f35a74))
+* Add client properties to connection.closed events ([`73c759058`](https://github.com/rabbitmq/rabbitmq-server/commit/73c759058509df3b60afe539fd6823dda0a82ff5))
 * Restore Erlang/OTP 19.3 compatibility ([`f6b942beb`](https://github.com/rabbitmq/rabbitmq-server/commit/f6b942beb9d792a2e298fc7172348dbaa4b7aa38))
 * Clarify what MPL version is used, references #1609 ([`bda2834e7`](https://github.com/rabbitmq/rabbitmq-server/commit/bda2834e7a18a5089a11b23734985616c3a9abe8))
 * Introduce rabbit_vhost:await_running_on_all_nodes/2 ([`128f0063d`](https://github.com/rabbitmq/rabbitmq-server/commit/128f0063d8b19a6465bf76c641a060f6efb19ddc))
@@ -111,3 +130,16 @@ Commits since `v3.7.5`:
 * Use red colour ([`e951b8ef`](https://github.com/rabbitmq/rabbitmq-management/commit/e951b8ef50fcb9caaa0aa8c2ab042a00048e6080))
 * Use hex instead of colour name in abbr warnings ([`d049aa1c`](https://github.com/rabbitmq/rabbitmq-management/commit/d049aa1cda02da8ac5eab2a4c84f405e7f760d96))
 * Only try to set permissions for existing internal users ([`e60b4d5b`](https://github.com/rabbitmq/rabbitmq-management/commit/e60b4d5bd3c3a5b104372d626346736991bae1d3))
+
+## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
+
+Commits since `v3.7.5`:
+
+* Explicitly state that this is just an example ([`909b9a6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/909b9a60a0a4bd739d36a386b784c4543dd2f06d))
+* Update example liveness probe frequency ([`77de775`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/77de7756f2703275b2e2a2a9fa713d89d3097d56))
+
+## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
+
+Commits since `v3.7.5`:
+
+* Add test for etcd_prefix and cluster_name ([`c93a581`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c93a581e32d90a1e46bbb52feb563920ab379c88))
