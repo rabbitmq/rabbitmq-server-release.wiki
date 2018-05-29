@@ -4,6 +4,7 @@
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Introduce MAX_SUPPORTED_PRIORITY ([`92ea535`](https://github.com/rabbitmq/rabbitmq-common/commit/92ea5358033f6aa7eb6532c176f186d0c8fa630e))
 * Add an xref ignore in hope to fix CI on R16B03 ([`5986003`](https://github.com/rabbitmq/rabbitmq-common/commit/5986003167b025ab388049e72c74a981206c8d9f))
 * Fix Erlang 19.3 support ([`406f74f`](https://github.com/rabbitmq/rabbitmq-common/commit/406f74f89d0c71cffcafa02e3324351033cd4d72))
 * Use ETS operations that are available in Erlang 19.3 ([`b779cb2`](https://github.com/rabbitmq/rabbitmq-common/commit/b779cb2b03b80992b0028d10a002336a6a1c2e35))
@@ -41,6 +42,25 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Remove two files that were not meant to be committed in ee9a02429 ([`e27295aa3`](https://github.com/rabbitmq/rabbitmq-server/commit/e27295aa3b0ce3f121088472e9830517482daa8f))
+* Use MAX_SUPPORTED_PRIORITY constant for argument validation ([`ea4d1a6ab`](https://github.com/rabbitmq/rabbitmq-server/commit/ea4d1a6ab49721353687610598feb7f9a1878382))
+* Follow-up to 08168de6b0c3c4d7f6429f2c3d098e5080ff7b1a ([`e66c890a0`](https://github.com/rabbitmq/rabbitmq-server/commit/e66c890a0f51abe934e7a3b7b3f882bd63560544))
+* Revert "Take policy-configured max-priority into account" ([`4772c62be`](https://github.com/rabbitmq/rabbitmq-server/commit/4772c62be6225e1e639c4b7f2acbcbdcd3f9bd3b))
+* Use the constant across the board ([`b87e08ec6`](https://github.com/rabbitmq/rabbitmq-server/commit/b87e08ec6d7f4b8e313a907abfcdcc6d6f3b3bf0))
+* Take policy-configured max-priority into account ([`a9edb20ea`](https://github.com/rabbitmq/rabbitmq-server/commit/a9edb20ea6d7dce1fa2ae81e7c99896defb32d44))
+* Reject max-priority arguments >= 256 ([`c86688cee`](https://github.com/rabbitmq/rabbitmq-server/commit/c86688cee5ee81884f4ad21b4f30d7ace960d08e))
+* Make policy validation aware of the max-priority argument ([`573fc8dc9`](https://github.com/rabbitmq/rabbitmq-server/commit/573fc8dc9118514714d9818bc62c1ed141eb44ab))
+* Use 2047 ([`65d715e51`](https://github.com/rabbitmq/rabbitmq-server/commit/65d715e51bab9efeec0c76d43ca9f991a289226a))
+* Change channel_max default to 2048 ([`8fad8dd18`](https://github.com/rabbitmq/rabbitmq-server/commit/8fad8dd181f7926a8273e31d8c03d8d1f8b7f2b6))
+* Adapt to 3.6.x API: it has no concept of an acting user ([`ea75f316d`](https://github.com/rabbitmq/rabbitmq-server/commit/ea75f316dfbba1890ed08fbdeddeda88e484d9ab))
+* Run binding deletions in a Mnesia transaction ([`fc2ee63f2`](https://github.com/rabbitmq/rabbitmq-server/commit/fc2ee63f20ea5f5f378a9de5977d53e6cededd2f))
+* Delete metrics for all deleted queues in a single operation ([`cb9f1f8c8`](https://github.com/rabbitmq/rabbitmq-server/commit/cb9f1f8c8f3691695a0f55a4437f9bac82b140d0))
+* Group queue deletions on_node_down into 10 operations per transaction ([`622c6051f`](https://github.com/rabbitmq/rabbitmq-server/commit/622c6051f34429dfb50935b04d8a3d5b30ae0c17))
+* Add back INTERNAL_USER info to on_node_down function ([`84a034cd1`](https://github.com/rabbitmq/rabbitmq-server/commit/84a034cd147deaeb030f17e89fada6cbd07f9b7d))
+* Split single Mnesia transaction that runs on_node_down ([`7917e5809`](https://github.com/rabbitmq/rabbitmq-server/commit/7917e58097f8690b872c5c42479c5f38889f7b74))
+* Wait at most 5 secs for a node to reply to rabbit_node_monitor:partitions/0 ([`b0b892f58`](https://github.com/rabbitmq/rabbitmq-server/commit/b0b892f5886f4151aa79ea7929bf9db9b2986d97))
+* Do not read exchange & queue before deleting, simply delete ([`18d50fc8f`](https://github.com/rabbitmq/rabbitmq-server/commit/18d50fc8f9a3e8209035df418cd41e314c5b08f4))
+* Delete bindings from mnesia without full table scan ([`0d740faf0`](https://github.com/rabbitmq/rabbitmq-server/commit/0d740faf0c3d961683e955f91e236ee5db3aa278))
 * Unused variable. ([`9ced45472`](https://github.com/rabbitmq/rabbitmq-server/commit/9ced454725339fa7adcee70ae93b09675c3e1612))
 * Do not try to stop all slaves from slave process. Stop it and let another be promoted ([`5ba742925`](https://github.com/rabbitmq/rabbitmq-server/commit/5ba7429252f4dca93095402c208326374f4cf536))
 * Revert "Revert "Introduce a new policy: ha-promote-on-failure (always by default)"" ([`0124136c0`](https://github.com/rabbitmq/rabbitmq-server/commit/0124136c0ad6559631ba8cb7739a89753817eddf))
@@ -346,6 +366,7 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Introduce MAX_SUPPORTED_PRIORITY ([`92ea535`](https://github.com/rabbitmq/rabbitmq-common/commit/92ea5358033f6aa7eb6532c176f186d0c8fa630e))
 * Add an xref ignore in hope to fix CI on R16B03 ([`5986003`](https://github.com/rabbitmq/rabbitmq-common/commit/5986003167b025ab388049e72c74a981206c8d9f))
 * Fix Erlang 19.3 support ([`406f74f`](https://github.com/rabbitmq/rabbitmq-common/commit/406f74f89d0c71cffcafa02e3324351033cd4d72))
 * Use ETS operations that are available in Erlang 19.3 ([`b779cb2`](https://github.com/rabbitmq/rabbitmq-common/commit/b779cb2b03b80992b0028d10a002336a6a1c2e35))
@@ -383,6 +404,25 @@ Commits since `rabbitmq_v3_6_15`:
 
 Commits since `rabbitmq_v3_6_15`:
 
+* Remove two files that were not meant to be committed in ee9a02429 ([`e27295aa3`](https://github.com/rabbitmq/rabbitmq-server/commit/e27295aa3b0ce3f121088472e9830517482daa8f))
+* Use MAX_SUPPORTED_PRIORITY constant for argument validation ([`ea4d1a6ab`](https://github.com/rabbitmq/rabbitmq-server/commit/ea4d1a6ab49721353687610598feb7f9a1878382))
+* Follow-up to 08168de6b0c3c4d7f6429f2c3d098e5080ff7b1a ([`e66c890a0`](https://github.com/rabbitmq/rabbitmq-server/commit/e66c890a0f51abe934e7a3b7b3f882bd63560544))
+* Revert "Take policy-configured max-priority into account" ([`4772c62be`](https://github.com/rabbitmq/rabbitmq-server/commit/4772c62be6225e1e639c4b7f2acbcbdcd3f9bd3b))
+* Use the constant across the board ([`b87e08ec6`](https://github.com/rabbitmq/rabbitmq-server/commit/b87e08ec6d7f4b8e313a907abfcdcc6d6f3b3bf0))
+* Take policy-configured max-priority into account ([`a9edb20ea`](https://github.com/rabbitmq/rabbitmq-server/commit/a9edb20ea6d7dce1fa2ae81e7c99896defb32d44))
+* Reject max-priority arguments >= 256 ([`c86688cee`](https://github.com/rabbitmq/rabbitmq-server/commit/c86688cee5ee81884f4ad21b4f30d7ace960d08e))
+* Make policy validation aware of the max-priority argument ([`573fc8dc9`](https://github.com/rabbitmq/rabbitmq-server/commit/573fc8dc9118514714d9818bc62c1ed141eb44ab))
+* Use 2047 ([`65d715e51`](https://github.com/rabbitmq/rabbitmq-server/commit/65d715e51bab9efeec0c76d43ca9f991a289226a))
+* Change channel_max default to 2048 ([`8fad8dd18`](https://github.com/rabbitmq/rabbitmq-server/commit/8fad8dd181f7926a8273e31d8c03d8d1f8b7f2b6))
+* Adapt to 3.6.x API: it has no concept of an acting user ([`ea75f316d`](https://github.com/rabbitmq/rabbitmq-server/commit/ea75f316dfbba1890ed08fbdeddeda88e484d9ab))
+* Run binding deletions in a Mnesia transaction ([`fc2ee63f2`](https://github.com/rabbitmq/rabbitmq-server/commit/fc2ee63f20ea5f5f378a9de5977d53e6cededd2f))
+* Delete metrics for all deleted queues in a single operation ([`cb9f1f8c8`](https://github.com/rabbitmq/rabbitmq-server/commit/cb9f1f8c8f3691695a0f55a4437f9bac82b140d0))
+* Group queue deletions on_node_down into 10 operations per transaction ([`622c6051f`](https://github.com/rabbitmq/rabbitmq-server/commit/622c6051f34429dfb50935b04d8a3d5b30ae0c17))
+* Add back INTERNAL_USER info to on_node_down function ([`84a034cd1`](https://github.com/rabbitmq/rabbitmq-server/commit/84a034cd147deaeb030f17e89fada6cbd07f9b7d))
+* Split single Mnesia transaction that runs on_node_down ([`7917e5809`](https://github.com/rabbitmq/rabbitmq-server/commit/7917e58097f8690b872c5c42479c5f38889f7b74))
+* Wait at most 5 secs for a node to reply to rabbit_node_monitor:partitions/0 ([`b0b892f58`](https://github.com/rabbitmq/rabbitmq-server/commit/b0b892f5886f4151aa79ea7929bf9db9b2986d97))
+* Do not read exchange & queue before deleting, simply delete ([`18d50fc8f`](https://github.com/rabbitmq/rabbitmq-server/commit/18d50fc8f9a3e8209035df418cd41e314c5b08f4))
+* Delete bindings from mnesia without full table scan ([`0d740faf0`](https://github.com/rabbitmq/rabbitmq-server/commit/0d740faf0c3d961683e955f91e236ee5db3aa278))
 * Unused variable. ([`9ced45472`](https://github.com/rabbitmq/rabbitmq-server/commit/9ced454725339fa7adcee70ae93b09675c3e1612))
 * Do not try to stop all slaves from slave process. Stop it and let another be promoted ([`5ba742925`](https://github.com/rabbitmq/rabbitmq-server/commit/5ba7429252f4dca93095402c208326374f4cf536))
 * Revert "Revert "Introduce a new policy: ha-promote-on-failure (always by default)"" ([`0124136c0`](https://github.com/rabbitmq/rabbitmq-server/commit/0124136c0ad6559631ba8cb7739a89753817eddf))
