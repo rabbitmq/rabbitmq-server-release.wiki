@@ -49,15 +49,18 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Add connection name to connection created/closed events if necessary ([`e48ac193d`](https://github.com/rabbitmq/rabbitmq-server/commit/e48ac193d7cd2d6968c90431b5f408b403150fe6))
 * Restore Erlang/OTP 19.3 compatibility ([`1e97bce7c`](https://github.com/rabbitmq/rabbitmq-server/commit/1e97bce7cdf0b7e55198ebddaf910207c9bbf158))
 * Clarify what MPL version is used, references #1609 ([`dd186dbf5`](https://github.com/rabbitmq/rabbitmq-server/commit/dd186dbf5e8cfa9b6b3efe4902fb27a07463b751))
 * Introduce rabbit_vhost:await_running_on_all_nodes/2 ([`f7fc5b1f2`](https://github.com/rabbitmq/rabbitmq-server/commit/f7fc5b1f28d2bf6f02d20a20042e4d75e5b2247f))
 * Syslog formatter is different from e.g. the file one now, update the tests ([`e8920ec0c`](https://github.com/rabbitmq/rabbitmq-server/commit/e8920ec0c59639c325f18ec7a9b9aa2999aa2c80))
+* Add connection_user_provided_name to connection created/closed events ([`8b062c4fd`](https://github.com/rabbitmq/rabbitmq-server/commit/8b062c4fdea4b5df7d897d52e04c6a46f84cdc8f))
 * Make syslog a proper dependency of rabbit application, just like lager. ([`c526e453d`](https://github.com/rabbitmq/rabbitmq-server/commit/c526e453d3749f8d3b91601aa3376d867eb5c3b4))
 * Remove date and time from lager formatter when logging to syslog. ([`66c1179d2`](https://github.com/rabbitmq/rabbitmq-server/commit/66c1179d2c6e74e25481397de3c6e251904c0110))
 * Pin syslog library version to 3.4.2 ([`9eb0dfd67`](https://github.com/rabbitmq/rabbitmq-server/commit/9eb0dfd6727a1737b2844c105b05e17e13abae2e))
 * Fix syslog config translation tests. ([`1b38416a2`](https://github.com/rabbitmq/rabbitmq-server/commit/1b38416a20f7b078aefd8defabf40bcaed5aa79a))
 * Bring back transactional match_object for bindings cleanup. ([`d0423f958`](https://github.com/rabbitmq/rabbitmq-server/commit/d0423f958599cba5148864997aa8446c873dad00))
+* Add client properties to connection.closed events ([`99ea45249`](https://github.com/rabbitmq/rabbitmq-server/commit/99ea452490a8bed98a8840c604759e189edf0f15))
 * Do not parse syslog IP in schema transformer. String IPs are supported anyway. ([`0f626e08e`](https://github.com/rabbitmq/rabbitmq-server/commit/0f626e08eb4a70d1674668c82c2a55fdcf59c17d))
 * Cuttlefish schema to configure syslog application. ([`0fe242274`](https://github.com/rabbitmq/rabbitmq-server/commit/0fe2422741d1c726de1564b8c4aa9a909191b8b0))
 * Typo/weird wording ([`c39524625`](https://github.com/rabbitmq/rabbitmq-server/commit/c39524625d0f3dc3cb46b9737093144ee6b21114))
@@ -916,6 +919,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Explicitly state that this is just an example ([`b6dc30a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b6dc30a6fed81e2d5f45828c6b250b1dacf9479a))
+* Update example liveness probe frequency ([`0374df9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0374df998df24128b24226aa2df5540ffb9bc2c6))
 * Support randomized startup delay with a lower default range ([`1afd17c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1afd17c7f5368e15eeb64aefe7e04bb5f4bf5381))
 * Update erlang.mk ([`21bb10a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/21bb10a8731a0f606097ec9f627322f9027466bb))
 * Update rabbitmq-components.mk ([`a03e5ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a03e5ecbcaa2fa7be7acb2dcec0a66b95776809d))
@@ -1094,15 +1099,18 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Add connection name to connection created/closed events if necessary ([`e48ac193d`](https://github.com/rabbitmq/rabbitmq-server/commit/e48ac193d7cd2d6968c90431b5f408b403150fe6))
 * Restore Erlang/OTP 19.3 compatibility ([`1e97bce7c`](https://github.com/rabbitmq/rabbitmq-server/commit/1e97bce7cdf0b7e55198ebddaf910207c9bbf158))
 * Clarify what MPL version is used, references #1609 ([`dd186dbf5`](https://github.com/rabbitmq/rabbitmq-server/commit/dd186dbf5e8cfa9b6b3efe4902fb27a07463b751))
 * Introduce rabbit_vhost:await_running_on_all_nodes/2 ([`f7fc5b1f2`](https://github.com/rabbitmq/rabbitmq-server/commit/f7fc5b1f28d2bf6f02d20a20042e4d75e5b2247f))
 * Syslog formatter is different from e.g. the file one now, update the tests ([`e8920ec0c`](https://github.com/rabbitmq/rabbitmq-server/commit/e8920ec0c59639c325f18ec7a9b9aa2999aa2c80))
+* Add connection_user_provided_name to connection created/closed events ([`8b062c4fd`](https://github.com/rabbitmq/rabbitmq-server/commit/8b062c4fdea4b5df7d897d52e04c6a46f84cdc8f))
 * Make syslog a proper dependency of rabbit application, just like lager. ([`c526e453d`](https://github.com/rabbitmq/rabbitmq-server/commit/c526e453d3749f8d3b91601aa3376d867eb5c3b4))
 * Remove date and time from lager formatter when logging to syslog. ([`66c1179d2`](https://github.com/rabbitmq/rabbitmq-server/commit/66c1179d2c6e74e25481397de3c6e251904c0110))
 * Pin syslog library version to 3.4.2 ([`9eb0dfd67`](https://github.com/rabbitmq/rabbitmq-server/commit/9eb0dfd6727a1737b2844c105b05e17e13abae2e))
 * Fix syslog config translation tests. ([`1b38416a2`](https://github.com/rabbitmq/rabbitmq-server/commit/1b38416a20f7b078aefd8defabf40bcaed5aa79a))
 * Bring back transactional match_object for bindings cleanup. ([`d0423f958`](https://github.com/rabbitmq/rabbitmq-server/commit/d0423f958599cba5148864997aa8446c873dad00))
+* Add client properties to connection.closed events ([`99ea45249`](https://github.com/rabbitmq/rabbitmq-server/commit/99ea452490a8bed98a8840c604759e189edf0f15))
 * Do not parse syslog IP in schema transformer. String IPs are supported anyway. ([`0f626e08e`](https://github.com/rabbitmq/rabbitmq-server/commit/0f626e08eb4a70d1674668c82c2a55fdcf59c17d))
 * Cuttlefish schema to configure syslog application. ([`0fe242274`](https://github.com/rabbitmq/rabbitmq-server/commit/0fe2422741d1c726de1564b8c4aa9a909191b8b0))
 * Typo/weird wording ([`c39524625`](https://github.com/rabbitmq/rabbitmq-server/commit/c39524625d0f3dc3cb46b9737093144ee6b21114))
@@ -1963,6 +1971,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Explicitly state that this is just an example ([`b6dc30a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b6dc30a6fed81e2d5f45828c6b250b1dacf9479a))
+* Update example liveness probe frequency ([`0374df9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0374df998df24128b24226aa2df5540ffb9bc2c6))
 * Support randomized startup delay with a lower default range ([`1afd17c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1afd17c7f5368e15eeb64aefe7e04bb5f4bf5381))
 * Update erlang.mk ([`21bb10a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/21bb10a8731a0f606097ec9f627322f9027466bb))
 * Update rabbitmq-components.mk ([`a03e5ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a03e5ecbcaa2fa7be7acb2dcec0a66b95776809d))
