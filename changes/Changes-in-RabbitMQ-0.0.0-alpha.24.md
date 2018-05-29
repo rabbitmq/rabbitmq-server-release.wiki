@@ -987,6 +987,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Explicitly state that this is just an example ([`b6dc30a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b6dc30a6fed81e2d5f45828c6b250b1dacf9479a))
 * Update example liveness probe frequency ([`0374df9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0374df998df24128b24226aa2df5540ffb9bc2c6))
 * Support randomized startup delay with a lower default range ([`1afd17c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1afd17c7f5368e15eeb64aefe7e04bb5f4bf5381))
 * Update erlang.mk ([`21bb10a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/21bb10a8731a0f606097ec9f627322f9027466bb))
@@ -2106,6 +2107,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Explicitly state that this is just an example ([`b6dc30a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b6dc30a6fed81e2d5f45828c6b250b1dacf9479a))
 * Update example liveness probe frequency ([`0374df9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0374df998df24128b24226aa2df5540ffb9bc2c6))
 * Support randomized startup delay with a lower default range ([`1afd17c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1afd17c7f5368e15eeb64aefe7e04bb5f4bf5381))
 * Update erlang.mk ([`21bb10a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/21bb10a8731a0f606097ec9f627322f9027466bb))
