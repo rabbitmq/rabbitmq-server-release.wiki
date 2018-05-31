@@ -331,6 +331,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Log message wording ([`21a59d6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/21a59d666beaff15e9112073b44b412d754c70fe))
+* Purge defunct connections in more cases ([`d0459e3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d0459e342af7563ea9ff29f0dbeeeacee9586592))
 * Update erlang.mk ([`3f0f7d8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3f0f7d85884b32a562dc06d8cb4258a69f3e1075))
 * Update rabbitmq-components.mk ([`f76afef`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f76afef4a234cf2fe0cc5619f153197ccbbc016e))
 * Update rabbitmq-components.mk ([`07b4c44`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/07b4c44203bdf30424b2dd9e0be33208f024a955))
@@ -1385,6 +1387,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Log message wording ([`21a59d6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/21a59d666beaff15e9112073b44b412d754c70fe))
+* Purge defunct connections in more cases ([`d0459e3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d0459e342af7563ea9ff29f0dbeeeacee9586592))
 * Update erlang.mk ([`3f0f7d8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3f0f7d85884b32a562dc06d8cb4258a69f3e1075))
 * Update rabbitmq-components.mk ([`f76afef`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f76afef4a234cf2fe0cc5619f153197ccbbc016e))
 * Update rabbitmq-components.mk ([`07b4c44`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/07b4c44203bdf30424b2dd9e0be33208f024a955))
