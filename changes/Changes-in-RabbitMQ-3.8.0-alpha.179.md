@@ -49,7 +49,11 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Erlang/OTP 19.3 compatibility ([`4e4624208`](https://github.com/rabbitmq/rabbitmq-server/commit/4e4624208fd30bac46c280caca7c0f12a2c4aa6b))
+* An integration test for rabbit_nodes:await_running_count/2 ([`7462d83b2`](https://github.com/rabbitmq/rabbitmq-server/commit/7462d83b2417fae9b2182c734c384fb8e7d289ff))
+* rabbit_nodes:await_running_count_with_retries/2: correct type spec and base clause return value ([`a604fa666`](https://github.com/rabbitmq/rabbitmq-server/commit/a604fa6668fc5bcb2fbc67fdf3cd6920741a9b87))
 * Add connection name to connection created/closed events if necessary ([`e48ac193d`](https://github.com/rabbitmq/rabbitmq-server/commit/e48ac193d7cd2d6968c90431b5f408b403150fe6))
+* Introduce rabbit_nodes:await_running_count/2 ([`2df7b4cfa`](https://github.com/rabbitmq/rabbitmq-server/commit/2df7b4cfad562dedaefa4bca908b04aef013e7c2))
 * Restore Erlang/OTP 19.3 compatibility ([`1e97bce7c`](https://github.com/rabbitmq/rabbitmq-server/commit/1e97bce7cdf0b7e55198ebddaf910207c9bbf158))
 * Clarify what MPL version is used, references #1609 ([`dd186dbf5`](https://github.com/rabbitmq/rabbitmq-server/commit/dd186dbf5e8cfa9b6b3efe4902fb27a07463b751))
 * Introduce rabbit_vhost:await_running_on_all_nodes/2 ([`f7fc5b1f2`](https://github.com/rabbitmq/rabbitmq-server/commit/f7fc5b1f28d2bf6f02d20a20042e4d75e5b2247f))
@@ -1099,7 +1103,11 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Erlang/OTP 19.3 compatibility ([`4e4624208`](https://github.com/rabbitmq/rabbitmq-server/commit/4e4624208fd30bac46c280caca7c0f12a2c4aa6b))
+* An integration test for rabbit_nodes:await_running_count/2 ([`7462d83b2`](https://github.com/rabbitmq/rabbitmq-server/commit/7462d83b2417fae9b2182c734c384fb8e7d289ff))
+* rabbit_nodes:await_running_count_with_retries/2: correct type spec and base clause return value ([`a604fa666`](https://github.com/rabbitmq/rabbitmq-server/commit/a604fa6668fc5bcb2fbc67fdf3cd6920741a9b87))
 * Add connection name to connection created/closed events if necessary ([`e48ac193d`](https://github.com/rabbitmq/rabbitmq-server/commit/e48ac193d7cd2d6968c90431b5f408b403150fe6))
+* Introduce rabbit_nodes:await_running_count/2 ([`2df7b4cfa`](https://github.com/rabbitmq/rabbitmq-server/commit/2df7b4cfad562dedaefa4bca908b04aef013e7c2))
 * Restore Erlang/OTP 19.3 compatibility ([`1e97bce7c`](https://github.com/rabbitmq/rabbitmq-server/commit/1e97bce7cdf0b7e55198ebddaf910207c9bbf158))
 * Clarify what MPL version is used, references #1609 ([`dd186dbf5`](https://github.com/rabbitmq/rabbitmq-server/commit/dd186dbf5e8cfa9b6b3efe4902fb27a07463b751))
 * Introduce rabbit_vhost:await_running_on_all_nodes/2 ([`f7fc5b1f2`](https://github.com/rabbitmq/rabbitmq-server/commit/f7fc5b1f28d2bf6f02d20a20042e4d75e5b2247f))
