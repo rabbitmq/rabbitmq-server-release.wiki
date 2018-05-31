@@ -10,6 +10,10 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Erlang/OTP 19.3 compatibility ([`313c52b63`](https://github.com/rabbitmq/rabbitmq-server/commit/313c52b63408cb3f610c9aff3a926f4fdf8f9181))
+* An integration test for rabbit_nodes:await_running_count/2 ([`50bb96ce6`](https://github.com/rabbitmq/rabbitmq-server/commit/50bb96ce6c2f888aa73fe8ca91a5f8d9af6221a0))
+* rabbit_nodes:await_running_count_with_retries/2: correct type spec and base clause return value ([`f3bd6731c`](https://github.com/rabbitmq/rabbitmq-server/commit/f3bd6731c7a44f0342fc8b47ac99f82342d101a7))
+* Introduce rabbit_nodes:await_running_count/2 ([`9b9a1513b`](https://github.com/rabbitmq/rabbitmq-server/commit/9b9a1513bdaa047e2880ed088268956c8716c1f3))
 * Add connection name to connection created/closed events if necessary ([`506fb8140`](https://github.com/rabbitmq/rabbitmq-server/commit/506fb8140125195d6587f013db830d2ac32841e9))
 * Add connection_user_provided_name to connection created/closed events ([`33d0e128b`](https://github.com/rabbitmq/rabbitmq-server/commit/33d0e128bf7dec7a2b9ceb242603588c65f35a74))
 * Add client properties to connection.closed events ([`73c759058`](https://github.com/rabbitmq/rabbitmq-server/commit/73c759058509df3b60afe539fd6823dda0a82ff5))
@@ -90,6 +94,10 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Erlang/OTP 19.3 compatibility ([`313c52b63`](https://github.com/rabbitmq/rabbitmq-server/commit/313c52b63408cb3f610c9aff3a926f4fdf8f9181))
+* An integration test for rabbit_nodes:await_running_count/2 ([`50bb96ce6`](https://github.com/rabbitmq/rabbitmq-server/commit/50bb96ce6c2f888aa73fe8ca91a5f8d9af6221a0))
+* rabbit_nodes:await_running_count_with_retries/2: correct type spec and base clause return value ([`f3bd6731c`](https://github.com/rabbitmq/rabbitmq-server/commit/f3bd6731c7a44f0342fc8b47ac99f82342d101a7))
+* Introduce rabbit_nodes:await_running_count/2 ([`9b9a1513b`](https://github.com/rabbitmq/rabbitmq-server/commit/9b9a1513bdaa047e2880ed088268956c8716c1f3))
 * Add connection name to connection created/closed events if necessary ([`506fb8140`](https://github.com/rabbitmq/rabbitmq-server/commit/506fb8140125195d6587f013db830d2ac32841e9))
 * Add connection_user_provided_name to connection created/closed events ([`33d0e128b`](https://github.com/rabbitmq/rabbitmq-server/commit/33d0e128bf7dec7a2b9ceb242603588c65f35a74))
 * Add client properties to connection.closed events ([`73c759058`](https://github.com/rabbitmq/rabbitmq-server/commit/73c759058509df3b60afe539fd6823dda0a82ff5))
