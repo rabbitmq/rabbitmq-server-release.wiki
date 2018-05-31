@@ -38,6 +38,13 @@ Commits since `v3.7.5`:
 * Reject max-priority arguments >= 256 ([`6f834099c`](https://github.com/rabbitmq/rabbitmq-server/commit/6f834099c6b69432b355a3bbe419e34dfa76ee18))
 * Make policy validation aware of the max-priority argument ([`5e2d1407e`](https://github.com/rabbitmq/rabbitmq-server/commit/5e2d1407eb72de027c83e5fdb4cfe86875eb4ecc))
 
+## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
+
+Commits since `v3.7.5`:
+
+* Log message wording ([`a8c5e8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a8c5e8c80ee60b5a59f25659c97c8b53b245e652))
+* Purge defunct connections in more cases ([`0591fa8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0591fa8a97eb9833deb5ad6f00350ee73ea642ad))
+
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
 Commits since `v3.7.5`:
@@ -110,6 +117,13 @@ Commits since `v3.7.5`:
 * Take policy-configured max-priority into account ([`ec545c36e`](https://github.com/rabbitmq/rabbitmq-server/commit/ec545c36eb640fc12c1fbe831673f8b46c885a01))
 * Reject max-priority arguments >= 256 ([`6f834099c`](https://github.com/rabbitmq/rabbitmq-server/commit/6f834099c6b69432b355a3bbe419e34dfa76ee18))
 * Make policy validation aware of the max-priority argument ([`5e2d1407e`](https://github.com/rabbitmq/rabbitmq-server/commit/5e2d1407eb72de027c83e5fdb4cfe86875eb4ecc))
+
+## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
+
+Commits since `v3.7.5`:
+
+* Log message wording ([`a8c5e8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a8c5e8c80ee60b5a59f25659c97c8b53b245e652))
+* Purge defunct connections in more cases ([`0591fa8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0591fa8a97eb9833deb5ad6f00350ee73ea642ad))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
