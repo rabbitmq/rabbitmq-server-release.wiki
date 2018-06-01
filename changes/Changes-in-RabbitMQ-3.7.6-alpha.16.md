@@ -10,6 +10,7 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Use better default memory allocators ([`4d2c5fdda`](https://github.com/rabbitmq/rabbitmq-server/commit/4d2c5fdda24b53bad0c4a73abd0d2aedbb179a91))
 * Erlang/OTP 19.3 compatibility ([`313c52b63`](https://github.com/rabbitmq/rabbitmq-server/commit/313c52b63408cb3f610c9aff3a926f4fdf8f9181))
 * An integration test for rabbit_nodes:await_running_count/2 ([`50bb96ce6`](https://github.com/rabbitmq/rabbitmq-server/commit/50bb96ce6c2f888aa73fe8ca91a5f8d9af6221a0))
 * rabbit_nodes:await_running_count_with_retries/2: correct type spec and base clause return value ([`f3bd6731c`](https://github.com/rabbitmq/rabbitmq-server/commit/f3bd6731c7a44f0342fc8b47ac99f82342d101a7))
@@ -94,6 +95,7 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Use better default memory allocators ([`4d2c5fdda`](https://github.com/rabbitmq/rabbitmq-server/commit/4d2c5fdda24b53bad0c4a73abd0d2aedbb179a91))
 * Erlang/OTP 19.3 compatibility ([`313c52b63`](https://github.com/rabbitmq/rabbitmq-server/commit/313c52b63408cb3f610c9aff3a926f4fdf8f9181))
 * An integration test for rabbit_nodes:await_running_count/2 ([`50bb96ce6`](https://github.com/rabbitmq/rabbitmq-server/commit/50bb96ce6c2f888aa73fe8ca91a5f8d9af6221a0))
 * rabbit_nodes:await_running_count_with_retries/2: correct type spec and base clause return value ([`f3bd6731c`](https://github.com/rabbitmq/rabbitmq-server/commit/f3bd6731c7a44f0342fc8b47ac99f82342d101a7))
