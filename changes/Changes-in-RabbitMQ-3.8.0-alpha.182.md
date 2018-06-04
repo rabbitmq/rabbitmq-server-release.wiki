@@ -49,6 +49,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* fix default heartbeat in example conf file to 60 ([`19337af36`](https://github.com/rabbitmq/rabbitmq-server/commit/19337af368b53c85a3f739cbb178a2b33fbb899c))
 * Erlang/OTP 19.3 compatibility ([`4e4624208`](https://github.com/rabbitmq/rabbitmq-server/commit/4e4624208fd30bac46c280caca7c0f12a2c4aa6b))
 * An integration test for rabbit_nodes:await_running_count/2 ([`7462d83b2`](https://github.com/rabbitmq/rabbitmq-server/commit/7462d83b2417fae9b2182c734c384fb8e7d289ff))
 * rabbit_nodes:await_running_count_with_retries/2: correct type spec and base clause return value ([`a604fa666`](https://github.com/rabbitmq/rabbitmq-server/commit/a604fa6668fc5bcb2fbc67fdf3cd6920741a9b87))
@@ -283,6 +284,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Reduce false-positive test failures by increasing timeouts ([`3c50189`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3c501890b83d4c9ed65690e14bb355de620c9eb7))
 * Update erlang.mk ([`f67cf0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f67cf0f958d9fd9f2858b5818c1d785f770727e8))
 * Update rabbitmq-components.mk ([`e295ce1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e295ce155b92d7db0228f3c2dcf5af262e77557f))
 * Update rabbitmq-components.mk ([`ec84515`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ec845152934a72903fded4def8ff44dd2ce70c2b))
@@ -1106,6 +1108,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* fix default heartbeat in example conf file to 60 ([`19337af36`](https://github.com/rabbitmq/rabbitmq-server/commit/19337af368b53c85a3f739cbb178a2b33fbb899c))
 * Erlang/OTP 19.3 compatibility ([`4e4624208`](https://github.com/rabbitmq/rabbitmq-server/commit/4e4624208fd30bac46c280caca7c0f12a2c4aa6b))
 * An integration test for rabbit_nodes:await_running_count/2 ([`7462d83b2`](https://github.com/rabbitmq/rabbitmq-server/commit/7462d83b2417fae9b2182c734c384fb8e7d289ff))
 * rabbit_nodes:await_running_count_with_retries/2: correct type spec and base clause return value ([`a604fa666`](https://github.com/rabbitmq/rabbitmq-server/commit/a604fa6668fc5bcb2fbc67fdf3cd6920741a9b87))
@@ -1340,6 +1343,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Reduce false-positive test failures by increasing timeouts ([`3c50189`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3c501890b83d4c9ed65690e14bb355de620c9eb7))
 * Update erlang.mk ([`f67cf0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f67cf0f958d9fd9f2858b5818c1d785f770727e8))
 * Update rabbitmq-components.mk ([`e295ce1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e295ce155b92d7db0228f3c2dcf5af262e77557f))
 * Update rabbitmq-components.mk ([`ec84515`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ec845152934a72903fded4def8ff44dd2ce70c2b))
