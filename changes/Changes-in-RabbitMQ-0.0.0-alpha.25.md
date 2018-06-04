@@ -357,6 +357,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Reduce false-positive test failures by increasing timeouts ([`3c50189`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3c501890b83d4c9ed65690e14bb355de620c9eb7))
 * Update erlang.mk ([`f67cf0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f67cf0f958d9fd9f2858b5818c1d785f770727e8))
 * Update rabbitmq-components.mk ([`e295ce1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e295ce155b92d7db0228f3c2dcf5af262e77557f))
 * Update rabbitmq-components.mk ([`ec84515`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ec845152934a72903fded4def8ff44dd2ce70c2b))
@@ -1475,6 +1476,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Reduce false-positive test failures by increasing timeouts ([`3c50189`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3c501890b83d4c9ed65690e14bb355de620c9eb7))
 * Update erlang.mk ([`f67cf0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f67cf0f958d9fd9f2858b5818c1d785f770727e8))
 * Update rabbitmq-components.mk ([`e295ce1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e295ce155b92d7db0228f3c2dcf5af262e77557f))
 * Update rabbitmq-components.mk ([`ec84515`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ec845152934a72903fded4def8ff44dd2ce70c2b))
