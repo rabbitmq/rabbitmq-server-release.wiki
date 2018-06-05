@@ -49,6 +49,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Minor README updates ([`ed40ab692`](https://github.com/rabbitmq/rabbitmq-server/commit/ed40ab692930349c04d42df370e9b6a5681dd711))
 * fix default heartbeat in example conf file to 60 ([`19337af36`](https://github.com/rabbitmq/rabbitmq-server/commit/19337af368b53c85a3f739cbb178a2b33fbb899c))
 * Erlang/OTP 19.3 compatibility ([`4e4624208`](https://github.com/rabbitmq/rabbitmq-server/commit/4e4624208fd30bac46c280caca7c0f12a2c4aa6b))
 * An integration test for rabbit_nodes:await_running_count/2 ([`7462d83b2`](https://github.com/rabbitmq/rabbitmq-server/commit/7462d83b2417fae9b2182c734c384fb8e7d289ff))
@@ -1108,6 +1109,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Minor README updates ([`ed40ab692`](https://github.com/rabbitmq/rabbitmq-server/commit/ed40ab692930349c04d42df370e9b6a5681dd711))
 * fix default heartbeat in example conf file to 60 ([`19337af36`](https://github.com/rabbitmq/rabbitmq-server/commit/19337af368b53c85a3f739cbb178a2b33fbb899c))
 * Erlang/OTP 19.3 compatibility ([`4e4624208`](https://github.com/rabbitmq/rabbitmq-server/commit/4e4624208fd30bac46c280caca7c0f12a2c4aa6b))
 * An integration test for rabbit_nodes:await_running_count/2 ([`7462d83b2`](https://github.com/rabbitmq/rabbitmq-server/commit/7462d83b2417fae9b2182c734c384fb8e7d289ff))
