@@ -723,7 +723,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
-* Collect ra open file stats ([`ab32fad`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ab32fad1644e910e225aa0e327048f5c586c7de6))
+* Collect ra open file stats ([`a26c8cd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a26c8cd1c99de6308fa0dfde4fb573f5cf648484))
 * Retrieve quorum status from amqqueue record ([`1e74f46`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1e74f46420d652a9f0b9049b5efd39e30501acf0))
 * Skip SNI option to avoid recursive TLS option formatting ([`8074ceb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8074ceba0d5f2e3e270ce02bf9e4f588d769779a))
 * rabbit_mgmt_format: Convert `sni_hosts` to something compatible with jsx ([`bd52595`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bd5259599d4504911449b2dcd49d5eb69ac1f41d))
@@ -1899,7 +1899,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
-* Collect ra open file stats ([`ab32fad`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ab32fad1644e910e225aa0e327048f5c586c7de6))
+* Collect ra open file stats ([`a26c8cd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a26c8cd1c99de6308fa0dfde4fb573f5cf648484))
 * Retrieve quorum status from amqqueue record ([`1e74f46`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1e74f46420d652a9f0b9049b5efd39e30501acf0))
 * Skip SNI option to avoid recursive TLS option formatting ([`8074ceb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8074ceba0d5f2e3e270ce02bf9e4f588d769779a))
 * rabbit_mgmt_format: Convert `sni_hosts` to something compatible with jsx ([`bd52595`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bd5259599d4504911449b2dcd49d5eb69ac1f41d))
