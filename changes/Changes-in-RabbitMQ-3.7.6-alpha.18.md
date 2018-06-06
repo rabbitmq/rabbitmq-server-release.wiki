@@ -1,56 +1,10 @@
-# Changes since RabbitMQ 3.7.6-rc.1
+# Changes since RabbitMQ 3.7.6-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.7.5`:
+Commits since `v3.7.6-rc.2`:
 
-* Introduce MAX_SUPPORTED_PRIORITY ([`f9cc1c3`](https://github.com/rabbitmq/rabbitmq-common/commit/f9cc1c372b6dd64ac942fcdbb5b672775430b643))
-
-## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
-
-Commits since `v3.7.6-rc.1`:
-
-* fix default heartbeat in example conf file to 60 ([`6ca44f583`](https://github.com/rabbitmq/rabbitmq-server/commit/6ca44f5839e7b58fd2e7017cb0d4c0b3f65ecde4))
-
-## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
-
-Commits since `v3.7.5`:
-
-* Log message wording ([`a8c5e8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a8c5e8c80ee60b5a59f25659c97c8b53b245e652))
-* Purge defunct connections in more cases ([`0591fa8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0591fa8a97eb9833deb5ad6f00350ee73ea642ad))
-
-## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
-
-Commits since `v3.7.5`:
-
-* Force events refresh when the management plugin is enabled ([`bc30a04`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bc30a04233e964662bb22779815f892cdb270172))
-
-## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
-
-Commits since `v3.7.5`:
-
-* Make sure internal_server_error/4 is exported ([`ebcd498c`](https://github.com/rabbitmq/rabbitmq-management/commit/ebcd498c3385a34664005a35f7f4834add7610fc))
-* Using quote() instead of quote_plus() ([`e2d97d0c`](https://github.com/rabbitmq/rabbitmq-management/commit/e2d97d0c66241720f0125f522333fe99c9be3e7f))
-* Replaced '+' encoded space with "%20" ([`587f3b41`](https://github.com/rabbitmq/rabbitmq-management/commit/587f3b418fd79a65a8291c2ed68aa14037afa726))
-* Fixed quote() breaking 'list' subcommand ([`dae30603`](https://github.com/rabbitmq/rabbitmq-management/commit/dae30603a647af0311a729fe20ddc7155aedcc29))
-* Replaced quote_plus() with quote() ([`4408cfed`](https://github.com/rabbitmq/rabbitmq-management/commit/4408cfedaf913ede93c1da732cefe146838672db))
-* Fix to replace encoded space as '%20' instead of '+' ([`0969decc`](https://github.com/rabbitmq/rabbitmq-management/commit/0969decc20aa04d2354c3d221379fc14bcce1e58))
-* Use red colour ([`e951b8ef`](https://github.com/rabbitmq/rabbitmq-management/commit/e951b8ef50fcb9caaa0aa8c2ab042a00048e6080))
-* Use hex instead of colour name in abbr warnings ([`d049aa1c`](https://github.com/rabbitmq/rabbitmq-management/commit/d049aa1cda02da8ac5eab2a4c84f405e7f760d96))
-* Only try to set permissions for existing internal users ([`e60b4d5b`](https://github.com/rabbitmq/rabbitmq-management/commit/e60b4d5bd3c3a5b104372d626346736991bae1d3))
-
-## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
-
-Commits since `v3.7.5`:
-
-* Explicitly state that this is just an example ([`909b9a6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/909b9a60a0a4bd739d36a386b784c4543dd2f06d))
-* Update example liveness probe frequency ([`77de775`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/77de7756f2703275b2e2a2a9fa713d89d3097d56))
-
-## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
-
-Commits since `v3.7.5`:
-
-* Add test for etcd_prefix and cluster_name ([`c93a581`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c93a581e32d90a1e46bbb52feb563920ab379c88))
+* Handle file descriptor (I/O) stats as returned by OTP 21 ([`1ce757b`](https://github.com/rabbitmq/rabbitmq-common/commit/1ce757b98dbee084e96ab0921fbd58bad1aeec02))
 
 # Changes since RabbitMQ 3.7.5
 
@@ -58,6 +12,7 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Handle file descriptor (I/O) stats as returned by OTP 21 ([`1ce757b`](https://github.com/rabbitmq/rabbitmq-common/commit/1ce757b98dbee084e96ab0921fbd58bad1aeec02))
 * Introduce MAX_SUPPORTED_PRIORITY ([`f9cc1c3`](https://github.com/rabbitmq/rabbitmq-common/commit/f9cc1c372b6dd64ac942fcdbb5b672775430b643))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
@@ -142,4 +97,5 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Add package changelog entries for 3.7.6-rc.2 ([`bca9ac8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bca9ac89efe1d4f8023908ebeb4eab68447ee973))
 * Add package changelog entries for 3.7.6-rc.1 ([`9980691`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9980691c6fa24ded99e8a199bc2588a3eb7320f6))
