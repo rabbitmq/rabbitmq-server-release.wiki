@@ -746,6 +746,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Display ra open file stats on queue and node overview pages ([`82a282e5`](https://github.com/rabbitmq/rabbitmq-management/commit/82a282e5c3fd8d71635a3f43a90a346a128da7fd))
 * Make sure internal_server_error/4 is exported ([`9e3a12c7`](https://github.com/rabbitmq/rabbitmq-management/commit/9e3a12c75c03c6e05b993c0b643efd7e6a84c92b))
 * Naming ([`131f68d2`](https://github.com/rabbitmq/rabbitmq-management/commit/131f68d242f6b41f86c63f3f54b583d274dd30ff))
 * Return result from waiting for vhost to start in put_vhost function. ([`0ea7cf18`](https://github.com/rabbitmq/rabbitmq-management/commit/0ea7cf18a87c7085c0e1f28c18c6ed4d3fedc57b))
@@ -1922,6 +1923,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Display ra open file stats on queue and node overview pages ([`82a282e5`](https://github.com/rabbitmq/rabbitmq-management/commit/82a282e5c3fd8d71635a3f43a90a346a128da7fd))
 * Make sure internal_server_error/4 is exported ([`9e3a12c7`](https://github.com/rabbitmq/rabbitmq-management/commit/9e3a12c75c03c6e05b993c0b643efd7e6a84c92b))
 * Naming ([`131f68d2`](https://github.com/rabbitmq/rabbitmq-management/commit/131f68d242f6b41f86c63f3f54b583d274dd30ff))
 * Return result from waiting for vhost to start in put_vhost function. ([`0ea7cf18`](https://github.com/rabbitmq/rabbitmq-management/commit/0ea7cf18a87c7085c0e1f28c18c6ed4d3fedc57b))
