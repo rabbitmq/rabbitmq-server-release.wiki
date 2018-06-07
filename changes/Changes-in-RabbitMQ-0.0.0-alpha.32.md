@@ -723,6 +723,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Revert "Collect ra open file stats" ([`1770a21`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1770a2178e4f778f9c99847a5159459ffbdace0e))
 * Collect ra open file stats ([`a26c8cd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a26c8cd1c99de6308fa0dfde4fb573f5cf648484))
 * Retrieve quorum status from amqqueue record ([`1e74f46`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1e74f46420d652a9f0b9049b5efd39e30501acf0))
 * Skip SNI option to avoid recursive TLS option formatting ([`8074ceb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8074ceba0d5f2e3e270ce02bf9e4f588d769779a))
@@ -1144,6 +1145,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1-beta.1`:
 
+* Update rabbitmq-components.mk ([`bf042f7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bf042f7a0c09a4982e19e6a1a2b7c958238655f5))
 * Makefile: Move `--no-recursion` before `-T` ([`9e7e96b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e7e96b9c91dbb948ae3499e8a2608585b0081f1))
 * Makefile: Pass `--only prod` to `mix deps.get` ([`2abd907`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2abd907e4258e08a37541df11733ca95adf4f29a))
 * Update erlang.mk ([`a26bfb4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a26bfb44d50bf10bf2ce18557a47cf7168cb3f87))
@@ -1900,6 +1902,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Revert "Collect ra open file stats" ([`1770a21`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1770a2178e4f778f9c99847a5159459ffbdace0e))
 * Collect ra open file stats ([`a26c8cd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a26c8cd1c99de6308fa0dfde4fb573f5cf648484))
 * Retrieve quorum status from amqqueue record ([`1e74f46`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1e74f46420d652a9f0b9049b5efd39e30501acf0))
 * Skip SNI option to avoid recursive TLS option formatting ([`8074ceb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8074ceba0d5f2e3e270ce02bf9e4f588d769779a))
@@ -2322,6 +2325,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`bf042f7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bf042f7a0c09a4982e19e6a1a2b7c958238655f5))
 * Makefile: Move `--no-recursion` before `-T` ([`9e7e96b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e7e96b9c91dbb948ae3499e8a2608585b0081f1))
 * Makefile: Pass `--only prod` to `mix deps.get` ([`2abd907`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2abd907e4258e08a37541df11733ca95adf4f29a))
 * Update erlang.mk ([`a26bfb4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a26bfb44d50bf10bf2ce18557a47cf7168cb3f87))
