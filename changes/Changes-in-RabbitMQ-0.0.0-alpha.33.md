@@ -747,6 +747,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Revert "Display ra open file stats on queue and node overview pages" ([`8665a963`](https://github.com/rabbitmq/rabbitmq-management/commit/8665a9633a983d34279ca7b9b7822fcddc80bcbf))
 * Display ra open file stats on queue and node overview pages ([`82a282e5`](https://github.com/rabbitmq/rabbitmq-management/commit/82a282e5c3fd8d71635a3f43a90a346a128da7fd))
 * Make sure internal_server_error/4 is exported ([`9e3a12c7`](https://github.com/rabbitmq/rabbitmq-management/commit/9e3a12c75c03c6e05b993c0b643efd7e6a84c92b))
 * Naming ([`131f68d2`](https://github.com/rabbitmq/rabbitmq-management/commit/131f68d242f6b41f86c63f3f54b583d274dd30ff))
@@ -1926,6 +1927,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Revert "Display ra open file stats on queue and node overview pages" ([`8665a963`](https://github.com/rabbitmq/rabbitmq-management/commit/8665a9633a983d34279ca7b9b7822fcddc80bcbf))
 * Display ra open file stats on queue and node overview pages ([`82a282e5`](https://github.com/rabbitmq/rabbitmq-management/commit/82a282e5c3fd8d71635a3f43a90a346a128da7fd))
 * Make sure internal_server_error/4 is exported ([`9e3a12c7`](https://github.com/rabbitmq/rabbitmq-management/commit/9e3a12c75c03c6e05b993c0b643efd7e6a84c92b))
 * Naming ([`131f68d2`](https://github.com/rabbitmq/rabbitmq-management/commit/131f68d242f6b41f86c63f3f54b583d274dd30ff))
