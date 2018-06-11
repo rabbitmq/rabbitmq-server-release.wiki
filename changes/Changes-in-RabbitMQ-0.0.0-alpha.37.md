@@ -67,6 +67,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Do not issue confirms on node down for quorum queues. ([`eaebab966`](https://github.com/rabbitmq/rabbitmq-server/commit/eaebab9661ce7a36751d34f0e426c805cb20132f))
 * Revert "Ra io/file metrics handler and stats publishing" ([`5923010eb`](https://github.com/rabbitmq/rabbitmq-server/commit/5923010ebe1b2807f914941f9b17f051e65bf917))
 * Be more defensive about what output rabbitmqctl eval produces here ([`dae785ab3`](https://github.com/rabbitmq/rabbitmq-server/commit/dae785ab345c4102bf5ddf6a1a733025a84191fd))
 * Compile Erlang/OTP 21 ([`e3b283064`](https://github.com/rabbitmq/rabbitmq-server/commit/e3b2830647caa29add5df77438335294baa99e2d))
@@ -1304,6 +1305,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Do not issue confirms on node down for quorum queues. ([`eaebab966`](https://github.com/rabbitmq/rabbitmq-server/commit/eaebab9661ce7a36751d34f0e426c805cb20132f))
 * Revert "Ra io/file metrics handler and stats publishing" ([`5923010eb`](https://github.com/rabbitmq/rabbitmq-server/commit/5923010ebe1b2807f914941f9b17f051e65bf917))
 * Be more defensive about what output rabbitmqctl eval produces here ([`dae785ab3`](https://github.com/rabbitmq/rabbitmq-server/commit/dae785ab345c4102bf5ddf6a1a733025a84191fd))
 * Compile Erlang/OTP 21 ([`e3b283064`](https://github.com/rabbitmq/rabbitmq-server/commit/e3b2830647caa29add5df77438335294baa99e2d))
