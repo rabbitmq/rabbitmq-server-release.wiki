@@ -1203,6 +1203,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1-beta.1`:
 
+* Use sysexists exit codes in OCF agent script ([`100f137`](https://github.com/rabbitmq/rabbitmq-server-release/commit/100f137181d6e95da0b93c21edff388c4f582ea3))
 * Update rabbitmq-components.mk ([`bf042f7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bf042f7a0c09a4982e19e6a1a2b7c958238655f5))
 * Makefile: Move `--no-recursion` before `-T` ([`9e7e96b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e7e96b9c91dbb948ae3499e8a2608585b0081f1))
 * Makefile: Pass `--only prod` to `mix deps.get` ([`2abd907`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2abd907e4258e08a37541df11733ca95adf4f29a))
@@ -2441,6 +2442,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use sysexists exit codes in OCF agent script ([`100f137`](https://github.com/rabbitmq/rabbitmq-server-release/commit/100f137181d6e95da0b93c21edff388c4f582ea3))
 * Update rabbitmq-components.mk ([`bf042f7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bf042f7a0c09a4982e19e6a1a2b7c958238655f5))
 * Makefile: Move `--no-recursion` before `-T` ([`9e7e96b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e7e96b9c91dbb948ae3499e8a2608585b0081f1))
 * Makefile: Pass `--only prod` to `mix deps.get` ([`2abd907`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2abd907e4258e08a37541df11733ca95adf4f29a))
