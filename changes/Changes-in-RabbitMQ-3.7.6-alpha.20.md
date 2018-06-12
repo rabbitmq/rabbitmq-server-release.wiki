@@ -6,6 +6,20 @@ Commits since `v3.7.6-rc.2`:
 
 * Handle file descriptor (I/O) stats as returned by OTP 21 ([`1ce757b`](https://github.com/rabbitmq/rabbitmq-common/commit/1ce757b98dbee084e96ab0921fbd58bad1aeec02))
 
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.6-rc.2`:
+
+* Use rabbit_data_coercion:to_list/1 to coerce discovered node name to a string ([`a17ec9e78`](https://github.com/rabbitmq/rabbitmq-server/commit/a17ec9e788cd8973fe0e2d1d3e880fa39979537d))
+* Don't await for error_logger handlers to initialise ([`2482debbe`](https://github.com/rabbitmq/rabbitmq-server/commit/2482debbe355ad49d4392c28861c16ceaeae8f04))
+* Minor README updates ([`d48f77e78`](https://github.com/rabbitmq/rabbitmq-server/commit/d48f77e78141564f25495ef04477bbcbd9bed01e))
+
+## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
+
+Commits since `v3.7.6-rc.2`:
+
+* Doco updates based on recent mailing list discussions/feedback ([`a9539da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a9539da3ab07649610aa9fdc5716b5c429196dd6))
+
 # Changes since RabbitMQ 3.7.5
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -19,6 +33,9 @@ Commits since `v3.7.5`:
 
 Commits since `v3.7.5`:
 
+* Use rabbit_data_coercion:to_list/1 to coerce discovered node name to a string ([`a17ec9e78`](https://github.com/rabbitmq/rabbitmq-server/commit/a17ec9e788cd8973fe0e2d1d3e880fa39979537d))
+* Don't await for error_logger handlers to initialise ([`2482debbe`](https://github.com/rabbitmq/rabbitmq-server/commit/2482debbe355ad49d4392c28861c16ceaeae8f04))
+* Minor README updates ([`d48f77e78`](https://github.com/rabbitmq/rabbitmq-server/commit/d48f77e78141564f25495ef04477bbcbd9bed01e))
 * fix default heartbeat in example conf file to 60 ([`6ca44f583`](https://github.com/rabbitmq/rabbitmq-server/commit/6ca44f5839e7b58fd2e7017cb0d4c0b3f65ecde4))
 * Use better default memory allocators ([`4d2c5fdda`](https://github.com/rabbitmq/rabbitmq-server/commit/4d2c5fdda24b53bad0c4a73abd0d2aedbb179a91))
 * Erlang/OTP 19.3 compatibility ([`313c52b63`](https://github.com/rabbitmq/rabbitmq-server/commit/313c52b63408cb3f610c9aff3a926f4fdf8f9181))
@@ -59,6 +76,12 @@ Commits since `v3.7.5`:
 
 * Log message wording ([`a8c5e8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a8c5e8c80ee60b5a59f25659c97c8b53b245e652))
 * Purge defunct connections in more cases ([`0591fa8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0591fa8a97eb9833deb5ad6f00350ee73ea642ad))
+
+## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
+
+Commits since `v3.7.5`:
+
+* Doco updates based on recent mailing list discussions/feedback ([`a9539da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a9539da3ab07649610aa9fdc5716b5c429196dd6))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
