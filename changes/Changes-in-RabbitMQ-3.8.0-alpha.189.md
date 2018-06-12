@@ -608,6 +608,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1-beta.1`:
 
+* Compile on OTP 21 from scratch ([`7bdcb20`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7bdcb2034f49acebbb1221bc8378b7d4a41700fd))
 * Update rabbitmq-components.mk ([`c797798`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c79779856a228dc62e6a278a05da6bedc4072560))
 * Update erlang.mk ([`39359ae`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/39359ae0c57b06f6d5c530194c9cf5ce344b7f4e))
 * Update rabbitmq-components.mk ([`3c82824`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3c828246a1d62356ca41796352872fa12f0cf6c2))
@@ -670,6 +671,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* rabbit_mgmt_http_SUITE: Percent-encode `^` in URLs ([`cc0f8839`](https://github.com/rabbitmq/rabbitmq-management/commit/cc0f883925984bd9e476d448829862700e6cc233))
+* Use %2F instead of %2f to percent-encode the `/` vhost ([`c7e79297`](https://github.com/rabbitmq/rabbitmq-management/commit/c7e792977bc3b0caef4b887b3356e48bdc0e94b9))
 * Update rabbitmq-components.mk ([`8d7dd555`](https://github.com/rabbitmq/rabbitmq-management/commit/8d7dd555425dbf49d327c75059eab962546e1f9a))
 * Make sure internal_server_error/4 is exported ([`9e3a12c7`](https://github.com/rabbitmq/rabbitmq-management/commit/9e3a12c75c03c6e05b993c0b643efd7e6a84c92b))
 * Naming ([`131f68d2`](https://github.com/rabbitmq/rabbitmq-management/commit/131f68d242f6b41f86c63f3f54b583d274dd30ff))
@@ -868,6 +871,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use rabbit_ws_handler as a regular module, not a parameterized one ([`7c45fb0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7c45fb0ea4d466c57e91054d813914b13c2937c3))
 * Update rabbitmq-components.mk ([`edcb78b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/edcb78bbac5145d43412e9c1eef915b6a9e518d9))
 * Update erlang.mk ([`f1b1fae`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f1b1fae652f8ad1aed892d360dfa306fdcf1d627))
 * Update rabbitmq-components.mk ([`0dca370`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0dca370c54044bb8bc95840318169e48ebf02b4d))
@@ -1077,6 +1081,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1-beta.1`:
 
+* Use sysexists exit codes in OCF agent script ([`100f137`](https://github.com/rabbitmq/rabbitmq-server-release/commit/100f137181d6e95da0b93c21edff388c4f582ea3))
 * Update rabbitmq-components.mk ([`bf042f7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bf042f7a0c09a4982e19e6a1a2b7c958238655f5))
 * Makefile: Move `--no-recursion` before `-T` ([`9e7e96b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e7e96b9c91dbb948ae3499e8a2608585b0081f1))
 * Makefile: Pass `--only prod` to `mix deps.get` ([`2abd907`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2abd907e4258e08a37541df11733ca95adf4f29a))
@@ -1718,6 +1723,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Compile on OTP 21 from scratch ([`7bdcb20`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7bdcb2034f49acebbb1221bc8378b7d4a41700fd))
 * Update rabbitmq-components.mk ([`c797798`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c79779856a228dc62e6a278a05da6bedc4072560))
 * Update erlang.mk ([`39359ae`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/39359ae0c57b06f6d5c530194c9cf5ce344b7f4e))
 * Update rabbitmq-components.mk ([`3c82824`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3c828246a1d62356ca41796352872fa12f0cf6c2))
@@ -1781,6 +1787,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* rabbit_mgmt_http_SUITE: Percent-encode `^` in URLs ([`cc0f8839`](https://github.com/rabbitmq/rabbitmq-management/commit/cc0f883925984bd9e476d448829862700e6cc233))
+* Use %2F instead of %2f to percent-encode the `/` vhost ([`c7e79297`](https://github.com/rabbitmq/rabbitmq-management/commit/c7e792977bc3b0caef4b887b3356e48bdc0e94b9))
 * Update rabbitmq-components.mk ([`8d7dd555`](https://github.com/rabbitmq/rabbitmq-management/commit/8d7dd555425dbf49d327c75059eab962546e1f9a))
 * Make sure internal_server_error/4 is exported ([`9e3a12c7`](https://github.com/rabbitmq/rabbitmq-management/commit/9e3a12c75c03c6e05b993c0b643efd7e6a84c92b))
 * Naming ([`131f68d2`](https://github.com/rabbitmq/rabbitmq-management/commit/131f68d242f6b41f86c63f3f54b583d274dd30ff))
@@ -1980,6 +1988,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use rabbit_ws_handler as a regular module, not a parameterized one ([`7c45fb0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7c45fb0ea4d466c57e91054d813914b13c2937c3))
 * Update rabbitmq-components.mk ([`edcb78b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/edcb78bbac5145d43412e9c1eef915b6a9e518d9))
 * Update erlang.mk ([`f1b1fae`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f1b1fae652f8ad1aed892d360dfa306fdcf1d627))
 * Update rabbitmq-components.mk ([`0dca370`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0dca370c54044bb8bc95840318169e48ebf02b4d))
@@ -2189,6 +2198,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use sysexists exit codes in OCF agent script ([`100f137`](https://github.com/rabbitmq/rabbitmq-server-release/commit/100f137181d6e95da0b93c21edff388c4f582ea3))
 * Update rabbitmq-components.mk ([`bf042f7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bf042f7a0c09a4982e19e6a1a2b7c958238655f5))
 * Makefile: Move `--no-recursion` before `-T` ([`9e7e96b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e7e96b9c91dbb948ae3499e8a2608585b0081f1))
 * Makefile: Pass `--only prod` to `mix deps.get` ([`2abd907`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2abd907e4258e08a37541df11733ca95adf4f29a))
