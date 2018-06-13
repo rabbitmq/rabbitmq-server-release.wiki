@@ -541,6 +541,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Doco updates based on recent mailing list discussions/feedback ([`a4ce73d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a4ce73db6cabfd52a4ccfd9f5cb86f0ad8335e7c))
 * Update rabbitmq-components.mk ([`032d9c9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/032d9c95267f7710b0032e0553a3dc0d5c78381f))
 * Update erlang.mk ([`cd96c0b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cd96c0bf4002fb180aa9cd645d3282b96a6323dc))
 * Update rabbitmq-components.mk ([`882f353`](https://github.com/rabbitmq/rabbitmq-sharding/commit/882f353d8b875329ace2049725d2b8bd6d28b578))
@@ -1656,6 +1657,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Doco updates based on recent mailing list discussions/feedback ([`a4ce73d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a4ce73db6cabfd52a4ccfd9f5cb86f0ad8335e7c))
 * Update rabbitmq-components.mk ([`032d9c9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/032d9c95267f7710b0032e0553a3dc0d5c78381f))
 * Update erlang.mk ([`cd96c0b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cd96c0bf4002fb180aa9cd645d3282b96a6323dc))
 * Update rabbitmq-components.mk ([`882f353`](https://github.com/rabbitmq/rabbitmq-sharding/commit/882f353d8b875329ace2049725d2b8bd6d28b578))
