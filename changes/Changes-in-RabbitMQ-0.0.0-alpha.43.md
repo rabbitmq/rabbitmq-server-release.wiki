@@ -790,6 +790,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Revert "Revert "Display ra open file stats on queue and node overview pages"" ([`bbbce156`](https://github.com/rabbitmq/rabbitmq-management/commit/bbbce1568d018fcbbf950b9ad2e11deca0ed865b))
 * Revert "Display ra open file stats on queue and node overview pages" ([`8665a963`](https://github.com/rabbitmq/rabbitmq-management/commit/8665a9633a983d34279ca7b9b7822fcddc80bcbf))
 * Update rabbitmq-components.mk ([`8d7dd555`](https://github.com/rabbitmq/rabbitmq-management/commit/8d7dd555425dbf49d327c75059eab962546e1f9a))
 * Display ra open file stats on queue and node overview pages ([`82a282e5`](https://github.com/rabbitmq/rabbitmq-management/commit/82a282e5c3fd8d71635a3f43a90a346a128da7fd))
@@ -2030,6 +2031,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Revert "Revert "Display ra open file stats on queue and node overview pages"" ([`bbbce156`](https://github.com/rabbitmq/rabbitmq-management/commit/bbbce1568d018fcbbf950b9ad2e11deca0ed865b))
 * Revert "Display ra open file stats on queue and node overview pages" ([`8665a963`](https://github.com/rabbitmq/rabbitmq-management/commit/8665a9633a983d34279ca7b9b7822fcddc80bcbf))
 * Update rabbitmq-components.mk ([`8d7dd555`](https://github.com/rabbitmq/rabbitmq-management/commit/8d7dd555425dbf49d327c75059eab962546e1f9a))
 * Display ra open file stats on queue and node overview pages ([`82a282e5`](https://github.com/rabbitmq/rabbitmq-management/commit/82a282e5c3fd8d71635a3f43a90a346a128da7fd))
