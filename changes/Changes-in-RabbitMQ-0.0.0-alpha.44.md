@@ -67,6 +67,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Ra stats publishing ([`df6182c2d`](https://github.com/rabbitmq/rabbitmq-server/commit/df6182c2d2955c0d5131c2472cee394a13022ea9))
 * Do not issue confirms on node down for quorum queues. ([`eaebab966`](https://github.com/rabbitmq/rabbitmq-server/commit/eaebab9661ce7a36751d34f0e426c805cb20132f))
 * Revert "Ra io/file metrics handler and stats publishing" ([`5923010eb`](https://github.com/rabbitmq/rabbitmq-server/commit/5923010ebe1b2807f914941f9b17f051e65bf917))
 * Be more defensive about what output rabbitmqctl eval produces here ([`dae785ab3`](https://github.com/rabbitmq/rabbitmq-server/commit/dae785ab345c4102bf5ddf6a1a733025a84191fd))
@@ -763,6 +764,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Revert "Revert "Collect ra open file stats"" ([`729d17e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/729d17e275610d2ed374ecaef543267e378c9ebc))
+* Collect ra io stats ([`d68c480`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d68c4802eedd0716e531b2396c3ee4412ac5faa1))
 * Compile on OTP 21 from scratch ([`7583f6f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7583f6f9aa61457d9beed02dacd79134b06c3eb1))
 * Revert "Collect ra open file stats" ([`1770a21`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1770a2178e4f778f9c99847a5159459ffbdace0e))
 * Update rabbitmq-components.mk ([`b10f620`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b10f6201cb2de4a59efabbb1875ac0261c33d844))
@@ -1307,6 +1310,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Ra stats publishing ([`df6182c2d`](https://github.com/rabbitmq/rabbitmq-server/commit/df6182c2d2955c0d5131c2472cee394a13022ea9))
 * Do not issue confirms on node down for quorum queues. ([`eaebab966`](https://github.com/rabbitmq/rabbitmq-server/commit/eaebab9661ce7a36751d34f0e426c805cb20132f))
 * Revert "Ra io/file metrics handler and stats publishing" ([`5923010eb`](https://github.com/rabbitmq/rabbitmq-server/commit/5923010ebe1b2807f914941f9b17f051e65bf917))
 * Be more defensive about what output rabbitmqctl eval produces here ([`dae785ab3`](https://github.com/rabbitmq/rabbitmq-server/commit/dae785ab345c4102bf5ddf6a1a733025a84191fd))
@@ -2004,6 +2008,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Revert "Revert "Collect ra open file stats"" ([`729d17e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/729d17e275610d2ed374ecaef543267e378c9ebc))
+* Collect ra io stats ([`d68c480`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d68c4802eedd0716e531b2396c3ee4412ac5faa1))
 * Compile on OTP 21 from scratch ([`7583f6f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7583f6f9aa61457d9beed02dacd79134b06c3eb1))
 * Revert "Collect ra open file stats" ([`1770a21`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1770a2178e4f778f9c99847a5159459ffbdace0e))
 * Update rabbitmq-components.mk ([`b10f620`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b10f6201cb2de4a59efabbb1875ac0261c33d844))
