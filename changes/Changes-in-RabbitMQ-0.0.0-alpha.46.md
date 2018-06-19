@@ -466,6 +466,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Allow auth_ldap.dn_lookup_bind to be set to anon in rabbitmq.conf, closes #94 ([`2d44b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2d44b4a1ea28ac1eacaa2a96097d7586fa1c3901))
 * Update rabbitmq-components.mk ([`1ae3acb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1ae3acb26bd5277ad55630b7d7555eda3b99efc3))
 * Log message wording ([`21a59d6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/21a59d666beaff15e9112073b44b412d754c70fe))
 * Purge defunct connections in more cases ([`d0459e3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d0459e342af7563ea9ff29f0dbeeeacee9586592))
@@ -1709,6 +1710,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Allow auth_ldap.dn_lookup_bind to be set to anon in rabbitmq.conf, closes #94 ([`2d44b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2d44b4a1ea28ac1eacaa2a96097d7586fa1c3901))
 * Update rabbitmq-components.mk ([`1ae3acb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1ae3acb26bd5277ad55630b7d7555eda3b99efc3))
 * Log message wording ([`21a59d6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/21a59d666beaff15e9112073b44b412d754c70fe))
 * Purge defunct connections in more cases ([`d0459e3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d0459e342af7563ea9ff29f0dbeeeacee9586592))
