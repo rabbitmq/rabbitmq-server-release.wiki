@@ -1108,6 +1108,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* change probe period from 10s to 60s ([`a7a895c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a7a895c033f6277b285d45a9c27ff9be2ffe8e0e))
 * Update rabbitmq-components.mk ([`dc2db55`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dc2db552e972916896a2d70d308e3a077041fe86))
 * Explicitly state that this is just an example ([`b6dc30a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b6dc30a6fed81e2d5f45828c6b250b1dacf9479a))
 * Update example liveness probe frequency ([`0374df9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0374df998df24128b24226aa2df5540ffb9bc2c6))
@@ -2354,6 +2355,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* change probe period from 10s to 60s ([`a7a895c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a7a895c033f6277b285d45a9c27ff9be2ffe8e0e))
 * Update rabbitmq-components.mk ([`dc2db55`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dc2db552e972916896a2d70d308e3a077041fe86))
 * Explicitly state that this is just an example ([`b6dc30a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b6dc30a6fed81e2d5f45828c6b250b1dacf9479a))
 * Update example liveness probe frequency ([`0374df9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0374df998df24128b24226aa2df5540ffb9bc2c6))
