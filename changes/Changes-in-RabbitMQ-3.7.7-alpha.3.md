@@ -219,9 +219,9 @@ Commits since `v3.7.6`:
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.7.6`:
+Commits since `v3.7.7-beta.2`:
 
-* Update rabbitmq-components.mk ([`bcace71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bcace71ade2256f46f5a5669cb1f625ef702d636))
+* change probe period from 10s to 60s ([`31a0000`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/31a00006cf431a7e3822fce0bd5331ec64827d0c))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
@@ -459,6 +459,7 @@ Commits since `v3.7.6`:
 
 Commits since `v3.7.6`:
 
+* change probe period from 10s to 60s ([`31a0000`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/31a00006cf431a7e3822fce0bd5331ec64827d0c))
 * Update rabbitmq-components.mk ([`bcace71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bcace71ade2256f46f5a5669cb1f625ef702d636))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
