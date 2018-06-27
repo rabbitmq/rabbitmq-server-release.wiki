@@ -67,6 +67,8 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Handle error when deleting a quorum queue and all nodes are already down ([`5a122e519`](https://github.com/rabbitmq/rabbitmq-server/commit/5a122e519e06fbcafe1a03f6780ab528a71d8f87))
+* Pick consumer utilisation from ra data ([`86e8a2d34`](https://github.com/rabbitmq/rabbitmq-server/commit/86e8a2d3400b147a602cf2f61180253218be6afd))
 * Ra stats publishing ([`df6182c2d`](https://github.com/rabbitmq/rabbitmq-server/commit/df6182c2d2955c0d5131c2472cee394a13022ea9))
 * Do not issue confirms on node down for quorum queues. ([`eaebab966`](https://github.com/rabbitmq/rabbitmq-server/commit/eaebab9661ce7a36751d34f0e426c805cb20132f))
 * Revert "Ra io/file metrics handler and stats publishing" ([`5923010eb`](https://github.com/rabbitmq/rabbitmq-server/commit/5923010ebe1b2807f914941f9b17f051e65bf917))
@@ -556,6 +558,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Wording ([`20643b5`](https://github.com/rabbitmq/rabbitmq-federation/commit/20643b51d6bbb31512749a6c7a7c7e1943e769df))
+* When trying to open a channel, don't expect that the connection is up and running. Protect against connection being down or closing. ([`9034c30`](https://github.com/rabbitmq/rabbitmq-federation/commit/9034c30d59ceaffb009d42108bc524a1693f3938))
+* Fixes the "zombie" direct connections, when using Federated Exchanges and forcibly closing the upstream connections. This happens deterministically 100% of the time. The fact that direct connections do not close, causes a process and memory leak on RabbitMQ. ([`f4cc879`](https://github.com/rabbitmq/rabbitmq-federation/commit/f4cc879fd6ee48549dd846cea54c28545a837b47))
 * Update rabbitmq-components.mk ([`ae0e557`](https://github.com/rabbitmq/rabbitmq-federation/commit/ae0e557091adf376ef197335afc945d1addd8091))
 * Coerce upstream set element to a proplist ([`cb33a5c`](https://github.com/rabbitmq/rabbitmq-federation/commit/cb33a5cd86eb864699bfffb3c390f56eab50748e))
 * Update erlang.mk ([`2510cbf`](https://github.com/rabbitmq/rabbitmq-federation/commit/2510cbf0ea3cb7b9fcf3b5db0f4a3655274e1886))
@@ -746,6 +751,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.0`:
 
+* Handle sendfile bodies when writing access logs ([`3f0e157`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3f0e1570cc2eabba805a59abb7b62a173fc066d9))
 * Update rabbitmq-components.mk ([`26bf410`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/26bf41016f13695393217d0d2d89643705bb9d33))
 * Update erlang.mk ([`ae26614`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ae26614ce7d0c83a8da5cbaa35fae50e05e1ebb4))
 * Update rabbitmq-components.mk ([`7ff105d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7ff105dba8156554599206a9634e6d8954571741))
@@ -794,6 +800,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Copy by reference as the object is not used anymore ([`953f5a15`](https://github.com/rabbitmq/rabbitmq-management/commit/953f5a15cd8ed0a1aa8ad2f4fbbdd55d53aaf925))
+* Fix minority calculation ([`faba2432`](https://github.com/rabbitmq/rabbitmq-management/commit/faba24322101dc2b659861c9b6ff94518f9ae1d6))
 * Revert "Revert "Display ra open file stats on queue and node overview pages"" ([`bbbce156`](https://github.com/rabbitmq/rabbitmq-management/commit/bbbce1568d018fcbbf950b9ad2e11deca0ed865b))
 * Revert "Display ra open file stats on queue and node overview pages" ([`8665a963`](https://github.com/rabbitmq/rabbitmq-management/commit/8665a9633a983d34279ca7b9b7822fcddc80bcbf))
 * Update rabbitmq-components.mk ([`8d7dd555`](https://github.com/rabbitmq/rabbitmq-management/commit/8d7dd555425dbf49d327c75059eab962546e1f9a))
@@ -1149,6 +1157,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Make it possible to use NIC for service name calculation when svc_addr_auto is set to true ([`dd2ca88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dd2ca88f57edb90e1c8694550f667eb8d8aae436))
 * Update rabbitmq-components.mk ([`7d477ab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7d477abb993eec8b45942d5876fcb83028dddff5))
 * Update erlang.mk ([`e1d9ab9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e1d9ab98c3793be4b0f9e8c4aa7a22cf78219fc1))
 * Update rabbitmq-components.mk ([`9010ab6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9010ab68ec91c8c5aea8a92de7ed30da7d0c5866))
@@ -1211,6 +1220,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1-beta.1`:
 
+* debian/control: Bump Elixir requirement to 1.6.6 ([`876f484`](https://github.com/rabbitmq/rabbitmq-server-release/commit/876f48472b2f799196871b287b3f826363d6f20c))
 * Use sysexists exit codes in OCF agent script ([`100f137`](https://github.com/rabbitmq/rabbitmq-server-release/commit/100f137181d6e95da0b93c21edff388c4f582ea3))
 * Update rabbitmq-components.mk ([`bf042f7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bf042f7a0c09a4982e19e6a1a2b7c958238655f5))
 * Makefile: Move `--no-recursion` before `-T` ([`9e7e96b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e7e96b9c91dbb948ae3499e8a2608585b0081f1))
@@ -1312,6 +1322,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Handle error when deleting a quorum queue and all nodes are already down ([`5a122e519`](https://github.com/rabbitmq/rabbitmq-server/commit/5a122e519e06fbcafe1a03f6780ab528a71d8f87))
+* Pick consumer utilisation from ra data ([`86e8a2d34`](https://github.com/rabbitmq/rabbitmq-server/commit/86e8a2d3400b147a602cf2f61180253218be6afd))
 * Ra stats publishing ([`df6182c2d`](https://github.com/rabbitmq/rabbitmq-server/commit/df6182c2d2955c0d5131c2472cee394a13022ea9))
 * Do not issue confirms on node down for quorum queues. ([`eaebab966`](https://github.com/rabbitmq/rabbitmq-server/commit/eaebab9661ce7a36751d34f0e426c805cb20132f))
 * Revert "Ra io/file metrics handler and stats publishing" ([`5923010eb`](https://github.com/rabbitmq/rabbitmq-server/commit/5923010ebe1b2807f914941f9b17f051e65bf917))
@@ -1801,6 +1813,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Wording ([`20643b5`](https://github.com/rabbitmq/rabbitmq-federation/commit/20643b51d6bbb31512749a6c7a7c7e1943e769df))
+* When trying to open a channel, don't expect that the connection is up and running. Protect against connection being down or closing. ([`9034c30`](https://github.com/rabbitmq/rabbitmq-federation/commit/9034c30d59ceaffb009d42108bc524a1693f3938))
+* Fixes the "zombie" direct connections, when using Federated Exchanges and forcibly closing the upstream connections. This happens deterministically 100% of the time. The fact that direct connections do not close, causes a process and memory leak on RabbitMQ. ([`f4cc879`](https://github.com/rabbitmq/rabbitmq-federation/commit/f4cc879fd6ee48549dd846cea54c28545a837b47))
 * Update rabbitmq-components.mk ([`ae0e557`](https://github.com/rabbitmq/rabbitmq-federation/commit/ae0e557091adf376ef197335afc945d1addd8091))
 * Coerce upstream set element to a proplist ([`cb33a5c`](https://github.com/rabbitmq/rabbitmq-federation/commit/cb33a5cd86eb864699bfffb3c390f56eab50748e))
 * Update erlang.mk ([`2510cbf`](https://github.com/rabbitmq/rabbitmq-federation/commit/2510cbf0ea3cb7b9fcf3b5db0f4a3655274e1886))
@@ -1992,6 +2007,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Handle sendfile bodies when writing access logs ([`3f0e157`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3f0e1570cc2eabba805a59abb7b62a173fc066d9))
 * Update rabbitmq-components.mk ([`26bf410`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/26bf41016f13695393217d0d2d89643705bb9d33))
 * Update erlang.mk ([`ae26614`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ae26614ce7d0c83a8da5cbaa35fae50e05e1ebb4))
 * Update rabbitmq-components.mk ([`7ff105d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7ff105dba8156554599206a9634e6d8954571741))
@@ -2040,6 +2056,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Copy by reference as the object is not used anymore ([`953f5a15`](https://github.com/rabbitmq/rabbitmq-management/commit/953f5a15cd8ed0a1aa8ad2f4fbbdd55d53aaf925))
+* Fix minority calculation ([`faba2432`](https://github.com/rabbitmq/rabbitmq-management/commit/faba24322101dc2b659861c9b6ff94518f9ae1d6))
 * Revert "Revert "Display ra open file stats on queue and node overview pages"" ([`bbbce156`](https://github.com/rabbitmq/rabbitmq-management/commit/bbbce1568d018fcbbf950b9ad2e11deca0ed865b))
 * Revert "Display ra open file stats on queue and node overview pages" ([`8665a963`](https://github.com/rabbitmq/rabbitmq-management/commit/8665a9633a983d34279ca7b9b7822fcddc80bcbf))
 * Update rabbitmq-components.mk ([`8d7dd555`](https://github.com/rabbitmq/rabbitmq-management/commit/8d7dd555425dbf49d327c75059eab962546e1f9a))
@@ -2396,6 +2414,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Make it possible to use NIC for service name calculation when svc_addr_auto is set to true ([`dd2ca88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dd2ca88f57edb90e1c8694550f667eb8d8aae436))
 * Update rabbitmq-components.mk ([`7d477ab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7d477abb993eec8b45942d5876fcb83028dddff5))
 * Update erlang.mk ([`e1d9ab9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e1d9ab98c3793be4b0f9e8c4aa7a22cf78219fc1))
 * Update rabbitmq-components.mk ([`9010ab6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9010ab68ec91c8c5aea8a92de7ed30da7d0c5866))
@@ -2458,6 +2477,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* debian/control: Bump Elixir requirement to 1.6.6 ([`876f484`](https://github.com/rabbitmq/rabbitmq-server-release/commit/876f48472b2f799196871b287b3f826363d6f20c))
 * Use sysexists exit codes in OCF agent script ([`100f137`](https://github.com/rabbitmq/rabbitmq-server-release/commit/100f137181d6e95da0b93c21edff388c4f582ea3))
 * Update rabbitmq-components.mk ([`bf042f7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bf042f7a0c09a4982e19e6a1a2b7c958238655f5))
 * Makefile: Move `--no-recursion` before `-T` ([`9e7e96b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e7e96b9c91dbb948ae3499e8a2608585b0081f1))
