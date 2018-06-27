@@ -67,6 +67,9 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Delete stats on leader node ([`726095f80`](https://github.com/rabbitmq/rabbitmq-server/commit/726095f80d7a52983921313362ce20dbc475db02))
+* Rename dirty_query to committed_query ([`05e2ec8d3`](https://github.com/rabbitmq/rabbitmq-server/commit/05e2ec8d3d617656cf01b3af84d6c45f50cb0afa))
+* Return an error when declaring non-durable quorum queues ([`9c8f46dc5`](https://github.com/rabbitmq/rabbitmq-server/commit/9c8f46dc57b97033323332ecce0ed10bab2940ef))
 * Handle error when deleting a quorum queue and all nodes are already down ([`5a122e519`](https://github.com/rabbitmq/rabbitmq-server/commit/5a122e519e06fbcafe1a03f6780ab528a71d8f87))
 * Pick consumer utilisation from ra data ([`86e8a2d34`](https://github.com/rabbitmq/rabbitmq-server/commit/86e8a2d3400b147a602cf2f61180253218be6afd))
 * Ra stats publishing ([`df6182c2d`](https://github.com/rabbitmq/rabbitmq-server/commit/df6182c2d2955c0d5131c2472cee394a13022ea9))
@@ -1322,6 +1325,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Delete stats on leader node ([`726095f80`](https://github.com/rabbitmq/rabbitmq-server/commit/726095f80d7a52983921313362ce20dbc475db02))
+* Rename dirty_query to committed_query ([`05e2ec8d3`](https://github.com/rabbitmq/rabbitmq-server/commit/05e2ec8d3d617656cf01b3af84d6c45f50cb0afa))
+* Return an error when declaring non-durable quorum queues ([`9c8f46dc5`](https://github.com/rabbitmq/rabbitmq-server/commit/9c8f46dc57b97033323332ecce0ed10bab2940ef))
 * Handle error when deleting a quorum queue and all nodes are already down ([`5a122e519`](https://github.com/rabbitmq/rabbitmq-server/commit/5a122e519e06fbcafe1a03f6780ab528a71d8f87))
 * Pick consumer utilisation from ra data ([`86e8a2d34`](https://github.com/rabbitmq/rabbitmq-server/commit/86e8a2d3400b147a602cf2f61180253218be6afd))
 * Ra stats publishing ([`df6182c2d`](https://github.com/rabbitmq/rabbitmq-server/commit/df6182c2d2955c0d5131c2472cee394a13022ea9))
