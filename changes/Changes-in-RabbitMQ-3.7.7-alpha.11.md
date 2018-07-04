@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.7-rc.1
+# Changes since RabbitMQ 3.7.7-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -44,17 +44,32 @@ Commits since `v3.7.7-beta.2`:
 * Update main.js ([`598fc843`](https://github.com/rabbitmq/rabbitmq-management/commit/598fc843ab2281559dc735898d86decff0860939))
 * Make login session expiration configurable ([`4a6d006a`](https://github.com/rabbitmq/rabbitmq-management/commit/4a6d006aac806a913bb09d573930912f95d5e38e))
 
+## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
+
+Commits since `v3.7.7-rc.2`:
+
+* Remove the 'id' info that cannot be serialised by jsx ([`d5a436d`](https://github.com/rabbitmq/rabbitmq-top/commit/d5a436d220c4d0fcf3de04eb3f9f952f35d7e819))
+
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.7.7-beta.2`:
+Commits since `v3.7.7-rc.2`:
 
-* change probe period from 10s to 60s ([`31a0000`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/31a00006cf431a7e3822fce0bd5331ec64827d0c))
+* Make ./examples more discoverable ([`a2d906f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a2d906fd8e33a268e1065a9d2922f77df20d6ab3))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
 Commits since `v3.7.7-rc.1`:
 
 * Make it possible to use NIC for service name calculation when svc_addr_auto is set to true ([`03a52b7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/03a52b7c0224fdcefc127f6a0283aa821a643571))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.7-rc.2`:
+
+* Delete cookie if present, then copy ([`7c55487`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7c55487a3ef49c20700e43b2c4dcdb9d50a04dc7))
+* Copy from "new" location of .erlang.cookie file ([`6b6e268`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6b6e268f504055a8e3a8d9a61acc447f50b3c372))
+* debian/control: Bump Elixir requirement to 1.6.6 ([`28e27f9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/28e27f9ccdffc3c558a2076136bd86527d43857b))
+* Use sysexists exit codes in OCF agent script ([`e6fbfd3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e6fbfd30dbca079bf0ece94aea607fae00087cd8))
 
 # Changes since RabbitMQ 3.7.6
 
@@ -234,6 +249,7 @@ Commits since `v3.7.6`:
 
 Commits since `v3.7.6`:
 
+* Remove the 'id' info that cannot be serialised by jsx ([`d5a436d`](https://github.com/rabbitmq/rabbitmq-top/commit/d5a436d220c4d0fcf3de04eb3f9f952f35d7e819))
 * Update rabbitmq-components.mk ([`128e73c`](https://github.com/rabbitmq/rabbitmq-top/commit/128e73c26feb18007fd8abd81093db9252a846b8))
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
@@ -289,6 +305,7 @@ Commits since `v3.7.6`:
 
 Commits since `v3.7.6`:
 
+* Make ./examples more discoverable ([`a2d906f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a2d906fd8e33a268e1065a9d2922f77df20d6ab3))
 * change probe period from 10s to 60s ([`31a0000`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/31a00006cf431a7e3822fce0bd5331ec64827d0c))
 * Update rabbitmq-components.mk ([`bcace71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bcace71ade2256f46f5a5669cb1f625ef702d636))
 
@@ -309,6 +326,11 @@ Commits since `v3.7.6`:
 
 Commits since `v3.7.6`:
 
+* Delete cookie if present, then copy ([`7c55487`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7c55487a3ef49c20700e43b2c4dcdb9d50a04dc7))
+* Copy from "new" location of .erlang.cookie file ([`6b6e268`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6b6e268f504055a8e3a8d9a61acc447f50b3c372))
+* debian/control: Bump Elixir requirement to 1.6.6 ([`28e27f9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/28e27f9ccdffc3c558a2076136bd86527d43857b))
+* Use sysexists exit codes in OCF agent script ([`e6fbfd3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e6fbfd30dbca079bf0ece94aea607fae00087cd8))
+* Add package changelog entries for 3.7.7-rc.2 ([`6fe4b3d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6fe4b3d7a3a104930679b8f9295e8393135a8d1a))
 * Add package changelog entries for 3.7.7-rc.1 ([`44138be`](https://github.com/rabbitmq/rabbitmq-server-release/commit/44138bedcc6a041f28c6050942890f79d09e72bb))
 * Add package changelog entries for 3.7.7-beta.2 ([`466fa4d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/466fa4da86dee0cfb4ec4013702f7a5e25fbc78b))
 * Add package changelog entries for 3.7.7-beta.1 ([`f092fee`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f092feeb141c3c0ae22ac59d128a1b74083d8cd9))
