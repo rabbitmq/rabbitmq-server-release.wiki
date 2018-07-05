@@ -4,6 +4,7 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* Pass authentication context to Mod:user_login_authorization/2 ([`9115895`](https://github.com/rabbitmq/rabbitmq-common/commit/9115895706d955449789e57433e4da051fee2b9f))
 * Revert "Configure ra metrics handler" ([`1d81c15`](https://github.com/rabbitmq/rabbitmq-common/commit/1d81c1579e94a78a04d7596d31b55cb79abd5d5a))
 * rabbirmq-run.mk: Use rabbitmqctl(1) instead of erl_call(1) ([`e1b6398`](https://github.com/rabbitmq/rabbitmq-common/commit/e1b6398cae27e47889416ba7440abe160196c03b))
 * rabbit_pbe: Mark ChaCha20-Poly1305 as unsupported ([`4e1f7d4`](https://github.com/rabbitmq/rabbitmq-common/commit/4e1f7d45b8f4f9a271b99f9bcb299dc39efe54b3))
@@ -67,11 +68,18 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Pass authentication context to Mod:user_login_authorization/2 ([`ddb88163e`](https://github.com/rabbitmq/rabbitmq-server/commit/ddb88163e476c54a4b96ab10b74a470d3ae7e0e7))
+* Force GC after purge ([`5c98bf229`](https://github.com/rabbitmq/rabbitmq-server/commit/5c98bf22994eb39004760799d3a2c5041d16e9d4))
+* Handle timeout in basic get ([`78658078a`](https://github.com/rabbitmq/rabbitmq-server/commit/78658078a6e971d49caf6130823019fa6ca6e0d7))
+* Fix unused variable error ([`98b5dfe92`](https://github.com/rabbitmq/rabbitmq-server/commit/98b5dfe9262fd33e76529cd003a8f06b9eb41e46))
+* Handle timeout in quorum basic_get ([`b51231192`](https://github.com/rabbitmq/rabbitmq-server/commit/b5123119231fd222ee399b7c294c553b43caa009))
+* Give full list of nodes to fifo client ([`ad921ff81`](https://github.com/rabbitmq/rabbitmq-server/commit/ad921ff81893f3ea1567015cf7506293f71437c0))
 * Delete stats on leader node ([`726095f80`](https://github.com/rabbitmq/rabbitmq-server/commit/726095f80d7a52983921313362ce20dbc475db02))
 * Rename dirty_query to committed_query ([`05e2ec8d3`](https://github.com/rabbitmq/rabbitmq-server/commit/05e2ec8d3d617656cf01b3af84d6c45f50cb0afa))
 * Return an error when declaring non-durable quorum queues ([`9c8f46dc5`](https://github.com/rabbitmq/rabbitmq-server/commit/9c8f46dc57b97033323332ecce0ed10bab2940ef))
 * Handle error when deleting a quorum queue and all nodes are already down ([`5a122e519`](https://github.com/rabbitmq/rabbitmq-server/commit/5a122e519e06fbcafe1a03f6780ab528a71d8f87))
 * Pick consumer utilisation from ra data ([`86e8a2d34`](https://github.com/rabbitmq/rabbitmq-server/commit/86e8a2d3400b147a602cf2f61180253218be6afd))
+* (doc) fix typo in mqtt vhost section ([`28f14e08d`](https://github.com/rabbitmq/rabbitmq-server/commit/28f14e08d10c6d80a8f0b89a33b244578a8e5f9b))
 * Ra stats publishing ([`df6182c2d`](https://github.com/rabbitmq/rabbitmq-server/commit/df6182c2d2955c0d5131c2472cee394a13022ea9))
 * Do not issue confirms on node down for quorum queues. ([`eaebab966`](https://github.com/rabbitmq/rabbitmq-server/commit/eaebab9661ce7a36751d34f0e426c805cb20132f))
 * Revert "Ra io/file metrics handler and stats publishing" ([`5923010eb`](https://github.com/rabbitmq/rabbitmq-server/commit/5923010ebe1b2807f914941f9b17f051e65bf917))
@@ -419,6 +427,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Accept authentication context in user_login_authorization/2 ([`469b6cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/469b6cd10f932cdb9b9e8c87008499db795928a6))
 * Update rabbitmq-components.mk ([`4cb5355`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4cb53558cffad9676764b33db3ac8a7deb0f6e10))
 * Reduce false-positive test failures by increasing timeouts ([`3c50189`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3c501890b83d4c9ed65690e14bb355de620c9eb7))
 * Update erlang.mk ([`f67cf0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f67cf0f958d9fd9f2858b5818c1d785f770727e8))
@@ -442,6 +451,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Accept authentication context in user_login_authorization/2 ([`c64f192`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c64f192d249312f580c3bb401ac30bb1a15cb84a))
 * Update rabbitmq-components.mk ([`051d4d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/051d4d3354c482745ba496e8c89c852f9833c2d2))
 * Add a second user to the Spring Boot example ([`d3844d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d3844d439ea2ec9b72867d5d62920ca6a87183b6))
 * Manually apply #68 with reduced duplication ([`a908eff`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a908effd7bc366f3f902dcc3dd2a3e1f592dce8a))
@@ -471,6 +481,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Accept authentication context in user_login_authorization/2 ([`0128122`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0128122670e99e9534b5049838b05a8932a5549e))
 * Allow auth_ldap.dn_lookup_bind to be set to anon in rabbitmq.conf, closes #94 ([`2d44b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2d44b4a1ea28ac1eacaa2a96097d7586fa1c3901))
 * Update rabbitmq-components.mk ([`1ae3acb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1ae3acb26bd5277ad55630b7d7555eda3b99efc3))
 * Log message wording ([`21a59d6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/21a59d666beaff15e9112073b44b412d754c70fe))
@@ -774,6 +785,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update ra_log_segment_writer name ([`d12eba4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d12eba422187c5fa8e5626b62dac422f91b492b3))
 * Revert "Revert "Collect ra open file stats"" ([`729d17e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/729d17e275610d2ed374ecaef543267e378c9ebc))
 * Collect ra io stats ([`d68c480`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d68c4802eedd0716e531b2396c3ee4412ac5faa1))
 * Compile on OTP 21 from scratch ([`7583f6f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7583f6f9aa61457d9beed02dacd79134b06c3eb1))
@@ -805,7 +817,13 @@ Commits since `v3.7.5-beta.2`:
 
 * Copy by reference as the object is not used anymore ([`953f5a15`](https://github.com/rabbitmq/rabbitmq-management/commit/953f5a15cd8ed0a1aa8ad2f4fbbdd55d53aaf925))
 * Fix minority calculation ([`faba2432`](https://github.com/rabbitmq/rabbitmq-management/commit/faba24322101dc2b659861c9b6ff94518f9ae1d6))
+* Switch management.login_session_timeout to minutes ([`0996bed6`](https://github.com/rabbitmq/rabbitmq-management/commit/0996bed6fe1dd1f1b745bfe0582183e9635b0ad0))
+* Add test to config_schema_SUITE for new management.login_session_timeout setting ([`8bf86bc2`](https://github.com/rabbitmq/rabbitmq-management/commit/8bf86bc2083b509e8f85f1979c41c19822f94cdb))
+* Update main.js ([`8934a531`](https://github.com/rabbitmq/rabbitmq-management/commit/8934a53150ed91065396fe220a3dba7bd76666e6))
+* Make login session expiration configurable ([`df1abffb`](https://github.com/rabbitmq/rabbitmq-management/commit/df1abffb0bba97e8401bf0844b0a5bf1332a6268))
 * Revert "Revert "Display ra open file stats on queue and node overview pages"" ([`bbbce156`](https://github.com/rabbitmq/rabbitmq-management/commit/bbbce1568d018fcbbf950b9ad2e11deca0ed865b))
+* rabbit_mgmt_http_SUITE: Percent-encode `^` in URLs ([`cc0f8839`](https://github.com/rabbitmq/rabbitmq-management/commit/cc0f883925984bd9e476d448829862700e6cc233))
+* Use %2F instead of %2f to percent-encode the `/` vhost ([`c7e79297`](https://github.com/rabbitmq/rabbitmq-management/commit/c7e792977bc3b0caef4b887b3356e48bdc0e94b9))
 * Revert "Display ra open file stats on queue and node overview pages" ([`8665a963`](https://github.com/rabbitmq/rabbitmq-management/commit/8665a9633a983d34279ca7b9b7822fcddc80bcbf))
 * Update rabbitmq-components.mk ([`8d7dd555`](https://github.com/rabbitmq/rabbitmq-management/commit/8d7dd555425dbf49d327c75059eab962546e1f9a))
 * Display ra open file stats on queue and node overview pages ([`82a282e5`](https://github.com/rabbitmq/rabbitmq-management/commit/82a282e5c3fd8d71635a3f43a90a346a128da7fd))
@@ -936,6 +954,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Remove the 'id' info that cannot be serialised by jsx ([`933149d`](https://github.com/rabbitmq/rabbitmq-top/commit/933149d26f52eb39a706859928d231bd57e43294))
 * Update rabbitmq-components.mk ([`e058441`](https://github.com/rabbitmq/rabbitmq-top/commit/e0584410a3e8ce022bf079dec9ee4746e1a71a93))
 * Update erlang.mk ([`b2fb7de`](https://github.com/rabbitmq/rabbitmq-top/commit/b2fb7de92a31ccd3e75626b0ded0defd51291814))
 * Update rabbitmq-components.mk ([`1af5754`](https://github.com/rabbitmq/rabbitmq-top/commit/1af57542c1e471c1fbc19f2ae58eea04bd00e177))
@@ -1119,6 +1138,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Make ./examples more discoverable ([`8609ab8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8609ab887f211112a3372b65834f9ab1d3dc8f1d))
 * change probe period from 10s to 60s ([`a7a895c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a7a895c033f6277b285d45a9c27ff9be2ffe8e0e))
 * Update rabbitmq-components.mk ([`dc2db55`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dc2db552e972916896a2d70d308e3a077041fe86))
 * Explicitly state that this is just an example ([`b6dc30a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b6dc30a6fed81e2d5f45828c6b250b1dacf9479a))
@@ -1223,6 +1243,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1-beta.1`:
 
+* Delete cookie if present, then copy ([`72fd1d1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/72fd1d1c6e42de20b4e2294bec0d224be9f0f086))
+* Copy from "new" location of .erlang.cookie file ([`3ca2365`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3ca236512c21707107d8786b3cf7200bbd0e62df))
 * debian/control: Bump Elixir requirement to 1.6.6 ([`876f484`](https://github.com/rabbitmq/rabbitmq-server-release/commit/876f48472b2f799196871b287b3f826363d6f20c))
 * Use sysexists exit codes in OCF agent script ([`100f137`](https://github.com/rabbitmq/rabbitmq-server-release/commit/100f137181d6e95da0b93c21edff388c4f582ea3))
 * Update rabbitmq-components.mk ([`bf042f7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bf042f7a0c09a4982e19e6a1a2b7c958238655f5))
@@ -1261,6 +1283,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.4`:
 
+* Pass authentication context to Mod:user_login_authorization/2 ([`9115895`](https://github.com/rabbitmq/rabbitmq-common/commit/9115895706d955449789e57433e4da051fee2b9f))
 * Revert "Configure ra metrics handler" ([`1d81c15`](https://github.com/rabbitmq/rabbitmq-common/commit/1d81c1579e94a78a04d7596d31b55cb79abd5d5a))
 * rabbirmq-run.mk: Use rabbitmqctl(1) instead of erl_call(1) ([`e1b6398`](https://github.com/rabbitmq/rabbitmq-common/commit/e1b6398cae27e47889416ba7440abe160196c03b))
 * rabbit_pbe: Mark ChaCha20-Poly1305 as unsupported ([`4e1f7d4`](https://github.com/rabbitmq/rabbitmq-common/commit/4e1f7d45b8f4f9a271b99f9bcb299dc39efe54b3))
@@ -1325,11 +1348,18 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Pass authentication context to Mod:user_login_authorization/2 ([`ddb88163e`](https://github.com/rabbitmq/rabbitmq-server/commit/ddb88163e476c54a4b96ab10b74a470d3ae7e0e7))
+* Force GC after purge ([`5c98bf229`](https://github.com/rabbitmq/rabbitmq-server/commit/5c98bf22994eb39004760799d3a2c5041d16e9d4))
+* Handle timeout in basic get ([`78658078a`](https://github.com/rabbitmq/rabbitmq-server/commit/78658078a6e971d49caf6130823019fa6ca6e0d7))
+* Fix unused variable error ([`98b5dfe92`](https://github.com/rabbitmq/rabbitmq-server/commit/98b5dfe9262fd33e76529cd003a8f06b9eb41e46))
+* Handle timeout in quorum basic_get ([`b51231192`](https://github.com/rabbitmq/rabbitmq-server/commit/b5123119231fd222ee399b7c294c553b43caa009))
+* Give full list of nodes to fifo client ([`ad921ff81`](https://github.com/rabbitmq/rabbitmq-server/commit/ad921ff81893f3ea1567015cf7506293f71437c0))
 * Delete stats on leader node ([`726095f80`](https://github.com/rabbitmq/rabbitmq-server/commit/726095f80d7a52983921313362ce20dbc475db02))
 * Rename dirty_query to committed_query ([`05e2ec8d3`](https://github.com/rabbitmq/rabbitmq-server/commit/05e2ec8d3d617656cf01b3af84d6c45f50cb0afa))
 * Return an error when declaring non-durable quorum queues ([`9c8f46dc5`](https://github.com/rabbitmq/rabbitmq-server/commit/9c8f46dc57b97033323332ecce0ed10bab2940ef))
 * Handle error when deleting a quorum queue and all nodes are already down ([`5a122e519`](https://github.com/rabbitmq/rabbitmq-server/commit/5a122e519e06fbcafe1a03f6780ab528a71d8f87))
 * Pick consumer utilisation from ra data ([`86e8a2d34`](https://github.com/rabbitmq/rabbitmq-server/commit/86e8a2d3400b147a602cf2f61180253218be6afd))
+* (doc) fix typo in mqtt vhost section ([`28f14e08d`](https://github.com/rabbitmq/rabbitmq-server/commit/28f14e08d10c6d80a8f0b89a33b244578a8e5f9b))
 * Ra stats publishing ([`df6182c2d`](https://github.com/rabbitmq/rabbitmq-server/commit/df6182c2d2955c0d5131c2472cee394a13022ea9))
 * Do not issue confirms on node down for quorum queues. ([`eaebab966`](https://github.com/rabbitmq/rabbitmq-server/commit/eaebab9661ce7a36751d34f0e426c805cb20132f))
 * Revert "Ra io/file metrics handler and stats publishing" ([`5923010eb`](https://github.com/rabbitmq/rabbitmq-server/commit/5923010ebe1b2807f914941f9b17f051e65bf917))
@@ -1677,6 +1707,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Accept authentication context in user_login_authorization/2 ([`469b6cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/469b6cd10f932cdb9b9e8c87008499db795928a6))
 * Update rabbitmq-components.mk ([`4cb5355`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4cb53558cffad9676764b33db3ac8a7deb0f6e10))
 * Reduce false-positive test failures by increasing timeouts ([`3c50189`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3c501890b83d4c9ed65690e14bb355de620c9eb7))
 * Update erlang.mk ([`f67cf0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f67cf0f958d9fd9f2858b5818c1d785f770727e8))
@@ -1700,6 +1731,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Accept authentication context in user_login_authorization/2 ([`c64f192`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c64f192d249312f580c3bb401ac30bb1a15cb84a))
 * Update rabbitmq-components.mk ([`051d4d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/051d4d3354c482745ba496e8c89c852f9833c2d2))
 * Add a second user to the Spring Boot example ([`d3844d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d3844d439ea2ec9b72867d5d62920ca6a87183b6))
 * Manually apply #68 with reduced duplication ([`a908eff`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a908effd7bc366f3f902dcc3dd2a3e1f592dce8a))
@@ -1729,6 +1761,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Accept authentication context in user_login_authorization/2 ([`0128122`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0128122670e99e9534b5049838b05a8932a5549e))
 * Allow auth_ldap.dn_lookup_bind to be set to anon in rabbitmq.conf, closes #94 ([`2d44b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2d44b4a1ea28ac1eacaa2a96097d7586fa1c3901))
 * Update rabbitmq-components.mk ([`1ae3acb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1ae3acb26bd5277ad55630b7d7555eda3b99efc3))
 * Log message wording ([`21a59d6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/21a59d666beaff15e9112073b44b412d754c70fe))
@@ -2033,6 +2066,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update ra_log_segment_writer name ([`d12eba4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d12eba422187c5fa8e5626b62dac422f91b492b3))
 * Revert "Revert "Collect ra open file stats"" ([`729d17e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/729d17e275610d2ed374ecaef543267e378c9ebc))
 * Collect ra io stats ([`d68c480`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d68c4802eedd0716e531b2396c3ee4412ac5faa1))
 * Compile on OTP 21 from scratch ([`7583f6f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7583f6f9aa61457d9beed02dacd79134b06c3eb1))
@@ -2064,7 +2098,13 @@ Commits since `v3.7.4`:
 
 * Copy by reference as the object is not used anymore ([`953f5a15`](https://github.com/rabbitmq/rabbitmq-management/commit/953f5a15cd8ed0a1aa8ad2f4fbbdd55d53aaf925))
 * Fix minority calculation ([`faba2432`](https://github.com/rabbitmq/rabbitmq-management/commit/faba24322101dc2b659861c9b6ff94518f9ae1d6))
+* Switch management.login_session_timeout to minutes ([`0996bed6`](https://github.com/rabbitmq/rabbitmq-management/commit/0996bed6fe1dd1f1b745bfe0582183e9635b0ad0))
+* Add test to config_schema_SUITE for new management.login_session_timeout setting ([`8bf86bc2`](https://github.com/rabbitmq/rabbitmq-management/commit/8bf86bc2083b509e8f85f1979c41c19822f94cdb))
+* Update main.js ([`8934a531`](https://github.com/rabbitmq/rabbitmq-management/commit/8934a53150ed91065396fe220a3dba7bd76666e6))
+* Make login session expiration configurable ([`df1abffb`](https://github.com/rabbitmq/rabbitmq-management/commit/df1abffb0bba97e8401bf0844b0a5bf1332a6268))
 * Revert "Revert "Display ra open file stats on queue and node overview pages"" ([`bbbce156`](https://github.com/rabbitmq/rabbitmq-management/commit/bbbce1568d018fcbbf950b9ad2e11deca0ed865b))
+* rabbit_mgmt_http_SUITE: Percent-encode `^` in URLs ([`cc0f8839`](https://github.com/rabbitmq/rabbitmq-management/commit/cc0f883925984bd9e476d448829862700e6cc233))
+* Use %2F instead of %2f to percent-encode the `/` vhost ([`c7e79297`](https://github.com/rabbitmq/rabbitmq-management/commit/c7e792977bc3b0caef4b887b3356e48bdc0e94b9))
 * Revert "Display ra open file stats on queue and node overview pages" ([`8665a963`](https://github.com/rabbitmq/rabbitmq-management/commit/8665a9633a983d34279ca7b9b7822fcddc80bcbf))
 * Update rabbitmq-components.mk ([`8d7dd555`](https://github.com/rabbitmq/rabbitmq-management/commit/8d7dd555425dbf49d327c75059eab962546e1f9a))
 * Display ra open file stats on queue and node overview pages ([`82a282e5`](https://github.com/rabbitmq/rabbitmq-management/commit/82a282e5c3fd8d71635a3f43a90a346a128da7fd))
@@ -2196,6 +2236,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Remove the 'id' info that cannot be serialised by jsx ([`933149d`](https://github.com/rabbitmq/rabbitmq-top/commit/933149d26f52eb39a706859928d231bd57e43294))
 * Update rabbitmq-components.mk ([`e058441`](https://github.com/rabbitmq/rabbitmq-top/commit/e0584410a3e8ce022bf079dec9ee4746e1a71a93))
 * Update erlang.mk ([`b2fb7de`](https://github.com/rabbitmq/rabbitmq-top/commit/b2fb7de92a31ccd3e75626b0ded0defd51291814))
 * Update rabbitmq-components.mk ([`1af5754`](https://github.com/rabbitmq/rabbitmq-top/commit/1af57542c1e471c1fbc19f2ae58eea04bd00e177))
@@ -2379,6 +2420,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Make ./examples more discoverable ([`8609ab8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8609ab887f211112a3372b65834f9ab1d3dc8f1d))
 * change probe period from 10s to 60s ([`a7a895c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a7a895c033f6277b285d45a9c27ff9be2ffe8e0e))
 * Update rabbitmq-components.mk ([`dc2db55`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dc2db552e972916896a2d70d308e3a077041fe86))
 * Explicitly state that this is just an example ([`b6dc30a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b6dc30a6fed81e2d5f45828c6b250b1dacf9479a))
@@ -2483,6 +2525,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Delete cookie if present, then copy ([`72fd1d1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/72fd1d1c6e42de20b4e2294bec0d224be9f0f086))
+* Copy from "new" location of .erlang.cookie file ([`3ca2365`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3ca236512c21707107d8786b3cf7200bbd0e62df))
 * debian/control: Bump Elixir requirement to 1.6.6 ([`876f484`](https://github.com/rabbitmq/rabbitmq-server-release/commit/876f48472b2f799196871b287b3f826363d6f20c))
 * Use sysexists exit codes in OCF agent script ([`100f137`](https://github.com/rabbitmq/rabbitmq-server-release/commit/100f137181d6e95da0b93c21edff388c4f582ea3))
 * Update rabbitmq-components.mk ([`bf042f7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bf042f7a0c09a4982e19e6a1a2b7c958238655f5))
