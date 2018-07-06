@@ -427,6 +427,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Very minor typo in README.md ([`ce61402`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ce61402b96b39d725efad15b1dcc9aeb5889affb))
 * Accept authentication context in user_login_authorization/2 ([`469b6cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/469b6cd10f932cdb9b9e8c87008499db795928a6))
 * Update rabbitmq-components.mk ([`4cb5355`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4cb53558cffad9676764b33db3ac8a7deb0f6e10))
 * Reduce false-positive test failures by increasing timeouts ([`3c50189`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3c501890b83d4c9ed65690e14bb355de620c9eb7))
@@ -1707,6 +1708,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Very minor typo in README.md ([`ce61402`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ce61402b96b39d725efad15b1dcc9aeb5889affb))
 * Accept authentication context in user_login_authorization/2 ([`469b6cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/469b6cd10f932cdb9b9e8c87008499db795928a6))
 * Update rabbitmq-components.mk ([`4cb5355`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4cb53558cffad9676764b33db3ac8a7deb0f6e10))
 * Reduce false-positive test failures by increasing timeouts ([`3c50189`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3c501890b83d4c9ed65690e14bb355de620c9eb7))
