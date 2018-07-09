@@ -1139,6 +1139,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Ditto ([`2abd4ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2abd4ac578c98d6085c46cd3f3c4297e417cb641))
+* Example README edits ([`1f2ecc7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1f2ecc73855352d93f1cf0351f48ba892d5d2afd))
+* More comments and links in the stateful sets example ([`3f28761`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3f287611ae049de5c90673c29724d203a7461244))
 * Make ./examples more discoverable ([`8609ab8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8609ab887f211112a3372b65834f9ab1d3dc8f1d))
 * change probe period from 10s to 60s ([`a7a895c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a7a895c033f6277b285d45a9c27ff9be2ffe8e0e))
 * Update rabbitmq-components.mk ([`dc2db55`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dc2db552e972916896a2d70d308e3a077041fe86))
@@ -2422,6 +2425,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Ditto ([`2abd4ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2abd4ac578c98d6085c46cd3f3c4297e417cb641))
+* Example README edits ([`1f2ecc7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1f2ecc73855352d93f1cf0351f48ba892d5d2afd))
+* More comments and links in the stateful sets example ([`3f28761`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3f287611ae049de5c90673c29724d203a7461244))
 * Make ./examples more discoverable ([`8609ab8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8609ab887f211112a3372b65834f9ab1d3dc8f1d))
 * change probe period from 10s to 60s ([`a7a895c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a7a895c033f6277b285d45a9c27ff9be2ffe8e0e))
 * Update rabbitmq-components.mk ([`dc2db55`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dc2db552e972916896a2d70d308e3a077041fe86))
