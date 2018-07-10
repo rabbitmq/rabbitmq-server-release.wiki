@@ -68,6 +68,8 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Revert "Force GC after purge" ([`0fe9675d7`](https://github.com/rabbitmq/rabbitmq-server/commit/0fe9675d77390d7f6f6f81387c7924c3c24e355d))
+* Increase `ra:delete_cluster` timeout to 120s ([`19323cfb7`](https://github.com/rabbitmq/rabbitmq-server/commit/19323cfb78168ace73195e090e7565b06a0052d3))
 * Pass authentication context to Mod:user_login_authorization/2 ([`ddb88163e`](https://github.com/rabbitmq/rabbitmq-server/commit/ddb88163e476c54a4b96ab10b74a470d3ae7e0e7))
 * Force GC after purge ([`5c98bf229`](https://github.com/rabbitmq/rabbitmq-server/commit/5c98bf22994eb39004760799d3a2c5041d16e9d4))
 * Handle timeout in basic get ([`78658078a`](https://github.com/rabbitmq/rabbitmq-server/commit/78658078a6e971d49caf6130823019fa6ca6e0d7))
@@ -1352,6 +1354,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Revert "Force GC after purge" ([`0fe9675d7`](https://github.com/rabbitmq/rabbitmq-server/commit/0fe9675d77390d7f6f6f81387c7924c3c24e355d))
+* Increase `ra:delete_cluster` timeout to 120s ([`19323cfb7`](https://github.com/rabbitmq/rabbitmq-server/commit/19323cfb78168ace73195e090e7565b06a0052d3))
 * Pass authentication context to Mod:user_login_authorization/2 ([`ddb88163e`](https://github.com/rabbitmq/rabbitmq-server/commit/ddb88163e476c54a4b96ab10b74a470d3ae7e0e7))
 * Force GC after purge ([`5c98bf229`](https://github.com/rabbitmq/rabbitmq-server/commit/5c98bf22994eb39004760799d3a2c5041d16e9d4))
 * Handle timeout in basic get ([`78658078a`](https://github.com/rabbitmq/rabbitmq-server/commit/78658078a6e971d49caf6130823019fa6ca6e0d7))
