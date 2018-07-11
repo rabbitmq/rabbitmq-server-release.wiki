@@ -620,6 +620,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Don't await a logger process that won't ever be started on OTP 21 ([`79ba205`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/79ba20554255b73865931ac459db75771b3afd8c))
 * Makefile: Use our emqttc fork, at least temporarily ([`26907df`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/26907dfe0b05464d634b8488e7348d1b2dd41a17))
 * Compile Erlang/OTP 21 ([`0de53f1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0de53f1624d1d9a0a9694efca755a59893ebb7d0))
 * Update rabbitmq-components.mk ([`ff05f23`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ff05f2398336d1f2b2157d0ac58b591f250ee10a))
@@ -1907,6 +1908,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Don't await a logger process that won't ever be started on OTP 21 ([`79ba205`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/79ba20554255b73865931ac459db75771b3afd8c))
 * Makefile: Use our emqttc fork, at least temporarily ([`26907df`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/26907dfe0b05464d634b8488e7348d1b2dd41a17))
 * Compile Erlang/OTP 21 ([`0de53f1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0de53f1624d1d9a0a9694efca755a59893ebb7d0))
 * Update rabbitmq-components.mk ([`ff05f23`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ff05f2398336d1f2b2157d0ac58b591f250ee10a))
