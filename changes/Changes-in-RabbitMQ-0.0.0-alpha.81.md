@@ -724,6 +724,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Don't await a logger process that won't ever be started on OTP 21 ([`f20b4de`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f20b4de61d663d314c90bad54110c9998ba0ac7c))
+* Python test suite: compatibility with Python 3.5+ ([`d2c6ee8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d2c6ee844cdadb96bb71e0e464ad32935dc74437))
 * Update rabbitmq-components.mk ([`00c9fff`](https://github.com/rabbitmq/rabbitmq-stomp/commit/00c9fff6229a8af90339b57250b7d45ed694fda8))
 * Update erlang.mk ([`e1b2324`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e1b23244e86092d50b446b1cc499220fdcbd508d))
 * Update rabbitmq-components.mk ([`aa9a7dd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/aa9a7dd9e1c19d3f2146018bc444cddfe7ff0c67))
@@ -2012,6 +2014,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Don't await a logger process that won't ever be started on OTP 21 ([`f20b4de`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f20b4de61d663d314c90bad54110c9998ba0ac7c))
+* Python test suite: compatibility with Python 3.5+ ([`d2c6ee8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d2c6ee844cdadb96bb71e0e464ad32935dc74437))
 * Update rabbitmq-components.mk ([`00c9fff`](https://github.com/rabbitmq/rabbitmq-stomp/commit/00c9fff6229a8af90339b57250b7d45ed694fda8))
 * Update erlang.mk ([`e1b2324`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e1b23244e86092d50b446b1cc499220fdcbd508d))
 * Update rabbitmq-components.mk ([`aa9a7dd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/aa9a7dd9e1c19d3f2146018bc444cddfe7ff0c67))
