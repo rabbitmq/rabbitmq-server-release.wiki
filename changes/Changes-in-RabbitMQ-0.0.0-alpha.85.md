@@ -576,6 +576,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* fix exchange link child-spec release handling module ([`c050e7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/c050e7a6b6f6d8dcbf8d8804cd627be12b91ba2f))
 * Wording ([`20643b5`](https://github.com/rabbitmq/rabbitmq-federation/commit/20643b51d6bbb31512749a6c7a7c7e1943e769df))
 * When trying to open a channel, don't expect that the connection is up and running. Protect against connection being down or closing. ([`9034c30`](https://github.com/rabbitmq/rabbitmq-federation/commit/9034c30d59ceaffb009d42108bc524a1693f3938))
 * Fixes the "zombie" direct connections, when using Federated Exchanges and forcibly closing the upstream connections. This happens deterministically 100% of the time. The fact that direct connections do not close, causes a process and memory leak on RabbitMQ. ([`f4cc879`](https://github.com/rabbitmq/rabbitmq-federation/commit/f4cc879fd6ee48549dd846cea54c28545a837b47))
@@ -1867,6 +1868,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* fix exchange link child-spec release handling module ([`c050e7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/c050e7a6b6f6d8dcbf8d8804cd627be12b91ba2f))
 * Wording ([`20643b5`](https://github.com/rabbitmq/rabbitmq-federation/commit/20643b51d6bbb31512749a6c7a7c7e1943e769df))
 * When trying to open a channel, don't expect that the connection is up and running. Protect against connection being down or closing. ([`9034c30`](https://github.com/rabbitmq/rabbitmq-federation/commit/9034c30d59ceaffb009d42108bc524a1693f3938))
 * Fixes the "zombie" direct connections, when using Federated Exchanges and forcibly closing the upstream connections. This happens deterministically 100% of the time. The fact that direct connections do not close, causes a process and memory leak on RabbitMQ. ([`f4cc879`](https://github.com/rabbitmq/rabbitmq-federation/commit/f4cc879fd6ee48549dd846cea54c28545a837b47))
