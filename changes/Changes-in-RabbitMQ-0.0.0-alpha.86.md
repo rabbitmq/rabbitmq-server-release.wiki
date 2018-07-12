@@ -963,6 +963,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Restore OTP 21 compatibility ([`a07ebbb`](https://github.com/rabbitmq/rabbitmq-top/commit/a07ebbbaa79993e12bcf3139aa898e8177f8850a))
+* Include not named_tables on top overview ([`24c5099`](https://github.com/rabbitmq/rabbitmq-top/commit/24c5099f630c1ca766241429917584f7c73ebbd9))
 * Remove the 'id' info that cannot be serialised by jsx ([`933149d`](https://github.com/rabbitmq/rabbitmq-top/commit/933149d26f52eb39a706859928d231bd57e43294))
 * Update rabbitmq-components.mk ([`e058441`](https://github.com/rabbitmq/rabbitmq-top/commit/e0584410a3e8ce022bf079dec9ee4746e1a71a93))
 * Update erlang.mk ([`b2fb7de`](https://github.com/rabbitmq/rabbitmq-top/commit/b2fb7de92a31ccd3e75626b0ded0defd51291814))
@@ -2257,6 +2259,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Restore OTP 21 compatibility ([`a07ebbb`](https://github.com/rabbitmq/rabbitmq-top/commit/a07ebbbaa79993e12bcf3139aa898e8177f8850a))
+* Include not named_tables on top overview ([`24c5099`](https://github.com/rabbitmq/rabbitmq-top/commit/24c5099f630c1ca766241429917584f7c73ebbd9))
 * Remove the 'id' info that cannot be serialised by jsx ([`933149d`](https://github.com/rabbitmq/rabbitmq-top/commit/933149d26f52eb39a706859928d231bd57e43294))
 * Update rabbitmq-components.mk ([`e058441`](https://github.com/rabbitmq/rabbitmq-top/commit/e0584410a3e8ce022bf079dec9ee4746e1a71a93))
 * Update erlang.mk ([`b2fb7de`](https://github.com/rabbitmq/rabbitmq-top/commit/b2fb7de92a31ccd3e75626b0ded0defd51291814))
