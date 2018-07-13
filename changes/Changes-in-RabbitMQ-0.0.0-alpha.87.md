@@ -576,6 +576,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* acquire upstream & downstream connection names once per exchange or queue link initialization ([`2463181`](https://github.com/rabbitmq/rabbitmq-federation/commit/246318130df3bc153cd930fd2700c0ec82980488))
+* make federation util name/1 helper for resource translation more explicit (it translates both exchange and queue resources, from both links) ([`4626c6b`](https://github.com/rabbitmq/rabbitmq-federation/commit/4626c6bfb5c6422e60134cbdf1c4e30cc51e00f7))
 * fix exchange link child-spec release handling module ([`c050e7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/c050e7a6b6f6d8dcbf8d8804cd627be12b91ba2f))
 * Wording ([`20643b5`](https://github.com/rabbitmq/rabbitmq-federation/commit/20643b51d6bbb31512749a6c7a7c7e1943e769df))
 * When trying to open a channel, don't expect that the connection is up and running. Protect against connection being down or closing. ([`9034c30`](https://github.com/rabbitmq/rabbitmq-federation/commit/9034c30d59ceaffb009d42108bc524a1693f3938))
@@ -1870,6 +1872,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* acquire upstream & downstream connection names once per exchange or queue link initialization ([`2463181`](https://github.com/rabbitmq/rabbitmq-federation/commit/246318130df3bc153cd930fd2700c0ec82980488))
+* make federation util name/1 helper for resource translation more explicit (it translates both exchange and queue resources, from both links) ([`4626c6b`](https://github.com/rabbitmq/rabbitmq-federation/commit/4626c6bfb5c6422e60134cbdf1c4e30cc51e00f7))
 * fix exchange link child-spec release handling module ([`c050e7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/c050e7a6b6f6d8dcbf8d8804cd627be12b91ba2f))
 * Wording ([`20643b5`](https://github.com/rabbitmq/rabbitmq-federation/commit/20643b51d6bbb31512749a6c7a7c7e1943e769df))
 * When trying to open a channel, don't expect that the connection is up and running. Protect against connection being down or closing. ([`9034c30`](https://github.com/rabbitmq/rabbitmq-federation/commit/9034c30d59ceaffb009d42108bc524a1693f3938))
