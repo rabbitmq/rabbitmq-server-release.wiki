@@ -826,6 +826,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Select only relevant options to declare a quorum queue ([`19551a10`](https://github.com/rabbitmq/rabbitmq-management/commit/19551a109f00c96503c75c27aad86b9b09aeea62))
 * Copy by reference as the object is not used anymore ([`953f5a15`](https://github.com/rabbitmq/rabbitmq-management/commit/953f5a15cd8ed0a1aa8ad2f4fbbdd55d53aaf925))
 * Fix minority calculation ([`faba2432`](https://github.com/rabbitmq/rabbitmq-management/commit/faba24322101dc2b659861c9b6ff94518f9ae1d6))
 * Switch management.login_session_timeout to minutes ([`0996bed6`](https://github.com/rabbitmq/rabbitmq-management/commit/0996bed6fe1dd1f1b745bfe0582183e9635b0ad0))
@@ -2123,6 +2124,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Select only relevant options to declare a quorum queue ([`19551a10`](https://github.com/rabbitmq/rabbitmq-management/commit/19551a109f00c96503c75c27aad86b9b09aeea62))
 * Copy by reference as the object is not used anymore ([`953f5a15`](https://github.com/rabbitmq/rabbitmq-management/commit/953f5a15cd8ed0a1aa8ad2f4fbbdd55d53aaf925))
 * Fix minority calculation ([`faba2432`](https://github.com/rabbitmq/rabbitmq-management/commit/faba24322101dc2b659861c9b6ff94518f9ae1d6))
 * Switch management.login_session_timeout to minutes ([`0996bed6`](https://github.com/rabbitmq/rabbitmq-management/commit/0996bed6fe1dd1f1b745bfe0582183e9635b0ad0))
