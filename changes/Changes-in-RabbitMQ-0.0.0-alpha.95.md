@@ -68,6 +68,9 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Implement basic.recover for quorum queues ([`128edb6de`](https://github.com/rabbitmq/rabbitmq-server/commit/128edb6de15e046d9a09f8ebb8df4bd9e10138d3))
+* Delete quorum member command ([`db4a9a764`](https://github.com/rabbitmq/rabbitmq-server/commit/db4a9a76418f6241d27c0754ea172ef6d33774f8))
+* Add quorum member command ([`d12f725fe`](https://github.com/rabbitmq/rabbitmq-server/commit/d12f725fe6d532be962a02f60e11f307c179bc6c))
 * Revert "Force GC after purge" ([`0fe9675d7`](https://github.com/rabbitmq/rabbitmq-server/commit/0fe9675d77390d7f6f6f81387c7924c3c24e355d))
 * Increase `ra:delete_cluster` timeout to 120s ([`19323cfb7`](https://github.com/rabbitmq/rabbitmq-server/commit/19323cfb78168ace73195e090e7565b06a0052d3))
 * Pass authentication context to Mod:user_login_authorization/2 ([`ddb88163e`](https://github.com/rabbitmq/rabbitmq-server/commit/ddb88163e476c54a4b96ab10b74a470d3ae7e0e7))
@@ -1366,6 +1369,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Implement basic.recover for quorum queues ([`128edb6de`](https://github.com/rabbitmq/rabbitmq-server/commit/128edb6de15e046d9a09f8ebb8df4bd9e10138d3))
+* Delete quorum member command ([`db4a9a764`](https://github.com/rabbitmq/rabbitmq-server/commit/db4a9a76418f6241d27c0754ea172ef6d33774f8))
+* Add quorum member command ([`d12f725fe`](https://github.com/rabbitmq/rabbitmq-server/commit/d12f725fe6d532be962a02f60e11f307c179bc6c))
 * Revert "Force GC after purge" ([`0fe9675d7`](https://github.com/rabbitmq/rabbitmq-server/commit/0fe9675d77390d7f6f6f81387c7924c3c24e355d))
 * Increase `ra:delete_cluster` timeout to 120s ([`19323cfb7`](https://github.com/rabbitmq/rabbitmq-server/commit/19323cfb78168ace73195e090e7565b06a0052d3))
 * Pass authentication context to Mod:user_login_authorization/2 ([`ddb88163e`](https://github.com/rabbitmq/rabbitmq-server/commit/ddb88163e476c54a4b96ab10b74a470d3ae7e0e7))
