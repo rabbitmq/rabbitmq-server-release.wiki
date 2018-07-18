@@ -704,6 +704,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* remove unused 'IGNORE_FIELDS' & 'EXTRA_KEYS' macros ([`305fe33`](https://github.com/rabbitmq/rabbitmq-shovel/commit/305fe33202dcf081a3eac0460db5e3098593ab40))
 * Update rabbitmq-components.mk ([`1a1171f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1a1171ffd656e3c01d1e8ef77c6d4aa2008c0a36))
 * Fix bug generating AMQP 0.9.1 connection name. ([`fefe1a2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fefe1a2af4f9f148a3db44a2d4d007958dceed77))
 * Update erlang.mk ([`e5e1cc9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e5e1cc92b9be8374141f7d00518d97138f03e272))
@@ -2001,6 +2002,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* remove unused 'IGNORE_FIELDS' & 'EXTRA_KEYS' macros ([`305fe33`](https://github.com/rabbitmq/rabbitmq-shovel/commit/305fe33202dcf081a3eac0460db5e3098593ab40))
 * Update rabbitmq-components.mk ([`1a1171f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1a1171ffd656e3c01d1e8ef77c6d4aa2008c0a36))
 * Fix bug generating AMQP 0.9.1 connection name. ([`fefe1a2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fefe1a2af4f9f148a3db44a2d4d007958dceed77))
 * Update erlang.mk ([`e5e1cc9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e5e1cc92b9be8374141f7d00518d97138f03e272))
