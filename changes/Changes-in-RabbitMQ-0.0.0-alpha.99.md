@@ -579,6 +579,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* avoid multiple creation of upstream queue name when defining upstream exchange name. Use that already held in the link state. ([`9fad3d8`](https://github.com/rabbitmq/rabbitmq-federation/commit/9fad3d874ddfd8587f4d1637f27a33fa37c45f4b))
 * acquire upstream & downstream connection names once per exchange or queue link initialization ([`2463181`](https://github.com/rabbitmq/rabbitmq-federation/commit/246318130df3bc153cd930fd2700c0ec82980488))
 * make federation util name/1 helper for resource translation more explicit (it translates both exchange and queue resources, from both links) ([`4626c6b`](https://github.com/rabbitmq/rabbitmq-federation/commit/4626c6bfb5c6422e60134cbdf1c4e30cc51e00f7))
 * fix exchange link child-spec release handling module ([`c050e7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/c050e7a6b6f6d8dcbf8d8804cd627be12b91ba2f))
@@ -1881,6 +1882,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* avoid multiple creation of upstream queue name when defining upstream exchange name. Use that already held in the link state. ([`9fad3d8`](https://github.com/rabbitmq/rabbitmq-federation/commit/9fad3d874ddfd8587f4d1637f27a33fa37c45f4b))
 * acquire upstream & downstream connection names once per exchange or queue link initialization ([`2463181`](https://github.com/rabbitmq/rabbitmq-federation/commit/246318130df3bc153cd930fd2700c0ec82980488))
 * make federation util name/1 helper for resource translation more explicit (it translates both exchange and queue resources, from both links) ([`4626c6b`](https://github.com/rabbitmq/rabbitmq-federation/commit/4626c6bfb5c6422e60134cbdf1c4e30cc51e00f7))
 * fix exchange link child-spec release handling module ([`c050e7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/c050e7a6b6f6d8dcbf8d8804cd627be12b91ba2f))
