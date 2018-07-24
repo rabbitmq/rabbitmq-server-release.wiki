@@ -1266,6 +1266,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1-beta.1`:
 
+* debian/control: Remove package revision from version requirement ([`8414e59`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8414e596fe937857844652c0eff50f8e78343441))
 * Delete cookie if present, then copy ([`72fd1d1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/72fd1d1c6e42de20b4e2294bec0d224be9f0f086))
 * Copy from "new" location of .erlang.cookie file ([`3ca2365`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3ca236512c21707107d8786b3cf7200bbd0e62df))
 * debian/control: Bump Elixir requirement to 1.6.6 ([`876f484`](https://github.com/rabbitmq/rabbitmq-server-release/commit/876f48472b2f799196871b287b3f826363d6f20c))
@@ -2571,6 +2572,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* debian/control: Remove package revision from version requirement ([`8414e59`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8414e596fe937857844652c0eff50f8e78343441))
 * Delete cookie if present, then copy ([`72fd1d1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/72fd1d1c6e42de20b4e2294bec0d224be9f0f086))
 * Copy from "new" location of .erlang.cookie file ([`3ca2365`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3ca236512c21707107d8786b3cf7200bbd0e62df))
 * debian/control: Bump Elixir requirement to 1.6.6 ([`876f484`](https://github.com/rabbitmq/rabbitmq-server-release/commit/876f48472b2f799196871b287b3f826363d6f20c))
