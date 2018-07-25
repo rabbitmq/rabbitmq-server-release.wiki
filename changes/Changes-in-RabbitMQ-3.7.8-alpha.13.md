@@ -10,6 +10,10 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Cosmetics ([`e1c9dce47`](https://github.com/rabbitmq/rabbitmq-server/commit/e1c9dce472da633c8f389889a6991d6fa7fb9376))
+* Prepare bindings table in a separate recover function. ([`fff18f938`](https://github.com/rabbitmq/rabbitmq-server/commit/fff18f9389df7681dc8c6c5215a5f3c765eff556))
+* Compile from scratch ([`bdd5120ac`](https://github.com/rabbitmq/rabbitmq-server/commit/bdd5120ac1849476a0367820cc593057b5d057fd))
+* Cancel synchronisation when memory alarm is triggered ([`871dfc71e`](https://github.com/rabbitmq/rabbitmq-server/commit/871dfc71ecd10601c651864da7f8aecd6cd3d06e))
 * Ninja fix: correct a type spec typo ([`ea6a1f1b0`](https://github.com/rabbitmq/rabbitmq-server/commit/ea6a1f1b0151c394dc02174afbba03b3048344e9))
 * rabbitmqctl.8: Wrap a long line ([`d6f7ff024`](https://github.com/rabbitmq/rabbitmq-server/commit/d6f7ff024198090db24d5ab283dd58bbd2a2a392))
 * Updates based on feedback in PR #1641 ([`f280ce1f6`](https://github.com/rabbitmq/rabbitmq-server/commit/f280ce1f600cf7e5bfc08b1359833dd6cafe6a9c))
@@ -104,6 +108,10 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Cosmetics ([`e1c9dce47`](https://github.com/rabbitmq/rabbitmq-server/commit/e1c9dce472da633c8f389889a6991d6fa7fb9376))
+* Prepare bindings table in a separate recover function. ([`fff18f938`](https://github.com/rabbitmq/rabbitmq-server/commit/fff18f9389df7681dc8c6c5215a5f3c765eff556))
+* Compile from scratch ([`bdd5120ac`](https://github.com/rabbitmq/rabbitmq-server/commit/bdd5120ac1849476a0367820cc593057b5d057fd))
+* Cancel synchronisation when memory alarm is triggered ([`871dfc71e`](https://github.com/rabbitmq/rabbitmq-server/commit/871dfc71ecd10601c651864da7f8aecd6cd3d06e))
 * Ninja fix: correct a type spec typo ([`ea6a1f1b0`](https://github.com/rabbitmq/rabbitmq-server/commit/ea6a1f1b0151c394dc02174afbba03b3048344e9))
 * rabbitmqctl.8: Wrap a long line ([`d6f7ff024`](https://github.com/rabbitmq/rabbitmq-server/commit/d6f7ff024198090db24d5ab283dd58bbd2a2a392))
 * Updates based on feedback in PR #1641 ([`f280ce1f6`](https://github.com/rabbitmq/rabbitmq-server/commit/f280ce1f600cf7e5bfc08b1359833dd6cafe6a9c))
