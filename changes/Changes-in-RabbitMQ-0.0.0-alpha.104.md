@@ -68,6 +68,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Change concumer utilisation ([`4ae8936ed`](https://github.com/rabbitmq/rabbitmq-server/commit/4ae8936ed46dad3b7572d080f67fe175923d2b97))
 * Implement basic.recover for quorum queues ([`128edb6de`](https://github.com/rabbitmq/rabbitmq-server/commit/128edb6de15e046d9a09f8ebb8df4bd9e10138d3))
 * Delete quorum member command ([`db4a9a764`](https://github.com/rabbitmq/rabbitmq-server/commit/db4a9a76418f6241d27c0754ea172ef6d33774f8))
 * Add quorum member command ([`d12f725fe`](https://github.com/rabbitmq/rabbitmq-server/commit/d12f725fe6d532be962a02f60e11f307c179bc6c))
@@ -1373,6 +1374,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Change concumer utilisation ([`4ae8936ed`](https://github.com/rabbitmq/rabbitmq-server/commit/4ae8936ed46dad3b7572d080f67fe175923d2b97))
 * Implement basic.recover for quorum queues ([`128edb6de`](https://github.com/rabbitmq/rabbitmq-server/commit/128edb6de15e046d9a09f8ebb8df4bd9e10138d3))
 * Delete quorum member command ([`db4a9a764`](https://github.com/rabbitmq/rabbitmq-server/commit/db4a9a76418f6241d27c0754ea172ef6d33774f8))
 * Add quorum member command ([`d12f725fe`](https://github.com/rabbitmq/rabbitmq-server/commit/d12f725fe6d532be962a02f60e11f307c179bc6c))
