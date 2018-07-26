@@ -831,6 +831,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Remove queue type option from arguments table ([`15d03d37`](https://github.com/rabbitmq/rabbitmq-management/commit/15d03d3732aff422c89c6a4330eebff770658f12))
 * Select only relevant options to declare a quorum queue ([`19551a10`](https://github.com/rabbitmq/rabbitmq-management/commit/19551a109f00c96503c75c27aad86b9b09aeea62))
 * Copy by reference as the object is not used anymore ([`953f5a15`](https://github.com/rabbitmq/rabbitmq-management/commit/953f5a15cd8ed0a1aa8ad2f4fbbdd55d53aaf925))
 * Fix minority calculation ([`faba2432`](https://github.com/rabbitmq/rabbitmq-management/commit/faba24322101dc2b659861c9b6ff94518f9ae1d6))
@@ -2136,6 +2137,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Remove queue type option from arguments table ([`15d03d37`](https://github.com/rabbitmq/rabbitmq-management/commit/15d03d3732aff422c89c6a4330eebff770658f12))
 * Select only relevant options to declare a quorum queue ([`19551a10`](https://github.com/rabbitmq/rabbitmq-management/commit/19551a109f00c96503c75c27aad86b9b09aeea62))
 * Copy by reference as the object is not used anymore ([`953f5a15`](https://github.com/rabbitmq/rabbitmq-management/commit/953f5a15cd8ed0a1aa8ad2f4fbbdd55d53aaf925))
 * Fix minority calculation ([`faba2432`](https://github.com/rabbitmq/rabbitmq-management/commit/faba24322101dc2b659861c9b6ff94518f9ae1d6))
