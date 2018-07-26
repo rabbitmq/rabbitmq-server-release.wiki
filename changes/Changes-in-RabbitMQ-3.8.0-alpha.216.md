@@ -56,6 +56,11 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Cosmetics ([`051f7f3a8`](https://github.com/rabbitmq/rabbitmq-server/commit/051f7f3a8a31c8178630e0b10b950b82c4ac094c))
+* Compile from scratch ([`4f762b9ef`](https://github.com/rabbitmq/rabbitmq-server/commit/4f762b9ef5db8f3050fb03a076badf3ab575d7f9))
+* Prepare bindings table in a separate recover function. ([`e5f4cbd23`](https://github.com/rabbitmq/rabbitmq-server/commit/e5f4cbd2348270a66e508023d76ad9578276d476))
+* Ninja fix: correct a type spec typo ([`ddbc8642b`](https://github.com/rabbitmq/rabbitmq-server/commit/ddbc8642b83897d5389104a32740377c049bd3cb))
+* Cancel synchronisation when memory alarm is triggered ([`0b2d8d7a7`](https://github.com/rabbitmq/rabbitmq-server/commit/0b2d8d7a778f201fd2345266b6bbfb92cb076209))
 * rabbitmqctl.8: Wrap a long line ([`7c941aff8`](https://github.com/rabbitmq/rabbitmq-server/commit/7c941aff893c44355e3e892a43b80d20de171ac3))
 * Updates based on feedback in PR #1641 ([`49ed422ef`](https://github.com/rabbitmq/rabbitmq-server/commit/49ed422eff547752d0f4ef790eaff594aaf16f3c))
 * Correctly call rabbitmq-env.bat ([`21a757312`](https://github.com/rabbitmq/rabbitmq-server/commit/21a757312a92c8d59bc89bf9e8960fc3a91ab929))
@@ -1222,6 +1227,11 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Cosmetics ([`051f7f3a8`](https://github.com/rabbitmq/rabbitmq-server/commit/051f7f3a8a31c8178630e0b10b950b82c4ac094c))
+* Compile from scratch ([`4f762b9ef`](https://github.com/rabbitmq/rabbitmq-server/commit/4f762b9ef5db8f3050fb03a076badf3ab575d7f9))
+* Prepare bindings table in a separate recover function. ([`e5f4cbd23`](https://github.com/rabbitmq/rabbitmq-server/commit/e5f4cbd2348270a66e508023d76ad9578276d476))
+* Ninja fix: correct a type spec typo ([`ddbc8642b`](https://github.com/rabbitmq/rabbitmq-server/commit/ddbc8642b83897d5389104a32740377c049bd3cb))
+* Cancel synchronisation when memory alarm is triggered ([`0b2d8d7a7`](https://github.com/rabbitmq/rabbitmq-server/commit/0b2d8d7a778f201fd2345266b6bbfb92cb076209))
 * rabbitmqctl.8: Wrap a long line ([`7c941aff8`](https://github.com/rabbitmq/rabbitmq-server/commit/7c941aff893c44355e3e892a43b80d20de171ac3))
 * Updates based on feedback in PR #1641 ([`49ed422ef`](https://github.com/rabbitmq/rabbitmq-server/commit/49ed422eff547752d0f4ef790eaff594aaf16f3c))
 * Correctly call rabbitmq-env.bat ([`21a757312`](https://github.com/rabbitmq/rabbitmq-server/commit/21a757312a92c8d59bc89bf9e8960fc3a91ab929))
