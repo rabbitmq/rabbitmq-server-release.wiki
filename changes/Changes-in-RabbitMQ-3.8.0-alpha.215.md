@@ -4,6 +4,8 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* Make rabbit_event:notify NOT fail if rabbit_event is not started yet. ([`d1b797d`](https://github.com/rabbitmq/rabbitmq-common/commit/d1b797dd2e39935ce496ab6facaec8ad4af0b929))
+* Pass authentication context to Mod:user_login_authorization/2 ([`9115895`](https://github.com/rabbitmq/rabbitmq-common/commit/9115895706d955449789e57433e4da051fee2b9f))
 * rabbirmq-run.mk: Use rabbitmqctl(1) instead of erl_call(1) ([`e1b6398`](https://github.com/rabbitmq/rabbitmq-common/commit/e1b6398cae27e47889416ba7440abe160196c03b))
 * rabbit_pbe: Mark ChaCha20-Poly1305 as unsupported ([`4e1f7d4`](https://github.com/rabbitmq/rabbitmq-common/commit/4e1f7d45b8f4f9a271b99f9bcb299dc39efe54b3))
 * Compile Erlang/OTP 21 ([`779e0de`](https://github.com/rabbitmq/rabbitmq-common/commit/779e0de8ff1dda4125585cb258fa8fec4853b1c7))
@@ -54,6 +56,14 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* rabbitmqctl.8: Wrap a long line ([`7c941aff8`](https://github.com/rabbitmq/rabbitmq-server/commit/7c941aff893c44355e3e892a43b80d20de171ac3))
+* Updates based on feedback in PR #1641 ([`49ed422ef`](https://github.com/rabbitmq/rabbitmq-server/commit/49ed422eff547752d0f4ef790eaff594aaf16f3c))
+* Correctly call rabbitmq-env.bat ([`21a757312`](https://github.com/rabbitmq/rabbitmq-server/commit/21a757312a92c8d59bc89bf9e8960fc3a91ab929))
+* This test requires code_server_cache to be started ([`ff0fd235c`](https://github.com/rabbitmq/rabbitmq-server/commit/ff0fd235cabf492356aa55bce0290fad86744af4))
+* Additional info for `rabbitmqctl rename_cluster_node` man page ([`f6decb7df`](https://github.com/rabbitmq/rabbitmq-server/commit/f6decb7df3844192f5b5cb1cd511ca64a1b6c4b0))
+* Add code_server cache to prevent code:get_object_code abuse ([`2371531cb`](https://github.com/rabbitmq/rabbitmq-server/commit/2371531cb9148ba785137492bd39b4f84ca69cc3))
+* Log which module in the chain successfully authenticated the user ([`1c75310b2`](https://github.com/rabbitmq/rabbitmq-server/commit/1c75310b23c401ae014230aacb38f0a07929a012))
+* Pass authentication context to Mod:user_login_authorization/2 ([`ddb88163e`](https://github.com/rabbitmq/rabbitmq-server/commit/ddb88163e476c54a4b96ab10b74a470d3ae7e0e7))
 * (doc) fix typo in mqtt vhost section ([`28f14e08d`](https://github.com/rabbitmq/rabbitmq-server/commit/28f14e08d10c6d80a8f0b89a33b244578a8e5f9b))
 * Be more defensive about what output rabbitmqctl eval produces here ([`dae785ab3`](https://github.com/rabbitmq/rabbitmq-server/commit/dae785ab345c4102bf5ddf6a1a733025a84191fd))
 * Compile Erlang/OTP 21 ([`e3b283064`](https://github.com/rabbitmq/rabbitmq-server/commit/e3b2830647caa29add5df77438335294baa99e2d))
@@ -300,6 +310,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Very minor typo in README.md ([`ce61402`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ce61402b96b39d725efad15b1dcc9aeb5889affb))
+* Accept authentication context in user_login_authorization/2 ([`469b6cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/469b6cd10f932cdb9b9e8c87008499db795928a6))
 * Update rabbitmq-components.mk ([`4cb5355`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4cb53558cffad9676764b33db3ac8a7deb0f6e10))
 * Reduce false-positive test failures by increasing timeouts ([`3c50189`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3c501890b83d4c9ed65690e14bb355de620c9eb7))
 * Update erlang.mk ([`f67cf0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f67cf0f958d9fd9f2858b5818c1d785f770727e8))
@@ -323,6 +335,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Added a missing type declaration. ([`be13a64`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/be13a645fd18137ad5dbfb17dd94e302519f097c))
+* Accept authentication context in user_login_authorization/2 ([`c64f192`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c64f192d249312f580c3bb401ac30bb1a15cb84a))
 * Update rabbitmq-components.mk ([`051d4d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/051d4d3354c482745ba496e8c89c852f9833c2d2))
 * Add a second user to the Spring Boot example ([`d3844d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d3844d439ea2ec9b72867d5d62920ca6a87183b6))
 * Manually apply #68 with reduced duplication ([`a908eff`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a908effd7bc366f3f902dcc3dd2a3e1f592dce8a))
@@ -352,6 +366,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Accept authentication context in user_login_authorization/2 ([`0128122`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0128122670e99e9534b5049838b05a8932a5549e))
 * Allow auth_ldap.dn_lookup_bind to be set to anon in rabbitmq.conf, closes #94 ([`2d44b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2d44b4a1ea28ac1eacaa2a96097d7586fa1c3901))
 * Update rabbitmq-components.mk ([`1ae3acb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1ae3acb26bd5277ad55630b7d7555eda3b99efc3))
 * Log message wording ([`21a59d6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/21a59d666beaff15e9112073b44b412d754c70fe))
@@ -442,6 +457,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* avoid multiple creation of upstream queue name when defining upstream exchange name. Use that already held in the link state. ([`9fad3d8`](https://github.com/rabbitmq/rabbitmq-federation/commit/9fad3d874ddfd8587f4d1637f27a33fa37c45f4b))
+* acquire upstream & downstream connection names once per exchange or queue link initialization ([`2463181`](https://github.com/rabbitmq/rabbitmq-federation/commit/246318130df3bc153cd930fd2700c0ec82980488))
+* make federation util name/1 helper for resource translation more explicit (it translates both exchange and queue resources, from both links) ([`4626c6b`](https://github.com/rabbitmq/rabbitmq-federation/commit/4626c6bfb5c6422e60134cbdf1c4e30cc51e00f7))
+* fix exchange link child-spec release handling module ([`c050e7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/c050e7a6b6f6d8dcbf8d8804cd627be12b91ba2f))
 * Wording ([`20643b5`](https://github.com/rabbitmq/rabbitmq-federation/commit/20643b51d6bbb31512749a6c7a7c7e1943e769df))
 * When trying to open a channel, don't expect that the connection is up and running. Protect against connection being down or closing. ([`9034c30`](https://github.com/rabbitmq/rabbitmq-federation/commit/9034c30d59ceaffb009d42108bc524a1693f3938))
 * Fixes the "zombie" direct connections, when using Federated Exchanges and forcibly closing the upstream connections. This happens deterministically 100% of the time. The fact that direct connections do not close, causes a process and memory leak on RabbitMQ. ([`f4cc879`](https://github.com/rabbitmq/rabbitmq-federation/commit/f4cc879fd6ee48549dd846cea54c28545a837b47))
@@ -486,6 +505,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Don't await a logger process that won't ever be started on OTP 21 ([`79ba205`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/79ba20554255b73865931ac459db75771b3afd8c))
 * Makefile: Use our emqttc fork, at least temporarily ([`26907df`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/26907dfe0b05464d634b8488e7348d1b2dd41a17))
 * Compile Erlang/OTP 21 ([`0de53f1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0de53f1624d1d9a0a9694efca755a59893ebb7d0))
 * Update rabbitmq-components.mk ([`ff05f23`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ff05f2398336d1f2b2157d0ac58b591f250ee10a))
@@ -566,6 +586,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* remove unused 'IGNORE_FIELDS' & 'EXTRA_KEYS' macros ([`305fe33`](https://github.com/rabbitmq/rabbitmq-shovel/commit/305fe33202dcf081a3eac0460db5e3098593ab40))
 * Update rabbitmq-components.mk ([`1a1171f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1a1171ffd656e3c01d1e8ef77c6d4aa2008c0a36))
 * Fix bug generating AMQP 0.9.1 connection name. ([`fefe1a2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fefe1a2af4f9f148a3db44a2d4d007958dceed77))
 * Update erlang.mk ([`e5e1cc9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e5e1cc92b9be8374141f7d00518d97138f03e272))
@@ -589,6 +610,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add rabbit_stomp_connection_info module ([`a8c4497`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a8c449754944a72d3b4da286b01a3662f72c287f))
+* Don't await a logger process that won't ever be started on OTP 21 ([`f20b4de`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f20b4de61d663d314c90bad54110c9998ba0ac7c))
+* Python test suite: compatibility with Python 3.5+ ([`d2c6ee8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d2c6ee844cdadb96bb71e0e464ad32935dc74437))
 * Update rabbitmq-components.mk ([`00c9fff`](https://github.com/rabbitmq/rabbitmq-stomp/commit/00c9fff6229a8af90339b57250b7d45ed694fda8))
 * Update erlang.mk ([`e1b2324`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e1b23244e86092d50b446b1cc499220fdcbd508d))
 * Update rabbitmq-components.mk ([`aa9a7dd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/aa9a7dd9e1c19d3f2146018bc444cddfe7ff0c67))
@@ -678,6 +702,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Formatting ([`0ab8f0e8`](https://github.com/rabbitmq/rabbitmq-management/commit/0ab8f0e878771bde3abc99c43c3a874535161fc0))
+* Scroll to the page top when rendering a new template. ([`9dd615a5`](https://github.com/rabbitmq/rabbitmq-management/commit/9dd615a5bbcba30d70d51ac8c2d2af7658642ac9))
 * Switch management.login_session_timeout to minutes ([`0996bed6`](https://github.com/rabbitmq/rabbitmq-management/commit/0996bed6fe1dd1f1b745bfe0582183e9635b0ad0))
 * Add test to config_schema_SUITE for new management.login_session_timeout setting ([`8bf86bc2`](https://github.com/rabbitmq/rabbitmq-management/commit/8bf86bc2083b509e8f85f1979c41c19822f94cdb))
 * Update main.js ([`8934a531`](https://github.com/rabbitmq/rabbitmq-management/commit/8934a53150ed91065396fe220a3dba7bd76666e6))
@@ -807,6 +833,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Restore OTP 21 compatibility ([`a07ebbb`](https://github.com/rabbitmq/rabbitmq-top/commit/a07ebbbaa79993e12bcf3139aa898e8177f8850a))
+* Include not named_tables on top overview ([`24c5099`](https://github.com/rabbitmq/rabbitmq-top/commit/24c5099f630c1ca766241429917584f7c73ebbd9))
+* Remove the 'id' info that cannot be serialised by jsx ([`933149d`](https://github.com/rabbitmq/rabbitmq-top/commit/933149d26f52eb39a706859928d231bd57e43294))
 * Update rabbitmq-components.mk ([`e058441`](https://github.com/rabbitmq/rabbitmq-top/commit/e0584410a3e8ce022bf079dec9ee4746e1a71a93))
 * Update erlang.mk ([`b2fb7de`](https://github.com/rabbitmq/rabbitmq-top/commit/b2fb7de92a31ccd3e75626b0ded0defd51291814))
 * Update rabbitmq-components.mk ([`1af5754`](https://github.com/rabbitmq/rabbitmq-top/commit/1af57542c1e471c1fbc19f2ae58eea04bd00e177))
@@ -990,6 +1019,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Ditto ([`2abd4ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2abd4ac578c98d6085c46cd3f3c4297e417cb641))
+* Example README edits ([`1f2ecc7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1f2ecc73855352d93f1cf0351f48ba892d5d2afd))
+* More comments and links in the stateful sets example ([`3f28761`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3f287611ae049de5c90673c29724d203a7461244))
+* Make ./examples more discoverable ([`8609ab8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8609ab887f211112a3372b65834f9ab1d3dc8f1d))
 * change probe period from 10s to 60s ([`a7a895c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a7a895c033f6277b285d45a9c27ff9be2ffe8e0e))
 * Update rabbitmq-components.mk ([`dc2db55`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dc2db552e972916896a2d70d308e3a077041fe86))
 * Explicitly state that this is just an example ([`b6dc30a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b6dc30a6fed81e2d5f45828c6b250b1dacf9479a))
@@ -1063,6 +1096,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Be explicit about supported etcd versions ([`29673de`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/29673de680b2a9e6db9a07462d81032604af5f8a))
 * Update rabbitmq-components.mk ([`c771bb3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c771bb365cce193237e3d51a3346bc2fedfa1867))
 * Add test for etcd_prefix and cluster_name ([`5581e70`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5581e704a4a3231e012166ec952f3348250d20d7))
 * Update erlang.mk ([`cce8da3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cce8da3e1aa067dd83ef0eb33e5a855c50f1bd10))
@@ -1094,6 +1128,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1-beta.1`:
 
+* debian/control: Remove package revision from version requirement ([`8414e59`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8414e596fe937857844652c0eff50f8e78343441))
+* Delete cookie if present, then copy ([`72fd1d1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/72fd1d1c6e42de20b4e2294bec0d224be9f0f086))
+* Copy from "new" location of .erlang.cookie file ([`3ca2365`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3ca236512c21707107d8786b3cf7200bbd0e62df))
 * debian/control: Bump Elixir requirement to 1.6.6 ([`876f484`](https://github.com/rabbitmq/rabbitmq-server-release/commit/876f48472b2f799196871b287b3f826363d6f20c))
 * Use sysexists exit codes in OCF agent script ([`100f137`](https://github.com/rabbitmq/rabbitmq-server-release/commit/100f137181d6e95da0b93c21edff388c4f582ea3))
 * Update rabbitmq-components.mk ([`bf042f7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bf042f7a0c09a4982e19e6a1a2b7c958238655f5))
@@ -1132,6 +1169,8 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.4`:
 
+* Make rabbit_event:notify NOT fail if rabbit_event is not started yet. ([`d1b797d`](https://github.com/rabbitmq/rabbitmq-common/commit/d1b797dd2e39935ce496ab6facaec8ad4af0b929))
+* Pass authentication context to Mod:user_login_authorization/2 ([`9115895`](https://github.com/rabbitmq/rabbitmq-common/commit/9115895706d955449789e57433e4da051fee2b9f))
 * rabbirmq-run.mk: Use rabbitmqctl(1) instead of erl_call(1) ([`e1b6398`](https://github.com/rabbitmq/rabbitmq-common/commit/e1b6398cae27e47889416ba7440abe160196c03b))
 * rabbit_pbe: Mark ChaCha20-Poly1305 as unsupported ([`4e1f7d4`](https://github.com/rabbitmq/rabbitmq-common/commit/4e1f7d45b8f4f9a271b99f9bcb299dc39efe54b3))
 * Compile Erlang/OTP 21 ([`779e0de`](https://github.com/rabbitmq/rabbitmq-common/commit/779e0de8ff1dda4125585cb258fa8fec4853b1c7))
@@ -1183,6 +1222,14 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbitmqctl.8: Wrap a long line ([`7c941aff8`](https://github.com/rabbitmq/rabbitmq-server/commit/7c941aff893c44355e3e892a43b80d20de171ac3))
+* Updates based on feedback in PR #1641 ([`49ed422ef`](https://github.com/rabbitmq/rabbitmq-server/commit/49ed422eff547752d0f4ef790eaff594aaf16f3c))
+* Correctly call rabbitmq-env.bat ([`21a757312`](https://github.com/rabbitmq/rabbitmq-server/commit/21a757312a92c8d59bc89bf9e8960fc3a91ab929))
+* This test requires code_server_cache to be started ([`ff0fd235c`](https://github.com/rabbitmq/rabbitmq-server/commit/ff0fd235cabf492356aa55bce0290fad86744af4))
+* Additional info for `rabbitmqctl rename_cluster_node` man page ([`f6decb7df`](https://github.com/rabbitmq/rabbitmq-server/commit/f6decb7df3844192f5b5cb1cd511ca64a1b6c4b0))
+* Add code_server cache to prevent code:get_object_code abuse ([`2371531cb`](https://github.com/rabbitmq/rabbitmq-server/commit/2371531cb9148ba785137492bd39b4f84ca69cc3))
+* Log which module in the chain successfully authenticated the user ([`1c75310b2`](https://github.com/rabbitmq/rabbitmq-server/commit/1c75310b23c401ae014230aacb38f0a07929a012))
+* Pass authentication context to Mod:user_login_authorization/2 ([`ddb88163e`](https://github.com/rabbitmq/rabbitmq-server/commit/ddb88163e476c54a4b96ab10b74a470d3ae7e0e7))
 * (doc) fix typo in mqtt vhost section ([`28f14e08d`](https://github.com/rabbitmq/rabbitmq-server/commit/28f14e08d10c6d80a8f0b89a33b244578a8e5f9b))
 * Be more defensive about what output rabbitmqctl eval produces here ([`dae785ab3`](https://github.com/rabbitmq/rabbitmq-server/commit/dae785ab345c4102bf5ddf6a1a733025a84191fd))
 * Compile Erlang/OTP 21 ([`e3b283064`](https://github.com/rabbitmq/rabbitmq-server/commit/e3b2830647caa29add5df77438335294baa99e2d))
@@ -1429,6 +1476,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Very minor typo in README.md ([`ce61402`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ce61402b96b39d725efad15b1dcc9aeb5889affb))
+* Accept authentication context in user_login_authorization/2 ([`469b6cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/469b6cd10f932cdb9b9e8c87008499db795928a6))
 * Update rabbitmq-components.mk ([`4cb5355`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4cb53558cffad9676764b33db3ac8a7deb0f6e10))
 * Reduce false-positive test failures by increasing timeouts ([`3c50189`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3c501890b83d4c9ed65690e14bb355de620c9eb7))
 * Update erlang.mk ([`f67cf0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f67cf0f958d9fd9f2858b5818c1d785f770727e8))
@@ -1452,6 +1501,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Added a missing type declaration. ([`be13a64`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/be13a645fd18137ad5dbfb17dd94e302519f097c))
+* Accept authentication context in user_login_authorization/2 ([`c64f192`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c64f192d249312f580c3bb401ac30bb1a15cb84a))
 * Update rabbitmq-components.mk ([`051d4d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/051d4d3354c482745ba496e8c89c852f9833c2d2))
 * Add a second user to the Spring Boot example ([`d3844d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d3844d439ea2ec9b72867d5d62920ca6a87183b6))
 * Manually apply #68 with reduced duplication ([`a908eff`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a908effd7bc366f3f902dcc3dd2a3e1f592dce8a))
@@ -1481,6 +1532,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Accept authentication context in user_login_authorization/2 ([`0128122`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0128122670e99e9534b5049838b05a8932a5549e))
 * Allow auth_ldap.dn_lookup_bind to be set to anon in rabbitmq.conf, closes #94 ([`2d44b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2d44b4a1ea28ac1eacaa2a96097d7586fa1c3901))
 * Update rabbitmq-components.mk ([`1ae3acb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1ae3acb26bd5277ad55630b7d7555eda3b99efc3))
 * Log message wording ([`21a59d6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/21a59d666beaff15e9112073b44b412d754c70fe))
@@ -1571,6 +1623,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* avoid multiple creation of upstream queue name when defining upstream exchange name. Use that already held in the link state. ([`9fad3d8`](https://github.com/rabbitmq/rabbitmq-federation/commit/9fad3d874ddfd8587f4d1637f27a33fa37c45f4b))
+* acquire upstream & downstream connection names once per exchange or queue link initialization ([`2463181`](https://github.com/rabbitmq/rabbitmq-federation/commit/246318130df3bc153cd930fd2700c0ec82980488))
+* make federation util name/1 helper for resource translation more explicit (it translates both exchange and queue resources, from both links) ([`4626c6b`](https://github.com/rabbitmq/rabbitmq-federation/commit/4626c6bfb5c6422e60134cbdf1c4e30cc51e00f7))
+* fix exchange link child-spec release handling module ([`c050e7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/c050e7a6b6f6d8dcbf8d8804cd627be12b91ba2f))
 * Wording ([`20643b5`](https://github.com/rabbitmq/rabbitmq-federation/commit/20643b51d6bbb31512749a6c7a7c7e1943e769df))
 * When trying to open a channel, don't expect that the connection is up and running. Protect against connection being down or closing. ([`9034c30`](https://github.com/rabbitmq/rabbitmq-federation/commit/9034c30d59ceaffb009d42108bc524a1693f3938))
 * Fixes the "zombie" direct connections, when using Federated Exchanges and forcibly closing the upstream connections. This happens deterministically 100% of the time. The fact that direct connections do not close, causes a process and memory leak on RabbitMQ. ([`f4cc879`](https://github.com/rabbitmq/rabbitmq-federation/commit/f4cc879fd6ee48549dd846cea54c28545a837b47))
@@ -1615,6 +1671,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Don't await a logger process that won't ever be started on OTP 21 ([`79ba205`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/79ba20554255b73865931ac459db75771b3afd8c))
 * Makefile: Use our emqttc fork, at least temporarily ([`26907df`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/26907dfe0b05464d634b8488e7348d1b2dd41a17))
 * Compile Erlang/OTP 21 ([`0de53f1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0de53f1624d1d9a0a9694efca755a59893ebb7d0))
 * Update rabbitmq-components.mk ([`ff05f23`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ff05f2398336d1f2b2157d0ac58b591f250ee10a))
@@ -1695,6 +1752,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* remove unused 'IGNORE_FIELDS' & 'EXTRA_KEYS' macros ([`305fe33`](https://github.com/rabbitmq/rabbitmq-shovel/commit/305fe33202dcf081a3eac0460db5e3098593ab40))
 * Update rabbitmq-components.mk ([`1a1171f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1a1171ffd656e3c01d1e8ef77c6d4aa2008c0a36))
 * Fix bug generating AMQP 0.9.1 connection name. ([`fefe1a2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fefe1a2af4f9f148a3db44a2d4d007958dceed77))
 * Update erlang.mk ([`e5e1cc9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e5e1cc92b9be8374141f7d00518d97138f03e272))
@@ -1718,6 +1776,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add rabbit_stomp_connection_info module ([`a8c4497`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a8c449754944a72d3b4da286b01a3662f72c287f))
+* Don't await a logger process that won't ever be started on OTP 21 ([`f20b4de`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f20b4de61d663d314c90bad54110c9998ba0ac7c))
+* Python test suite: compatibility with Python 3.5+ ([`d2c6ee8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d2c6ee844cdadb96bb71e0e464ad32935dc74437))
 * Update rabbitmq-components.mk ([`00c9fff`](https://github.com/rabbitmq/rabbitmq-stomp/commit/00c9fff6229a8af90339b57250b7d45ed694fda8))
 * Update erlang.mk ([`e1b2324`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e1b23244e86092d50b446b1cc499220fdcbd508d))
 * Update rabbitmq-components.mk ([`aa9a7dd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/aa9a7dd9e1c19d3f2146018bc444cddfe7ff0c67))
@@ -1808,6 +1869,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Formatting ([`0ab8f0e8`](https://github.com/rabbitmq/rabbitmq-management/commit/0ab8f0e878771bde3abc99c43c3a874535161fc0))
+* Scroll to the page top when rendering a new template. ([`9dd615a5`](https://github.com/rabbitmq/rabbitmq-management/commit/9dd615a5bbcba30d70d51ac8c2d2af7658642ac9))
 * Switch management.login_session_timeout to minutes ([`0996bed6`](https://github.com/rabbitmq/rabbitmq-management/commit/0996bed6fe1dd1f1b745bfe0582183e9635b0ad0))
 * Add test to config_schema_SUITE for new management.login_session_timeout setting ([`8bf86bc2`](https://github.com/rabbitmq/rabbitmq-management/commit/8bf86bc2083b509e8f85f1979c41c19822f94cdb))
 * Update main.js ([`8934a531`](https://github.com/rabbitmq/rabbitmq-management/commit/8934a53150ed91065396fe220a3dba7bd76666e6))
@@ -1938,6 +2001,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Restore OTP 21 compatibility ([`a07ebbb`](https://github.com/rabbitmq/rabbitmq-top/commit/a07ebbbaa79993e12bcf3139aa898e8177f8850a))
+* Include not named_tables on top overview ([`24c5099`](https://github.com/rabbitmq/rabbitmq-top/commit/24c5099f630c1ca766241429917584f7c73ebbd9))
+* Remove the 'id' info that cannot be serialised by jsx ([`933149d`](https://github.com/rabbitmq/rabbitmq-top/commit/933149d26f52eb39a706859928d231bd57e43294))
 * Update rabbitmq-components.mk ([`e058441`](https://github.com/rabbitmq/rabbitmq-top/commit/e0584410a3e8ce022bf079dec9ee4746e1a71a93))
 * Update erlang.mk ([`b2fb7de`](https://github.com/rabbitmq/rabbitmq-top/commit/b2fb7de92a31ccd3e75626b0ded0defd51291814))
 * Update rabbitmq-components.mk ([`1af5754`](https://github.com/rabbitmq/rabbitmq-top/commit/1af57542c1e471c1fbc19f2ae58eea04bd00e177))
@@ -2121,6 +2187,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Ditto ([`2abd4ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2abd4ac578c98d6085c46cd3f3c4297e417cb641))
+* Example README edits ([`1f2ecc7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1f2ecc73855352d93f1cf0351f48ba892d5d2afd))
+* More comments and links in the stateful sets example ([`3f28761`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3f287611ae049de5c90673c29724d203a7461244))
+* Make ./examples more discoverable ([`8609ab8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8609ab887f211112a3372b65834f9ab1d3dc8f1d))
 * change probe period from 10s to 60s ([`a7a895c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a7a895c033f6277b285d45a9c27ff9be2ffe8e0e))
 * Update rabbitmq-components.mk ([`dc2db55`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dc2db552e972916896a2d70d308e3a077041fe86))
 * Explicitly state that this is just an example ([`b6dc30a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b6dc30a6fed81e2d5f45828c6b250b1dacf9479a))
@@ -2194,6 +2264,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Be explicit about supported etcd versions ([`29673de`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/29673de680b2a9e6db9a07462d81032604af5f8a))
 * Update rabbitmq-components.mk ([`c771bb3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c771bb365cce193237e3d51a3346bc2fedfa1867))
 * Add test for etcd_prefix and cluster_name ([`5581e70`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5581e704a4a3231e012166ec952f3348250d20d7))
 * Update erlang.mk ([`cce8da3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cce8da3e1aa067dd83ef0eb33e5a855c50f1bd10))
@@ -2225,6 +2296,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* debian/control: Remove package revision from version requirement ([`8414e59`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8414e596fe937857844652c0eff50f8e78343441))
+* Delete cookie if present, then copy ([`72fd1d1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/72fd1d1c6e42de20b4e2294bec0d224be9f0f086))
+* Copy from "new" location of .erlang.cookie file ([`3ca2365`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3ca236512c21707107d8786b3cf7200bbd0e62df))
 * debian/control: Bump Elixir requirement to 1.6.6 ([`876f484`](https://github.com/rabbitmq/rabbitmq-server-release/commit/876f48472b2f799196871b287b3f826363d6f20c))
 * Use sysexists exit codes in OCF agent script ([`100f137`](https://github.com/rabbitmq/rabbitmq-server-release/commit/100f137181d6e95da0b93c21edff388c4f582ea3))
 * Update rabbitmq-components.mk ([`bf042f7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bf042f7a0c09a4982e19e6a1a2b7c958238655f5))
