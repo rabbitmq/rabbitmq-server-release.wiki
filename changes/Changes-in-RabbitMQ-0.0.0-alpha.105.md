@@ -458,6 +458,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Wording and README edits ([`8a1ea45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8a1ea45d054fe5feff87036c007da604743bf821))
+* * Updated Readme. ([`6a800c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6a800c8d6246d9c6abfe325b4005cd56cf820046))
+* * Added standard logging. * Changed user checked response for correct tags placement. ([`456f1fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/456f1fa0ec0b6a45b3acb7bf1e254b8d573a7f34))
+* ASP .NET Core 2.1 example ([`c57b2cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c57b2cc41391df6a88463b075f849c1961730d5d))
 * Added a missing type declaration. ([`be13a64`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/be13a645fd18137ad5dbfb17dd94e302519f097c))
 * Accept authentication context in user_login_authorization/2 ([`c64f192`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c64f192d249312f580c3bb401ac30bb1a15cb84a))
 * Update rabbitmq-components.mk ([`051d4d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/051d4d3354c482745ba496e8c89c852f9833c2d2))
@@ -1764,6 +1768,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Wording and README edits ([`8a1ea45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8a1ea45d054fe5feff87036c007da604743bf821))
+* * Updated Readme. ([`6a800c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6a800c8d6246d9c6abfe325b4005cd56cf820046))
+* * Added standard logging. * Changed user checked response for correct tags placement. ([`456f1fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/456f1fa0ec0b6a45b3acb7bf1e254b8d573a7f34))
+* ASP .NET Core 2.1 example ([`c57b2cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c57b2cc41391df6a88463b075f849c1961730d5d))
 * Added a missing type declaration. ([`be13a64`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/be13a645fd18137ad5dbfb17dd94e302519f097c))
 * Accept authentication context in user_login_authorization/2 ([`c64f192`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c64f192d249312f580c3bb401ac30bb1a15cb84a))
 * Update rabbitmq-components.mk ([`051d4d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/051d4d3354c482745ba496e8c89c852f9833c2d2))
