@@ -458,6 +458,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* More README edits ([`630f9bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/630f9bcdcfac52843e84b60c360482befbbc7166))
 * Wording and README edits ([`8a1ea45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8a1ea45d054fe5feff87036c007da604743bf821))
 * * Updated Readme. ([`6a800c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6a800c8d6246d9c6abfe325b4005cd56cf820046))
 * * Added standard logging. * Changed user checked response for correct tags placement. ([`456f1fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/456f1fa0ec0b6a45b3acb7bf1e254b8d573a7f34))
@@ -1768,6 +1769,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* More README edits ([`630f9bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/630f9bcdcfac52843e84b60c360482befbbc7166))
 * Wording and README edits ([`8a1ea45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8a1ea45d054fe5feff87036c007da604743bf821))
 * * Updated Readme. ([`6a800c8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6a800c8d6246d9c6abfe325b4005cd56cf820046))
 * * Added standard logging. * Changed user checked response for correct tags placement. ([`456f1fa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/456f1fa0ec0b6a45b3acb7bf1e254b8d573a7f34))
