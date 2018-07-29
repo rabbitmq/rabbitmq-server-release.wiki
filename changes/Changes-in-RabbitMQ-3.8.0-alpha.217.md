@@ -707,6 +707,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Bumping vhost start timeout ([`405b09fb`](https://github.com/rabbitmq/rabbitmq-management/commit/405b09fbbdd4e85cdcc31844d8620c91d5521326))
 * Formatting ([`0ab8f0e8`](https://github.com/rabbitmq/rabbitmq-management/commit/0ab8f0e878771bde3abc99c43c3a874535161fc0))
 * Scroll to the page top when rendering a new template. ([`9dd615a5`](https://github.com/rabbitmq/rabbitmq-management/commit/9dd615a5bbcba30d70d51ac8c2d2af7658642ac9))
 * Switch management.login_session_timeout to minutes ([`0996bed6`](https://github.com/rabbitmq/rabbitmq-management/commit/0996bed6fe1dd1f1b745bfe0582183e9635b0ad0))
@@ -1879,6 +1880,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Bumping vhost start timeout ([`405b09fb`](https://github.com/rabbitmq/rabbitmq-management/commit/405b09fbbdd4e85cdcc31844d8620c91d5521326))
 * Formatting ([`0ab8f0e8`](https://github.com/rabbitmq/rabbitmq-management/commit/0ab8f0e878771bde3abc99c43c3a874535161fc0))
 * Scroll to the page top when rendering a new template. ([`9dd615a5`](https://github.com/rabbitmq/rabbitmq-management/commit/9dd615a5bbcba30d70d51ac8c2d2af7658642ac9))
 * Switch management.login_session_timeout to minutes ([`0996bed6`](https://github.com/rabbitmq/rabbitmq-management/commit/0996bed6fe1dd1f1b745bfe0582183e9635b0ad0))
