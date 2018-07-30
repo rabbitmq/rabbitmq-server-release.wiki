@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.7
+# Changes since RabbitMQ 3.7.8-rc.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -60,9 +60,12 @@ Commits since `v3.7.7-rc.1`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.7.7`:
+Commits since `v3.7.8-rc.1`:
 
-* Merge pull request #590 from rabbitmq/scroll-to-top-after-navigate ([`15abb691`](https://github.com/rabbitmq/rabbitmq-management/commit/15abb6912cd4c0549b9bc6a3793d2fec720bb9a5))
+* Bumping vhost start timeout ([`57ce4faf`](https://github.com/rabbitmq/rabbitmq-management/commit/57ce4faf99cd65eb190738df23ed1ba37e7f6537))
+* Naming ([`41b2017b`](https://github.com/rabbitmq/rabbitmq-management/commit/41b2017b09facb09eddf7fd2e9de47684b0f1f19))
+* Return result from waiting for vhost to start in put_vhost function. ([`53090555`](https://github.com/rabbitmq/rabbitmq-management/commit/5309055503161f6dbf6018f64d371147dd3207e1))
+* Await for virtual host to fully initialise on all nodes when it is added ([`9726a56b`](https://github.com/rabbitmq/rabbitmq-management/commit/9726a56b620285f2108d3bf88bdff8e1f1297ab3))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
@@ -89,12 +92,6 @@ Commits since `v3.7.7-rc.1`:
 Commits since `v3.7.7`:
 
 * Be explicit about supported etcd versions ([`c122ac9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c122ac9f6365d0cbe16f0a9b6b083315eeac0162))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.7`:
-
-* debian/control: Remove package revision from version requirement ([`cfbdabf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/cfbdabf073a0ce865b658fdb059963c553ef9b14))
 
 # Changes since RabbitMQ 3.7.7
 
@@ -255,6 +252,10 @@ Commits since `v3.7.6`:
 
 Commits since `v3.7.7`:
 
+* Bumping vhost start timeout ([`57ce4faf`](https://github.com/rabbitmq/rabbitmq-management/commit/57ce4faf99cd65eb190738df23ed1ba37e7f6537))
+* Naming ([`41b2017b`](https://github.com/rabbitmq/rabbitmq-management/commit/41b2017b09facb09eddf7fd2e9de47684b0f1f19))
+* Return result from waiting for vhost to start in put_vhost function. ([`53090555`](https://github.com/rabbitmq/rabbitmq-management/commit/5309055503161f6dbf6018f64d371147dd3207e1))
+* Await for virtual host to fully initialise on all nodes when it is added ([`9726a56b`](https://github.com/rabbitmq/rabbitmq-management/commit/9726a56b620285f2108d3bf88bdff8e1f1297ab3))
 * Merge pull request #590 from rabbitmq/scroll-to-top-after-navigate ([`15abb691`](https://github.com/rabbitmq/rabbitmq-management/commit/15abb6912cd4c0549b9bc6a3793d2fec720bb9a5))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
@@ -350,4 +351,5 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Add package changelog entries for 3.7.8-rc.1 ([`9d787d8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9d787d8b6eb71a559284f89d2e1b23fecf9808b4))
 * debian/control: Remove package revision from version requirement ([`cfbdabf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/cfbdabf073a0ce865b658fdb059963c553ef9b14))
