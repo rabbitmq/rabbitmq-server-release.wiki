@@ -23,6 +23,24 @@ Commits since `v3.7.7`:
 * Add code_server cache to prevent code:get_object_code abuse ([`5ce676481`](https://github.com/rabbitmq/rabbitmq-server/commit/5ce67648197d3ca959ffd897ed22aee9e3930532))
 * Log which module in the chain successfully authenticated the user ([`6cd67d1d2`](https://github.com/rabbitmq/rabbitmq-server/commit/6cd67d1d2a9d7760d83c591331b51a5bc7299492))
 
+## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
+
+Commits since `v3.7.8-rc.1`:
+
+* Fix formatting ([`d3e1d83`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d3e1d83895b103e58a3925458c5dd907877c0bca))
+* Doc edits ([`c275349`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c275349fd557cdc28a0525e3ffe585134c6cf4b1))
+* Documentation improvements ([`427afe0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/427afe0ae5e60d4b4d3e505864915e9415aa0836))
+
+## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
+
+Commits since `v3.7.8-rc.1`:
+
+* More README edits ([`594f668`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/594f6689ec4118f802e5c68454730e0300106457))
+* Wording and README edits ([`efd9599`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/efd9599ba9bfdffce012a6ad104a7c04c8cf9b1c))
+* * Updated Readme. ([`824cda8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/824cda8f7008aabfa6a9683c7d76e39ccc7eb34b))
+* * Added standard logging. * Changed user checked response for correct tags placement. ([`e91ac2e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e91ac2e155c24f920c565b0829ffaac2ed4e2b24))
+* ASP .NET Core 2.1 example ([`26a049d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/26a049d0ceae99aece43ae7e7972b42311bdc21a))
+
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
 Commits since `v3.7.7-beta.2`:
@@ -72,6 +90,19 @@ Commits since `v3.7.8-rc.1`:
 Commits since `v3.7.7-rc.2`:
 
 * Remove the 'id' info that cannot be serialised by jsx ([`d5a436d`](https://github.com/rabbitmq/rabbitmq-top/commit/d5a436d220c4d0fcf3de04eb3f9f952f35d7e819))
+
+## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
+
+Commits since `v3.7.8-rc.1`:
+
+* Filter out option username and password ([`ed8639f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ed8639fe7904f6c8e32b45e8a6dcb8f09423cf6c))
+* Naming ([`5befef7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5befef7ad516eda88685e2a4402d26a78a189762))
+* /n/ => /nodes/ in API endpoint list ([`44fe367`](https://github.com/rabbitmq/rabbitmq-tracing/commit/44fe36705d48033117acd87d1692abf58c9df0a2))
+* /n/ => /node/ in routes ([`66c30ff`](https://github.com/rabbitmq/rabbitmq-tracing/commit/66c30ff272e1b58ec269c7b191fa48774783da03))
+* Document prefix HTTP api calls with node with '/n/' to distinguish from the others ([`42dc870`](https://github.com/rabbitmq/rabbitmq-tracing/commit/42dc870cecda5ddb74bf34ae6c1af3319428ff20))
+* Provide consumer username and password in HTTP api ([`1f01029`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1f01029b1f92feef28938bc180d61d5c3a1db5f8))
+* Prefix HTTP api calls with node with '/n/' to distinguish from the others ([`53953d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/53953d7117f0952b74f7426b2b5187cb2ef75f4b))
+* Include node in HTTP API and UI ([`ec82201`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ec8220133ae971fafa8360d8fadc4b6b2050072e))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
@@ -139,15 +170,21 @@ Commits since `v3.7.6`:
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
-Commits since `v3.7.6`:
+Commits since `v3.7.7`:
 
-* Update rabbitmq-components.mk ([`0290cdd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0290cdd5863caa70bcc52af8fee3fa9b81efecf3))
+* Fix formatting ([`d3e1d83`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d3e1d83895b103e58a3925458c5dd907877c0bca))
+* Doc edits ([`c275349`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c275349fd557cdc28a0525e3ffe585134c6cf4b1))
+* Documentation improvements ([`427afe0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/427afe0ae5e60d4b4d3e505864915e9415aa0836))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
-Commits since `v3.7.6`:
+Commits since `v3.7.7`:
 
-* Update rabbitmq-components.mk ([`bf07ac1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bf07ac18b03d5a167f0f97a08cabff43e127446c))
+* More README edits ([`594f668`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/594f6689ec4118f802e5c68454730e0300106457))
+* Wording and README edits ([`efd9599`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/efd9599ba9bfdffce012a6ad104a7c04c8cf9b1c))
+* * Updated Readme. ([`824cda8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/824cda8f7008aabfa6a9683c7d76e39ccc7eb34b))
+* * Added standard logging. * Changed user checked response for correct tags placement. ([`e91ac2e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e91ac2e155c24f920c565b0829ffaac2ed4e2b24))
+* ASP .NET Core 2.1 example ([`26a049d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/26a049d0ceae99aece43ae7e7972b42311bdc21a))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
@@ -279,9 +316,16 @@ Commits since `v3.7.6`:
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
-Commits since `v3.7.6`:
+Commits since `v3.7.7`:
 
-* Update rabbitmq-components.mk ([`7d1c1ef`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7d1c1ef18eb90b7785ed9a006de880c0e3437703))
+* Filter out option username and password ([`ed8639f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ed8639fe7904f6c8e32b45e8a6dcb8f09423cf6c))
+* Naming ([`5befef7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5befef7ad516eda88685e2a4402d26a78a189762))
+* /n/ => /nodes/ in API endpoint list ([`44fe367`](https://github.com/rabbitmq/rabbitmq-tracing/commit/44fe36705d48033117acd87d1692abf58c9df0a2))
+* /n/ => /node/ in routes ([`66c30ff`](https://github.com/rabbitmq/rabbitmq-tracing/commit/66c30ff272e1b58ec269c7b191fa48774783da03))
+* Document prefix HTTP api calls with node with '/n/' to distinguish from the others ([`42dc870`](https://github.com/rabbitmq/rabbitmq-tracing/commit/42dc870cecda5ddb74bf34ae6c1af3319428ff20))
+* Provide consumer username and password in HTTP api ([`1f01029`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1f01029b1f92feef28938bc180d61d5c3a1db5f8))
+* Prefix HTTP api calls with node with '/n/' to distinguish from the others ([`53953d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/53953d7117f0952b74f7426b2b5187cb2ef75f4b))
+* Include node in HTTP API and UI ([`ec82201`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ec8220133ae971fafa8360d8fadc4b6b2050072e))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
