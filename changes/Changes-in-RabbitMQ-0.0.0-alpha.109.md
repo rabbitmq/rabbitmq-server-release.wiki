@@ -433,6 +433,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fix formatting ([`f34b072`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f34b0723c5db3d1e7713b3b85a335a43154bb8ee))
+* Doc edits ([`ef988cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ef988cdfb05f269550d9c1c713c681d878f78044))
 * Documentation improvements ([`f55e16c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f55e16ca1917cb4e61c6b498a026805302b9dc1e))
 * Very minor typo in README.md ([`ce61402`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ce61402b96b39d725efad15b1dcc9aeb5889affb))
 * Accept authentication context in user_login_authorization/2 ([`469b6cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/469b6cd10f932cdb9b9e8c87008499db795928a6))
@@ -1004,6 +1006,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* /n/ => /nodes/ in API endpoint list ([`a134ae1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a134ae1138e60a87767a19e0fe8305202ad31ca4))
+* /n/ => /node/ in routes ([`af95af1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/af95af177dc39bb0d1f9680b8c17295adf8e316e))
+* Document prefix HTTP api calls with node with '/n/' to distinguish from the others ([`87c7e9e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/87c7e9ea60568a470d7f358e9fcf1b9cb5ca62bc))
+* Prefix HTTP api calls with node with '/n/' to distinguish from the others ([`5978981`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5978981bc770c0062f71e10eaccae744cd82a725))
+* Include node in HTTP API and UI ([`da8e6ff`](https://github.com/rabbitmq/rabbitmq-tracing/commit/da8e6ff1da55e873feb0ebbfb184abfeef4bca73))
 * Update rabbitmq-components.mk ([`0dad2e5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0dad2e5441afbac086a54877935bffab5178f487))
 * Update erlang.mk ([`f6e2e57`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6e2e57401751e8b58b73a00aa73121aaa0112e2))
 * Update rabbitmq-components.mk ([`d0936ba`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d0936bae814edde0929f6ead74aabfdf2da92b2f))
@@ -1745,6 +1752,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fix formatting ([`f34b072`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f34b0723c5db3d1e7713b3b85a335a43154bb8ee))
+* Doc edits ([`ef988cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ef988cdfb05f269550d9c1c713c681d878f78044))
 * Documentation improvements ([`f55e16c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f55e16ca1917cb4e61c6b498a026805302b9dc1e))
 * Very minor typo in README.md ([`ce61402`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ce61402b96b39d725efad15b1dcc9aeb5889affb))
 * Accept authentication context in user_login_authorization/2 ([`469b6cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/469b6cd10f932cdb9b9e8c87008499db795928a6))
@@ -2318,6 +2327,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* /n/ => /nodes/ in API endpoint list ([`a134ae1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a134ae1138e60a87767a19e0fe8305202ad31ca4))
+* /n/ => /node/ in routes ([`af95af1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/af95af177dc39bb0d1f9680b8c17295adf8e316e))
+* Document prefix HTTP api calls with node with '/n/' to distinguish from the others ([`87c7e9e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/87c7e9ea60568a470d7f358e9fcf1b9cb5ca62bc))
+* Prefix HTTP api calls with node with '/n/' to distinguish from the others ([`5978981`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5978981bc770c0062f71e10eaccae744cd82a725))
+* Include node in HTTP API and UI ([`da8e6ff`](https://github.com/rabbitmq/rabbitmq-tracing/commit/da8e6ff1da55e873feb0ebbfb184abfeef4bca73))
 * Update rabbitmq-components.mk ([`0dad2e5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0dad2e5441afbac086a54877935bffab5178f487))
 * Update erlang.mk ([`f6e2e57`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6e2e57401751e8b58b73a00aa73121aaa0112e2))
 * Update rabbitmq-components.mk ([`d0936ba`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d0936bae814edde0929f6ead74aabfdf2da92b2f))
