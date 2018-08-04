@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.8-rc.1
+# Changes since RabbitMQ 3.7.8-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -72,18 +72,15 @@ Commits since `v3.7.7`:
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
-Commits since `v3.7.7-rc.1`:
+Commits since `v3.7.8-rc.2`:
 
-* Handle sendfile bodies when writing access logs ([`4610082`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4610082f4d00dfa8cbd9f4a413d1c522296cde78))
+* Extra debug logging for HTTP[S] listeners ([`200db58`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/200db5838dab7870d4067c49366647033019bdb4))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.7.8-rc.1`:
+Commits since `v3.7.8-rc.2`:
 
-* Bumping vhost start timeout ([`57ce4faf`](https://github.com/rabbitmq/rabbitmq-management/commit/57ce4faf99cd65eb190738df23ed1ba37e7f6537))
-* Naming ([`41b2017b`](https://github.com/rabbitmq/rabbitmq-management/commit/41b2017b09facb09eddf7fd2e9de47684b0f1f19))
-* Return result from waiting for vhost to start in put_vhost function. ([`53090555`](https://github.com/rabbitmq/rabbitmq-management/commit/5309055503161f6dbf6018f64d371147dd3207e1))
-* Await for virtual host to fully initialise on all nodes when it is added ([`9726a56b`](https://github.com/rabbitmq/rabbitmq-management/commit/9726a56b620285f2108d3bf88bdff8e1f1297ab3))
+* Merge pull request #595 from rabbitmq/rabbitmq-management-593 ([`0abf417e`](https://github.com/rabbitmq/rabbitmq-management/commit/0abf417e0f74a17500e11b9579c42711f5d9b995))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
@@ -273,10 +270,9 @@ Commits since `v3.7.6`:
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
-Commits since `v3.7.6`:
+Commits since `v3.7.7`:
 
-* Handle sendfile bodies when writing access logs ([`4610082`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4610082f4d00dfa8cbd9f4a413d1c522296cde78))
-* Update rabbitmq-components.mk ([`b22b76a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b22b76a99890b43ecb92a2b08f326b09d5a59e16))
+* Extra debug logging for HTTP[S] listeners ([`200db58`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/200db5838dab7870d4067c49366647033019bdb4))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
@@ -289,6 +285,7 @@ Commits since `v3.7.6`:
 
 Commits since `v3.7.7`:
 
+* Merge pull request #595 from rabbitmq/rabbitmq-management-593 ([`0abf417e`](https://github.com/rabbitmq/rabbitmq-management/commit/0abf417e0f74a17500e11b9579c42711f5d9b995))
 * Bumping vhost start timeout ([`57ce4faf`](https://github.com/rabbitmq/rabbitmq-management/commit/57ce4faf99cd65eb190738df23ed1ba37e7f6537))
 * Naming ([`41b2017b`](https://github.com/rabbitmq/rabbitmq-management/commit/41b2017b09facb09eddf7fd2e9de47684b0f1f19))
 * Return result from waiting for vhost to start in put_vhost function. ([`53090555`](https://github.com/rabbitmq/rabbitmq-management/commit/5309055503161f6dbf6018f64d371147dd3207e1))
@@ -395,5 +392,6 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Add package changelog entries for 3.7.8-rc.2 ([`2a62c4c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2a62c4c0e18e25fdcc223ab517edc860464fb4b3))
 * Add package changelog entries for 3.7.8-rc.1 ([`9d787d8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9d787d8b6eb71a559284f89d2e1b23fecf9808b4))
 * debian/control: Remove package revision from version requirement ([`cfbdabf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/cfbdabf073a0ce865b658fdb059963c553ef9b14))
