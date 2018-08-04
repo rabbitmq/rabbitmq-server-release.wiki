@@ -672,6 +672,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.0`:
 
+* Extra debug logging for HTTP[S] listeners ([`9df59a8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9df59a82fedf8e3a7e32b52086f927774115a5bd))
 * Handle sendfile bodies when writing access logs ([`3f0e157`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3f0e1570cc2eabba805a59abb7b62a173fc066d9))
 * Update rabbitmq-components.mk ([`26bf410`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/26bf41016f13695393217d0d2d89643705bb9d33))
 * Update erlang.mk ([`ae26614`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ae26614ce7d0c83a8da5cbaa35fae50e05e1ebb4))
@@ -715,6 +716,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Mention "seconds" here as well ([`4f28c9a2`](https://github.com/rabbitmq/rabbitmq-management/commit/4f28c9a29bb63b15b4793049d5c4348f28f03dbd))
+* no need for aliased exception ([`cc6fc263`](https://github.com/rabbitmq/rabbitmq-management/commit/cc6fc2633fd44763fdcd72c17dc2facafa141f62))
+* update request timeout docstring ([`90406fc4`](https://github.com/rabbitmq/rabbitmq-management/commit/90406fc4a545022624c134f4fc4a9d3e31dd0a7b))
+* Print request timeout value when socket.timeout happens, more friendly connection refused formatting ([`4eb6452a`](https://github.com/rabbitmq/rabbitmq-management/commit/4eb6452ac13e39d340aa79665495b107ee354828))
+* More friendly display of timeout error and other exceptions that getresponse may raise ([`482c6d09`](https://github.com/rabbitmq/rabbitmq-management/commit/482c6d0923e1c8a94875b2bc03f3640da8fa0896))
+* rabbitmqadmin: introduce a new flag, --request-timeout ([`ca0fae3a`](https://github.com/rabbitmq/rabbitmq-management/commit/ca0fae3acf7cc8a9aebfc30b213777fec28c983f))
 * Bumping vhost start timeout ([`405b09fb`](https://github.com/rabbitmq/rabbitmq-management/commit/405b09fbbdd4e85cdcc31844d8620c91d5521326))
 * Formatting ([`0ab8f0e8`](https://github.com/rabbitmq/rabbitmq-management/commit/0ab8f0e878771bde3abc99c43c3a874535161fc0))
 * Scroll to the page top when rendering a new template. ([`9dd615a5`](https://github.com/rabbitmq/rabbitmq-management/commit/9dd615a5bbcba30d70d51ac8c2d2af7658642ac9))
@@ -1861,6 +1868,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Extra debug logging for HTTP[S] listeners ([`9df59a8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9df59a82fedf8e3a7e32b52086f927774115a5bd))
 * Handle sendfile bodies when writing access logs ([`3f0e157`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3f0e1570cc2eabba805a59abb7b62a173fc066d9))
 * Update rabbitmq-components.mk ([`26bf410`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/26bf41016f13695393217d0d2d89643705bb9d33))
 * Update erlang.mk ([`ae26614`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ae26614ce7d0c83a8da5cbaa35fae50e05e1ebb4))
@@ -1904,6 +1912,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Mention "seconds" here as well ([`4f28c9a2`](https://github.com/rabbitmq/rabbitmq-management/commit/4f28c9a29bb63b15b4793049d5c4348f28f03dbd))
+* no need for aliased exception ([`cc6fc263`](https://github.com/rabbitmq/rabbitmq-management/commit/cc6fc2633fd44763fdcd72c17dc2facafa141f62))
+* update request timeout docstring ([`90406fc4`](https://github.com/rabbitmq/rabbitmq-management/commit/90406fc4a545022624c134f4fc4a9d3e31dd0a7b))
+* Print request timeout value when socket.timeout happens, more friendly connection refused formatting ([`4eb6452a`](https://github.com/rabbitmq/rabbitmq-management/commit/4eb6452ac13e39d340aa79665495b107ee354828))
+* More friendly display of timeout error and other exceptions that getresponse may raise ([`482c6d09`](https://github.com/rabbitmq/rabbitmq-management/commit/482c6d0923e1c8a94875b2bc03f3640da8fa0896))
+* rabbitmqadmin: introduce a new flag, --request-timeout ([`ca0fae3a`](https://github.com/rabbitmq/rabbitmq-management/commit/ca0fae3acf7cc8a9aebfc30b213777fec28c983f))
 * Bumping vhost start timeout ([`405b09fb`](https://github.com/rabbitmq/rabbitmq-management/commit/405b09fbbdd4e85cdcc31844d8620c91d5521326))
 * Formatting ([`0ab8f0e8`](https://github.com/rabbitmq/rabbitmq-management/commit/0ab8f0e878771bde3abc99c43c3a874535161fc0))
 * Scroll to the page top when rendering a new template. ([`9dd615a5`](https://github.com/rabbitmq/rabbitmq-management/commit/9dd615a5bbcba30d70d51ac8c2d2af7658642ac9))
