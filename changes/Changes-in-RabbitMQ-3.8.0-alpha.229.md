@@ -56,6 +56,11 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Remove requirement that ip or host be set, since the default is 127.0.0.1 ([`033339aa2`](https://github.com/rabbitmq/rabbitmq-server/commit/033339aa2044b8b21534ece3e8b4a4d8cbd0ef7c))
+* Add translation to support .host and .ip setting syslog.dest_host ([`a81883223`](https://github.com/rabbitmq/rabbitmq-server/commit/a81883223674dcf6d69dba2c4580a5600ef61ac2))
+* Max number of atoms hasn't changed in 118b448631a699736f1380d7990989c7e61f94ff, back out my changes ([`1c125283d`](https://github.com/rabbitmq/rabbitmq-server/commit/1c125283dca34c8307c9e63b4f72fc99430dcbd1))
+* Correct resource limit defaults: Erlang distribution buffer size and others ([`594dc1000`](https://github.com/rabbitmq/rabbitmq-server/commit/594dc1000ea3c63fd7b9c37bcb1503aea6f14636))
+* Add support for syslog server hostname ([`f4cf1c19f`](https://github.com/rabbitmq/rabbitmq-server/commit/f4cf1c19fba5d0c24c3e06eae4a8b355bfd87781))
 * Cosmetics ([`051f7f3a8`](https://github.com/rabbitmq/rabbitmq-server/commit/051f7f3a8a31c8178630e0b10b950b82c4ac094c))
 * Compile from scratch ([`4f762b9ef`](https://github.com/rabbitmq/rabbitmq-server/commit/4f762b9ef5db8f3050fb03a076badf3ab575d7f9))
 * Prepare bindings table in a separate recover function. ([`e5f4cbd23`](https://github.com/rabbitmq/rabbitmq-server/commit/e5f4cbd2348270a66e508023d76ad9578276d476))
@@ -716,6 +721,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Fix typo in www/js/global.js ([`3fa3532b`](https://github.com/rabbitmq/rabbitmq-management/commit/3fa3532bcd1cac355d8b726c8a3730c93d682b1c))
 * Mention "seconds" here as well ([`4f28c9a2`](https://github.com/rabbitmq/rabbitmq-management/commit/4f28c9a29bb63b15b4793049d5c4348f28f03dbd))
 * no need for aliased exception ([`cc6fc263`](https://github.com/rabbitmq/rabbitmq-management/commit/cc6fc2633fd44763fdcd72c17dc2facafa141f62))
 * update request timeout docstring ([`90406fc4`](https://github.com/rabbitmq/rabbitmq-management/commit/90406fc4a545022624c134f4fc4a9d3e31dd0a7b))
@@ -1251,6 +1257,11 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Remove requirement that ip or host be set, since the default is 127.0.0.1 ([`033339aa2`](https://github.com/rabbitmq/rabbitmq-server/commit/033339aa2044b8b21534ece3e8b4a4d8cbd0ef7c))
+* Add translation to support .host and .ip setting syslog.dest_host ([`a81883223`](https://github.com/rabbitmq/rabbitmq-server/commit/a81883223674dcf6d69dba2c4580a5600ef61ac2))
+* Max number of atoms hasn't changed in 118b448631a699736f1380d7990989c7e61f94ff, back out my changes ([`1c125283d`](https://github.com/rabbitmq/rabbitmq-server/commit/1c125283dca34c8307c9e63b4f72fc99430dcbd1))
+* Correct resource limit defaults: Erlang distribution buffer size and others ([`594dc1000`](https://github.com/rabbitmq/rabbitmq-server/commit/594dc1000ea3c63fd7b9c37bcb1503aea6f14636))
+* Add support for syslog server hostname ([`f4cf1c19f`](https://github.com/rabbitmq/rabbitmq-server/commit/f4cf1c19fba5d0c24c3e06eae4a8b355bfd87781))
 * Cosmetics ([`051f7f3a8`](https://github.com/rabbitmq/rabbitmq-server/commit/051f7f3a8a31c8178630e0b10b950b82c4ac094c))
 * Compile from scratch ([`4f762b9ef`](https://github.com/rabbitmq/rabbitmq-server/commit/4f762b9ef5db8f3050fb03a076badf3ab575d7f9))
 * Prepare bindings table in a separate recover function. ([`e5f4cbd23`](https://github.com/rabbitmq/rabbitmq-server/commit/e5f4cbd2348270a66e508023d76ad9578276d476))
@@ -1912,6 +1923,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Fix typo in www/js/global.js ([`3fa3532b`](https://github.com/rabbitmq/rabbitmq-management/commit/3fa3532bcd1cac355d8b726c8a3730c93d682b1c))
 * Mention "seconds" here as well ([`4f28c9a2`](https://github.com/rabbitmq/rabbitmq-management/commit/4f28c9a29bb63b15b4793049d5c4348f28f03dbd))
 * no need for aliased exception ([`cc6fc263`](https://github.com/rabbitmq/rabbitmq-management/commit/cc6fc2633fd44763fdcd72c17dc2facafa141f62))
 * update request timeout docstring ([`90406fc4`](https://github.com/rabbitmq/rabbitmq-management/commit/90406fc4a545022624c134f4fc4a9d3e31dd0a7b))
