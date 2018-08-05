@@ -8,20 +8,13 @@ Commits since `v3.7.7`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.7`:
+Commits since `v3.7.8-rc.2`:
 
-* Cosmetics ([`e1c9dce47`](https://github.com/rabbitmq/rabbitmq-server/commit/e1c9dce472da633c8f389889a6991d6fa7fb9376))
-* Prepare bindings table in a separate recover function. ([`fff18f938`](https://github.com/rabbitmq/rabbitmq-server/commit/fff18f9389df7681dc8c6c5215a5f3c765eff556))
-* Compile from scratch ([`bdd5120ac`](https://github.com/rabbitmq/rabbitmq-server/commit/bdd5120ac1849476a0367820cc593057b5d057fd))
-* Cancel synchronisation when memory alarm is triggered ([`871dfc71e`](https://github.com/rabbitmq/rabbitmq-server/commit/871dfc71ecd10601c651864da7f8aecd6cd3d06e))
-* Ninja fix: correct a type spec typo ([`ea6a1f1b0`](https://github.com/rabbitmq/rabbitmq-server/commit/ea6a1f1b0151c394dc02174afbba03b3048344e9))
-* rabbitmqctl.8: Wrap a long line ([`d6f7ff024`](https://github.com/rabbitmq/rabbitmq-server/commit/d6f7ff024198090db24d5ab283dd58bbd2a2a392))
-* Updates based on feedback in PR #1641 ([`f280ce1f6`](https://github.com/rabbitmq/rabbitmq-server/commit/f280ce1f600cf7e5bfc08b1359833dd6cafe6a9c))
-* Additional info for `rabbitmqctl rename_cluster_node` man page ([`307caed32`](https://github.com/rabbitmq/rabbitmq-server/commit/307caed3249220f3e384a4a23baa9f7d738ff70b))
-* Merge pull request #1643 from rabbitmq/rabbitmq-server-1642 ([`4eadacf68`](https://github.com/rabbitmq/rabbitmq-server/commit/4eadacf684834b1d1924e90c565b2c894869767c))
-* This test requires code_server_cache to be started ([`afae8da05`](https://github.com/rabbitmq/rabbitmq-server/commit/afae8da05327095db123483f06d6e22324547ab2))
-* Add code_server cache to prevent code:get_object_code abuse ([`5ce676481`](https://github.com/rabbitmq/rabbitmq-server/commit/5ce67648197d3ca959ffd897ed22aee9e3930532))
-* Log which module in the chain successfully authenticated the user ([`6cd67d1d2`](https://github.com/rabbitmq/rabbitmq-server/commit/6cd67d1d2a9d7760d83c591331b51a5bc7299492))
+* Remove requirement that ip or host be set, since the default is 127.0.0.1 ([`c5f449484`](https://github.com/rabbitmq/rabbitmq-server/commit/c5f449484fabf57e9ed9d7b0fa3564eadbb18457))
+* Add translation to support .host and .ip setting syslog.dest_host ([`322389001`](https://github.com/rabbitmq/rabbitmq-server/commit/322389001a748c6dd02c468dfadff499374fbcbc))
+* Add support for syslog server hostname ([`83b9ce177`](https://github.com/rabbitmq/rabbitmq-server/commit/83b9ce177be5cb729fd38f42f4ae719e0fba7ec5))
+* Max number of atoms hasn't changed in 118b448631a699736f1380d7990989c7e61f94ff, back out my changes ([`da7d6e4df`](https://github.com/rabbitmq/rabbitmq-server/commit/da7d6e4dfc2d69e140d296b57ddcbe4f4c38b9e2))
+* Correct resource limit defaults: Erlang distribution buffer size and others ([`b8d5ca8a8`](https://github.com/rabbitmq/rabbitmq-server/commit/b8d5ca8a8a014b508ea7573ac06c9918e1042947))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
@@ -133,6 +126,11 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Remove requirement that ip or host be set, since the default is 127.0.0.1 ([`c5f449484`](https://github.com/rabbitmq/rabbitmq-server/commit/c5f449484fabf57e9ed9d7b0fa3564eadbb18457))
+* Add translation to support .host and .ip setting syslog.dest_host ([`322389001`](https://github.com/rabbitmq/rabbitmq-server/commit/322389001a748c6dd02c468dfadff499374fbcbc))
+* Add support for syslog server hostname ([`83b9ce177`](https://github.com/rabbitmq/rabbitmq-server/commit/83b9ce177be5cb729fd38f42f4ae719e0fba7ec5))
+* Max number of atoms hasn't changed in 118b448631a699736f1380d7990989c7e61f94ff, back out my changes ([`da7d6e4df`](https://github.com/rabbitmq/rabbitmq-server/commit/da7d6e4dfc2d69e140d296b57ddcbe4f4c38b9e2))
+* Correct resource limit defaults: Erlang distribution buffer size and others ([`b8d5ca8a8`](https://github.com/rabbitmq/rabbitmq-server/commit/b8d5ca8a8a014b508ea7573ac06c9918e1042947))
 * Cosmetics ([`e1c9dce47`](https://github.com/rabbitmq/rabbitmq-server/commit/e1c9dce472da633c8f389889a6991d6fa7fb9376))
 * Prepare bindings table in a separate recover function. ([`fff18f938`](https://github.com/rabbitmq/rabbitmq-server/commit/fff18f9389df7681dc8c6c5215a5f3c765eff556))
 * Compile from scratch ([`bdd5120ac`](https://github.com/rabbitmq/rabbitmq-server/commit/bdd5120ac1849476a0367820cc593057b5d057fd))
