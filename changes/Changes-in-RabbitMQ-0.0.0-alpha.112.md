@@ -790,6 +790,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.0`:
 
+* Extra debug logging for HTTP[S] listeners ([`9df59a8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9df59a82fedf8e3a7e32b52086f927774115a5bd))
 * Handle sendfile bodies when writing access logs ([`3f0e157`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3f0e1570cc2eabba805a59abb7b62a173fc066d9))
 * Update rabbitmq-components.mk ([`26bf410`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/26bf41016f13695393217d0d2d89643705bb9d33))
 * Update erlang.mk ([`ae26614`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ae26614ce7d0c83a8da5cbaa35fae50e05e1ebb4))
@@ -1006,6 +1007,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Filter out option username and password ([`b04b741`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b04b741c8aa1a5a419866ad1d6d1ee9ab4fb3611))
 * Naming ([`4afc044`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4afc044827e965e176df57064a3828384699619f))
 * /n/ => /nodes/ in API endpoint list ([`a134ae1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a134ae1138e60a87767a19e0fe8305202ad31ca4))
 * /n/ => /node/ in routes ([`af95af1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/af95af177dc39bb0d1f9680b8c17295adf8e316e))
@@ -2112,6 +2114,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Extra debug logging for HTTP[S] listeners ([`9df59a8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9df59a82fedf8e3a7e32b52086f927774115a5bd))
 * Handle sendfile bodies when writing access logs ([`3f0e157`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3f0e1570cc2eabba805a59abb7b62a173fc066d9))
 * Update rabbitmq-components.mk ([`26bf410`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/26bf41016f13695393217d0d2d89643705bb9d33))
 * Update erlang.mk ([`ae26614`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ae26614ce7d0c83a8da5cbaa35fae50e05e1ebb4))
@@ -2329,6 +2332,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Filter out option username and password ([`b04b741`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b04b741c8aa1a5a419866ad1d6d1ee9ab4fb3611))
 * Naming ([`4afc044`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4afc044827e965e176df57064a3828384699619f))
 * /n/ => /nodes/ in API endpoint list ([`a134ae1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a134ae1138e60a87767a19e0fe8305202ad31ca4))
 * /n/ => /node/ in routes ([`af95af1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/af95af177dc39bb0d1f9680b8c17295adf8e316e))
