@@ -1006,9 +1006,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Naming ([`4afc044`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4afc044827e965e176df57064a3828384699619f))
 * /n/ => /nodes/ in API endpoint list ([`a134ae1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a134ae1138e60a87767a19e0fe8305202ad31ca4))
 * /n/ => /node/ in routes ([`af95af1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/af95af177dc39bb0d1f9680b8c17295adf8e316e))
 * Document prefix HTTP api calls with node with '/n/' to distinguish from the others ([`87c7e9e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/87c7e9ea60568a470d7f358e9fcf1b9cb5ca62bc))
+* Provide consumer username and password in HTTP api ([`d7ab76d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7ab76d99097966c00451e44ad1fe51feab718f3))
 * Prefix HTTP api calls with node with '/n/' to distinguish from the others ([`5978981`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5978981bc770c0062f71e10eaccae744cd82a725))
 * Include node in HTTP API and UI ([`da8e6ff`](https://github.com/rabbitmq/rabbitmq-tracing/commit/da8e6ff1da55e873feb0ebbfb184abfeef4bca73))
 * Update rabbitmq-components.mk ([`0dad2e5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0dad2e5441afbac086a54877935bffab5178f487))
@@ -2327,9 +2329,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Naming ([`4afc044`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4afc044827e965e176df57064a3828384699619f))
 * /n/ => /nodes/ in API endpoint list ([`a134ae1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a134ae1138e60a87767a19e0fe8305202ad31ca4))
 * /n/ => /node/ in routes ([`af95af1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/af95af177dc39bb0d1f9680b8c17295adf8e316e))
 * Document prefix HTTP api calls with node with '/n/' to distinguish from the others ([`87c7e9e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/87c7e9ea60568a470d7f358e9fcf1b9cb5ca62bc))
+* Provide consumer username and password in HTTP api ([`d7ab76d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d7ab76d99097966c00451e44ad1fe51feab718f3))
 * Prefix HTTP api calls with node with '/n/' to distinguish from the others ([`5978981`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5978981bc770c0062f71e10eaccae744cd82a725))
 * Include node in HTTP API and UI ([`da8e6ff`](https://github.com/rabbitmq/rabbitmq-tracing/commit/da8e6ff1da55e873feb0ebbfb184abfeef4bca73))
 * Update rabbitmq-components.mk ([`0dad2e5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0dad2e5441afbac086a54877935bffab5178f487))
