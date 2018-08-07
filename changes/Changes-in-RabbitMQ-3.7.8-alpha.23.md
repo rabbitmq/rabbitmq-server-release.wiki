@@ -69,6 +69,13 @@ Commits since `v3.7.8-rc.2`:
 
 * Extra debug logging for HTTP[S] listeners ([`200db58`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/200db5838dab7870d4067c49366647033019bdb4))
 
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.8-rc.2`:
+
+* Remove duplicates from proplists in one more case ([`14cf61e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/14cf61ec7c71077e2a6e2faa62844018157a31c6))
+* Avoid duplicate keys in rabbit_mgmt_format:strip_pids/1 ([`8c4d529`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8c4d529ce0d368cbcfea20be3f13029fc1eabd48))
+
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.7.8-rc.2`:
@@ -279,10 +286,10 @@ Commits since `v3.7.7`:
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.7.6`:
+Commits since `v3.7.7`:
 
-* Compile on OTP 21 from scratch ([`70bd63c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/70bd63c819991b33325f73034be408ae4242fb1b))
-* Update rabbitmq-components.mk ([`a47c014`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a47c014f58dfc42cbea748f2102205c0abe168fe))
+* Remove duplicates from proplists in one more case ([`14cf61e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/14cf61ec7c71077e2a6e2faa62844018157a31c6))
+* Avoid duplicate keys in rabbit_mgmt_format:strip_pids/1 ([`8c4d529`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8c4d529ce0d368cbcfea20be3f13029fc1eabd48))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
