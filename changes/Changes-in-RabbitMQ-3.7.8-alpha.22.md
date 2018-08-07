@@ -73,6 +73,11 @@ Commits since `v3.7.8-rc.2`:
 
 Commits since `v3.7.8-rc.2`:
 
+* Expose more Cowboy listener options in Cuttlefish schema ([`4616881c`](https://github.com/rabbitmq/rabbitmq-management/commit/4616881cee703f6f6227efbbb469c52461717f8f))
+* Expose more Cowboy listener options in Cuttlefish schema ([`83acc51e`](https://github.com/rabbitmq/rabbitmq-management/commit/83acc51e79b6f367cff3b5e9a6b422a1834c7ab9))
+* Expose more Cowboy listeners in Cuttlefish schema (WIP) ([`53c42f32`](https://github.com/rabbitmq/rabbitmq-management/commit/53c42f32e2ea115a1183db3feaa6a5c0c2d92672))
+* Expose Cowboy listeners in Cuttlefish schema (WIP) ([`8c67b4ea`](https://github.com/rabbitmq/rabbitmq-management/commit/8c67b4ea81846c3d472bcaac46433e5fe9222dcd))
+* Fix typo in www/js/global.js ([`5e4b6138`](https://github.com/rabbitmq/rabbitmq-management/commit/5e4b6138be2667577b5dfae9fa473f1c3d6e8374))
 * Merge pull request #595 from rabbitmq/rabbitmq-management-593 ([`0abf417e`](https://github.com/rabbitmq/rabbitmq-management/commit/0abf417e0f74a17500e11b9579c42711f5d9b995))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
@@ -283,6 +288,11 @@ Commits since `v3.7.6`:
 
 Commits since `v3.7.7`:
 
+* Expose more Cowboy listener options in Cuttlefish schema ([`4616881c`](https://github.com/rabbitmq/rabbitmq-management/commit/4616881cee703f6f6227efbbb469c52461717f8f))
+* Expose more Cowboy listener options in Cuttlefish schema ([`83acc51e`](https://github.com/rabbitmq/rabbitmq-management/commit/83acc51e79b6f367cff3b5e9a6b422a1834c7ab9))
+* Expose more Cowboy listeners in Cuttlefish schema (WIP) ([`53c42f32`](https://github.com/rabbitmq/rabbitmq-management/commit/53c42f32e2ea115a1183db3feaa6a5c0c2d92672))
+* Expose Cowboy listeners in Cuttlefish schema (WIP) ([`8c67b4ea`](https://github.com/rabbitmq/rabbitmq-management/commit/8c67b4ea81846c3d472bcaac46433e5fe9222dcd))
+* Fix typo in www/js/global.js ([`5e4b6138`](https://github.com/rabbitmq/rabbitmq-management/commit/5e4b6138be2667577b5dfae9fa473f1c3d6e8374))
 * Merge pull request #595 from rabbitmq/rabbitmq-management-593 ([`0abf417e`](https://github.com/rabbitmq/rabbitmq-management/commit/0abf417e0f74a17500e11b9579c42711f5d9b995))
 * Bumping vhost start timeout ([`57ce4faf`](https://github.com/rabbitmq/rabbitmq-management/commit/57ce4faf99cd65eb190738df23ed1ba37e7f6537))
 * Naming ([`41b2017b`](https://github.com/rabbitmq/rabbitmq-management/commit/41b2017b09facb09eddf7fd2e9de47684b0f1f19))
