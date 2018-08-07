@@ -721,6 +721,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Expose more Cowboy listener options in Cuttlefish schema ([`dcdb1cd4`](https://github.com/rabbitmq/rabbitmq-management/commit/dcdb1cd48799bc636f5679eba463fbe9a63f9795))
+* Expose more Cowboy listener options in Cuttlefish schema ([`dc50f597`](https://github.com/rabbitmq/rabbitmq-management/commit/dc50f5973101569c3f08ac43b4aa79d2c4ae85c1))
+* Expose more Cowboy listeners in Cuttlefish schema (WIP) ([`c47a0bb3`](https://github.com/rabbitmq/rabbitmq-management/commit/c47a0bb3bc1f9ee11578ea7129666edffd1a3c50))
+* Expose Cowboy listeners in Cuttlefish schema (WIP) ([`80150b01`](https://github.com/rabbitmq/rabbitmq-management/commit/80150b01e5a50f2e27245e9bd66532fb8383e5c2))
 * Fix typo in www/js/global.js ([`3fa3532b`](https://github.com/rabbitmq/rabbitmq-management/commit/3fa3532bcd1cac355d8b726c8a3730c93d682b1c))
 * Mention "seconds" here as well ([`4f28c9a2`](https://github.com/rabbitmq/rabbitmq-management/commit/4f28c9a29bb63b15b4793049d5c4348f28f03dbd))
 * no need for aliased exception ([`cc6fc263`](https://github.com/rabbitmq/rabbitmq-management/commit/cc6fc2633fd44763fdcd72c17dc2facafa141f62))
@@ -1923,6 +1927,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Expose more Cowboy listener options in Cuttlefish schema ([`dcdb1cd4`](https://github.com/rabbitmq/rabbitmq-management/commit/dcdb1cd48799bc636f5679eba463fbe9a63f9795))
+* Expose more Cowboy listener options in Cuttlefish schema ([`dc50f597`](https://github.com/rabbitmq/rabbitmq-management/commit/dc50f5973101569c3f08ac43b4aa79d2c4ae85c1))
+* Expose more Cowboy listeners in Cuttlefish schema (WIP) ([`c47a0bb3`](https://github.com/rabbitmq/rabbitmq-management/commit/c47a0bb3bc1f9ee11578ea7129666edffd1a3c50))
+* Expose Cowboy listeners in Cuttlefish schema (WIP) ([`80150b01`](https://github.com/rabbitmq/rabbitmq-management/commit/80150b01e5a50f2e27245e9bd66532fb8383e5c2))
 * Fix typo in www/js/global.js ([`3fa3532b`](https://github.com/rabbitmq/rabbitmq-management/commit/3fa3532bcd1cac355d8b726c8a3730c93d682b1c))
 * Mention "seconds" here as well ([`4f28c9a2`](https://github.com/rabbitmq/rabbitmq-management/commit/4f28c9a29bb63b15b4793049d5c4348f28f03dbd))
 * no need for aliased exception ([`cc6fc263`](https://github.com/rabbitmq/rabbitmq-management/commit/cc6fc2633fd44763fdcd72c17dc2facafa141f62))
