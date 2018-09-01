@@ -10,6 +10,7 @@ Commits since `v3.7.8-rc.3`:
 
 Commits since `v3.7.8-rc.3`:
 
+* Move schema dir creation to the point it's going to be used. ([`671145dad`](https://github.com/rabbitmq/rabbitmq-server/commit/671145dad4c56e508d65fc53c246806251789bfe))
 * Remove typo ([`ecf000f87`](https://github.com/rabbitmq/rabbitmq-server/commit/ecf000f87e4de272f2610cec382743c033c80b39))
 * Add extension to default advanced config file name on windows ([`211ee2eec`](https://github.com/rabbitmq/rabbitmq-server/commit/211ee2eec98cca75e7bf2ff51fc8d6bef202eece))
 * Batch file syntax errors. Config check error format ([`90b936424`](https://github.com/rabbitmq/rabbitmq-server/commit/90b936424385c915d21197250563f2967d9622d3))
@@ -125,6 +126,7 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Move schema dir creation to the point it's going to be used. ([`671145dad`](https://github.com/rabbitmq/rabbitmq-server/commit/671145dad4c56e508d65fc53c246806251789bfe))
 * Remove typo ([`ecf000f87`](https://github.com/rabbitmq/rabbitmq-server/commit/ecf000f87e4de272f2610cec382743c033c80b39))
 * Add extension to default advanced config file name on windows ([`211ee2eec`](https://github.com/rabbitmq/rabbitmq-server/commit/211ee2eec98cca75e7bf2ff51fc8d6bef202eece))
 * Batch file syntax errors. Config check error format ([`90b936424`](https://github.com/rabbitmq/rabbitmq-server/commit/90b936424385c915d21197250563f2967d9622d3))
