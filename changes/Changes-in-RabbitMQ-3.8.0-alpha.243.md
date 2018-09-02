@@ -60,6 +60,10 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Move schema dir creation to the point it's going to be used. ([`b21eacf62`](https://github.com/rabbitmq/rabbitmq-server/commit/b21eacf62975bc18250dece13bb5f24c2bd147d8))
+* Remove a couple of sentences that may be slightly misleading now ([`98040f6e8`](https://github.com/rabbitmq/rabbitmq-server/commit/98040f6e8b9142baae025cf904289e61d7e6d7af))
+* Idempotent binding removal ([`495ead389`](https://github.com/rabbitmq/rabbitmq-server/commit/495ead38956b2d1bcde5db071118ca4b50ab2812))
+* Don't error when a queue that's being deleted has no bindings to remove ([`62b40f7e0`](https://github.com/rabbitmq/rabbitmq-server/commit/62b40f7e03f9a176f5de8bd27b5795085da741c7))
 * Update git-commit-msgs link ([`46ca0db8b`](https://github.com/rabbitmq/rabbitmq-server/commit/46ca0db8b09cd8e7f3d73da6b0695ce8832ce083))
 * Change example to use parameter that exists ([`dbd3586c7`](https://github.com/rabbitmq/rabbitmq-server/commit/dbd3586c794728bc29bc7999179fb1ff3c0db506))
 * Use process status to pass the auto_delete flag ([`5967eab26`](https://github.com/rabbitmq/rabbitmq-server/commit/5967eab265d4de0c703ea5c5cfc90e88c81f9047))
@@ -491,7 +495,20 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Make chi squared test an observation we log, not an assertion ([`54f77a9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/54f77a9f958e88ae4e0e4889af9e1c1f08a3d061))
+* Remove table locking ([`fb724fb`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fb724fbe27e4b74de046bf8cd9c0afacb49bcd6e))
+* Create a new map with the updated buckets ([`f9a69d6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f9a69d6b294880577cc3d5d7521d58e4781b1ffe))
 * Update git-commit-msgs link ([`a21324f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a21324ffb8b27ae33fa49f9c1990b3e108d970a4))
+* Use only a subset of queues in routing tests ([`b26e20c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b26e20cf9365f32c9fe86501c23bc00d1fb4e594))
+* Commit a new header file ([`60e6904`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/60e6904382cd988825ea4ede904fc209afa2a9fd))
+* More tests, more idempotent binding management operations ([`e78ce8f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e78ce8f04e28b313781082d53ef6aa3eec2bd48d))
+* Store hash ring state in a single table ([`0dba5a4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0dba5a4d53237300ba6cf9dc65245d1deca27a68))
+* Ignore debug/* ([`c2d97d0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c2d97d0d101164146601d4644d3edc2fc17ab0ad))
+* Explain ([`8c54855`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8c548552dbb3845c819566da0f50fa879c9c0855))
+* Update bucket numbers for each queue just once ([`5cab6eb`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5cab6eb426e683a776387ac5f141ba7c6687d919))
+* WIP More hash ring management fixes ([`9ffc1ab`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9ffc1abf3639c7fc0845c4c7010fe377b493c3be))
+* Comments ([`3e707bc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3e707bc2bde12f353fcd3b0814ac8f2a11ded3e6))
+* WIP: Hash ring management fixes ([`97b61c2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/97b61c2d465507e5214c26eb94cab2054962ea9b))
 * Correct a PR template typo ([`17181d8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/17181d8f0a732f16d6db88555c0f12f140d8d646))
 * Link to the examples directory ([`5989cd3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5989cd3f6fe9cb0186b0ebb5eafe64088fbd59a4))
 * Examples: correct plugin repo links ([`7d4c431`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7d4c43181c79e66a97231acd0075f1e845d69cf2))
@@ -1431,6 +1448,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Move schema dir creation to the point it's going to be used. ([`b21eacf62`](https://github.com/rabbitmq/rabbitmq-server/commit/b21eacf62975bc18250dece13bb5f24c2bd147d8))
+* Remove a couple of sentences that may be slightly misleading now ([`98040f6e8`](https://github.com/rabbitmq/rabbitmq-server/commit/98040f6e8b9142baae025cf904289e61d7e6d7af))
+* Idempotent binding removal ([`495ead389`](https://github.com/rabbitmq/rabbitmq-server/commit/495ead38956b2d1bcde5db071118ca4b50ab2812))
+* Don't error when a queue that's being deleted has no bindings to remove ([`62b40f7e0`](https://github.com/rabbitmq/rabbitmq-server/commit/62b40f7e03f9a176f5de8bd27b5795085da741c7))
 * Update git-commit-msgs link ([`46ca0db8b`](https://github.com/rabbitmq/rabbitmq-server/commit/46ca0db8b09cd8e7f3d73da6b0695ce8832ce083))
 * Change example to use parameter that exists ([`dbd3586c7`](https://github.com/rabbitmq/rabbitmq-server/commit/dbd3586c794728bc29bc7999179fb1ff3c0db506))
 * Use process status to pass the auto_delete flag ([`5967eab26`](https://github.com/rabbitmq/rabbitmq-server/commit/5967eab265d4de0c703ea5c5cfc90e88c81f9047))
@@ -1862,7 +1883,20 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Make chi squared test an observation we log, not an assertion ([`54f77a9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/54f77a9f958e88ae4e0e4889af9e1c1f08a3d061))
+* Remove table locking ([`fb724fb`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fb724fbe27e4b74de046bf8cd9c0afacb49bcd6e))
+* Create a new map with the updated buckets ([`f9a69d6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f9a69d6b294880577cc3d5d7521d58e4781b1ffe))
 * Update git-commit-msgs link ([`a21324f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a21324ffb8b27ae33fa49f9c1990b3e108d970a4))
+* Use only a subset of queues in routing tests ([`b26e20c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b26e20cf9365f32c9fe86501c23bc00d1fb4e594))
+* Commit a new header file ([`60e6904`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/60e6904382cd988825ea4ede904fc209afa2a9fd))
+* More tests, more idempotent binding management operations ([`e78ce8f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e78ce8f04e28b313781082d53ef6aa3eec2bd48d))
+* Store hash ring state in a single table ([`0dba5a4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0dba5a4d53237300ba6cf9dc65245d1deca27a68))
+* Ignore debug/* ([`c2d97d0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c2d97d0d101164146601d4644d3edc2fc17ab0ad))
+* Explain ([`8c54855`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8c548552dbb3845c819566da0f50fa879c9c0855))
+* Update bucket numbers for each queue just once ([`5cab6eb`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5cab6eb426e683a776387ac5f141ba7c6687d919))
+* WIP More hash ring management fixes ([`9ffc1ab`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9ffc1abf3639c7fc0845c4c7010fe377b493c3be))
+* Comments ([`3e707bc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3e707bc2bde12f353fcd3b0814ac8f2a11ded3e6))
+* WIP: Hash ring management fixes ([`97b61c2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/97b61c2d465507e5214c26eb94cab2054962ea9b))
 * Correct a PR template typo ([`17181d8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/17181d8f0a732f16d6db88555c0f12f140d8d646))
 * Link to the examples directory ([`5989cd3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5989cd3f6fe9cb0186b0ebb5eafe64088fbd59a4))
 * Examples: correct plugin repo links ([`7d4c431`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7d4c43181c79e66a97231acd0075f1e845d69cf2))
