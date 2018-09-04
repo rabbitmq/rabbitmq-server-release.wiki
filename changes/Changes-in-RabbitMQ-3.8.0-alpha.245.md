@@ -1073,6 +1073,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* One more config schema test case ([`f6d5034`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6d50347f62c243ed48a18f1cf086e0582bc0db2))
+* Retrieve ws path from config ([`efcdd51`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/efcdd51f498d4c7493d3a1d68190a1f30e06ee60))
 * Update rabbitmq-components.mk ([`265643f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/265643f2445d438e3e2cf0241cd1ab48c851c7f3))
 * Update rabbitmq-components.mk ([`b4cf4f8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b4cf4f8e090fa02afdda81471f254ecca86da0ad))
 * Update rabbitmq-components.mk ([`f374785`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f374785a8e5448d9f745e240f9a3897135a0797c))
@@ -1347,6 +1349,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1-beta.1`:
 
+* debian/control: Mark Erlang 22+ as incompatible ([`97a8ee0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/97a8ee0a4f1ec54979219e24a2ed05eca356417e))
+* debian/control: Replace erlang-nox by "leaf" packages ([`5e37fd0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5e37fd046aa1c21389d38812a0c7331c164781d1))
 * packaging/standalone/Makefile: Copy `no_dot_erlang.boot` to the package ([`d769d18`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d769d1843f57fe90c7db4612d81b7ef5a3452947))
 * Update rabbitmq-components.mk ([`c27452d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c27452d523be5e97bb186b01e893ccaa4ddc373e))
 * Update rabbitmq-components.mk ([`1464ebb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1464ebb06a8f8d2399f423cc85fb648252c2bf4a))
@@ -2463,6 +2467,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* One more config schema test case ([`f6d5034`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6d50347f62c243ed48a18f1cf086e0582bc0db2))
+* Retrieve ws path from config ([`efcdd51`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/efcdd51f498d4c7493d3a1d68190a1f30e06ee60))
 * Update rabbitmq-components.mk ([`265643f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/265643f2445d438e3e2cf0241cd1ab48c851c7f3))
 * Update rabbitmq-components.mk ([`b4cf4f8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b4cf4f8e090fa02afdda81471f254ecca86da0ad))
 * Update rabbitmq-components.mk ([`f374785`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f374785a8e5448d9f745e240f9a3897135a0797c))
@@ -2737,6 +2743,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* debian/control: Mark Erlang 22+ as incompatible ([`97a8ee0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/97a8ee0a4f1ec54979219e24a2ed05eca356417e))
+* debian/control: Replace erlang-nox by "leaf" packages ([`5e37fd0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5e37fd046aa1c21389d38812a0c7331c164781d1))
 * packaging/standalone/Makefile: Copy `no_dot_erlang.boot` to the package ([`d769d18`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d769d1843f57fe90c7db4612d81b7ef5a3452947))
 * Update rabbitmq-components.mk ([`c27452d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c27452d523be5e97bb186b01e893ccaa4ddc373e))
 * Update rabbitmq-components.mk ([`1464ebb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1464ebb06a8f8d2399f423cc85fb648252c2bf4a))
