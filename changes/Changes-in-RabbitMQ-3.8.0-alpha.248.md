@@ -865,6 +865,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Make sure listener has a port even if it's not provided in the config ([`9e08e1c2`](https://github.com/rabbitmq/rabbitmq-management/commit/9e08e1c285789ee95d5312df873382f4b78b6805))
 * Update git-commit-msgs link ([`5a02e318`](https://github.com/rabbitmq/rabbitmq-management/commit/5a02e3185e7126026b0447f0d415a7e939777672))
 * Update rabbitmq-components.mk ([`5ec21d18`](https://github.com/rabbitmq/rabbitmq-management/commit/5ec21d188bca010ad61655dd4b791b1df5b6615e))
 * Update rabbitmq-components.mk ([`2a33108a`](https://github.com/rabbitmq/rabbitmq-management/commit/2a33108a01fcce974bf6cd4e7bbce4c44048b39c))
@@ -994,6 +995,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* move amqp1.0 dependency to TEST_DEPS ([`940bc5d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/940bc5da9d03af49a877f0640a92442c7c106aca))
 * Update git-commit-msgs link ([`2fdae3e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2fdae3e6848db79218072dec812a4f12da2a191e))
 * fix shovel management display ([`f7ad665`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f7ad66504f0944eb1a2cb88f7ee1a3e2742281d3))
 * Update rabbitmq-components.mk ([`91edef8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/91edef8e29b7e266594dad8848c266fa2ba33311))
@@ -2259,6 +2261,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Make sure listener has a port even if it's not provided in the config ([`9e08e1c2`](https://github.com/rabbitmq/rabbitmq-management/commit/9e08e1c285789ee95d5312df873382f4b78b6805))
 * Update git-commit-msgs link ([`5a02e318`](https://github.com/rabbitmq/rabbitmq-management/commit/5a02e3185e7126026b0447f0d415a7e939777672))
 * Update rabbitmq-components.mk ([`5ec21d18`](https://github.com/rabbitmq/rabbitmq-management/commit/5ec21d188bca010ad61655dd4b791b1df5b6615e))
 * Update rabbitmq-components.mk ([`2a33108a`](https://github.com/rabbitmq/rabbitmq-management/commit/2a33108a01fcce974bf6cd4e7bbce4c44048b39c))
@@ -2389,6 +2392,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* move amqp1.0 dependency to TEST_DEPS ([`940bc5d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/940bc5da9d03af49a877f0640a92442c7c106aca))
 * Update git-commit-msgs link ([`2fdae3e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2fdae3e6848db79218072dec812a4f12da2a191e))
 * fix shovel management display ([`f7ad665`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f7ad66504f0944eb1a2cb88f7ee1a3e2742281d3))
 * Update rabbitmq-components.mk ([`91edef8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/91edef8e29b7e266594dad8848c266fa2ba33311))
