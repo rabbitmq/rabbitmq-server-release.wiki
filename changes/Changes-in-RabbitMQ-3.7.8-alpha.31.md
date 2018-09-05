@@ -10,6 +10,7 @@ Commits since `v3.7.8-rc.3`:
 
 Commits since `v3.7.8-rc.3`:
 
+* Merge pull request #1694 from rabbitmq/lrb-fix-badmatch-file-extension ([`9cca5a7dc`](https://github.com/rabbitmq/rabbitmq-server/commit/9cca5a7dc5846fb8eecf2c0743f2ee6dc1a3864a))
 * Update git-commit-msgs link ([`3b5c441b7`](https://github.com/rabbitmq/rabbitmq-server/commit/3b5c441b78e02774083d67f9a452b4a3a1c02214))
 * Remove a couple of sentences that may be slightly misleading now ([`e45fe1e8e`](https://github.com/rabbitmq/rabbitmq-server/commit/e45fe1e8e3f3c054c255b71ea73cd3ed18c9db4b))
 * Idempotent binding removal ([`d2e79c87a`](https://github.com/rabbitmq/rabbitmq-server/commit/d2e79c87ab15d3258cc13840bcdb2e87d72097a9))
@@ -172,6 +173,7 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Merge pull request #1694 from rabbitmq/lrb-fix-badmatch-file-extension ([`9cca5a7dc`](https://github.com/rabbitmq/rabbitmq-server/commit/9cca5a7dc5846fb8eecf2c0743f2ee6dc1a3864a))
 * Update git-commit-msgs link ([`3b5c441b7`](https://github.com/rabbitmq/rabbitmq-server/commit/3b5c441b78e02774083d67f9a452b4a3a1c02214))
 * Remove a couple of sentences that may be slightly misleading now ([`e45fe1e8e`](https://github.com/rabbitmq/rabbitmq-server/commit/e45fe1e8e3f3c054c255b71ea73cd3ed18c9db4b))
 * Idempotent binding removal ([`d2e79c87a`](https://github.com/rabbitmq/rabbitmq-server/commit/d2e79c87ab15d3258cc13840bcdb2e87d72097a9))
