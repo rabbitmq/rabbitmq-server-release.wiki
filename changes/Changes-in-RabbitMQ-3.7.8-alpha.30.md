@@ -129,6 +129,12 @@ Commits since `v3.7.8-rc.3`:
 
 * Make sure listener has a port even if it's not provided in the config ([`3118fa72`](https://github.com/rabbitmq/rabbitmq-management/commit/3118fa7256a15d944191cdfe2dbe3aa59f7fc94b))
 
+## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
+
+Commits since `v3.7.8-rc.3`:
+
+* move amqp1.0 dependency to TEST_DEPS ([`3c2b3c6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3c2b3c6ce9c9227f9156d228a4dae872bedf3d22))
+
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
 Commits since `v3.7.8-rc.3`:
@@ -356,6 +362,12 @@ Commits since `v3.7.7`:
 * Return result from waiting for vhost to start in put_vhost function. ([`53090555`](https://github.com/rabbitmq/rabbitmq-management/commit/5309055503161f6dbf6018f64d371147dd3207e1))
 * Await for virtual host to fully initialise on all nodes when it is added ([`9726a56b`](https://github.com/rabbitmq/rabbitmq-management/commit/9726a56b620285f2108d3bf88bdff8e1f1297ab3))
 * Merge pull request #590 from rabbitmq/scroll-to-top-after-navigate ([`15abb691`](https://github.com/rabbitmq/rabbitmq-management/commit/15abb6912cd4c0549b9bc6a3793d2fec720bb9a5))
+
+## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
+
+Commits since `v3.7.7`:
+
+* move amqp1.0 dependency to TEST_DEPS ([`3c2b3c6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3c2b3c6ce9c9227f9156d228a4dae872bedf3d22))
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
