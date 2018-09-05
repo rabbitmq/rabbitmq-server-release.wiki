@@ -10,6 +10,10 @@ Commits since `v3.7.8-rc.3`:
 
 Commits since `v3.7.8-rc.3`:
 
+* Update git-commit-msgs link ([`3b5c441b7`](https://github.com/rabbitmq/rabbitmq-server/commit/3b5c441b78e02774083d67f9a452b4a3a1c02214))
+* Remove a couple of sentences that may be slightly misleading now ([`e45fe1e8e`](https://github.com/rabbitmq/rabbitmq-server/commit/e45fe1e8e3f3c054c255b71ea73cd3ed18c9db4b))
+* Idempotent binding removal ([`d2e79c87a`](https://github.com/rabbitmq/rabbitmq-server/commit/d2e79c87ab15d3258cc13840bcdb2e87d72097a9))
+* Don't error when a queue that's being deleted has no bindings to remove ([`114eab57b`](https://github.com/rabbitmq/rabbitmq-server/commit/114eab57b0abb9e3c607f4885045b14e1a30f92e))
 * Move schema dir creation to the point it's going to be used. ([`671145dad`](https://github.com/rabbitmq/rabbitmq-server/commit/671145dad4c56e508d65fc53c246806251789bfe))
 * Remove typo ([`ecf000f87`](https://github.com/rabbitmq/rabbitmq-server/commit/ecf000f87e4de272f2610cec382743c033c80b39))
 * Add extension to default advanced config file name on windows ([`211ee2eec`](https://github.com/rabbitmq/rabbitmq-server/commit/211ee2eec98cca75e7bf2ff51fc8d6bef202eece))
@@ -50,6 +54,21 @@ Commits since `v3.7.8-rc.3`:
 
 Commits since `v3.7.8-rc.3`:
 
+* Make chi squared test an observation we log, not an assertion ([`787bb0c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/787bb0c3e7cdb8f0b14647b40ab9f87e5f7516dd))
+* Remove table locking ([`ef61d8f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ef61d8f8ed62c796592ec8880a5dec4a2f95c838))
+* Create a new map with the updated buckets ([`3c86e92`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3c86e922c17f3af5eb499fe5af86ec946b10697c))
+* Update git-commit-msgs link ([`151309a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/151309a27f767f3dc55aa04ed77653daa727cc96))
+* Use only a subset of queues in routing tests ([`139f374`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/139f374394483a60af0077c6e6f05a8212b8e410))
+* Commit a new header file ([`0f7b017`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0f7b017fc89a3a403294d707bf18cde7c4723e3b))
+* More tests, more idempotent binding management operations ([`29cf633`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/29cf633f8c946aa2797cf6baf618bb34983d7994))
+* Store hash ring state in a single table ([`1c1e4c9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1c1e4c9d614be7ae4713e93e7649a42a2a1eb975))
+* Ignore debug/* ([`d00d8b2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d00d8b22fc1ea78cc7d0de21bec30fb2c49f5cd8))
+* Explain ([`ebc1432`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ebc143200ca220b51a637f8df1cef1c69cabf760))
+* Update bucket numbers for each queue just once ([`ffdf916`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ffdf9160a51b153a617e41a113262c6512296d35))
+* WIP More hash ring management fixes ([`e7a9945`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e7a99452ac8d962651134de063a9d2283c5faec6))
+* Comments ([`a8c9a15`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a8c9a151ecb0d2bb86525af65d8d97961e3f5887))
+* WIP: Hash ring management fixes ([`d5ee06d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d5ee06d0e834e5e44c8eba165997fb481c436c80))
+* Correct a PR template typo ([`4136372`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/413637215220141ec77c544956fdfb24f268534a))
 * Link to the examples directory ([`eca9821`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/eca9821c727b800fe5f1f96102d27e0734fc931e))
 * Examples: correct plugin repo links ([`9a7969b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9a7969b2108e940937a6de64e43440957eca4155))
 * Minor README improvements ([`cc69ee6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cc69ee6a2fae4c3cb0943f7bee6323f2d6e94c5a))
@@ -104,10 +123,31 @@ Commits since `v3.7.8-rc.3`:
 * Include stream handlers into debug log message ([`291ffa1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/291ffa1fae3bf41e873e8e3a740eba79e6d0fb68))
 * Replace compress option by cowboy_compress_h ([`10e0f3f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/10e0f3f8e9ee687c6bc537a4b0bc541e6ac0ef39))
 
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.8-rc.3`:
+
+* Make sure listener has a port even if it's not provided in the config ([`3118fa72`](https://github.com/rabbitmq/rabbitmq-management/commit/3118fa7256a15d944191cdfe2dbe3aa59f7fc94b))
+
+## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
+
+Commits since `v3.7.8-rc.3`:
+
+* One more config schema test case ([`4ffed1e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4ffed1e59cb411fd0f047be9e23fd72f279b19fb))
+* Retrieve ws path from config ([`f8ae558`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f8ae558c5903706b04d7406b6a006304c993a8ce))
+
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `v3.7.8-rc.3`:
+
+* Make WebSocket endpoint configurable ([`93a25c4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/93a25c421182dcddf2ad37070efeb155c4804f24))
+
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
 Commits since `v3.7.8-rc.3`:
 
+* debian/control: Mark Erlang 22+ as incompatible ([`3d679fa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3d679fa50f8d5c53f458fe78f6c65f63d07fcc33))
+* debian/control: Replace erlang-nox by "leaf" packages ([`10a008d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/10a008dde1bb00abd8c90e7830791ac1e059d6fb))
 * Revert "Change to 2750" ([`9134832`](https://github.com/rabbitmq/rabbitmq-server-release/commit/91348322f58c8caa8fa5c3cf98f15c4329fda059))
 * scripts/rabbitmq-server-ha.ocf: Fix comment to be consistent with `master` ([`844f4aa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/844f4aa9884a66ac7cc34b6140bc5115fbf9d2f5))
 * packaging/standalone/Makefile: Copy `no_dot_erlang.boot` to the package ([`73b49af`](https://github.com/rabbitmq/rabbitmq-server-release/commit/73b49afb28ca3ee2a54bdbaad54a8e7e1d72f829))
@@ -126,6 +166,10 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Update git-commit-msgs link ([`3b5c441b7`](https://github.com/rabbitmq/rabbitmq-server/commit/3b5c441b78e02774083d67f9a452b4a3a1c02214))
+* Remove a couple of sentences that may be slightly misleading now ([`e45fe1e8e`](https://github.com/rabbitmq/rabbitmq-server/commit/e45fe1e8e3f3c054c255b71ea73cd3ed18c9db4b))
+* Idempotent binding removal ([`d2e79c87a`](https://github.com/rabbitmq/rabbitmq-server/commit/d2e79c87ab15d3258cc13840bcdb2e87d72097a9))
+* Don't error when a queue that's being deleted has no bindings to remove ([`114eab57b`](https://github.com/rabbitmq/rabbitmq-server/commit/114eab57b0abb9e3c607f4885045b14e1a30f92e))
 * Move schema dir creation to the point it's going to be used. ([`671145dad`](https://github.com/rabbitmq/rabbitmq-server/commit/671145dad4c56e508d65fc53c246806251789bfe))
 * Remove typo ([`ecf000f87`](https://github.com/rabbitmq/rabbitmq-server/commit/ecf000f87e4de272f2610cec382743c033c80b39))
 * Add extension to default advanced config file name on windows ([`211ee2eec`](https://github.com/rabbitmq/rabbitmq-server/commit/211ee2eec98cca75e7bf2ff51fc8d6bef202eece))
@@ -201,6 +245,21 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Make chi squared test an observation we log, not an assertion ([`787bb0c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/787bb0c3e7cdb8f0b14647b40ab9f87e5f7516dd))
+* Remove table locking ([`ef61d8f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ef61d8f8ed62c796592ec8880a5dec4a2f95c838))
+* Create a new map with the updated buckets ([`3c86e92`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3c86e922c17f3af5eb499fe5af86ec946b10697c))
+* Update git-commit-msgs link ([`151309a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/151309a27f767f3dc55aa04ed77653daa727cc96))
+* Use only a subset of queues in routing tests ([`139f374`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/139f374394483a60af0077c6e6f05a8212b8e410))
+* Commit a new header file ([`0f7b017`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0f7b017fc89a3a403294d707bf18cde7c4723e3b))
+* More tests, more idempotent binding management operations ([`29cf633`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/29cf633f8c946aa2797cf6baf618bb34983d7994))
+* Store hash ring state in a single table ([`1c1e4c9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1c1e4c9d614be7ae4713e93e7649a42a2a1eb975))
+* Ignore debug/* ([`d00d8b2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d00d8b22fc1ea78cc7d0de21bec30fb2c49f5cd8))
+* Explain ([`ebc1432`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ebc143200ca220b51a637f8df1cef1c69cabf760))
+* Update bucket numbers for each queue just once ([`ffdf916`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ffdf9160a51b153a617e41a113262c6512296d35))
+* WIP More hash ring management fixes ([`e7a9945`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e7a99452ac8d962651134de063a9d2283c5faec6))
+* Comments ([`a8c9a15`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a8c9a151ecb0d2bb86525af65d8d97961e3f5887))
+* WIP: Hash ring management fixes ([`d5ee06d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d5ee06d0e834e5e44c8eba165997fb481c436c80))
+* Correct a PR template typo ([`4136372`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/413637215220141ec77c544956fdfb24f268534a))
 * Link to the examples directory ([`eca9821`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/eca9821c727b800fe5f1f96102d27e0734fc931e))
 * Examples: correct plugin repo links ([`9a7969b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9a7969b2108e940937a6de64e43440957eca4155))
 * Minor README improvements ([`cc69ee6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cc69ee6a2fae4c3cb0943f7bee6323f2d6e94c5a))
@@ -285,6 +344,7 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Make sure listener has a port even if it's not provided in the config ([`3118fa72`](https://github.com/rabbitmq/rabbitmq-management/commit/3118fa7256a15d944191cdfe2dbe3aa59f7fc94b))
 * Expose more Cowboy listener options in Cuttlefish schema ([`4616881c`](https://github.com/rabbitmq/rabbitmq-management/commit/4616881cee703f6f6227efbbb469c52461717f8f))
 * Expose more Cowboy listener options in Cuttlefish schema ([`83acc51e`](https://github.com/rabbitmq/rabbitmq-management/commit/83acc51e79b6f367cff3b5e9a6b422a1834c7ab9))
 * Expose more Cowboy listeners in Cuttlefish schema (WIP) ([`53c42f32`](https://github.com/rabbitmq/rabbitmq-management/commit/53c42f32e2ea115a1183db3feaa6a5c0c2d92672))
@@ -310,6 +370,19 @@ Commits since `v3.7.7`:
 * Prefix HTTP api calls with node with '/n/' to distinguish from the others ([`53953d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/53953d7117f0952b74f7426b2b5187cb2ef75f4b))
 * Include node in HTTP API and UI ([`ec82201`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ec8220133ae971fafa8360d8fadc4b6b2050072e))
 
+## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
+
+Commits since `v3.7.7`:
+
+* One more config schema test case ([`4ffed1e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4ffed1e59cb411fd0f047be9e23fd72f279b19fb))
+* Retrieve ws path from config ([`f8ae558`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f8ae558c5903706b04d7406b6a006304c993a8ce))
+
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `v3.7.7`:
+
+* Make WebSocket endpoint configurable ([`93a25c4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/93a25c421182dcddf2ad37070efeb155c4804f24))
+
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
 Commits since `v3.7.7`:
@@ -328,6 +401,8 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* debian/control: Mark Erlang 22+ as incompatible ([`3d679fa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3d679fa50f8d5c53f458fe78f6c65f63d07fcc33))
+* debian/control: Replace erlang-nox by "leaf" packages ([`10a008d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/10a008dde1bb00abd8c90e7830791ac1e059d6fb))
 * Revert "Change to 2750" ([`9134832`](https://github.com/rabbitmq/rabbitmq-server-release/commit/91348322f58c8caa8fa5c3cf98f15c4329fda059))
 * scripts/rabbitmq-server-ha.ocf: Fix comment to be consistent with `master` ([`844f4aa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/844f4aa9884a66ac7cc34b6140bc5115fbf9d2f5))
 * packaging/standalone/Makefile: Copy `no_dot_erlang.boot` to the package ([`73b49af`](https://github.com/rabbitmq/rabbitmq-server-release/commit/73b49afb28ca3ee2a54bdbaad54a8e7e1d72f829))
