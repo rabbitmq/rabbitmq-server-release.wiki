@@ -866,6 +866,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Add tests for /cli & /api redirects ([`d1377cc8`](https://github.com/rabbitmq/rabbitmq-management/commit/d1377cc85dac658f93420c4ed0061e8851858739))
+* Use redirects for /api and /cli ([`90056562`](https://github.com/rabbitmq/rabbitmq-management/commit/900565624e012f9a6c65b46025ae51d9ef6f5d21))
+* Use the base tag so that rabbitmqadmin href is built correctly ([`024a8873`](https://github.com/rabbitmq/rabbitmq-management/commit/024a88730715998bb804fab65ddb75678c2eb53d))
+* Use absolute link for rabbitmqadmin ([`12669133`](https://github.com/rabbitmq/rabbitmq-management/commit/12669133ade3e5cb803c24d188641fa6772fdf7c))
 * Make sure listener has a port even if it's not provided in the config ([`9e08e1c2`](https://github.com/rabbitmq/rabbitmq-management/commit/9e08e1c285789ee95d5312df873382f4b78b6805))
 * Update git-commit-msgs link ([`5a02e318`](https://github.com/rabbitmq/rabbitmq-management/commit/5a02e3185e7126026b0447f0d415a7e939777672))
 * Update rabbitmq-components.mk ([`5ec21d18`](https://github.com/rabbitmq/rabbitmq-management/commit/5ec21d188bca010ad61655dd4b791b1df5b6615e))
@@ -2263,6 +2267,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Add tests for /cli & /api redirects ([`d1377cc8`](https://github.com/rabbitmq/rabbitmq-management/commit/d1377cc85dac658f93420c4ed0061e8851858739))
+* Use redirects for /api and /cli ([`90056562`](https://github.com/rabbitmq/rabbitmq-management/commit/900565624e012f9a6c65b46025ae51d9ef6f5d21))
+* Use the base tag so that rabbitmqadmin href is built correctly ([`024a8873`](https://github.com/rabbitmq/rabbitmq-management/commit/024a88730715998bb804fab65ddb75678c2eb53d))
+* Use absolute link for rabbitmqadmin ([`12669133`](https://github.com/rabbitmq/rabbitmq-management/commit/12669133ade3e5cb803c24d188641fa6772fdf7c))
 * Make sure listener has a port even if it's not provided in the config ([`9e08e1c2`](https://github.com/rabbitmq/rabbitmq-management/commit/9e08e1c285789ee95d5312df873382f4b78b6805))
 * Update git-commit-msgs link ([`5a02e318`](https://github.com/rabbitmq/rabbitmq-management/commit/5a02e3185e7126026b0447f0d415a7e939777672))
 * Update rabbitmq-components.mk ([`5ec21d18`](https://github.com/rabbitmq/rabbitmq-management/commit/5ec21d188bca010ad61655dd4b791b1df5b6615e))
