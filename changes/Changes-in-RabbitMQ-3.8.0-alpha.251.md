@@ -60,6 +60,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Format errors and warnings with regard to config files in a manner similar to lager ([`11915db3b`](https://github.com/rabbitmq/rabbitmq-server/commit/11915db3bad8f9d226e4a1c443d4e971e624389d))
 * Fix a potential badmatch error ([`e0eaae0a2`](https://github.com/rabbitmq/rabbitmq-server/commit/e0eaae0a25145aea260e225616a254bd1b2ed6ab))
 * Move schema dir creation to the point it's going to be used. ([`b21eacf62`](https://github.com/rabbitmq/rabbitmq-server/commit/b21eacf62975bc18250dece13bb5f24c2bd147d8))
 * Remove a couple of sentences that may be slightly misleading now ([`98040f6e8`](https://github.com/rabbitmq/rabbitmq-server/commit/98040f6e8b9142baae025cf904289e61d7e6d7af))
@@ -1460,6 +1461,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Format errors and warnings with regard to config files in a manner similar to lager ([`11915db3b`](https://github.com/rabbitmq/rabbitmq-server/commit/11915db3bad8f9d226e4a1c443d4e971e624389d))
 * Fix a potential badmatch error ([`e0eaae0a2`](https://github.com/rabbitmq/rabbitmq-server/commit/e0eaae0a25145aea260e225616a254bd1b2ed6ab))
 * Move schema dir creation to the point it's going to be used. ([`b21eacf62`](https://github.com/rabbitmq/rabbitmq-server/commit/b21eacf62975bc18250dece13bb5f24c2bd147d8))
 * Remove a couple of sentences that may be slightly misleading now ([`98040f6e8`](https://github.com/rabbitmq/rabbitmq-server/commit/98040f6e8b9142baae025cf904289e61d7e6d7af))
