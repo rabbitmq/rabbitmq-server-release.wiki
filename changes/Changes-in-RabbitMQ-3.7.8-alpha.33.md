@@ -10,6 +10,7 @@ Commits since `v3.7.8-rc.3`:
 
 Commits since `v3.7.8-rc.3`:
 
+* Format errors and warnings with regard to config files in a manner similar to lager ([`45f4c249a`](https://github.com/rabbitmq/rabbitmq-server/commit/45f4c249acbb59f701e53d3f5270ab4976be4a8b))
 * Merge pull request #1694 from rabbitmq/lrb-fix-badmatch-file-extension ([`9cca5a7dc`](https://github.com/rabbitmq/rabbitmq-server/commit/9cca5a7dc5846fb8eecf2c0743f2ee6dc1a3864a))
 * Update git-commit-msgs link ([`3b5c441b7`](https://github.com/rabbitmq/rabbitmq-server/commit/3b5c441b78e02774083d67f9a452b4a3a1c02214))
 * Remove a couple of sentences that may be slightly misleading now ([`e45fe1e8e`](https://github.com/rabbitmq/rabbitmq-server/commit/e45fe1e8e3f3c054c255b71ea73cd3ed18c9db4b))
@@ -128,6 +129,10 @@ Commits since `v3.7.8-rc.3`:
 
 Commits since `v3.7.8-rc.3`:
 
+* Add tests for /cli & /api redirects ([`9f070250`](https://github.com/rabbitmq/rabbitmq-management/commit/9f070250218160608a967381ad9e99c8e0379d2b))
+* Use redirects for /api and /cli ([`24b28d31`](https://github.com/rabbitmq/rabbitmq-management/commit/24b28d311ad98231584f0656224b965a42001098))
+* Use the base tag so that rabbitmqadmin href is built correctly ([`e09ac3c7`](https://github.com/rabbitmq/rabbitmq-management/commit/e09ac3c7f8c542ba8fb7e3bfc337768204748d2c))
+* Use absolute link for rabbitmqadmin ([`937a354a`](https://github.com/rabbitmq/rabbitmq-management/commit/937a354ab8b0d90c89d5730ae7a956bcdf84c243))
 * Make sure listener has a port even if it's not provided in the config ([`3118fa72`](https://github.com/rabbitmq/rabbitmq-management/commit/3118fa7256a15d944191cdfe2dbe3aa59f7fc94b))
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
@@ -173,6 +178,7 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Format errors and warnings with regard to config files in a manner similar to lager ([`45f4c249a`](https://github.com/rabbitmq/rabbitmq-server/commit/45f4c249acbb59f701e53d3f5270ab4976be4a8b))
 * Merge pull request #1694 from rabbitmq/lrb-fix-badmatch-file-extension ([`9cca5a7dc`](https://github.com/rabbitmq/rabbitmq-server/commit/9cca5a7dc5846fb8eecf2c0743f2ee6dc1a3864a))
 * Update git-commit-msgs link ([`3b5c441b7`](https://github.com/rabbitmq/rabbitmq-server/commit/3b5c441b78e02774083d67f9a452b4a3a1c02214))
 * Remove a couple of sentences that may be slightly misleading now ([`e45fe1e8e`](https://github.com/rabbitmq/rabbitmq-server/commit/e45fe1e8e3f3c054c255b71ea73cd3ed18c9db4b))
@@ -352,6 +358,10 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Add tests for /cli & /api redirects ([`9f070250`](https://github.com/rabbitmq/rabbitmq-management/commit/9f070250218160608a967381ad9e99c8e0379d2b))
+* Use redirects for /api and /cli ([`24b28d31`](https://github.com/rabbitmq/rabbitmq-management/commit/24b28d311ad98231584f0656224b965a42001098))
+* Use the base tag so that rabbitmqadmin href is built correctly ([`e09ac3c7`](https://github.com/rabbitmq/rabbitmq-management/commit/e09ac3c7f8c542ba8fb7e3bfc337768204748d2c))
+* Use absolute link for rabbitmqadmin ([`937a354a`](https://github.com/rabbitmq/rabbitmq-management/commit/937a354ab8b0d90c89d5730ae7a956bcdf84c243))
 * Make sure listener has a port even if it's not provided in the config ([`3118fa72`](https://github.com/rabbitmq/rabbitmq-management/commit/3118fa7256a15d944191cdfe2dbe3aa59f7fc94b))
 * Expose more Cowboy listener options in Cuttlefish schema ([`4616881c`](https://github.com/rabbitmq/rabbitmq-management/commit/4616881cee703f6f6227efbbb469c52461717f8f))
 * Expose more Cowboy listener options in Cuttlefish schema ([`83acc51e`](https://github.com/rabbitmq/rabbitmq-management/commit/83acc51e79b6f367cff3b5e9a6b422a1834c7ab9))
