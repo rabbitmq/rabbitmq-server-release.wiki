@@ -1324,6 +1324,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Simplify ([`017e7d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/017e7d4658d885090fd812a33ad27aee86796122))
+* Whitespace, add a couple tests for cluster name with slash ([`a21c36a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a21c36afefad44e1735913560c552e85793544b6))
+* Handle keys for which node name extraction returned an error ([`99d9595`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/99d95955dab39e01ca2c0476f8f86f58c052b46e))
+* Extract node name from a /nodes/{name} sequence ([`7fded1e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7fded1efc18c053da88b450ff3bb48918d253ccf))
+* Failing tests for #14 ([`920947a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/920947a4ac57a5d95fc0541f9c1d64b6a7bec4d8))
 * Update rabbitmq-components.mk ([`7f28fc9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7f28fc9c011bfc7653415d1e8ffa68ff42d34571))
 * Update rabbitmq-components.mk ([`a759335`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a759335f16fa07eff6377b119f1198411b186c85))
 * Be explicit about supported etcd versions ([`29673de`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/29673de680b2a9e6db9a07462d81032604af5f8a))
@@ -2727,6 +2732,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Simplify ([`017e7d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/017e7d4658d885090fd812a33ad27aee86796122))
+* Whitespace, add a couple tests for cluster name with slash ([`a21c36a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a21c36afefad44e1735913560c552e85793544b6))
+* Handle keys for which node name extraction returned an error ([`99d9595`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/99d95955dab39e01ca2c0476f8f86f58c052b46e))
+* Extract node name from a /nodes/{name} sequence ([`7fded1e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7fded1efc18c053da88b450ff3bb48918d253ccf))
+* Failing tests for #14 ([`920947a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/920947a4ac57a5d95fc0541f9c1d64b6a7bec4d8))
 * Update rabbitmq-components.mk ([`7f28fc9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7f28fc9c011bfc7653415d1e8ffa68ff42d34571))
 * Update rabbitmq-components.mk ([`a759335`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a759335f16fa07eff6377b119f1198411b186c85))
 * Be explicit about supported etcd versions ([`29673de`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/29673de680b2a9e6db9a07462d81032604af5f8a))
