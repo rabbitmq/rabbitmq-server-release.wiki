@@ -154,6 +154,15 @@ Commits since `v3.7.8-rc.3`:
 
 * Make WebSocket endpoint configurable ([`93a25c4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/93a25c421182dcddf2ad37070efeb155c4804f24))
 
+## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
+
+Commits since `v3.7.8-rc.3`:
+
+* Simplify ([`574a4a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/574a4a3cdac1631d7a35363de0a007a0ef0a83cc))
+* Whitespace, add a couple tests for cluster name with slash ([`87ba0ae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/87ba0ae41728eadd6f041c1a2a3a5fa2b7536b53))
+* Extract node name from a /nodes/{name} sequence ([`01ab0ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/01ab0ec8d05366fb826b7d5edd1d31eeed43a0fa))
+* Failing tests for #14 ([`286941b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/286941b9cc85a9f345d362d90ea7315c1ba1b9a6))
+
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
 Commits since `v3.7.8-rc.3`:
@@ -419,6 +428,10 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Simplify ([`574a4a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/574a4a3cdac1631d7a35363de0a007a0ef0a83cc))
+* Whitespace, add a couple tests for cluster name with slash ([`87ba0ae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/87ba0ae41728eadd6f041c1a2a3a5fa2b7536b53))
+* Extract node name from a /nodes/{name} sequence ([`01ab0ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/01ab0ec8d05366fb826b7d5edd1d31eeed43a0fa))
+* Failing tests for #14 ([`286941b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/286941b9cc85a9f345d362d90ea7315c1ba1b9a6))
 * Be explicit about supported etcd versions ([`c122ac9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c122ac9f6365d0cbe16f0a9b6b083315eeac0162))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
