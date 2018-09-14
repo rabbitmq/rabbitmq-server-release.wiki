@@ -118,6 +118,15 @@ Commits since `v3.7.8-rc.3`:
 
 * Session flag must be calculated before declaring the queue ([`abf1850`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/abf185083cb2f8d17b7b4c0bae6f10fdc2428897))
 
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
+
+Commits since `v3.7.8-rc.3`:
+
+* Explain why each group uses a dedicated node ([`747e7cb`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/747e7cb0567788da0315651163b0e4b4de5e2ecf))
+* Start a node per test group ([`9333b81`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9333b81ee2eae901fc4c3ff526127d89779a2887))
+* Don't assert on function name ([`c129230`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c129230d8740da38b40829ff2609c56130e7c70f))
+* Tear down whitelisted certificate dir between group runs ([`9eb59ba`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9eb59ba7cf2a33d3d2df651a860e8d07e94cf696))
+
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
 Commits since `v3.7.8-rc.3`:
@@ -347,6 +356,15 @@ Commits since `v3.7.7`:
 * Add rabbit_stomp_connection_info module ([`a1ea5d9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a1ea5d90786fc459ff4f3424844b49853446dc84))
 * Python test suite: compatibility with Python 3.5+ ([`93b0677`](https://github.com/rabbitmq/rabbitmq-stomp/commit/93b06771123b64bfcf26cd184054086f246439e9))
 * Don't await a logger process that won't ever be started on OTP 21 ([`b6e1c19`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b6e1c193e7831bd0b83fdb2388a4a58e722dd328))
+
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
+
+Commits since `v3.7.7`:
+
+* Explain why each group uses a dedicated node ([`747e7cb`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/747e7cb0567788da0315651163b0e4b4de5e2ecf))
+* Start a node per test group ([`9333b81`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9333b81ee2eae901fc4c3ff526127d89779a2887))
+* Don't assert on function name ([`c129230`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c129230d8740da38b40829ff2609c56130e7c70f))
+* Tear down whitelisted certificate dir between group runs ([`9eb59ba`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9eb59ba7cf2a33d3d2df651a860e8d07e94cf696))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
