@@ -10,6 +10,9 @@ Commits since `v3.7.8-rc.3`:
 
 Commits since `v3.7.8-rc.3`:
 
+* Clarify ([`2fb786d89`](https://github.com/rabbitmq/rabbitmq-server/commit/2fb786d892a848d9318182524c66ed594ce7b66f))
+* Combine two clauses here ([`31e2d8027`](https://github.com/rabbitmq/rabbitmq-server/commit/31e2d8027ccaa0e64a6ea1c9dc6e060e11838a24))
+* Make pg_local:member_died/2 more resilient ([`2288f5448`](https://github.com/rabbitmq/rabbitmq-server/commit/2288f544857ef49cbde43bbf60f635ba873d784c))
 * Format errors and warnings with regard to config files in a manner similar to lager ([`45f4c249a`](https://github.com/rabbitmq/rabbitmq-server/commit/45f4c249acbb59f701e53d3f5270ab4976be4a8b))
 * Merge pull request #1694 from rabbitmq/lrb-fix-badmatch-file-extension ([`9cca5a7dc`](https://github.com/rabbitmq/rabbitmq-server/commit/9cca5a7dc5846fb8eecf2c0743f2ee6dc1a3864a))
 * Update git-commit-msgs link ([`3b5c441b7`](https://github.com/rabbitmq/rabbitmq-server/commit/3b5c441b78e02774083d67f9a452b4a3a1c02214))
@@ -176,6 +179,8 @@ Commits since `v3.7.8-rc.3`:
 
 Commits since `v3.7.8-rc.3`:
 
+* Use 32768 as the default open files limit ([`62b6b36`](https://github.com/rabbitmq/rabbitmq-server-release/commit/62b6b366455e7bf00b82ed6112fa14dd7e7df12d))
+* Merge pull request #86 from rabbitmq/rabbitmq-server-release-85 ([`4d24bd0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4d24bd0156d190d995d5937b1aa8a1d6f0cdf3f3))
 * debian/control: Mark Erlang 22+ as incompatible ([`3d679fa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3d679fa50f8d5c53f458fe78f6c65f63d07fcc33))
 * debian/control: Replace erlang-nox by "leaf" packages ([`10a008d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/10a008dde1bb00abd8c90e7830791ac1e059d6fb))
 * Revert "Change to 2750" ([`9134832`](https://github.com/rabbitmq/rabbitmq-server-release/commit/91348322f58c8caa8fa5c3cf98f15c4329fda059))
@@ -196,6 +201,9 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Clarify ([`2fb786d89`](https://github.com/rabbitmq/rabbitmq-server/commit/2fb786d892a848d9318182524c66ed594ce7b66f))
+* Combine two clauses here ([`31e2d8027`](https://github.com/rabbitmq/rabbitmq-server/commit/31e2d8027ccaa0e64a6ea1c9dc6e060e11838a24))
+* Make pg_local:member_died/2 more resilient ([`2288f5448`](https://github.com/rabbitmq/rabbitmq-server/commit/2288f544857ef49cbde43bbf60f635ba873d784c))
 * Format errors and warnings with regard to config files in a manner similar to lager ([`45f4c249a`](https://github.com/rabbitmq/rabbitmq-server/commit/45f4c249acbb59f701e53d3f5270ab4976be4a8b))
 * Merge pull request #1694 from rabbitmq/lrb-fix-badmatch-file-extension ([`9cca5a7dc`](https://github.com/rabbitmq/rabbitmq-server/commit/9cca5a7dc5846fb8eecf2c0743f2ee6dc1a3864a))
 * Update git-commit-msgs link ([`3b5c441b7`](https://github.com/rabbitmq/rabbitmq-server/commit/3b5c441b78e02774083d67f9a452b4a3a1c02214))
@@ -456,6 +464,8 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Use 32768 as the default open files limit ([`62b6b36`](https://github.com/rabbitmq/rabbitmq-server-release/commit/62b6b366455e7bf00b82ed6112fa14dd7e7df12d))
+* Merge pull request #86 from rabbitmq/rabbitmq-server-release-85 ([`4d24bd0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4d24bd0156d190d995d5937b1aa8a1d6f0cdf3f3))
 * debian/control: Mark Erlang 22+ as incompatible ([`3d679fa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3d679fa50f8d5c53f458fe78f6c65f63d07fcc33))
 * debian/control: Replace erlang-nox by "leaf" packages ([`10a008d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/10a008dde1bb00abd8c90e7830791ac1e059d6fb))
 * Revert "Change to 2750" ([`9134832`](https://github.com/rabbitmq/rabbitmq-server-release/commit/91348322f58c8caa8fa5c3cf98f15c4329fda059))
