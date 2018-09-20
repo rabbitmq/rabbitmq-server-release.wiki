@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.8-rc.3
+# Changes since RabbitMQ 3.7.8-rc.4
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -139,13 +139,9 @@ Commits since `v3.7.8-rc.3`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.7.8-rc.3`:
+Commits since `v3.7.8-rc.4`:
 
-* Add tests for /cli & /api redirects ([`9f070250`](https://github.com/rabbitmq/rabbitmq-management/commit/9f070250218160608a967381ad9e99c8e0379d2b))
-* Use redirects for /api and /cli ([`24b28d31`](https://github.com/rabbitmq/rabbitmq-management/commit/24b28d311ad98231584f0656224b965a42001098))
-* Use the base tag so that rabbitmqadmin href is built correctly ([`e09ac3c7`](https://github.com/rabbitmq/rabbitmq-management/commit/e09ac3c7f8c542ba8fb7e3bfc337768204748d2c))
-* Use absolute link for rabbitmqadmin ([`937a354a`](https://github.com/rabbitmq/rabbitmq-management/commit/937a354ab8b0d90c89d5730ae7a956bcdf84c243))
-* Make sure listener has a port even if it's not provided in the config ([`3118fa72`](https://github.com/rabbitmq/rabbitmq-management/commit/3118fa7256a15d944191cdfe2dbe3aa59f7fc94b))
+* Ensure that login success clears a warn popup ([`13c69d15`](https://github.com/rabbitmq/rabbitmq-management/commit/13c69d1579f0e111d3485c4a73fd974f7575f170))
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
@@ -174,19 +170,6 @@ Commits since `v3.7.8-rc.3`:
 * Whitespace, add a couple tests for cluster name with slash ([`87ba0ae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/87ba0ae41728eadd6f041c1a2a3a5fa2b7536b53))
 * Extract node name from a /nodes/{name} sequence ([`01ab0ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/01ab0ec8d05366fb826b7d5edd1d31eeed43a0fa))
 * Failing tests for #14 ([`286941b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/286941b9cc85a9f345d362d90ea7315c1ba1b9a6))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.8-rc.3`:
-
-* Use 32768 as the default open files limit ([`62b6b36`](https://github.com/rabbitmq/rabbitmq-server-release/commit/62b6b366455e7bf00b82ed6112fa14dd7e7df12d))
-* Merge pull request #86 from rabbitmq/rabbitmq-server-release-85 ([`4d24bd0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4d24bd0156d190d995d5937b1aa8a1d6f0cdf3f3))
-* debian/control: Mark Erlang 22+ as incompatible ([`3d679fa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3d679fa50f8d5c53f458fe78f6c65f63d07fcc33))
-* debian/control: Replace erlang-nox by "leaf" packages ([`10a008d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/10a008dde1bb00abd8c90e7830791ac1e059d6fb))
-* Revert "Change to 2750" ([`9134832`](https://github.com/rabbitmq/rabbitmq-server-release/commit/91348322f58c8caa8fa5c3cf98f15c4329fda059))
-* scripts/rabbitmq-server-ha.ocf: Fix comment to be consistent with `master` ([`844f4aa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/844f4aa9884a66ac7cc34b6140bc5115fbf9d2f5))
-* packaging/standalone/Makefile: Copy `no_dot_erlang.boot` to the package ([`73b49af`](https://github.com/rabbitmq/rabbitmq-server-release/commit/73b49afb28ca3ee2a54bdbaad54a8e7e1d72f829))
-* upgrade: Testsuite was moved to rabbitmq-ci ([`a9bf1e2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a9bf1e26913efea91d2aed669eb2e934ef4a96b5))
 
 # Changes since RabbitMQ 3.7.7
 
@@ -393,6 +376,7 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Ensure that login success clears a warn popup ([`13c69d15`](https://github.com/rabbitmq/rabbitmq-management/commit/13c69d1579f0e111d3485c4a73fd974f7575f170))
 * Add tests for /cli & /api redirects ([`9f070250`](https://github.com/rabbitmq/rabbitmq-management/commit/9f070250218160608a967381ad9e99c8e0379d2b))
 * Use redirects for /api and /cli ([`24b28d31`](https://github.com/rabbitmq/rabbitmq-management/commit/24b28d311ad98231584f0656224b965a42001098))
 * Use the base tag so that rabbitmqadmin href is built correctly ([`e09ac3c7`](https://github.com/rabbitmq/rabbitmq-management/commit/e09ac3c7f8c542ba8fb7e3bfc337768204748d2c))
@@ -464,6 +448,7 @@ Commits since `v3.7.7`:
 
 Commits since `v3.7.7`:
 
+* Add package changelog entries for 3.7.8-rc.4 ([`43c7b06`](https://github.com/rabbitmq/rabbitmq-server-release/commit/43c7b06febc60d6df9a42f9922526f568f46005c))
 * Use 32768 as the default open files limit ([`62b6b36`](https://github.com/rabbitmq/rabbitmq-server-release/commit/62b6b366455e7bf00b82ed6112fa14dd7e7df12d))
 * Merge pull request #86 from rabbitmq/rabbitmq-server-release-85 ([`4d24bd0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4d24bd0156d190d995d5937b1aa8a1d6f0cdf3f3))
 * debian/control: Mark Erlang 22+ as incompatible ([`3d679fa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3d679fa50f8d5c53f458fe78f6c65f63d07fcc33))
