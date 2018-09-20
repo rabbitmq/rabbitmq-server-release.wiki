@@ -4,6 +4,7 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* rabbit_pbe: Mark AES-CCM as unsupported ([`b1dd294`](https://github.com/rabbitmq/rabbitmq-common/commit/b1dd294e69e904caa8d2ead53ed3a8c1b15ee2b3))
 * rabbitmq-components.mk: Bump Ranch to 1.6.2 ([`3c2fc2c`](https://github.com/rabbitmq/rabbitmq-common/commit/3c2fc2c134a2f352cb37c5808dfa5806a10ebf22))
 * rabbit_pbe: Mark ChaCha20 as unsupported ([`9b67e2c`](https://github.com/rabbitmq/rabbitmq-common/commit/9b67e2c35efc6be99a8384d3f97879d39d5cfdd8))
 * rabbitmq-components.mk: Bump 3rd-party dependencies' pinning ([`fafba83`](https://github.com/rabbitmq/rabbitmq-common/commit/fafba8360a1dce0f390599b6a5a16c6bcf654134))
@@ -924,6 +925,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Ensure that login success clears a warn popup ([`f8770438`](https://github.com/rabbitmq/rabbitmq-management/commit/f87704386f64a2402b7f4594713402a09d921d1e))
 * Update rabbitmq-components.mk ([`9288d323`](https://github.com/rabbitmq/rabbitmq-management/commit/9288d3236bb266d3be079843230637bb632976bc))
 * Update rabbitmq-components.mk ([`eb9dd9af`](https://github.com/rabbitmq/rabbitmq-management/commit/eb9dd9af99f78ae30150801a074aa25fc57f3357))
 * Add tests for /cli & /api redirects ([`d1377cc8`](https://github.com/rabbitmq/rabbitmq-management/commit/d1377cc85dac658f93420c4ed0061e8851858739))
@@ -1502,6 +1504,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.4`:
 
+* rabbit_pbe: Mark AES-CCM as unsupported ([`b1dd294`](https://github.com/rabbitmq/rabbitmq-common/commit/b1dd294e69e904caa8d2ead53ed3a8c1b15ee2b3))
 * rabbitmq-components.mk: Bump Ranch to 1.6.2 ([`3c2fc2c`](https://github.com/rabbitmq/rabbitmq-common/commit/3c2fc2c134a2f352cb37c5808dfa5806a10ebf22))
 * rabbit_pbe: Mark ChaCha20 as unsupported ([`9b67e2c`](https://github.com/rabbitmq/rabbitmq-common/commit/9b67e2c35efc6be99a8384d3f97879d39d5cfdd8))
 * rabbitmq-components.mk: Bump 3rd-party dependencies' pinning ([`fafba83`](https://github.com/rabbitmq/rabbitmq-common/commit/fafba8360a1dce0f390599b6a5a16c6bcf654134))
@@ -2424,6 +2427,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Ensure that login success clears a warn popup ([`f8770438`](https://github.com/rabbitmq/rabbitmq-management/commit/f87704386f64a2402b7f4594713402a09d921d1e))
 * Update rabbitmq-components.mk ([`9288d323`](https://github.com/rabbitmq/rabbitmq-management/commit/9288d3236bb266d3be079843230637bb632976bc))
 * Update rabbitmq-components.mk ([`eb9dd9af`](https://github.com/rabbitmq/rabbitmq-management/commit/eb9dd9af99f78ae30150801a074aa25fc57f3357))
 * Add tests for /cli & /api redirects ([`d1377cc8`](https://github.com/rabbitmq/rabbitmq-management/commit/d1377cc85dac658f93420c4ed0061e8851858739))
