@@ -28,6 +28,8 @@ Commits since `rabbitmq_v3_6_16`:
 
 Commits since `rabbitmq_v3_6_16`:
 
+* packageing: Consider older releases in `update-changelog.sh` ([`4ce050e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4ce050efebc0b969bed5da6445b52c6676155aef))
+* debian/changelog: New entry to 3.6.16-2 ([`4d58f71`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4d58f71eff0523eb69cd46d61f31d5e308f81fef))
 * debian/control: Mark Erlang 21+ as incompatible ([`9c857f2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9c857f2bdf79193d2864dcef54dc49307d19699e))
 * debian/control: Replace erlang-nox by "leaf" packages ([`2182bd2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2182bd20d784def3e597b751a9ac05001022c11d))
 * debian/control: Remove package revision from version requirement ([`eb43f04`](https://github.com/rabbitmq/rabbitmq-server-release/commit/eb43f04cc1e061f76918c3d9c01b07ec1fb0efc3))
@@ -62,6 +64,8 @@ Commits since `rabbitmq_v3_6_16`:
 
 Commits since `rabbitmq_v3_6_16`:
 
+* packageing: Consider older releases in `update-changelog.sh` ([`4ce050e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4ce050efebc0b969bed5da6445b52c6676155aef))
+* debian/changelog: New entry to 3.6.16-2 ([`4d58f71`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4d58f71eff0523eb69cd46d61f31d5e308f81fef))
 * debian/control: Mark Erlang 21+ as incompatible ([`9c857f2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9c857f2bdf79193d2864dcef54dc49307d19699e))
 * debian/control: Replace erlang-nox by "leaf" packages ([`2182bd2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2182bd20d784def3e597b751a9ac05001022c11d))
 * debian/control: Remove package revision from version requirement ([`eb43f04`](https://github.com/rabbitmq/rabbitmq-server-release/commit/eb43f04cc1e061f76918c3d9c01b07ec1fb0efc3))
