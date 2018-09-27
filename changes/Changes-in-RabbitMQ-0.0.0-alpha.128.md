@@ -1312,6 +1312,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Ignore ping/pong Websocket frames ([`3c87422`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3c87422dc309ae4d9e91839ca1a73f48480a4f9d))
 * Update rabbitmq-components.mk ([`a4a100c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a4a100c44f36278450d19517b07540bfcafd1541))
 * Update rabbitmq-components.mk ([`e217728`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e2177286e58aec4d8999fbdeb9af65b82ade58fe))
 * One more config schema test case ([`f6d5034`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6d50347f62c243ed48a18f1cf086e0582bc0db2))
@@ -2980,6 +2981,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Ignore ping/pong Websocket frames ([`3c87422`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3c87422dc309ae4d9e91839ca1a73f48480a4f9d))
 * Update rabbitmq-components.mk ([`a4a100c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a4a100c44f36278450d19517b07540bfcafd1541))
 * Update rabbitmq-components.mk ([`e217728`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e2177286e58aec4d8999fbdeb9af65b82ade58fe))
 * One more config schema test case ([`f6d5034`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6d50347f62c243ed48a18f1cf086e0582bc0db2))
