@@ -4,6 +4,7 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* Add a few applications to PLT_APPS ([`f913248`](https://github.com/rabbitmq/rabbitmq-common/commit/f913248bf9699c8390aab6921ece09f2be0ac4cd))
 * Revert "Configure ra metrics handler" ([`aec9158`](https://github.com/rabbitmq/rabbitmq-common/commit/aec915837c811b425bce0eb93d908e81a4000333))
 * Configure ra metrics handler ([`1af5351`](https://github.com/rabbitmq/rabbitmq-common/commit/1af535134af43d72700a8b31f1d13332d0cf01ac))
 * remove quorum_mapping table ([`e228f26`](https://github.com/rabbitmq/rabbitmq-common/commit/e228f264b94d94f08f0f54bec3a5f1591c770c1a))
@@ -77,6 +78,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Update with ra API changes ([`c87313599`](https://github.com/rabbitmq/rabbitmq-server/commit/c8731359919e36e29228dac0487984cf3b9ba975))
 * rabbit_fifo fixes ([`8392d8850`](https://github.com/rabbitmq/rabbitmq-server/commit/8392d8850c7e097cecbec2a33ab4520572cae47c))
 * Renamings in line with ra API changes ([`9f3c5a344`](https://github.com/rabbitmq/rabbitmq-server/commit/9f3c5a34477ca98955d120cbe605f5a395295fd5))
 * Optimise quorum_queue test suite. ([`41a6fb1bd`](https://github.com/rabbitmq/rabbitmq-server/commit/41a6fb1bdd05f4745584117281b6f42d4edc900e))
@@ -1670,6 +1672,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.4`:
 
+* Add a few applications to PLT_APPS ([`f913248`](https://github.com/rabbitmq/rabbitmq-common/commit/f913248bf9699c8390aab6921ece09f2be0ac4cd))
 * Revert "Configure ra metrics handler" ([`aec9158`](https://github.com/rabbitmq/rabbitmq-common/commit/aec915837c811b425bce0eb93d908e81a4000333))
 * Configure ra metrics handler ([`1af5351`](https://github.com/rabbitmq/rabbitmq-common/commit/1af535134af43d72700a8b31f1d13332d0cf01ac))
 * remove quorum_mapping table ([`e228f26`](https://github.com/rabbitmq/rabbitmq-common/commit/e228f264b94d94f08f0f54bec3a5f1591c770c1a))
@@ -1744,6 +1747,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Update with ra API changes ([`c87313599`](https://github.com/rabbitmq/rabbitmq-server/commit/c8731359919e36e29228dac0487984cf3b9ba975))
 * rabbit_fifo fixes ([`8392d8850`](https://github.com/rabbitmq/rabbitmq-server/commit/8392d8850c7e097cecbec2a33ab4520572cae47c))
 * Renamings in line with ra API changes ([`9f3c5a344`](https://github.com/rabbitmq/rabbitmq-server/commit/9f3c5a34477ca98955d120cbe605f5a395295fd5))
 * Optimise quorum_queue test suite. ([`41a6fb1bd`](https://github.com/rabbitmq/rabbitmq-server/commit/41a6fb1bdd05f4745584117281b6f42d4edc900e))
