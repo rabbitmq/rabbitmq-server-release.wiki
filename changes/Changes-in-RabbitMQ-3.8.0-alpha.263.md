@@ -4,6 +4,8 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* rabbit_pbe: re-format NotSupportedByUs list ([`c0f3744`](https://github.com/rabbitmq/rabbitmq-common/commit/c0f37443647eed0ef25a7d7959fa480a3b6a4ae2))
+* rabbit_pbe: add function clauses to match sha3 hashes ([`f9230aa`](https://github.com/rabbitmq/rabbitmq-common/commit/f9230aa6ddf5ce5bc5596c4367d1fc566fc9db4e))
 * Improve error case if erl / erl.exe is not in PATH ([`1be1a1e`](https://github.com/rabbitmq/rabbitmq-common/commit/1be1a1e70561bdc9491b92603458df0e2ba07c2e))
 * rabbit_pbe: Mark AES-CCM as unsupported ([`b1dd294`](https://github.com/rabbitmq/rabbitmq-common/commit/b1dd294e69e904caa8d2ead53ed3a8c1b15ee2b3))
 * rabbitmq-components.mk: Bump Ranch to 1.6.2 ([`3c2fc2c`](https://github.com/rabbitmq/rabbitmq-common/commit/3c2fc2c134a2f352cb37c5808dfa5806a10ebf22))
@@ -66,6 +68,17 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* A testcase to verify confirms-rejects race condition fixed in 8b37501451d2ef66dbf16b62b84684b74157dcbc. ([`3ae27d2e5`](https://github.com/rabbitmq/rabbitmq-server/commit/3ae27d2e5a0128c65d1e1312a23ef72103298e9a))
+* plugins_dist_dir/0 => plugins_dir/0 ([`fcee3472d`](https://github.com/rabbitmq/rabbitmq-server/commit/fcee3472db31170be67c9a177a5557ecc00dc4be))
+* removed TODO ([`08075cf6c`](https://github.com/rabbitmq/rabbitmq-server/commit/08075cf6c7a86eda49b18b94d00d81ad05fc6273))
+* Fix min function to lists:min instead of erlang:min. ([`4e2dc488a`](https://github.com/rabbitmq/rabbitmq-server/commit/4e2dc488a74cb73f0edede65c0d9d2dbeca28971))
+* Don't force -q in rabbitmq-plugins ([`46ea6c74e`](https://github.com/rabbitmq/rabbitmq-server/commit/46ea6c74e21f0b58a59292ae4da0b3fdf47dcf86))
+* Naming; use erlang:min/2 instead of lists:min/1 ([`25801d7d4`](https://github.com/rabbitmq/rabbitmq-server/commit/25801d7d49c4253ced504baa6c3738cdaa2a2d35))
+* Take reject into account when sending confirms and vice-versa. ([`8b3750145`](https://github.com/rabbitmq/rabbitmq-server/commit/8b37501451d2ef66dbf16b62b84684b74157dcbc))
+* Don't force --formatter=plugins on rabbitmq-plugins commands ([`deb23f98b`](https://github.com/rabbitmq/rabbitmq-server/commit/deb23f98bb144d9032e3a90cc7953a8abf2088bd))
+* rabbitmq_plugins: export plugins_dist_dir/0, plugins_expand_dir/0, introduce enabled_plugins_file/0 ([`5cb242a45`](https://github.com/rabbitmq/rabbitmq-server/commit/5cb242a4507d12af68ad4c51f76ba5e1cd2bbaaa))
+* Replace match_object with dirty_match_object for binding cleanup. ([`a9dc1f82e`](https://github.com/rabbitmq/rabbitmq-server/commit/a9dc1f82e4e19519685c869cbb0772b2614f4d98))
+* Use delete instead of delete_object and read instead of match_object in bindings where possible. ([`f7e4fa96f`](https://github.com/rabbitmq/rabbitmq-server/commit/f7e4fa96f200ea98aa3f4c109ebb1584dfe32f5c))
 * Update test expections ([`c1fb658ce`](https://github.com/rabbitmq/rabbitmq-server/commit/c1fb658ce13ae7f14919bd784eddd3dc77ab5144))
 * Delete vhost at the end of this test ([`04f5d8fa3`](https://github.com/rabbitmq/rabbitmq-server/commit/04f5d8fa3779e5ac1773c1c14912be5c4c2ac1cb))
 * Fix bug in metrics gc ([`7dc8cf46b`](https://github.com/rabbitmq/rabbitmq-server/commit/7dc8cf46bd704576c48e89d93bad3b2ac6600871))
@@ -903,6 +916,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Make warning a bit more verbose ([`bdd013b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bdd013bd535f9f85e6ed0e6546e5a03f6fbe2494))
 * Update rabbitmq-components.mk ([`7573a9a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7573a9ac571912764bb3b517f15f24f611637903))
 * Add get empty stats as a new counter ([`03fe129`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/03fe12980d9af069bd660aab731b5d71b3605bad))
 * Update rabbitmq-components.mk ([`2f37925`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2f379254d77d83991ebf2a88f683e451a94e206a))
@@ -1466,6 +1480,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1-beta.1`:
 
+* Makefile: Stop producing the source archive compressed using Zip ([`74d1d92`](https://github.com/rabbitmq/rabbitmq-server-release/commit/74d1d9212bfc35512a8cf42a1bf50866fc579d41))
 * packageing: Consider older releases in `update-changelog.sh` ([`f2326d8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f2326d82badc47876f892b871d055a1add41e436))
 * Update rabbitmq-components.mk ([`7ce8262`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7ce8262fe452c1fe2a2fa076b3c2bc2015b6d216))
 * Use template in rabbitmq-script-wrapper for RabbitMQ user and group ([`ad99cb2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ad99cb2524ebc5750a13c3c12203390926f7b5cb))
@@ -1518,6 +1533,8 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.4`:
 
+* rabbit_pbe: re-format NotSupportedByUs list ([`c0f3744`](https://github.com/rabbitmq/rabbitmq-common/commit/c0f37443647eed0ef25a7d7959fa480a3b6a4ae2))
+* rabbit_pbe: add function clauses to match sha3 hashes ([`f9230aa`](https://github.com/rabbitmq/rabbitmq-common/commit/f9230aa6ddf5ce5bc5596c4367d1fc566fc9db4e))
 * Improve error case if erl / erl.exe is not in PATH ([`1be1a1e`](https://github.com/rabbitmq/rabbitmq-common/commit/1be1a1e70561bdc9491b92603458df0e2ba07c2e))
 * rabbit_pbe: Mark AES-CCM as unsupported ([`b1dd294`](https://github.com/rabbitmq/rabbitmq-common/commit/b1dd294e69e904caa8d2ead53ed3a8c1b15ee2b3))
 * rabbitmq-components.mk: Bump Ranch to 1.6.2 ([`3c2fc2c`](https://github.com/rabbitmq/rabbitmq-common/commit/3c2fc2c134a2f352cb37c5808dfa5806a10ebf22))
@@ -1581,6 +1598,17 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* A testcase to verify confirms-rejects race condition fixed in 8b37501451d2ef66dbf16b62b84684b74157dcbc. ([`3ae27d2e5`](https://github.com/rabbitmq/rabbitmq-server/commit/3ae27d2e5a0128c65d1e1312a23ef72103298e9a))
+* plugins_dist_dir/0 => plugins_dir/0 ([`fcee3472d`](https://github.com/rabbitmq/rabbitmq-server/commit/fcee3472db31170be67c9a177a5557ecc00dc4be))
+* removed TODO ([`08075cf6c`](https://github.com/rabbitmq/rabbitmq-server/commit/08075cf6c7a86eda49b18b94d00d81ad05fc6273))
+* Fix min function to lists:min instead of erlang:min. ([`4e2dc488a`](https://github.com/rabbitmq/rabbitmq-server/commit/4e2dc488a74cb73f0edede65c0d9d2dbeca28971))
+* Don't force -q in rabbitmq-plugins ([`46ea6c74e`](https://github.com/rabbitmq/rabbitmq-server/commit/46ea6c74e21f0b58a59292ae4da0b3fdf47dcf86))
+* Naming; use erlang:min/2 instead of lists:min/1 ([`25801d7d4`](https://github.com/rabbitmq/rabbitmq-server/commit/25801d7d49c4253ced504baa6c3738cdaa2a2d35))
+* Take reject into account when sending confirms and vice-versa. ([`8b3750145`](https://github.com/rabbitmq/rabbitmq-server/commit/8b37501451d2ef66dbf16b62b84684b74157dcbc))
+* Don't force --formatter=plugins on rabbitmq-plugins commands ([`deb23f98b`](https://github.com/rabbitmq/rabbitmq-server/commit/deb23f98bb144d9032e3a90cc7953a8abf2088bd))
+* rabbitmq_plugins: export plugins_dist_dir/0, plugins_expand_dir/0, introduce enabled_plugins_file/0 ([`5cb242a45`](https://github.com/rabbitmq/rabbitmq-server/commit/5cb242a4507d12af68ad4c51f76ba5e1cd2bbaaa))
+* Replace match_object with dirty_match_object for binding cleanup. ([`a9dc1f82e`](https://github.com/rabbitmq/rabbitmq-server/commit/a9dc1f82e4e19519685c869cbb0772b2614f4d98))
+* Use delete instead of delete_object and read instead of match_object in bindings where possible. ([`f7e4fa96f`](https://github.com/rabbitmq/rabbitmq-server/commit/f7e4fa96f200ea98aa3f4c109ebb1584dfe32f5c))
 * Update test expections ([`c1fb658ce`](https://github.com/rabbitmq/rabbitmq-server/commit/c1fb658ce13ae7f14919bd784eddd3dc77ab5144))
 * Delete vhost at the end of this test ([`04f5d8fa3`](https://github.com/rabbitmq/rabbitmq-server/commit/04f5d8fa3779e5ac1773c1c14912be5c4c2ac1cb))
 * Fix bug in metrics gc ([`7dc8cf46b`](https://github.com/rabbitmq/rabbitmq-server/commit/7dc8cf46bd704576c48e89d93bad3b2ac6600871))
@@ -2419,6 +2447,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Make warning a bit more verbose ([`bdd013b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bdd013bd535f9f85e6ed0e6546e5a03f6fbe2494))
 * Update rabbitmq-components.mk ([`7573a9a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7573a9ac571912764bb3b517f15f24f611637903))
 * Add get empty stats as a new counter ([`03fe129`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/03fe12980d9af069bd660aab731b5d71b3605bad))
 * Update rabbitmq-components.mk ([`2f37925`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2f379254d77d83991ebf2a88f683e451a94e206a))
@@ -2983,6 +3012,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Makefile: Stop producing the source archive compressed using Zip ([`74d1d92`](https://github.com/rabbitmq/rabbitmq-server-release/commit/74d1d9212bfc35512a8cf42a1bf50866fc579d41))
 * packageing: Consider older releases in `update-changelog.sh` ([`f2326d8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f2326d82badc47876f892b871d055a1add41e436))
 * Update rabbitmq-components.mk ([`7ce8262`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7ce8262fe452c1fe2a2fa076b3c2bc2015b6d216))
 * Use template in rabbitmq-script-wrapper for RabbitMQ user and group ([`ad99cb2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ad99cb2524ebc5750a13c3c12203390926f7b5cb))
