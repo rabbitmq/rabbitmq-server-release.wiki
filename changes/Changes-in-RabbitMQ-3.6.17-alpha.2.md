@@ -28,6 +28,7 @@ Commits since `rabbitmq_v3_6_16`:
 
 Commits since `rabbitmq_v3_6_16`:
 
+* RPM: New entry for 3.6.16-2 ([`2d08678`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2d08678e4adf31ec40b101deedd39873c5f24b6c))
 * packageing: Consider older releases in `update-changelog.sh` ([`4ce050e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4ce050efebc0b969bed5da6445b52c6676155aef))
 * debian/changelog: New entry to 3.6.16-2 ([`4d58f71`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4d58f71eff0523eb69cd46d61f31d5e308f81fef))
 * debian/control: Mark Erlang 21+ as incompatible ([`9c857f2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9c857f2bdf79193d2864dcef54dc49307d19699e))
@@ -64,6 +65,7 @@ Commits since `rabbitmq_v3_6_16`:
 
 Commits since `rabbitmq_v3_6_16`:
 
+* RPM: New entry for 3.6.16-2 ([`2d08678`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2d08678e4adf31ec40b101deedd39873c5f24b6c))
 * packageing: Consider older releases in `update-changelog.sh` ([`4ce050e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4ce050efebc0b969bed5da6445b52c6676155aef))
 * debian/changelog: New entry to 3.6.16-2 ([`4d58f71`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4d58f71eff0523eb69cd46d61f31d5e308f81fef))
 * debian/control: Mark Erlang 21+ as incompatible ([`9c857f2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9c857f2bdf79193d2864dcef54dc49307d19699e))
