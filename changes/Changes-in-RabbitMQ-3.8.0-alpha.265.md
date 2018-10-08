@@ -1220,6 +1220,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* formatting ([`ca97b9a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ca97b9a62fcf45a96627268c5bba67ac04609971))
+* Enable compression by default ([`e5c1e24`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e5c1e24abf60eb35e146e11c190caa41406b2ab9))
+* Handle unspecified ws_opts, references #89 ([`20e19b3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/20e19b3c197865578e08a727e06e5ba5949b8010))
+* Supprot more web_stomp.ws_opts.* options ([`ffb3f4f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ffb3f4f5d50802842860a1253a879519000ca591))
+* Basic tests for WebSocket options in config schema ([`50236c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/50236c3e7f6f9e7c075b8f55a02506986cdaf57e))
+* Keep Cowboy WebSocket options under web_stomp.ws_opts.* ([`3d0359f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3d0359f98617745707862762f386a637a95b44f5))
+* allow websocket compression extension ([`318ba1d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/318ba1d62e4b0801be11338a851c2273bde50162))
 * Makefile: Add ranch to the `BUILD_DEPS` ([`64adcef`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/64adcef085288b27d49d4f2b59d8588434fd4c05))
 * Update rabbitmq-components.mk ([`52977fe`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52977fe2af1f09d463abb6bbab9365f437264b3b))
 * Update rabbitmq-components.mk ([`3d3977a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3d3977a8e2c0069f10edc64038230b0fa22167c6))
@@ -2752,6 +2759,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* formatting ([`ca97b9a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ca97b9a62fcf45a96627268c5bba67ac04609971))
+* Enable compression by default ([`e5c1e24`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e5c1e24abf60eb35e146e11c190caa41406b2ab9))
+* Handle unspecified ws_opts, references #89 ([`20e19b3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/20e19b3c197865578e08a727e06e5ba5949b8010))
+* Supprot more web_stomp.ws_opts.* options ([`ffb3f4f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ffb3f4f5d50802842860a1253a879519000ca591))
+* Basic tests for WebSocket options in config schema ([`50236c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/50236c3e7f6f9e7c075b8f55a02506986cdaf57e))
+* Keep Cowboy WebSocket options under web_stomp.ws_opts.* ([`3d0359f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3d0359f98617745707862762f386a637a95b44f5))
+* allow websocket compression extension ([`318ba1d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/318ba1d62e4b0801be11338a851c2273bde50162))
 * Makefile: Add ranch to the `BUILD_DEPS` ([`64adcef`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/64adcef085288b27d49d4f2b59d8588434fd4c05))
 * Update rabbitmq-components.mk ([`52977fe`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52977fe2af1f09d463abb6bbab9365f437264b3b))
 * Update rabbitmq-components.mk ([`3d3977a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3d3977a8e2c0069f10edc64038230b0fa22167c6))
