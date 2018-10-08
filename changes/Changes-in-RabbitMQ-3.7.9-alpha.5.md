@@ -190,6 +190,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #91 from rabbitmq/rabbitmq-web-stomp-90 ([`ab872a5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ab872a50114ba2c5f871086a0bf7582e00e9d9fe))
 * Update rabbitmq-components.mk ([`441d6e8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/441d6e82d4eff2008e1e5c801c53c5396cd9ba41))
 * Makefile: Add ranch to the `BUILD_DEPS` ([`379e7c4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/379e7c4a519be274a58354275b6d9f20a8720dd1))
 
@@ -433,6 +434,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #91 from rabbitmq/rabbitmq-web-stomp-90 ([`ab872a5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ab872a50114ba2c5f871086a0bf7582e00e9d9fe))
 * Update rabbitmq-components.mk ([`441d6e8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/441d6e82d4eff2008e1e5c801c53c5396cd9ba41))
 * Makefile: Add ranch to the `BUILD_DEPS` ([`379e7c4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/379e7c4a519be274a58354275b6d9f20a8720dd1))
 
