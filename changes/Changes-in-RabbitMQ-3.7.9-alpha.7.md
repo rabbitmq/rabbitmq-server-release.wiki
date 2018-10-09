@@ -177,6 +177,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #35 from rabbitmq/rabbitmq-web-mqtt-34 ([`9381b77`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9381b77a7ce3b3e1bd5e40a0f8ba0571df31cb09))
 * Update rabbitmq-components.mk ([`7d46287`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7d46287222b944004ab5936b96d52bc2eed27934))
 * Ignore ping/pong Websocket frames ([`93bc3bb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/93bc3bb3053cc459200b9c7702c4e40ced5a5e22))
 
@@ -228,6 +229,8 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Add tests from 8a365fd ([`ff708b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ff708b33332392bdba4e7c191bf35110fcea4e08))
+* Merge pull request #19 from rabbitmq/rabbitmq-peer-discovery-consul-18 ([`b01f23e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b01f23e206f04880a013e10755700c7d3a21d796))
 * Update rabbitmq-components.mk ([`71dd667`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/71dd667a0fdaa6a1275a91fedef8d72bb7a32225))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
@@ -421,6 +424,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #35 from rabbitmq/rabbitmq-web-mqtt-34 ([`9381b77`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9381b77a7ce3b3e1bd5e40a0f8ba0571df31cb09))
 * Update rabbitmq-components.mk ([`7d46287`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7d46287222b944004ab5936b96d52bc2eed27934))
 * Ignore ping/pong Websocket frames ([`93bc3bb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/93bc3bb3053cc459200b9c7702c4e40ced5a5e22))
 
@@ -472,6 +476,8 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Add tests from 8a365fd ([`ff708b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ff708b33332392bdba4e7c191bf35110fcea4e08))
+* Merge pull request #19 from rabbitmq/rabbitmq-peer-discovery-consul-18 ([`b01f23e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b01f23e206f04880a013e10755700c7d3a21d796))
 * Update rabbitmq-components.mk ([`71dd667`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/71dd667a0fdaa6a1275a91fedef8d72bb7a32225))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
