@@ -229,6 +229,8 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Add tests from c8c0459 ([`95947f3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/95947f3615d61344aa51a99e60b47c5282226d93))
+* Merge pull request #20 from rabbitmq/cuttlefish-lock-timeout-alias ([`35850ae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/35850ae786a67525232f6129b4137b1d20fb2614))
 * Add tests from 8a365fd ([`ff708b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ff708b33332392bdba4e7c191bf35110fcea4e08))
 * Merge pull request #19 from rabbitmq/rabbitmq-peer-discovery-consul-18 ([`b01f23e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b01f23e206f04880a013e10755700c7d3a21d796))
 * Update rabbitmq-components.mk ([`71dd667`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/71dd667a0fdaa6a1275a91fedef8d72bb7a32225))
@@ -237,6 +239,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #16 from rabbitmq/cuttlefish-lock-timeout-alias ([`9672c5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9672c5a5b853dd17c742c718431983138ce45a24))
 * Update rabbitmq-components.mk ([`179e007`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/179e00723d35d8d7ecf994e514036c1b149dd22b))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
@@ -476,6 +479,8 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Add tests from c8c0459 ([`95947f3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/95947f3615d61344aa51a99e60b47c5282226d93))
+* Merge pull request #20 from rabbitmq/cuttlefish-lock-timeout-alias ([`35850ae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/35850ae786a67525232f6129b4137b1d20fb2614))
 * Add tests from 8a365fd ([`ff708b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ff708b33332392bdba4e7c191bf35110fcea4e08))
 * Merge pull request #19 from rabbitmq/rabbitmq-peer-discovery-consul-18 ([`b01f23e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b01f23e206f04880a013e10755700c7d3a21d796))
 * Update rabbitmq-components.mk ([`71dd667`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/71dd667a0fdaa6a1275a91fedef8d72bb7a32225))
@@ -484,6 +489,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #16 from rabbitmq/cuttlefish-lock-timeout-alias ([`9672c5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9672c5a5b853dd17c742c718431983138ce45a24))
 * Update rabbitmq-components.mk ([`179e007`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/179e00723d35d8d7ecf994e514036c1b149dd22b))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
