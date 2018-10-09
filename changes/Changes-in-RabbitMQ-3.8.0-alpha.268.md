@@ -1175,6 +1175,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* formatting ([`aa9f709`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/aa9f709c254ee96b1cbba6c7164f3c71edc79a37))
+* Propagate WebSocket options; enable compression by default ([`2779b64`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2779b640aad57db1ec9014328cffbe7e8ebadb4d))
+* Make it possible to configure WebSocket options such as compression ([`19e9c12`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/19e9c124f0eee8197a14680bed437ffc05d9078e))
 * Ignore ping/pong Websocket frames ([`3c87422`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3c87422dc309ae4d9e91839ca1a73f48480a4f9d))
 * Update rabbitmq-components.mk ([`a4a100c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a4a100c44f36278450d19517b07540bfcafd1541))
 * Update rabbitmq-components.mk ([`e217728`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e2177286e58aec4d8999fbdeb9af65b82ade58fe))
@@ -1409,6 +1412,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Make it possible to configure Consul service tags via new style config ([`4f4dc39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4f4dc39b3700d20149627b985fb724a7243d264c))
 * Drive-by change: remove a file that should be ignored ([`c1b768e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c1b768e83dce479d39aef69483f20dbe4e129ecd))
 * Expose locking settings via Cuttlefish config ([`efa8c43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/efa8c438f0446e61ab49a1c8d5170d68f99b94f3))
 * Update rabbitmq-components.mk ([`d032f51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d032f5131150db8ae135b38ba370a1f3277e74f5))
@@ -2715,6 +2719,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* formatting ([`aa9f709`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/aa9f709c254ee96b1cbba6c7164f3c71edc79a37))
+* Propagate WebSocket options; enable compression by default ([`2779b64`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2779b640aad57db1ec9014328cffbe7e8ebadb4d))
+* Make it possible to configure WebSocket options such as compression ([`19e9c12`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/19e9c124f0eee8197a14680bed437ffc05d9078e))
 * Ignore ping/pong Websocket frames ([`3c87422`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3c87422dc309ae4d9e91839ca1a73f48480a4f9d))
 * Update rabbitmq-components.mk ([`a4a100c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a4a100c44f36278450d19517b07540bfcafd1541))
 * Update rabbitmq-components.mk ([`e217728`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e2177286e58aec4d8999fbdeb9af65b82ade58fe))
@@ -2949,6 +2956,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Make it possible to configure Consul service tags via new style config ([`4f4dc39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4f4dc39b3700d20149627b985fb724a7243d264c))
 * Drive-by change: remove a file that should be ignored ([`c1b768e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c1b768e83dce479d39aef69483f20dbe4e129ecd))
 * Expose locking settings via Cuttlefish config ([`efa8c43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/efa8c438f0446e61ab49a1c8d5170d68f99b94f3))
 * Update rabbitmq-components.mk ([`d032f51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d032f5131150db8ae135b38ba370a1f3277e74f5))
