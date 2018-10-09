@@ -4,6 +4,7 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* Remove dependency on erlang-src ([`1d3427e`](https://github.com/rabbitmq/rabbitmq-common/commit/1d3427ea273abf77d15441da92d05364e176f23e))
 * rabbit_pbe: re-format NotSupportedByUs list ([`c0f3744`](https://github.com/rabbitmq/rabbitmq-common/commit/c0f37443647eed0ef25a7d7959fa480a3b6a4ae2))
 * rabbit_pbe: add function clauses to match sha3 hashes ([`f9230aa`](https://github.com/rabbitmq/rabbitmq-common/commit/f9230aa6ddf5ce5bc5596c4367d1fc566fc9db4e))
 * Improve error case if erl / erl.exe is not in PATH ([`1be1a1e`](https://github.com/rabbitmq/rabbitmq-common/commit/1be1a1e70561bdc9491b92603458df0e2ba07c2e))
@@ -1540,6 +1541,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.4`:
 
+* Remove dependency on erlang-src ([`1d3427e`](https://github.com/rabbitmq/rabbitmq-common/commit/1d3427ea273abf77d15441da92d05364e176f23e))
 * rabbit_pbe: re-format NotSupportedByUs list ([`c0f3744`](https://github.com/rabbitmq/rabbitmq-common/commit/c0f37443647eed0ef25a7d7959fa480a3b6a4ae2))
 * rabbit_pbe: add function clauses to match sha3 hashes ([`f9230aa`](https://github.com/rabbitmq/rabbitmq-common/commit/f9230aa6ddf5ce5bc5596c4367d1fc566fc9db4e))
 * Improve error case if erl / erl.exe is not in PATH ([`1be1a1e`](https://github.com/rabbitmq/rabbitmq-common/commit/1be1a1e70561bdc9491b92603458df0e2ba07c2e))
