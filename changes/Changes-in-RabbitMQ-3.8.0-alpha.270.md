@@ -1412,6 +1412,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Commit missing tests ([`4e05367`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4e053676920bc69ab3ad165db1323d3229635bd8))
+* Alias cluster_formation.consul.lock_timeout to cluster_formation.consul.lock_wait_time ([`a5fbfec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a5fbfec252dfb7d72189117bfb19c9f3f1fdaae5))
 * Make it possible to configure Consul service tags via new style config ([`4f4dc39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4f4dc39b3700d20149627b985fb724a7243d264c))
 * Drive-by change: remove a file that should be ignored ([`c1b768e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c1b768e83dce479d39aef69483f20dbe4e129ecd))
 * Expose locking settings via Cuttlefish config ([`efa8c43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/efa8c438f0446e61ab49a1c8d5170d68f99b94f3))
@@ -1451,6 +1453,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Alias cluster_formation.etcd.lock_timeout to cluster_formation.etcd.lock_wait_time ([`07571d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/07571d1e9d714236187852f58dfcec0021272d29))
 * Update rabbitmq-components.mk ([`f58f9ca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f58f9ca2d4e89f83164ddf20404cd78c8e4ef40b))
 * Update rabbitmq-components.mk ([`c290a99`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c290a993fe389d802ed725b8d89994564204b8a6))
 * Simplify ([`017e7d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/017e7d4658d885090fd812a33ad27aee86796122))
@@ -2956,6 +2959,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Commit missing tests ([`4e05367`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4e053676920bc69ab3ad165db1323d3229635bd8))
+* Alias cluster_formation.consul.lock_timeout to cluster_formation.consul.lock_wait_time ([`a5fbfec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a5fbfec252dfb7d72189117bfb19c9f3f1fdaae5))
 * Make it possible to configure Consul service tags via new style config ([`4f4dc39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4f4dc39b3700d20149627b985fb724a7243d264c))
 * Drive-by change: remove a file that should be ignored ([`c1b768e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c1b768e83dce479d39aef69483f20dbe4e129ecd))
 * Expose locking settings via Cuttlefish config ([`efa8c43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/efa8c438f0446e61ab49a1c8d5170d68f99b94f3))
@@ -2995,6 +3000,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Alias cluster_formation.etcd.lock_timeout to cluster_formation.etcd.lock_wait_time ([`07571d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/07571d1e9d714236187852f58dfcec0021272d29))
 * Update rabbitmq-components.mk ([`f58f9ca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f58f9ca2d4e89f83164ddf20404cd78c8e4ef40b))
 * Update rabbitmq-components.mk ([`c290a99`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c290a993fe389d802ed725b8d89994564204b8a6))
 * Simplify ([`017e7d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/017e7d4658d885090fd812a33ad27aee86796122))
