@@ -4,6 +4,7 @@
 
 Commits since `v3.7.8`:
 
+* Remove dependency on erlang-src ([`1b76c60`](https://github.com/rabbitmq/rabbitmq-common/commit/1b76c6038486a4e19135c0ddef58afce3fe63737))
 * rabbitmq-components.mk: Bump Ranch to 1.6.2 ([`65ed3b1`](https://github.com/rabbitmq/rabbitmq-common/commit/65ed3b1d630856dfca81e92ea68dbe2f2918eeae))
 * rabbitmq-components.mk: Bump 3rd-party dependencies' pinning ([`c530c2b`](https://github.com/rabbitmq/rabbitmq-common/commit/c530c2b72f87c5b13febb9b3874cf6c941795893))
 * rabbitmq-components.mk: Switch back to Ranch 1.5.0 ([`83ea2f6`](https://github.com/rabbitmq/rabbitmq-common/commit/83ea2f6bb6c9242926cbd6c92029452584bd746e))
@@ -17,6 +18,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #1730 from rabbitmq/rabbitmq-server-1711 ([`609c301df`](https://github.com/rabbitmq/rabbitmq-server/commit/609c301df7eb21a3bbd787c4009b9af0e8ffe29a))
 * Replace match_object with dirty_match_object for binding cleanup. ([`6271a58b7`](https://github.com/rabbitmq/rabbitmq-server/commit/6271a58b7b90dd12fbc28eed8eec55b92dc5ca10))
 * Use delete instead of delete_object and read instead of match_object in bindings where possible. ([`68a3f3044`](https://github.com/rabbitmq/rabbitmq-server/commit/68a3f3044505e500926fb8676edb519f4f3e2ac2))
 * Update rabbitmq-components.mk ([`c0ee2c527`](https://github.com/rabbitmq/rabbitmq-server/commit/c0ee2c527663744e4a519e05aac499c3997b27fc))
@@ -121,6 +123,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Use Pika 0.12.0 for Python 3.7 compatibility ([`73e49bb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/73e49bbcb3673649f1ebd2cb5595d2278fef8bb2))
 * Update rabbitmq-components.mk ([`690e258`](https://github.com/rabbitmq/rabbitmq-stomp/commit/690e2581100a8b632ff11055a0ace1399471fdb7))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
@@ -254,6 +257,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Remove dependency on erlang-src ([`1b76c60`](https://github.com/rabbitmq/rabbitmq-common/commit/1b76c6038486a4e19135c0ddef58afce3fe63737))
 * rabbitmq-components.mk: Bump Ranch to 1.6.2 ([`65ed3b1`](https://github.com/rabbitmq/rabbitmq-common/commit/65ed3b1d630856dfca81e92ea68dbe2f2918eeae))
 * rabbitmq-components.mk: Bump 3rd-party dependencies' pinning ([`c530c2b`](https://github.com/rabbitmq/rabbitmq-common/commit/c530c2b72f87c5b13febb9b3874cf6c941795893))
 * rabbitmq-components.mk: Switch back to Ranch 1.5.0 ([`83ea2f6`](https://github.com/rabbitmq/rabbitmq-common/commit/83ea2f6bb6c9242926cbd6c92029452584bd746e))
@@ -267,6 +271,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #1730 from rabbitmq/rabbitmq-server-1711 ([`609c301df`](https://github.com/rabbitmq/rabbitmq-server/commit/609c301df7eb21a3bbd787c4009b9af0e8ffe29a))
 * Replace match_object with dirty_match_object for binding cleanup. ([`6271a58b7`](https://github.com/rabbitmq/rabbitmq-server/commit/6271a58b7b90dd12fbc28eed8eec55b92dc5ca10))
 * Use delete instead of delete_object and read instead of match_object in bindings where possible. ([`68a3f3044`](https://github.com/rabbitmq/rabbitmq-server/commit/68a3f3044505e500926fb8676edb519f4f3e2ac2))
 * Update rabbitmq-components.mk ([`c0ee2c527`](https://github.com/rabbitmq/rabbitmq-server/commit/c0ee2c527663744e4a519e05aac499c3997b27fc))
@@ -371,6 +376,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Use Pika 0.12.0 for Python 3.7 compatibility ([`73e49bb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/73e49bbcb3673649f1ebd2cb5595d2278fef8bb2))
 * Update rabbitmq-components.mk ([`690e258`](https://github.com/rabbitmq/rabbitmq-stomp/commit/690e2581100a8b632ff11055a0ace1399471fdb7))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
