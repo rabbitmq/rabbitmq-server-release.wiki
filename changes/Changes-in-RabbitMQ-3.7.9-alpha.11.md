@@ -249,6 +249,10 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Makefile: Stop producing the source archive compressed using Zip ([`fda8447`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fda84474371c38e2bb0fde32e13d7a48954846a5))
+* packageing: Consider older releases in `update-changelog.sh` ([`9bb57dc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9bb57dccf3b24691c2663ded7ad5d450470c6928))
+* Revert "Add package changelog entries for 3.7.7-beta.2" ([`db067b8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/db067b88e785a2df37519114f43310f487492c53))
+* Add package changelog entries for 3.7.7-beta.2 ([`ab7de54`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ab7de54b423b67f2b7d132fb32f17deee6a4ccea))
 * Update rabbitmq-components.mk ([`af77100`](https://github.com/rabbitmq/rabbitmq-server-release/commit/af77100d16d92e80d735300e9ffbc88b29c5c44a))
 
 # Changes since RabbitMQ 3.7.8
@@ -502,4 +506,8 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Makefile: Stop producing the source archive compressed using Zip ([`fda8447`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fda84474371c38e2bb0fde32e13d7a48954846a5))
+* packageing: Consider older releases in `update-changelog.sh` ([`9bb57dc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9bb57dccf3b24691c2663ded7ad5d450470c6928))
+* Revert "Add package changelog entries for 3.7.7-beta.2" ([`db067b8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/db067b88e785a2df37519114f43310f487492c53))
+* Add package changelog entries for 3.7.7-beta.2 ([`ab7de54`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ab7de54b423b67f2b7d132fb32f17deee6a4ccea))
 * Update rabbitmq-components.mk ([`af77100`](https://github.com/rabbitmq/rabbitmq-server-release/commit/af77100d16d92e80d735300e9ffbc88b29c5c44a))
