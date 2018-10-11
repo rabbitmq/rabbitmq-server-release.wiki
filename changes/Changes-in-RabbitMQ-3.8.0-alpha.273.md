@@ -5,6 +5,8 @@
 Commits since `v3.7.5-beta.2`:
 
 * Remove dependency on erlang-src ([`1d3427e`](https://github.com/rabbitmq/rabbitmq-common/commit/1d3427ea273abf77d15441da92d05364e176f23e))
+* Increase queue churn metrics when queues are deleted in bulk by node down ([`071269b`](https://github.com/rabbitmq/rabbitmq-common/commit/071269be991fab3e6c4ca3fa864caca21d24b351))
+* New connection churn metrics table ([`c415c54`](https://github.com/rabbitmq/rabbitmq-common/commit/c415c54a02081d2c88d2fad4bcf41662ad1afbf4))
 * rabbit_pbe: re-format NotSupportedByUs list ([`c0f3744`](https://github.com/rabbitmq/rabbitmq-common/commit/c0f37443647eed0ef25a7d7959fa480a3b6a4ae2))
 * rabbit_pbe: add function clauses to match sha3 hashes ([`f9230aa`](https://github.com/rabbitmq/rabbitmq-common/commit/f9230aa6ddf5ce5bc5596c4367d1fc566fc9db4e))
 * Improve error case if erl / erl.exe is not in PATH ([`1be1a1e`](https://github.com/rabbitmq/rabbitmq-common/commit/1be1a1e70561bdc9491b92603458df0e2ba07c2e))
@@ -69,6 +71,8 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Refactor listener startup error handling ([`77bf5d6f2`](https://github.com/rabbitmq/rabbitmq-server/commit/77bf5d6f2a1c2a9ce5483c384af22245f7b190a5))
+* Report connection/channel/queue churn ([`a819043a3`](https://github.com/rabbitmq/rabbitmq-server/commit/a819043a31cdea3ff8af37d89ee6bd58a8813d93))
 * A testcase to verify confirms-rejects race condition fixed in 8b37501451d2ef66dbf16b62b84684b74157dcbc. ([`3ae27d2e5`](https://github.com/rabbitmq/rabbitmq-server/commit/3ae27d2e5a0128c65d1e1312a23ef72103298e9a))
 * plugins_dist_dir/0 => plugins_dir/0 ([`fcee3472d`](https://github.com/rabbitmq/rabbitmq-server/commit/fcee3472db31170be67c9a177a5557ecc00dc4be))
 * removed TODO ([`08075cf6c`](https://github.com/rabbitmq/rabbitmq-server/commit/08075cf6c7a86eda49b18b94d00d81ad05fc6273))
@@ -950,6 +954,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Add connection/queue/channel churn rates tests ([`dd720653`](https://github.com/rabbitmq/rabbitmq-management/commit/dd720653ffb67a5fb17b4d1988022804b6cb6bb1))
+* Report connection/channel/queue churn in node/overview pages ([`56009bec`](https://github.com/rabbitmq/rabbitmq-management/commit/56009becb5aac7b16dc06f224128f621ea75e46a))
 * Remove duplicated code ([`77c2b646`](https://github.com/rabbitmq/rabbitmq-management/commit/77c2b6460a145eea425267573f8a9f3b5e3eb7c5))
 * Ensure that login success clears a warn popup ([`f8770438`](https://github.com/rabbitmq/rabbitmq-management/commit/f87704386f64a2402b7f4594713402a09d921d1e))
 * Update rabbitmq-components.mk ([`9288d323`](https://github.com/rabbitmq/rabbitmq-management/commit/9288d3236bb266d3be079843230637bb632976bc))
@@ -1551,6 +1557,8 @@ Commits since `v3.7.1-beta.1`:
 Commits since `v3.7.4`:
 
 * Remove dependency on erlang-src ([`1d3427e`](https://github.com/rabbitmq/rabbitmq-common/commit/1d3427ea273abf77d15441da92d05364e176f23e))
+* Increase queue churn metrics when queues are deleted in bulk by node down ([`071269b`](https://github.com/rabbitmq/rabbitmq-common/commit/071269be991fab3e6c4ca3fa864caca21d24b351))
+* New connection churn metrics table ([`c415c54`](https://github.com/rabbitmq/rabbitmq-common/commit/c415c54a02081d2c88d2fad4bcf41662ad1afbf4))
 * rabbit_pbe: re-format NotSupportedByUs list ([`c0f3744`](https://github.com/rabbitmq/rabbitmq-common/commit/c0f37443647eed0ef25a7d7959fa480a3b6a4ae2))
 * rabbit_pbe: add function clauses to match sha3 hashes ([`f9230aa`](https://github.com/rabbitmq/rabbitmq-common/commit/f9230aa6ddf5ce5bc5596c4367d1fc566fc9db4e))
 * Improve error case if erl / erl.exe is not in PATH ([`1be1a1e`](https://github.com/rabbitmq/rabbitmq-common/commit/1be1a1e70561bdc9491b92603458df0e2ba07c2e))
@@ -1616,6 +1624,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Refactor listener startup error handling ([`77bf5d6f2`](https://github.com/rabbitmq/rabbitmq-server/commit/77bf5d6f2a1c2a9ce5483c384af22245f7b190a5))
+* Report connection/channel/queue churn ([`a819043a3`](https://github.com/rabbitmq/rabbitmq-server/commit/a819043a31cdea3ff8af37d89ee6bd58a8813d93))
 * A testcase to verify confirms-rejects race condition fixed in 8b37501451d2ef66dbf16b62b84684b74157dcbc. ([`3ae27d2e5`](https://github.com/rabbitmq/rabbitmq-server/commit/3ae27d2e5a0128c65d1e1312a23ef72103298e9a))
 * plugins_dist_dir/0 => plugins_dir/0 ([`fcee3472d`](https://github.com/rabbitmq/rabbitmq-server/commit/fcee3472db31170be67c9a177a5557ecc00dc4be))
 * removed TODO ([`08075cf6c`](https://github.com/rabbitmq/rabbitmq-server/commit/08075cf6c7a86eda49b18b94d00d81ad05fc6273))
@@ -2498,6 +2508,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Add connection/queue/channel churn rates tests ([`dd720653`](https://github.com/rabbitmq/rabbitmq-management/commit/dd720653ffb67a5fb17b4d1988022804b6cb6bb1))
+* Report connection/channel/queue churn in node/overview pages ([`56009bec`](https://github.com/rabbitmq/rabbitmq-management/commit/56009becb5aac7b16dc06f224128f621ea75e46a))
 * Remove duplicated code ([`77c2b646`](https://github.com/rabbitmq/rabbitmq-management/commit/77c2b6460a145eea425267573f8a9f3b5e3eb7c5))
 * Ensure that login success clears a warn popup ([`f8770438`](https://github.com/rabbitmq/rabbitmq-management/commit/f87704386f64a2402b7f4594713402a09d921d1e))
 * Update rabbitmq-components.mk ([`9288d323`](https://github.com/rabbitmq/rabbitmq-management/commit/9288d3236bb266d3be079843230637bb632976bc))
