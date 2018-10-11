@@ -824,6 +824,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use Pika 0.12.0 for Python 3.7 compatibility ([`dc53761`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dc53761c471ebf7e74c114786d0e28d921d63e45))
 * Update rabbitmq-components.mk ([`934c1f5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/934c1f5b1032db3980dc09cc21c5a838823b3dc9))
 * Update rabbitmq-components.mk ([`ef8e58a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef8e58a70877d86712828c79bcd23569b00e1610))
 * Update git-commit-msgs link ([`332e206`](https://github.com/rabbitmq/rabbitmq-stomp/commit/332e2065dae32dcf13f9bba208fdbef42648ac47))
@@ -917,6 +918,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Report connection/channel/queue churn ([`20b57a8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/20b57a8beb2cf35b0cf6da43e987744d4accac7b))
 * Make warning a bit more verbose ([`bdd013b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bdd013bd535f9f85e6ed0e6546e5a03f6fbe2494))
 * Update rabbitmq-components.mk ([`7573a9a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7573a9ac571912764bb3b517f15f24f611637903))
 * Add get empty stats as a new counter ([`03fe129`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/03fe12980d9af069bd660aab731b5d71b3605bad))
@@ -2369,6 +2371,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use Pika 0.12.0 for Python 3.7 compatibility ([`dc53761`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dc53761c471ebf7e74c114786d0e28d921d63e45))
 * Update rabbitmq-components.mk ([`934c1f5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/934c1f5b1032db3980dc09cc21c5a838823b3dc9))
 * Update rabbitmq-components.mk ([`ef8e58a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef8e58a70877d86712828c79bcd23569b00e1610))
 * Update git-commit-msgs link ([`332e206`](https://github.com/rabbitmq/rabbitmq-stomp/commit/332e2065dae32dcf13f9bba208fdbef42648ac47))
@@ -2463,6 +2466,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Report connection/channel/queue churn ([`20b57a8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/20b57a8beb2cf35b0cf6da43e987744d4accac7b))
 * Make warning a bit more verbose ([`bdd013b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bdd013bd535f9f85e6ed0e6546e5a03f6fbe2494))
 * Update rabbitmq-components.mk ([`7573a9a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7573a9ac571912764bb3b517f15f24f611637903))
 * Add get empty stats as a new counter ([`03fe129`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/03fe12980d9af069bd660aab731b5d71b3605bad))
