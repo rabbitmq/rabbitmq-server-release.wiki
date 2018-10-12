@@ -18,6 +18,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #1731 from rabbitmq/rabbitmq-server-1709 ([`0e03fa464`](https://github.com/rabbitmq/rabbitmq-server/commit/0e03fa464278bb010dd699c5b28564bb0a9d2422))
 * Merge pull request #1730 from rabbitmq/rabbitmq-server-1711 ([`609c301df`](https://github.com/rabbitmq/rabbitmq-server/commit/609c301df7eb21a3bbd787c4009b9af0e8ffe29a))
 * Replace match_object with dirty_match_object for binding cleanup. ([`6271a58b7`](https://github.com/rabbitmq/rabbitmq-server/commit/6271a58b7b90dd12fbc28eed8eec55b92dc5ca10))
 * Use delete instead of delete_object and read instead of match_object in bindings where possible. ([`68a3f3044`](https://github.com/rabbitmq/rabbitmq-server/commit/68a3f3044505e500926fb8676edb519f4f3e2ac2))
@@ -278,6 +279,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #1731 from rabbitmq/rabbitmq-server-1709 ([`0e03fa464`](https://github.com/rabbitmq/rabbitmq-server/commit/0e03fa464278bb010dd699c5b28564bb0a9d2422))
 * Merge pull request #1730 from rabbitmq/rabbitmq-server-1711 ([`609c301df`](https://github.com/rabbitmq/rabbitmq-server/commit/609c301df7eb21a3bbd787c4009b9af0e8ffe29a))
 * Replace match_object with dirty_match_object for binding cleanup. ([`6271a58b7`](https://github.com/rabbitmq/rabbitmq-server/commit/6271a58b7b90dd12fbc28eed8eec55b92dc5ca10))
 * Use delete instead of delete_object and read instead of match_object in bindings where possible. ([`68a3f3044`](https://github.com/rabbitmq/rabbitmq-server/commit/68a3f3044505e500926fb8676edb519f4f3e2ac2))
