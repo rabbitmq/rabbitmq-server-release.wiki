@@ -93,6 +93,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #166 from rabbitmq/rabbitmq-server-1729 ([`a2f09ed`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a2f09ed683c2fe077f69b35803579eb6d5617160))
 * Update rabbitmq-components.mk ([`5bbb3bf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5bbb3bfb08847377967fc0f306785afcf82f572d))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
@@ -123,6 +124,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #126 from rabbitmq/rabbitmq-server-1729 ([`617df1e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/617df1e5e33db3fda9a98453feebac41336b2203))
 * Use Pika 0.12.0 for Python 3.7 compatibility ([`73e49bb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/73e49bbcb3673649f1ebd2cb5595d2278fef8bb2))
 * Update rabbitmq-components.mk ([`690e258`](https://github.com/rabbitmq/rabbitmq-stomp/commit/690e2581100a8b632ff11055a0ace1399471fdb7))
 
@@ -140,11 +142,10 @@ Commits since `v3.7.8`:
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.7.8-rc.2`:
+Commits since `v3.7.8`:
 
 * Make warning a bit more verbose ([`efd9aba`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/efd9aba3c2ba8bdf6d9d5522c5ce2ac3cebe72a7))
 * Update rabbitmq-components.mk ([`0a9e0ec`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0a9e0ec6169f5e15f22beea09646767b7e4b4f87))
-* Avoid duplicate keys in rabbit_mgmt_format:strip_pids/1 ([`8c4d529`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8c4d529ce0d368cbcfea20be3f13029fc1eabd48))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
@@ -180,6 +181,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #36 from rabbitmq/rabbitmq-server-1729 ([`a907334`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a907334281bcbf0dc25b12ee7b77451f09f84449))
 * Merge pull request #35 from rabbitmq/rabbitmq-web-mqtt-34 ([`9381b77`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9381b77a7ce3b3e1bd5e40a0f8ba0571df31cb09))
 * Update rabbitmq-components.mk ([`7d46287`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7d46287222b944004ab5936b96d52bc2eed27934))
 * Ignore ping/pong Websocket frames ([`93bc3bb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/93bc3bb3053cc459200b9c7702c4e40ced5a5e22))
@@ -194,6 +196,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #92 from rabbitmq/rabbitmq-server-1729 ([`f1e0be4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f1e0be4e99bf572a86e2888c0f1b0618e84963e4))
 * Merge pull request #91 from rabbitmq/rabbitmq-web-stomp-90 ([`ab872a5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ab872a50114ba2c5f871086a0bf7582e00e9d9fe))
 * Update rabbitmq-components.mk ([`441d6e8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/441d6e82d4eff2008e1e5c801c53c5396cd9ba41))
 * Makefile: Add ranch to the `BUILD_DEPS` ([`379e7c4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/379e7c4a519be274a58354275b6d9f20a8720dd1))
@@ -350,6 +353,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #166 from rabbitmq/rabbitmq-server-1729 ([`a2f09ed`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a2f09ed683c2fe077f69b35803579eb6d5617160))
 * Update rabbitmq-components.mk ([`5bbb3bf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5bbb3bfb08847377967fc0f306785afcf82f572d))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
@@ -380,6 +384,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #126 from rabbitmq/rabbitmq-server-1729 ([`617df1e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/617df1e5e33db3fda9a98453feebac41336b2203))
 * Use Pika 0.12.0 for Python 3.7 compatibility ([`73e49bb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/73e49bbcb3673649f1ebd2cb5595d2278fef8bb2))
 * Update rabbitmq-components.mk ([`690e258`](https://github.com/rabbitmq/rabbitmq-stomp/commit/690e2581100a8b632ff11055a0ace1399471fdb7))
 
@@ -397,11 +402,10 @@ Commits since `v3.7.8`:
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.7.7`:
+Commits since `v3.7.8`:
 
 * Make warning a bit more verbose ([`efd9aba`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/efd9aba3c2ba8bdf6d9d5522c5ce2ac3cebe72a7))
 * Update rabbitmq-components.mk ([`0a9e0ec`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0a9e0ec6169f5e15f22beea09646767b7e4b4f87))
-* Avoid duplicate keys in rabbit_mgmt_format:strip_pids/1 ([`8c4d529`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8c4d529ce0d368cbcfea20be3f13029fc1eabd48))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
@@ -437,6 +441,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #36 from rabbitmq/rabbitmq-server-1729 ([`a907334`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a907334281bcbf0dc25b12ee7b77451f09f84449))
 * Merge pull request #35 from rabbitmq/rabbitmq-web-mqtt-34 ([`9381b77`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9381b77a7ce3b3e1bd5e40a0f8ba0571df31cb09))
 * Update rabbitmq-components.mk ([`7d46287`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7d46287222b944004ab5936b96d52bc2eed27934))
 * Ignore ping/pong Websocket frames ([`93bc3bb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/93bc3bb3053cc459200b9c7702c4e40ced5a5e22))
@@ -451,6 +456,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #92 from rabbitmq/rabbitmq-server-1729 ([`f1e0be4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f1e0be4e99bf572a86e2888c0f1b0618e84963e4))
 * Merge pull request #91 from rabbitmq/rabbitmq-web-stomp-90 ([`ab872a5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ab872a50114ba2c5f871086a0bf7582e00e9d9fe))
 * Update rabbitmq-components.mk ([`441d6e8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/441d6e82d4eff2008e1e5c801c53c5396cd9ba41))
 * Makefile: Add ranch to the `BUILD_DEPS` ([`379e7c4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/379e7c4a519be274a58354275b6d9f20a8720dd1))
