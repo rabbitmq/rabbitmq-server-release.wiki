@@ -698,6 +698,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* comment ([`c349051`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c3490510aca4c899a2b3bf1106205caba7dd2743))
+* Use 10 TLS connection acceptors by default ([`4ca3c95`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4ca3c950bab414f9c5c17485868d4869dd3ef703))
 * Update rabbitmq-components.mk ([`e0e3c43`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e0e3c43d6d5435e3faa150cf7d2c62c097ef3232))
 * Update rabbitmq-components.mk ([`245c009`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/245c009e099b66c13e75d51a50c95f115f9b96cc))
 * Update git-commit-msgs link ([`68cfe16`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/68cfe16b7707732b9714515de9a4366ecdd3b741))
@@ -1183,6 +1185,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use 10 TLS connection acceptors by default ([`e01e820`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e01e820e1642945738d43dcd413b387ac8f1253c))
 * formatting ([`aa9f709`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/aa9f709c254ee96b1cbba6c7164f3c71edc79a37))
 * Propagate WebSocket options; enable compression by default ([`2779b64`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2779b640aad57db1ec9014328cffbe7e8ebadb4d))
 * Make it possible to configure WebSocket options such as compression ([`19e9c12`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/19e9c124f0eee8197a14680bed437ffc05d9078e))
@@ -2251,6 +2254,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* comment ([`c349051`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c3490510aca4c899a2b3bf1106205caba7dd2743))
+* Use 10 TLS connection acceptors by default ([`4ca3c95`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4ca3c950bab414f9c5c17485868d4869dd3ef703))
 * Update rabbitmq-components.mk ([`e0e3c43`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e0e3c43d6d5435e3faa150cf7d2c62c097ef3232))
 * Update rabbitmq-components.mk ([`245c009`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/245c009e099b66c13e75d51a50c95f115f9b96cc))
 * Update git-commit-msgs link ([`68cfe16`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/68cfe16b7707732b9714515de9a4366ecdd3b741))
@@ -2738,6 +2743,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use 10 TLS connection acceptors by default ([`e01e820`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e01e820e1642945738d43dcd413b387ac8f1253c))
 * formatting ([`aa9f709`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/aa9f709c254ee96b1cbba6c7164f3c71edc79a37))
 * Propagate WebSocket options; enable compression by default ([`2779b64`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2779b640aad57db1ec9014328cffbe7e8ebadb4d))
 * Make it possible to configure WebSocket options such as compression ([`19e9c12`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/19e9c124f0eee8197a14680bed437ffc05d9078e))
