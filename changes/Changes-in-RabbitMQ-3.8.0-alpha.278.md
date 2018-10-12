@@ -71,6 +71,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Ensure EPMD env vars are exported if set ([`4077b836d`](https://github.com/rabbitmq/rabbitmq-server/commit/4077b836de8f0c8a9e1dec580d78a1ef93cd1899))
 * Refactor listener startup error handling ([`77bf5d6f2`](https://github.com/rabbitmq/rabbitmq-server/commit/77bf5d6f2a1c2a9ce5483c384af22245f7b190a5))
 * Report connection/channel/queue churn ([`a819043a3`](https://github.com/rabbitmq/rabbitmq-server/commit/a819043a31cdea3ff8af37d89ee6bd58a8813d93))
 * A testcase to verify confirms-rejects race condition fixed in 8b37501451d2ef66dbf16b62b84684b74157dcbc. ([`3ae27d2e5`](https://github.com/rabbitmq/rabbitmq-server/commit/3ae27d2e5a0128c65d1e1312a23ef72103298e9a))
@@ -830,6 +831,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* comment ([`a028efe`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a028efed70fc48bbce1e4d927ef8a160c60e0b7f))
+* Use 10 TLS connection acceptors by default ([`d328adb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d328adb97cd753eab24fd05b832b87beb9ef4594))
 * Use Pika 0.12.0 for Python 3.7 compatibility ([`dc53761`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dc53761c471ebf7e74c114786d0e28d921d63e45))
 * Update rabbitmq-components.mk ([`934c1f5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/934c1f5b1032db3980dc09cc21c5a838823b3dc9))
 * Update rabbitmq-components.mk ([`ef8e58a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef8e58a70877d86712828c79bcd23569b00e1610))
@@ -1628,6 +1631,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Ensure EPMD env vars are exported if set ([`4077b836d`](https://github.com/rabbitmq/rabbitmq-server/commit/4077b836de8f0c8a9e1dec580d78a1ef93cd1899))
 * Refactor listener startup error handling ([`77bf5d6f2`](https://github.com/rabbitmq/rabbitmq-server/commit/77bf5d6f2a1c2a9ce5483c384af22245f7b190a5))
 * Report connection/channel/queue churn ([`a819043a3`](https://github.com/rabbitmq/rabbitmq-server/commit/a819043a31cdea3ff8af37d89ee6bd58a8813d93))
 * A testcase to verify confirms-rejects race condition fixed in 8b37501451d2ef66dbf16b62b84684b74157dcbc. ([`3ae27d2e5`](https://github.com/rabbitmq/rabbitmq-server/commit/3ae27d2e5a0128c65d1e1312a23ef72103298e9a))
@@ -2387,6 +2391,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* comment ([`a028efe`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a028efed70fc48bbce1e4d927ef8a160c60e0b7f))
+* Use 10 TLS connection acceptors by default ([`d328adb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d328adb97cd753eab24fd05b832b87beb9ef4594))
 * Use Pika 0.12.0 for Python 3.7 compatibility ([`dc53761`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dc53761c471ebf7e74c114786d0e28d921d63e45))
 * Update rabbitmq-components.mk ([`934c1f5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/934c1f5b1032db3980dc09cc21c5a838823b3dc9))
 * Update rabbitmq-components.mk ([`ef8e58a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef8e58a70877d86712828c79bcd23569b00e1610))
