@@ -1235,6 +1235,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use 10 TLS connection acceptors by default ([`ac27143`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ac271434cc57ef9bb5b38ee88efc2ef41f4bf238))
 * formatting ([`ca97b9a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ca97b9a62fcf45a96627268c5bba67ac04609971))
 * Enable compression by default ([`e5c1e24`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e5c1e24abf60eb35e146e11c190caa41406b2ab9))
 * Handle unspecified ws_opts, references #89 ([`20e19b3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/20e19b3c197865578e08a727e06e5ba5949b8010))
@@ -2793,6 +2794,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use 10 TLS connection acceptors by default ([`ac27143`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ac271434cc57ef9bb5b38ee88efc2ef41f4bf238))
 * formatting ([`ca97b9a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ca97b9a62fcf45a96627268c5bba67ac04609971))
 * Enable compression by default ([`e5c1e24`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e5c1e24abf60eb35e146e11c190caa41406b2ab9))
 * Handle unspecified ws_opts, references #89 ([`20e19b3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/20e19b3c197865578e08a727e06e5ba5949b8010))
