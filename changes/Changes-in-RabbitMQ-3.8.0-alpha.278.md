@@ -1510,6 +1510,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1-beta.1`:
 
+* Do not rename existing rabbitmq.conf file ([`d67f1bb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d67f1bbbe8dc0ef100e991e67e5be2d14c00362d))
 * Makefile: Stop producing the source archive compressed using Zip ([`74d1d92`](https://github.com/rabbitmq/rabbitmq-server-release/commit/74d1d9212bfc35512a8cf42a1bf50866fc579d41))
 * packageing: Consider older releases in `update-changelog.sh` ([`f2326d8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f2326d82badc47876f892b871d055a1add41e436))
 * Update rabbitmq-components.mk ([`7ce8262`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7ce8262fe452c1fe2a2fa076b3c2bc2015b6d216))
@@ -3072,6 +3073,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Do not rename existing rabbitmq.conf file ([`d67f1bb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d67f1bbbe8dc0ef100e991e67e5be2d14c00362d))
 * Makefile: Stop producing the source archive compressed using Zip ([`74d1d92`](https://github.com/rabbitmq/rabbitmq-server-release/commit/74d1d9212bfc35512a8cf42a1bf50866fc579d41))
 * packageing: Consider older releases in `update-changelog.sh` ([`f2326d8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f2326d82badc47876f892b871d055a1add41e436))
 * Update rabbitmq-components.mk ([`7ce8262`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7ce8262fe452c1fe2a2fa076b3c2bc2015b6d216))
