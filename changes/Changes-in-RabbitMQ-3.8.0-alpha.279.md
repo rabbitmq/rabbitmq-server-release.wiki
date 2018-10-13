@@ -71,6 +71,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Only start syslog application if it is required ([`2d9b8ce92`](https://github.com/rabbitmq/rabbitmq-server/commit/2d9b8ce920f616cf10d8c4564d7fe3ea759bfac5))
 * Ensure EPMD env vars are exported if set ([`4077b836d`](https://github.com/rabbitmq/rabbitmq-server/commit/4077b836de8f0c8a9e1dec580d78a1ef93cd1899))
 * Refactor listener startup error handling ([`77bf5d6f2`](https://github.com/rabbitmq/rabbitmq-server/commit/77bf5d6f2a1c2a9ce5483c384af22245f7b190a5))
 * Report connection/channel/queue churn ([`a819043a3`](https://github.com/rabbitmq/rabbitmq-server/commit/a819043a31cdea3ff8af37d89ee6bd58a8813d93))
@@ -1632,6 +1633,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Only start syslog application if it is required ([`2d9b8ce92`](https://github.com/rabbitmq/rabbitmq-server/commit/2d9b8ce920f616cf10d8c4564d7fe3ea759bfac5))
 * Ensure EPMD env vars are exported if set ([`4077b836d`](https://github.com/rabbitmq/rabbitmq-server/commit/4077b836de8f0c8a9e1dec580d78a1ef93cd1899))
 * Refactor listener startup error handling ([`77bf5d6f2`](https://github.com/rabbitmq/rabbitmq-server/commit/77bf5d6f2a1c2a9ce5483c384af22245f7b190a5))
 * Report connection/channel/queue churn ([`a819043a3`](https://github.com/rabbitmq/rabbitmq-server/commit/a819043a31cdea3ff8af37d89ee6bd58a8813d93))
