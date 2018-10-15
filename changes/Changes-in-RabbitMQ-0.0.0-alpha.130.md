@@ -4,7 +4,11 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* include/rabbit.hrl: Bump Erlang requirement to 21.0 ([`8eff8ee`](https://github.com/rabbitmq/rabbitmq-common/commit/8eff8eebe3e971f7d3d4fb6b80c22e9fd1d94af8))
+* rabbit_pbe: re-format NotSupportedByUs list ([`c0f3744`](https://github.com/rabbitmq/rabbitmq-common/commit/c0f37443647eed0ef25a7d7959fa480a3b6a4ae2))
+* rabbit_pbe: add function clauses to match sha3 hashes ([`f9230aa`](https://github.com/rabbitmq/rabbitmq-common/commit/f9230aa6ddf5ce5bc5596c4367d1fc566fc9db4e))
 * Add a few applications to PLT_APPS ([`f913248`](https://github.com/rabbitmq/rabbitmq-common/commit/f913248bf9699c8390aab6921ece09f2be0ac4cd))
+* Improve error case if erl / erl.exe is not in PATH ([`1be1a1e`](https://github.com/rabbitmq/rabbitmq-common/commit/1be1a1e70561bdc9491b92603458df0e2ba07c2e))
 * Revert "Configure ra metrics handler" ([`aec9158`](https://github.com/rabbitmq/rabbitmq-common/commit/aec915837c811b425bce0eb93d908e81a4000333))
 * Configure ra metrics handler ([`1af5351`](https://github.com/rabbitmq/rabbitmq-common/commit/1af535134af43d72700a8b31f1d13332d0cf01ac))
 * remove quorum_mapping table ([`e228f26`](https://github.com/rabbitmq/rabbitmq-common/commit/e228f264b94d94f08f0f54bec3a5f1591c770c1a))
@@ -20,6 +24,7 @@ Commits since `v3.7.5-beta.2`:
 * Set the ra data_dir when starting a node ([`1e8a421`](https://github.com/rabbitmq/rabbitmq-common/commit/1e8a42110d4257de47b438da84f0bb54827499bb))
 * rabbit_pbe: Mark AES-CCM as unsupported ([`b1dd294`](https://github.com/rabbitmq/rabbitmq-common/commit/b1dd294e69e904caa8d2ead53ed3a8c1b15ee2b3))
 * rabbitmq-components.mk: Bump Ranch to 1.6.2 ([`3c2fc2c`](https://github.com/rabbitmq/rabbitmq-common/commit/3c2fc2c134a2f352cb37c5808dfa5806a10ebf22))
+* Add basic.get_empty stats ([`c88ea05`](https://github.com/rabbitmq/rabbitmq-common/commit/c88ea053917835777952dd95c05c8b48dbf11af6))
 * rabbit_pbe: Mark ChaCha20 as unsupported ([`9b67e2c`](https://github.com/rabbitmq/rabbitmq-common/commit/9b67e2c35efc6be99a8384d3f97879d39d5cfdd8))
 * rabbitmq-components.mk: Bump 3rd-party dependencies' pinning ([`fafba83`](https://github.com/rabbitmq/rabbitmq-common/commit/fafba8360a1dce0f390599b6a5a16c6bcf654134))
 * Make dialyzer ignore missing gen_event:start_link/2 ([`e9efcba`](https://github.com/rabbitmq/rabbitmq-common/commit/e9efcbabebd45296c50f0b75cd526ce692edb51f))
@@ -78,12 +83,27 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Update to follow Ra's cluster_id -> cluster_name rename. ([`65a63dc29`](https://github.com/rabbitmq/rabbitmq-server/commit/65a63dc2987eef1ddaf7211378f187232d10f545))
+* Erase queue stats on 'eol' event ([`c75bdfb67`](https://github.com/rabbitmq/rabbitmq-server/commit/c75bdfb675b13a2cb96e2a8efd85f8dccbb00ed8))
+* Use macros to make clearer distinctions between quorum/classic queues ([`80c85833b`](https://github.com/rabbitmq/rabbitmq-server/commit/80c85833bcab905c11c98b839b4cfb8bf1a2db27))
+* Remove erlang monitor of quorum queues in rabbit_channel ([`4de27b65c`](https://github.com/rabbitmq/rabbitmq-server/commit/4de27b65cd8e2091507b7664405a5cb73f376d30))
+* Clean up queues after testcase ([`b14a11a94`](https://github.com/rabbitmq/rabbitmq-server/commit/b14a11a94fdba855dfd7ccda9f9c2e37d2d9c380))
+* Clarify use of deliver tags on record_sent ([`f10ec8d09`](https://github.com/rabbitmq/rabbitmq-server/commit/f10ec8d09df4a94bb8daaf93435e8362cce2ddea))
+* Add test case for basic.get on an empty queue ([`81ae36941`](https://github.com/rabbitmq/rabbitmq-server/commit/81ae369410d819cdfac856aa109ca2759041cbfd))
+* Return map of states ([`96b7d4417`](https://github.com/rabbitmq/rabbitmq-server/commit/96b7d4417bc26016147157e3f6516b903f49b4a9))
+* Clean up out of date comment ([`094cd58c9`](https://github.com/rabbitmq/rabbitmq-server/commit/094cd58c97e40e35b7387ab8f1a5c35f4aaf5be0))
+* Update rabbit_fifo with latest ra changes ([`b70c966c8`](https://github.com/rabbitmq/rabbitmq-server/commit/b70c966c825d5d7ccffb47b65f19d8e844fda2ef))
 * Update with ra API changes ([`c87313599`](https://github.com/rabbitmq/rabbitmq-server/commit/c8731359919e36e29228dac0487984cf3b9ba975))
+* Update test expections ([`c1fb658ce`](https://github.com/rabbitmq/rabbitmq-server/commit/c1fb658ce13ae7f14919bd784eddd3dc77ab5144))
+* Delete vhost at the end of this test ([`04f5d8fa3`](https://github.com/rabbitmq/rabbitmq-server/commit/04f5d8fa3779e5ac1773c1c14912be5c4c2ac1cb))
+* Fix bug in metrics gc ([`7dc8cf46b`](https://github.com/rabbitmq/rabbitmq-server/commit/7dc8cf46bd704576c48e89d93bad3b2ac6600871))
+* Make rabbit_vhost:add/2 idempotent ([`cab7e5805`](https://github.com/rabbitmq/rabbitmq-server/commit/cab7e5805bd692d4e4bcf422075a21ecef2b7209))
 * rabbit_fifo fixes ([`8392d8850`](https://github.com/rabbitmq/rabbitmq-server/commit/8392d8850c7e097cecbec2a33ab4520572cae47c))
 * Renamings in line with ra API changes ([`9f3c5a344`](https://github.com/rabbitmq/rabbitmq-server/commit/9f3c5a34477ca98955d120cbe605f5a395295fd5))
 * Optimise quorum_queue test suite. ([`41a6fb1bd`](https://github.com/rabbitmq/rabbitmq-server/commit/41a6fb1bdd05f4745584117281b6f42d4edc900e))
 * Update rabbitmq-components.mk ([`981edb986`](https://github.com/rabbitmq/rabbitmq-server/commit/981edb986c805ebee77473810558055e4ad24b45))
 * tcp_listener_sup: Switch to ranch:child_spec/5 ([`9920cea96`](https://github.com/rabbitmq/rabbitmq-server/commit/9920cea9693d467c31838fed82fbb81adda7bf77))
+* Add get empty stats as a new counter ([`4b58515e3`](https://github.com/rabbitmq/rabbitmq-server/commit/4b58515e31e02fc0cbd566d758cc3cd30a878463))
 * Clarify ([`7a0c8b6f9`](https://github.com/rabbitmq/rabbitmq-server/commit/7a0c8b6f95067446c51b9e1d2eba21d655e41503))
 * Combine two clauses here ([`d6e126564`](https://github.com/rabbitmq/rabbitmq-server/commit/d6e126564d97221cf8c0158eb4406b09852c459f))
 * Make pg_local:member_died/2 more resilient ([`dc894579c`](https://github.com/rabbitmq/rabbitmq-server/commit/dc894579c8497c645f55ab925e77c5b8824f8425))
@@ -818,6 +838,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* comment ([`c349051`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c3490510aca4c899a2b3bf1106205caba7dd2743))
+* Use 10 TLS connection acceptors by default ([`4ca3c95`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4ca3c950bab414f9c5c17485868d4869dd3ef703))
 * Update rabbitmq-components.mk ([`e0e3c43`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e0e3c43d6d5435e3faa150cf7d2c62c097ef3232))
 * Update rabbitmq-components.mk ([`245c009`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/245c009e099b66c13e75d51a50c95f115f9b96cc))
 * Update git-commit-msgs link ([`68cfe16`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/68cfe16b7707732b9714515de9a4366ecdd3b741))
@@ -948,6 +970,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* comment ([`a028efe`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a028efed70fc48bbce1e4d927ef8a160c60e0b7f))
+* Use 10 TLS connection acceptors by default ([`d328adb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d328adb97cd753eab24fd05b832b87beb9ef4594))
+* Use Pika 0.12.0 for Python 3.7 compatibility ([`dc53761`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dc53761c471ebf7e74c114786d0e28d921d63e45))
 * Update rabbitmq-components.mk ([`934c1f5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/934c1f5b1032db3980dc09cc21c5a838823b3dc9))
 * Update rabbitmq-components.mk ([`ef8e58a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef8e58a70877d86712828c79bcd23569b00e1610))
 * Update git-commit-msgs link ([`332e206`](https://github.com/rabbitmq/rabbitmq-stomp/commit/332e2065dae32dcf13f9bba208fdbef42648ac47))
@@ -1041,7 +1066,15 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update ra_log_segment_writer name ([`9a64d3c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9a64d3cc576157a7b8f51f421b54a53f6c79dce7))
+* Revert "Revert "Collect ra open file stats"" ([`efb3bbd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/efb3bbda850ab7b84f42b5b885fabee077d17cee))
+* Collect ra io stats ([`52eaaa8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/52eaaa87a745cb403e4509bccc899bf2f07f6d23))
+* Revert "Collect ra open file stats" ([`4269a14`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4269a14a058d8c8f30f0be87494b4e73369704e2))
+* Collect ra open file stats ([`e1a435f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e1a435f8c40939b4f0600f35a23ee7b1779bcc3e))
+* Retrieve quorum status from amqqueue record ([`8275b68`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8275b68f6731bd3dc7990b18c361e2e1343895cd))
+* Format follower/leader details into mirroring format ([`49a8a64`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/49a8a64a4fd2271dbb398b1f498ed232e34db472))
 * Update rabbitmq-components.mk ([`7573a9a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7573a9ac571912764bb3b517f15f24f611637903))
+* Add get empty stats as a new counter ([`03fe129`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/03fe12980d9af069bd660aab731b5d71b3605bad))
 * Update rabbitmq-components.mk ([`2f37925`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2f379254d77d83991ebf2a88f683e451a94e206a))
 * Update rabbitmq-components.mk ([`30a29f1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/30a29f10f40bafb90828e22bb1af3925760547ad))
 * Update rabbitmq-components.mk ([`581d3e3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/581d3e385594e47c53ac8f775ff7600ccb8dfc9b))
@@ -1077,8 +1110,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Remove duplicated code ([`77c2b646`](https://github.com/rabbitmq/rabbitmq-management/commit/77c2b6460a145eea425267573f8a9f3b5e3eb7c5))
 * Ensure that login success clears a warn popup ([`f8770438`](https://github.com/rabbitmq/rabbitmq-management/commit/f87704386f64a2402b7f4594713402a09d921d1e))
 * Update rabbitmq-components.mk ([`9288d323`](https://github.com/rabbitmq/rabbitmq-management/commit/9288d3236bb266d3be079843230637bb632976bc))
+* Add get empty stats as a new counter ([`8a3ba22a`](https://github.com/rabbitmq/rabbitmq-management/commit/8a3ba22ae1fc74e308665ab13f04426fba5fb4b5))
 * Update rabbitmq-components.mk ([`eb9dd9af`](https://github.com/rabbitmq/rabbitmq-management/commit/eb9dd9af99f78ae30150801a074aa25fc57f3357))
 * Add tests for /cli & /api redirects ([`d1377cc8`](https://github.com/rabbitmq/rabbitmq-management/commit/d1377cc85dac658f93420c4ed0061e8851858739))
 * Use redirects for /api and /cli ([`90056562`](https://github.com/rabbitmq/rabbitmq-management/commit/900565624e012f9a6c65b46025ae51d9ef6f5d21))
@@ -1314,6 +1349,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use 10 TLS connection acceptors by default ([`e01e820`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e01e820e1642945738d43dcd413b387ac8f1253c))
+* formatting ([`aa9f709`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/aa9f709c254ee96b1cbba6c7164f3c71edc79a37))
+* Propagate WebSocket options; enable compression by default ([`2779b64`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2779b640aad57db1ec9014328cffbe7e8ebadb4d))
+* Make it possible to configure WebSocket options such as compression ([`19e9c12`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/19e9c124f0eee8197a14680bed437ffc05d9078e))
 * Ignore ping/pong Websocket frames ([`3c87422`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3c87422dc309ae4d9e91839ca1a73f48480a4f9d))
 * Update rabbitmq-components.mk ([`a4a100c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a4a100c44f36278450d19517b07540bfcafd1541))
 * Update rabbitmq-components.mk ([`e217728`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e2177286e58aec4d8999fbdeb9af65b82ade58fe))
@@ -1360,6 +1399,14 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use 10 TLS connection acceptors by default ([`ac27143`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ac271434cc57ef9bb5b38ee88efc2ef41f4bf238))
+* formatting ([`ca97b9a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ca97b9a62fcf45a96627268c5bba67ac04609971))
+* Enable compression by default ([`e5c1e24`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e5c1e24abf60eb35e146e11c190caa41406b2ab9))
+* Handle unspecified ws_opts, references #89 ([`20e19b3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/20e19b3c197865578e08a727e06e5ba5949b8010))
+* Supprot more web_stomp.ws_opts.* options ([`ffb3f4f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ffb3f4f5d50802842860a1253a879519000ca591))
+* Basic tests for WebSocket options in config schema ([`50236c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/50236c3e7f6f9e7c075b8f55a02506986cdaf57e))
+* Keep Cowboy WebSocket options under web_stomp.ws_opts.* ([`3d0359f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3d0359f98617745707862762f386a637a95b44f5))
+* allow websocket compression extension ([`318ba1d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/318ba1d62e4b0801be11338a851c2273bde50162))
 * Makefile: Add ranch to the `BUILD_DEPS` ([`64adcef`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/64adcef085288b27d49d4f2b59d8588434fd4c05))
 * Update rabbitmq-components.mk ([`52977fe`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52977fe2af1f09d463abb6bbab9365f437264b3b))
 * Update rabbitmq-components.mk ([`3d3977a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3d3977a8e2c0069f10edc64038230b0fa22167c6))
@@ -1541,6 +1588,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Commit missing tests ([`4e05367`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4e053676920bc69ab3ad165db1323d3229635bd8))
+* Alias cluster_formation.consul.lock_timeout to cluster_formation.consul.lock_wait_time ([`a5fbfec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a5fbfec252dfb7d72189117bfb19c9f3f1fdaae5))
+* Make it possible to configure Consul service tags via new style config ([`4f4dc39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4f4dc39b3700d20149627b985fb724a7243d264c))
 * Drive-by change: remove a file that should be ignored ([`c1b768e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c1b768e83dce479d39aef69483f20dbe4e129ecd))
 * Expose locking settings via Cuttlefish config ([`efa8c43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/efa8c438f0446e61ab49a1c8d5170d68f99b94f3))
 * Update rabbitmq-components.mk ([`d032f51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d032f5131150db8ae135b38ba370a1f3277e74f5))
@@ -1579,6 +1629,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Alias cluster_formation.etcd.lock_timeout to cluster_formation.etcd.lock_wait_time ([`07571d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/07571d1e9d714236187852f58dfcec0021272d29))
 * Update rabbitmq-components.mk ([`f58f9ca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f58f9ca2d4e89f83164ddf20404cd78c8e4ef40b))
 * Update rabbitmq-components.mk ([`c290a99`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c290a993fe389d802ed725b8d89994564204b8a6))
 * Simplify ([`017e7d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/017e7d4658d885090fd812a33ad27aee86796122))
@@ -1674,7 +1725,11 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.4`:
 
+* include/rabbit.hrl: Bump Erlang requirement to 21.0 ([`8eff8ee`](https://github.com/rabbitmq/rabbitmq-common/commit/8eff8eebe3e971f7d3d4fb6b80c22e9fd1d94af8))
+* rabbit_pbe: re-format NotSupportedByUs list ([`c0f3744`](https://github.com/rabbitmq/rabbitmq-common/commit/c0f37443647eed0ef25a7d7959fa480a3b6a4ae2))
+* rabbit_pbe: add function clauses to match sha3 hashes ([`f9230aa`](https://github.com/rabbitmq/rabbitmq-common/commit/f9230aa6ddf5ce5bc5596c4367d1fc566fc9db4e))
 * Add a few applications to PLT_APPS ([`f913248`](https://github.com/rabbitmq/rabbitmq-common/commit/f913248bf9699c8390aab6921ece09f2be0ac4cd))
+* Improve error case if erl / erl.exe is not in PATH ([`1be1a1e`](https://github.com/rabbitmq/rabbitmq-common/commit/1be1a1e70561bdc9491b92603458df0e2ba07c2e))
 * Revert "Configure ra metrics handler" ([`aec9158`](https://github.com/rabbitmq/rabbitmq-common/commit/aec915837c811b425bce0eb93d908e81a4000333))
 * Configure ra metrics handler ([`1af5351`](https://github.com/rabbitmq/rabbitmq-common/commit/1af535134af43d72700a8b31f1d13332d0cf01ac))
 * remove quorum_mapping table ([`e228f26`](https://github.com/rabbitmq/rabbitmq-common/commit/e228f264b94d94f08f0f54bec3a5f1591c770c1a))
@@ -1690,6 +1745,7 @@ Commits since `v3.7.4`:
 * Set the ra data_dir when starting a node ([`1e8a421`](https://github.com/rabbitmq/rabbitmq-common/commit/1e8a42110d4257de47b438da84f0bb54827499bb))
 * rabbit_pbe: Mark AES-CCM as unsupported ([`b1dd294`](https://github.com/rabbitmq/rabbitmq-common/commit/b1dd294e69e904caa8d2ead53ed3a8c1b15ee2b3))
 * rabbitmq-components.mk: Bump Ranch to 1.6.2 ([`3c2fc2c`](https://github.com/rabbitmq/rabbitmq-common/commit/3c2fc2c134a2f352cb37c5808dfa5806a10ebf22))
+* Add basic.get_empty stats ([`c88ea05`](https://github.com/rabbitmq/rabbitmq-common/commit/c88ea053917835777952dd95c05c8b48dbf11af6))
 * rabbit_pbe: Mark ChaCha20 as unsupported ([`9b67e2c`](https://github.com/rabbitmq/rabbitmq-common/commit/9b67e2c35efc6be99a8384d3f97879d39d5cfdd8))
 * rabbitmq-components.mk: Bump 3rd-party dependencies' pinning ([`fafba83`](https://github.com/rabbitmq/rabbitmq-common/commit/fafba8360a1dce0f390599b6a5a16c6bcf654134))
 * Make dialyzer ignore missing gen_event:start_link/2 ([`e9efcba`](https://github.com/rabbitmq/rabbitmq-common/commit/e9efcbabebd45296c50f0b75cd526ce692edb51f))
@@ -1749,12 +1805,27 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Update to follow Ra's cluster_id -> cluster_name rename. ([`65a63dc29`](https://github.com/rabbitmq/rabbitmq-server/commit/65a63dc2987eef1ddaf7211378f187232d10f545))
+* Erase queue stats on 'eol' event ([`c75bdfb67`](https://github.com/rabbitmq/rabbitmq-server/commit/c75bdfb675b13a2cb96e2a8efd85f8dccbb00ed8))
+* Use macros to make clearer distinctions between quorum/classic queues ([`80c85833b`](https://github.com/rabbitmq/rabbitmq-server/commit/80c85833bcab905c11c98b839b4cfb8bf1a2db27))
+* Remove erlang monitor of quorum queues in rabbit_channel ([`4de27b65c`](https://github.com/rabbitmq/rabbitmq-server/commit/4de27b65cd8e2091507b7664405a5cb73f376d30))
+* Clean up queues after testcase ([`b14a11a94`](https://github.com/rabbitmq/rabbitmq-server/commit/b14a11a94fdba855dfd7ccda9f9c2e37d2d9c380))
+* Clarify use of deliver tags on record_sent ([`f10ec8d09`](https://github.com/rabbitmq/rabbitmq-server/commit/f10ec8d09df4a94bb8daaf93435e8362cce2ddea))
+* Add test case for basic.get on an empty queue ([`81ae36941`](https://github.com/rabbitmq/rabbitmq-server/commit/81ae369410d819cdfac856aa109ca2759041cbfd))
+* Return map of states ([`96b7d4417`](https://github.com/rabbitmq/rabbitmq-server/commit/96b7d4417bc26016147157e3f6516b903f49b4a9))
+* Clean up out of date comment ([`094cd58c9`](https://github.com/rabbitmq/rabbitmq-server/commit/094cd58c97e40e35b7387ab8f1a5c35f4aaf5be0))
+* Update rabbit_fifo with latest ra changes ([`b70c966c8`](https://github.com/rabbitmq/rabbitmq-server/commit/b70c966c825d5d7ccffb47b65f19d8e844fda2ef))
 * Update with ra API changes ([`c87313599`](https://github.com/rabbitmq/rabbitmq-server/commit/c8731359919e36e29228dac0487984cf3b9ba975))
+* Update test expections ([`c1fb658ce`](https://github.com/rabbitmq/rabbitmq-server/commit/c1fb658ce13ae7f14919bd784eddd3dc77ab5144))
+* Delete vhost at the end of this test ([`04f5d8fa3`](https://github.com/rabbitmq/rabbitmq-server/commit/04f5d8fa3779e5ac1773c1c14912be5c4c2ac1cb))
+* Fix bug in metrics gc ([`7dc8cf46b`](https://github.com/rabbitmq/rabbitmq-server/commit/7dc8cf46bd704576c48e89d93bad3b2ac6600871))
+* Make rabbit_vhost:add/2 idempotent ([`cab7e5805`](https://github.com/rabbitmq/rabbitmq-server/commit/cab7e5805bd692d4e4bcf422075a21ecef2b7209))
 * rabbit_fifo fixes ([`8392d8850`](https://github.com/rabbitmq/rabbitmq-server/commit/8392d8850c7e097cecbec2a33ab4520572cae47c))
 * Renamings in line with ra API changes ([`9f3c5a344`](https://github.com/rabbitmq/rabbitmq-server/commit/9f3c5a34477ca98955d120cbe605f5a395295fd5))
 * Optimise quorum_queue test suite. ([`41a6fb1bd`](https://github.com/rabbitmq/rabbitmq-server/commit/41a6fb1bdd05f4745584117281b6f42d4edc900e))
 * Update rabbitmq-components.mk ([`981edb986`](https://github.com/rabbitmq/rabbitmq-server/commit/981edb986c805ebee77473810558055e4ad24b45))
 * tcp_listener_sup: Switch to ranch:child_spec/5 ([`9920cea96`](https://github.com/rabbitmq/rabbitmq-server/commit/9920cea9693d467c31838fed82fbb81adda7bf77))
+* Add get empty stats as a new counter ([`4b58515e3`](https://github.com/rabbitmq/rabbitmq-server/commit/4b58515e31e02fc0cbd566d758cc3cd30a878463))
 * Clarify ([`7a0c8b6f9`](https://github.com/rabbitmq/rabbitmq-server/commit/7a0c8b6f95067446c51b9e1d2eba21d655e41503))
 * Combine two clauses here ([`d6e126564`](https://github.com/rabbitmq/rabbitmq-server/commit/d6e126564d97221cf8c0158eb4406b09852c459f))
 * Make pg_local:member_died/2 more resilient ([`dc894579c`](https://github.com/rabbitmq/rabbitmq-server/commit/dc894579c8497c645f55ab925e77c5b8824f8425))
@@ -2489,6 +2560,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* comment ([`c349051`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c3490510aca4c899a2b3bf1106205caba7dd2743))
+* Use 10 TLS connection acceptors by default ([`4ca3c95`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4ca3c950bab414f9c5c17485868d4869dd3ef703))
 * Update rabbitmq-components.mk ([`e0e3c43`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e0e3c43d6d5435e3faa150cf7d2c62c097ef3232))
 * Update rabbitmq-components.mk ([`245c009`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/245c009e099b66c13e75d51a50c95f115f9b96cc))
 * Update git-commit-msgs link ([`68cfe16`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/68cfe16b7707732b9714515de9a4366ecdd3b741))
@@ -2619,6 +2692,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* comment ([`a028efe`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a028efed70fc48bbce1e4d927ef8a160c60e0b7f))
+* Use 10 TLS connection acceptors by default ([`d328adb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d328adb97cd753eab24fd05b832b87beb9ef4594))
+* Use Pika 0.12.0 for Python 3.7 compatibility ([`dc53761`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dc53761c471ebf7e74c114786d0e28d921d63e45))
 * Update rabbitmq-components.mk ([`934c1f5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/934c1f5b1032db3980dc09cc21c5a838823b3dc9))
 * Update rabbitmq-components.mk ([`ef8e58a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef8e58a70877d86712828c79bcd23569b00e1610))
 * Update git-commit-msgs link ([`332e206`](https://github.com/rabbitmq/rabbitmq-stomp/commit/332e2065dae32dcf13f9bba208fdbef42648ac47))
@@ -2713,7 +2789,15 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update ra_log_segment_writer name ([`9a64d3c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9a64d3cc576157a7b8f51f421b54a53f6c79dce7))
+* Revert "Revert "Collect ra open file stats"" ([`efb3bbd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/efb3bbda850ab7b84f42b5b885fabee077d17cee))
+* Collect ra io stats ([`52eaaa8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/52eaaa87a745cb403e4509bccc899bf2f07f6d23))
+* Revert "Collect ra open file stats" ([`4269a14`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4269a14a058d8c8f30f0be87494b4e73369704e2))
+* Collect ra open file stats ([`e1a435f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e1a435f8c40939b4f0600f35a23ee7b1779bcc3e))
+* Retrieve quorum status from amqqueue record ([`8275b68`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8275b68f6731bd3dc7990b18c361e2e1343895cd))
+* Format follower/leader details into mirroring format ([`49a8a64`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/49a8a64a4fd2271dbb398b1f498ed232e34db472))
 * Update rabbitmq-components.mk ([`7573a9a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7573a9ac571912764bb3b517f15f24f611637903))
+* Add get empty stats as a new counter ([`03fe129`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/03fe12980d9af069bd660aab731b5d71b3605bad))
 * Update rabbitmq-components.mk ([`2f37925`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2f379254d77d83991ebf2a88f683e451a94e206a))
 * Update rabbitmq-components.mk ([`30a29f1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/30a29f10f40bafb90828e22bb1af3925760547ad))
 * Update rabbitmq-components.mk ([`581d3e3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/581d3e385594e47c53ac8f775ff7600ccb8dfc9b))
@@ -2749,8 +2833,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Remove duplicated code ([`77c2b646`](https://github.com/rabbitmq/rabbitmq-management/commit/77c2b6460a145eea425267573f8a9f3b5e3eb7c5))
 * Ensure that login success clears a warn popup ([`f8770438`](https://github.com/rabbitmq/rabbitmq-management/commit/f87704386f64a2402b7f4594713402a09d921d1e))
 * Update rabbitmq-components.mk ([`9288d323`](https://github.com/rabbitmq/rabbitmq-management/commit/9288d3236bb266d3be079843230637bb632976bc))
+* Add get empty stats as a new counter ([`8a3ba22a`](https://github.com/rabbitmq/rabbitmq-management/commit/8a3ba22ae1fc74e308665ab13f04426fba5fb4b5))
 * Update rabbitmq-components.mk ([`eb9dd9af`](https://github.com/rabbitmq/rabbitmq-management/commit/eb9dd9af99f78ae30150801a074aa25fc57f3357))
 * Add tests for /cli & /api redirects ([`d1377cc8`](https://github.com/rabbitmq/rabbitmq-management/commit/d1377cc85dac658f93420c4ed0061e8851858739))
 * Use redirects for /api and /cli ([`90056562`](https://github.com/rabbitmq/rabbitmq-management/commit/900565624e012f9a6c65b46025ae51d9ef6f5d21))
@@ -2987,6 +3073,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use 10 TLS connection acceptors by default ([`e01e820`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e01e820e1642945738d43dcd413b387ac8f1253c))
+* formatting ([`aa9f709`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/aa9f709c254ee96b1cbba6c7164f3c71edc79a37))
+* Propagate WebSocket options; enable compression by default ([`2779b64`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2779b640aad57db1ec9014328cffbe7e8ebadb4d))
+* Make it possible to configure WebSocket options such as compression ([`19e9c12`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/19e9c124f0eee8197a14680bed437ffc05d9078e))
 * Ignore ping/pong Websocket frames ([`3c87422`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3c87422dc309ae4d9e91839ca1a73f48480a4f9d))
 * Update rabbitmq-components.mk ([`a4a100c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a4a100c44f36278450d19517b07540bfcafd1541))
 * Update rabbitmq-components.mk ([`e217728`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e2177286e58aec4d8999fbdeb9af65b82ade58fe))
@@ -3033,6 +3123,14 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use 10 TLS connection acceptors by default ([`ac27143`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ac271434cc57ef9bb5b38ee88efc2ef41f4bf238))
+* formatting ([`ca97b9a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ca97b9a62fcf45a96627268c5bba67ac04609971))
+* Enable compression by default ([`e5c1e24`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e5c1e24abf60eb35e146e11c190caa41406b2ab9))
+* Handle unspecified ws_opts, references #89 ([`20e19b3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/20e19b3c197865578e08a727e06e5ba5949b8010))
+* Supprot more web_stomp.ws_opts.* options ([`ffb3f4f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ffb3f4f5d50802842860a1253a879519000ca591))
+* Basic tests for WebSocket options in config schema ([`50236c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/50236c3e7f6f9e7c075b8f55a02506986cdaf57e))
+* Keep Cowboy WebSocket options under web_stomp.ws_opts.* ([`3d0359f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3d0359f98617745707862762f386a637a95b44f5))
+* allow websocket compression extension ([`318ba1d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/318ba1d62e4b0801be11338a851c2273bde50162))
 * Makefile: Add ranch to the `BUILD_DEPS` ([`64adcef`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/64adcef085288b27d49d4f2b59d8588434fd4c05))
 * Update rabbitmq-components.mk ([`52977fe`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52977fe2af1f09d463abb6bbab9365f437264b3b))
 * Update rabbitmq-components.mk ([`3d3977a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3d3977a8e2c0069f10edc64038230b0fa22167c6))
@@ -3214,6 +3312,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Commit missing tests ([`4e05367`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4e053676920bc69ab3ad165db1323d3229635bd8))
+* Alias cluster_formation.consul.lock_timeout to cluster_formation.consul.lock_wait_time ([`a5fbfec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a5fbfec252dfb7d72189117bfb19c9f3f1fdaae5))
+* Make it possible to configure Consul service tags via new style config ([`4f4dc39`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4f4dc39b3700d20149627b985fb724a7243d264c))
 * Drive-by change: remove a file that should be ignored ([`c1b768e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c1b768e83dce479d39aef69483f20dbe4e129ecd))
 * Expose locking settings via Cuttlefish config ([`efa8c43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/efa8c438f0446e61ab49a1c8d5170d68f99b94f3))
 * Update rabbitmq-components.mk ([`d032f51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d032f5131150db8ae135b38ba370a1f3277e74f5))
@@ -3252,6 +3353,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Alias cluster_formation.etcd.lock_timeout to cluster_formation.etcd.lock_wait_time ([`07571d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/07571d1e9d714236187852f58dfcec0021272d29))
 * Update rabbitmq-components.mk ([`f58f9ca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f58f9ca2d4e89f83164ddf20404cd78c8e4ef40b))
 * Update rabbitmq-components.mk ([`c290a99`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c290a993fe389d802ed725b8d89994564204b8a6))
 * Simplify ([`017e7d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/017e7d4658d885090fd812a33ad27aee86796122))
