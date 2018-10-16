@@ -83,6 +83,8 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Issue confirms on quorum queue eol ([`3ce235a97`](https://github.com/rabbitmq/rabbitmq-server/commit/3ce235a978d1c04efa8a5a750f5d2fa0fb3cdb56))
+* Rename qourum-cluster-size ([`1edf87428`](https://github.com/rabbitmq/rabbitmq-server/commit/1edf874282aade6ca9cda8649b8b3ee21bb4f5b7))
 * Update to follow Ra's cluster_id -> cluster_name rename. ([`65a63dc29`](https://github.com/rabbitmq/rabbitmq-server/commit/65a63dc2987eef1ddaf7211378f187232d10f545))
 * Erase queue stats on 'eol' event ([`c75bdfb67`](https://github.com/rabbitmq/rabbitmq-server/commit/c75bdfb675b13a2cb96e2a8efd85f8dccbb00ed8))
 * Use macros to make clearer distinctions between quorum/classic queues ([`80c85833b`](https://github.com/rabbitmq/rabbitmq-server/commit/80c85833bcab905c11c98b839b4cfb8bf1a2db27))
@@ -1805,6 +1807,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Issue confirms on quorum queue eol ([`3ce235a97`](https://github.com/rabbitmq/rabbitmq-server/commit/3ce235a978d1c04efa8a5a750f5d2fa0fb3cdb56))
+* Rename qourum-cluster-size ([`1edf87428`](https://github.com/rabbitmq/rabbitmq-server/commit/1edf874282aade6ca9cda8649b8b3ee21bb4f5b7))
 * Update to follow Ra's cluster_id -> cluster_name rename. ([`65a63dc29`](https://github.com/rabbitmq/rabbitmq-server/commit/65a63dc2987eef1ddaf7211378f187232d10f545))
 * Erase queue stats on 'eol' event ([`c75bdfb67`](https://github.com/rabbitmq/rabbitmq-server/commit/c75bdfb675b13a2cb96e2a8efd85f8dccbb00ed8))
 * Use macros to make clearer distinctions between quorum/classic queues ([`80c85833b`](https://github.com/rabbitmq/rabbitmq-server/commit/80c85833bcab905c11c98b839b4cfb8bf1a2db27))
