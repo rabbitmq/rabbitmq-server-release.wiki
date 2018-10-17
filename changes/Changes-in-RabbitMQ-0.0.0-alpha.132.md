@@ -1068,6 +1068,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Request churn rates for the given node ([`229bc83`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/229bc832bd155a37262b0eceba9fc535e85ef99a))
+* Report connection/channel/queue churn ([`20b57a8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/20b57a8beb2cf35b0cf6da43e987744d4accac7b))
+* Make warning a bit more verbose ([`bdd013b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bdd013bd535f9f85e6ed0e6546e5a03f6fbe2494))
 * Update ra_log_segment_writer name ([`9a64d3c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9a64d3cc576157a7b8f51f421b54a53f6c79dce7))
 * Revert "Revert "Collect ra open file stats"" ([`efb3bbd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/efb3bbda850ab7b84f42b5b885fabee077d17cee))
 * Collect ra io stats ([`52eaaa8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/52eaaa87a745cb403e4509bccc899bf2f07f6d23))
@@ -2793,6 +2796,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Request churn rates for the given node ([`229bc83`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/229bc832bd155a37262b0eceba9fc535e85ef99a))
+* Report connection/channel/queue churn ([`20b57a8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/20b57a8beb2cf35b0cf6da43e987744d4accac7b))
+* Make warning a bit more verbose ([`bdd013b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bdd013bd535f9f85e6ed0e6546e5a03f6fbe2494))
 * Update ra_log_segment_writer name ([`9a64d3c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9a64d3cc576157a7b8f51f421b54a53f6c79dce7))
 * Revert "Revert "Collect ra open file stats"" ([`efb3bbd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/efb3bbda850ab7b84f42b5b885fabee077d17cee))
 * Collect ra io stats ([`52eaaa8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/52eaaa87a745cb403e4509bccc899bf2f07f6d23))
