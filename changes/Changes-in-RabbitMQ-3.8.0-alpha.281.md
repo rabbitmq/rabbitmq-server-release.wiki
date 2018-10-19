@@ -960,6 +960,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Request target node data only in /api/nodes/<node> ([`57d8aff3`](https://github.com/rabbitmq/rabbitmq-management/commit/57d8aff3bf61f73059e11b04423d693b377d2307))
+* Modal description for churn rates ([`de3650fc`](https://github.com/rabbitmq/rabbitmq-management/commit/de3650fc5d6c329493a765ac1b592f9850c617e7))
 * Add connection/queue/channel churn rates tests ([`dd720653`](https://github.com/rabbitmq/rabbitmq-management/commit/dd720653ffb67a5fb17b4d1988022804b6cb6bb1))
 * Report connection/channel/queue churn in node/overview pages ([`56009bec`](https://github.com/rabbitmq/rabbitmq-management/commit/56009becb5aac7b16dc06f224128f621ea75e46a))
 * Remove duplicated code ([`77c2b646`](https://github.com/rabbitmq/rabbitmq-management/commit/77c2b6460a145eea425267573f8a9f3b5e3eb7c5))
@@ -2523,6 +2525,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Request target node data only in /api/nodes/<node> ([`57d8aff3`](https://github.com/rabbitmq/rabbitmq-management/commit/57d8aff3bf61f73059e11b04423d693b377d2307))
+* Modal description for churn rates ([`de3650fc`](https://github.com/rabbitmq/rabbitmq-management/commit/de3650fc5d6c329493a765ac1b592f9850c617e7))
 * Add connection/queue/channel churn rates tests ([`dd720653`](https://github.com/rabbitmq/rabbitmq-management/commit/dd720653ffb67a5fb17b4d1988022804b6cb6bb1))
 * Report connection/channel/queue churn in node/overview pages ([`56009bec`](https://github.com/rabbitmq/rabbitmq-management/commit/56009becb5aac7b16dc06f224128f621ea75e46a))
 * Remove duplicated code ([`77c2b646`](https://github.com/rabbitmq/rabbitmq-management/commit/77c2b6460a145eea425267573f8a9f3b5e3eb7c5))
