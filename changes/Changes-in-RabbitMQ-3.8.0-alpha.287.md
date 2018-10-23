@@ -4,6 +4,7 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* Update socket stats after running handler ([`b76227e`](https://github.com/rabbitmq/rabbitmq-common/commit/b76227e22da22a85a8ff4ee96efde409a89a1992))
 * Remove dependency on erlang-src ([`1d3427e`](https://github.com/rabbitmq/rabbitmq-common/commit/1d3427ea273abf77d15441da92d05364e176f23e))
 * Increase queue churn metrics when queues are deleted in bulk by node down ([`071269b`](https://github.com/rabbitmq/rabbitmq-common/commit/071269be991fab3e6c4ca3fa864caca21d24b351))
 * New connection churn metrics table ([`c415c54`](https://github.com/rabbitmq/rabbitmq-common/commit/c415c54a02081d2c88d2fad4bcf41662ad1afbf4))
@@ -71,6 +72,12 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Improve error reporting in rabbitmq-server.bat ([`58b0b80a3`](https://github.com/rabbitmq/rabbitmq-server/commit/58b0b80a389dbe4ffc386a810894d1b0dac77779))
+* Cleanup EXIT case-style ([`a352c2ff6`](https://github.com/rabbitmq/rabbitmq-server/commit/a352c2ff683c35bdf39abe8682861ef71953349a))
+* Improve error reporting in rabbitmq-diagnostics.bat ([`3cb28d204`](https://github.com/rabbitmq/rabbitmq-server/commit/3cb28d2042d7355b3d8096a30d4d5d864e5aa497))
+* Improve error reporting in rabbitmq-plugins.bat ([`5facb09a0`](https://github.com/rabbitmq/rabbitmq-server/commit/5facb09a078cf5b3f0a472da1a52034478b5be82))
+* Fixes #1735: Improve error reporting in rabbitmqctl.bat ([`4c3175cf3`](https://github.com/rabbitmq/rabbitmq-server/commit/4c3175cf32f51be5a928ecf0116f2e244eee3ad5))
+* Catch one more error when disabling default logger ([`d8b7e9162`](https://github.com/rabbitmq/rabbitmq-server/commit/d8b7e916258b2a6de09879b3e41a3174a13d4d64))
 * Only start syslog application if it is required ([`2d9b8ce92`](https://github.com/rabbitmq/rabbitmq-server/commit/2d9b8ce920f616cf10d8c4564d7fe3ea759bfac5))
 * Ensure EPMD env vars are exported if set ([`4077b836d`](https://github.com/rabbitmq/rabbitmq-server/commit/4077b836de8f0c8a9e1dec580d78a1ef93cd1899))
 * Refactor listener startup error handling ([`77bf5d6f2`](https://github.com/rabbitmq/rabbitmq-server/commit/77bf5d6f2a1c2a9ce5483c384af22245f7b190a5))
@@ -928,6 +935,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Request churn rates for the given node ([`229bc83`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/229bc832bd155a37262b0eceba9fc535e85ef99a))
 * Report connection/channel/queue churn ([`20b57a8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/20b57a8beb2cf35b0cf6da43e987744d4accac7b))
 * Make warning a bit more verbose ([`bdd013b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bdd013bd535f9f85e6ed0e6546e5a03f6fbe2494))
 * Update rabbitmq-components.mk ([`7573a9a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7573a9ac571912764bb3b517f15f24f611637903))
@@ -960,6 +968,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Support advanced Cowboy options via management.{tcp,ssl}.* ([`aed4cb99`](https://github.com/rabbitmq/rabbitmq-management/commit/aed4cb99ede9dc06c895b77c0db33e90fea09f57))
+* Clarify a comment ([`b093e7da`](https://github.com/rabbitmq/rabbitmq-management/commit/b093e7da784fc69205c61316fe65a123b249f770))
+* Start TCP and TLS listeners based on what app environment keys are present ([`50957aaf`](https://github.com/rabbitmq/rabbitmq-management/commit/50957aaf840d34ae9c396f83c9e1e71be8e5aa72))
+* Introduce new configuration settings for separate TCP and TLS listeners ([`816e83ec`](https://github.com/rabbitmq/rabbitmq-management/commit/816e83ecf7804bfa8b4f413747e97c11c5d30d32))
 * Request target node data only in /api/nodes/<node> ([`57d8aff3`](https://github.com/rabbitmq/rabbitmq-management/commit/57d8aff3bf61f73059e11b04423d693b377d2307))
 * Modal description for churn rates ([`de3650fc`](https://github.com/rabbitmq/rabbitmq-management/commit/de3650fc5d6c329493a765ac1b592f9850c617e7))
 * Add connection/queue/channel churn rates tests ([`dd720653`](https://github.com/rabbitmq/rabbitmq-management/commit/dd720653ffb67a5fb17b4d1988022804b6cb6bb1))
@@ -1567,6 +1579,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.4`:
 
+* Update socket stats after running handler ([`b76227e`](https://github.com/rabbitmq/rabbitmq-common/commit/b76227e22da22a85a8ff4ee96efde409a89a1992))
 * Remove dependency on erlang-src ([`1d3427e`](https://github.com/rabbitmq/rabbitmq-common/commit/1d3427ea273abf77d15441da92d05364e176f23e))
 * Increase queue churn metrics when queues are deleted in bulk by node down ([`071269b`](https://github.com/rabbitmq/rabbitmq-common/commit/071269be991fab3e6c4ca3fa864caca21d24b351))
 * New connection churn metrics table ([`c415c54`](https://github.com/rabbitmq/rabbitmq-common/commit/c415c54a02081d2c88d2fad4bcf41662ad1afbf4))
@@ -1635,6 +1648,12 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Improve error reporting in rabbitmq-server.bat ([`58b0b80a3`](https://github.com/rabbitmq/rabbitmq-server/commit/58b0b80a389dbe4ffc386a810894d1b0dac77779))
+* Cleanup EXIT case-style ([`a352c2ff6`](https://github.com/rabbitmq/rabbitmq-server/commit/a352c2ff683c35bdf39abe8682861ef71953349a))
+* Improve error reporting in rabbitmq-diagnostics.bat ([`3cb28d204`](https://github.com/rabbitmq/rabbitmq-server/commit/3cb28d2042d7355b3d8096a30d4d5d864e5aa497))
+* Improve error reporting in rabbitmq-plugins.bat ([`5facb09a0`](https://github.com/rabbitmq/rabbitmq-server/commit/5facb09a078cf5b3f0a472da1a52034478b5be82))
+* Fixes #1735: Improve error reporting in rabbitmqctl.bat ([`4c3175cf3`](https://github.com/rabbitmq/rabbitmq-server/commit/4c3175cf32f51be5a928ecf0116f2e244eee3ad5))
+* Catch one more error when disabling default logger ([`d8b7e9162`](https://github.com/rabbitmq/rabbitmq-server/commit/d8b7e916258b2a6de09879b3e41a3174a13d4d64))
 * Only start syslog application if it is required ([`2d9b8ce92`](https://github.com/rabbitmq/rabbitmq-server/commit/2d9b8ce920f616cf10d8c4564d7fe3ea759bfac5))
 * Ensure EPMD env vars are exported if set ([`4077b836d`](https://github.com/rabbitmq/rabbitmq-server/commit/4077b836de8f0c8a9e1dec580d78a1ef93cd1899))
 * Refactor listener startup error handling ([`77bf5d6f2`](https://github.com/rabbitmq/rabbitmq-server/commit/77bf5d6f2a1c2a9ce5483c384af22245f7b190a5))
@@ -2493,6 +2512,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Request churn rates for the given node ([`229bc83`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/229bc832bd155a37262b0eceba9fc535e85ef99a))
 * Report connection/channel/queue churn ([`20b57a8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/20b57a8beb2cf35b0cf6da43e987744d4accac7b))
 * Make warning a bit more verbose ([`bdd013b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bdd013bd535f9f85e6ed0e6546e5a03f6fbe2494))
 * Update rabbitmq-components.mk ([`7573a9a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7573a9ac571912764bb3b517f15f24f611637903))
@@ -2525,6 +2545,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Support advanced Cowboy options via management.{tcp,ssl}.* ([`aed4cb99`](https://github.com/rabbitmq/rabbitmq-management/commit/aed4cb99ede9dc06c895b77c0db33e90fea09f57))
+* Clarify a comment ([`b093e7da`](https://github.com/rabbitmq/rabbitmq-management/commit/b093e7da784fc69205c61316fe65a123b249f770))
+* Start TCP and TLS listeners based on what app environment keys are present ([`50957aaf`](https://github.com/rabbitmq/rabbitmq-management/commit/50957aaf840d34ae9c396f83c9e1e71be8e5aa72))
+* Introduce new configuration settings for separate TCP and TLS listeners ([`816e83ec`](https://github.com/rabbitmq/rabbitmq-management/commit/816e83ecf7804bfa8b4f413747e97c11c5d30d32))
 * Request target node data only in /api/nodes/<node> ([`57d8aff3`](https://github.com/rabbitmq/rabbitmq-management/commit/57d8aff3bf61f73059e11b04423d693b377d2307))
 * Modal description for churn rates ([`de3650fc`](https://github.com/rabbitmq/rabbitmq-management/commit/de3650fc5d6c329493a765ac1b592f9850c617e7))
 * Add connection/queue/channel churn rates tests ([`dd720653`](https://github.com/rabbitmq/rabbitmq-management/commit/dd720653ffb67a5fb17b4d1988022804b6cb6bb1))
