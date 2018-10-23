@@ -18,6 +18,11 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Cleanup EXIT case-style ([`d644255fb`](https://github.com/rabbitmq/rabbitmq-server/commit/d644255fb82c6b3bc4f29fc6b8268247e8f1a7c4))
+* Improve error reporting in rabbitmq-diagnostics.bat ([`9546773c3`](https://github.com/rabbitmq/rabbitmq-server/commit/9546773c36a38c0da01887e224a27dea1efaa3fc))
+* Improve error reporting in rabbitmq-plugins.bat ([`c9e60e4d1`](https://github.com/rabbitmq/rabbitmq-server/commit/c9e60e4d10bf08641a7ce6ada972bf70cef06529))
+* Fixes #1735: Improve error reporting in rabbitmqctl.bat ([`e573a8e9d`](https://github.com/rabbitmq/rabbitmq-server/commit/e573a8e9dd65c030b6b4a5286e76dd91816f94f5))
+* Catch one more error when disabling default logger ([`07f2c77c9`](https://github.com/rabbitmq/rabbitmq-server/commit/07f2c77c96686b242febe1f2590083b08f379c10))
 * Merge pull request #1728 from rabbitmq/rabbitmq-server-1718-syslog-localhost ([`b1baecd33`](https://github.com/rabbitmq/rabbitmq-server/commit/b1baecd335d69d97c53bcc7a7af8a53f10aecd05))
 * Merge pull request #1731 from rabbitmq/rabbitmq-server-1709 ([`0e03fa464`](https://github.com/rabbitmq/rabbitmq-server/commit/0e03fa464278bb010dd699c5b28564bb0a9d2422))
 * Merge pull request #1730 from rabbitmq/rabbitmq-server-1711 ([`609c301df`](https://github.com/rabbitmq/rabbitmq-server/commit/609c301df7eb21a3bbd787c4009b9af0e8ffe29a))
@@ -146,6 +151,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Report connection/channel/queue churn ([`1aa17c0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1aa17c0fa2e98f55f88603663edc62a982fb1357))
 * Make warning a bit more verbose ([`efd9aba`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/efd9aba3c2ba8bdf6d9d5522c5ce2ac3cebe72a7))
 * Update rabbitmq-components.mk ([`0a9e0ec`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0a9e0ec6169f5e15f22beea09646767b7e4b4f87))
 
@@ -153,6 +159,9 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Support advanced Cowboy options via management.{tcp,ssl}.* ([`a70e8227`](https://github.com/rabbitmq/rabbitmq-management/commit/a70e8227ef135cb56be8fa85fd6ccf09888aa130))
+* Merge pull request #618 from rabbitmq/rabbitmq-management-563 ([`17880162`](https://github.com/rabbitmq/rabbitmq-management/commit/1788016229fd2e4ebc5bce93fe2bbda8b9ecee4a))
+* Merge pull request #616 from rabbitmq/rabbitmq-management-615 ([`3b77dca8`](https://github.com/rabbitmq/rabbitmq-management/commit/3b77dca868eac3967ba193413f258848d302697c))
 * Update rabbitmq-components.mk ([`235e12f0`](https://github.com/rabbitmq/rabbitmq-management/commit/235e12f0e9fa323ae1325ac2b0eff6381e5bd0f9))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
@@ -254,6 +263,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Do not rename existing rabbitmq.conf file ([`0c31c18`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0c31c1894d8a7b6f498abccd21b99aa9d4c5e993))
 * Makefile: Stop producing the source archive compressed using Zip ([`fda8447`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fda84474371c38e2bb0fde32e13d7a48954846a5))
 * packageing: Consider older releases in `update-changelog.sh` ([`9bb57dc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9bb57dccf3b24691c2663ded7ad5d450470c6928))
 * Revert "Add package changelog entries for 3.7.7-beta.2" ([`db067b8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/db067b88e785a2df37519114f43310f487492c53))
@@ -280,6 +290,11 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Cleanup EXIT case-style ([`d644255fb`](https://github.com/rabbitmq/rabbitmq-server/commit/d644255fb82c6b3bc4f29fc6b8268247e8f1a7c4))
+* Improve error reporting in rabbitmq-diagnostics.bat ([`9546773c3`](https://github.com/rabbitmq/rabbitmq-server/commit/9546773c36a38c0da01887e224a27dea1efaa3fc))
+* Improve error reporting in rabbitmq-plugins.bat ([`c9e60e4d1`](https://github.com/rabbitmq/rabbitmq-server/commit/c9e60e4d10bf08641a7ce6ada972bf70cef06529))
+* Fixes #1735: Improve error reporting in rabbitmqctl.bat ([`e573a8e9d`](https://github.com/rabbitmq/rabbitmq-server/commit/e573a8e9dd65c030b6b4a5286e76dd91816f94f5))
+* Catch one more error when disabling default logger ([`07f2c77c9`](https://github.com/rabbitmq/rabbitmq-server/commit/07f2c77c96686b242febe1f2590083b08f379c10))
 * Merge pull request #1728 from rabbitmq/rabbitmq-server-1718-syslog-localhost ([`b1baecd33`](https://github.com/rabbitmq/rabbitmq-server/commit/b1baecd335d69d97c53bcc7a7af8a53f10aecd05))
 * Merge pull request #1731 from rabbitmq/rabbitmq-server-1709 ([`0e03fa464`](https://github.com/rabbitmq/rabbitmq-server/commit/0e03fa464278bb010dd699c5b28564bb0a9d2422))
 * Merge pull request #1730 from rabbitmq/rabbitmq-server-1711 ([`609c301df`](https://github.com/rabbitmq/rabbitmq-server/commit/609c301df7eb21a3bbd787c4009b9af0e8ffe29a))
@@ -408,6 +423,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Report connection/channel/queue churn ([`1aa17c0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1aa17c0fa2e98f55f88603663edc62a982fb1357))
 * Make warning a bit more verbose ([`efd9aba`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/efd9aba3c2ba8bdf6d9d5522c5ce2ac3cebe72a7))
 * Update rabbitmq-components.mk ([`0a9e0ec`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0a9e0ec6169f5e15f22beea09646767b7e4b4f87))
 
@@ -415,6 +431,9 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Support advanced Cowboy options via management.{tcp,ssl}.* ([`a70e8227`](https://github.com/rabbitmq/rabbitmq-management/commit/a70e8227ef135cb56be8fa85fd6ccf09888aa130))
+* Merge pull request #618 from rabbitmq/rabbitmq-management-563 ([`17880162`](https://github.com/rabbitmq/rabbitmq-management/commit/1788016229fd2e4ebc5bce93fe2bbda8b9ecee4a))
+* Merge pull request #616 from rabbitmq/rabbitmq-management-615 ([`3b77dca8`](https://github.com/rabbitmq/rabbitmq-management/commit/3b77dca868eac3967ba193413f258848d302697c))
 * Update rabbitmq-components.mk ([`235e12f0`](https://github.com/rabbitmq/rabbitmq-management/commit/235e12f0e9fa323ae1325ac2b0eff6381e5bd0f9))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
@@ -516,6 +535,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Do not rename existing rabbitmq.conf file ([`0c31c18`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0c31c1894d8a7b6f498abccd21b99aa9d4c5e993))
 * Makefile: Stop producing the source archive compressed using Zip ([`fda8447`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fda84474371c38e2bb0fde32e13d7a48954846a5))
 * packageing: Consider older releases in `update-changelog.sh` ([`9bb57dc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9bb57dccf3b24691c2663ded7ad5d450470c6928))
 * Revert "Add package changelog entries for 3.7.7-beta.2" ([`db067b8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/db067b88e785a2df37519114f43310f487492c53))
