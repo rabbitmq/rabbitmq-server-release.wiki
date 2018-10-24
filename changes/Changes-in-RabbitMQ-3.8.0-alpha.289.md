@@ -72,6 +72,8 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Use --no-table-headers with list_* CLI commands ([`8ed6b4477`](https://github.com/rabbitmq/rabbitmq-server/commit/8ed6b4477f41085773934bf18f7acfb9929a5411))
+* Expose cipher configuration to new style config format ([`81ea5ad37`](https://github.com/rabbitmq/rabbitmq-server/commit/81ea5ad37bf61a073cdd5ff3141cd92843dde156))
 * Improve error reporting in rabbitmq-server.bat ([`58b0b80a3`](https://github.com/rabbitmq/rabbitmq-server/commit/58b0b80a389dbe4ffc386a810894d1b0dac77779))
 * Cleanup EXIT case-style ([`a352c2ff6`](https://github.com/rabbitmq/rabbitmq-server/commit/a352c2ff683c35bdf39abe8682861ef71953349a))
 * Improve error reporting in rabbitmq-diagnostics.bat ([`3cb28d204`](https://github.com/rabbitmq/rabbitmq-server/commit/3cb28d2042d7355b3d8096a30d4d5d864e5aa497))
@@ -353,6 +355,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add API for client to pass the drain flag ([`0340e02`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/0340e0290591a59d62b4e77b5a5e82b617c069b1))
 * Update rabbitmq-components.mk ([`f59a4a5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/f59a4a51a34780ab1a35edbb44b243cc682acbb3))
 * Update rabbitmq-components.mk ([`7a66652`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/7a666529088aa4fe0d2d25d2ad26c7c79efbf114))
 * Add amqp10_msg:body_bin/1 function ([`0fa9c30`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/0fa9c30ff55f5d12897055474187d8801f551ecf))
@@ -1648,6 +1651,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Use --no-table-headers with list_* CLI commands ([`8ed6b4477`](https://github.com/rabbitmq/rabbitmq-server/commit/8ed6b4477f41085773934bf18f7acfb9929a5411))
+* Expose cipher configuration to new style config format ([`81ea5ad37`](https://github.com/rabbitmq/rabbitmq-server/commit/81ea5ad37bf61a073cdd5ff3141cd92843dde156))
 * Improve error reporting in rabbitmq-server.bat ([`58b0b80a3`](https://github.com/rabbitmq/rabbitmq-server/commit/58b0b80a389dbe4ffc386a810894d1b0dac77779))
 * Cleanup EXIT case-style ([`a352c2ff6`](https://github.com/rabbitmq/rabbitmq-server/commit/a352c2ff683c35bdf39abe8682861ef71953349a))
 * Improve error reporting in rabbitmq-diagnostics.bat ([`3cb28d204`](https://github.com/rabbitmq/rabbitmq-server/commit/3cb28d2042d7355b3d8096a30d4d5d864e5aa497))
@@ -1929,6 +1934,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add API for client to pass the drain flag ([`0340e02`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/0340e0290591a59d62b4e77b5a5e82b617c069b1))
 * Update rabbitmq-components.mk ([`f59a4a5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/f59a4a51a34780ab1a35edbb44b243cc682acbb3))
 * Update rabbitmq-components.mk ([`7a66652`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/7a666529088aa4fe0d2d25d2ad26c7c79efbf114))
 * Add amqp10_msg:body_bin/1 function ([`0fa9c30`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/0fa9c30ff55f5d12897055474187d8801f551ecf))
