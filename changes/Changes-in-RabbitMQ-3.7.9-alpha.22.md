@@ -4,6 +4,9 @@
 
 Commits since `v3.7.8`:
 
+* Update socket stats after running handler ([`4569465`](https://github.com/rabbitmq/rabbitmq-common/commit/4569465068092cffce7637321cec3d7b54584197))
+* Increase queue churn metrics when queues are deleted in bulk by node down ([`0cd44b1`](https://github.com/rabbitmq/rabbitmq-common/commit/0cd44b10873274c930751fb734c0b6360489f845))
+* New connection churn metrics table ([`9badbf6`](https://github.com/rabbitmq/rabbitmq-common/commit/9badbf616bf6a99af36c8223b9751c980edf8be7))
 * Remove dependency on erlang-src ([`1b76c60`](https://github.com/rabbitmq/rabbitmq-common/commit/1b76c6038486a4e19135c0ddef58afce3fe63737))
 * rabbitmq-components.mk: Bump Ranch to 1.6.2 ([`65ed3b1`](https://github.com/rabbitmq/rabbitmq-common/commit/65ed3b1d630856dfca81e92ea68dbe2f2918eeae))
 * rabbitmq-components.mk: Bump 3rd-party dependencies' pinning ([`c530c2b`](https://github.com/rabbitmq/rabbitmq-common/commit/c530c2b72f87c5b13febb9b3874cf6c941795893))
@@ -18,6 +21,11 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Make rabbit_vhost:add/2 idempotent ([`819d49a9e`](https://github.com/rabbitmq/rabbitmq-server/commit/819d49a9e359b074eaefb69e2511cbbeb149bb30))
+* Use --no-table-headers with list_* CLI commands ([`20539a03c`](https://github.com/rabbitmq/rabbitmq-server/commit/20539a03c6302a71477de66d54982d31b3c2913e))
+* Merge pull request #1745 from rabbitmq/rabbitmq-server-1712 ([`6c00f6088`](https://github.com/rabbitmq/rabbitmq-server/commit/6c00f60889ae38bbf938eb94dee56d9e1d59af7e))
+* Report connection/channel/queue churn ([`c64adb7d9`](https://github.com/rabbitmq/rabbitmq-server/commit/c64adb7d9e7c194aff10eda95f7b0614a81ef053))
+* Improve error reporting in rabbitmq-server.bat ([`544be3eb3`](https://github.com/rabbitmq/rabbitmq-server/commit/544be3eb34fbe6a0c243d0e3b44406fa777c3043))
 * Cleanup EXIT case-style ([`d644255fb`](https://github.com/rabbitmq/rabbitmq-server/commit/d644255fb82c6b3bc4f29fc6b8268247e8f1a7c4))
 * Improve error reporting in rabbitmq-diagnostics.bat ([`9546773c3`](https://github.com/rabbitmq/rabbitmq-server/commit/9546773c36a38c0da01887e224a27dea1efaa3fc))
 * Improve error reporting in rabbitmq-plugins.bat ([`c9e60e4d1`](https://github.com/rabbitmq/rabbitmq-server/commit/c9e60e4d10bf08641a7ce6ada972bf70cef06529))
@@ -159,6 +167,9 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Compile ([`b96c9fae`](https://github.com/rabbitmq/rabbitmq-management/commit/b96c9faea04525f3f449e5c729c56796cb46fef4))
+* Add connection/queue/channel churn rates tests ([`1d284614`](https://github.com/rabbitmq/rabbitmq-management/commit/1d284614911b5685f042131bc6018469b740d477))
+* Report connection/channel/queue churn in node/overview pages ([`befb4637`](https://github.com/rabbitmq/rabbitmq-management/commit/befb463700ebe3691d7b4ccd5c590c595c74dccf))
 * Support advanced Cowboy options via management.{tcp,ssl}.* ([`a70e8227`](https://github.com/rabbitmq/rabbitmq-management/commit/a70e8227ef135cb56be8fa85fd6ccf09888aa130))
 * Merge pull request #618 from rabbitmq/rabbitmq-management-563 ([`17880162`](https://github.com/rabbitmq/rabbitmq-management/commit/1788016229fd2e4ebc5bce93fe2bbda8b9ecee4a))
 * Merge pull request #616 from rabbitmq/rabbitmq-management-615 ([`3b77dca8`](https://github.com/rabbitmq/rabbitmq-management/commit/3b77dca868eac3967ba193413f258848d302697c))
@@ -276,6 +287,9 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Update socket stats after running handler ([`4569465`](https://github.com/rabbitmq/rabbitmq-common/commit/4569465068092cffce7637321cec3d7b54584197))
+* Increase queue churn metrics when queues are deleted in bulk by node down ([`0cd44b1`](https://github.com/rabbitmq/rabbitmq-common/commit/0cd44b10873274c930751fb734c0b6360489f845))
+* New connection churn metrics table ([`9badbf6`](https://github.com/rabbitmq/rabbitmq-common/commit/9badbf616bf6a99af36c8223b9751c980edf8be7))
 * Remove dependency on erlang-src ([`1b76c60`](https://github.com/rabbitmq/rabbitmq-common/commit/1b76c6038486a4e19135c0ddef58afce3fe63737))
 * rabbitmq-components.mk: Bump Ranch to 1.6.2 ([`65ed3b1`](https://github.com/rabbitmq/rabbitmq-common/commit/65ed3b1d630856dfca81e92ea68dbe2f2918eeae))
 * rabbitmq-components.mk: Bump 3rd-party dependencies' pinning ([`c530c2b`](https://github.com/rabbitmq/rabbitmq-common/commit/c530c2b72f87c5b13febb9b3874cf6c941795893))
@@ -290,6 +304,11 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Make rabbit_vhost:add/2 idempotent ([`819d49a9e`](https://github.com/rabbitmq/rabbitmq-server/commit/819d49a9e359b074eaefb69e2511cbbeb149bb30))
+* Use --no-table-headers with list_* CLI commands ([`20539a03c`](https://github.com/rabbitmq/rabbitmq-server/commit/20539a03c6302a71477de66d54982d31b3c2913e))
+* Merge pull request #1745 from rabbitmq/rabbitmq-server-1712 ([`6c00f6088`](https://github.com/rabbitmq/rabbitmq-server/commit/6c00f60889ae38bbf938eb94dee56d9e1d59af7e))
+* Report connection/channel/queue churn ([`c64adb7d9`](https://github.com/rabbitmq/rabbitmq-server/commit/c64adb7d9e7c194aff10eda95f7b0614a81ef053))
+* Improve error reporting in rabbitmq-server.bat ([`544be3eb3`](https://github.com/rabbitmq/rabbitmq-server/commit/544be3eb34fbe6a0c243d0e3b44406fa777c3043))
 * Cleanup EXIT case-style ([`d644255fb`](https://github.com/rabbitmq/rabbitmq-server/commit/d644255fb82c6b3bc4f29fc6b8268247e8f1a7c4))
 * Improve error reporting in rabbitmq-diagnostics.bat ([`9546773c3`](https://github.com/rabbitmq/rabbitmq-server/commit/9546773c36a38c0da01887e224a27dea1efaa3fc))
 * Improve error reporting in rabbitmq-plugins.bat ([`c9e60e4d1`](https://github.com/rabbitmq/rabbitmq-server/commit/c9e60e4d10bf08641a7ce6ada972bf70cef06529))
@@ -431,6 +450,9 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Compile ([`b96c9fae`](https://github.com/rabbitmq/rabbitmq-management/commit/b96c9faea04525f3f449e5c729c56796cb46fef4))
+* Add connection/queue/channel churn rates tests ([`1d284614`](https://github.com/rabbitmq/rabbitmq-management/commit/1d284614911b5685f042131bc6018469b740d477))
+* Report connection/channel/queue churn in node/overview pages ([`befb4637`](https://github.com/rabbitmq/rabbitmq-management/commit/befb463700ebe3691d7b4ccd5c590c595c74dccf))
 * Support advanced Cowboy options via management.{tcp,ssl}.* ([`a70e8227`](https://github.com/rabbitmq/rabbitmq-management/commit/a70e8227ef135cb56be8fa85fd6ccf09888aa130))
 * Merge pull request #618 from rabbitmq/rabbitmq-management-563 ([`17880162`](https://github.com/rabbitmq/rabbitmq-management/commit/1788016229fd2e4ebc5bce93fe2bbda8b9ecee4a))
 * Merge pull request #616 from rabbitmq/rabbitmq-management-615 ([`3b77dca8`](https://github.com/rabbitmq/rabbitmq-management/commit/3b77dca868eac3967ba193413f258848d302697c))
