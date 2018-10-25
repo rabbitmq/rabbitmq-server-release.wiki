@@ -167,6 +167,8 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #620 from rabbitmq/rabbitmq-management-604 ([`786f15d0`](https://github.com/rabbitmq/rabbitmq-management/commit/786f15d0ed87506d819af9412939df1fdcdb8553))
+* Revert change of range in vhost stats introduced in 56009bec ([`d769f32d`](https://github.com/rabbitmq/rabbitmq-management/commit/d769f32d8514c7927db3d8de900873a4c98e1864))
 * Compile ([`b96c9fae`](https://github.com/rabbitmq/rabbitmq-management/commit/b96c9faea04525f3f449e5c729c56796cb46fef4))
 * Add connection/queue/channel churn rates tests ([`1d284614`](https://github.com/rabbitmq/rabbitmq-management/commit/1d284614911b5685f042131bc6018469b740d477))
 * Report connection/channel/queue churn in node/overview pages ([`befb4637`](https://github.com/rabbitmq/rabbitmq-management/commit/befb463700ebe3691d7b4ccd5c590c595c74dccf))
@@ -450,6 +452,8 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Merge pull request #620 from rabbitmq/rabbitmq-management-604 ([`786f15d0`](https://github.com/rabbitmq/rabbitmq-management/commit/786f15d0ed87506d819af9412939df1fdcdb8553))
+* Revert change of range in vhost stats introduced in 56009bec ([`d769f32d`](https://github.com/rabbitmq/rabbitmq-management/commit/d769f32d8514c7927db3d8de900873a4c98e1864))
 * Compile ([`b96c9fae`](https://github.com/rabbitmq/rabbitmq-management/commit/b96c9faea04525f3f449e5c729c56796cb46fef4))
 * Add connection/queue/channel churn rates tests ([`1d284614`](https://github.com/rabbitmq/rabbitmq-management/commit/1d284614911b5685f042131bc6018469b740d477))
 * Report connection/channel/queue churn in node/overview pages ([`befb4637`](https://github.com/rabbitmq/rabbitmq-management/commit/befb463700ebe3691d7b4ccd5c590c595c74dccf))
