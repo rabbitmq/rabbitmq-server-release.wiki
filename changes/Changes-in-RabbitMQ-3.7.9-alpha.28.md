@@ -143,18 +143,6 @@ Commits since `v3.7.8`:
 * Use Pika 0.12.0 for Python 3.7 compatibility ([`73e49bb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/73e49bbcb3673649f1ebd2cb5595d2278fef8bb2))
 * Update rabbitmq-components.mk ([`690e258`](https://github.com/rabbitmq/rabbitmq-stomp/commit/690e2581100a8b632ff11055a0ace1399471fdb7))
 
-## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
-
-Commits since `v3.7.8`:
-
-* Update rabbitmq-components.mk ([`b37c817`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b37c81753a2af239ca30108e738cd932f7ab75a1))
-
-## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
-
-Commits since `v3.7.8`:
-
-* Update rabbitmq-components.mk ([`4ca050f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4ca050f70f0965aeb69960f390b070d9465292ca))
-
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
 Commits since `v3.7.8`:
@@ -235,6 +223,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Correct a typo ([`700e3d0`](https://github.com/rabbitmq/rabbitmq-aws/commit/700e3d0ea927e61d834d73dd5d038ab754d1cf47))
 * README updates ([`6df9832`](https://github.com/rabbitmq/rabbitmq-aws/commit/6df9832198e9c6c8a25f2f8839461c2f9d5b8c8e))
 * Bump EC2 API endpoint request timeout to 10s ([`c98620d`](https://github.com/rabbitmq/rabbitmq-aws/commit/c98620d1a7c667aeb10706d0abb97237cb966e02))
 * Update rabbitmq-components.mk ([`b7bd194`](https://github.com/rabbitmq/rabbitmq-aws/commit/b7bd1945a07bde5bde0fe84c3cf9274aaba5fd7d))
@@ -523,6 +512,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Correct a typo ([`700e3d0`](https://github.com/rabbitmq/rabbitmq-aws/commit/700e3d0ea927e61d834d73dd5d038ab754d1cf47))
 * README updates ([`6df9832`](https://github.com/rabbitmq/rabbitmq-aws/commit/6df9832198e9c6c8a25f2f8839461c2f9d5b8c8e))
 * Bump EC2 API endpoint request timeout to 10s ([`c98620d`](https://github.com/rabbitmq/rabbitmq-aws/commit/c98620d1a7c667aeb10706d0abb97237cb966e02))
 * Update rabbitmq-components.mk ([`b7bd194`](https://github.com/rabbitmq/rabbitmq-aws/commit/b7bd1945a07bde5bde0fe84c3cf9274aaba5fd7d))
