@@ -249,6 +249,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* README updates ([`794a3c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/794a3c26a175409e3d98e1cc1263a00a81e5a7d6))
 * Update rabbitmq-components.mk ([`d51692d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d51692df2c2e683aed95335b8000415bac0c67d6))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
@@ -536,6 +537,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* README updates ([`794a3c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/794a3c26a175409e3d98e1cc1263a00a81e5a7d6))
 * Update rabbitmq-components.mk ([`d51692d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d51692df2c2e683aed95335b8000415bac0c67d6))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
