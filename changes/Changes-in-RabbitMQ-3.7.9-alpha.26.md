@@ -235,6 +235,8 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* README updates ([`6df9832`](https://github.com/rabbitmq/rabbitmq-aws/commit/6df9832198e9c6c8a25f2f8839461c2f9d5b8c8e))
+* Bump EC2 API endpoint request timeout to 10s ([`c98620d`](https://github.com/rabbitmq/rabbitmq-aws/commit/c98620d1a7c667aeb10706d0abb97237cb966e02))
 * Update rabbitmq-components.mk ([`b7bd194`](https://github.com/rabbitmq/rabbitmq-aws/commit/b7bd1945a07bde5bde0fe84c3cf9274aaba5fd7d))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
@@ -520,6 +522,8 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* README updates ([`6df9832`](https://github.com/rabbitmq/rabbitmq-aws/commit/6df9832198e9c6c8a25f2f8839461c2f9d5b8c8e))
+* Bump EC2 API endpoint request timeout to 10s ([`c98620d`](https://github.com/rabbitmq/rabbitmq-aws/commit/c98620d1a7c667aeb10706d0abb97237cb966e02))
 * Update rabbitmq-components.mk ([`b7bd194`](https://github.com/rabbitmq/rabbitmq-aws/commit/b7bd1945a07bde5bde0fe84c3cf9274aaba5fd7d))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
