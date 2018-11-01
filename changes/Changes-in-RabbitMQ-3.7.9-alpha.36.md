@@ -38,12 +38,6 @@ Commits since `v3.7.8`:
 * Use delete instead of delete_object and read instead of match_object in bindings where possible. ([`68a3f3044`](https://github.com/rabbitmq/rabbitmq-server/commit/68a3f3044505e500926fb8676edb519f4f3e2ac2))
 * Update rabbitmq-components.mk ([`c0ee2c527`](https://github.com/rabbitmq/rabbitmq-server/commit/c0ee2c527663744e4a519e05aac499c3997b27fc))
 
-## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
-
-Commits since `v3.7.8`:
-
-* Update rabbitmq-components.mk ([`ebd69a8`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/ebd69a8d9de849017940cbf906dd40ecb99d48e8))
-
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
 Commits since `v3.7.8`:
@@ -89,9 +83,15 @@ Commits since `v3.7.8`:
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
-Commits since `v3.7.8`:
+Commits since `v3.7.9-rc.2`:
 
-* Update rabbitmq-components.mk ([`9811f35`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9811f353b0c91030a8b65fb8eddad16ebdb67fcd))
+* Naming ([`7c4c555`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7c4c555b67a19848e8b8fef871d4959155f730e2))
+* Use an exchange decorator to drop all events when no binding is present ([`bd67fdd`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bd67fddfb0178cec9b5ca834fab1c15d1290ce26))
+* Unroll fmt/1 into fmt/2 for performance enhancement ([`af5c3f8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/af5c3f80d6d8f8de736958805885aeb0aee60ee5))
+* Update test cases ([`e780013`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e780013de5445a143525f3cbf9a47e586e743241))
+* Optimisation: store vhost in gen_event state ([`eae5f0a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/eae5f0ab08a6860ec7f537b5ac7e999de1998b6a))
+* Optimise rabbit_exchange_type_event:key/1 ([`5f5862d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5f5862def3c6c232602e5da5e0dfa2734894d26e))
+* Optimise fmt_proplist performance ([`de221ea`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/de221ea6a7d3c5a8a837d241c081eb4f34225381))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
@@ -365,6 +365,13 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Naming ([`7c4c555`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7c4c555b67a19848e8b8fef871d4959155f730e2))
+* Use an exchange decorator to drop all events when no binding is present ([`bd67fdd`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bd67fddfb0178cec9b5ca834fab1c15d1290ce26))
+* Unroll fmt/1 into fmt/2 for performance enhancement ([`af5c3f8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/af5c3f80d6d8f8de736958805885aeb0aee60ee5))
+* Update test cases ([`e780013`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e780013de5445a143525f3cbf9a47e586e743241))
+* Optimisation: store vhost in gen_event state ([`eae5f0a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/eae5f0ab08a6860ec7f537b5ac7e999de1998b6a))
+* Optimise rabbit_exchange_type_event:key/1 ([`5f5862d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5f5862def3c6c232602e5da5e0dfa2734894d26e))
+* Optimise fmt_proplist performance ([`de221ea`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/de221ea6a7d3c5a8a837d241c081eb4f34225381))
 * Update rabbitmq-components.mk ([`9811f35`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9811f353b0c91030a8b65fb8eddad16ebdb67fcd))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
