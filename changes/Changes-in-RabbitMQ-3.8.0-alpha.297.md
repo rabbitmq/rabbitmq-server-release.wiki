@@ -355,6 +355,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Remove commented out code ([`65dadc4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/65dadc4836e1c42abdd284af314aef0533448b8d))
 * Add API for client to pass the drain flag ([`0340e02`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/0340e0290591a59d62b4e77b5a5e82b617c069b1))
 * Update rabbitmq-components.mk ([`f59a4a5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/f59a4a51a34780ab1a35edbb44b243cc682acbb3))
 * Update rabbitmq-components.mk ([`7a66652`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/7a666529088aa4fe0d2d25d2ad26c7c79efbf114))
@@ -493,6 +494,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Add unit test for ad_domain / ad_user ([`1605f78`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1605f78b32d89bedf5d9c51a39893e3dc7519a9a))
+* Tokenize NetBIOS logins on the backslash character ([`bf33853`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bf338539721c23aa47d23285a5da1510b029d6d1))
 * Update rabbitmq-components.mk ([`18b394e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/18b394e6c1011d546ebe837707fc32a45a561e0b))
 * Update rabbitmq-components.mk ([`e479f44`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e479f44a10beb98bb13dac97fc9f0b6ec27c608e))
 * Update git-commit-msgs link ([`ef4558c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ef4558c3aeba65f7dcad4dc7e52e1c551cf82266))
@@ -971,6 +974,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Revert change of range in vhost stats introduced in 56009bec ([`5c0fb0d5`](https://github.com/rabbitmq/rabbitmq-management/commit/5c0fb0d5667014d1d7a283aa27f5cd5bd86c48e5))
+* Make logo lead to /#: it works better with a path_prefix ([`2588e218`](https://github.com/rabbitmq/rabbitmq-management/commit/2588e218372cc46693356ff6b12af4a8a868dba6))
 * Support advanced Cowboy options via management.{tcp,ssl}.* ([`aed4cb99`](https://github.com/rabbitmq/rabbitmq-management/commit/aed4cb99ede9dc06c895b77c0db33e90fea09f57))
 * Clarify a comment ([`b093e7da`](https://github.com/rabbitmq/rabbitmq-management/commit/b093e7da784fc69205c61316fe65a123b249f770))
 * Start TCP and TLS listeners based on what app environment keys are present ([`50957aaf`](https://github.com/rabbitmq/rabbitmq-management/commit/50957aaf840d34ae9c396f83c9e1e71be8e5aa72))
@@ -1311,6 +1316,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Correct a typo ([`7fc34de`](https://github.com/rabbitmq/rabbitmq-aws/commit/7fc34de0fd2ac4156dfd573a598b947b5cf06ff4))
+* README updates ([`55adf7b`](https://github.com/rabbitmq/rabbitmq-aws/commit/55adf7b4d22f1ee4c4a73bb8f971f9238aa1d56a))
+* Bump EC2 API endpoint request timeout to 10s ([`5045321`](https://github.com/rabbitmq/rabbitmq-aws/commit/504532144141f4e7784e93502d625fc6f60dbecc))
 * Update rabbitmq-components.mk ([`6d0ce45`](https://github.com/rabbitmq/rabbitmq-aws/commit/6d0ce45ace1620cb37ae2f6bea1b6d3ab7ab28fb))
 * Update rabbitmq-components.mk ([`e58e235`](https://github.com/rabbitmq/rabbitmq-aws/commit/e58e2353477e9d58ded6efc5d41ab065d811a87c))
 * Update rabbitmq-components.mk ([`abba1a0`](https://github.com/rabbitmq/rabbitmq-aws/commit/abba1a0519bc64d5c2049ba54ab72e479f373636))
@@ -1360,6 +1368,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* README updates ([`88e6fd0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/88e6fd0d70931623571016e7f49cd4b6cade7844))
 * Update rabbitmq-components.mk ([`425097a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/425097a53031945fa2c52df0de12433e2606cc2d))
 * Update rabbitmq-components.mk ([`05b5e9b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/05b5e9b5f18b02e276d7d8b5dbdfed206a667b4c))
 * Update rabbitmq-components.mk ([`8491782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/849178248465e28069d56098fadcdaaf3b8a611b))
@@ -1934,6 +1943,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Remove commented out code ([`65dadc4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/65dadc4836e1c42abdd284af314aef0533448b8d))
 * Add API for client to pass the drain flag ([`0340e02`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/0340e0290591a59d62b4e77b5a5e82b617c069b1))
 * Update rabbitmq-components.mk ([`f59a4a5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/f59a4a51a34780ab1a35edbb44b243cc682acbb3))
 * Update rabbitmq-components.mk ([`7a66652`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/7a666529088aa4fe0d2d25d2ad26c7c79efbf114))
@@ -2072,6 +2082,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Add unit test for ad_domain / ad_user ([`1605f78`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1605f78b32d89bedf5d9c51a39893e3dc7519a9a))
+* Tokenize NetBIOS logins on the backslash character ([`bf33853`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bf338539721c23aa47d23285a5da1510b029d6d1))
 * Update rabbitmq-components.mk ([`18b394e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/18b394e6c1011d546ebe837707fc32a45a561e0b))
 * Update rabbitmq-components.mk ([`e479f44`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e479f44a10beb98bb13dac97fc9f0b6ec27c608e))
 * Update git-commit-msgs link ([`ef4558c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ef4558c3aeba65f7dcad4dc7e52e1c551cf82266))
@@ -2551,6 +2563,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Revert change of range in vhost stats introduced in 56009bec ([`5c0fb0d5`](https://github.com/rabbitmq/rabbitmq-management/commit/5c0fb0d5667014d1d7a283aa27f5cd5bd86c48e5))
+* Make logo lead to /#: it works better with a path_prefix ([`2588e218`](https://github.com/rabbitmq/rabbitmq-management/commit/2588e218372cc46693356ff6b12af4a8a868dba6))
 * Support advanced Cowboy options via management.{tcp,ssl}.* ([`aed4cb99`](https://github.com/rabbitmq/rabbitmq-management/commit/aed4cb99ede9dc06c895b77c0db33e90fea09f57))
 * Clarify a comment ([`b093e7da`](https://github.com/rabbitmq/rabbitmq-management/commit/b093e7da784fc69205c61316fe65a123b249f770))
 * Start TCP and TLS listeners based on what app environment keys are present ([`50957aaf`](https://github.com/rabbitmq/rabbitmq-management/commit/50957aaf840d34ae9c396f83c9e1e71be8e5aa72))
@@ -2892,6 +2906,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Correct a typo ([`7fc34de`](https://github.com/rabbitmq/rabbitmq-aws/commit/7fc34de0fd2ac4156dfd573a598b947b5cf06ff4))
+* README updates ([`55adf7b`](https://github.com/rabbitmq/rabbitmq-aws/commit/55adf7b4d22f1ee4c4a73bb8f971f9238aa1d56a))
+* Bump EC2 API endpoint request timeout to 10s ([`5045321`](https://github.com/rabbitmq/rabbitmq-aws/commit/504532144141f4e7784e93502d625fc6f60dbecc))
 * Update rabbitmq-components.mk ([`6d0ce45`](https://github.com/rabbitmq/rabbitmq-aws/commit/6d0ce45ace1620cb37ae2f6bea1b6d3ab7ab28fb))
 * Update rabbitmq-components.mk ([`e58e235`](https://github.com/rabbitmq/rabbitmq-aws/commit/e58e2353477e9d58ded6efc5d41ab065d811a87c))
 * Update rabbitmq-components.mk ([`abba1a0`](https://github.com/rabbitmq/rabbitmq-aws/commit/abba1a0519bc64d5c2049ba54ab72e479f373636))
@@ -2941,6 +2958,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* README updates ([`88e6fd0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/88e6fd0d70931623571016e7f49cd4b6cade7844))
 * Update rabbitmq-components.mk ([`425097a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/425097a53031945fa2c52df0de12433e2606cc2d))
 * Update rabbitmq-components.mk ([`05b5e9b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/05b5e9b5f18b02e276d7d8b5dbdfed206a667b4c))
 * Update rabbitmq-components.mk ([`8491782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/849178248465e28069d56098fadcdaaf3b8a611b))
