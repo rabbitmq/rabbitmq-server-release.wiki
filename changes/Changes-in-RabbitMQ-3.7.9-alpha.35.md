@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.8
+# Changes since RabbitMQ 3.7.9-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -70,9 +70,10 @@ Commits since `v3.7.8`:
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
-Commits since `v3.7.8`:
+Commits since `v3.7.9-rc.2`:
 
-* Update rabbitmq-components.mk ([`f32f852`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f32f85299ca02240d2e81ef6a6804bfecd0af43c))
+* Add user_bind_pattern ([`692c7d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/692c7d5e1c530c9af2e9a6c78d60c2da6259a9c5))
+* Merge pull request #99 from rabbitmq/lrb-tokenize-netbios-usernames ([`da3dbaf`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/da3dbafb83ced9297e45a01c409735ec5785b5f6))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
@@ -143,27 +144,33 @@ Commits since `v3.7.8`:
 * Use Pika 0.12.0 for Python 3.7 compatibility ([`73e49bb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/73e49bbcb3673649f1ebd2cb5595d2278fef8bb2))
 * Update rabbitmq-components.mk ([`690e258`](https://github.com/rabbitmq/rabbitmq-stomp/commit/690e2581100a8b632ff11055a0ace1399471fdb7))
 
-## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
 Commits since `v3.7.8`:
 
-* Report connection/channel/queue churn ([`1aa17c0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1aa17c0fa2e98f55f88603663edc62a982fb1357))
-* Make warning a bit more verbose ([`efd9aba`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/efd9aba3c2ba8bdf6d9d5522c5ce2ac3cebe72a7))
-* Update rabbitmq-components.mk ([`0a9e0ec`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0a9e0ec6169f5e15f22beea09646767b7e4b4f87))
+* Update rabbitmq-components.mk ([`b37c817`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b37c81753a2af239ca30108e738cd932f7ab75a1))
+
+## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
+
+Commits since `v3.7.9-rc.2`:
+
+* Wording ([`9c5caca`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9c5caca602e9a015103a918ae4eeec1b45bc2100))
+* Make dispatch context removal idempotent. ([`81fd9e7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/81fd9e7b87e0881195a5f56b55c860ce6eaee32c))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.9-rc.2`:
+
+* Serialise decimal arguments ([`83475ef`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/83475efcb9542ffe9244e0d0cc79063d3b2f8770))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.7.8`:
+Commits since `v3.7.9-rc.2`:
 
-* Merge pull request #620 from rabbitmq/rabbitmq-management-604 ([`786f15d0`](https://github.com/rabbitmq/rabbitmq-management/commit/786f15d0ed87506d819af9412939df1fdcdb8553))
-* Revert change of range in vhost stats introduced in 56009bec ([`d769f32d`](https://github.com/rabbitmq/rabbitmq-management/commit/d769f32d8514c7927db3d8de900873a4c98e1864))
-* Compile ([`b96c9fae`](https://github.com/rabbitmq/rabbitmq-management/commit/b96c9faea04525f3f449e5c729c56796cb46fef4))
-* Add connection/queue/channel churn rates tests ([`1d284614`](https://github.com/rabbitmq/rabbitmq-management/commit/1d284614911b5685f042131bc6018469b740d477))
-* Report connection/channel/queue churn in node/overview pages ([`befb4637`](https://github.com/rabbitmq/rabbitmq-management/commit/befb463700ebe3691d7b4ccd5c590c595c74dccf))
-* Support advanced Cowboy options via management.{tcp,ssl}.* ([`a70e8227`](https://github.com/rabbitmq/rabbitmq-management/commit/a70e8227ef135cb56be8fa85fd6ccf09888aa130))
-* Merge pull request #618 from rabbitmq/rabbitmq-management-563 ([`17880162`](https://github.com/rabbitmq/rabbitmq-management/commit/1788016229fd2e4ebc5bce93fe2bbda8b9ecee4a))
-* Merge pull request #616 from rabbitmq/rabbitmq-management-615 ([`3b77dca8`](https://github.com/rabbitmq/rabbitmq-management/commit/3b77dca868eac3967ba193413f258848d302697c))
-* Update rabbitmq-components.mk ([`235e12f0`](https://github.com/rabbitmq/rabbitmq-management/commit/235e12f0e9fa323ae1325ac2b0eff6381e5bd0f9))
+* Modal description for churn rates ([`098fdcd1`](https://github.com/rabbitmq/rabbitmq-management/commit/098fdcd18205fe2e4396c0305dc7b8353051688a))
+* (c) year ([`0469b729`](https://github.com/rabbitmq/rabbitmq-management/commit/0469b72947686e9dfc5673bbd40422a016a3310c))
+* Wording ([`b919aa5a`](https://github.com/rabbitmq/rabbitmq-management/commit/b919aa5aec4d2adef26aedd02e73f7438f6ee1d8))
+* Fix context restart and use two contexts (TLS and TCP) in rabbitmq-management web dispatch. ([`c401a51d`](https://github.com/rabbitmq/rabbitmq-management/commit/c401a51d2e25d0cebbd2244b690170a5d2dbe393))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -264,17 +271,6 @@ Commits since `v3.7.8`:
 * Merge pull request #16 from rabbitmq/cuttlefish-lock-timeout-alias ([`9672c5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9672c5a5b853dd17c742c718431983138ce45a24))
 * Update rabbitmq-components.mk ([`179e007`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/179e00723d35d8d7ecf994e514036c1b149dd22b))
 
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.8`:
-
-* Do not rename existing rabbitmq.conf file ([`0c31c18`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0c31c1894d8a7b6f498abccd21b99aa9d4c5e993))
-* Makefile: Stop producing the source archive compressed using Zip ([`fda8447`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fda84474371c38e2bb0fde32e13d7a48954846a5))
-* packageing: Consider older releases in `update-changelog.sh` ([`9bb57dc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9bb57dccf3b24691c2663ded7ad5d450470c6928))
-* Revert "Add package changelog entries for 3.7.7-beta.2" ([`db067b8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/db067b88e785a2df37519114f43310f487492c53))
-* Add package changelog entries for 3.7.7-beta.2 ([`ab7de54`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ab7de54b423b67f2b7d132fb32f17deee6a4ccea))
-* Update rabbitmq-components.mk ([`af77100`](https://github.com/rabbitmq/rabbitmq-server-release/commit/af77100d16d92e80d735300e9ffbc88b29c5c44a))
-
 # Changes since RabbitMQ 3.7.8
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -349,6 +345,8 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Add user_bind_pattern ([`692c7d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/692c7d5e1c530c9af2e9a6c78d60c2da6259a9c5))
+* Merge pull request #99 from rabbitmq/lrb-tokenize-netbios-usernames ([`da3dbaf`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/da3dbafb83ced9297e45a01c409735ec5785b5f6))
 * Update rabbitmq-components.mk ([`f32f852`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f32f85299ca02240d2e81ef6a6804bfecd0af43c))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
@@ -430,12 +428,15 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Wording ([`9c5caca`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9c5caca602e9a015103a918ae4eeec1b45bc2100))
+* Make dispatch context removal idempotent. ([`81fd9e7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/81fd9e7b87e0881195a5f56b55c860ce6eaee32c))
 * Update rabbitmq-components.mk ([`4ca050f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4ca050f70f0965aeb69960f390b070d9465292ca))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
 Commits since `v3.7.8`:
 
+* Serialise decimal arguments ([`83475ef`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/83475efcb9542ffe9244e0d0cc79063d3b2f8770))
 * Report connection/channel/queue churn ([`1aa17c0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1aa17c0fa2e98f55f88603663edc62a982fb1357))
 * Make warning a bit more verbose ([`efd9aba`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/efd9aba3c2ba8bdf6d9d5522c5ce2ac3cebe72a7))
 * Update rabbitmq-components.mk ([`0a9e0ec`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0a9e0ec6169f5e15f22beea09646767b7e4b4f87))
@@ -444,6 +445,10 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Modal description for churn rates ([`098fdcd1`](https://github.com/rabbitmq/rabbitmq-management/commit/098fdcd18205fe2e4396c0305dc7b8353051688a))
+* (c) year ([`0469b729`](https://github.com/rabbitmq/rabbitmq-management/commit/0469b72947686e9dfc5673bbd40422a016a3310c))
+* Wording ([`b919aa5a`](https://github.com/rabbitmq/rabbitmq-management/commit/b919aa5aec4d2adef26aedd02e73f7438f6ee1d8))
+* Fix context restart and use two contexts (TLS and TCP) in rabbitmq-management web dispatch. ([`c401a51d`](https://github.com/rabbitmq/rabbitmq-management/commit/c401a51d2e25d0cebbd2244b690170a5d2dbe393))
 * Merge pull request #620 from rabbitmq/rabbitmq-management-604 ([`786f15d0`](https://github.com/rabbitmq/rabbitmq-management/commit/786f15d0ed87506d819af9412939df1fdcdb8553))
 * Revert change of range in vhost stats introduced in 56009bec ([`d769f32d`](https://github.com/rabbitmq/rabbitmq-management/commit/d769f32d8514c7927db3d8de900873a4c98e1864))
 * Compile ([`b96c9fae`](https://github.com/rabbitmq/rabbitmq-management/commit/b96c9faea04525f3f449e5c729c56796cb46fef4))
@@ -557,6 +562,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Add package changelog entries for 3.7.9-rc.2 ([`5a20def`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5a20def5a75210da667d3eb014c24e2ee43e9ccf))
 * Do not rename existing rabbitmq.conf file ([`0c31c18`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0c31c1894d8a7b6f498abccd21b99aa9d4c5e993))
 * Makefile: Stop producing the source archive compressed using Zip ([`fda8447`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fda84474371c38e2bb0fde32e13d7a48954846a5))
 * packageing: Consider older releases in `update-changelog.sh` ([`9bb57dc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9bb57dccf3b24691c2663ded7ad5d450470c6928))
