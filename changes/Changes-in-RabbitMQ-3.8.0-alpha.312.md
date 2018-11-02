@@ -93,6 +93,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* rabbit_fifo: clarify prefix_msg_count ([`9a2ea744a`](https://github.com/rabbitmq/rabbitmq-server/commit/9a2ea744ab56fe1caf18c0a70ea850d4a65745a3))
 * rabbitmq-env.bat: Define `$RABBITMQ_QUORUM_DIR` ([`9dcaed263`](https://github.com/rabbitmq/rabbitmq-server/commit/9dcaed2632801c1849cf28be91c71d496f186c3e))
 * Remove syslog from DEPS ([`f09012f34`](https://github.com/rabbitmq/rabbitmq-server/commit/f09012f34d4a6918be1282237a8792cb15012fdf))
 * Update rabbitmq-components.mk ([`e3dea71d6`](https://github.com/rabbitmq/rabbitmq-server/commit/e3dea71d6b009c496a437b33aa7eacd0d712bfdf))
@@ -1783,6 +1784,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_fifo: clarify prefix_msg_count ([`9a2ea744a`](https://github.com/rabbitmq/rabbitmq-server/commit/9a2ea744ab56fe1caf18c0a70ea850d4a65745a3))
 * rabbitmq-env.bat: Define `$RABBITMQ_QUORUM_DIR` ([`9dcaed263`](https://github.com/rabbitmq/rabbitmq-server/commit/9dcaed2632801c1849cf28be91c71d496f186c3e))
 * Remove syslog from DEPS ([`f09012f34`](https://github.com/rabbitmq/rabbitmq-server/commit/f09012f34d4a6918be1282237a8792cb15012fdf))
 * Update rabbitmq-components.mk ([`e3dea71d6`](https://github.com/rabbitmq/rabbitmq-server/commit/e3dea71d6b009c496a437b33aa7eacd0d712bfdf))
