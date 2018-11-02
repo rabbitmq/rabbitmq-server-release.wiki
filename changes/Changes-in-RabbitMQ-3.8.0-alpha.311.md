@@ -667,7 +667,14 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Naming ([`67d36eb`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/67d36eb1f2437c9c8da07c6b58bd7a39b98c6835))
+* Use an exchange decorator to drop all events when no binding is present ([`d8d399b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d8d399b638015f37999ebb2f7b2b6e4ec676f22c))
 * Update rabbitmq-components.mk ([`697ff77`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/697ff77d3cd8167153546d6d14c45580f52a74f4))
+* Unroll fmt/1 into fmt/2 for performance enhancement ([`60df231`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/60df231421a41a9eb96b88841fdbad637aa88b4f))
+* Update test cases ([`ec05521`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ec0552165383353e7260c0281d60d0bcc6d2bc39))
+* Optimisation: store vhost in gen_event state ([`40342cb`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/40342cb2b052d52b4694d44ea846d62f305cc88f))
+* Optimise rabbit_exchange_type_event:key/1 ([`4866d93`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/4866d9383386bee9acd00c9b28cf4104e690a49d))
+* Optimise fmt_proplist performance ([`be58284`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/be58284ae46b48d7ebf76ec1177221aec9231f6a))
 * Update rabbitmq-components.mk ([`7dc2219`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7dc2219e1d331628231e3cf55d73514b155bb56c))
 * Update rabbitmq-components.mk ([`b01014a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b01014a9f649ae6e51ed0171be563d3824c5dc95))
 * Drive by change: use more modern version of Elixir in .travis.yml ([`f4313d8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f4313d8e9cbfb92a6f63c59fa8687da40694ea2e))
@@ -2350,7 +2357,14 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Naming ([`67d36eb`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/67d36eb1f2437c9c8da07c6b58bd7a39b98c6835))
+* Use an exchange decorator to drop all events when no binding is present ([`d8d399b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d8d399b638015f37999ebb2f7b2b6e4ec676f22c))
 * Update rabbitmq-components.mk ([`697ff77`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/697ff77d3cd8167153546d6d14c45580f52a74f4))
+* Unroll fmt/1 into fmt/2 for performance enhancement ([`60df231`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/60df231421a41a9eb96b88841fdbad637aa88b4f))
+* Update test cases ([`ec05521`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ec0552165383353e7260c0281d60d0bcc6d2bc39))
+* Optimisation: store vhost in gen_event state ([`40342cb`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/40342cb2b052d52b4694d44ea846d62f305cc88f))
+* Optimise rabbit_exchange_type_event:key/1 ([`4866d93`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/4866d9383386bee9acd00c9b28cf4104e690a49d))
+* Optimise fmt_proplist performance ([`be58284`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/be58284ae46b48d7ebf76ec1177221aec9231f6a))
 * Update rabbitmq-components.mk ([`7dc2219`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7dc2219e1d331628231e3cf55d73514b155bb56c))
 * Update rabbitmq-components.mk ([`b01014a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b01014a9f649ae6e51ed0171be563d3824c5dc95))
 * Drive by change: use more modern version of Elixir in .travis.yml ([`f4313d8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f4313d8e9cbfb92a6f63c59fa8687da40694ea2e))
