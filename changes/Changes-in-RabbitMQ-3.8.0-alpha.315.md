@@ -528,6 +528,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Add failing test for rabbitmq/rabbitmq-auth-backend-ldap#100 ([`b311457`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b31145758d154d54724bf1ef6be7b27e9db23256))
+* Fix LDAP evaluation resulting in list of strings. ([`a4c44ee`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a4c44eeda6afb5e27fed161d126affe5b2acfa76))
 * Add user_bind_pattern to schema ([`4935c41`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4935c41397426b37cd3ae17d1e8e0fe809e1a89c))
 * Add user_bind_pattern ([`afd8a1e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/afd8a1e09fa64036c62fefafaf7af2aa4bf6283c))
 * Update rabbitmq-components.mk ([`bb59cde`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bb59cdef6f5966bbb132b374db119b56a40b9a92))
@@ -1047,6 +1049,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Set CSP and HSTS response headers if configured ([`2ed90b56`](https://github.com/rabbitmq/rabbitmq-management/commit/2ed90b56c9bc1202ded8ea66715e23a58b8d1215))
+* Configuration schema keys for CSP and HSTS ([`91ca843c`](https://github.com/rabbitmq/rabbitmq-management/commit/91ca843c507dc8bd858debe35154cb8523c321f2))
+* (c) year ([`d7a856d5`](https://github.com/rabbitmq/rabbitmq-management/commit/d7a856d5d6ef5eaf6a9223b8905d429deba0c0cf))
 * Wording ([`48fe1d7c`](https://github.com/rabbitmq/rabbitmq-management/commit/48fe1d7c358658bc97a0a23580b40d6422c2346a))
 * Fix context restart and use two contexts (TLS and TCP) in rabbitmq-management web dispatch. ([`8f3f47db`](https://github.com/rabbitmq/rabbitmq-management/commit/8f3f47dba9bc66edfd1d3d1cec8435bae7167e90))
 * Update rabbitmq-components.mk ([`900e7166`](https://github.com/rabbitmq/rabbitmq-management/commit/900e7166f5c0e32673c85507d7992ac301ad9cd1))
@@ -2220,6 +2225,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Add failing test for rabbitmq/rabbitmq-auth-backend-ldap#100 ([`b311457`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b31145758d154d54724bf1ef6be7b27e9db23256))
+* Fix LDAP evaluation resulting in list of strings. ([`a4c44ee`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a4c44eeda6afb5e27fed161d126affe5b2acfa76))
 * Add user_bind_pattern to schema ([`4935c41`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4935c41397426b37cd3ae17d1e8e0fe809e1a89c))
 * Add user_bind_pattern ([`afd8a1e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/afd8a1e09fa64036c62fefafaf7af2aa4bf6283c))
 * Update rabbitmq-components.mk ([`bb59cde`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bb59cdef6f5966bbb132b374db119b56a40b9a92))
@@ -2740,6 +2747,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Set CSP and HSTS response headers if configured ([`2ed90b56`](https://github.com/rabbitmq/rabbitmq-management/commit/2ed90b56c9bc1202ded8ea66715e23a58b8d1215))
+* Configuration schema keys for CSP and HSTS ([`91ca843c`](https://github.com/rabbitmq/rabbitmq-management/commit/91ca843c507dc8bd858debe35154cb8523c321f2))
+* (c) year ([`d7a856d5`](https://github.com/rabbitmq/rabbitmq-management/commit/d7a856d5d6ef5eaf6a9223b8905d429deba0c0cf))
 * Wording ([`48fe1d7c`](https://github.com/rabbitmq/rabbitmq-management/commit/48fe1d7c358658bc97a0a23580b40d6422c2346a))
 * Fix context restart and use two contexts (TLS and TCP) in rabbitmq-management web dispatch. ([`8f3f47db`](https://github.com/rabbitmq/rabbitmq-management/commit/8f3f47dba9bc66edfd1d3d1cec8435bae7167e90))
 * Update rabbitmq-components.mk ([`900e7166`](https://github.com/rabbitmq/rabbitmq-management/commit/900e7166f5c0e32673c85507d7992ac301ad9cd1))
