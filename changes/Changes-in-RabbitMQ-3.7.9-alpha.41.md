@@ -38,12 +38,6 @@ Commits since `v3.7.8`:
 * Use delete instead of delete_object and read instead of match_object in bindings where possible. ([`68a3f3044`](https://github.com/rabbitmq/rabbitmq-server/commit/68a3f3044505e500926fb8676edb519f4f3e2ac2))
 * Update rabbitmq-components.mk ([`c0ee2c527`](https://github.com/rabbitmq/rabbitmq-server/commit/c0ee2c527663744e4a519e05aac499c3997b27fc))
 
-## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
-
-Commits since `v3.7.8`:
-
-* Update rabbitmq-components.mk ([`ebd69a8`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/ebd69a8d9de849017940cbf906dd40ecb99d48e8))
-
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
 Commits since `v3.7.8`:
@@ -72,6 +66,8 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.9-rc.2`:
 
+* Rather than crash return error if search results in referrals ([`215dfd3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/215dfd388e9c4cd92994b3e2e0ec6501ce29f701))
+* Merge pull request #101 from Mutisk/patch-1 ([`188bc54`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/188bc5448ca2f7380ae73a25c337e5b2c5d4cd77))
 * Add user_bind_pattern ([`692c7d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/692c7d5e1c530c9af2e9a6c78d60c2da6259a9c5))
 * Merge pull request #99 from rabbitmq/lrb-tokenize-netbios-usernames ([`da3dbaf`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/da3dbafb83ced9297e45a01c409735ec5785b5f6))
 
@@ -173,6 +169,8 @@ Commits since `v3.7.9-rc.2`:
 
 Commits since `v3.7.9-rc.2`:
 
+* Set CSP and HSTS response headers if configured ([`06490459`](https://github.com/rabbitmq/rabbitmq-management/commit/06490459f049755fd147b92f09b05eec5397f516))
+* Configuration schema keys for CSP and HSTS ([`03d77217`](https://github.com/rabbitmq/rabbitmq-management/commit/03d77217819bc92466fe73499c2fb4f3d1f3b984))
 * Modal description for churn rates ([`098fdcd1`](https://github.com/rabbitmq/rabbitmq-management/commit/098fdcd18205fe2e4396c0305dc7b8353051688a))
 * (c) year ([`0469b729`](https://github.com/rabbitmq/rabbitmq-management/commit/0469b72947686e9dfc5673bbd40422a016a3310c))
 * Wording ([`b919aa5a`](https://github.com/rabbitmq/rabbitmq-management/commit/b919aa5aec4d2adef26aedd02e73f7438f6ee1d8))
@@ -183,6 +181,12 @@ Commits since `v3.7.9-rc.2`:
 Commits since `v3.7.8`:
 
 * Update rabbitmq-components.mk ([`e7bae54`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e7bae54f0e2eb22f3e7c3ac33543d33b63729a1a))
+
+## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
+
+Commits since `v3.7.8`:
+
+* Update rabbitmq-components.mk ([`7463c52`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7463c528986e7b1950bc2d69f6547f7386e1b9c3))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
@@ -345,6 +349,8 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Rather than crash return error if search results in referrals ([`215dfd3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/215dfd388e9c4cd92994b3e2e0ec6501ce29f701))
+* Merge pull request #101 from Mutisk/patch-1 ([`188bc54`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/188bc5448ca2f7380ae73a25c337e5b2c5d4cd77))
 * Add user_bind_pattern ([`692c7d5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/692c7d5e1c530c9af2e9a6c78d60c2da6259a9c5))
 * Merge pull request #99 from rabbitmq/lrb-tokenize-netbios-usernames ([`da3dbaf`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/da3dbafb83ced9297e45a01c409735ec5785b5f6))
 * Update rabbitmq-components.mk ([`f32f852`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f32f85299ca02240d2e81ef6a6804bfecd0af43c))
@@ -452,6 +458,8 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Set CSP and HSTS response headers if configured ([`06490459`](https://github.com/rabbitmq/rabbitmq-management/commit/06490459f049755fd147b92f09b05eec5397f516))
+* Configuration schema keys for CSP and HSTS ([`03d77217`](https://github.com/rabbitmq/rabbitmq-management/commit/03d77217819bc92466fe73499c2fb4f3d1f3b984))
 * Modal description for churn rates ([`098fdcd1`](https://github.com/rabbitmq/rabbitmq-management/commit/098fdcd18205fe2e4396c0305dc7b8353051688a))
 * (c) year ([`0469b729`](https://github.com/rabbitmq/rabbitmq-management/commit/0469b72947686e9dfc5673bbd40422a016a3310c))
 * Wording ([`b919aa5a`](https://github.com/rabbitmq/rabbitmq-management/commit/b919aa5aec4d2adef26aedd02e73f7438f6ee1d8))
