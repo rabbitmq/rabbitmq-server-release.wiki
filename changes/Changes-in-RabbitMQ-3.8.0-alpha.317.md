@@ -1054,6 +1054,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Format license headers, update (c) years ([`a0a0c59e`](https://github.com/rabbitmq/rabbitmq-management/commit/a0a0c59e46f8cc4dbb681e49afc914e1dfd7602c))
 * Test that listeners are removed from mnesia when web dispatch is disabled ([`93571121`](https://github.com/rabbitmq/rabbitmq-management/commit/93571121e29d45b69cff34445e793b197708a10e))
 * Set CSP and HSTS response headers if configured ([`2ed90b56`](https://github.com/rabbitmq/rabbitmq-management/commit/2ed90b56c9bc1202ded8ea66715e23a58b8d1215))
 * Configuration schema keys for CSP and HSTS ([`91ca843c`](https://github.com/rabbitmq/rabbitmq-management/commit/91ca843c507dc8bd858debe35154cb8523c321f2))
@@ -2758,6 +2759,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Format license headers, update (c) years ([`a0a0c59e`](https://github.com/rabbitmq/rabbitmq-management/commit/a0a0c59e46f8cc4dbb681e49afc914e1dfd7602c))
 * Test that listeners are removed from mnesia when web dispatch is disabled ([`93571121`](https://github.com/rabbitmq/rabbitmq-management/commit/93571121e29d45b69cff34445e793b197708a10e))
 * Set CSP and HSTS response headers if configured ([`2ed90b56`](https://github.com/rabbitmq/rabbitmq-management/commit/2ed90b56c9bc1202ded8ea66715e23a58b8d1215))
 * Configuration schema keys for CSP and HSTS ([`91ca843c`](https://github.com/rabbitmq/rabbitmq-management/commit/91ca843c507dc8bd858debe35154cb8523c321f2))
