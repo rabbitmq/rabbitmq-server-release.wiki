@@ -93,6 +93,7 @@ Commits since `v3.7.5-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Call rabbit:stop_apps in reverse order ([`e9479d88d`](https://github.com/rabbitmq/rabbitmq-server/commit/e9479d88d19dd238d39c9e7cf444b945a51c193c))
 * rabbit_fifo: state_enter fix ([`f47675060`](https://github.com/rabbitmq/rabbitmq-server/commit/f47675060d40f5796f1b1e55adb64a621c42bb74))
 * rabbit_fifo: clarify prefix_msg_count ([`9a2ea744a`](https://github.com/rabbitmq/rabbitmq-server/commit/9a2ea744ab56fe1caf18c0a70ea850d4a65745a3))
 * rabbitmq-env.bat: Define `$RABBITMQ_QUORUM_DIR` ([`9dcaed263`](https://github.com/rabbitmq/rabbitmq-server/commit/9dcaed2632801c1849cf28be91c71d496f186c3e))
@@ -101,6 +102,9 @@ Commits since `v3.7.4`:
 * Quorum queues (#1706) ([`3f3702514`](https://github.com/rabbitmq/rabbitmq-server/commit/3f3702514e37f965daee2605a6bf4428cad3dc28))
 * Use --no-table-headers with list_* CLI commands ([`8ed6b4477`](https://github.com/rabbitmq/rabbitmq-server/commit/8ed6b4477f41085773934bf18f7acfb9929a5411))
 * Expose cipher configuration to new style config format ([`81ea5ad37`](https://github.com/rabbitmq/rabbitmq-server/commit/81ea5ad37bf61a073cdd5ff3141cd92843dde156))
+* remove duplicated code ([`ec9913383`](https://github.com/rabbitmq/rabbitmq-server/commit/ec99133836bdd69fb08a6cda577ba2099b4a7ee5))
+* Set node name for rabbit_prelaunch step in Windows scripts ([`afa7f7fb6`](https://github.com/rabbitmq/rabbitmq-server/commit/afa7f7fb661ff728bb754061aa333323a1439bd3))
+* Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`0a258f947`](https://github.com/rabbitmq/rabbitmq-server/commit/0a258f947aa86a9e0eed6653bcccbd3dc8880166))
 * Improve error reporting in rabbitmq-server.bat ([`58b0b80a3`](https://github.com/rabbitmq/rabbitmq-server/commit/58b0b80a389dbe4ffc386a810894d1b0dac77779))
 * Cleanup EXIT case-style ([`a352c2ff6`](https://github.com/rabbitmq/rabbitmq-server/commit/a352c2ff683c35bdf39abe8682861ef71953349a))
 * Improve error reporting in rabbitmq-diagnostics.bat ([`3cb28d204`](https://github.com/rabbitmq/rabbitmq-server/commit/3cb28d2042d7355b3d8096a30d4d5d864e5aa497))
@@ -528,6 +532,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Rather than crash return error if search results in referrals ([`a47fbfd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a47fbfd15a8f9e7c08e32481183f39a55cf772e8))
 * Add failing test for rabbitmq/rabbitmq-auth-backend-ldap#100 ([`b311457`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b31145758d154d54724bf1ef6be7b27e9db23256))
 * Fix LDAP evaluation resulting in list of strings. ([`a4c44ee`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a4c44eeda6afb5e27fed161d126affe5b2acfa76))
 * Add user_bind_pattern to schema ([`4935c41`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4935c41397426b37cd3ae17d1e8e0fe809e1a89c))
@@ -1049,6 +1054,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.5-beta.2`:
 
+* Test that listeners are removed from mnesia when web dispatch is disabled ([`93571121`](https://github.com/rabbitmq/rabbitmq-management/commit/93571121e29d45b69cff34445e793b197708a10e))
 * Set CSP and HSTS response headers if configured ([`2ed90b56`](https://github.com/rabbitmq/rabbitmq-management/commit/2ed90b56c9bc1202ded8ea66715e23a58b8d1215))
 * Configuration schema keys for CSP and HSTS ([`91ca843c`](https://github.com/rabbitmq/rabbitmq-management/commit/91ca843c507dc8bd858debe35154cb8523c321f2))
 * (c) year ([`d7a856d5`](https://github.com/rabbitmq/rabbitmq-management/commit/d7a856d5d6ef5eaf6a9223b8905d429deba0c0cf))
@@ -1790,6 +1796,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Call rabbit:stop_apps in reverse order ([`e9479d88d`](https://github.com/rabbitmq/rabbitmq-server/commit/e9479d88d19dd238d39c9e7cf444b945a51c193c))
 * rabbit_fifo: state_enter fix ([`f47675060`](https://github.com/rabbitmq/rabbitmq-server/commit/f47675060d40f5796f1b1e55adb64a621c42bb74))
 * rabbit_fifo: clarify prefix_msg_count ([`9a2ea744a`](https://github.com/rabbitmq/rabbitmq-server/commit/9a2ea744ab56fe1caf18c0a70ea850d4a65745a3))
 * rabbitmq-env.bat: Define `$RABBITMQ_QUORUM_DIR` ([`9dcaed263`](https://github.com/rabbitmq/rabbitmq-server/commit/9dcaed2632801c1849cf28be91c71d496f186c3e))
@@ -1798,6 +1805,9 @@ Commits since `v3.7.4`:
 * Quorum queues (#1706) ([`3f3702514`](https://github.com/rabbitmq/rabbitmq-server/commit/3f3702514e37f965daee2605a6bf4428cad3dc28))
 * Use --no-table-headers with list_* CLI commands ([`8ed6b4477`](https://github.com/rabbitmq/rabbitmq-server/commit/8ed6b4477f41085773934bf18f7acfb9929a5411))
 * Expose cipher configuration to new style config format ([`81ea5ad37`](https://github.com/rabbitmq/rabbitmq-server/commit/81ea5ad37bf61a073cdd5ff3141cd92843dde156))
+* remove duplicated code ([`ec9913383`](https://github.com/rabbitmq/rabbitmq-server/commit/ec99133836bdd69fb08a6cda577ba2099b4a7ee5))
+* Set node name for rabbit_prelaunch step in Windows scripts ([`afa7f7fb6`](https://github.com/rabbitmq/rabbitmq-server/commit/afa7f7fb661ff728bb754061aa333323a1439bd3))
+* Remove unused -nodename argument to erl, ensure that RABBITMQ_NAME_TYPE is used correctly in Windows batch files ([`0a258f947`](https://github.com/rabbitmq/rabbitmq-server/commit/0a258f947aa86a9e0eed6653bcccbd3dc8880166))
 * Improve error reporting in rabbitmq-server.bat ([`58b0b80a3`](https://github.com/rabbitmq/rabbitmq-server/commit/58b0b80a389dbe4ffc386a810894d1b0dac77779))
 * Cleanup EXIT case-style ([`a352c2ff6`](https://github.com/rabbitmq/rabbitmq-server/commit/a352c2ff683c35bdf39abe8682861ef71953349a))
 * Improve error reporting in rabbitmq-diagnostics.bat ([`3cb28d204`](https://github.com/rabbitmq/rabbitmq-server/commit/3cb28d2042d7355b3d8096a30d4d5d864e5aa497))
@@ -2225,6 +2235,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Rather than crash return error if search results in referrals ([`a47fbfd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a47fbfd15a8f9e7c08e32481183f39a55cf772e8))
 * Add failing test for rabbitmq/rabbitmq-auth-backend-ldap#100 ([`b311457`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b31145758d154d54724bf1ef6be7b27e9db23256))
 * Fix LDAP evaluation resulting in list of strings. ([`a4c44ee`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a4c44eeda6afb5e27fed161d126affe5b2acfa76))
 * Add user_bind_pattern to schema ([`4935c41`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4935c41397426b37cd3ae17d1e8e0fe809e1a89c))
@@ -2747,6 +2758,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Test that listeners are removed from mnesia when web dispatch is disabled ([`93571121`](https://github.com/rabbitmq/rabbitmq-management/commit/93571121e29d45b69cff34445e793b197708a10e))
 * Set CSP and HSTS response headers if configured ([`2ed90b56`](https://github.com/rabbitmq/rabbitmq-management/commit/2ed90b56c9bc1202ded8ea66715e23a58b8d1215))
 * Configuration schema keys for CSP and HSTS ([`91ca843c`](https://github.com/rabbitmq/rabbitmq-management/commit/91ca843c507dc8bd858debe35154cb8523c321f2))
 * (c) year ([`d7a856d5`](https://github.com/rabbitmq/rabbitmq-management/commit/d7a856d5d6ef5eaf6a9223b8905d429deba0c0cf))
