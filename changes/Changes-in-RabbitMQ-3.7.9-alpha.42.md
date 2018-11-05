@@ -19,24 +19,15 @@ Commits since `v3.7.8`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
+Commits since `v3.7.9-rc.2`:
+
+* Call rabbit:stop_apps in reverse order ([`962d70282`](https://github.com/rabbitmq/rabbitmq-server/commit/962d702827175c9bd4f5000309bf4fc260660e5a))
+
+## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
+
 Commits since `v3.7.8`:
 
-* Make rabbit_vhost:add/2 idempotent ([`819d49a9e`](https://github.com/rabbitmq/rabbitmq-server/commit/819d49a9e359b074eaefb69e2511cbbeb149bb30))
-* Use --no-table-headers with list_* CLI commands ([`20539a03c`](https://github.com/rabbitmq/rabbitmq-server/commit/20539a03c6302a71477de66d54982d31b3c2913e))
-* Merge pull request #1745 from rabbitmq/rabbitmq-server-1712 ([`6c00f6088`](https://github.com/rabbitmq/rabbitmq-server/commit/6c00f60889ae38bbf938eb94dee56d9e1d59af7e))
-* Report connection/channel/queue churn ([`c64adb7d9`](https://github.com/rabbitmq/rabbitmq-server/commit/c64adb7d9e7c194aff10eda95f7b0614a81ef053))
-* Improve error reporting in rabbitmq-server.bat ([`544be3eb3`](https://github.com/rabbitmq/rabbitmq-server/commit/544be3eb34fbe6a0c243d0e3b44406fa777c3043))
-* Cleanup EXIT case-style ([`d644255fb`](https://github.com/rabbitmq/rabbitmq-server/commit/d644255fb82c6b3bc4f29fc6b8268247e8f1a7c4))
-* Improve error reporting in rabbitmq-diagnostics.bat ([`9546773c3`](https://github.com/rabbitmq/rabbitmq-server/commit/9546773c36a38c0da01887e224a27dea1efaa3fc))
-* Improve error reporting in rabbitmq-plugins.bat ([`c9e60e4d1`](https://github.com/rabbitmq/rabbitmq-server/commit/c9e60e4d10bf08641a7ce6ada972bf70cef06529))
-* Fixes #1735: Improve error reporting in rabbitmqctl.bat ([`e573a8e9d`](https://github.com/rabbitmq/rabbitmq-server/commit/e573a8e9dd65c030b6b4a5286e76dd91816f94f5))
-* Catch one more error when disabling default logger ([`07f2c77c9`](https://github.com/rabbitmq/rabbitmq-server/commit/07f2c77c96686b242febe1f2590083b08f379c10))
-* Merge pull request #1728 from rabbitmq/rabbitmq-server-1718-syslog-localhost ([`b1baecd33`](https://github.com/rabbitmq/rabbitmq-server/commit/b1baecd335d69d97c53bcc7a7af8a53f10aecd05))
-* Merge pull request #1731 from rabbitmq/rabbitmq-server-1709 ([`0e03fa464`](https://github.com/rabbitmq/rabbitmq-server/commit/0e03fa464278bb010dd699c5b28564bb0a9d2422))
-* Merge pull request #1730 from rabbitmq/rabbitmq-server-1711 ([`609c301df`](https://github.com/rabbitmq/rabbitmq-server/commit/609c301df7eb21a3bbd787c4009b9af0e8ffe29a))
-* Replace match_object with dirty_match_object for binding cleanup. ([`6271a58b7`](https://github.com/rabbitmq/rabbitmq-server/commit/6271a58b7b90dd12fbc28eed8eec55b92dc5ca10))
-* Use delete instead of delete_object and read instead of match_object in bindings where possible. ([`68a3f3044`](https://github.com/rabbitmq/rabbitmq-server/commit/68a3f3044505e500926fb8676edb519f4f3e2ac2))
-* Update rabbitmq-components.mk ([`c0ee2c527`](https://github.com/rabbitmq/rabbitmq-server/commit/c0ee2c527663744e4a519e05aac499c3997b27fc))
+* Update rabbitmq-components.mk ([`ebd69a8`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/ebd69a8d9de849017940cbf906dd40ecb99d48e8))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
@@ -126,12 +117,6 @@ Commits since `v3.7.8`:
 
 * Update rabbitmq-components.mk ([`1b95613`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1b95613ae7b43f6c6b34cfdb198e43f9497b74c4))
 
-## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
-
-Commits since `v3.7.8`:
-
-* Update rabbitmq-components.mk ([`e64f2f6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e64f2f6b9b08761d7751dd23b6f2f22cbdfc1341))
-
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
 Commits since `v3.7.8`:
@@ -169,6 +154,8 @@ Commits since `v3.7.9-rc.2`:
 
 Commits since `v3.7.9-rc.2`:
 
+* Format license headers, update (c) years ([`b58ad19c`](https://github.com/rabbitmq/rabbitmq-management/commit/b58ad19cd1bf00e890cdda179774b43a744aff46))
+* Test that listeners are removed from mnesia when web dispatch is disabled ([`a68dff61`](https://github.com/rabbitmq/rabbitmq-management/commit/a68dff61b8ee3d7fb372fa4a6dc6c42cc6e18e51))
 * Set CSP and HSTS response headers if configured ([`06490459`](https://github.com/rabbitmq/rabbitmq-management/commit/06490459f049755fd147b92f09b05eec5397f516))
 * Configuration schema keys for CSP and HSTS ([`03d77217`](https://github.com/rabbitmq/rabbitmq-management/commit/03d77217819bc92466fe73499c2fb4f3d1f3b984))
 * Modal description for churn rates ([`098fdcd1`](https://github.com/rabbitmq/rabbitmq-management/commit/098fdcd18205fe2e4396c0305dc7b8353051688a))
@@ -298,6 +285,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Call rabbit:stop_apps in reverse order ([`962d70282`](https://github.com/rabbitmq/rabbitmq-server/commit/962d702827175c9bd4f5000309bf4fc260660e5a))
 * Make rabbit_vhost:add/2 idempotent ([`819d49a9e`](https://github.com/rabbitmq/rabbitmq-server/commit/819d49a9e359b074eaefb69e2511cbbeb149bb30))
 * Use --no-table-headers with list_* CLI commands ([`20539a03c`](https://github.com/rabbitmq/rabbitmq-server/commit/20539a03c6302a71477de66d54982d31b3c2913e))
 * Merge pull request #1745 from rabbitmq/rabbitmq-server-1712 ([`6c00f6088`](https://github.com/rabbitmq/rabbitmq-server/commit/6c00f60889ae38bbf938eb94dee56d9e1d59af7e))
@@ -458,6 +446,8 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Format license headers, update (c) years ([`b58ad19c`](https://github.com/rabbitmq/rabbitmq-management/commit/b58ad19cd1bf00e890cdda179774b43a744aff46))
+* Test that listeners are removed from mnesia when web dispatch is disabled ([`a68dff61`](https://github.com/rabbitmq/rabbitmq-management/commit/a68dff61b8ee3d7fb372fa4a6dc6c42cc6e18e51))
 * Set CSP and HSTS response headers if configured ([`06490459`](https://github.com/rabbitmq/rabbitmq-management/commit/06490459f049755fd147b92f09b05eec5397f516))
 * Configuration schema keys for CSP and HSTS ([`03d77217`](https://github.com/rabbitmq/rabbitmq-management/commit/03d77217819bc92466fe73499c2fb4f3d1f3b984))
 * Modal description for churn rates ([`098fdcd1`](https://github.com/rabbitmq/rabbitmq-management/commit/098fdcd18205fe2e4396c0305dc7b8353051688a))
