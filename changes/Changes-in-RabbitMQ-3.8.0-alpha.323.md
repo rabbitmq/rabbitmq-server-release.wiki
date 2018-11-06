@@ -787,6 +787,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Use Maven wrapper for Java test suite ([`d92fa2a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d92fa2aed107147e4bab1ae8cc0dc5dddfcc4b75))
 * Fix Maven tests for CI environment ([`84d54aa`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84d54aaf992d88e38922baf7cd0377323a88c227))
 * Update rabbitmq-components.mk ([`c86907d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c86907d1066c36145a9f59cc1fc099a33b1a24c3))
 * comment ([`c349051`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c3490510aca4c899a2b3bf1106205caba7dd2743))
@@ -2510,6 +2511,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Use Maven wrapper for Java test suite ([`d92fa2a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d92fa2aed107147e4bab1ae8cc0dc5dddfcc4b75))
 * Fix Maven tests for CI environment ([`84d54aa`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84d54aaf992d88e38922baf7cd0377323a88c227))
 * Update rabbitmq-components.mk ([`c86907d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c86907d1066c36145a9f59cc1fc099a33b1a24c3))
 * comment ([`c349051`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c3490510aca4c899a2b3bf1106205caba7dd2743))
