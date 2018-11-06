@@ -4,6 +4,7 @@
 
 Commits since `v3.7.5-beta.2`:
 
+* rabbitmq-run.mk: Add AMQP and management TCP ports to `test_rabbitmq_config` ([`65867b1`](https://github.com/rabbitmq/rabbitmq-common/commit/65867b150e28d1f8240cfd9b9c9e22605d9ee881))
 * add Ra as external dependency ([`7e71499`](https://github.com/rabbitmq/rabbitmq-common/commit/7e71499c61f935f92246e34ac5865c35167d1e67))
 * Update socket stats after running handler ([`b76227e`](https://github.com/rabbitmq/rabbitmq-common/commit/b76227e22da22a85a8ff4ee96efde409a89a1992))
 * remove created_at from amqqueue record ([`b1ea14d`](https://github.com/rabbitmq/rabbitmq-common/commit/b1ea14d5ae01c7f6b11b82b2495725788f8fce1d))
@@ -431,6 +432,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use Maven wrapper for Java test suite ([`2a4e523`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2a4e5230598c2024fbdd395fe48ba1065693bdcb))
+* Fix Maven tests for CI environment ([`a5ee9a4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a5ee9a46d2a97ad6b6fd9d59a9b5a38f9be860fc))
 * Update rabbitmq-components.mk ([`176e14c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/176e14c1ee56fc6982ed6f98d303e3687a6a27fd))
 * remove commented code ([`b543bc1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b543bc1487a3f2e91c2f4df5aa8dff8690441aaf))
 * Add test for quorum queues ([`7ce32d0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7ce32d056172c9b0e2dad1777e656b68af2f5f77))
@@ -784,6 +787,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Fix Maven tests for CI environment ([`84d54aa`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84d54aaf992d88e38922baf7cd0377323a88c227))
 * Update rabbitmq-components.mk ([`c86907d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c86907d1066c36145a9f59cc1fc099a33b1a24c3))
 * comment ([`c349051`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c3490510aca4c899a2b3bf1106205caba7dd2743))
 * Use 10 TLS connection acceptors by default ([`4ca3c95`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4ca3c950bab414f9c5c17485868d4869dd3ef703))
@@ -1722,6 +1726,7 @@ Commits since `v3.7.1-beta.1`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-run.mk: Add AMQP and management TCP ports to `test_rabbitmq_config` ([`65867b1`](https://github.com/rabbitmq/rabbitmq-common/commit/65867b150e28d1f8240cfd9b9c9e22605d9ee881))
 * add Ra as external dependency ([`7e71499`](https://github.com/rabbitmq/rabbitmq-common/commit/7e71499c61f935f92246e34ac5865c35167d1e67))
 * Update socket stats after running handler ([`b76227e`](https://github.com/rabbitmq/rabbitmq-common/commit/b76227e22da22a85a8ff4ee96efde409a89a1992))
 * remove created_at from amqqueue record ([`b1ea14d`](https://github.com/rabbitmq/rabbitmq-common/commit/b1ea14d5ae01c7f6b11b82b2495725788f8fce1d))
@@ -2150,6 +2155,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use Maven wrapper for Java test suite ([`2a4e523`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2a4e5230598c2024fbdd395fe48ba1065693bdcb))
+* Fix Maven tests for CI environment ([`a5ee9a4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a5ee9a46d2a97ad6b6fd9d59a9b5a38f9be860fc))
 * Update rabbitmq-components.mk ([`176e14c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/176e14c1ee56fc6982ed6f98d303e3687a6a27fd))
 * remove commented code ([`b543bc1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b543bc1487a3f2e91c2f4df5aa8dff8690441aaf))
 * Add test for quorum queues ([`7ce32d0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7ce32d056172c9b0e2dad1777e656b68af2f5f77))
@@ -2503,6 +2510,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Fix Maven tests for CI environment ([`84d54aa`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84d54aaf992d88e38922baf7cd0377323a88c227))
 * Update rabbitmq-components.mk ([`c86907d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c86907d1066c36145a9f59cc1fc099a33b1a24c3))
 * comment ([`c349051`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c3490510aca4c899a2b3bf1106205caba7dd2743))
 * Use 10 TLS connection acceptors by default ([`4ca3c95`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4ca3c950bab414f9c5c17485868d4869dd3ef703))
