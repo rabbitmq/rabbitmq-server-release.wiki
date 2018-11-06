@@ -49,9 +49,9 @@ Commits since `v3.7.8`:
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
-Commits since `v3.7.8`:
+Commits since `v3.7.9-rc.2`:
 
-* Update rabbitmq-components.mk ([`7fa0b13`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7fa0b13d91cdc55053a2df758190f25eb148d4a9))
+* Upgrade Spring Boot example to Spring Boot 2.1.0 ([`1fb68a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1fb68a4be5af7b34d52012b6761682e4b62cb302))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
@@ -117,6 +117,12 @@ Commits since `v3.7.8`:
 
 * Update rabbitmq-components.mk ([`1b95613`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1b95613ae7b43f6c6b34cfdb198e43f9497b74c4))
 
+## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
+
+Commits since `v3.7.8`:
+
+* Update rabbitmq-components.mk ([`e64f2f6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e64f2f6b9b08761d7751dd23b6f2f22cbdfc1341))
+
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
 Commits since `v3.7.8`:
@@ -168,12 +174,6 @@ Commits since `v3.7.9-rc.2`:
 Commits since `v3.7.8`:
 
 * Update rabbitmq-components.mk ([`e7bae54`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e7bae54f0e2eb22f3e7c3ac33543d33b63729a1a))
-
-## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
-
-Commits since `v3.7.8`:
-
-* Update rabbitmq-components.mk ([`7463c52`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7463c528986e7b1950bc2d69f6547f7386e1b9c3))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
@@ -331,6 +331,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Upgrade Spring Boot example to Spring Boot 2.1.0 ([`1fb68a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1fb68a4be5af7b34d52012b6761682e4b62cb302))
 * Update rabbitmq-components.mk ([`7fa0b13`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7fa0b13d91cdc55053a2df758190f25eb148d4a9))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
