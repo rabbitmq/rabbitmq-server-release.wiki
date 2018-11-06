@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.9-rc.2
+# Changes since RabbitMQ 3.7.9-rc.3
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -22,12 +22,6 @@ Commits since `v3.7.8`:
 Commits since `v3.7.9-rc.2`:
 
 * Call rabbit:stop_apps in reverse order ([`962d70282`](https://github.com/rabbitmq/rabbitmq-server/commit/962d702827175c9bd4f5000309bf4fc260660e5a))
-
-## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
-
-Commits since `v3.7.8`:
-
-* Update rabbitmq-components.mk ([`ebd69a8`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/ebd69a8d9de849017940cbf906dd40ecb99d48e8))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
@@ -174,6 +168,12 @@ Commits since `v3.7.9-rc.2`:
 Commits since `v3.7.8`:
 
 * Update rabbitmq-components.mk ([`e7bae54`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e7bae54f0e2eb22f3e7c3ac33543d33b63729a1a))
+
+## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
+
+Commits since `v3.7.8`:
+
+* Update rabbitmq-components.mk ([`7463c52`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7463c528986e7b1950bc2d69f6547f7386e1b9c3))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
@@ -568,6 +568,7 @@ Commits since `v3.7.8`:
 
 Commits since `v3.7.8`:
 
+* Add package changelog entries for 3.7.9-rc.3 ([`c5e6380`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c5e6380856430a0b67cecd71bc3af5cc156f58ac))
 * Add package changelog entries for 3.7.9-rc.2 ([`5a20def`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5a20def5a75210da667d3eb014c24e2ee43e9ccf))
 * Do not rename existing rabbitmq.conf file ([`0c31c18`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0c31c1894d8a7b6f498abccd21b99aa9d4c5e993))
 * Makefile: Stop producing the source archive compressed using Zip ([`fda8447`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fda84474371c38e2bb0fde32e13d7a48954846a5))
