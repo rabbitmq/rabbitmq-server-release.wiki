@@ -491,6 +491,21 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Refactor: remove AuthController.check() since it is used only once ([`6d25e41`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6d25e410be0576f13ec44a06630cca4b823e8e6b))
+* Upgrade Spring Boot example to Spring Boot 2.1.0 ([`487703d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/487703d72df80ecbee4fab37829c712b7163f325))
+* Polish Spring Boot Kotlin example ([`99bf899`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/99bf8991af10b58b76f3d15d3e4cb3a8aa91348c))
+* Add test for deny ([`c701885`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c701885bcbd5916b9af7393f20792599e2a59468))
+* Improve CSRF configuration ([`eb07ab1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/eb07ab18b5b5d7f3a2a117f09c03b1d8d2635325))
+* Minor log change ([`8a04fa1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8a04fa180617c1c4cd3d9aad94b29a02edca4ef7))
+* Use Kotlin 1.3.0 ([`782263c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/782263c8e926badcc063a408339a2a155198e65a))
+* Simplify AuthController ([`dc02975`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dc0297511f85c2f9acb441707fd8c52991103252))
+* Rename Kotlin project to use underscores as other examples ([`9bac7de`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9bac7de37399a742876dc757c4e333116fcb72d3))
+* Implement and test all POST methods ([`c3323c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c3323c37571a43fa8456b3e917da18382eb2d950))
+* Implement POST method ([`a7012cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a7012cfc5e63d70b17c85af9b3faec4662951c96))
+* Add controller and its test ([`6d2a9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6d2a9b5e78b618b2aea540cb3cf332ea190fadb6))
+* Rename classes to be shorter ([`dc7f804`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dc7f804bf2570f3d01d3eb163ad510f0cd60aafd))
+* Rename package to be shorter ([`1ee2afb`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1ee2afbf0e0c7d9af20d9afbc5ced2c88a9bfc58))
+* Add Kotlin project created by SPRING INITIALIZR ([`ab661be`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ab661be5fb0283d8836f32bc5a35ca6aa8903ecf))
 * Update rabbitmq-components.mk ([`3b6587d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3b6587da0b13b04ba7c4f941b9b29291ff0dc65b))
 * Update rabbitmq-components.mk ([`ca649e3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ca649e394915f36efcd4b8d1a78e771c42ee4992))
 * Update rabbitmq-components.mk ([`f763e5b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f763e5bd896cbaff4fdfaf5fc335657b6d8609f7))
@@ -2195,6 +2210,21 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Refactor: remove AuthController.check() since it is used only once ([`6d25e41`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6d25e410be0576f13ec44a06630cca4b823e8e6b))
+* Upgrade Spring Boot example to Spring Boot 2.1.0 ([`487703d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/487703d72df80ecbee4fab37829c712b7163f325))
+* Polish Spring Boot Kotlin example ([`99bf899`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/99bf8991af10b58b76f3d15d3e4cb3a8aa91348c))
+* Add test for deny ([`c701885`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c701885bcbd5916b9af7393f20792599e2a59468))
+* Improve CSRF configuration ([`eb07ab1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/eb07ab18b5b5d7f3a2a117f09c03b1d8d2635325))
+* Minor log change ([`8a04fa1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8a04fa180617c1c4cd3d9aad94b29a02edca4ef7))
+* Use Kotlin 1.3.0 ([`782263c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/782263c8e926badcc063a408339a2a155198e65a))
+* Simplify AuthController ([`dc02975`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dc0297511f85c2f9acb441707fd8c52991103252))
+* Rename Kotlin project to use underscores as other examples ([`9bac7de`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9bac7de37399a742876dc757c4e333116fcb72d3))
+* Implement and test all POST methods ([`c3323c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c3323c37571a43fa8456b3e917da18382eb2d950))
+* Implement POST method ([`a7012cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a7012cfc5e63d70b17c85af9b3faec4662951c96))
+* Add controller and its test ([`6d2a9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6d2a9b5e78b618b2aea540cb3cf332ea190fadb6))
+* Rename classes to be shorter ([`dc7f804`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dc7f804bf2570f3d01d3eb163ad510f0cd60aafd))
+* Rename package to be shorter ([`1ee2afb`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1ee2afbf0e0c7d9af20d9afbc5ced2c88a9bfc58))
+* Add Kotlin project created by SPRING INITIALIZR ([`ab661be`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ab661be5fb0283d8836f32bc5a35ca6aa8903ecf))
 * Update rabbitmq-components.mk ([`3b6587d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3b6587da0b13b04ba7c4f941b9b29291ff0dc65b))
 * Update rabbitmq-components.mk ([`ca649e3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ca649e394915f36efcd4b8d1a78e771c42ee4992))
 * Update rabbitmq-components.mk ([`f763e5b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f763e5bd896cbaff4fdfaf5fc335657b6d8609f7))
