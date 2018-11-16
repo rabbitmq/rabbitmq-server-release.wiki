@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.9-rc.3
+# Changes since RabbitMQ 3.7.9
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -26,13 +26,7 @@ Commits since `v3.7.9-rc.3`:
 
 * Travis: use Elixir 1.6.6, test on Erlang 21.1 ([`49c9b47`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/49c9b4765fbedb1b0cfd720b8b08c846c5655b7a))
 
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.9-rc.3`:
-
-* Merge pull request #89 from rabbitmq/lrb-windows-build ([`4f81695`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4f81695a8ae1f66ec1535cb5cbf6d1e1dd1318a2))
-
-# Changes since RabbitMQ 3.7.8
+# Changes since RabbitMQ 3.7.9
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -339,17 +333,3 @@ Commits since `v3.7.8`:
 
 * Merge pull request #16 from rabbitmq/cuttlefish-lock-timeout-alias ([`9672c5a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9672c5a5b853dd17c742c718431983138ce45a24))
 * Update rabbitmq-components.mk ([`179e007`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/179e00723d35d8d7ecf994e514036c1b149dd22b))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.8`:
-
-* Merge pull request #89 from rabbitmq/lrb-windows-build ([`4f81695`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4f81695a8ae1f66ec1535cb5cbf6d1e1dd1318a2))
-* Add package changelog entries for 3.7.9-rc.3 ([`c5e6380`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c5e6380856430a0b67cecd71bc3af5cc156f58ac))
-* Add package changelog entries for 3.7.9-rc.2 ([`5a20def`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5a20def5a75210da667d3eb014c24e2ee43e9ccf))
-* Do not rename existing rabbitmq.conf file ([`0c31c18`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0c31c1894d8a7b6f498abccd21b99aa9d4c5e993))
-* Makefile: Stop producing the source archive compressed using Zip ([`fda8447`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fda84474371c38e2bb0fde32e13d7a48954846a5))
-* packageing: Consider older releases in `update-changelog.sh` ([`9bb57dc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9bb57dccf3b24691c2663ded7ad5d450470c6928))
-* Revert "Add package changelog entries for 3.7.7-beta.2" ([`db067b8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/db067b88e785a2df37519114f43310f487492c53))
-* Add package changelog entries for 3.7.7-beta.2 ([`ab7de54`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ab7de54b423b67f2b7d132fb32f17deee6a4ccea))
-* Update rabbitmq-components.mk ([`af77100`](https://github.com/rabbitmq/rabbitmq-server-release/commit/af77100d16d92e80d735300e9ffbc88b29c5c44a))
