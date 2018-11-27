@@ -22,6 +22,8 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Sync rabbitmq-components.mk with v3.7.x in common ([`8e33365`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/8e33365326d52c2e6573c45173a4a720ef572182))
+* Update rabbitmq-components.mk ([`2937e90`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/2937e9063f45903a5be4056270b3204115f12903))
 * Add test for large message sizes. ([`f46210f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/f46210f750faae1e6df2fcc14cd2d079af39f8cd))
 * Handle transfer frames without deliver_id ([`a86fd24`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/a86fd2492860360b7c7d1b64cec99f6414871b2a))
 * Remove commented out code ([`373bcfb`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/373bcfbe860076a01276b6af5d2d961f95c33b9d))
@@ -98,6 +100,8 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Sync rabbitmq-components.mk with v3.7.x in common ([`8e33365`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/8e33365326d52c2e6573c45173a4a720ef572182))
+* Update rabbitmq-components.mk ([`2937e90`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/2937e9063f45903a5be4056270b3204115f12903))
 * Add test for large message sizes. ([`f46210f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/f46210f750faae1e6df2fcc14cd2d079af39f8cd))
 * Handle transfer frames without deliver_id ([`a86fd24`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/a86fd2492860360b7c7d1b64cec99f6414871b2a))
 * Remove commented out code ([`373bcfb`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/373bcfbe860076a01276b6af5d2d961f95c33b9d))
