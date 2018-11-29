@@ -11,6 +11,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Correct argument order for -pa ([`6453c373a`](https://github.com/rabbitmq/rabbitmq-server/commit/6453c373a3d860eda067f8e2f8f22dbb4fd5040b))
 * Update rabbitmq-components.mk ([`0c7c7d960`](https://github.com/rabbitmq/rabbitmq-server/commit/0c7c7d960c8ca54b5b29c06d295acef0bc9f3c7a))
 * Garbage collect after vhost recovery ([`6d415049b`](https://github.com/rabbitmq/rabbitmq-server/commit/6d415049be776c442e0cee61bc4674bf1030b0f1))
 * Quorum queue: Run cancel_consumer handler async ([`a0c9dd69f`](https://github.com/rabbitmq/rabbitmq-server/commit/a0c9dd69fc3acffa62ecc0844a46f2be975c363d))
@@ -115,6 +116,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* More tests that use empty publish properties ([`2cc750c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2cc750c312d30cddd311b1436353f30602151de5))
+* Add a few basic tests that use blank AMQP 0-9-1 publish properties ([`8315d61`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8315d61fa2426a13df67f9603138486b551e5782))
 * Update rabbitmq-components.mk ([`7c082eb`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7c082ebf003f08bd5ca163bda5475f16e5056950))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
@@ -145,6 +148,9 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Travis: update Elixir version, test only on OTP 21 ([`9f113620`](https://github.com/rabbitmq/rabbitmq-management/commit/9f113620e5e4008a4859889f90c5dc1f0e147379))
+* Add a basic definition import case that includes a vhost connection limit param ([`fdbd0f05`](https://github.com/rabbitmq/rabbitmq-management/commit/fdbd0f053a74cd271706e89ed4bc9a942c61e42b))
+* Add parameters to vhost definitions export/import. ([`93970443`](https://github.com/rabbitmq/rabbitmq-management/commit/939704430b065261a1173a1fa5d7aed7b7cb264b))
 * Update rabbitmq-components.mk ([`a1d211a2`](https://github.com/rabbitmq/rabbitmq-management/commit/a1d211a20f6d10078c6a8cdca375d346c4bd7634))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
@@ -350,6 +356,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Correct argument order for -pa ([`6453c373a`](https://github.com/rabbitmq/rabbitmq-server/commit/6453c373a3d860eda067f8e2f8f22dbb4fd5040b))
 * Update rabbitmq-components.mk ([`0c7c7d960`](https://github.com/rabbitmq/rabbitmq-server/commit/0c7c7d960c8ca54b5b29c06d295acef0bc9f3c7a))
 * Garbage collect after vhost recovery ([`6d415049b`](https://github.com/rabbitmq/rabbitmq-server/commit/6d415049be776c442e0cee61bc4674bf1030b0f1))
 * Quorum queue: Run cancel_consumer handler async ([`a0c9dd69f`](https://github.com/rabbitmq/rabbitmq-server/commit/a0c9dd69fc3acffa62ecc0844a46f2be975c363d))
@@ -1174,6 +1181,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* More tests that use empty publish properties ([`2cc750c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2cc750c312d30cddd311b1436353f30602151de5))
+* Add a few basic tests that use blank AMQP 0-9-1 publish properties ([`8315d61`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8315d61fa2426a13df67f9603138486b551e5782))
 * Update rabbitmq-components.mk ([`7c082eb`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7c082ebf003f08bd5ca163bda5475f16e5056950))
 * Update rabbitmq-components.mk ([`ce47ed0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ce47ed0d35eab87d88d03a800c66afac4f9d4f46))
 * Update rabbitmq-components.mk ([`0e310a1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0e310a1525bd70d5f082b9e4c0021ba0a204460e))
@@ -1360,6 +1369,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Travis: update Elixir version, test only on OTP 21 ([`9f113620`](https://github.com/rabbitmq/rabbitmq-management/commit/9f113620e5e4008a4859889f90c5dc1f0e147379))
+* Add a basic definition import case that includes a vhost connection limit param ([`fdbd0f05`](https://github.com/rabbitmq/rabbitmq-management/commit/fdbd0f053a74cd271706e89ed4bc9a942c61e42b))
+* Add parameters to vhost definitions export/import. ([`93970443`](https://github.com/rabbitmq/rabbitmq-management/commit/939704430b065261a1173a1fa5d7aed7b7cb264b))
 * Update rabbitmq-components.mk ([`a1d211a2`](https://github.com/rabbitmq/rabbitmq-management/commit/a1d211a20f6d10078c6a8cdca375d346c4bd7634))
 * Format license headers, update (c) years ([`a0a0c59e`](https://github.com/rabbitmq/rabbitmq-management/commit/a0a0c59e46f8cc4dbb681e49afc914e1dfd7602c))
 * Test that listeners are removed from mnesia when web dispatch is disabled ([`93571121`](https://github.com/rabbitmq/rabbitmq-management/commit/93571121e29d45b69cff34445e793b197708a10e))
