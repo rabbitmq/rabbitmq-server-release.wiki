@@ -247,6 +247,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Update rabbitmq-components.mk ([`b52ff90`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b52ff90d3075c30c86cebd63aaed06fdd98ae6e0))
 * Update rabbitmq-components.mk ([`49c14ed`](https://github.com/rabbitmq/rabbitmq-server-release/commit/49c14ed8420085435a23f7163af389b38468f540))
 * Use ocf_attribute_target instead of crm_node ([`c587ba7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c587ba79eb3d01b66ead9ad99e0076bc28b0c4ff))
 * Revert "No need to use a global var here" ([`6aeff4a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6aeff4af605dbc2a06c4c89fe1dbf444a295e57a))
@@ -1991,6 +1992,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`b52ff90`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b52ff90d3075c30c86cebd63aaed06fdd98ae6e0))
 * Update rabbitmq-components.mk ([`49c14ed`](https://github.com/rabbitmq/rabbitmq-server-release/commit/49c14ed8420085435a23f7163af389b38468f540))
 * Use ocf_attribute_target instead of crm_node ([`c587ba7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c587ba79eb3d01b66ead9ad99e0076bc28b0c4ff))
 * Revert "No need to use a global var here" ([`6aeff4a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6aeff4af605dbc2a06c4c89fe1dbf444a295e57a))
