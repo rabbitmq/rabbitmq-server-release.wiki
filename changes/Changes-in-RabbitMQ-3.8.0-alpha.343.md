@@ -201,6 +201,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* README edits ([`41d51f6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/41d51f636eeeec8da41f1f322ea51c776a450cc0))
+* Fix enabled plugin ([`a717606`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a71760605dba0d70c596b4bc52eea089b5682195))
 * Update rabbitmq-components.mk ([`e03b498`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e03b498cb930491ea888593c0d31d9b391270d3e))
 * Update rabbitmq-components.mk ([`c9d918d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c9d918d5d6aa67230481ee3e91db2171a1a94c8b))
 
@@ -1636,6 +1638,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* README edits ([`41d51f6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/41d51f636eeeec8da41f1f322ea51c776a450cc0))
+* Fix enabled plugin ([`a717606`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a71760605dba0d70c596b4bc52eea089b5682195))
 * Update rabbitmq-components.mk ([`e03b498`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e03b498cb930491ea888593c0d31d9b391270d3e))
 * Update rabbitmq-components.mk ([`c9d918d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c9d918d5d6aa67230481ee3e91db2171a1a94c8b))
 * Fixing http method to create a shovel ([`5bbde4d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5bbde4dfd07e6122bc4e8aa50e29ecc7ceeb9e61))
