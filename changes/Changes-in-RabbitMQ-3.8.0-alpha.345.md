@@ -12,6 +12,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Contributors are welcome on the mailing list ([`0e4e0ca3a`](https://github.com/rabbitmq/rabbitmq-server/commit/0e4e0ca3ac9dd5ce5f28f3b37f1ab01eb4938bb0))
+* README updates ([`60d5d1806`](https://github.com/rabbitmq/rabbitmq-server/commit/60d5d18062e6a046d84faff2ded9e830663d6282))
 * Optimise quorum_queue SUITE ([`812706707`](https://github.com/rabbitmq/rabbitmq-server/commit/812706707f300b735f22a56b7ff713cd20f4c7b9))
 * Add comment about not all ra servers being queues ([`2f5746439`](https://github.com/rabbitmq/rabbitmq-server/commit/2f5746439eb2d5bd90da87f5c2ea5af7ab15f3cc))
 * remove unused variable ([`bedface2f`](https://github.com/rabbitmq/rabbitmq-server/commit/bedface2ffbc20d3b20a41f1f8232b43458b7dcb))
@@ -413,6 +415,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Contributors are welcome on the mailing list ([`0e4e0ca3a`](https://github.com/rabbitmq/rabbitmq-server/commit/0e4e0ca3ac9dd5ce5f28f3b37f1ab01eb4938bb0))
+* README updates ([`60d5d1806`](https://github.com/rabbitmq/rabbitmq-server/commit/60d5d18062e6a046d84faff2ded9e830663d6282))
 * Optimise quorum_queue SUITE ([`812706707`](https://github.com/rabbitmq/rabbitmq-server/commit/812706707f300b735f22a56b7ff713cd20f4c7b9))
 * Add comment about not all ra servers being queues ([`2f5746439`](https://github.com/rabbitmq/rabbitmq-server/commit/2f5746439eb2d5bd90da87f5c2ea5af7ab15f3cc))
 * remove unused variable ([`bedface2f`](https://github.com/rabbitmq/rabbitmq-server/commit/bedface2ffbc20d3b20a41f1f8232b43458b7dcb))
