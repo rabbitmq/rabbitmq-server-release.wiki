@@ -10,6 +10,14 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* plugins_dist_dir/0 => plugins_dir/0 ([`1fa96f8a9`](https://github.com/rabbitmq/rabbitmq-server/commit/1fa96f8a9bdee8ca7f22345673386d4d5921339d))
+* rabbitmq_plugins: export plugins_dist_dir/0, plugins_expand_dir/0, introduce enabled_plugins_file/0 ([`1dfc44a2f`](https://github.com/rabbitmq/rabbitmq-server/commit/1dfc44a2f898819eee6a1f07da8bfbf3015b9865))
+* Contributors are welcome on the mailing list ([`1af6e96e0`](https://github.com/rabbitmq/rabbitmq-server/commit/1af6e96e0c7661089b78c390e7ba5666068f3347))
+* README updates ([`e1fdcc52a`](https://github.com/rabbitmq/rabbitmq-server/commit/e1fdcc52a5af371bd61fd6060cbad88b1b491ce5))
+* Update rabbitmq.conf.example for #1784 ([`f14f48bbb`](https://github.com/rabbitmq/rabbitmq-server/commit/f14f48bbb1b922b5809bd1aa82bbf3f3c035d52d))
+* Make it possible to configure kernel.inet_dist_listen_{min,max} via new style config ([`4c5a11364`](https://github.com/rabbitmq/rabbitmq-server/commit/4c5a11364b8610b9f259f5e2a8f70a11ada56666))
+* Don't force -q in rabbitmq-plugins ([`aa0aba891`](https://github.com/rabbitmq/rabbitmq-server/commit/aa0aba89194fc97df107f790c7dc27001fb5a56e))
+* Don't force --formatter=plugins on rabbitmq-plugins commands ([`d44ab5a3e`](https://github.com/rabbitmq/rabbitmq-server/commit/d44ab5a3ee93e6378f7be8f2092f0aa7b56c8701))
 * Merge pull request #1776 from rabbitmq/rabbitmq-cli-276 ([`89ee42bab`](https://github.com/rabbitmq/rabbitmq-server/commit/89ee42bab64307490525dcb52ae23dc6177f3ae4))
 * Merge pull request #1778 from rabbitmq/rabbitmq-server-1777 ([`ae2d2818f`](https://github.com/rabbitmq/rabbitmq-server/commit/ae2d2818ff34c3f02e3430f1882fea471024c367))
 * Garbage collect after vhost recovery ([`88dea0538`](https://github.com/rabbitmq/rabbitmq-server/commit/88dea053881b12ab33ab6232860350da2a1b95f9))
@@ -85,6 +93,14 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* plugins_dist_dir/0 => plugins_dir/0 ([`1fa96f8a9`](https://github.com/rabbitmq/rabbitmq-server/commit/1fa96f8a9bdee8ca7f22345673386d4d5921339d))
+* rabbitmq_plugins: export plugins_dist_dir/0, plugins_expand_dir/0, introduce enabled_plugins_file/0 ([`1dfc44a2f`](https://github.com/rabbitmq/rabbitmq-server/commit/1dfc44a2f898819eee6a1f07da8bfbf3015b9865))
+* Contributors are welcome on the mailing list ([`1af6e96e0`](https://github.com/rabbitmq/rabbitmq-server/commit/1af6e96e0c7661089b78c390e7ba5666068f3347))
+* README updates ([`e1fdcc52a`](https://github.com/rabbitmq/rabbitmq-server/commit/e1fdcc52a5af371bd61fd6060cbad88b1b491ce5))
+* Update rabbitmq.conf.example for #1784 ([`f14f48bbb`](https://github.com/rabbitmq/rabbitmq-server/commit/f14f48bbb1b922b5809bd1aa82bbf3f3c035d52d))
+* Make it possible to configure kernel.inet_dist_listen_{min,max} via new style config ([`4c5a11364`](https://github.com/rabbitmq/rabbitmq-server/commit/4c5a11364b8610b9f259f5e2a8f70a11ada56666))
+* Don't force -q in rabbitmq-plugins ([`aa0aba891`](https://github.com/rabbitmq/rabbitmq-server/commit/aa0aba89194fc97df107f790c7dc27001fb5a56e))
+* Don't force --formatter=plugins on rabbitmq-plugins commands ([`d44ab5a3e`](https://github.com/rabbitmq/rabbitmq-server/commit/d44ab5a3ee93e6378f7be8f2092f0aa7b56c8701))
 * Merge pull request #1776 from rabbitmq/rabbitmq-cli-276 ([`89ee42bab`](https://github.com/rabbitmq/rabbitmq-server/commit/89ee42bab64307490525dcb52ae23dc6177f3ae4))
 * Merge pull request #1778 from rabbitmq/rabbitmq-server-1777 ([`ae2d2818f`](https://github.com/rabbitmq/rabbitmq-server/commit/ae2d2818ff34c3f02e3430f1882fea471024c367))
 * Garbage collect after vhost recovery ([`88dea0538`](https://github.com/rabbitmq/rabbitmq-server/commit/88dea053881b12ab33ab6232860350da2a1b95f9))
