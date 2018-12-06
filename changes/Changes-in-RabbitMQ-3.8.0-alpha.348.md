@@ -5,6 +5,7 @@
 Commits since `v3.8.0-beta.1`:
 
 * Update Ranch to 1.7.1 and Cowboy to 2.6.1 ([`723767e`](https://github.com/rabbitmq/rabbitmq-common/commit/723767ed67421e438235cec0eba1115a45d94750))
+* rabbit_backing_queue: extend is_duplicate callback return values ([`dded559`](https://github.com/rabbitmq/rabbitmq-common/commit/dded55906f81e42aeed235ef7d3cce44e19823b6))
 * Update Cowboy to 2.6 and Ranch to 1.7 ([`366bf57`](https://github.com/rabbitmq/rabbitmq-common/commit/366bf57a66134a3fd3ebfdfbb24ac8d8e075dc8c))
 * rabbitmq-run.mk: Fix stop-brokers with NODES > 1 ([`ec671a2`](https://github.com/rabbitmq/rabbitmq-common/commit/ec671a2e394b2fb82182b5bb0041a91722d90221))
 
@@ -12,6 +13,14 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Fix test to account for new event ([`e0ad5b09f`](https://github.com/rabbitmq/rabbitmq-server/commit/e0ad5b09f8aae9c84822018716d0ef32bd9cccce))
+* rabbit_channel: revert changes to IS_QUORUM macro ([`26c7dfba5`](https://github.com/rabbitmq/rabbitmq-server/commit/26c7dfba5b31118010256ebe79b1043e470ce452))
+* uncomment commented gc call ([`9d1cb932b`](https://github.com/rabbitmq/rabbitmq-server/commit/9d1cb932b066f8a8a0f375d8ba144540603b780e))
+* Better handle changing quorum queue leaders ([`ea0e192dc`](https://github.com/rabbitmq/rabbitmq-server/commit/ea0e192dc193add8bf4c1250fbe1c9b15b999d29))
+* Notify all enqueuers and consuers on leader change ([`a4c00475e`](https://github.com/rabbitmq/rabbitmq-server/commit/a4c00475eb6cf261ac7775244e518fc63ea8fa94))
+* rabbit_fifo: ensure credit is regained ([`735810edf`](https://github.com/rabbitmq/rabbitmq-server/commit/735810edf529605143fcc9b3544e1703f55b0d90))
+* Use correct key for recording quorum queue confirms ([`42e63f0e6`](https://github.com/rabbitmq/rabbitmq-server/commit/42e63f0e6f276ce88d1f674ce8895975d2ffb054))
+* Rename x-redelivery-count to x-delivery-count to align with AMQP1.0 ([`cd070eecc`](https://github.com/rabbitmq/rabbitmq-server/commit/cd070eecc2cab733a77ffeca27cf819d8789b87f))
 * Contributors are welcome on the mailing list ([`0e4e0ca3a`](https://github.com/rabbitmq/rabbitmq-server/commit/0e4e0ca3ac9dd5ce5f28f3b37f1ab01eb4938bb0))
 * README updates ([`60d5d1806`](https://github.com/rabbitmq/rabbitmq-server/commit/60d5d18062e6a046d84faff2ded9e830663d6282))
 * Optimise quorum_queue SUITE ([`812706707`](https://github.com/rabbitmq/rabbitmq-server/commit/812706707f300b735f22a56b7ff713cd20f4c7b9))
@@ -22,8 +31,11 @@ Commits since `v3.8.0-beta.1`:
 * Update rabbitmq.conf.example for #1784 ([`c7243b3db`](https://github.com/rabbitmq/rabbitmq-server/commit/c7243b3db636f5cbfc1084f6b76c071856c6f7e3))
 * Make it possible to configure kernel.inet_dist_listen_{min,max} via new style config ([`173a4395e`](https://github.com/rabbitmq/rabbitmq-server/commit/173a4395e3e335ddd8a037316cf6df822e9e2632))
 * Update rabbitmq-components.mk ([`b247f2ab1`](https://github.com/rabbitmq/rabbitmq-server/commit/b247f2ab1e478ff71c1d63c49de3474148ba5019))
+* Add x-redelivery-count header to quorum messages ([`9cd1e0dc4`](https://github.com/rabbitmq/rabbitmq-server/commit/9cd1e0dc4667ced9a401bdc4d2392eeaaab9edbe))
 * Correct argument order for -pa ([`6453c373a`](https://github.com/rabbitmq/rabbitmq-server/commit/6453c373a3d860eda067f8e2f8f22dbb4fd5040b))
 * Add method to set log level at runtime ([`7dfc3a6ba`](https://github.com/rabbitmq/rabbitmq-server/commit/7dfc3a6ba922bcd8d9a677db46b2f15f3e344b69))
+* rabbit_mirror_queue_master: is_duplicate drop duplicate messages ([`eb1b63664`](https://github.com/rabbitmq/rabbitmq-server/commit/eb1b636645bf5a02361ade0821c7c96e77ecf966))
+* rabbit_amqqueue_process: handle is_duplicate instructions ([`0cc04a105`](https://github.com/rabbitmq/rabbitmq-server/commit/0cc04a1054fdb064bcbfd17c0128728610835392))
 * Update rabbitmq-components.mk ([`0c7c7d960`](https://github.com/rabbitmq/rabbitmq-server/commit/0c7c7d960c8ca54b5b29c06d295acef0bc9f3c7a))
 * Report quorum queues memory usage in rabbit_vm ([`d1f38520d`](https://github.com/rabbitmq/rabbitmq-server/commit/d1f38520d6b8a985adb97aa3939e272eded764f6))
 * Garbage collect after vhost recovery ([`6d415049b`](https://github.com/rabbitmq/rabbitmq-server/commit/6d415049be776c442e0cee61bc4674bf1030b0f1))
@@ -304,6 +316,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Update rabbitmq-components.mk ([`588ad8f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/588ad8f24367f54ab8faa87cd002f37cc9fdedd0))
 * Update rabbitmq-components.mk ([`b52ff90`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b52ff90d3075c30c86cebd63aaed06fdd98ae6e0))
 * Update rabbitmq-components.mk ([`49c14ed`](https://github.com/rabbitmq/rabbitmq-server-release/commit/49c14ed8420085435a23f7163af389b38468f540))
 * Use ocf_attribute_target instead of crm_node ([`c587ba7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c587ba79eb3d01b66ead9ad99e0076bc28b0c4ff))
@@ -322,6 +335,7 @@ Commits since `v3.8.0-beta.1`:
 Commits since `v3.7.4`:
 
 * Update Ranch to 1.7.1 and Cowboy to 2.6.1 ([`723767e`](https://github.com/rabbitmq/rabbitmq-common/commit/723767ed67421e438235cec0eba1115a45d94750))
+* rabbit_backing_queue: extend is_duplicate callback return values ([`dded559`](https://github.com/rabbitmq/rabbitmq-common/commit/dded55906f81e42aeed235ef7d3cce44e19823b6))
 * Update Cowboy to 2.6 and Ranch to 1.7 ([`366bf57`](https://github.com/rabbitmq/rabbitmq-common/commit/366bf57a66134a3fd3ebfdfbb24ac8d8e075dc8c))
 * rabbitmq-run.mk: Fix stop-brokers with NODES > 1 ([`ec671a2`](https://github.com/rabbitmq/rabbitmq-common/commit/ec671a2e394b2fb82182b5bb0041a91722d90221))
 * rabbitmq-run.mk: Add AMQP and management TCP ports to `test_rabbitmq_config` ([`65867b1`](https://github.com/rabbitmq/rabbitmq-common/commit/65867b150e28d1f8240cfd9b9c9e22605d9ee881))
@@ -415,6 +429,14 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Fix test to account for new event ([`e0ad5b09f`](https://github.com/rabbitmq/rabbitmq-server/commit/e0ad5b09f8aae9c84822018716d0ef32bd9cccce))
+* rabbit_channel: revert changes to IS_QUORUM macro ([`26c7dfba5`](https://github.com/rabbitmq/rabbitmq-server/commit/26c7dfba5b31118010256ebe79b1043e470ce452))
+* uncomment commented gc call ([`9d1cb932b`](https://github.com/rabbitmq/rabbitmq-server/commit/9d1cb932b066f8a8a0f375d8ba144540603b780e))
+* Better handle changing quorum queue leaders ([`ea0e192dc`](https://github.com/rabbitmq/rabbitmq-server/commit/ea0e192dc193add8bf4c1250fbe1c9b15b999d29))
+* Notify all enqueuers and consuers on leader change ([`a4c00475e`](https://github.com/rabbitmq/rabbitmq-server/commit/a4c00475eb6cf261ac7775244e518fc63ea8fa94))
+* rabbit_fifo: ensure credit is regained ([`735810edf`](https://github.com/rabbitmq/rabbitmq-server/commit/735810edf529605143fcc9b3544e1703f55b0d90))
+* Use correct key for recording quorum queue confirms ([`42e63f0e6`](https://github.com/rabbitmq/rabbitmq-server/commit/42e63f0e6f276ce88d1f674ce8895975d2ffb054))
+* Rename x-redelivery-count to x-delivery-count to align with AMQP1.0 ([`cd070eecc`](https://github.com/rabbitmq/rabbitmq-server/commit/cd070eecc2cab733a77ffeca27cf819d8789b87f))
 * Contributors are welcome on the mailing list ([`0e4e0ca3a`](https://github.com/rabbitmq/rabbitmq-server/commit/0e4e0ca3ac9dd5ce5f28f3b37f1ab01eb4938bb0))
 * README updates ([`60d5d1806`](https://github.com/rabbitmq/rabbitmq-server/commit/60d5d18062e6a046d84faff2ded9e830663d6282))
 * Optimise quorum_queue SUITE ([`812706707`](https://github.com/rabbitmq/rabbitmq-server/commit/812706707f300b735f22a56b7ff713cd20f4c7b9))
@@ -425,8 +447,11 @@ Commits since `v3.7.4`:
 * Update rabbitmq.conf.example for #1784 ([`c7243b3db`](https://github.com/rabbitmq/rabbitmq-server/commit/c7243b3db636f5cbfc1084f6b76c071856c6f7e3))
 * Make it possible to configure kernel.inet_dist_listen_{min,max} via new style config ([`173a4395e`](https://github.com/rabbitmq/rabbitmq-server/commit/173a4395e3e335ddd8a037316cf6df822e9e2632))
 * Update rabbitmq-components.mk ([`b247f2ab1`](https://github.com/rabbitmq/rabbitmq-server/commit/b247f2ab1e478ff71c1d63c49de3474148ba5019))
+* Add x-redelivery-count header to quorum messages ([`9cd1e0dc4`](https://github.com/rabbitmq/rabbitmq-server/commit/9cd1e0dc4667ced9a401bdc4d2392eeaaab9edbe))
 * Correct argument order for -pa ([`6453c373a`](https://github.com/rabbitmq/rabbitmq-server/commit/6453c373a3d860eda067f8e2f8f22dbb4fd5040b))
 * Add method to set log level at runtime ([`7dfc3a6ba`](https://github.com/rabbitmq/rabbitmq-server/commit/7dfc3a6ba922bcd8d9a677db46b2f15f3e344b69))
+* rabbit_mirror_queue_master: is_duplicate drop duplicate messages ([`eb1b63664`](https://github.com/rabbitmq/rabbitmq-server/commit/eb1b636645bf5a02361ade0821c7c96e77ecf966))
+* rabbit_amqqueue_process: handle is_duplicate instructions ([`0cc04a105`](https://github.com/rabbitmq/rabbitmq-server/commit/0cc04a1054fdb064bcbfd17c0128728610835392))
 * Update rabbitmq-components.mk ([`0c7c7d960`](https://github.com/rabbitmq/rabbitmq-server/commit/0c7c7d960c8ca54b5b29c06d295acef0bc9f3c7a))
 * Report quorum queues memory usage in rabbit_vm ([`d1f38520d`](https://github.com/rabbitmq/rabbitmq-server/commit/d1f38520d6b8a985adb97aa3939e272eded764f6))
 * Garbage collect after vhost recovery ([`6d415049b`](https://github.com/rabbitmq/rabbitmq-server/commit/6d415049be776c442e0cee61bc4674bf1030b0f1))
@@ -2106,6 +2131,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`588ad8f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/588ad8f24367f54ab8faa87cd002f37cc9fdedd0))
 * Update rabbitmq-components.mk ([`b52ff90`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b52ff90d3075c30c86cebd63aaed06fdd98ae6e0))
 * Update rabbitmq-components.mk ([`49c14ed`](https://github.com/rabbitmq/rabbitmq-server-release/commit/49c14ed8420085435a23f7163af389b38468f540))
 * Use ocf_attribute_target instead of crm_node ([`c587ba7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c587ba79eb3d01b66ead9ad99e0076bc28b0c4ff))
