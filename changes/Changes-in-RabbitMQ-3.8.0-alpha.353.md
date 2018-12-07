@@ -17,6 +17,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Explain how man pages are generated ([`def0a53d8`](https://github.com/rabbitmq/rabbitmq-server/commit/def0a53d821e7c99a9b59c89e9bbcf1baf23f594))
 * Update rabbitmq-components.mk ([`f8f231e9d`](https://github.com/rabbitmq/rabbitmq-server/commit/f8f231e9d5d2412f65f00ea0b95e5ec6ae2ba538))
 * Minor improvements to test stability ([`f10083b48`](https://github.com/rabbitmq/rabbitmq-server/commit/f10083b4897fa4322fe85088199819c735e2516d))
 * Fix test to account for new event ([`e0ad5b09f`](https://github.com/rabbitmq/rabbitmq-server/commit/e0ad5b09f8aae9c84822018716d0ef32bd9cccce))
@@ -525,6 +526,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Explain how man pages are generated ([`def0a53d8`](https://github.com/rabbitmq/rabbitmq-server/commit/def0a53d821e7c99a9b59c89e9bbcf1baf23f594))
 * Update rabbitmq-components.mk ([`f8f231e9d`](https://github.com/rabbitmq/rabbitmq-server/commit/f8f231e9d5d2412f65f00ea0b95e5ec6ae2ba538))
 * Minor improvements to test stability ([`f10083b48`](https://github.com/rabbitmq/rabbitmq-server/commit/f10083b4897fa4322fe85088199819c735e2516d))
 * Fix test to account for new event ([`e0ad5b09f`](https://github.com/rabbitmq/rabbitmq-server/commit/e0ad5b09f8aae9c84822018716d0ef32bd9cccce))
