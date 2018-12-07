@@ -259,6 +259,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Take timeout case into account ([`b4d8ee17`](https://github.com/rabbitmq/rabbitmq-management/commit/b4d8ee1763e2dd86d903aa8685a63315ade54257))
 * Update rabbitmq-components.mk ([`ed556fad`](https://github.com/rabbitmq/rabbitmq-management/commit/ed556fad7344e55c9025b66296cde3702f5e9f36))
 * Update rabbitmq-components.mk ([`fa398ae7`](https://github.com/rabbitmq/rabbitmq-management/commit/fa398ae7001b46411ab299403dc3857766943f0b))
 * Update rabbitmq-components.mk ([`b09e559b`](https://github.com/rabbitmq/rabbitmq-management/commit/b09e559be23b5b21005e0cda52cb420e09f50b9f))
@@ -692,6 +693,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Take timeout case into account ([`b4d8ee17`](https://github.com/rabbitmq/rabbitmq-management/commit/b4d8ee1763e2dd86d903aa8685a63315ade54257))
 * Update rabbitmq-components.mk ([`ed556fad`](https://github.com/rabbitmq/rabbitmq-management/commit/ed556fad7344e55c9025b66296cde3702f5e9f36))
 * Update rabbitmq-components.mk ([`fa398ae7`](https://github.com/rabbitmq/rabbitmq-management/commit/fa398ae7001b46411ab299403dc3857766943f0b))
 * Update rabbitmq-components.mk ([`b09e559b`](https://github.com/rabbitmq/rabbitmq-management/commit/b09e559be23b5b21005e0cda52cb420e09f50b9f))
