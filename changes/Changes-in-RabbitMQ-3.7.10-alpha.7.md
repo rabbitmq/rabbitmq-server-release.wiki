@@ -17,6 +17,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Explain how man pages are generated ([`96e8c5039`](https://github.com/rabbitmq/rabbitmq-server/commit/96e8c5039018baf9008a456ec976909b938029df))
 * Use the built-in Ranch PROXY protocol support ([`d77e11531`](https://github.com/rabbitmq/rabbitmq-server/commit/d77e11531f8477d1662d6ed42e93c411e9203982))
 * Update rabbitmq-components.mk ([`076d1282f`](https://github.com/rabbitmq/rabbitmq-server/commit/076d1282f04bd11b6719ab82286f8a18993833d7))
 * Update rabbitmq-components.mk ([`7c36f2699`](https://github.com/rabbitmq/rabbitmq-server/commit/7c36f269962a4e75914c4109ccd7ae6cb184c04b))
@@ -449,6 +450,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Explain how man pages are generated ([`96e8c5039`](https://github.com/rabbitmq/rabbitmq-server/commit/96e8c5039018baf9008a456ec976909b938029df))
 * Use the built-in Ranch PROXY protocol support ([`d77e11531`](https://github.com/rabbitmq/rabbitmq-server/commit/d77e11531f8477d1662d6ed42e93c411e9203982))
 * Update rabbitmq-components.mk ([`076d1282f`](https://github.com/rabbitmq/rabbitmq-server/commit/076d1282f04bd11b6719ab82286f8a18993833d7))
 * Update rabbitmq-components.mk ([`7c36f2699`](https://github.com/rabbitmq/rabbitmq-server/commit/7c36f269962a4e75914c4109ccd7ae6cb184c04b))
