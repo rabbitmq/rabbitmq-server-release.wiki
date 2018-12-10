@@ -17,6 +17,9 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Add awk rule for new mandoc "Bd Bd-indent" class ([`907917d0a`](https://github.com/rabbitmq/rabbitmq-server/commit/907917d0a084a597dae38eb25a848628067a5f58))
+* Document new cli switches ([`124d1d0d5`](https://github.com/rabbitmq/rabbitmq-server/commit/124d1d0d54e8754199ebaeca993705af0013a6f0))
+* Add code to enforce deadline when getting channel info items. Standardize return value from info gen_server handler ([`f116fc10c`](https://github.com/rabbitmq/rabbitmq-server/commit/f116fc10caf0fd692ba5a3253c32736d66ec161b))
 * Explain how man pages are generated ([`96e8c5039`](https://github.com/rabbitmq/rabbitmq-server/commit/96e8c5039018baf9008a456ec976909b938029df))
 * Use the built-in Ranch PROXY protocol support ([`d77e11531`](https://github.com/rabbitmq/rabbitmq-server/commit/d77e11531f8477d1662d6ed42e93c411e9203982))
 * Update rabbitmq-components.mk ([`076d1282f`](https://github.com/rabbitmq/rabbitmq-server/commit/076d1282f04bd11b6719ab82286f8a18993833d7))
@@ -451,6 +454,9 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Add awk rule for new mandoc "Bd Bd-indent" class ([`907917d0a`](https://github.com/rabbitmq/rabbitmq-server/commit/907917d0a084a597dae38eb25a848628067a5f58))
+* Document new cli switches ([`124d1d0d5`](https://github.com/rabbitmq/rabbitmq-server/commit/124d1d0d54e8754199ebaeca993705af0013a6f0))
+* Add code to enforce deadline when getting channel info items. Standardize return value from info gen_server handler ([`f116fc10c`](https://github.com/rabbitmq/rabbitmq-server/commit/f116fc10caf0fd692ba5a3253c32736d66ec161b))
 * Explain how man pages are generated ([`96e8c5039`](https://github.com/rabbitmq/rabbitmq-server/commit/96e8c5039018baf9008a456ec976909b938029df))
 * Use the built-in Ranch PROXY protocol support ([`d77e11531`](https://github.com/rabbitmq/rabbitmq-server/commit/d77e11531f8477d1662d6ed42e93c411e9203982))
 * Update rabbitmq-components.mk ([`076d1282f`](https://github.com/rabbitmq/rabbitmq-server/commit/076d1282f04bd11b6719ab82286f8a18993833d7))
