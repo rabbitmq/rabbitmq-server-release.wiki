@@ -17,8 +17,14 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* rabbit_channel: Import `queue_fold()` from rabbit_misc ([`3800146d6`](https://github.com/rabbitmq/rabbitmq-server/commit/3800146d60244c006d21b0cb0c8f5dc3d0768b30))
+* Add awk rule for new mandoc "Bd Bd-indent" class ([`50dc4ec55`](https://github.com/rabbitmq/rabbitmq-server/commit/50dc4ec55c55190703a1b240eb82fa9a87e1d421))
+* Add rabbit_fifo snapshot property test ([`4fa8cc867`](https://github.com/rabbitmq/rabbitmq-server/commit/4fa8cc8678519bb2a618fff670b761858a2f3807))
 * Explain how man pages are generated ([`def0a53d8`](https://github.com/rabbitmq/rabbitmq-server/commit/def0a53d821e7c99a9b59c89e9bbcf1baf23f594))
+* Document new cli switches ([`eee0ba306`](https://github.com/rabbitmq/rabbitmq-server/commit/eee0ba3064d7427cfdb932669abfa7f388ab245e))
+* Add code to enforce deadline when getting channel info items. Standardize return value from info gen_server handler ([`61e33f6e1`](https://github.com/rabbitmq/rabbitmq-server/commit/61e33f6e15878d8742b53ee7e256548e31203c75))
 * Update rabbitmq-components.mk ([`f8f231e9d`](https://github.com/rabbitmq/rabbitmq-server/commit/f8f231e9d5d2412f65f00ea0b95e5ec6ae2ba538))
+* Replace a couple instances of queue with lqueue ([`19f3901df`](https://github.com/rabbitmq/rabbitmq-server/commit/19f3901df38384f626c2d355a8c4e6ad216ef6e3))
 * Minor improvements to test stability ([`f10083b48`](https://github.com/rabbitmq/rabbitmq-server/commit/f10083b4897fa4322fe85088199819c735e2516d))
 * Fix test to account for new event ([`e0ad5b09f`](https://github.com/rabbitmq/rabbitmq-server/commit/e0ad5b09f8aae9c84822018716d0ef32bd9cccce))
 * Compile ([`e4ede5916`](https://github.com/rabbitmq/rabbitmq-server/commit/e4ede5916799c33775d9db7eaed89c7d78dc50ec))
@@ -249,6 +255,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Take timeout case into account ([`39023dec`](https://github.com/rabbitmq/rabbitmq-management/commit/39023dec8a97768ea96bd2923cfd6112256b05b6))
 * Update rabbitmq-components.mk ([`3351ef17`](https://github.com/rabbitmq/rabbitmq-management/commit/3351ef1739cdddd2602419c41036880b8d00b9e2))
 * Update rabbitmq-components.mk ([`a62818cd`](https://github.com/rabbitmq/rabbitmq-management/commit/a62818cd6fea3d422dfd2c30789c579de70a8954))
 * Update rabbitmq-components.mk ([`2355999e`](https://github.com/rabbitmq/rabbitmq-management/commit/2355999e43d588fb8a1cfaa329858d0afc5b4302))
@@ -526,8 +533,14 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_channel: Import `queue_fold()` from rabbit_misc ([`3800146d6`](https://github.com/rabbitmq/rabbitmq-server/commit/3800146d60244c006d21b0cb0c8f5dc3d0768b30))
+* Add awk rule for new mandoc "Bd Bd-indent" class ([`50dc4ec55`](https://github.com/rabbitmq/rabbitmq-server/commit/50dc4ec55c55190703a1b240eb82fa9a87e1d421))
+* Add rabbit_fifo snapshot property test ([`4fa8cc867`](https://github.com/rabbitmq/rabbitmq-server/commit/4fa8cc8678519bb2a618fff670b761858a2f3807))
 * Explain how man pages are generated ([`def0a53d8`](https://github.com/rabbitmq/rabbitmq-server/commit/def0a53d821e7c99a9b59c89e9bbcf1baf23f594))
+* Document new cli switches ([`eee0ba306`](https://github.com/rabbitmq/rabbitmq-server/commit/eee0ba3064d7427cfdb932669abfa7f388ab245e))
+* Add code to enforce deadline when getting channel info items. Standardize return value from info gen_server handler ([`61e33f6e1`](https://github.com/rabbitmq/rabbitmq-server/commit/61e33f6e15878d8742b53ee7e256548e31203c75))
 * Update rabbitmq-components.mk ([`f8f231e9d`](https://github.com/rabbitmq/rabbitmq-server/commit/f8f231e9d5d2412f65f00ea0b95e5ec6ae2ba538))
+* Replace a couple instances of queue with lqueue ([`19f3901df`](https://github.com/rabbitmq/rabbitmq-server/commit/19f3901df38384f626c2d355a8c4e6ad216ef6e3))
 * Minor improvements to test stability ([`f10083b48`](https://github.com/rabbitmq/rabbitmq-server/commit/f10083b4897fa4322fe85088199819c735e2516d))
 * Fix test to account for new event ([`e0ad5b09f`](https://github.com/rabbitmq/rabbitmq-server/commit/e0ad5b09f8aae9c84822018716d0ef32bd9cccce))
 * Compile ([`e4ede5916`](https://github.com/rabbitmq/rabbitmq-server/commit/e4ede5916799c33775d9db7eaed89c7d78dc50ec))
@@ -1634,6 +1647,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Take timeout case into account ([`39023dec`](https://github.com/rabbitmq/rabbitmq-management/commit/39023dec8a97768ea96bd2923cfd6112256b05b6))
 * Update rabbitmq-components.mk ([`3351ef17`](https://github.com/rabbitmq/rabbitmq-management/commit/3351ef1739cdddd2602419c41036880b8d00b9e2))
 * Update rabbitmq-components.mk ([`a62818cd`](https://github.com/rabbitmq/rabbitmq-management/commit/a62818cd6fea3d422dfd2c30789c579de70a8954))
 * Update rabbitmq-components.mk ([`2355999e`](https://github.com/rabbitmq/rabbitmq-management/commit/2355999e43d588fb8a1cfaa329858d0afc5b4302))
