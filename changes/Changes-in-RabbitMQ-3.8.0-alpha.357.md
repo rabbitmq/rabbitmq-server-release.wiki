@@ -313,6 +313,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Add proxy_protocol flag to new configuration format ([`5fa8963`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5fa89637136c28b1f5ad35a71d953fec8d39f542))
 * Re-merge: oass on unwrapped socket here ([`34d7ffa`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/34d7ffa0c4c6215fb224552f7b5c907c2ab8dd01))
 * Compile ([`0797684`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/079768405781e14c6d84ce083c58e717f94eb3a4))
 * Correct a merge ([`010fec4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/010fec43aecb7e52b75efeaf84791c9456283c0b))
@@ -1945,6 +1946,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add proxy_protocol flag to new configuration format ([`5fa8963`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5fa89637136c28b1f5ad35a71d953fec8d39f542))
 * Re-merge: oass on unwrapped socket here ([`34d7ffa`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/34d7ffa0c4c6215fb224552f7b5c907c2ab8dd01))
 * Compile ([`0797684`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/079768405781e14c6d84ce083c58e717f94eb3a4))
 * Correct a merge ([`010fec4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/010fec43aecb7e52b75efeaf84791c9456283c0b))
