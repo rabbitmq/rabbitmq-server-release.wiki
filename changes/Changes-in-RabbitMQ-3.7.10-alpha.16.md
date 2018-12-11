@@ -164,6 +164,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Remove a duplicate control_throttle ([`4ee9ac2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4ee9ac2bb379a25144f4f8fa592cdb7510395844))
 * Allow giving the peer address directly for initial_state ([`b20496b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b20496b051941b2d02263368db10e672f41f52aa))
 * Use the built-in Ranch PROXY protocol support ([`d897f32`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d897f329f5e2f87f76f97b508a14bb284d3d84e3))
 * Update rabbitmq-components.mk ([`a538b08`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a538b08565249fa4d73ff820e1df53eaed9d845f))
@@ -321,6 +322,11 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Merge pull request #49 from rabbitmq/rabbitmq-web-mqtt-48 ([`bf08830`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bf0883099391ec5598ca68b252bf0c702b490868))
+* Bring web_mqtt.ssl.ip back in this test ([`4818eb8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4818eb8922aa4c88c2ed3ba867a34e731c7fe3f3))
+* Support more web_mqtt.ssl.* options, including cipher suites ([`a4646ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a4646ec1d5abd008513952eeb5f3ad7434b9927c))
+* Add settings to disable TCP and TLS listeners explicitly ([`9e7fce6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9e7fce60374d2a11ccd921a58dcfbc3f48fd6d65))
+* Add proxy_protocol flag to new configuration format ([`a5154b3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a5154b3869861131172cce47afe7b58a64f477bc))
 * Re-merge: oass on unwrapped socket here ([`ea4e2c0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ea4e2c0d73dc67a433b6206c7122b3ef81373288))
 * Compile ([`6ea7b24`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6ea7b240ff676cc1e527a72d495c6138e16a6d85))
 * Implement credits flow ([`e79e6e0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e79e6e0931ae9588b61826501c5f356a37ea6ffe))
@@ -348,6 +354,8 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Add settings to disable TCP and TLS listeners explicitly ([`43bd903`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/43bd9030f2fb3b9e955201b3cd31d83d19267d99))
+* Close STOMP connection on termination ([`f0d2b94`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f0d2b943c5b6933e89d3da72ac136e8ca522b76e))
 * Merge pull request #99 from rabbitmq/proxy-protocol-in-new-style-config ([`52a797c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52a797c95d79b4ed8bff2b04ec660bfe6ff6c66c))
 * Add PROXY protocol support ([`19dff72`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/19dff723a23d96bf0f0eea5186124b1168ffc0cf))
 * Update rabbitmq-components.mk ([`1785bd6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1785bd67711eb0a2740b3f698acc5da60ab34c94))
@@ -605,6 +613,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Remove a duplicate control_throttle ([`4ee9ac2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4ee9ac2bb379a25144f4f8fa592cdb7510395844))
 * Allow giving the peer address directly for initial_state ([`b20496b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b20496b051941b2d02263368db10e672f41f52aa))
 * Use the built-in Ranch PROXY protocol support ([`d897f32`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d897f329f5e2f87f76f97b508a14bb284d3d84e3))
 * Update rabbitmq-components.mk ([`a538b08`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a538b08565249fa4d73ff820e1df53eaed9d845f))
@@ -762,6 +771,11 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Merge pull request #49 from rabbitmq/rabbitmq-web-mqtt-48 ([`bf08830`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bf0883099391ec5598ca68b252bf0c702b490868))
+* Bring web_mqtt.ssl.ip back in this test ([`4818eb8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4818eb8922aa4c88c2ed3ba867a34e731c7fe3f3))
+* Support more web_mqtt.ssl.* options, including cipher suites ([`a4646ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a4646ec1d5abd008513952eeb5f3ad7434b9927c))
+* Add settings to disable TCP and TLS listeners explicitly ([`9e7fce6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9e7fce60374d2a11ccd921a58dcfbc3f48fd6d65))
+* Add proxy_protocol flag to new configuration format ([`a5154b3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a5154b3869861131172cce47afe7b58a64f477bc))
 * Re-merge: oass on unwrapped socket here ([`ea4e2c0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ea4e2c0d73dc67a433b6206c7122b3ef81373288))
 * Compile ([`6ea7b24`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6ea7b240ff676cc1e527a72d495c6138e16a6d85))
 * Implement credits flow ([`e79e6e0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e79e6e0931ae9588b61826501c5f356a37ea6ffe))
@@ -789,6 +803,8 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Add settings to disable TCP and TLS listeners explicitly ([`43bd903`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/43bd9030f2fb3b9e955201b3cd31d83d19267d99))
+* Close STOMP connection on termination ([`f0d2b94`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f0d2b943c5b6933e89d3da72ac136e8ca522b76e))
 * Merge pull request #99 from rabbitmq/proxy-protocol-in-new-style-config ([`52a797c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52a797c95d79b4ed8bff2b04ec660bfe6ff6c66c))
 * Add PROXY protocol support ([`19dff72`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/19dff723a23d96bf0f0eea5186124b1168ffc0cf))
 * Update rabbitmq-components.mk ([`1785bd6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1785bd67711eb0a2740b3f698acc5da60ab34c94))
