@@ -4,6 +4,9 @@
 
 Commits since `v3.7.9`:
 
+* Stop microstate accounting after sampling ([`57eeaa4`](https://github.com/rabbitmq/rabbitmq-common/commit/57eeaa433ff44a4a62a8b7a27b0426ad4d7ff51e))
+* Introduce rabbit_runtime ([`78e0a8e`](https://github.com/rabbitmq/rabbitmq-common/commit/78e0a8e38470fea1b68a8e817cc12f690dfa892a))
+* rabbitmq-hexpm.mk: Switch to hexpm-cli 0.2.0 ([`9e52134`](https://github.com/rabbitmq/rabbitmq-common/commit/9e5213456c388c9555fa2e2bd958180d945796aa))
 * Add a macro to identify processes in Looking Glass ([`4d517e2`](https://github.com/rabbitmq/rabbitmq-common/commit/4d517e239f26bac7490a5ac4b36b23bc0d9e3e59))
 * Support rabbit_proxy_socket tuples in rabbit_net:getstat/2 ([`4154987`](https://github.com/rabbitmq/rabbitmq-common/commit/41549878a3030ce534bdc4fa94c3fa6e8168fc57))
 * Use the built-in Ranch PROXY protocol support ([`fd50f08`](https://github.com/rabbitmq/rabbitmq-common/commit/fd50f08d5a87f3908ec2c373096ae583d72ba93f))
@@ -345,6 +348,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Merge pull request #99 from rabbitmq/proxy-protocol-in-new-style-config ([`52a797c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52a797c95d79b4ed8bff2b04ec660bfe6ff6c66c))
 * Add PROXY protocol support ([`19dff72`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/19dff723a23d96bf0f0eea5186124b1168ffc0cf))
 * Update rabbitmq-components.mk ([`1785bd6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1785bd67711eb0a2740b3f698acc5da60ab34c94))
 * Update rabbitmq-components.mk ([`7ed3319`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7ed33191e19a41b0dbde6214a80ed6d55039a73b))
@@ -441,6 +445,9 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Stop microstate accounting after sampling ([`57eeaa4`](https://github.com/rabbitmq/rabbitmq-common/commit/57eeaa433ff44a4a62a8b7a27b0426ad4d7ff51e))
+* Introduce rabbit_runtime ([`78e0a8e`](https://github.com/rabbitmq/rabbitmq-common/commit/78e0a8e38470fea1b68a8e817cc12f690dfa892a))
+* rabbitmq-hexpm.mk: Switch to hexpm-cli 0.2.0 ([`9e52134`](https://github.com/rabbitmq/rabbitmq-common/commit/9e5213456c388c9555fa2e2bd958180d945796aa))
 * Add a macro to identify processes in Looking Glass ([`4d517e2`](https://github.com/rabbitmq/rabbitmq-common/commit/4d517e239f26bac7490a5ac4b36b23bc0d9e3e59))
 * Support rabbit_proxy_socket tuples in rabbit_net:getstat/2 ([`4154987`](https://github.com/rabbitmq/rabbitmq-common/commit/41549878a3030ce534bdc4fa94c3fa6e8168fc57))
 * Use the built-in Ranch PROXY protocol support ([`fd50f08`](https://github.com/rabbitmq/rabbitmq-common/commit/fd50f08d5a87f3908ec2c373096ae583d72ba93f))
@@ -782,6 +789,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Merge pull request #99 from rabbitmq/proxy-protocol-in-new-style-config ([`52a797c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52a797c95d79b4ed8bff2b04ec660bfe6ff6c66c))
 * Add PROXY protocol support ([`19dff72`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/19dff723a23d96bf0f0eea5186124b1168ffc0cf))
 * Update rabbitmq-components.mk ([`1785bd6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1785bd67711eb0a2740b3f698acc5da60ab34c94))
 * Update rabbitmq-components.mk ([`7ed3319`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7ed33191e19a41b0dbde6214a80ed6d55039a73b))
