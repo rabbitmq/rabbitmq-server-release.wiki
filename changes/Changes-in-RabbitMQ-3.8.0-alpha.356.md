@@ -4,8 +4,10 @@
 
 Commits since `v3.8.0-beta.1`:
 
+* Stop microstate accounting after sampling ([`3e50d68`](https://github.com/rabbitmq/rabbitmq-common/commit/3e50d685152d5c8a6861a0dd013fefd5844f00ec))
 * rabbitmq-hexpm.mk: Switch to hexpm-cli 0.2.0 ([`974d8c4`](https://github.com/rabbitmq/rabbitmq-common/commit/974d8c4a0768109944273980c8d56dd510cc6b3a))
 * rabbitmq-components.mk: remove SockJS, rabbitmq_clusterer, rabbitmq_management_visualiser ([`a7b2cf7`](https://github.com/rabbitmq/rabbitmq-common/commit/a7b2cf702bfe0f5f351cbb0f39af6162e93d2840))
+* Introduce rabbit_runtime ([`af04d72`](https://github.com/rabbitmq/rabbitmq-common/commit/af04d72cd31dbed4b523bd3a999e362b72cdffdb))
 * Support rabbit_proxy_socket tuples in rabbit_net:getstat/2 ([`0c50525`](https://github.com/rabbitmq/rabbitmq-common/commit/0c505250a91962a8048a950450e1ca5b68a39b51))
 * Use the built-in Ranch PROXY protocol support ([`560b58c`](https://github.com/rabbitmq/rabbitmq-common/commit/560b58ca2aea2fc4b12908fe6a5dcc67d1ac49a3))
 * Update Ranch to 1.7.1 and Cowboy to 2.6.1 ([`723767e`](https://github.com/rabbitmq/rabbitmq-common/commit/723767ed67421e438235cec0eba1115a45d94750))
@@ -338,6 +340,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* New style config: support proxy protocol ([`c283d35`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c283d35b138e85c329c13ee101e170c2f978614c))
 * Update rabbitmq-components.mk ([`d4a8111`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d4a811112438b879ba14ea869844c7fbcbbdc629))
 * Update rabbitmq-components.mk ([`d532cb2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d532cb20309a84e4a3cc99647f4ef4e1e2311f39))
 * Add PROXY protocol support ([`86edba9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/86edba945c2a2e03a4f0b7a9d49561b4a1aaaeb1))
@@ -434,8 +437,10 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.7.4`:
 
+* Stop microstate accounting after sampling ([`3e50d68`](https://github.com/rabbitmq/rabbitmq-common/commit/3e50d685152d5c8a6861a0dd013fefd5844f00ec))
 * rabbitmq-hexpm.mk: Switch to hexpm-cli 0.2.0 ([`974d8c4`](https://github.com/rabbitmq/rabbitmq-common/commit/974d8c4a0768109944273980c8d56dd510cc6b3a))
 * rabbitmq-components.mk: remove SockJS, rabbitmq_clusterer, rabbitmq_management_visualiser ([`a7b2cf7`](https://github.com/rabbitmq/rabbitmq-common/commit/a7b2cf702bfe0f5f351cbb0f39af6162e93d2840))
+* Introduce rabbit_runtime ([`af04d72`](https://github.com/rabbitmq/rabbitmq-common/commit/af04d72cd31dbed4b523bd3a999e362b72cdffdb))
 * Support rabbit_proxy_socket tuples in rabbit_net:getstat/2 ([`0c50525`](https://github.com/rabbitmq/rabbitmq-common/commit/0c505250a91962a8048a950450e1ca5b68a39b51))
 * Use the built-in Ranch PROXY protocol support ([`560b58c`](https://github.com/rabbitmq/rabbitmq-common/commit/560b58ca2aea2fc4b12908fe6a5dcc67d1ac49a3))
 * Update Ranch to 1.7.1 and Cowboy to 2.6.1 ([`723767e`](https://github.com/rabbitmq/rabbitmq-common/commit/723767ed67421e438235cec0eba1115a45d94750))
@@ -2009,6 +2014,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* New style config: support proxy protocol ([`c283d35`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c283d35b138e85c329c13ee101e170c2f978614c))
 * Update rabbitmq-components.mk ([`d4a8111`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d4a811112438b879ba14ea869844c7fbcbbdc629))
 * Update rabbitmq-components.mk ([`d532cb2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d532cb20309a84e4a3cc99647f4ef4e1e2311f39))
 * Add PROXY protocol support ([`86edba9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/86edba945c2a2e03a4f0b7a9d49561b4a1aaaeb1))
