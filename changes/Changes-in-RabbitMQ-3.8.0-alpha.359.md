@@ -314,6 +314,7 @@ Commits since `v3.8.0-beta.1`:
 Commits since `v3.8.0-beta.1`:
 
 * Add proxy_protocol flag to new configuration format ([`5fa8963`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5fa89637136c28b1f5ad35a71d953fec8d39f542))
+* Add settings to disable TCP and TLS listeners explicitly ([`62ad1f1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/62ad1f1015619eac974372ac60dcffa5a870f9ab))
 * Re-merge: oass on unwrapped socket here ([`34d7ffa`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/34d7ffa0c4c6215fb224552f7b5c907c2ab8dd01))
 * Compile ([`0797684`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/079768405781e14c6d84ce083c58e717f94eb3a4))
 * Correct a merge ([`010fec4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/010fec43aecb7e52b75efeaf84791c9456283c0b))
@@ -341,6 +342,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Close STOMP connection on termination ([`92686ab`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/92686ab5ac321224b9a141d6e2677aa237f0b082))
 * New style config: support proxy protocol ([`c283d35`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c283d35b138e85c329c13ee101e170c2f978614c))
 * Update rabbitmq-components.mk ([`d4a8111`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d4a811112438b879ba14ea869844c7fbcbbdc629))
 * Update rabbitmq-components.mk ([`d532cb2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d532cb20309a84e4a3cc99647f4ef4e1e2311f39))
@@ -1947,6 +1949,7 @@ Commits since `v3.7.0`:
 Commits since `v3.7.0`:
 
 * Add proxy_protocol flag to new configuration format ([`5fa8963`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5fa89637136c28b1f5ad35a71d953fec8d39f542))
+* Add settings to disable TCP and TLS listeners explicitly ([`62ad1f1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/62ad1f1015619eac974372ac60dcffa5a870f9ab))
 * Re-merge: oass on unwrapped socket here ([`34d7ffa`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/34d7ffa0c4c6215fb224552f7b5c907c2ab8dd01))
 * Compile ([`0797684`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/079768405781e14c6d84ce083c58e717f94eb3a4))
 * Correct a merge ([`010fec4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/010fec43aecb7e52b75efeaf84791c9456283c0b))
@@ -2016,6 +2019,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Close STOMP connection on termination ([`92686ab`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/92686ab5ac321224b9a141d6e2677aa237f0b082))
 * New style config: support proxy protocol ([`c283d35`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c283d35b138e85c329c13ee101e170c2f978614c))
 * Update rabbitmq-components.mk ([`d4a8111`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d4a811112438b879ba14ea869844c7fbcbbdc629))
 * Update rabbitmq-components.mk ([`d532cb2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d532cb20309a84e4a3cc99647f4ef4e1e2311f39))
