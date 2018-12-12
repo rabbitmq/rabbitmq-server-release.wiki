@@ -320,6 +320,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Fix port in schema ([`b23718a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b23718a719c74d566c33881b03b3fb3e4b12a06f))
+* Make sure a TCP listener is started by default ([`8f389ed`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8f389edbad8ed650b142bd20d5327435f462ac53))
 * Support web_mqtt.ssl.listener combined with other web_mqtt.ssl.* settings ([`cf27406`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf27406e52115c32d2289525dc4c651dcf631e1e))
 * Add proxy_protocol flag to new configuration format ([`5fa8963`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5fa89637136c28b1f5ad35a71d953fec8d39f542))
 * Bring web_mqtt.ssl.ip back in this test ([`86cb675`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/86cb67501960ec7e10881c9a8e5fa8faadcc6a04))
@@ -352,6 +354,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Make sure a TCP listener is started by default ([`a8916eb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a8916eb98f131c550aebf0834c3357fa02d8bc66))
 * Support web_stomp.ssl.listener combined with other web_stomp.ssl.* settings ([`955805c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/955805ca051917e0c2848ad379f4c0f340e6ba6d))
 * Add settings to disable TCP and TLS listeners explicitly ([`cc1a5a8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cc1a5a80e6e2566118aa629717940644f2d0f64f))
 * Close STOMP connection on termination ([`92686ab`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/92686ab5ac321224b9a141d6e2677aa237f0b082))
@@ -1968,6 +1971,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fix port in schema ([`b23718a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b23718a719c74d566c33881b03b3fb3e4b12a06f))
+* Make sure a TCP listener is started by default ([`8f389ed`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8f389edbad8ed650b142bd20d5327435f462ac53))
 * Support web_mqtt.ssl.listener combined with other web_mqtt.ssl.* settings ([`cf27406`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf27406e52115c32d2289525dc4c651dcf631e1e))
 * Add proxy_protocol flag to new configuration format ([`5fa8963`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5fa89637136c28b1f5ad35a71d953fec8d39f542))
 * Bring web_mqtt.ssl.ip back in this test ([`86cb675`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/86cb67501960ec7e10881c9a8e5fa8faadcc6a04))
@@ -2042,6 +2047,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Make sure a TCP listener is started by default ([`a8916eb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a8916eb98f131c550aebf0834c3357fa02d8bc66))
 * Support web_stomp.ssl.listener combined with other web_stomp.ssl.* settings ([`955805c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/955805ca051917e0c2848ad379f4c0f340e6ba6d))
 * Add settings to disable TCP and TLS listeners explicitly ([`cc1a5a8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cc1a5a80e6e2566118aa629717940644f2d0f64f))
 * Close STOMP connection on termination ([`92686ab`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/92686ab5ac321224b9a141d6e2677aa237f0b082))
