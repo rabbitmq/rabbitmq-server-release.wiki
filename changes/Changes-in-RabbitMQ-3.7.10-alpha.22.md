@@ -4,6 +4,7 @@
 
 Commits since `v3.7.9`:
 
+* Remove a macro related to the removed truncate module ([`5235b75`](https://github.com/rabbitmq/rabbitmq-common/commit/5235b752bad24f8a7dbbcfa54c20c1163576b91a))
 * Stop microstate accounting after sampling ([`57eeaa4`](https://github.com/rabbitmq/rabbitmq-common/commit/57eeaa433ff44a4a62a8b7a27b0426ad4d7ff51e))
 * Introduce rabbit_runtime ([`78e0a8e`](https://github.com/rabbitmq/rabbitmq-common/commit/78e0a8e38470fea1b68a8e817cc12f690dfa892a))
 * rabbitmq-hexpm.mk: Switch to hexpm-cli 0.2.0 ([`9e52134`](https://github.com/rabbitmq/rabbitmq-common/commit/9e5213456c388c9555fa2e2bd958180d945796aa))
@@ -20,6 +21,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Remove the unused truncate module ([`795141ab6`](https://github.com/rabbitmq/rabbitmq-server/commit/795141ab6a5c10607aa9ab59c44f133e17af52bb))
 * Add awk rule for new mandoc "Bd Bd-indent" class ([`907917d0a`](https://github.com/rabbitmq/rabbitmq-server/commit/907917d0a084a597dae38eb25a848628067a5f58))
 * Document new cli switches ([`124d1d0d5`](https://github.com/rabbitmq/rabbitmq-server/commit/124d1d0d54e8754199ebaeca993705af0013a6f0))
 * Add code to enforce deadline when getting channel info items. Standardize return value from info gen_server handler ([`f116fc10c`](https://github.com/rabbitmq/rabbitmq-server/commit/f116fc10caf0fd692ba5a3253c32736d66ec161b))
@@ -322,6 +324,8 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Merge pull request #51 from rabbitmq/lrb-fix-schema-port ([`db011d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/db011d34b05d6fd41f88ba75129a6b44fa2dc0b4))
+* Make sure a TCP listener is started by default ([`af3ba59`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/af3ba59ab28e7518b341cc8028360a736f75595b))
 * Merge pull request #49 from rabbitmq/rabbitmq-web-mqtt-48 ([`bf08830`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bf0883099391ec5598ca68b252bf0c702b490868))
 * Bring web_mqtt.ssl.ip back in this test ([`4818eb8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4818eb8922aa4c88c2ed3ba867a34e731c7fe3f3))
 * Support more web_mqtt.ssl.* options, including cipher suites ([`a4646ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a4646ec1d5abd008513952eeb5f3ad7434b9927c))
@@ -354,6 +358,9 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Make sure a TCP listener is started by default ([`03bbcc1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/03bbcc149708e3a094fc5ea2c56b94be82ba0690))
+* Merge pull request #106 from rabbitmq/rabbitmq-web-stomp-104 ([`eeadf77`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/eeadf770315020852ca0826950f9013599f23351))
+* Support more web_stomp.ssl.* options, including cipher suites ([`7f77afb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7f77afb45382b423c139ac583d52092b26674395))
 * Add settings to disable TCP and TLS listeners explicitly ([`43bd903`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/43bd9030f2fb3b9e955201b3cd31d83d19267d99))
 * Close STOMP connection on termination ([`f0d2b94`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f0d2b943c5b6933e89d3da72ac136e8ca522b76e))
 * Merge pull request #99 from rabbitmq/proxy-protocol-in-new-style-config ([`52a797c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52a797c95d79b4ed8bff2b04ec660bfe6ff6c66c))
@@ -453,6 +460,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Remove a macro related to the removed truncate module ([`5235b75`](https://github.com/rabbitmq/rabbitmq-common/commit/5235b752bad24f8a7dbbcfa54c20c1163576b91a))
 * Stop microstate accounting after sampling ([`57eeaa4`](https://github.com/rabbitmq/rabbitmq-common/commit/57eeaa433ff44a4a62a8b7a27b0426ad4d7ff51e))
 * Introduce rabbit_runtime ([`78e0a8e`](https://github.com/rabbitmq/rabbitmq-common/commit/78e0a8e38470fea1b68a8e817cc12f690dfa892a))
 * rabbitmq-hexpm.mk: Switch to hexpm-cli 0.2.0 ([`9e52134`](https://github.com/rabbitmq/rabbitmq-common/commit/9e5213456c388c9555fa2e2bd958180d945796aa))
@@ -469,6 +477,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Remove the unused truncate module ([`795141ab6`](https://github.com/rabbitmq/rabbitmq-server/commit/795141ab6a5c10607aa9ab59c44f133e17af52bb))
 * Add awk rule for new mandoc "Bd Bd-indent" class ([`907917d0a`](https://github.com/rabbitmq/rabbitmq-server/commit/907917d0a084a597dae38eb25a848628067a5f58))
 * Document new cli switches ([`124d1d0d5`](https://github.com/rabbitmq/rabbitmq-server/commit/124d1d0d54e8754199ebaeca993705af0013a6f0))
 * Add code to enforce deadline when getting channel info items. Standardize return value from info gen_server handler ([`f116fc10c`](https://github.com/rabbitmq/rabbitmq-server/commit/f116fc10caf0fd692ba5a3253c32736d66ec161b))
@@ -771,6 +780,8 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Merge pull request #51 from rabbitmq/lrb-fix-schema-port ([`db011d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/db011d34b05d6fd41f88ba75129a6b44fa2dc0b4))
+* Make sure a TCP listener is started by default ([`af3ba59`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/af3ba59ab28e7518b341cc8028360a736f75595b))
 * Merge pull request #49 from rabbitmq/rabbitmq-web-mqtt-48 ([`bf08830`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bf0883099391ec5598ca68b252bf0c702b490868))
 * Bring web_mqtt.ssl.ip back in this test ([`4818eb8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4818eb8922aa4c88c2ed3ba867a34e731c7fe3f3))
 * Support more web_mqtt.ssl.* options, including cipher suites ([`a4646ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a4646ec1d5abd008513952eeb5f3ad7434b9927c))
@@ -803,6 +814,9 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Make sure a TCP listener is started by default ([`03bbcc1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/03bbcc149708e3a094fc5ea2c56b94be82ba0690))
+* Merge pull request #106 from rabbitmq/rabbitmq-web-stomp-104 ([`eeadf77`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/eeadf770315020852ca0826950f9013599f23351))
+* Support more web_stomp.ssl.* options, including cipher suites ([`7f77afb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7f77afb45382b423c139ac583d52092b26674395))
 * Add settings to disable TCP and TLS listeners explicitly ([`43bd903`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/43bd9030f2fb3b9e955201b3cd31d83d19267d99))
 * Close STOMP connection on termination ([`f0d2b94`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f0d2b943c5b6933e89d3da72ac136e8ca522b76e))
 * Merge pull request #99 from rabbitmq/proxy-protocol-in-new-style-config ([`52a797c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52a797c95d79b4ed8bff2b04ec660bfe6ff6c66c))
