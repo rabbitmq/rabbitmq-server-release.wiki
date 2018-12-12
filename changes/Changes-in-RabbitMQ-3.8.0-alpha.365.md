@@ -25,8 +25,11 @@ Commits since `v3.8.0-beta.1`:
 * Explain how man pages are generated ([`def0a53d8`](https://github.com/rabbitmq/rabbitmq-server/commit/def0a53d821e7c99a9b59c89e9bbcf1baf23f594))
 * Document new cli switches ([`eee0ba306`](https://github.com/rabbitmq/rabbitmq-server/commit/eee0ba3064d7427cfdb932669abfa7f388ab245e))
 * Add code to enforce deadline when getting channel info items. Standardize return value from info gen_server handler ([`61e33f6e1`](https://github.com/rabbitmq/rabbitmq-server/commit/61e33f6e15878d8742b53ee7e256548e31203c75))
+* Ignore error when dead letter exchange cannot be found ([`badf8590e`](https://github.com/rabbitmq/rabbitmq-server/commit/badf8590eeaa5e1e91da17505247d6d32c0260a6))
 * Update rabbitmq-components.mk ([`f8f231e9d`](https://github.com/rabbitmq/rabbitmq-server/commit/f8f231e9d5d2412f65f00ea0b95e5ec6ae2ba538))
+* Log a warning if dead letter exchange cannot be found ([`d07cccc62`](https://github.com/rabbitmq/rabbitmq-server/commit/d07cccc623116047ed5e230c6543a97ad5de2e6e))
 * Replace a couple instances of queue with lqueue ([`19f3901df`](https://github.com/rabbitmq/rabbitmq-server/commit/19f3901df38384f626c2d355a8c4e6ad216ef6e3))
+* Roll wal on memory alarm ([`7aea7f86b`](https://github.com/rabbitmq/rabbitmq-server/commit/7aea7f86b9eebd0036a2b1e9f092ac08d3cb2015))
 * Minor improvements to test stability ([`f10083b48`](https://github.com/rabbitmq/rabbitmq-server/commit/f10083b4897fa4322fe85088199819c735e2516d))
 * Fix test to account for new event ([`e0ad5b09f`](https://github.com/rabbitmq/rabbitmq-server/commit/e0ad5b09f8aae9c84822018716d0ef32bd9cccce))
 * Compile ([`e4ede5916`](https://github.com/rabbitmq/rabbitmq-server/commit/e4ede5916799c33775d9db7eaed89c7d78dc50ec))
@@ -173,6 +176,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Remove a duplicate control_throttle ([`1b0f3a1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1b0f3a13bcc7d7825a74316ce0b82c6dfb4b3354))
 * Update rabbitmq-components.mk ([`d24ebc1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d24ebc139942a8ab983cf99d5f4aad684a6b9865))
 * Allow giving the peer address directly for initial_state ([`62aeceb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/62aeceb343122fc190090938633aa67424e846f9))
 * Use the built-in Ranch PROXY protocol support ([`78b6742`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/78b6742aaae931726cb1b685b11e410a0e9b8bf7))
@@ -313,7 +317,10 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Support web_mqtt.ssl.listener combined with other web_mqtt.ssl.* settings ([`cf27406`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf27406e52115c32d2289525dc4c651dcf631e1e))
 * Add proxy_protocol flag to new configuration format ([`5fa8963`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5fa89637136c28b1f5ad35a71d953fec8d39f542))
+* Bring web_mqtt.ssl.ip back in this test ([`86cb675`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/86cb67501960ec7e10881c9a8e5fa8faadcc6a04))
+* Support more web_mqtt.ssl.* options, including cipher suites ([`d6a5f71`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d6a5f7178ab3c20992f4c908bbb99c817d77e405))
 * Add settings to disable TCP and TLS listeners explicitly ([`62ad1f1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/62ad1f1015619eac974372ac60dcffa5a870f9ab))
 * Re-merge: oass on unwrapped socket here ([`34d7ffa`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/34d7ffa0c4c6215fb224552f7b5c907c2ab8dd01))
 * Compile ([`0797684`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/079768405781e14c6d84ce083c58e717f94eb3a4))
@@ -342,7 +349,9 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Add settings to disable TCP and TLS listeners explicitly ([`cc1a5a8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cc1a5a80e6e2566118aa629717940644f2d0f64f))
 * Close STOMP connection on termination ([`92686ab`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/92686ab5ac321224b9a141d6e2677aa237f0b082))
+* Support more web_stomp.ssl.* options, including cipher suites ([`d55c273`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d55c27347ee6892ab1633feb3d1db6fdbfd8c5b6))
 * New style config: support proxy protocol ([`c283d35`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c283d35b138e85c329c13ee101e170c2f978614c))
 * Update rabbitmq-components.mk ([`d4a8111`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d4a811112438b879ba14ea869844c7fbcbbdc629))
 * Update rabbitmq-components.mk ([`d532cb2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d532cb20309a84e4a3cc99647f4ef4e1e2311f39))
@@ -547,8 +556,11 @@ Commits since `v3.7.4`:
 * Explain how man pages are generated ([`def0a53d8`](https://github.com/rabbitmq/rabbitmq-server/commit/def0a53d821e7c99a9b59c89e9bbcf1baf23f594))
 * Document new cli switches ([`eee0ba306`](https://github.com/rabbitmq/rabbitmq-server/commit/eee0ba3064d7427cfdb932669abfa7f388ab245e))
 * Add code to enforce deadline when getting channel info items. Standardize return value from info gen_server handler ([`61e33f6e1`](https://github.com/rabbitmq/rabbitmq-server/commit/61e33f6e15878d8742b53ee7e256548e31203c75))
+* Ignore error when dead letter exchange cannot be found ([`badf8590e`](https://github.com/rabbitmq/rabbitmq-server/commit/badf8590eeaa5e1e91da17505247d6d32c0260a6))
 * Update rabbitmq-components.mk ([`f8f231e9d`](https://github.com/rabbitmq/rabbitmq-server/commit/f8f231e9d5d2412f65f00ea0b95e5ec6ae2ba538))
+* Log a warning if dead letter exchange cannot be found ([`d07cccc62`](https://github.com/rabbitmq/rabbitmq-server/commit/d07cccc623116047ed5e230c6543a97ad5de2e6e))
 * Replace a couple instances of queue with lqueue ([`19f3901df`](https://github.com/rabbitmq/rabbitmq-server/commit/19f3901df38384f626c2d355a8c4e6ad216ef6e3))
+* Roll wal on memory alarm ([`7aea7f86b`](https://github.com/rabbitmq/rabbitmq-server/commit/7aea7f86b9eebd0036a2b1e9f092ac08d3cb2015))
 * Minor improvements to test stability ([`f10083b48`](https://github.com/rabbitmq/rabbitmq-server/commit/f10083b4897fa4322fe85088199819c735e2516d))
 * Fix test to account for new event ([`e0ad5b09f`](https://github.com/rabbitmq/rabbitmq-server/commit/e0ad5b09f8aae9c84822018716d0ef32bd9cccce))
 * Compile ([`e4ede5916`](https://github.com/rabbitmq/rabbitmq-server/commit/e4ede5916799c33775d9db7eaed89c7d78dc50ec))
@@ -1328,6 +1340,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Remove a duplicate control_throttle ([`1b0f3a1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1b0f3a13bcc7d7825a74316ce0b82c6dfb4b3354))
 * Update rabbitmq-components.mk ([`d24ebc1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d24ebc139942a8ab983cf99d5f4aad684a6b9865))
 * Allow giving the peer address directly for initial_state ([`62aeceb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/62aeceb343122fc190090938633aa67424e846f9))
 * Use the built-in Ranch PROXY protocol support ([`78b6742`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/78b6742aaae931726cb1b685b11e410a0e9b8bf7))
@@ -1948,7 +1961,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Support web_mqtt.ssl.listener combined with other web_mqtt.ssl.* settings ([`cf27406`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf27406e52115c32d2289525dc4c651dcf631e1e))
 * Add proxy_protocol flag to new configuration format ([`5fa8963`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5fa89637136c28b1f5ad35a71d953fec8d39f542))
+* Bring web_mqtt.ssl.ip back in this test ([`86cb675`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/86cb67501960ec7e10881c9a8e5fa8faadcc6a04))
+* Support more web_mqtt.ssl.* options, including cipher suites ([`d6a5f71`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d6a5f7178ab3c20992f4c908bbb99c817d77e405))
 * Add settings to disable TCP and TLS listeners explicitly ([`62ad1f1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/62ad1f1015619eac974372ac60dcffa5a870f9ab))
 * Re-merge: oass on unwrapped socket here ([`34d7ffa`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/34d7ffa0c4c6215fb224552f7b5c907c2ab8dd01))
 * Compile ([`0797684`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/079768405781e14c6d84ce083c58e717f94eb3a4))
@@ -2019,7 +2035,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add settings to disable TCP and TLS listeners explicitly ([`cc1a5a8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cc1a5a80e6e2566118aa629717940644f2d0f64f))
 * Close STOMP connection on termination ([`92686ab`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/92686ab5ac321224b9a141d6e2677aa237f0b082))
+* Support more web_stomp.ssl.* options, including cipher suites ([`d55c273`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d55c27347ee6892ab1633feb3d1db6fdbfd8c5b6))
 * New style config: support proxy protocol ([`c283d35`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c283d35b138e85c329c13ee101e170c2f978614c))
 * Update rabbitmq-components.mk ([`d4a8111`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d4a811112438b879ba14ea869844c7fbcbbdc629))
 * Update rabbitmq-components.mk ([`d532cb2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d532cb20309a84e4a3cc99647f4ef4e1e2311f39))
