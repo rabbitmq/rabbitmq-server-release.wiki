@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.1`:
 
+* Remove a macro related to the removed truncate module ([`8e1d3f1`](https://github.com/rabbitmq/rabbitmq-common/commit/8e1d3f103a2c29c0371f9be9541b51055087e2b8))
 * Stop microstate accounting after sampling ([`3e50d68`](https://github.com/rabbitmq/rabbitmq-common/commit/3e50d685152d5c8a6861a0dd013fefd5844f00ec))
 * rabbitmq-hexpm.mk: Switch to hexpm-cli 0.2.0 ([`974d8c4`](https://github.com/rabbitmq/rabbitmq-common/commit/974d8c4a0768109944273980c8d56dd510cc6b3a))
 * rabbitmq-components.mk: remove SockJS, rabbitmq_clusterer, rabbitmq_management_visualiser ([`a7b2cf7`](https://github.com/rabbitmq/rabbitmq-common/commit/a7b2cf702bfe0f5f351cbb0f39af6162e93d2840))
@@ -19,6 +20,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Remove the unused truncate module ([`32da1e50c`](https://github.com/rabbitmq/rabbitmq-server/commit/32da1e50c70849af3c7184ad87398e63266d1635))
 * rabbit_channel: Import `queue_fold()` from rabbit_misc ([`3800146d6`](https://github.com/rabbitmq/rabbitmq-server/commit/3800146d60244c006d21b0cb0c8f5dc3d0768b30))
 * Add awk rule for new mandoc "Bd Bd-indent" class ([`50dc4ec55`](https://github.com/rabbitmq/rabbitmq-server/commit/50dc4ec55c55190703a1b240eb82fa9a87e1d421))
 * Add rabbit_fifo snapshot property test ([`4fa8cc867`](https://github.com/rabbitmq/rabbitmq-server/commit/4fa8cc8678519bb2a618fff670b761858a2f3807))
@@ -261,6 +263,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Take mode into account before accessing queue variable ([`bb1f5b85`](https://github.com/rabbitmq/rabbitmq-management/commit/bb1f5b851706710d32dc151399225078287e7674))
 * Take timeout case into account ([`39023dec`](https://github.com/rabbitmq/rabbitmq-management/commit/39023dec8a97768ea96bd2923cfd6112256b05b6))
 * Update rabbitmq-components.mk ([`3351ef17`](https://github.com/rabbitmq/rabbitmq-management/commit/3351ef1739cdddd2602419c41036880b8d00b9e2))
 * Update rabbitmq-components.mk ([`a62818cd`](https://github.com/rabbitmq/rabbitmq-management/commit/a62818cd6fea3d422dfd2c30789c579de70a8954))
@@ -349,6 +352,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Support web_stomp.ssl.listener combined with other web_stomp.ssl.* settings ([`955805c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/955805ca051917e0c2848ad379f4c0f340e6ba6d))
 * Add settings to disable TCP and TLS listeners explicitly ([`cc1a5a8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cc1a5a80e6e2566118aa629717940644f2d0f64f))
 * Close STOMP connection on termination ([`92686ab`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/92686ab5ac321224b9a141d6e2677aa237f0b082))
 * Support more web_stomp.ssl.* options, including cipher suites ([`d55c273`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d55c27347ee6892ab1633feb3d1db6fdbfd8c5b6))
@@ -449,6 +453,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.7.4`:
 
+* Remove a macro related to the removed truncate module ([`8e1d3f1`](https://github.com/rabbitmq/rabbitmq-common/commit/8e1d3f103a2c29c0371f9be9541b51055087e2b8))
 * Stop microstate accounting after sampling ([`3e50d68`](https://github.com/rabbitmq/rabbitmq-common/commit/3e50d685152d5c8a6861a0dd013fefd5844f00ec))
 * rabbitmq-hexpm.mk: Switch to hexpm-cli 0.2.0 ([`974d8c4`](https://github.com/rabbitmq/rabbitmq-common/commit/974d8c4a0768109944273980c8d56dd510cc6b3a))
 * rabbitmq-components.mk: remove SockJS, rabbitmq_clusterer, rabbitmq_management_visualiser ([`a7b2cf7`](https://github.com/rabbitmq/rabbitmq-common/commit/a7b2cf702bfe0f5f351cbb0f39af6162e93d2840))
@@ -550,6 +555,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Remove the unused truncate module ([`32da1e50c`](https://github.com/rabbitmq/rabbitmq-server/commit/32da1e50c70849af3c7184ad87398e63266d1635))
 * rabbit_channel: Import `queue_fold()` from rabbit_misc ([`3800146d6`](https://github.com/rabbitmq/rabbitmq-server/commit/3800146d60244c006d21b0cb0c8f5dc3d0768b30))
 * Add awk rule for new mandoc "Bd Bd-indent" class ([`50dc4ec55`](https://github.com/rabbitmq/rabbitmq-server/commit/50dc4ec55c55190703a1b240eb82fa9a87e1d421))
 * Add rabbit_fifo snapshot property test ([`4fa8cc867`](https://github.com/rabbitmq/rabbitmq-server/commit/4fa8cc8678519bb2a618fff670b761858a2f3807))
@@ -1668,6 +1674,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Take mode into account before accessing queue variable ([`bb1f5b85`](https://github.com/rabbitmq/rabbitmq-management/commit/bb1f5b851706710d32dc151399225078287e7674))
 * Take timeout case into account ([`39023dec`](https://github.com/rabbitmq/rabbitmq-management/commit/39023dec8a97768ea96bd2923cfd6112256b05b6))
 * Update rabbitmq-components.mk ([`3351ef17`](https://github.com/rabbitmq/rabbitmq-management/commit/3351ef1739cdddd2602419c41036880b8d00b9e2))
 * Update rabbitmq-components.mk ([`a62818cd`](https://github.com/rabbitmq/rabbitmq-management/commit/a62818cd6fea3d422dfd2c30789c579de70a8954))
@@ -2035,6 +2042,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Support web_stomp.ssl.listener combined with other web_stomp.ssl.* settings ([`955805c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/955805ca051917e0c2848ad379f4c0f340e6ba6d))
 * Add settings to disable TCP and TLS listeners explicitly ([`cc1a5a8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cc1a5a80e6e2566118aa629717940644f2d0f64f))
 * Close STOMP connection on termination ([`92686ab`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/92686ab5ac321224b9a141d6e2677aa237f0b082))
 * Support more web_stomp.ssl.* options, including cipher suites ([`d55c273`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d55c27347ee6892ab1633feb3d1db6fdbfd8c5b6))
