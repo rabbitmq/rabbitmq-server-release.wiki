@@ -20,6 +20,9 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* fix rabbit_fifo SUITE ([`2376e9b46`](https://github.com/rabbitmq/rabbitmq-server/commit/2376e9b465c5bac53f388fc25e83265ddce95919))
+* Implement consumer listing for quorum queues ([`46b6c2f30`](https://github.com/rabbitmq/rabbitmq-server/commit/46b6c2f303846e218964857e033ee730cf87bd66))
+* Ensure quorum queue consumers are cleaned up ([`0a21df17d`](https://github.com/rabbitmq/rabbitmq-server/commit/0a21df17d97ead045bedd42bf2fd867687eeec17))
 * Remove the unused truncate module ([`32da1e50c`](https://github.com/rabbitmq/rabbitmq-server/commit/32da1e50c70849af3c7184ad87398e63266d1635))
 * rabbit_channel: Import `queue_fold()` from rabbit_misc ([`3800146d6`](https://github.com/rabbitmq/rabbitmq-server/commit/3800146d60244c006d21b0cb0c8f5dc3d0768b30))
 * Add awk rule for new mandoc "Bd Bd-indent" class ([`50dc4ec55`](https://github.com/rabbitmq/rabbitmq-server/commit/50dc4ec55c55190703a1b240eb82fa9a87e1d421))
@@ -558,6 +561,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* fix rabbit_fifo SUITE ([`2376e9b46`](https://github.com/rabbitmq/rabbitmq-server/commit/2376e9b465c5bac53f388fc25e83265ddce95919))
+* Implement consumer listing for quorum queues ([`46b6c2f30`](https://github.com/rabbitmq/rabbitmq-server/commit/46b6c2f303846e218964857e033ee730cf87bd66))
+* Ensure quorum queue consumers are cleaned up ([`0a21df17d`](https://github.com/rabbitmq/rabbitmq-server/commit/0a21df17d97ead045bedd42bf2fd867687eeec17))
 * Remove the unused truncate module ([`32da1e50c`](https://github.com/rabbitmq/rabbitmq-server/commit/32da1e50c70849af3c7184ad87398e63266d1635))
 * rabbit_channel: Import `queue_fold()` from rabbit_misc ([`3800146d6`](https://github.com/rabbitmq/rabbitmq-server/commit/3800146d60244c006d21b0cb0c8f5dc3d0768b30))
 * Add awk rule for new mandoc "Bd Bd-indent" class ([`50dc4ec55`](https://github.com/rabbitmq/rabbitmq-server/commit/50dc4ec55c55190703a1b240eb82fa9a87e1d421))
