@@ -20,6 +20,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Report message bytes in quorum queue stats ([`3676541e7`](https://github.com/rabbitmq/rabbitmq-server/commit/3676541e7a30b69333ea887450c8ddf6e3c3510d))
 * fix rabbit_fifo SUITE ([`2376e9b46`](https://github.com/rabbitmq/rabbitmq-server/commit/2376e9b465c5bac53f388fc25e83265ddce95919))
 * Implement consumer listing for quorum queues ([`46b6c2f30`](https://github.com/rabbitmq/rabbitmq-server/commit/46b6c2f303846e218964857e033ee730cf87bd66))
 * Ensure quorum queue consumers are cleaned up ([`0a21df17d`](https://github.com/rabbitmq/rabbitmq-server/commit/0a21df17d97ead045bedd42bf2fd867687eeec17))
@@ -561,6 +562,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Report message bytes in quorum queue stats ([`3676541e7`](https://github.com/rabbitmq/rabbitmq-server/commit/3676541e7a30b69333ea887450c8ddf6e3c3510d))
 * fix rabbit_fifo SUITE ([`2376e9b46`](https://github.com/rabbitmq/rabbitmq-server/commit/2376e9b465c5bac53f388fc25e83265ddce95919))
 * Implement consumer listing for quorum queues ([`46b6c2f30`](https://github.com/rabbitmq/rabbitmq-server/commit/46b6c2f303846e218964857e033ee730cf87bd66))
 * Ensure quorum queue consumers are cleaned up ([`0a21df17d`](https://github.com/rabbitmq/rabbitmq-server/commit/0a21df17d97ead045bedd42bf2fd867687eeec17))
