@@ -20,6 +20,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Simplify to basically removing the pattern match that crashes ([`0be4ac363`](https://github.com/rabbitmq/rabbitmq-server/commit/0be4ac363e5b65eeedfda89d4cb681dfb97e2c7f))
+* Take "true" case into consideration ([`2f88068b2`](https://github.com/rabbitmq/rabbitmq-server/commit/2f88068b273a3385e3fb818ec378bef3baa7e850))
 * Report message bytes in quorum queue stats ([`3676541e7`](https://github.com/rabbitmq/rabbitmq-server/commit/3676541e7a30b69333ea887450c8ddf6e3c3510d))
 * fix rabbit_fifo SUITE ([`2376e9b46`](https://github.com/rabbitmq/rabbitmq-server/commit/2376e9b465c5bac53f388fc25e83265ddce95919))
 * Implement consumer listing for quorum queues ([`46b6c2f30`](https://github.com/rabbitmq/rabbitmq-server/commit/46b6c2f303846e218964857e033ee730cf87bd66))
@@ -110,6 +112,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Update README.md ([`d0a0295`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d0a029586d0ea5d8b17692cb672b87781239bbbc))
 * Update rabbitmq-components.mk ([`75ccbf8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/75ccbf8b96ae0d6153e25350b7a84d138c9ea4dd))
 * Update rabbitmq-components.mk ([`5c60611`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c6061107940dcb338fcc25e39c358fb43bc3d67))
 * Update rabbitmq-components.mk ([`b5f6814`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b5f6814cf4d1d14e165a1d3a46c11a3764840ebb))
@@ -324,6 +327,12 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Remove debug tracing ([`6b95797`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6b95797efedbdc7c839ccfef861058ab88e3b25a))
+* Lower the timeout since it's expected here ([`c40ad88`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c40ad88cedea7a03bbe855a5048ece3ecfb12bae))
+* Squash a warning ([`5eee9ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5eee9ec1a57de8dc0692e200b9cd0d05a4ce3c17))
+* Integration tests for #52 ([`fc054e4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fc054e4bbac39c170ab365184233cb1baa5d1b77))
+* Last Will is now sent in terminate/2 ([`067faef`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/067faefa8cda9dd955afd8c057e89c81234dcdde))
+* Send will on client's ungraceful disconnect ([`b41d84f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b41d84ff4e93f83c698044e0bce1050bbd2bae49))
 * Fix port in schema ([`b23718a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b23718a719c74d566c33881b03b3fb3e4b12a06f))
 * Make sure a TCP listener is started by default ([`8f389ed`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8f389edbad8ed650b142bd20d5327435f462ac53))
 * Support web_mqtt.ssl.listener combined with other web_mqtt.ssl.* settings ([`cf27406`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf27406e52115c32d2289525dc4c651dcf631e1e))
@@ -562,6 +571,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Simplify to basically removing the pattern match that crashes ([`0be4ac363`](https://github.com/rabbitmq/rabbitmq-server/commit/0be4ac363e5b65eeedfda89d4cb681dfb97e2c7f))
+* Take "true" case into consideration ([`2f88068b2`](https://github.com/rabbitmq/rabbitmq-server/commit/2f88068b273a3385e3fb818ec378bef3baa7e850))
 * Report message bytes in quorum queue stats ([`3676541e7`](https://github.com/rabbitmq/rabbitmq-server/commit/3676541e7a30b69333ea887450c8ddf6e3c3510d))
 * fix rabbit_fifo SUITE ([`2376e9b46`](https://github.com/rabbitmq/rabbitmq-server/commit/2376e9b465c5bac53f388fc25e83265ddce95919))
 * Implement consumer listing for quorum queues ([`46b6c2f30`](https://github.com/rabbitmq/rabbitmq-server/commit/46b6c2f303846e218964857e033ee730cf87bd66))
@@ -999,6 +1010,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update README.md ([`d0a0295`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d0a029586d0ea5d8b17692cb672b87781239bbbc))
 * Update rabbitmq-components.mk ([`75ccbf8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/75ccbf8b96ae0d6153e25350b7a84d138c9ea4dd))
 * Update rabbitmq-components.mk ([`5c60611`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5c6061107940dcb338fcc25e39c358fb43bc3d67))
 * Update rabbitmq-components.mk ([`b5f6814`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b5f6814cf4d1d14e165a1d3a46c11a3764840ebb))
@@ -1979,6 +1991,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Remove debug tracing ([`6b95797`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6b95797efedbdc7c839ccfef861058ab88e3b25a))
+* Lower the timeout since it's expected here ([`c40ad88`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c40ad88cedea7a03bbe855a5048ece3ecfb12bae))
+* Squash a warning ([`5eee9ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5eee9ec1a57de8dc0692e200b9cd0d05a4ce3c17))
+* Integration tests for #52 ([`fc054e4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fc054e4bbac39c170ab365184233cb1baa5d1b77))
+* Last Will is now sent in terminate/2 ([`067faef`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/067faefa8cda9dd955afd8c057e89c81234dcdde))
+* Send will on client's ungraceful disconnect ([`b41d84f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b41d84ff4e93f83c698044e0bce1050bbd2bae49))
 * Fix port in schema ([`b23718a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b23718a719c74d566c33881b03b3fb3e4b12a06f))
 * Make sure a TCP listener is started by default ([`8f389ed`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8f389edbad8ed650b142bd20d5327435f462ac53))
 * Support web_mqtt.ssl.listener combined with other web_mqtt.ssl.* settings ([`cf27406`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf27406e52115c32d2289525dc4c651dcf631e1e))
