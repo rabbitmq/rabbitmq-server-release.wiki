@@ -84,13 +84,9 @@ Commits since `v3.7.9`:
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
-Commits since `v3.7.9`:
+Commits since `v3.7.10-rc.1`:
 
-* Update rabbitmq-components.mk ([`b4635a0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b4635a0ce67312870babec4df24225d56008f0f1))
-* Update rabbitmq-components.mk ([`e631c5f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e631c5f644747a517606dbe74707436089423022))
-* Update rabbitmq-components.mk ([`a1e8ba1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a1e8ba181d2761c119c186c3fcf44a7155634b99))
-* Update rabbitmq-components.mk ([`15b159d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/15b159da4db10117ed638dbbb636ac1372d7e29a))
-* Update rabbitmq-components.mk ([`8142240`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8142240b50700c7c8b437c01dd55fcde83f4d38e))
+* Merge pull request #16 from romainbou/master ([`28d8903`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/28d890327e8ddc6ff758f4180b1677d9d71b4e0c))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
@@ -531,6 +527,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Merge pull request #16 from romainbou/master ([`28d8903`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/28d890327e8ddc6ff758f4180b1677d9d71b4e0c))
 * Update rabbitmq-components.mk ([`b4635a0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b4635a0ce67312870babec4df24225d56008f0f1))
 * Update rabbitmq-components.mk ([`e631c5f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e631c5f644747a517606dbe74707436089423022))
 * Update rabbitmq-components.mk ([`a1e8ba1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a1e8ba181d2761c119c186c3fcf44a7155634b99))
