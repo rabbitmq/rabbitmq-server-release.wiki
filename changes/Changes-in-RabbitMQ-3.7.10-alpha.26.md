@@ -320,6 +320,8 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.10-rc.1`:
 
+* Remove debug tracing ([`a5f5051`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a5f5051483f6cde19e6816a651602ca80b5b8e3d))
+* Travis: use Elixir 1.6.6, test on Erlang 21.1 ([`7247620`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7247620f7c38272b735789118ae393faf991f57a))
 * Lower the timeout since it's expected here ([`acdd851`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/acdd8515fbc5bf03dd49aa5f29368b36b3634ec1))
 * Squash a warning ([`1222e0c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1222e0cb03fffd2aa5d78488397b417a7d64ffe4))
 * Integration tests for #52 ([`968ac9e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/968ac9e22d153a05775ce0352251207f319ec98e))
@@ -752,6 +754,8 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Remove debug tracing ([`a5f5051`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a5f5051483f6cde19e6816a651602ca80b5b8e3d))
+* Travis: use Elixir 1.6.6, test on Erlang 21.1 ([`7247620`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7247620f7c38272b735789118ae393faf991f57a))
 * Lower the timeout since it's expected here ([`acdd851`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/acdd8515fbc5bf03dd49aa5f29368b36b3634ec1))
 * Squash a warning ([`1222e0c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1222e0cb03fffd2aa5d78488397b417a7d64ffe4))
 * Integration tests for #52 ([`968ac9e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/968ac9e22d153a05775ce0352251207f319ec98e))
