@@ -318,27 +318,13 @@ Commits since `v3.7.9`:
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
-Commits since `v3.7.9`:
+Commits since `v3.7.10-rc.1`:
 
-* Merge pull request #51 from rabbitmq/lrb-fix-schema-port ([`db011d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/db011d34b05d6fd41f88ba75129a6b44fa2dc0b4))
-* Make sure a TCP listener is started by default ([`af3ba59`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/af3ba59ab28e7518b341cc8028360a736f75595b))
-* Merge pull request #49 from rabbitmq/rabbitmq-web-mqtt-48 ([`bf08830`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bf0883099391ec5598ca68b252bf0c702b490868))
-* Bring web_mqtt.ssl.ip back in this test ([`4818eb8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4818eb8922aa4c88c2ed3ba867a34e731c7fe3f3))
-* Support more web_mqtt.ssl.* options, including cipher suites ([`a4646ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a4646ec1d5abd008513952eeb5f3ad7434b9927c))
-* Add settings to disable TCP and TLS listeners explicitly ([`9e7fce6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9e7fce60374d2a11ccd921a58dcfbc3f48fd6d65))
-* Add proxy_protocol flag to new configuration format ([`a5154b3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a5154b3869861131172cce47afe7b58a64f477bc))
-* Re-merge: oass on unwrapped socket here ([`ea4e2c0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ea4e2c0d73dc67a433b6206c7122b3ef81373288))
-* Compile ([`6ea7b24`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6ea7b240ff676cc1e527a72d495c6138e16a6d85))
-* Implement credits flow ([`e79e6e0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e79e6e0931ae9588b61826501c5f356a37ea6ffe))
-* Drive by cosmetic changes ([`1aacc83`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1aacc839e89bc20fd6089e75489bcd417135e81b))
-* Add two missing hibernate in returned tuples ([`e18cceb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e18cceb40d4ed496fd170f8ad69f04e823b19464))
-* Default to port 15675 for TLS, too ([`d1ad947`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d1ad947723d01a6166aa0065585b823e26c1c772))
-* Add PROXY protocol support ([`a690c87`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a690c87c795f8a758aec95ed68a34e58bf421bcb))
-* Update rabbitmq-components.mk ([`4797d32`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4797d32b7018d8f90d3cb03fdb7b929129de98ca))
-* Update rabbitmq-components.mk ([`10e7403`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/10e740376617209f73b07fab194e33373a4f2791))
-* Update rabbitmq-components.mk ([`d8dd0ad`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d8dd0addac40becb6fcfaafae8c5524fa7a17415))
-* Update rabbitmq-components.mk ([`d5bd1ca`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d5bd1ca5ff05290a1064c1f9d400ca9946c68e16))
-* Update rabbitmq-components.mk ([`641ebab`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/641ebabf2aee25272b38f069610c21880d905d1b))
+* Lower the timeout since it's expected here ([`acdd851`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/acdd8515fbc5bf03dd49aa5f29368b36b3634ec1))
+* Squash a warning ([`1222e0c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1222e0cb03fffd2aa5d78488397b417a7d64ffe4))
+* Integration tests for #52 ([`968ac9e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/968ac9e22d153a05775ce0352251207f319ec98e))
+* Last Will is now sent in terminate/2 ([`88e0603`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/88e06032b7c0ec35e570442da4169300a5cd70ac))
+* Send will on client's ungraceful disconnect ([`a54809d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a54809d48b4f53245bfeb928cb8d872b11b3b820))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
@@ -766,6 +752,11 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Lower the timeout since it's expected here ([`acdd851`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/acdd8515fbc5bf03dd49aa5f29368b36b3634ec1))
+* Squash a warning ([`1222e0c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1222e0cb03fffd2aa5d78488397b417a7d64ffe4))
+* Integration tests for #52 ([`968ac9e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/968ac9e22d153a05775ce0352251207f319ec98e))
+* Last Will is now sent in terminate/2 ([`88e0603`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/88e06032b7c0ec35e570442da4169300a5cd70ac))
+* Send will on client's ungraceful disconnect ([`a54809d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a54809d48b4f53245bfeb928cb8d872b11b3b820))
 * Merge pull request #51 from rabbitmq/lrb-fix-schema-port ([`db011d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/db011d34b05d6fd41f88ba75129a6b44fa2dc0b4))
 * Make sure a TCP listener is started by default ([`af3ba59`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/af3ba59ab28e7518b341cc8028360a736f75595b))
 * Merge pull request #49 from rabbitmq/rabbitmq-web-mqtt-48 ([`bf08830`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bf0883099391ec5598ca68b252bf0c702b490868))
