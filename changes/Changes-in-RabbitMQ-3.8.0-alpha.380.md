@@ -20,6 +20,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* quorum queue: reset message bytes on purge ([`d6dd9d05c`](https://github.com/rabbitmq/rabbitmq-server/commit/d6dd9d05cab9eea95c49350b287a4182583c693d))
 * Quorum queue: fix crash bug after reconnection ([`78eedc232`](https://github.com/rabbitmq/rabbitmq-server/commit/78eedc2323bdf318d0c340f0479ae8ea1065a7b2))
 * Quorum queue: return messages in order ([`8636e72a0`](https://github.com/rabbitmq/rabbitmq-server/commit/8636e72a0f7500b6b78bc2dbb4ddc92f2d5bd3e5))
 * Bug fixes ([`2695a45a5`](https://github.com/rabbitmq/rabbitmq-server/commit/2695a45a5d69a59d79e5116b5412059ef7428961))
@@ -576,6 +577,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* quorum queue: reset message bytes on purge ([`d6dd9d05c`](https://github.com/rabbitmq/rabbitmq-server/commit/d6dd9d05cab9eea95c49350b287a4182583c693d))
 * Quorum queue: fix crash bug after reconnection ([`78eedc232`](https://github.com/rabbitmq/rabbitmq-server/commit/78eedc2323bdf318d0c340f0479ae8ea1065a7b2))
 * Quorum queue: return messages in order ([`8636e72a0`](https://github.com/rabbitmq/rabbitmq-server/commit/8636e72a0f7500b6b78bc2dbb4ddc92f2d5bd3e5))
 * Bug fixes ([`2695a45a5`](https://github.com/rabbitmq/rabbitmq-server/commit/2695a45a5d69a59d79e5116b5412059ef7428961))
