@@ -270,6 +270,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* RabbitMQ may return a range that represents last minute, do not double-add it. Sort the list of ranges returned by RabbitMQ ([`189f9d20`](https://github.com/rabbitmq/rabbitmq-management/commit/189f9d20bde756a8c6f6bf90b845867e1a661e22))
+* Add sample retention policies to overview ([`2d42fc6e`](https://github.com/rabbitmq/rabbitmq-management/commit/2d42fc6e20fb3c809df0c6723d00a1e9d4fb52bd))
 * Take mode into account before accessing queue variable ([`bb1f5b85`](https://github.com/rabbitmq/rabbitmq-management/commit/bb1f5b851706710d32dc151399225078287e7674))
 * Take timeout case into account ([`39023dec`](https://github.com/rabbitmq/rabbitmq-management/commit/39023dec8a97768ea96bd2923cfd6112256b05b6))
 * Update rabbitmq-components.mk ([`3351ef17`](https://github.com/rabbitmq/rabbitmq-management/commit/3351ef1739cdddd2602419c41036880b8d00b9e2))
@@ -1697,6 +1699,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* RabbitMQ may return a range that represents last minute, do not double-add it. Sort the list of ranges returned by RabbitMQ ([`189f9d20`](https://github.com/rabbitmq/rabbitmq-management/commit/189f9d20bde756a8c6f6bf90b845867e1a661e22))
+* Add sample retention policies to overview ([`2d42fc6e`](https://github.com/rabbitmq/rabbitmq-management/commit/2d42fc6e20fb3c809df0c6723d00a1e9d4fb52bd))
 * Take mode into account before accessing queue variable ([`bb1f5b85`](https://github.com/rabbitmq/rabbitmq-management/commit/bb1f5b851706710d32dc151399225078287e7674))
 * Take timeout case into account ([`39023dec`](https://github.com/rabbitmq/rabbitmq-management/commit/39023dec8a97768ea96bd2923cfd6112256b05b6))
 * Update rabbitmq-components.mk ([`3351ef17`](https://github.com/rabbitmq/rabbitmq-management/commit/3351ef1739cdddd2602419c41036880b8d00b9e2))
