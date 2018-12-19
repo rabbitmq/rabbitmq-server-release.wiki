@@ -20,6 +20,9 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Quorum queue: fix crash bug after reconnection ([`78eedc232`](https://github.com/rabbitmq/rabbitmq-server/commit/78eedc2323bdf318d0c340f0479ae8ea1065a7b2))
+* Quorum queue: return messages in order ([`8636e72a0`](https://github.com/rabbitmq/rabbitmq-server/commit/8636e72a0f7500b6b78bc2dbb4ddc92f2d5bd3e5))
+* Bug fixes ([`2695a45a5`](https://github.com/rabbitmq/rabbitmq-server/commit/2695a45a5d69a59d79e5116b5412059ef7428961))
 * Simplify to basically removing the pattern match that crashes ([`0be4ac363`](https://github.com/rabbitmq/rabbitmq-server/commit/0be4ac363e5b65eeedfda89d4cb681dfb97e2c7f))
 * Take "true" case into consideration ([`2f88068b2`](https://github.com/rabbitmq/rabbitmq-server/commit/2f88068b273a3385e3fb818ec378bef3baa7e850))
 * Report message bytes in quorum queue stats ([`3676541e7`](https://github.com/rabbitmq/rabbitmq-server/commit/3676541e7a30b69333ea887450c8ddf6e3c3510d))
@@ -573,6 +576,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Quorum queue: fix crash bug after reconnection ([`78eedc232`](https://github.com/rabbitmq/rabbitmq-server/commit/78eedc2323bdf318d0c340f0479ae8ea1065a7b2))
+* Quorum queue: return messages in order ([`8636e72a0`](https://github.com/rabbitmq/rabbitmq-server/commit/8636e72a0f7500b6b78bc2dbb4ddc92f2d5bd3e5))
+* Bug fixes ([`2695a45a5`](https://github.com/rabbitmq/rabbitmq-server/commit/2695a45a5d69a59d79e5116b5412059ef7428961))
 * Simplify to basically removing the pattern match that crashes ([`0be4ac363`](https://github.com/rabbitmq/rabbitmq-server/commit/0be4ac363e5b65eeedfda89d4cb681dfb97e2c7f))
 * Take "true" case into consideration ([`2f88068b2`](https://github.com/rabbitmq/rabbitmq-server/commit/2f88068b273a3385e3fb818ec378bef3baa7e850))
 * Report message bytes in quorum queue stats ([`3676541e7`](https://github.com/rabbitmq/rabbitmq-server/commit/3676541e7a30b69333ea887450c8ddf6e3c3510d))
