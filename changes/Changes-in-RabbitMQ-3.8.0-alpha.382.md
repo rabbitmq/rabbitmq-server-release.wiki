@@ -20,6 +20,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Do not include x-delivery-count header on first delivery. ([`9987bef6d`](https://github.com/rabbitmq/rabbitmq-server/commit/9987bef6d371653e0a5ba87b734b1cbf4a91444f))
 * Squash a warning ([`4cf67e808`](https://github.com/rabbitmq/rabbitmq-server/commit/4cf67e8089492aced3f819c105ffd4f89f0e5871))
 * quorum queue: reset message bytes on purge ([`d6dd9d05c`](https://github.com/rabbitmq/rabbitmq-server/commit/d6dd9d05cab9eea95c49350b287a4182583c693d))
 * Quorum queue: fix crash bug after reconnection ([`78eedc232`](https://github.com/rabbitmq/rabbitmq-server/commit/78eedc2323bdf318d0c340f0479ae8ea1065a7b2))
@@ -578,6 +579,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Do not include x-delivery-count header on first delivery. ([`9987bef6d`](https://github.com/rabbitmq/rabbitmq-server/commit/9987bef6d371653e0a5ba87b734b1cbf4a91444f))
 * Squash a warning ([`4cf67e808`](https://github.com/rabbitmq/rabbitmq-server/commit/4cf67e8089492aced3f819c105ffd4f89f0e5871))
 * quorum queue: reset message bytes on purge ([`d6dd9d05c`](https://github.com/rabbitmq/rabbitmq-server/commit/d6dd9d05cab9eea95c49350b287a4182583c693d))
 * Quorum queue: fix crash bug after reconnection ([`78eedc232`](https://github.com/rabbitmq/rabbitmq-server/commit/78eedc2323bdf318d0c340f0479ae8ea1065a7b2))
