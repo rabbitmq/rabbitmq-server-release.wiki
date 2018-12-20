@@ -458,6 +458,11 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Makefile: Use separate flags for GNU tar and BSD tar ([`651923b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/651923b10a77ac9e3bf45474261aea0041c027f3))
+* Makefile: Only remove $@.git-times.txt at the end ([`a704fbf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a704fbfc03a07f840ae27725f794e2755b3c3d6d))
+* Makefile: Only format timestamp if the dependency is a Git repository ([`16d396f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/16d396f71ddc86225153b265ee4182617343c7eb))
+* Makefile: Fix strftime format for rabbitmq-server-release timestamp ([`7e66f22`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7e66f22befc9804793eff0c7959eece9f9417add))
+* Makefile: Make the source archive build reproducible ([`e435bc6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e435bc6886dfd9311d1c26e0ab615f8a62931215))
 * Update rabbitmq-components.mk ([`40f3e9f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/40f3e9fb0d6d3aeec40fae384115874375bdae02))
 * Update rabbitmq-components.mk ([`588ad8f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/588ad8f24367f54ab8faa87cd002f37cc9fdedd0))
 * Update rabbitmq-components.mk ([`b52ff90`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b52ff90d3075c30c86cebd63aaed06fdd98ae6e0))
@@ -2416,6 +2421,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Makefile: Use separate flags for GNU tar and BSD tar ([`651923b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/651923b10a77ac9e3bf45474261aea0041c027f3))
+* Makefile: Only remove $@.git-times.txt at the end ([`a704fbf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a704fbfc03a07f840ae27725f794e2755b3c3d6d))
+* Makefile: Only format timestamp if the dependency is a Git repository ([`16d396f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/16d396f71ddc86225153b265ee4182617343c7eb))
+* Makefile: Fix strftime format for rabbitmq-server-release timestamp ([`7e66f22`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7e66f22befc9804793eff0c7959eece9f9417add))
+* Makefile: Make the source archive build reproducible ([`e435bc6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e435bc6886dfd9311d1c26e0ab615f8a62931215))
 * Update rabbitmq-components.mk ([`40f3e9f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/40f3e9fb0d6d3aeec40fae384115874375bdae02))
 * Update rabbitmq-components.mk ([`588ad8f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/588ad8f24367f54ab8faa87cd002f37cc9fdedd0))
 * Update rabbitmq-components.mk ([`b52ff90`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b52ff90d3075c30c86cebd63aaed06fdd98ae6e0))
