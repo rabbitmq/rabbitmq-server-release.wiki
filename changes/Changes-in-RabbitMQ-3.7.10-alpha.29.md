@@ -10,6 +10,8 @@ Commits since `v3.7.10-rc.2`:
 
 Commits since `v3.7.10-rc.2`:
 
+* Restore code removed in 0fecab5 that links an exclusive owner connection ([`5b41178c`](https://github.com/rabbitmq/rabbitmq-management/commit/5b41178ccd7e80e126e5af8655869929c0804040))
+* Add in augmented details to queue information ([`fc2ada58`](https://github.com/rabbitmq/rabbitmq-management/commit/fc2ada58a3de5a280ee694a3d1c6fc77b6811975))
 * RabbitMQ may return a range that represents last minute, do not double-add it. Sort the list of ranges returned by RabbitMQ ([`c2c840c7`](https://github.com/rabbitmq/rabbitmq-management/commit/c2c840c7ffac9bb942d4567fcd640abbd9a76ebf))
 * Add sample retention policies to overview ([`f446c460`](https://github.com/rabbitmq/rabbitmq-management/commit/f446c46018f30d92c2a2c26b6a572570c931c79d))
 
@@ -285,6 +287,8 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Restore code removed in 0fecab5 that links an exclusive owner connection ([`5b41178c`](https://github.com/rabbitmq/rabbitmq-management/commit/5b41178ccd7e80e126e5af8655869929c0804040))
+* Add in augmented details to queue information ([`fc2ada58`](https://github.com/rabbitmq/rabbitmq-management/commit/fc2ada58a3de5a280ee694a3d1c6fc77b6811975))
 * RabbitMQ may return a range that represents last minute, do not double-add it. Sort the list of ranges returned by RabbitMQ ([`c2c840c7`](https://github.com/rabbitmq/rabbitmq-management/commit/c2c840c7ffac9bb942d4567fcd640abbd9a76ebf))
 * Add sample retention policies to overview ([`f446c460`](https://github.com/rabbitmq/rabbitmq-management/commit/f446c46018f30d92c2a2c26b6a572570c931c79d))
 * Take timeout case into account ([`b4d8ee17`](https://github.com/rabbitmq/rabbitmq-management/commit/b4d8ee1763e2dd86d903aa8685a63315ade54257))
