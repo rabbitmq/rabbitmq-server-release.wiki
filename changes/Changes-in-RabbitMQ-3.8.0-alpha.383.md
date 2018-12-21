@@ -458,6 +458,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Makefile: Restore cache.ets conditionally ([`bb42b82`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bb42b8275f21c387e43596cc26097531ad96b9ce))
 * Makefile: Use separate flags for GNU tar and BSD tar ([`651923b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/651923b10a77ac9e3bf45474261aea0041c027f3))
 * Makefile: Only remove $@.git-times.txt at the end ([`a704fbf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a704fbfc03a07f840ae27725f794e2755b3c3d6d))
 * Makefile: Only format timestamp if the dependency is a Git repository ([`16d396f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/16d396f71ddc86225153b265ee4182617343c7eb))
@@ -2421,6 +2422,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Makefile: Restore cache.ets conditionally ([`bb42b82`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bb42b8275f21c387e43596cc26097531ad96b9ce))
 * Makefile: Use separate flags for GNU tar and BSD tar ([`651923b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/651923b10a77ac9e3bf45474261aea0041c027f3))
 * Makefile: Only remove $@.git-times.txt at the end ([`a704fbf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a704fbfc03a07f840ae27725f794e2755b3c3d6d))
 * Makefile: Only format timestamp if the dependency is a Git repository ([`16d396f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/16d396f71ddc86225153b265ee4182617343c7eb))
