@@ -6,6 +6,12 @@ Commits since `v3.7.10-rc.2`:
 
 * Merge pull request #1685 from rabbitmq/rabbitmq-server-1682 ([`94dadcb79`](https://github.com/rabbitmq/rabbitmq-server/commit/94dadcb791cac364d9db78f14a9d3fdd925b41b9))
 
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `v3.7.10-rc.2`:
+
+* Squash a few compiler warnings ([`4c889ac`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4c889ac3084632af4c25d9f1d2ffb60d610a951a))
+
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.7.10-rc.2`:
@@ -228,6 +234,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Squash a few compiler warnings ([`4c889ac`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4c889ac3084632af4c25d9f1d2ffb60d610a951a))
 * Update rabbitmq-components.mk ([`04f1c72`](https://github.com/rabbitmq/rabbitmq-shovel/commit/04f1c72d16315bbc7186141c20963568934b7972))
 * Update rabbitmq-components.mk ([`caa9ea4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/caa9ea4b5b4289496c9b323edc8d3521db02abcd))
 * Update rabbitmq-components.mk ([`2e941ab`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2e941ab9521fb0e25159a26712f42e911196fce3))
