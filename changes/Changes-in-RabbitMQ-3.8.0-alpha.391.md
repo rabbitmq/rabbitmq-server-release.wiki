@@ -20,6 +20,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* rabbit_fifo: apply/4 -> apply/3 ([`b20ad12d7`](https://github.com/rabbitmq/rabbitmq-server/commit/b20ad12d7b2f9769493fbbbb35eb672b0bd75343))
 * Do not include x-delivery-count header on first delivery. ([`9987bef6d`](https://github.com/rabbitmq/rabbitmq-server/commit/9987bef6d371653e0a5ba87b734b1cbf4a91444f))
 * Squash a warning ([`4cf67e808`](https://github.com/rabbitmq/rabbitmq-server/commit/4cf67e8089492aced3f819c105ffd4f89f0e5871))
 * quorum queue: reset message bytes on purge ([`d6dd9d05c`](https://github.com/rabbitmq/rabbitmq-server/commit/d6dd9d05cab9eea95c49350b287a4182583c693d))
@@ -191,6 +192,9 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Revert "Revert "Use {active,once} instead of async_recv"" ([`eebcd5d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/eebcd5d7fda5430ecf3149a40fc9227d55afcf7f))
+* Revert "Use {active,once} instead of async_recv" ([`cd3a75e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cd3a75e9e3b033b7b7a5a3aa19ced110474e9135))
+* Use {active,once} instead of async_recv ([`1ba5f91`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1ba5f912ef81fc878cf64a112f87af52c99c7cef))
 * Remove a duplicate control_throttle ([`1b0f3a1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1b0f3a13bcc7d7825a74316ce0b82c6dfb4b3354))
 * Update rabbitmq-components.mk ([`d24ebc1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d24ebc139942a8ab983cf99d5f4aad684a6b9865))
 * Allow giving the peer address directly for initial_state ([`62aeceb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/62aeceb343122fc190090938633aa67424e846f9))
@@ -240,6 +244,9 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Revert "Revert "Use {active,once} instead of async_recv"" ([`01ea17e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/01ea17e844d025ef2f28e1f55dec49668f4e6fbe))
+* Revert "Use {active,once} instead of async_recv" ([`965a4dc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/965a4dcaacf9be9ca3305abb7301186299218fa6))
+* Use {active,once} instead of async_recv ([`4dee6ba`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4dee6bab3e1c6c4629c72d40ac633f1d81ef6ca0))
 * Update rabbitmq-components.mk ([`22673fb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/22673fba152e475baa70fb6b4bc924fdc1b784b2))
 * Use the built-in Ranch PROXY protocol support ([`da668e7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/da668e789a5fe190423277dc55e548de0ac252f5))
 * Update rabbitmq-components.mk ([`71215a7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/71215a7cb24c36199316eb2c412afac08ed20551))
@@ -587,6 +594,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_fifo: apply/4 -> apply/3 ([`b20ad12d7`](https://github.com/rabbitmq/rabbitmq-server/commit/b20ad12d7b2f9769493fbbbb35eb672b0bd75343))
 * Do not include x-delivery-count header on first delivery. ([`9987bef6d`](https://github.com/rabbitmq/rabbitmq-server/commit/9987bef6d371653e0a5ba87b734b1cbf4a91444f))
 * Squash a warning ([`4cf67e808`](https://github.com/rabbitmq/rabbitmq-server/commit/4cf67e8089492aced3f819c105ffd4f89f0e5871))
 * quorum queue: reset message bytes on purge ([`d6dd9d05c`](https://github.com/rabbitmq/rabbitmq-server/commit/d6dd9d05cab9eea95c49350b287a4182583c693d))
@@ -1391,6 +1399,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Revert "Revert "Use {active,once} instead of async_recv"" ([`eebcd5d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/eebcd5d7fda5430ecf3149a40fc9227d55afcf7f))
+* Revert "Use {active,once} instead of async_recv" ([`cd3a75e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cd3a75e9e3b033b7b7a5a3aa19ced110474e9135))
+* Use {active,once} instead of async_recv ([`1ba5f91`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1ba5f912ef81fc878cf64a112f87af52c99c7cef))
 * Remove a duplicate control_throttle ([`1b0f3a1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1b0f3a13bcc7d7825a74316ce0b82c6dfb4b3354))
 * Update rabbitmq-components.mk ([`d24ebc1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d24ebc139942a8ab983cf99d5f4aad684a6b9865))
 * Allow giving the peer address directly for initial_state ([`62aeceb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/62aeceb343122fc190090938633aa67424e846f9))
@@ -1554,6 +1565,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Revert "Revert "Use {active,once} instead of async_recv"" ([`01ea17e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/01ea17e844d025ef2f28e1f55dec49668f4e6fbe))
+* Revert "Use {active,once} instead of async_recv" ([`965a4dc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/965a4dcaacf9be9ca3305abb7301186299218fa6))
+* Use {active,once} instead of async_recv ([`4dee6ba`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4dee6bab3e1c6c4629c72d40ac633f1d81ef6ca0))
 * Update rabbitmq-components.mk ([`22673fb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/22673fba152e475baa70fb6b4bc924fdc1b784b2))
 * Use the built-in Ranch PROXY protocol support ([`da668e7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/da668e789a5fe190423277dc55e548de0ac252f5))
 * Update rabbitmq-components.mk ([`71215a7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/71215a7cb24c36199316eb2c412afac08ed20551))
