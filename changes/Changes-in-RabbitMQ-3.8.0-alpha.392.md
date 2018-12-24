@@ -20,6 +20,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Quorum queue: purege should not remove checkout out messages. ([`16728ecbc`](https://github.com/rabbitmq/rabbitmq-server/commit/16728ecbc56c4a200a4d86ff99f4527b2e8dbec7))
 * rabbit_fifo: apply/4 -> apply/3 ([`b20ad12d7`](https://github.com/rabbitmq/rabbitmq-server/commit/b20ad12d7b2f9769493fbbbb35eb672b0bd75343))
 * Do not include x-delivery-count header on first delivery. ([`9987bef6d`](https://github.com/rabbitmq/rabbitmq-server/commit/9987bef6d371653e0a5ba87b734b1cbf4a91444f))
 * Squash a warning ([`4cf67e808`](https://github.com/rabbitmq/rabbitmq-server/commit/4cf67e8089492aced3f819c105ffd4f89f0e5871))
@@ -233,6 +234,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Squash a few compiler warnings ([`41a5d76`](https://github.com/rabbitmq/rabbitmq-shovel/commit/41a5d760f745057d9dd69a1c6015040f852f74ce))
 * Update rabbitmq-components.mk ([`5bb50c5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5bb50c5508b84c537c82fb5ed698d2c1fd65077a))
 * Update rabbitmq-components.mk ([`3a11850`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3a118506e72597b3867707066828680dd45693d8))
 * Update rabbitmq-components.mk ([`5f9e62e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5f9e62e0b1151b75f06a5bf1e37b60ca5750fe9f))
@@ -594,6 +596,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Quorum queue: purege should not remove checkout out messages. ([`16728ecbc`](https://github.com/rabbitmq/rabbitmq-server/commit/16728ecbc56c4a200a4d86ff99f4527b2e8dbec7))
 * rabbit_fifo: apply/4 -> apply/3 ([`b20ad12d7`](https://github.com/rabbitmq/rabbitmq-server/commit/b20ad12d7b2f9769493fbbbb35eb672b0bd75343))
 * Do not include x-delivery-count header on first delivery. ([`9987bef6d`](https://github.com/rabbitmq/rabbitmq-server/commit/9987bef6d371653e0a5ba87b734b1cbf4a91444f))
 * Squash a warning ([`4cf67e808`](https://github.com/rabbitmq/rabbitmq-server/commit/4cf67e8089492aced3f819c105ffd4f89f0e5871))
@@ -1527,6 +1530,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Squash a few compiler warnings ([`41a5d76`](https://github.com/rabbitmq/rabbitmq-shovel/commit/41a5d760f745057d9dd69a1c6015040f852f74ce))
 * Update rabbitmq-components.mk ([`5bb50c5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5bb50c5508b84c537c82fb5ed698d2c1fd65077a))
 * Update rabbitmq-components.mk ([`3a11850`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3a118506e72597b3867707066828680dd45693d8))
 * Update rabbitmq-components.mk ([`5f9e62e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5f9e62e0b1151b75f06a5bf1e37b60ca5750fe9f))
