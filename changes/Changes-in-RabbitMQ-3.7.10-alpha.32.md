@@ -16,6 +16,9 @@ Commits since `v3.7.10-rc.2`:
 
 Commits since `v3.7.10-rc.2`:
 
+* Use more realistic hash values in tests ([`7b641dc3`](https://github.com/rabbitmq/rabbitmq-management/commit/7b641dc3797de14faa927d750ecfe874162ca9a0))
+* declare user: support --hashing_algorithm, improve mandatory option formatting, more tests ([`88b0b259`](https://github.com/rabbitmq/rabbitmq-management/commit/88b0b259020cb60301ec365a41dcce9dc3e35c3d))
+* Allow for password_hash instead of password when declaring users ([`786079b4`](https://github.com/rabbitmq/rabbitmq-management/commit/786079b4ec41c77668e695061928dcd9761ea55e))
 * Restore code removed in 0fecab5 that links an exclusive owner connection ([`5b41178c`](https://github.com/rabbitmq/rabbitmq-management/commit/5b41178ccd7e80e126e5af8655869929c0804040))
 * Add in augmented details to queue information ([`fc2ada58`](https://github.com/rabbitmq/rabbitmq-management/commit/fc2ada58a3de5a280ee694a3d1c6fc77b6811975))
 * RabbitMQ may return a range that represents last minute, do not double-add it. Sort the list of ranges returned by RabbitMQ ([`c2c840c7`](https://github.com/rabbitmq/rabbitmq-management/commit/c2c840c7ffac9bb942d4567fcd640abbd9a76ebf))
@@ -294,6 +297,9 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Use more realistic hash values in tests ([`7b641dc3`](https://github.com/rabbitmq/rabbitmq-management/commit/7b641dc3797de14faa927d750ecfe874162ca9a0))
+* declare user: support --hashing_algorithm, improve mandatory option formatting, more tests ([`88b0b259`](https://github.com/rabbitmq/rabbitmq-management/commit/88b0b259020cb60301ec365a41dcce9dc3e35c3d))
+* Allow for password_hash instead of password when declaring users ([`786079b4`](https://github.com/rabbitmq/rabbitmq-management/commit/786079b4ec41c77668e695061928dcd9761ea55e))
 * Restore code removed in 0fecab5 that links an exclusive owner connection ([`5b41178c`](https://github.com/rabbitmq/rabbitmq-management/commit/5b41178ccd7e80e126e5af8655869929c0804040))
 * Add in augmented details to queue information ([`fc2ada58`](https://github.com/rabbitmq/rabbitmq-management/commit/fc2ada58a3de5a280ee694a3d1c6fc77b6811975))
 * RabbitMQ may return a range that represents last minute, do not double-add it. Sort the list of ranges returned by RabbitMQ ([`c2c840c7`](https://github.com/rabbitmq/rabbitmq-management/commit/c2c840c7ffac9bb942d4567fcd640abbd9a76ebf))
