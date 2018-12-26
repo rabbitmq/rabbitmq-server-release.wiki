@@ -285,6 +285,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Add docs for password_hash_algorithm to HTTP api ([`dd97978d`](https://github.com/rabbitmq/rabbitmq-management/commit/dd97978dfb638b85ddda32a9fbd8372611ea3fe4))
 * Use more realistic hash values in tests ([`9df6b82b`](https://github.com/rabbitmq/rabbitmq-management/commit/9df6b82b2bd59b305dae9dbafc651502b72de055))
 * declare user: support --hashing_algorithm, improve mandatory option formatting, more tests ([`5cc12929`](https://github.com/rabbitmq/rabbitmq-management/commit/5cc1292992940ea833f2ba30c9e310932df1cfff))
 * Allow for password_hash instead of password when declaring users ([`0483934f`](https://github.com/rabbitmq/rabbitmq-management/commit/0483934f77ac2717d42b885bbe58656229a58522))
@@ -1740,6 +1741,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Add docs for password_hash_algorithm to HTTP api ([`dd97978d`](https://github.com/rabbitmq/rabbitmq-management/commit/dd97978dfb638b85ddda32a9fbd8372611ea3fe4))
 * Use more realistic hash values in tests ([`9df6b82b`](https://github.com/rabbitmq/rabbitmq-management/commit/9df6b82b2bd59b305dae9dbafc651502b72de055))
 * declare user: support --hashing_algorithm, improve mandatory option formatting, more tests ([`5cc12929`](https://github.com/rabbitmq/rabbitmq-management/commit/5cc1292992940ea833f2ba30c9e310932df1cfff))
 * Allow for password_hash instead of password when declaring users ([`0483934f`](https://github.com/rabbitmq/rabbitmq-management/commit/0483934f77ac2717d42b885bbe58656229a58522))
