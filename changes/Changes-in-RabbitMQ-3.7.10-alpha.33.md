@@ -16,6 +16,8 @@ Commits since `v3.7.10-rc.2`:
 
 Commits since `v3.7.10-rc.2`:
 
+* HTTP API docs: be a bit more specific ([`64e3086f`](https://github.com/rabbitmq/rabbitmq-management/commit/64e3086f0c901f25f4725d6c7fa504b290987868))
+* Add docs for password_hash_algorithm to HTTP api ([`1307c930`](https://github.com/rabbitmq/rabbitmq-management/commit/1307c93099e228a4e6418aefcdf3308965c71417))
 * Use more realistic hash values in tests ([`7b641dc3`](https://github.com/rabbitmq/rabbitmq-management/commit/7b641dc3797de14faa927d750ecfe874162ca9a0))
 * declare user: support --hashing_algorithm, improve mandatory option formatting, more tests ([`88b0b259`](https://github.com/rabbitmq/rabbitmq-management/commit/88b0b259020cb60301ec365a41dcce9dc3e35c3d))
 * Allow for password_hash instead of password when declaring users ([`786079b4`](https://github.com/rabbitmq/rabbitmq-management/commit/786079b4ec41c77668e695061928dcd9761ea55e))
@@ -297,6 +299,8 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* HTTP API docs: be a bit more specific ([`64e3086f`](https://github.com/rabbitmq/rabbitmq-management/commit/64e3086f0c901f25f4725d6c7fa504b290987868))
+* Add docs for password_hash_algorithm to HTTP api ([`1307c930`](https://github.com/rabbitmq/rabbitmq-management/commit/1307c93099e228a4e6418aefcdf3308965c71417))
 * Use more realistic hash values in tests ([`7b641dc3`](https://github.com/rabbitmq/rabbitmq-management/commit/7b641dc3797de14faa927d750ecfe874162ca9a0))
 * declare user: support --hashing_algorithm, improve mandatory option formatting, more tests ([`88b0b259`](https://github.com/rabbitmq/rabbitmq-management/commit/88b0b259020cb60301ec365a41dcce9dc3e35c3d))
 * Allow for password_hash instead of password when declaring users ([`786079b4`](https://github.com/rabbitmq/rabbitmq-management/commit/786079b4ec41c77668e695061928dcd9761ea55e))
