@@ -16,6 +16,7 @@ Commits since `v3.7.10-rc.2`:
 
 Commits since `v3.7.10-rc.2`:
 
+* Support cipher suites and more TLS listener options ([`60f80d7a`](https://github.com/rabbitmq/rabbitmq-management/commit/60f80d7a1be2b8b6889ee5e9f2cca450be400b11))
 * HTTP API docs: be a bit more specific ([`64e3086f`](https://github.com/rabbitmq/rabbitmq-management/commit/64e3086f0c901f25f4725d6c7fa504b290987868))
 * Add docs for password_hash_algorithm to HTTP api ([`1307c930`](https://github.com/rabbitmq/rabbitmq-management/commit/1307c93099e228a4e6418aefcdf3308965c71417))
 * Use more realistic hash values in tests ([`7b641dc3`](https://github.com/rabbitmq/rabbitmq-management/commit/7b641dc3797de14faa927d750ecfe874162ca9a0))
@@ -299,6 +300,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Support cipher suites and more TLS listener options ([`60f80d7a`](https://github.com/rabbitmq/rabbitmq-management/commit/60f80d7a1be2b8b6889ee5e9f2cca450be400b11))
 * HTTP API docs: be a bit more specific ([`64e3086f`](https://github.com/rabbitmq/rabbitmq-management/commit/64e3086f0c901f25f4725d6c7fa504b290987868))
 * Add docs for password_hash_algorithm to HTTP api ([`1307c930`](https://github.com/rabbitmq/rabbitmq-management/commit/1307c93099e228a4e6418aefcdf3308965c71417))
 * Use more realistic hash values in tests ([`7b641dc3`](https://github.com/rabbitmq/rabbitmq-management/commit/7b641dc3797de14faa927d750ecfe874162ca9a0))
