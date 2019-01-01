@@ -396,6 +396,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`c60185d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c60185d83f0df9d5d83c7d875e6f21cdeaba86f5))
+* Modify test so generated ciphers are in the expected order ([`acdddd4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/acdddd469724371937c5423c88884e17d9a5b4a0))
 * Make sure a TCP listener is started by default ([`a8916eb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a8916eb98f131c550aebf0834c3357fa02d8bc66))
 * Support web_stomp.ssl.listener combined with other web_stomp.ssl.* settings ([`955805c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/955805ca051917e0c2848ad379f4c0f340e6ba6d))
 * Add settings to disable TCP and TLS listeners explicitly ([`cc1a5a8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cc1a5a80e6e2566118aa629717940644f2d0f64f))
@@ -2137,6 +2139,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`c60185d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c60185d83f0df9d5d83c7d875e6f21cdeaba86f5))
+* Modify test so generated ciphers are in the expected order ([`acdddd4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/acdddd469724371937c5423c88884e17d9a5b4a0))
 * Make sure a TCP listener is started by default ([`a8916eb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a8916eb98f131c550aebf0834c3357fa02d8bc66))
 * Support web_stomp.ssl.listener combined with other web_stomp.ssl.* settings ([`955805c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/955805ca051917e0c2848ad379f4c0f340e6ba6d))
 * Add settings to disable TCP and TLS listeners explicitly ([`cc1a5a8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cc1a5a80e6e2566118aa629717940644f2d0f64f))
