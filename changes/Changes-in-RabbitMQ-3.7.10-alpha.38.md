@@ -14,18 +14,24 @@ Commits since `v3.7.10-rc.2`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.7.10-rc.2`:
+Commits since `v3.7.10-rc.3`:
 
-* Support cipher suites and more TLS listener options ([`60f80d7a`](https://github.com/rabbitmq/rabbitmq-management/commit/60f80d7a1be2b8b6889ee5e9f2cca450be400b11))
-* HTTP API docs: be a bit more specific ([`64e3086f`](https://github.com/rabbitmq/rabbitmq-management/commit/64e3086f0c901f25f4725d6c7fa504b290987868))
-* Add docs for password_hash_algorithm to HTTP api ([`1307c930`](https://github.com/rabbitmq/rabbitmq-management/commit/1307c93099e228a4e6418aefcdf3308965c71417))
-* Use more realistic hash values in tests ([`7b641dc3`](https://github.com/rabbitmq/rabbitmq-management/commit/7b641dc3797de14faa927d750ecfe874162ca9a0))
-* declare user: support --hashing_algorithm, improve mandatory option formatting, more tests ([`88b0b259`](https://github.com/rabbitmq/rabbitmq-management/commit/88b0b259020cb60301ec365a41dcce9dc3e35c3d))
-* Allow for password_hash instead of password when declaring users ([`786079b4`](https://github.com/rabbitmq/rabbitmq-management/commit/786079b4ec41c77668e695061928dcd9761ea55e))
-* Restore code removed in 0fecab5 that links an exclusive owner connection ([`5b41178c`](https://github.com/rabbitmq/rabbitmq-management/commit/5b41178ccd7e80e126e5af8655869929c0804040))
-* Add in augmented details to queue information ([`fc2ada58`](https://github.com/rabbitmq/rabbitmq-management/commit/fc2ada58a3de5a280ee694a3d1c6fc77b6811975))
-* RabbitMQ may return a range that represents last minute, do not double-add it. Sort the list of ranges returned by RabbitMQ ([`c2c840c7`](https://github.com/rabbitmq/rabbitmq-management/commit/c2c840c7ffac9bb942d4567fcd640abbd9a76ebf))
-* Add sample retention policies to overview ([`f446c460`](https://github.com/rabbitmq/rabbitmq-management/commit/f446c46018f30d92c2a2c26b6a572570c931c79d))
+* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`fbe7fa90`](https://github.com/rabbitmq/rabbitmq-management/commit/fbe7fa90499bb7acf9acf603ff9752e542cfca2e))
+* Modify test so generated ciphers are in the expected order ([`c5943f7c`](https://github.com/rabbitmq/rabbitmq-management/commit/c5943f7c5b60f0f9ee81d310f4b30c6e2cb327b6))
+
+## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
+
+Commits since `v3.7.10-rc.3`:
+
+* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`45ca5ba`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/45ca5ba48e4fbc108f6e520beb2528f3bc5ffff8))
+* Modify test so generated ciphers are in the expected order ([`c57aca1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c57aca196cdb731364c5d4117b40008f35708c7f))
+
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `v3.7.10-rc.3`:
+
+* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`2c7dc7e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2c7dc7eaf04a1fb068d136c5ac1a440423075337))
+* Modify test so generated ciphers are in the expected order ([`4c8e821`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4c8e8213bb86289f0573bc55e490669cf69ed95a))
 
 # Changes since RabbitMQ 3.7.9
 
@@ -300,6 +306,8 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`fbe7fa90`](https://github.com/rabbitmq/rabbitmq-management/commit/fbe7fa90499bb7acf9acf603ff9752e542cfca2e))
+* Modify test so generated ciphers are in the expected order ([`c5943f7c`](https://github.com/rabbitmq/rabbitmq-management/commit/c5943f7c5b60f0f9ee81d310f4b30c6e2cb327b6))
 * Support cipher suites and more TLS listener options ([`60f80d7a`](https://github.com/rabbitmq/rabbitmq-management/commit/60f80d7a1be2b8b6889ee5e9f2cca450be400b11))
 * HTTP API docs: be a bit more specific ([`64e3086f`](https://github.com/rabbitmq/rabbitmq-management/commit/64e3086f0c901f25f4725d6c7fa504b290987868))
 * Add docs for password_hash_algorithm to HTTP api ([`1307c930`](https://github.com/rabbitmq/rabbitmq-management/commit/1307c93099e228a4e6418aefcdf3308965c71417))
@@ -366,6 +374,8 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`45ca5ba`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/45ca5ba48e4fbc108f6e520beb2528f3bc5ffff8))
+* Modify test so generated ciphers are in the expected order ([`c57aca1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c57aca196cdb731364c5d4117b40008f35708c7f))
 * Remove debug tracing ([`a5f5051`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a5f5051483f6cde19e6816a651602ca80b5b8e3d))
 * Travis: use Elixir 1.6.6, test on Erlang 21.1 ([`7247620`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7247620f7c38272b735789118ae393faf991f57a))
 * Lower the timeout since it's expected here ([`acdd851`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/acdd8515fbc5bf03dd49aa5f29368b36b3634ec1))
@@ -407,6 +417,8 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`2c7dc7e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2c7dc7eaf04a1fb068d136c5ac1a440423075337))
+* Modify test so generated ciphers are in the expected order ([`4c8e821`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4c8e8213bb86289f0573bc55e490669cf69ed95a))
 * Make sure a TCP listener is started by default ([`03bbcc1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/03bbcc149708e3a094fc5ea2c56b94be82ba0690))
 * Merge pull request #106 from rabbitmq/rabbitmq-web-stomp-104 ([`eeadf77`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/eeadf770315020852ca0826950f9013599f23351))
 * Support more web_stomp.ssl.* options, including cipher suites ([`7f77afb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7f77afb45382b423c139ac583d52092b26674395))
