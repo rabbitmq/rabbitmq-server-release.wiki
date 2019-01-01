@@ -352,6 +352,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`c245648`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c245648e91752771a4a2c7c5ad467ce3f7dc9454))
+* Modify test so generated ciphers are in the expected order ([`7672d09`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7672d097100cdcaf11edc005eb56886cb39f5188))
 * Remove debug tracing ([`6b95797`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6b95797efedbdc7c839ccfef861058ab88e3b25a))
 * Lower the timeout since it's expected here ([`c40ad88`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c40ad88cedea7a03bbe855a5048ece3ecfb12bae))
 * Squash a warning ([`5eee9ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5eee9ec1a57de8dc0692e200b9cd0d05a4ce3c17))
@@ -2047,6 +2049,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`c245648`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c245648e91752771a4a2c7c5ad467ce3f7dc9454))
+* Modify test so generated ciphers are in the expected order ([`7672d09`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7672d097100cdcaf11edc005eb56886cb39f5188))
 * Remove debug tracing ([`6b95797`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6b95797efedbdc7c839ccfef861058ab88e3b25a))
 * Lower the timeout since it's expected here ([`c40ad88`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c40ad88cedea7a03bbe855a5048ece3ecfb12bae))
 * Squash a warning ([`5eee9ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5eee9ec1a57de8dc0692e200b9cd0d05a4ce3c17))
