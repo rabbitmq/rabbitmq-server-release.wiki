@@ -20,6 +20,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`b25381a3f`](https://github.com/rabbitmq/rabbitmq-server/commit/b25381a3f1089500d2bdb5d14289aced767cf057))
+* Modify test so generated ciphers are in the expected order ([`93164c657`](https://github.com/rabbitmq/rabbitmq-server/commit/93164c657e738747fb2816eb78c52a6453892f0f))
 * Quorum queue: purege should not remove checkout out messages. ([`16728ecbc`](https://github.com/rabbitmq/rabbitmq-server/commit/16728ecbc56c4a200a4d86ff99f4527b2e8dbec7))
 * rabbit_fifo: apply/4 -> apply/3 ([`b20ad12d7`](https://github.com/rabbitmq/rabbitmq-server/commit/b20ad12d7b2f9769493fbbbb35eb672b0bd75343))
 * Do not include x-delivery-count header on first delivery. ([`9987bef6d`](https://github.com/rabbitmq/rabbitmq-server/commit/9987bef6d371653e0a5ba87b734b1cbf4a91444f))
@@ -608,6 +610,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`b25381a3f`](https://github.com/rabbitmq/rabbitmq-server/commit/b25381a3f1089500d2bdb5d14289aced767cf057))
+* Modify test so generated ciphers are in the expected order ([`93164c657`](https://github.com/rabbitmq/rabbitmq-server/commit/93164c657e738747fb2816eb78c52a6453892f0f))
 * Quorum queue: purege should not remove checkout out messages. ([`16728ecbc`](https://github.com/rabbitmq/rabbitmq-server/commit/16728ecbc56c4a200a4d86ff99f4527b2e8dbec7))
 * rabbit_fifo: apply/4 -> apply/3 ([`b20ad12d7`](https://github.com/rabbitmq/rabbitmq-server/commit/b20ad12d7b2f9769493fbbbb35eb672b0bd75343))
 * Do not include x-delivery-count header on first delivery. ([`9987bef6d`](https://github.com/rabbitmq/rabbitmq-server/commit/9987bef6d371653e0a5ba87b734b1cbf4a91444f))
