@@ -2,9 +2,10 @@
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.10-rc.2`:
+Commits since `v3.7.10-rc.3`:
 
-* Merge pull request #1685 from rabbitmq/rabbitmq-server-1682 ([`94dadcb79`](https://github.com/rabbitmq/rabbitmq-server/commit/94dadcb791cac364d9db78f14a9d3fdd925b41b9))
+* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`b748cff5c`](https://github.com/rabbitmq/rabbitmq-server/commit/b748cff5c186a874af568ad557efcedb412d02cf))
+* Modify test so generated ciphers are in the expected order ([`ff38347f2`](https://github.com/rabbitmq/rabbitmq-server/commit/ff38347f2ca8cf1cf7c5aa8047a510742e03c81f))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
@@ -56,6 +57,8 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`b748cff5c`](https://github.com/rabbitmq/rabbitmq-server/commit/b748cff5c186a874af568ad557efcedb412d02cf))
+* Modify test so generated ciphers are in the expected order ([`ff38347f2`](https://github.com/rabbitmq/rabbitmq-server/commit/ff38347f2ca8cf1cf7c5aa8047a510742e03c81f))
 * Merge pull request #1685 from rabbitmq/rabbitmq-server-1682 ([`94dadcb79`](https://github.com/rabbitmq/rabbitmq-server/commit/94dadcb791cac364d9db78f14a9d3fdd925b41b9))
 * Remove the unused truncate module ([`795141ab6`](https://github.com/rabbitmq/rabbitmq-server/commit/795141ab6a5c10607aa9ab59c44f133e17af52bb))
 * Add awk rule for new mandoc "Bd Bd-indent" class ([`907917d0a`](https://github.com/rabbitmq/rabbitmq-server/commit/907917d0a084a597dae38eb25a848628067a5f58))
