@@ -201,6 +201,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Additional tests extracted from rabbitmq/rabbitmq-stomp#130 ([`e571af2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e571af209cb1e15b7ff078d1e76ec79491d3eb24))
 * Revert "Revert "Use {active,once} instead of async_recv"" ([`eebcd5d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/eebcd5d7fda5430ecf3149a40fc9227d55afcf7f))
 * Revert "Use {active,once} instead of async_recv" ([`cd3a75e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cd3a75e9e3b033b7b7a5a3aa19ced110474e9135))
 * Use {active,once} instead of async_recv ([`1ba5f91`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1ba5f912ef81fc878cf64a112f87af52c99c7cef))
@@ -1430,6 +1431,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Additional tests extracted from rabbitmq/rabbitmq-stomp#130 ([`e571af2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e571af209cb1e15b7ff078d1e76ec79491d3eb24))
 * Revert "Revert "Use {active,once} instead of async_recv"" ([`eebcd5d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/eebcd5d7fda5430ecf3149a40fc9227d55afcf7f))
 * Revert "Use {active,once} instead of async_recv" ([`cd3a75e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cd3a75e9e3b033b7b7a5a3aa19ced110474e9135))
 * Use {active,once} instead of async_recv ([`1ba5f91`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1ba5f912ef81fc878cf64a112f87af52c99c7cef))
