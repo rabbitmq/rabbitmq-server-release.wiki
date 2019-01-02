@@ -296,6 +296,9 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Rename a function ([`e8c3c775`](https://github.com/rabbitmq/rabbitmq-management/commit/e8c3c775d3c9e669a399ebb3daf9cc1dd9b784d1))
+* Remove a comment that's no longer relevant ([`d23666c4`](https://github.com/rabbitmq/rabbitmq-management/commit/d23666c49f4a717667b9dcf98a5f0329bcce9292))
+* Correct a typo in function name ([`63b1e967`](https://github.com/rabbitmq/rabbitmq-management/commit/63b1e967ef374a5084b04ef236e874c99244bd4a))
 * Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`ec8a768a`](https://github.com/rabbitmq/rabbitmq-management/commit/ec8a768a6b692c341868c3e219f1faf1c21f6463))
 * Modify test so generated ciphers are in the expected order ([`742cbfce`](https://github.com/rabbitmq/rabbitmq-management/commit/742cbfce5b805632b1957c502795b88348e1dfaa))
 * Support cipher suites and more TLS listener options ([`34e21135`](https://github.com/rabbitmq/rabbitmq-management/commit/34e2113508fd39fed3a01529d86bc0a1905bc25f))
@@ -1771,6 +1774,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Rename a function ([`e8c3c775`](https://github.com/rabbitmq/rabbitmq-management/commit/e8c3c775d3c9e669a399ebb3daf9cc1dd9b784d1))
+* Remove a comment that's no longer relevant ([`d23666c4`](https://github.com/rabbitmq/rabbitmq-management/commit/d23666c49f4a717667b9dcf98a5f0329bcce9292))
+* Correct a typo in function name ([`63b1e967`](https://github.com/rabbitmq/rabbitmq-management/commit/63b1e967ef374a5084b04ef236e874c99244bd4a))
 * Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`ec8a768a`](https://github.com/rabbitmq/rabbitmq-management/commit/ec8a768a6b692c341868c3e219f1faf1c21f6463))
 * Modify test so generated ciphers are in the expected order ([`742cbfce`](https://github.com/rabbitmq/rabbitmq-management/commit/742cbfce5b805632b1957c502795b88348e1dfaa))
 * Support cipher suites and more TLS listener options ([`34e21135`](https://github.com/rabbitmq/rabbitmq-management/commit/34e2113508fd39fed3a01529d86bc0a1905bc25f))
