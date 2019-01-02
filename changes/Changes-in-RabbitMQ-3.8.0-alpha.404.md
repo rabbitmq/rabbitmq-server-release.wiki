@@ -255,6 +255,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* New style config: support stomp.tcp_listen_options.* ([`da33e26`](https://github.com/rabbitmq/rabbitmq-stomp/commit/da33e26c41432a1b22a1f64cd94f581b47378731))
 * Revert "Revert "Use {active,once} instead of async_recv"" ([`01ea17e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/01ea17e844d025ef2f28e1f55dec49668f4e6fbe))
 * Revert "Use {active,once} instead of async_recv" ([`965a4dc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/965a4dcaacf9be9ca3305abb7301186299218fa6))
 * Use {active,once} instead of async_recv ([`4dee6ba`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4dee6bab3e1c6c4629c72d40ac633f1d81ef6ca0))
@@ -1599,6 +1600,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* New style config: support stomp.tcp_listen_options.* ([`da33e26`](https://github.com/rabbitmq/rabbitmq-stomp/commit/da33e26c41432a1b22a1f64cd94f581b47378731))
 * Revert "Revert "Use {active,once} instead of async_recv"" ([`01ea17e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/01ea17e844d025ef2f28e1f55dec49668f4e6fbe))
 * Revert "Use {active,once} instead of async_recv" ([`965a4dc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/965a4dcaacf9be9ca3305abb7301186299218fa6))
 * Use {active,once} instead of async_recv ([`4dee6ba`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4dee6bab3e1c6c4629c72d40ac633f1d81ef6ca0))
