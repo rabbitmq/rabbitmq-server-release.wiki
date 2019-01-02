@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.1`:
 
+* Be more defensive when requesting connection parameters ([`b2c7076`](https://github.com/rabbitmq/rabbitmq-common/commit/b2c707611eb336a98d45ecb3d9432db979b5fbb1))
 * Wording ([`76a33a6`](https://github.com/rabbitmq/rabbitmq-common/commit/76a33a658d1c16da85f9295199bb7c82bf36d1a1))
 * Reduce max message size to 512MB. ([`8ea9e2c`](https://github.com/rabbitmq/rabbitmq-common/commit/8ea9e2cbc1ee6604cd5112cff15ddd09462650a3))
 * Remove a macro related to the removed truncate module ([`8e1d3f1`](https://github.com/rabbitmq/rabbitmq-common/commit/8e1d3f103a2c29c0371f9be9541b51055087e2b8))
@@ -516,6 +517,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.7.4`:
 
+* Be more defensive when requesting connection parameters ([`b2c7076`](https://github.com/rabbitmq/rabbitmq-common/commit/b2c707611eb336a98d45ecb3d9432db979b5fbb1))
 * Wording ([`76a33a6`](https://github.com/rabbitmq/rabbitmq-common/commit/76a33a658d1c16da85f9295199bb7c82bf36d1a1))
 * Reduce max message size to 512MB. ([`8ea9e2c`](https://github.com/rabbitmq/rabbitmq-common/commit/8ea9e2cbc1ee6604cd5112cff15ddd09462650a3))
 * Remove a macro related to the removed truncate module ([`8e1d3f1`](https://github.com/rabbitmq/rabbitmq-common/commit/8e1d3f103a2c29c0371f9be9541b51055087e2b8))
