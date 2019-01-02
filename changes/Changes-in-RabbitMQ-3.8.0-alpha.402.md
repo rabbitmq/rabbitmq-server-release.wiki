@@ -4,6 +4,8 @@
 
 Commits since `v3.8.0-beta.1`:
 
+* Wording ([`76a33a6`](https://github.com/rabbitmq/rabbitmq-common/commit/76a33a658d1c16da85f9295199bb7c82bf36d1a1))
+* Reduce max message size to 512MB. ([`8ea9e2c`](https://github.com/rabbitmq/rabbitmq-common/commit/8ea9e2cbc1ee6604cd5112cff15ddd09462650a3))
 * Remove a macro related to the removed truncate module ([`8e1d3f1`](https://github.com/rabbitmq/rabbitmq-common/commit/8e1d3f103a2c29c0371f9be9541b51055087e2b8))
 * Stop microstate accounting after sampling ([`3e50d68`](https://github.com/rabbitmq/rabbitmq-common/commit/3e50d685152d5c8a6861a0dd013fefd5844f00ec))
 * rabbitmq-hexpm.mk: Switch to hexpm-cli 0.2.0 ([`974d8c4`](https://github.com/rabbitmq/rabbitmq-common/commit/974d8c4a0768109944273980c8d56dd510cc6b3a))
@@ -20,8 +22,12 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Rework message size limit test ([`b1b995ca9`](https://github.com/rabbitmq/rabbitmq-server/commit/b1b995ca9f7eb45c90cbfb31194c81af3e798321))
+* Open the channel after max length limit is configured ([`2cd21ee0e`](https://github.com/rabbitmq/rabbitmq-server/commit/2cd21ee0e87cfd646b753cfbb8de32b50773bd68))
 * Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`b25381a3f`](https://github.com/rabbitmq/rabbitmq-server/commit/b25381a3f1089500d2bdb5d14289aced767cf057))
 * Modify test so generated ciphers are in the expected order ([`93164c657`](https://github.com/rabbitmq/rabbitmq-server/commit/93164c657e738747fb2816eb78c52a6453892f0f))
+* Move application environment read to the channel intialisation. ([`7858e4499`](https://github.com/rabbitmq/rabbitmq-server/commit/7858e4499d679c7399e7593c34b06d55982abec4))
+* Introduce a configurable limit to message size. ([`03fc22ddd`](https://github.com/rabbitmq/rabbitmq-server/commit/03fc22ddd9d0b47fb735f36c4c5421a7baeb2ad9))
 * Quorum queue: purege should not remove checkout out messages. ([`16728ecbc`](https://github.com/rabbitmq/rabbitmq-server/commit/16728ecbc56c4a200a4d86ff99f4527b2e8dbec7))
 * rabbit_fifo: apply/4 -> apply/3 ([`b20ad12d7`](https://github.com/rabbitmq/rabbitmq-server/commit/b20ad12d7b2f9769493fbbbb35eb672b0bd75343))
 * Do not include x-delivery-count header on first delivery. ([`9987bef6d`](https://github.com/rabbitmq/rabbitmq-server/commit/9987bef6d371653e0a5ba87b734b1cbf4a91444f))
@@ -508,6 +514,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.7.4`:
 
+* Wording ([`76a33a6`](https://github.com/rabbitmq/rabbitmq-common/commit/76a33a658d1c16da85f9295199bb7c82bf36d1a1))
+* Reduce max message size to 512MB. ([`8ea9e2c`](https://github.com/rabbitmq/rabbitmq-common/commit/8ea9e2cbc1ee6604cd5112cff15ddd09462650a3))
 * Remove a macro related to the removed truncate module ([`8e1d3f1`](https://github.com/rabbitmq/rabbitmq-common/commit/8e1d3f103a2c29c0371f9be9541b51055087e2b8))
 * Stop microstate accounting after sampling ([`3e50d68`](https://github.com/rabbitmq/rabbitmq-common/commit/3e50d685152d5c8a6861a0dd013fefd5844f00ec))
 * rabbitmq-hexpm.mk: Switch to hexpm-cli 0.2.0 ([`974d8c4`](https://github.com/rabbitmq/rabbitmq-common/commit/974d8c4a0768109944273980c8d56dd510cc6b3a))
@@ -610,8 +618,12 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Rework message size limit test ([`b1b995ca9`](https://github.com/rabbitmq/rabbitmq-server/commit/b1b995ca9f7eb45c90cbfb31194c81af3e798321))
+* Open the channel after max length limit is configured ([`2cd21ee0e`](https://github.com/rabbitmq/rabbitmq-server/commit/2cd21ee0e87cfd646b753cfbb8de32b50773bd68))
 * Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`b25381a3f`](https://github.com/rabbitmq/rabbitmq-server/commit/b25381a3f1089500d2bdb5d14289aced767cf057))
 * Modify test so generated ciphers are in the expected order ([`93164c657`](https://github.com/rabbitmq/rabbitmq-server/commit/93164c657e738747fb2816eb78c52a6453892f0f))
+* Move application environment read to the channel intialisation. ([`7858e4499`](https://github.com/rabbitmq/rabbitmq-server/commit/7858e4499d679c7399e7593c34b06d55982abec4))
+* Introduce a configurable limit to message size. ([`03fc22ddd`](https://github.com/rabbitmq/rabbitmq-server/commit/03fc22ddd9d0b47fb735f36c4c5421a7baeb2ad9))
 * Quorum queue: purege should not remove checkout out messages. ([`16728ecbc`](https://github.com/rabbitmq/rabbitmq-server/commit/16728ecbc56c4a200a4d86ff99f4527b2e8dbec7))
 * rabbit_fifo: apply/4 -> apply/3 ([`b20ad12d7`](https://github.com/rabbitmq/rabbitmq-server/commit/b20ad12d7b2f9769493fbbbb35eb672b0bd75343))
 * Do not include x-delivery-count header on first delivery. ([`9987bef6d`](https://github.com/rabbitmq/rabbitmq-server/commit/9987bef6d371653e0a5ba87b734b1cbf4a91444f))
