@@ -1,5 +1,11 @@
 # Changes since RabbitMQ 3.7.10-rc.3
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.10-rc.3`:
+
+* Merge pull request #290 from rabbitmq/more-defensive-amqp-params/2 ([`5d5202e`](https://github.com/rabbitmq/rabbitmq-common/commit/5d5202e058eaa9080519be6ef5491d35ace56731))
+
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.10-rc.3`:
@@ -7,11 +13,23 @@ Commits since `v3.7.10-rc.3`:
 * Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`b748cff5c`](https://github.com/rabbitmq/rabbitmq-server/commit/b748cff5c186a874af568ad557efcedb412d02cf))
 * Modify test so generated ciphers are in the expected order ([`ff38347f2`](https://github.com/rabbitmq/rabbitmq-server/commit/ff38347f2ca8cf1cf7c5aa8047a510742e03c81f))
 
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `v3.7.10-rc.3`:
+
+* Additional tests extracted from rabbitmq/rabbitmq-stomp#130 ([`23332f7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/23332f763fc58c0f6329d325833bb06178e2f96b))
+
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
 Commits since `v3.7.10-rc.2`:
 
 * Squash a few compiler warnings ([`4c889ac`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4c889ac3084632af4c25d9f1d2ffb60d610a951a))
+
+## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
+
+Commits since `v3.7.10-rc.3`:
+
+* New style config: support stomp.tcp_listen_options.* ([`cf0c42f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cf0c42f023d1e297c5e3ab179108316f1a96794d))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
@@ -40,6 +58,7 @@ Commits since `v3.7.10-rc.3`:
 
 Commits since `v3.7.9`:
 
+* Merge pull request #290 from rabbitmq/more-defensive-amqp-params/2 ([`5d5202e`](https://github.com/rabbitmq/rabbitmq-common/commit/5d5202e058eaa9080519be6ef5491d35ace56731))
 * Remove a macro related to the removed truncate module ([`5235b75`](https://github.com/rabbitmq/rabbitmq-common/commit/5235b752bad24f8a7dbbcfa54c20c1163576b91a))
 * Stop microstate accounting after sampling ([`57eeaa4`](https://github.com/rabbitmq/rabbitmq-common/commit/57eeaa433ff44a4a62a8b7a27b0426ad4d7ff51e))
 * Introduce rabbit_runtime ([`78e0a8e`](https://github.com/rabbitmq/rabbitmq-common/commit/78e0a8e38470fea1b68a8e817cc12f690dfa892a))
@@ -206,6 +225,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Additional tests extracted from rabbitmq/rabbitmq-stomp#130 ([`23332f7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/23332f763fc58c0f6329d325833bb06178e2f96b))
 * Remove a duplicate control_throttle ([`4ee9ac2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4ee9ac2bb379a25144f4f8fa592cdb7510395844))
 * Allow giving the peer address directly for initial_state ([`b20496b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b20496b051941b2d02263368db10e672f41f52aa))
 * Use the built-in Ranch PROXY protocol support ([`d897f32`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d897f329f5e2f87f76f97b508a14bb284d3d84e3))
@@ -268,6 +288,7 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* New style config: support stomp.tcp_listen_options.* ([`cf0c42f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cf0c42f023d1e297c5e3ab179108316f1a96794d))
 * Use the built-in Ranch PROXY protocol support ([`0dc2a22`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0dc2a22a885d30bcbb58d44a507f11d66a5b57e8))
 * Update rabbitmq-components.mk ([`4634661`](https://github.com/rabbitmq/rabbitmq-stomp/commit/463466155baedfa421893612c8456356c877b7f8))
 * Update rabbitmq-components.mk ([`05ee361`](https://github.com/rabbitmq/rabbitmq-stomp/commit/05ee3612782a53afd17457c1ffe1227220f13f9c))
