@@ -35,6 +35,12 @@ Commits since `v3.7.10-rc.3`:
 
 Commits since `v3.7.10-rc.3`:
 
+* Missing var(s), condition braces, semicolons ([`bc3ca5bf`](https://github.com/rabbitmq/rabbitmq-management/commit/bc3ca5bfe4d57eddf93b8e8a95e009ce7f57e0ef))
+* Escape filter values ([`347f1bf8`](https://github.com/rabbitmq/rabbitmq-management/commit/347f1bf8c4aaea231fc5d3cae127a6dbe6304484))
+* Variable naming ([`bb443bb9`](https://github.com/rabbitmq/rabbitmq-management/commit/bb443bb912a9fe604144ee2b5b7cab4f807acc6d))
+* Rename a function ([`79f43e9c`](https://github.com/rabbitmq/rabbitmq-management/commit/79f43e9cef38ebac884b7953466562cd44fdc4a1))
+* Remove a comment that's no longer relevant ([`ecdd3cc8`](https://github.com/rabbitmq/rabbitmq-management/commit/ecdd3cc8947769d40e8858c0951d986bd96172b8))
+* Correct a typo in function name ([`20aaf53b`](https://github.com/rabbitmq/rabbitmq-management/commit/20aaf53b6d0825eaf4cbac5fb8e0fcb3fb05d3b7))
 * Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`fbe7fa90`](https://github.com/rabbitmq/rabbitmq-management/commit/fbe7fa90499bb7acf9acf603ff9752e542cfca2e))
 * Modify test so generated ciphers are in the expected order ([`c5943f7c`](https://github.com/rabbitmq/rabbitmq-management/commit/c5943f7c5b60f0f9ee81d310f4b30c6e2cb327b6))
 
@@ -330,6 +336,12 @@ Commits since `v3.7.9`:
 
 Commits since `v3.7.9`:
 
+* Missing var(s), condition braces, semicolons ([`bc3ca5bf`](https://github.com/rabbitmq/rabbitmq-management/commit/bc3ca5bfe4d57eddf93b8e8a95e009ce7f57e0ef))
+* Escape filter values ([`347f1bf8`](https://github.com/rabbitmq/rabbitmq-management/commit/347f1bf8c4aaea231fc5d3cae127a6dbe6304484))
+* Variable naming ([`bb443bb9`](https://github.com/rabbitmq/rabbitmq-management/commit/bb443bb912a9fe604144ee2b5b7cab4f807acc6d))
+* Rename a function ([`79f43e9c`](https://github.com/rabbitmq/rabbitmq-management/commit/79f43e9cef38ebac884b7953466562cd44fdc4a1))
+* Remove a comment that's no longer relevant ([`ecdd3cc8`](https://github.com/rabbitmq/rabbitmq-management/commit/ecdd3cc8947769d40e8858c0951d986bd96172b8))
+* Correct a typo in function name ([`20aaf53b`](https://github.com/rabbitmq/rabbitmq-management/commit/20aaf53b6d0825eaf4cbac5fb8e0fcb3fb05d3b7))
 * Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`fbe7fa90`](https://github.com/rabbitmq/rabbitmq-management/commit/fbe7fa90499bb7acf9acf603ff9752e542cfca2e))
 * Modify test so generated ciphers are in the expected order ([`c5943f7c`](https://github.com/rabbitmq/rabbitmq-management/commit/c5943f7c5b60f0f9ee81d310f4b30c6e2cb327b6))
 * Support cipher suites and more TLS listener options ([`60f80d7a`](https://github.com/rabbitmq/rabbitmq-management/commit/60f80d7a1be2b8b6889ee5e9f2cca450be400b11))
