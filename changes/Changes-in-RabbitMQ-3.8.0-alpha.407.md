@@ -296,6 +296,9 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Missing var(s), condition braces, semicolons ([`0fd4da3f`](https://github.com/rabbitmq/rabbitmq-management/commit/0fd4da3f0462f991d603490bae710e01920d4a96))
+* Escape filter values ([`fb391bf3`](https://github.com/rabbitmq/rabbitmq-management/commit/fb391bf35326016ae044315a1376b85b83409d55))
+* Variable naming ([`0689dfdf`](https://github.com/rabbitmq/rabbitmq-management/commit/0689dfdf0edefa9224138f3df4a9e220bb273b10))
 * Rename a function ([`e8c3c775`](https://github.com/rabbitmq/rabbitmq-management/commit/e8c3c775d3c9e669a399ebb3daf9cc1dd9b784d1))
 * Remove a comment that's no longer relevant ([`d23666c4`](https://github.com/rabbitmq/rabbitmq-management/commit/d23666c49f4a717667b9dcf98a5f0329bcce9292))
 * Correct a typo in function name ([`63b1e967`](https://github.com/rabbitmq/rabbitmq-management/commit/63b1e967ef374a5084b04ef236e874c99244bd4a))
@@ -1774,6 +1777,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Missing var(s), condition braces, semicolons ([`0fd4da3f`](https://github.com/rabbitmq/rabbitmq-management/commit/0fd4da3f0462f991d603490bae710e01920d4a96))
+* Escape filter values ([`fb391bf3`](https://github.com/rabbitmq/rabbitmq-management/commit/fb391bf35326016ae044315a1376b85b83409d55))
+* Variable naming ([`0689dfdf`](https://github.com/rabbitmq/rabbitmq-management/commit/0689dfdf0edefa9224138f3df4a9e220bb273b10))
 * Rename a function ([`e8c3c775`](https://github.com/rabbitmq/rabbitmq-management/commit/e8c3c775d3c9e669a399ebb3daf9cc1dd9b784d1))
 * Remove a comment that's no longer relevant ([`d23666c4`](https://github.com/rabbitmq/rabbitmq-management/commit/d23666c49f4a717667b9dcf98a5f0329bcce9292))
 * Correct a typo in function name ([`63b1e967`](https://github.com/rabbitmq/rabbitmq-management/commit/63b1e967ef374a5084b04ef236e874c99244bd4a))
