@@ -166,6 +166,11 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* More tests for #40 ([`0ea8469`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0ea8469f18ce1ac86952472e19bcded9e86cf257))
+* Refactor test code ([`ed37c62`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ed37c623f7bdd3f6b02ae762eedbec7d6989f3bd))
+* Make sure binding's bucket keys are sorted as they form a range ([`392d964`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/392d964b660436b00e0979e9b9660c1d3e014826))
+* More tests for #40 ([`7b9d6de`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7b9d6de7dfa37db5d880bc910affb360305fdd82))
+* Add a failing test for the scenario outlined in #40 ([`d06f037`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d06f037e20000e2877ae11cb9e4d778409920660))
 * Update rabbitmq-components.mk ([`2d363f7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2d363f78bb7d56bf14743184176319b415b088bb))
 * Update rabbitmq-components.mk ([`ace07b4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ace07b4a4c1e28f7d4a7b9587af96d062591c751))
 * Update rabbitmq-components.mk ([`73b54e7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/73b54e71cd19a0bd5096db4a90724fade4454680))
@@ -1261,6 +1266,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* More tests for #40 ([`0ea8469`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0ea8469f18ce1ac86952472e19bcded9e86cf257))
+* Refactor test code ([`ed37c62`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ed37c623f7bdd3f6b02ae762eedbec7d6989f3bd))
+* Make sure binding's bucket keys are sorted as they form a range ([`392d964`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/392d964b660436b00e0979e9b9660c1d3e014826))
+* More tests for #40 ([`7b9d6de`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7b9d6de7dfa37db5d880bc910affb360305fdd82))
+* Add a failing test for the scenario outlined in #40 ([`d06f037`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d06f037e20000e2877ae11cb9e4d778409920660))
 * Update rabbitmq-components.mk ([`2d363f7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2d363f78bb7d56bf14743184176319b415b088bb))
 * Update rabbitmq-components.mk ([`ace07b4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ace07b4a4c1e28f7d4a7b9587af96d062591c751))
 * Update rabbitmq-components.mk ([`73b54e7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/73b54e71cd19a0bd5096db4a90724fade4454680))
