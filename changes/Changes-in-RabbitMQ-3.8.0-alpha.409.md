@@ -476,6 +476,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Update rabbitmq_statefulsets.yaml ([`38072b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/38072b5d5498a8201242fa207594240322629def))
 * Update rabbitmq-components.mk ([`6cf3744`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6cf3744c84dd888e6c970b846be85bcac9771ead))
 * Update rabbitmq-components.mk ([`e1dfc34`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e1dfc3489631e1c2b4fba9257fb4e253876a8e95))
 * Update rabbitmq-components.mk ([`1139477`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/11394779e4646b0e34168e23205efd05ce0d71f5))
@@ -2363,6 +2364,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq_statefulsets.yaml ([`38072b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/38072b5d5498a8201242fa207594240322629def))
 * Update rabbitmq-components.mk ([`6cf3744`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6cf3744c84dd888e6c970b846be85bcac9771ead))
 * Update rabbitmq-components.mk ([`e1dfc34`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e1dfc3489631e1c2b4fba9257fb4e253876a8e95))
 * Update rabbitmq-components.mk ([`1139477`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/11394779e4646b0e34168e23205efd05ce0d71f5))
