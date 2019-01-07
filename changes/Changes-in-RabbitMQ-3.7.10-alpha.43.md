@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.10-rc.4
+# Changes since RabbitMQ 3.7.10
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -68,7 +68,7 @@ Commits since `v3.7.10-rc.3`:
 * Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`2c7dc7e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2c7dc7eaf04a1fb068d136c5ac1a440423075337))
 * Modify test so generated ciphers are in the expected order ([`4c8e821`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4c8e8213bb86289f0573bc55e490669cf69ed95a))
 
-# Changes since RabbitMQ 3.7.9
+# Changes since RabbitMQ 3.7.10
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -554,18 +554,3 @@ Commits since `v3.7.9`:
 * Update rabbitmq-components.mk ([`63ba900`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/63ba9005805eec2dba0555e2196129e6af53e02e))
 * Update rabbitmq-components.mk ([`b96dcad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b96dcad81e9959476c2e33e8699450bf48088d56))
 * Update rabbitmq-components.mk ([`cfbcbad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cfbcbad07bc29a5bd4caed11ad2958dd33b1d6d9))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.9`:
-
-* Add package changelog entries for 3.7.10-rc.4 ([`63d77c7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/63d77c7d496d7800abe1c60898cdc1278912581d))
-* Add package changelog entries for 3.7.10-rc.3 ([`fd52d06`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fd52d06ee3cb2dece53aedfcf9a54df8707fe87a))
-* Add package changelog entries for 3.7.10-rc.2 ([`67e68c5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/67e68c522bb94adda4063a19ea54b7d165fec455))
-* Add package changelog entries for 3.7.10-rc.1 ([`cbbbcc9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/cbbbcc9763f47a3139dfd10f2f27ed8756408f29))
-* Update rabbitmq-components.mk ([`d1c127b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d1c127b600024d26a6e6897949845cbb49814e59))
-* Update rabbitmq-components.mk ([`a587de5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a587de579a7b292513e841592b3a2dd880bd3e84))
-* Update rabbitmq-components.mk ([`f6a6a9a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f6a6a9aff0b83fdc5c04fabf26b8ea3124425edc))
-* Update rabbitmq-components.mk ([`ef634ad`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ef634adfbd18c319d1218de6e9682aaff280c7bd))
-* Update rabbitmq-components.mk ([`0e5b570`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0e5b57061d2c4aabb894b6606246f92c755dc06c))
-* Use ocf_attribute_target instead of crm_node ([`f8403e0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f8403e09da585dc904bcc65d0b2a69853e69190c))
