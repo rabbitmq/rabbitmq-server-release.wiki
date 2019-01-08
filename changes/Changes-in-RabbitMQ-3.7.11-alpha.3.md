@@ -2,16 +2,16 @@
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.7.10-rc.3`:
+Commits since `v3.7.10`:
 
-* Merge pull request #290 from rabbitmq/more-defensive-amqp-params/2 ([`5d5202e`](https://github.com/rabbitmq/rabbitmq-common/commit/5d5202e058eaa9080519be6ef5491d35ace56731))
+* Travis CI: Use Elixir 1.6.6 ([`cb4c8b6`](https://github.com/rabbitmq/rabbitmq-common/commit/cb4c8b6d01f66fb0d8eec2e8972d0b2bacb49b81))
+* Makefile: Remove the Hex.pm `maintainers` field from .app ([`de2eca8`](https://github.com/rabbitmq/rabbitmq-common/commit/de2eca859bbbae6182fa7673b07e65c2ff6bfe7a))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.10-rc.3`:
+Commits since `v3.7.10`:
 
-* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`b748cff5c`](https://github.com/rabbitmq/rabbitmq-server/commit/b748cff5c186a874af568ad557efcedb412d02cf))
-* Modify test so generated ciphers are in the expected order ([`ff38347f2`](https://github.com/rabbitmq/rabbitmq-server/commit/ff38347f2ca8cf1cf7c5aa8047a510742e03c81f))
+* New style config file example: list settings added in 3.7.9 and 3.7.10 ([`924916132`](https://github.com/rabbitmq/rabbitmq-server/commit/9249161323e30384c85ac3e5d395b8b0d5277eab))
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
 
@@ -72,51 +72,16 @@ Commits since `v3.7.10-rc.3`:
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.7.9`:
+Commits since `v3.7.10`:
 
-* Merge pull request #290 from rabbitmq/more-defensive-amqp-params/2 ([`5d5202e`](https://github.com/rabbitmq/rabbitmq-common/commit/5d5202e058eaa9080519be6ef5491d35ace56731))
-* Remove a macro related to the removed truncate module ([`5235b75`](https://github.com/rabbitmq/rabbitmq-common/commit/5235b752bad24f8a7dbbcfa54c20c1163576b91a))
-* Stop microstate accounting after sampling ([`57eeaa4`](https://github.com/rabbitmq/rabbitmq-common/commit/57eeaa433ff44a4a62a8b7a27b0426ad4d7ff51e))
-* Introduce rabbit_runtime ([`78e0a8e`](https://github.com/rabbitmq/rabbitmq-common/commit/78e0a8e38470fea1b68a8e817cc12f690dfa892a))
-* rabbitmq-hexpm.mk: Switch to hexpm-cli 0.2.0 ([`9e52134`](https://github.com/rabbitmq/rabbitmq-common/commit/9e5213456c388c9555fa2e2bd958180d945796aa))
-* Add a macro to identify processes in Looking Glass ([`4d517e2`](https://github.com/rabbitmq/rabbitmq-common/commit/4d517e239f26bac7490a5ac4b36b23bc0d9e3e59))
-* Support rabbit_proxy_socket tuples in rabbit_net:getstat/2 ([`4154987`](https://github.com/rabbitmq/rabbitmq-common/commit/41549878a3030ce534bdc4fa94c3fa6e8168fc57))
-* Use the built-in Ranch PROXY protocol support ([`fd50f08`](https://github.com/rabbitmq/rabbitmq-common/commit/fd50f08d5a87f3908ec2c373096ae583d72ba93f))
-* rabbitmq_clusterer has been out of support since 3.7.0 ([`0f7dfec`](https://github.com/rabbitmq/rabbitmq-common/commit/0f7dfecc87dfe31f1031c9f523dc60f213fc3640))
-* rabbitmq_management_visualiser has been unsupported since 3.7.0 ([`409cb8b`](https://github.com/rabbitmq/rabbitmq-common/commit/409cb8b42a6f3d8f4f76183c24a95cfce1f7c73d))
-* Restore the Ra dependency ([`32ba4fb`](https://github.com/rabbitmq/rabbitmq-common/commit/32ba4fb1082a8460367e26abf6a37856d3a4ea62))
-* Update rabbitmq-components.mk ([`414f0bb`](https://github.com/rabbitmq/rabbitmq-common/commit/414f0bbbc26b6b8e97612f3da663606529a335bb))
-* rabbitmq-run.mk: Fix stop-brokers with NODES > 1 ([`e6e27f5`](https://github.com/rabbitmq/rabbitmq-common/commit/e6e27f5c21443110a1a906f0d69868a9d43709d3))
+* Travis CI: Use Elixir 1.6.6 ([`cb4c8b6`](https://github.com/rabbitmq/rabbitmq-common/commit/cb4c8b6d01f66fb0d8eec2e8972d0b2bacb49b81))
+* Makefile: Remove the Hex.pm `maintainers` field from .app ([`de2eca8`](https://github.com/rabbitmq/rabbitmq-common/commit/de2eca859bbbae6182fa7673b07e65c2ff6bfe7a))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.9`:
+Commits since `v3.7.10`:
 
-* Reverse order of ciphers in generated file to ensure they match rabbitmq.conf. The ct helpers will not verify this as the snippets and results are deep sorted ([`b748cff5c`](https://github.com/rabbitmq/rabbitmq-server/commit/b748cff5c186a874af568ad557efcedb412d02cf))
-* Modify test so generated ciphers are in the expected order ([`ff38347f2`](https://github.com/rabbitmq/rabbitmq-server/commit/ff38347f2ca8cf1cf7c5aa8047a510742e03c81f))
-* Merge pull request #1685 from rabbitmq/rabbitmq-server-1682 ([`94dadcb79`](https://github.com/rabbitmq/rabbitmq-server/commit/94dadcb791cac364d9db78f14a9d3fdd925b41b9))
-* Remove the unused truncate module ([`795141ab6`](https://github.com/rabbitmq/rabbitmq-server/commit/795141ab6a5c10607aa9ab59c44f133e17af52bb))
-* Add awk rule for new mandoc "Bd Bd-indent" class ([`907917d0a`](https://github.com/rabbitmq/rabbitmq-server/commit/907917d0a084a597dae38eb25a848628067a5f58))
-* Document new cli switches ([`124d1d0d5`](https://github.com/rabbitmq/rabbitmq-server/commit/124d1d0d54e8754199ebaeca993705af0013a6f0))
-* Add code to enforce deadline when getting channel info items. Standardize return value from info gen_server handler ([`f116fc10c`](https://github.com/rabbitmq/rabbitmq-server/commit/f116fc10caf0fd692ba5a3253c32736d66ec161b))
-* Explain how man pages are generated ([`96e8c5039`](https://github.com/rabbitmq/rabbitmq-server/commit/96e8c5039018baf9008a456ec976909b938029df))
-* Use the built-in Ranch PROXY protocol support ([`d77e11531`](https://github.com/rabbitmq/rabbitmq-server/commit/d77e11531f8477d1662d6ed42e93c411e9203982))
-* Update rabbitmq-components.mk ([`076d1282f`](https://github.com/rabbitmq/rabbitmq-server/commit/076d1282f04bd11b6719ab82286f8a18993833d7))
-* Update rabbitmq-components.mk ([`7c36f2699`](https://github.com/rabbitmq/rabbitmq-server/commit/7c36f269962a4e75914c4109ccd7ae6cb184c04b))
-* Update rabbitmq-components.mk ([`cf14c1587`](https://github.com/rabbitmq/rabbitmq-server/commit/cf14c15875f1a2eb7539353bae7cdca839b5197c))
-* Update rabbitmq-components.mk ([`93702bca7`](https://github.com/rabbitmq/rabbitmq-server/commit/93702bca70be2b22893cd27e3e0320e16357b112))
-* Update rabbitmq-components.mk ([`7ec82cd3d`](https://github.com/rabbitmq/rabbitmq-server/commit/7ec82cd3da7f701ece5bc4e992acf1b7351c7be6))
-* plugins_dist_dir/0 => plugins_dir/0 ([`1fa96f8a9`](https://github.com/rabbitmq/rabbitmq-server/commit/1fa96f8a9bdee8ca7f22345673386d4d5921339d))
-* rabbitmq_plugins: export plugins_dist_dir/0, plugins_expand_dir/0, introduce enabled_plugins_file/0 ([`1dfc44a2f`](https://github.com/rabbitmq/rabbitmq-server/commit/1dfc44a2f898819eee6a1f07da8bfbf3015b9865))
-* Contributors are welcome on the mailing list ([`1af6e96e0`](https://github.com/rabbitmq/rabbitmq-server/commit/1af6e96e0c7661089b78c390e7ba5666068f3347))
-* README updates ([`e1fdcc52a`](https://github.com/rabbitmq/rabbitmq-server/commit/e1fdcc52a5af371bd61fd6060cbad88b1b491ce5))
-* Update rabbitmq.conf.example for #1784 ([`f14f48bbb`](https://github.com/rabbitmq/rabbitmq-server/commit/f14f48bbb1b922b5809bd1aa82bbf3f3c035d52d))
-* Make it possible to configure kernel.inet_dist_listen_{min,max} via new style config ([`4c5a11364`](https://github.com/rabbitmq/rabbitmq-server/commit/4c5a11364b8610b9f259f5e2a8f70a11ada56666))
-* Don't force -q in rabbitmq-plugins ([`aa0aba891`](https://github.com/rabbitmq/rabbitmq-server/commit/aa0aba89194fc97df107f790c7dc27001fb5a56e))
-* Don't force --formatter=plugins on rabbitmq-plugins commands ([`d44ab5a3e`](https://github.com/rabbitmq/rabbitmq-server/commit/d44ab5a3ee93e6378f7be8f2092f0aa7b56c8701))
-* Merge pull request #1776 from rabbitmq/rabbitmq-cli-276 ([`89ee42bab`](https://github.com/rabbitmq/rabbitmq-server/commit/89ee42bab64307490525dcb52ae23dc6177f3ae4))
-* Merge pull request #1778 from rabbitmq/rabbitmq-server-1777 ([`ae2d2818f`](https://github.com/rabbitmq/rabbitmq-server/commit/ae2d2818ff34c3f02e3430f1882fea471024c367))
-* Garbage collect after vhost recovery ([`88dea0538`](https://github.com/rabbitmq/rabbitmq-server/commit/88dea053881b12ab33ab6232860350da2a1b95f9))
+* New style config file example: list settings added in 3.7.9 and 3.7.10 ([`924916132`](https://github.com/rabbitmq/rabbitmq-server/commit/9249161323e30384c85ac3e5d395b8b0d5277eab))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
