@@ -241,6 +241,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`3fc8f13`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3fc8f130e41512a7e5b04a7406fcf2516334df28))
 * Update rabbitmq-components.mk ([`ae10d08`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ae10d0828e34b5fc39b268b1b9cde887625aa505))
 * Update rabbitmq-components.mk ([`77f3fcd`](https://github.com/rabbitmq/rabbitmq-sharding/commit/77f3fcd506d2250b0fc30249dc476d0dd94099bb))
 * Update rabbitmq-components.mk ([`21bf336`](https://github.com/rabbitmq/rabbitmq-sharding/commit/21bf33655b44ff6922d1d0c8b0b37cbe876cfe40))
@@ -1553,6 +1554,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`3fc8f13`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3fc8f130e41512a7e5b04a7406fcf2516334df28))
 * Update rabbitmq-components.mk ([`ae10d08`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ae10d0828e34b5fc39b268b1b9cde887625aa505))
 * Update rabbitmq-components.mk ([`77f3fcd`](https://github.com/rabbitmq/rabbitmq-sharding/commit/77f3fcd506d2250b0fc30249dc476d0dd94099bb))
 * Update rabbitmq-components.mk ([`21bf336`](https://github.com/rabbitmq/rabbitmq-sharding/commit/21bf33655b44ff6922d1d0c8b0b37cbe876cfe40))
