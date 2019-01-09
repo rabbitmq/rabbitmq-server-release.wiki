@@ -506,6 +506,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Update rabbitmq-components.mk ([`c23617d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c23617dd508642481d95a57911a406464dae2afb))
 * Makefile: Restore cache.ets conditionally ([`bb42b82`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bb42b8275f21c387e43596cc26097531ad96b9ce))
 * Makefile: Use separate flags for GNU tar and BSD tar ([`651923b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/651923b10a77ac9e3bf45474261aea0041c027f3))
 * Makefile: Only remove $@.git-times.txt at the end ([`a704fbf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a704fbfc03a07f840ae27725f794e2755b3c3d6d))
@@ -2518,6 +2519,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`c23617d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c23617dd508642481d95a57911a406464dae2afb))
 * Makefile: Restore cache.ets conditionally ([`bb42b82`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bb42b8275f21c387e43596cc26097531ad96b9ce))
 * Makefile: Use separate flags for GNU tar and BSD tar ([`651923b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/651923b10a77ac9e3bf45474261aea0041c027f3))
 * Makefile: Only remove $@.git-times.txt at the end ([`a704fbf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a704fbfc03a07f840ae27725f794e2755b3c3d6d))
