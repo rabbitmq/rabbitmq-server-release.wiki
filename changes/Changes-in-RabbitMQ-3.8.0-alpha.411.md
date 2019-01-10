@@ -506,6 +506,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Update rabbitmq-components.mk ([`5ceae5a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5ceae5a23661a7300b707288bebd1d2378f8490c))
 * Update rabbitmq-components.mk ([`c23617d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c23617dd508642481d95a57911a406464dae2afb))
 * Makefile: Restore cache.ets conditionally ([`bb42b82`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bb42b8275f21c387e43596cc26097531ad96b9ce))
 * Makefile: Use separate flags for GNU tar and BSD tar ([`651923b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/651923b10a77ac9e3bf45474261aea0041c027f3))
@@ -2519,6 +2520,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`5ceae5a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5ceae5a23661a7300b707288bebd1d2378f8490c))
 * Update rabbitmq-components.mk ([`c23617d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c23617dd508642481d95a57911a406464dae2afb))
 * Makefile: Restore cache.ets conditionally ([`bb42b82`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bb42b8275f21c387e43596cc26097531ad96b9ce))
 * Makefile: Use separate flags for GNU tar and BSD tar ([`651923b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/651923b10a77ac9e3bf45474261aea0041c027f3))
