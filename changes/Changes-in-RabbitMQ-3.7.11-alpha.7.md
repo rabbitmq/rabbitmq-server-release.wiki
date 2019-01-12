@@ -16,6 +16,10 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* OTP 21 compatibility ([`c723f91c8`](https://github.com/rabbitmq/rabbitmq-server/commit/c723f91c835b2aed3ca3a551b7c2d9b4a45973d2))
+* Pre Erlang 21 stacktrace ([`62e267ff8`](https://github.com/rabbitmq/rabbitmq-server/commit/62e267ff868619b188a93238112facf18ada6be9))
+* Merge pull request #1821 from rabbitmq/lrb-update-sysmon_handler ([`ec7a8c284`](https://github.com/rabbitmq/rabbitmq-server/commit/ec7a8c284f41f640f13e89c6a3c0ef007a93edc0))
+* Merge pull request #1816 from rabbitmq/rabbitmq-server-952 ([`1475256a2`](https://github.com/rabbitmq/rabbitmq-server/commit/1475256a275d0fded72df8e512b99625a0d6274e))
 * Update rabbitmq-components.mk ([`2be5a23ff`](https://github.com/rabbitmq/rabbitmq-server/commit/2be5a23ff37db78f5cfd9bec044ef04ed845d782))
 * Travis CI: Update config from rabbitmq-common ([`efd2206e5`](https://github.com/rabbitmq/rabbitmq-server/commit/efd2206e56a90b6d96db929f1b42e24eb31e8869))
 * Makefile: Add verbose testsuites to slow testsuites ([`185a202c7`](https://github.com/rabbitmq/rabbitmq-server/commit/185a202c75cd01468c1a4d34e5816844b2dbe1e1))
@@ -211,6 +215,7 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Set connect and request timeouts ([`35948f3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/35948f3ba0b0fce2643b9aea07ba53b47044a632))
 * Update rabbitmq-components.mk ([`fc223ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fc223ad1720c8b9b7c433875fee61901a0f6645c))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
@@ -262,6 +267,10 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* OTP 21 compatibility ([`c723f91c8`](https://github.com/rabbitmq/rabbitmq-server/commit/c723f91c835b2aed3ca3a551b7c2d9b4a45973d2))
+* Pre Erlang 21 stacktrace ([`62e267ff8`](https://github.com/rabbitmq/rabbitmq-server/commit/62e267ff868619b188a93238112facf18ada6be9))
+* Merge pull request #1821 from rabbitmq/lrb-update-sysmon_handler ([`ec7a8c284`](https://github.com/rabbitmq/rabbitmq-server/commit/ec7a8c284f41f640f13e89c6a3c0ef007a93edc0))
+* Merge pull request #1816 from rabbitmq/rabbitmq-server-952 ([`1475256a2`](https://github.com/rabbitmq/rabbitmq-server/commit/1475256a275d0fded72df8e512b99625a0d6274e))
 * Update rabbitmq-components.mk ([`2be5a23ff`](https://github.com/rabbitmq/rabbitmq-server/commit/2be5a23ff37db78f5cfd9bec044ef04ed845d782))
 * Travis CI: Update config from rabbitmq-common ([`efd2206e5`](https://github.com/rabbitmq/rabbitmq-server/commit/efd2206e56a90b6d96db929f1b42e24eb31e8869))
 * Makefile: Add verbose testsuites to slow testsuites ([`185a202c7`](https://github.com/rabbitmq/rabbitmq-server/commit/185a202c75cd01468c1a4d34e5816844b2dbe1e1))
@@ -457,6 +466,7 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Set connect and request timeouts ([`35948f3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/35948f3ba0b0fce2643b9aea07ba53b47044a632))
 * Update rabbitmq-components.mk ([`fc223ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fc223ad1720c8b9b7c433875fee61901a0f6645c))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
