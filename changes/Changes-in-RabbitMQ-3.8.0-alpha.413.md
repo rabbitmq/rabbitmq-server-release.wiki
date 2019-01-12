@@ -577,6 +577,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Set connect and request timeouts ([`6ab87c9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6ab87c9ba536df75b3b992f956a7792be9b004af))
 * Update rabbitmq-components.mk ([`0e8e766`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0e8e766bf0a0fe2175f6a2a251bcaac6fb9c8d47))
 * Update rabbitmq-components.mk ([`778da1a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/778da1a216af3a73ee0f15a7b6f635310941dbe5))
 * Update rabbitmq-components.mk ([`4d8b9c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/4d8b9c2008ffa57ddb20337b3ba12c982c23716d))
@@ -2554,6 +2555,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Set connect and request timeouts ([`6ab87c9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6ab87c9ba536df75b3b992f956a7792be9b004af))
 * Update rabbitmq-components.mk ([`0e8e766`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0e8e766bf0a0fe2175f6a2a251bcaac6fb9c8d47))
 * Update rabbitmq-components.mk ([`778da1a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/778da1a216af3a73ee0f15a7b6f635310941dbe5))
 * Update rabbitmq-components.mk ([`4d8b9c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/4d8b9c2008ffa57ddb20337b3ba12c982c23716d))
