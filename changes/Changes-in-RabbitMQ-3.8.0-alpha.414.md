@@ -566,6 +566,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Set connect and request timeouts ([`85783c4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/85783c4ba75a042a0570995dbc3cc1900e5d8cdd))
 * Update rabbitmq-components.mk ([`d390b75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d390b7539749f364202bbf6667e5e4c491d28f21))
 * Update rabbitmq-components.mk ([`3de6554`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3de65543b9e296ab3594a88173d3d0c1df97e209))
 * Update rabbitmq-components.mk ([`cfc8b83`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cfc8b835f6f65422a333bf9dfef80e84bed14b7d))
@@ -2522,6 +2523,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Set connect and request timeouts ([`85783c4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/85783c4ba75a042a0570995dbc3cc1900e5d8cdd))
 * Update rabbitmq-components.mk ([`d390b75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d390b7539749f364202bbf6667e5e4c491d28f21))
 * Update rabbitmq-components.mk ([`3de6554`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3de65543b9e296ab3594a88173d3d0c1df97e209))
 * Update rabbitmq-components.mk ([`cfc8b83`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cfc8b835f6f65422a333bf9dfef80e84bed14b7d))
