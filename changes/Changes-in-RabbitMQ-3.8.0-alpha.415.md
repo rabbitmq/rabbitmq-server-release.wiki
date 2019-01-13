@@ -145,6 +145,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`942dd58`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/942dd58ee1990c5aeb7de9e09c9fd4b7d9168c30))
 * Update rabbitmq-components.mk ([`a7172f3`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/a7172f30613257c7b9c31763489d7a5d7beb2460))
 * Update rabbitmq-components.mk ([`9bfe600`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/9bfe6007369bd2bbaf407eb6b0ae8987ad7694fa))
 * Update rabbitmq-components.mk ([`99a1030`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/99a10301c231fa6c4ce0842775afa57910ac69c5))
@@ -1138,6 +1139,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`942dd58`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/942dd58ee1990c5aeb7de9e09c9fd4b7d9168c30))
 * Update rabbitmq-components.mk ([`a7172f3`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/a7172f30613257c7b9c31763489d7a5d7beb2460))
 * Update rabbitmq-components.mk ([`9bfe600`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/9bfe6007369bd2bbaf407eb6b0ae8987ad7694fa))
 * Update rabbitmq-components.mk ([`99a1030`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/99a10301c231fa6c4ce0842775afa57910ac69c5))
