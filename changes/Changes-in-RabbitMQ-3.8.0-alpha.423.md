@@ -578,6 +578,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`f6acff0`](https://github.com/rabbitmq/rabbitmq-aws/commit/f6acff0d4d931a9fb10fa83a18807e5b48d8724c))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`779c6f2`](https://github.com/rabbitmq/rabbitmq-aws/commit/779c6f2cfe8b417c980680986a828853b306d16f))
 * Update rabbitmq-components.mk ([`972c39c`](https://github.com/rabbitmq/rabbitmq-aws/commit/972c39c968889b94d04132349af4b27d80babd62))
 * Update rabbitmq-components.mk ([`c84465a`](https://github.com/rabbitmq/rabbitmq-aws/commit/c84465aa1d3a2da788466de878084ddf4f62ffa0))
@@ -2542,6 +2543,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`f6acff0`](https://github.com/rabbitmq/rabbitmq-aws/commit/f6acff0d4d931a9fb10fa83a18807e5b48d8724c))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`779c6f2`](https://github.com/rabbitmq/rabbitmq-aws/commit/779c6f2cfe8b417c980680986a828853b306d16f))
 * Update rabbitmq-components.mk ([`972c39c`](https://github.com/rabbitmq/rabbitmq-aws/commit/972c39c968889b94d04132349af4b27d80babd62))
 * Update rabbitmq-components.mk ([`c84465a`](https://github.com/rabbitmq/rabbitmq-aws/commit/c84465aa1d3a2da788466de878084ddf4f62ffa0))
