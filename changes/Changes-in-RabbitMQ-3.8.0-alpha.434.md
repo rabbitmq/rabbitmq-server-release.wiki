@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.1`:
 
+* Bump (c) year in startup banner ([`79b69f4`](https://github.com/rabbitmq/rabbitmq-common/commit/79b69f4b5132c40c7f4555882ad65ffebefa0ad3))
 * Update rabbitmq-components.mk ([`b39c3fa`](https://github.com/rabbitmq/rabbitmq-common/commit/b39c3faf206ebf5574e512284055e87a92cccc3f))
 * Travis CI: Use Ubuntu Xenial image ([`fbecf9e`](https://github.com/rabbitmq/rabbitmq-common/commit/fbecf9e854155b9fc87c4111bdaf0b0a8e30b2dd))
 * Travis CI: Test against Erlang 21.2 only ([`6f05b72`](https://github.com/rabbitmq/rabbitmq-common/commit/6f05b722d336990e5e25a7a47ed737769acfd56e))
@@ -30,10 +31,16 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Remove an unused record ([`3def8cc86`](https://github.com/rabbitmq/rabbitmq-server/commit/3def8cc86cbfb347c0fd4044088b8fcb9cad6c17))
+* Add waiting consumers when listing consumers in QQ ([`4502b9180`](https://github.com/rabbitmq/rabbitmq-server/commit/4502b9180e099a3ee9009ed99c9e2ba11d66b9b7))
+* (Un)suspect waiting consumers when node goes down or up ([`2755617b7`](https://github.com/rabbitmq/rabbitmq-server/commit/2755617b7a85208e13f0d00c9a36772672363be7))
+* Fixed years in copyright ([`dd1a33264`](https://github.com/rabbitmq/rabbitmq-server/commit/dd1a33264272c13def7601ebf216bf996c271c0b))
+* Unregister waiting consumers in QQ when channel goes down ([`e7bc1d4c0`](https://github.com/rabbitmq/rabbitmq-server/commit/e7bc1d4c07ca924d85ffb8461077caba32b21ea3))
 * Debug log message ([`a3f0b3f8c`](https://github.com/rabbitmq/rabbitmq-server/commit/a3f0b3f8c3cc3a0fce411513c32be441c89d0f3d))
 * Update rabbitmq-components.mk ([`c8d043063`](https://github.com/rabbitmq/rabbitmq-server/commit/c8d0430630c4c5c3b22f02f5c469f0217a8241b5))
 * Update to sysmon_handler 1.1.0 ([`e300a0c8b`](https://github.com/rabbitmq/rabbitmq-server/commit/e300a0c8b417c09849453f0a7beab846843568b8))
 * Correct a max message size config setting typo ([`4876e9346`](https://github.com/rabbitmq/rabbitmq-server/commit/4876e9346d7cb82da594b7831c0ef8bd194a03cf))
+* Refactor quorum_queue_SUITE for dynamic_qq_SUITE ([`0a254da65`](https://github.com/rabbitmq/rabbitmq-server/commit/0a254da651d6ff34b5ef35daf14cb31e0dafda88))
 * Update ct-config_schema expectations to include sysmon_handler defaults ([`7a4b4eb3b`](https://github.com/rabbitmq/rabbitmq-server/commit/7a4b4eb3ba1a66cb67d66ce8d09df5f02ac54f9b))
 * Squash a couple of warnings ([`490bd6b11`](https://github.com/rabbitmq/rabbitmq-server/commit/490bd6b114a8e7ff55fc6577c3c7868c1dfa5d1f))
 * NbMessages => MessageCount ([`7908688ce`](https://github.com/rabbitmq/rabbitmq-server/commit/7908688ce692ad93929bce9da19171add4772a1f))
@@ -42,6 +49,8 @@ Commits since `v3.8.0-beta.1`:
 * Formatting ([`a8d826dc9`](https://github.com/rabbitmq/rabbitmq-server/commit/a8d826dc9b7bd433a7d433cb7eead81e6f211264))
 * Formatting ([`12bee7e71`](https://github.com/rabbitmq/rabbitmq-server/commit/12bee7e718891ecfe97412201461a2aa34fb540c))
 * Add unit test for single active consumer in quorum queues ([`1613055c3`](https://github.com/rabbitmq/rabbitmq-server/commit/1613055c33a224ccd2101c8cf53466756e45bf43))
+* Add dynamic_qq_SUITE for quorum queues ([`f96f38cec`](https://github.com/rabbitmq/rabbitmq-server/commit/f96f38cec5e6a69428625ab9872e093f1365ae94))
+* Consider quorum queues in forget_cluster_node ([`6b508336f`](https://github.com/rabbitmq/rabbitmq-server/commit/6b508336f41b8ec8589165599475b14a80e37482))
 * rabbit_fifo_props: handle impossible case ([`267ee35ab`](https://github.com/rabbitmq/rabbitmq-server/commit/267ee35abb51081a3a0a676b98d22b868720cc95))
 * Makefile: Add verbose testsuites to slow testsuites ([`16c5bbfc1`](https://github.com/rabbitmq/rabbitmq-server/commit/16c5bbfc10904aca0df06ce42192b8f47edac1ba))
 * Makefile: Update the list of slow testsuites ([`57ae905cb`](https://github.com/rabbitmq/rabbitmq-server/commit/57ae905cbcbfe11ad0a4b667a5b78773e4bbf893))
@@ -53,6 +62,7 @@ Commits since `v3.8.0-beta.1`:
 * New style config file example: list settings added in 3.7.9 and 3.7.10 ([`180e8f3bd`](https://github.com/rabbitmq/rabbitmq-server/commit/180e8f3bd6c0adf55acfeb1c02659a9af93bc2be))
 * unit_inbroker_parallel_SUITE: Bump suite timetrap to 3 minutes ([`30a11aa10`](https://github.com/rabbitmq/rabbitmq-server/commit/30a11aa10062084615ef7389c35f32544dd39006))
 * Update with Ra server supervision changes ([`65e697981`](https://github.com/rabbitmq/rabbitmq-server/commit/65e6979810a16605e37c585d3c4817fab03ee178))
+* Implement rabbit_quorum_queue:stat/1 ([`897e7f6a1`](https://github.com/rabbitmq/rabbitmq-server/commit/897e7f6a1bdbcf16a4bef37d50ecfa5f5e6ba7bc))
 * Filter out default exchange bindings that may already be in the database ([`7ba04a6a6`](https://github.com/rabbitmq/rabbitmq-server/commit/7ba04a6a681e3e3f805b582a7f0aa3f8361c248a))
 * Check queue existence when checking for fake bindings existence. ([`e01dc9882`](https://github.com/rabbitmq/rabbitmq-server/commit/e01dc9882a637cdb5b8b9415947d7d704b8dde91))
 * Rework message size limit test ([`b1b995ca9`](https://github.com/rabbitmq/rabbitmq-server/commit/b1b995ca9f7eb45c90cbfb31194c81af3e798321))
@@ -181,6 +191,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Support the cache_refusals conf setting ([`15ff82e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/15ff82e53925ea2ed36000bf3895ad17fddb7cf0))
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`40f2dee`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/40f2deecfae03e5d55ba1147254ad213faaa5c23))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`68d9ed5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/68d9ed5ee966e5514cc034a9ab882e2b0edcc0b8))
 * Update rabbitmq-components.mk ([`a76e92b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a76e92b8626c8ec7c4867c0a3a32e23c82a80868))
 * Update rabbitmq-components.mk ([`8923c50`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8923c500dd830a56b69e670844d1dbd708b6be15))
@@ -279,6 +291,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`9fd1660`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9fd1660b82d907ea39f69277649e8eeb46a0c016))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`766968e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/766968e75e05b34b61c41368c440bb4314cdb414))
 * Update rabbitmq-components.mk ([`defc150`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/defc150596874c3a0bc75fcd5617f2e1fb49cdb5))
 * Update rabbitmq-components.mk ([`e51fc35`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e51fc353ebb1e36a05e1ee6a33354177165acbe7))
@@ -291,6 +304,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`8b73aed`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8b73aede8a620c3db81184fd55d406964079d92b))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`9079373`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/90793733759454d1d09acfda99227817cdaf8d37))
 * Update rabbitmq-components.mk ([`16d457c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/16d457cca0e0bfb5e485f2b8aae179759577935d))
 * Update rabbitmq-components.mk ([`9ba31d1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9ba31d1bf8c1036a537b4cd1ef22ea204fb705ea))
@@ -309,6 +323,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`6126f1f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6126f1f1eeeb0f84a0c0b6347b34e394fec5816f))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`096aac2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/096aac2ed6821f61efee62d596039e19953a28a5))
 * Update rabbitmq-components.mk ([`e2fd8c2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e2fd8c215448d38cdc3c2c5825fc1e839d772734))
 * Update rabbitmq-components.mk ([`7d74eed`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7d74eed203e28fd2c1dbb6e4211835ede5da077d))
@@ -362,6 +377,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`efa7c41`](https://github.com/rabbitmq/rabbitmq-stomp/commit/efa7c413cbd039c3128e98abc0fca024e075e878))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`0d8da1a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0d8da1a441fe88ab66b5c9c2f7910b003d966e27))
 * Update rabbitmq-components.mk ([`c87c6a5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c87c6a5c2425305c473a6ed7cf4c2623a13a4d0a))
 * Update rabbitmq-components.mk ([`facecbf`](https://github.com/rabbitmq/rabbitmq-stomp/commit/facecbffe8966d8cb5d1d9d9b82bbf91d3fc8ac9))
@@ -378,6 +394,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`80e457b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/80e457b0f83ae2c6b21a3a5f8e6af5e7b176ddb5))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`bf4faac`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bf4faac33ebb8c7bb2a9470883a41a3c68f04efe))
 * Update rabbitmq-components.mk ([`d0a02ba`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d0a02ba5eff48485642ac8214cda4f3744ceee4d))
 * Update rabbitmq-components.mk ([`5f2792c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5f2792cff6bf435b6c14209c3950c099e280d85c))
@@ -390,6 +407,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`dd64f0e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd64f0e940bd06fbc39a616898653be8b6335c05))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`a6ba4d4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a6ba4d40cdecfb0b76659154c12cda9a623a482d))
 * Update rabbitmq-components.mk ([`2088d7b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2088d7b1509efbeca4da5769ab115cf1457af4e3))
 * Update rabbitmq-components.mk ([`a4ba8c2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a4ba8c2fd23bf69be2f6ad7c59496bb71d9e40f5))
@@ -454,6 +472,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`c3ffc0c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c3ffc0c5852504b8babe0370fea841fef408ab44))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`c58e50f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c58e50fafab0baddf6937dd4c5930715ea086525))
 * Update rabbitmq-components.mk ([`1518c83`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1518c83377389fba5cad9e8aa43423efd07ced50))
 * Update rabbitmq-components.mk ([`7f769e3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7f769e3038e4954b491e09b70c421e6768ff7b6b))
@@ -554,6 +573,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`0b177da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0b177da61d92f9f798e8cb10c405effc8ebbece7))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`d9bc387`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d9bc387d918c388646666cacdcada3e02664ddb2))
 * Update rabbitmq-components.mk ([`06a933c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/06a933c38e744cd522439fee6fc91df4c24e8614))
 * Update rabbitmq-components.mk ([`b546436`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b546436e352791ad811a72cca81a1f0b7e98e5de))
@@ -698,6 +718,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.7.4`:
 
+* Bump (c) year in startup banner ([`79b69f4`](https://github.com/rabbitmq/rabbitmq-common/commit/79b69f4b5132c40c7f4555882ad65ffebefa0ad3))
 * Update rabbitmq-components.mk ([`b39c3fa`](https://github.com/rabbitmq/rabbitmq-common/commit/b39c3faf206ebf5574e512284055e87a92cccc3f))
 * Travis CI: Use Ubuntu Xenial image ([`fbecf9e`](https://github.com/rabbitmq/rabbitmq-common/commit/fbecf9e854155b9fc87c4111bdaf0b0a8e30b2dd))
 * Travis CI: Test against Erlang 21.2 only ([`6f05b72`](https://github.com/rabbitmq/rabbitmq-common/commit/6f05b722d336990e5e25a7a47ed737769acfd56e))
@@ -810,10 +831,16 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Remove an unused record ([`3def8cc86`](https://github.com/rabbitmq/rabbitmq-server/commit/3def8cc86cbfb347c0fd4044088b8fcb9cad6c17))
+* Add waiting consumers when listing consumers in QQ ([`4502b9180`](https://github.com/rabbitmq/rabbitmq-server/commit/4502b9180e099a3ee9009ed99c9e2ba11d66b9b7))
+* (Un)suspect waiting consumers when node goes down or up ([`2755617b7`](https://github.com/rabbitmq/rabbitmq-server/commit/2755617b7a85208e13f0d00c9a36772672363be7))
+* Fixed years in copyright ([`dd1a33264`](https://github.com/rabbitmq/rabbitmq-server/commit/dd1a33264272c13def7601ebf216bf996c271c0b))
+* Unregister waiting consumers in QQ when channel goes down ([`e7bc1d4c0`](https://github.com/rabbitmq/rabbitmq-server/commit/e7bc1d4c07ca924d85ffb8461077caba32b21ea3))
 * Debug log message ([`a3f0b3f8c`](https://github.com/rabbitmq/rabbitmq-server/commit/a3f0b3f8c3cc3a0fce411513c32be441c89d0f3d))
 * Update rabbitmq-components.mk ([`c8d043063`](https://github.com/rabbitmq/rabbitmq-server/commit/c8d0430630c4c5c3b22f02f5c469f0217a8241b5))
 * Update to sysmon_handler 1.1.0 ([`e300a0c8b`](https://github.com/rabbitmq/rabbitmq-server/commit/e300a0c8b417c09849453f0a7beab846843568b8))
 * Correct a max message size config setting typo ([`4876e9346`](https://github.com/rabbitmq/rabbitmq-server/commit/4876e9346d7cb82da594b7831c0ef8bd194a03cf))
+* Refactor quorum_queue_SUITE for dynamic_qq_SUITE ([`0a254da65`](https://github.com/rabbitmq/rabbitmq-server/commit/0a254da651d6ff34b5ef35daf14cb31e0dafda88))
 * Update ct-config_schema expectations to include sysmon_handler defaults ([`7a4b4eb3b`](https://github.com/rabbitmq/rabbitmq-server/commit/7a4b4eb3ba1a66cb67d66ce8d09df5f02ac54f9b))
 * Squash a couple of warnings ([`490bd6b11`](https://github.com/rabbitmq/rabbitmq-server/commit/490bd6b114a8e7ff55fc6577c3c7868c1dfa5d1f))
 * NbMessages => MessageCount ([`7908688ce`](https://github.com/rabbitmq/rabbitmq-server/commit/7908688ce692ad93929bce9da19171add4772a1f))
@@ -822,6 +849,8 @@ Commits since `v3.7.4`:
 * Formatting ([`a8d826dc9`](https://github.com/rabbitmq/rabbitmq-server/commit/a8d826dc9b7bd433a7d433cb7eead81e6f211264))
 * Formatting ([`12bee7e71`](https://github.com/rabbitmq/rabbitmq-server/commit/12bee7e718891ecfe97412201461a2aa34fb540c))
 * Add unit test for single active consumer in quorum queues ([`1613055c3`](https://github.com/rabbitmq/rabbitmq-server/commit/1613055c33a224ccd2101c8cf53466756e45bf43))
+* Add dynamic_qq_SUITE for quorum queues ([`f96f38cec`](https://github.com/rabbitmq/rabbitmq-server/commit/f96f38cec5e6a69428625ab9872e093f1365ae94))
+* Consider quorum queues in forget_cluster_node ([`6b508336f`](https://github.com/rabbitmq/rabbitmq-server/commit/6b508336f41b8ec8589165599475b14a80e37482))
 * rabbit_fifo_props: handle impossible case ([`267ee35ab`](https://github.com/rabbitmq/rabbitmq-server/commit/267ee35abb51081a3a0a676b98d22b868720cc95))
 * Makefile: Add verbose testsuites to slow testsuites ([`16c5bbfc1`](https://github.com/rabbitmq/rabbitmq-server/commit/16c5bbfc10904aca0df06ce42192b8f47edac1ba))
 * Makefile: Update the list of slow testsuites ([`57ae905cb`](https://github.com/rabbitmq/rabbitmq-server/commit/57ae905cbcbfe11ad0a4b667a5b78773e4bbf893))
@@ -833,6 +862,7 @@ Commits since `v3.7.4`:
 * New style config file example: list settings added in 3.7.9 and 3.7.10 ([`180e8f3bd`](https://github.com/rabbitmq/rabbitmq-server/commit/180e8f3bd6c0adf55acfeb1c02659a9af93bc2be))
 * unit_inbroker_parallel_SUITE: Bump suite timetrap to 3 minutes ([`30a11aa10`](https://github.com/rabbitmq/rabbitmq-server/commit/30a11aa10062084615ef7389c35f32544dd39006))
 * Update with Ra server supervision changes ([`65e697981`](https://github.com/rabbitmq/rabbitmq-server/commit/65e6979810a16605e37c585d3c4817fab03ee178))
+* Implement rabbit_quorum_queue:stat/1 ([`897e7f6a1`](https://github.com/rabbitmq/rabbitmq-server/commit/897e7f6a1bdbcf16a4bef37d50ecfa5f5e6ba7bc))
 * Filter out default exchange bindings that may already be in the database ([`7ba04a6a6`](https://github.com/rabbitmq/rabbitmq-server/commit/7ba04a6a681e3e3f805b582a7f0aa3f8361c248a))
 * Check queue existence when checking for fake bindings existence. ([`e01dc9882`](https://github.com/rabbitmq/rabbitmq-server/commit/e01dc9882a637cdb5b8b9415947d7d704b8dde91))
 * Rework message size limit test ([`b1b995ca9`](https://github.com/rabbitmq/rabbitmq-server/commit/b1b995ca9f7eb45c90cbfb31194c81af3e798321))
@@ -1308,6 +1338,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Support the cache_refusals conf setting ([`15ff82e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/15ff82e53925ea2ed36000bf3895ad17fddb7cf0))
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`40f2dee`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/40f2deecfae03e5d55ba1147254ad213faaa5c23))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`68d9ed5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/68d9ed5ee966e5514cc034a9ab882e2b0edcc0b8))
 * Update rabbitmq-components.mk ([`a76e92b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a76e92b8626c8ec7c4867c0a3a32e23c82a80868))
 * Update rabbitmq-components.mk ([`8923c50`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8923c500dd830a56b69e670844d1dbd708b6be15))
@@ -1674,6 +1706,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`9fd1660`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9fd1660b82d907ea39f69277649e8eeb46a0c016))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`766968e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/766968e75e05b34b61c41368c440bb4314cdb414))
 * Update rabbitmq-components.mk ([`defc150`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/defc150596874c3a0bc75fcd5617f2e1fb49cdb5))
 * Update rabbitmq-components.mk ([`e51fc35`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e51fc353ebb1e36a05e1ee6a33354177165acbe7))
@@ -1704,6 +1737,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`8b73aed`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8b73aede8a620c3db81184fd55d406964079d92b))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`9079373`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/90793733759454d1d09acfda99227817cdaf8d37))
 * Update rabbitmq-components.mk ([`16d457c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/16d457cca0e0bfb5e485f2b8aae179759577935d))
 * Update rabbitmq-components.mk ([`9ba31d1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9ba31d1bf8c1036a537b4cd1ef22ea204fb705ea))
@@ -1753,6 +1787,7 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.0`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`6126f1f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6126f1f1eeeb0f84a0c0b6347b34e394fec5816f))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`096aac2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/096aac2ed6821f61efee62d596039e19953a28a5))
 * Update rabbitmq-components.mk ([`e2fd8c2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e2fd8c215448d38cdc3c2c5825fc1e839d772734))
 * Update rabbitmq-components.mk ([`7d74eed`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7d74eed203e28fd2c1dbb6e4211835ede5da077d))
@@ -1889,6 +1924,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`efa7c41`](https://github.com/rabbitmq/rabbitmq-stomp/commit/efa7c413cbd039c3128e98abc0fca024e075e878))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`0d8da1a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0d8da1a441fe88ab66b5c9c2f7910b003d966e27))
 * Update rabbitmq-components.mk ([`c87c6a5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c87c6a5c2425305c473a6ed7cf4c2623a13a4d0a))
 * Update rabbitmq-components.mk ([`facecbf`](https://github.com/rabbitmq/rabbitmq-stomp/commit/facecbffe8966d8cb5d1d9d9b82bbf91d3fc8ac9))
@@ -1937,6 +1973,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`80e457b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/80e457b0f83ae2c6b21a3a5f8e6af5e7b176ddb5))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`bf4faac`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bf4faac33ebb8c7bb2a9470883a41a3c68f04efe))
 * Update rabbitmq-components.mk ([`d0a02ba`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d0a02ba5eff48485642ac8214cda4f3744ceee4d))
 * Update rabbitmq-components.mk ([`5f2792c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5f2792cff6bf435b6c14209c3950c099e280d85c))
@@ -1979,6 +2016,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`dd64f0e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd64f0e940bd06fbc39a616898653be8b6335c05))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`a6ba4d4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a6ba4d40cdecfb0b76659154c12cda9a623a482d))
 * Update rabbitmq-components.mk ([`2088d7b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2088d7b1509efbeca4da5769ab115cf1457af4e3))
 * Update rabbitmq-components.mk ([`a4ba8c2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a4ba8c2fd23bf69be2f6ad7c59496bb71d9e40f5))
@@ -2253,6 +2291,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`c3ffc0c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c3ffc0c5852504b8babe0370fea841fef408ab44))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`c58e50f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c58e50fafab0baddf6937dd4c5930715ea086525))
 * Update rabbitmq-components.mk ([`1518c83`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1518c83377389fba5cad9e8aa43423efd07ced50))
 * Update rabbitmq-components.mk ([`7f769e3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7f769e3038e4954b491e09b70c421e6768ff7b6b))
@@ -2489,6 +2528,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* .travis.yml: use 21.2 as 21.2.2 builds are no available ([`0b177da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0b177da61d92f9f798e8cb10c405effc8ebbece7))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`d9bc387`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d9bc387d918c388646666cacdcada3e02664ddb2))
 * Update rabbitmq-components.mk ([`06a933c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/06a933c38e744cd522439fee6fc91df4c24e8614))
 * Update rabbitmq-components.mk ([`b546436`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b546436e352791ad811a72cca81a1f0b7e98e5de))
