@@ -16,6 +16,7 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Update (c) year ([`66705ebb2`](https://github.com/rabbitmq/rabbitmq-server/commit/66705ebb2c08e4836d3c6debbdaf53772a376e66))
 * OTP 21 compatibility ([`c723f91c8`](https://github.com/rabbitmq/rabbitmq-server/commit/c723f91c835b2aed3ca3a551b7c2d9b4a45973d2))
 * Pre Erlang 21 stacktrace ([`62e267ff8`](https://github.com/rabbitmq/rabbitmq-server/commit/62e267ff868619b188a93238112facf18ada6be9))
 * Merge pull request #1821 from rabbitmq/lrb-update-sysmon_handler ([`ec7a8c284`](https://github.com/rabbitmq/rabbitmq-server/commit/ec7a8c284f41f640f13e89c6a3c0ef007a93edc0))
@@ -53,6 +54,7 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Merge pull request #18 from rabbitmq/rabbitmq-auth-backend-cache-17 ([`39757ba`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/39757ba0d40d3fc26542368a2f93dedb26edc6a2))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 20.3 ([`a266521`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a266521a1ebacd581899d16acb38fd38ca110dd7))
 * Update rabbitmq-components.mk ([`9e85a23`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9e85a237b6fc8f33006a42b704e3578a04b9839c))
 
@@ -301,6 +303,7 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Update (c) year ([`66705ebb2`](https://github.com/rabbitmq/rabbitmq-server/commit/66705ebb2c08e4836d3c6debbdaf53772a376e66))
 * OTP 21 compatibility ([`c723f91c8`](https://github.com/rabbitmq/rabbitmq-server/commit/c723f91c835b2aed3ca3a551b7c2d9b4a45973d2))
 * Pre Erlang 21 stacktrace ([`62e267ff8`](https://github.com/rabbitmq/rabbitmq-server/commit/62e267ff868619b188a93238112facf18ada6be9))
 * Merge pull request #1821 from rabbitmq/lrb-update-sysmon_handler ([`ec7a8c284`](https://github.com/rabbitmq/rabbitmq-server/commit/ec7a8c284f41f640f13e89c6a3c0ef007a93edc0))
@@ -338,6 +341,7 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Merge pull request #18 from rabbitmq/rabbitmq-auth-backend-cache-17 ([`39757ba`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/39757ba0d40d3fc26542368a2f93dedb26edc6a2))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 20.3 ([`a266521`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a266521a1ebacd581899d16acb38fd38ca110dd7))
 * Update rabbitmq-components.mk ([`9e85a23`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9e85a237b6fc8f33006a42b704e3578a04b9839c))
 
