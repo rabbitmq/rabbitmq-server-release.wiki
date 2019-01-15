@@ -407,6 +407,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Closes #36 ([`a66a362`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a66a362b4b48ff266ee3f90bfa916b558ea565cd))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`dd64f0e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd64f0e940bd06fbc39a616898653be8b6335c05))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`a6ba4d4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a6ba4d40cdecfb0b76659154c12cda9a623a482d))
 * Update rabbitmq-components.mk ([`2088d7b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2088d7b1509efbeca4da5769ab115cf1457af4e3))
@@ -2016,6 +2017,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Closes #36 ([`a66a362`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a66a362b4b48ff266ee3f90bfa916b558ea565cd))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`dd64f0e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd64f0e940bd06fbc39a616898653be8b6335c05))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`a6ba4d4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a6ba4d40cdecfb0b76659154c12cda9a623a482d))
 * Update rabbitmq-components.mk ([`2088d7b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2088d7b1509efbeca4da5769ab115cf1457af4e3))
