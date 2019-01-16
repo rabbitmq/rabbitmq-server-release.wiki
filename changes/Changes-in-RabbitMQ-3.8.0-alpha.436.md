@@ -4,6 +4,9 @@
 
 Commits since `v3.8.0-beta.1`:
 
+* Use heartbeat_timeout/0 in more places ([`9052a79`](https://github.com/rabbitmq/rabbitmq-common/commit/9052a79dfda07a6c574803e054bb84b8c00a350c))
+* Introduce a new type, heartbeat_timeout, for documentation purposes ([`39fce88`](https://github.com/rabbitmq/rabbitmq-common/commit/39fce8898e438e2961e8851df029c97b6b102b0f))
+* Debug the start of heartbeat senders ([`616f18d`](https://github.com/rabbitmq/rabbitmq-common/commit/616f18d9a3d8a6b2a3ef018321cf12885c5c188f))
 * Bump (c) year in startup banner ([`79b69f4`](https://github.com/rabbitmq/rabbitmq-common/commit/79b69f4b5132c40c7f4555882ad65ffebefa0ad3))
 * Update rabbitmq-components.mk ([`b39c3fa`](https://github.com/rabbitmq/rabbitmq-common/commit/b39c3faf206ebf5574e512284055e87a92cccc3f))
 * Travis CI: Use Ubuntu Xenial image ([`fbecf9e`](https://github.com/rabbitmq/rabbitmq-common/commit/fbecf9e854155b9fc87c4111bdaf0b0a8e30b2dd))
@@ -31,6 +34,11 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Remove use of accept_ack ([`3d3312473`](https://github.com/rabbitmq/rabbitmq-server/commit/3d3312473b2f6fbf7c0600c605416f5e285b08e7))
+* Change quorum queue delete timeout ([`bddfe15cb`](https://github.com/rabbitmq/rabbitmq-server/commit/bddfe15cb4ddbcb2c9d2d05ce99bfd5ad6fc03fc))
+* Log this as a warning ([`1e644f471`](https://github.com/rabbitmq/rabbitmq-server/commit/1e644f471b59525d213d0c54d4fd1bf749ae06ea))
+* Improve quorum queue deletion ([`014319f84`](https://github.com/rabbitmq/rabbitmq-server/commit/014319f84004186e080894b75c9357594d7a18d8))
+* Make mandatory based on route data only ([`2593ee9e9`](https://github.com/rabbitmq/rabbitmq-server/commit/2593ee9e9f4f8ff1e0821f04f89df5ea46ce420d))
 * Remove an unused record ([`3def8cc86`](https://github.com/rabbitmq/rabbitmq-server/commit/3def8cc86cbfb347c0fd4044088b8fcb9cad6c17))
 * Add waiting consumers when listing consumers in QQ ([`4502b9180`](https://github.com/rabbitmq/rabbitmq-server/commit/4502b9180e099a3ee9009ed99c9e2ba11d66b9b7))
 * (Un)suspect waiting consumers when node goes down or up ([`2755617b7`](https://github.com/rabbitmq/rabbitmq-server/commit/2755617b7a85208e13f0d00c9a36772672363be7))
@@ -433,6 +441,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Define ConnectionRefusedError on Python 2.x ([`941e7d4b`](https://github.com/rabbitmq/rabbitmq-management/commit/941e7d4beb63a9341051f5adb77e8bf5d2b6e947))
 * Update rabbitmq-components.mk ([`f04db7f2`](https://github.com/rabbitmq/rabbitmq-management/commit/f04db7f24f8a77f67ff5b556cdc57cdd54248baf))
 * Update rabbitmq-components.mk ([`569444cd`](https://github.com/rabbitmq/rabbitmq-management/commit/569444cd9e867bc439da9c048855f75699fff037))
 * Travis CI: Update config from rabbitmq-common ([`daf7bbf5`](https://github.com/rabbitmq/rabbitmq-management/commit/daf7bbf5cb0743163df6510173bffb42924dee80))
@@ -719,6 +728,9 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.7.4`:
 
+* Use heartbeat_timeout/0 in more places ([`9052a79`](https://github.com/rabbitmq/rabbitmq-common/commit/9052a79dfda07a6c574803e054bb84b8c00a350c))
+* Introduce a new type, heartbeat_timeout, for documentation purposes ([`39fce88`](https://github.com/rabbitmq/rabbitmq-common/commit/39fce8898e438e2961e8851df029c97b6b102b0f))
+* Debug the start of heartbeat senders ([`616f18d`](https://github.com/rabbitmq/rabbitmq-common/commit/616f18d9a3d8a6b2a3ef018321cf12885c5c188f))
 * Bump (c) year in startup banner ([`79b69f4`](https://github.com/rabbitmq/rabbitmq-common/commit/79b69f4b5132c40c7f4555882ad65ffebefa0ad3))
 * Update rabbitmq-components.mk ([`b39c3fa`](https://github.com/rabbitmq/rabbitmq-common/commit/b39c3faf206ebf5574e512284055e87a92cccc3f))
 * Travis CI: Use Ubuntu Xenial image ([`fbecf9e`](https://github.com/rabbitmq/rabbitmq-common/commit/fbecf9e854155b9fc87c4111bdaf0b0a8e30b2dd))
@@ -832,6 +844,11 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Remove use of accept_ack ([`3d3312473`](https://github.com/rabbitmq/rabbitmq-server/commit/3d3312473b2f6fbf7c0600c605416f5e285b08e7))
+* Change quorum queue delete timeout ([`bddfe15cb`](https://github.com/rabbitmq/rabbitmq-server/commit/bddfe15cb4ddbcb2c9d2d05ce99bfd5ad6fc03fc))
+* Log this as a warning ([`1e644f471`](https://github.com/rabbitmq/rabbitmq-server/commit/1e644f471b59525d213d0c54d4fd1bf749ae06ea))
+* Improve quorum queue deletion ([`014319f84`](https://github.com/rabbitmq/rabbitmq-server/commit/014319f84004186e080894b75c9357594d7a18d8))
+* Make mandatory based on route data only ([`2593ee9e9`](https://github.com/rabbitmq/rabbitmq-server/commit/2593ee9e9f4f8ff1e0821f04f89df5ea46ce420d))
 * Remove an unused record ([`3def8cc86`](https://github.com/rabbitmq/rabbitmq-server/commit/3def8cc86cbfb347c0fd4044088b8fcb9cad6c17))
 * Add waiting consumers when listing consumers in QQ ([`4502b9180`](https://github.com/rabbitmq/rabbitmq-server/commit/4502b9180e099a3ee9009ed99c9e2ba11d66b9b7))
 * (Un)suspect waiting consumers when node goes down or up ([`2755617b7`](https://github.com/rabbitmq/rabbitmq-server/commit/2755617b7a85208e13f0d00c9a36772672363be7))
@@ -2110,6 +2127,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Define ConnectionRefusedError on Python 2.x ([`941e7d4b`](https://github.com/rabbitmq/rabbitmq-management/commit/941e7d4beb63a9341051f5adb77e8bf5d2b6e947))
 * Update rabbitmq-components.mk ([`f04db7f2`](https://github.com/rabbitmq/rabbitmq-management/commit/f04db7f24f8a77f67ff5b556cdc57cdd54248baf))
 * Update rabbitmq-components.mk ([`569444cd`](https://github.com/rabbitmq/rabbitmq-management/commit/569444cd9e867bc439da9c048855f75699fff037))
 * Travis CI: Update config from rabbitmq-common ([`daf7bbf5`](https://github.com/rabbitmq/rabbitmq-management/commit/daf7bbf5cb0743163df6510173bffb42924dee80))
