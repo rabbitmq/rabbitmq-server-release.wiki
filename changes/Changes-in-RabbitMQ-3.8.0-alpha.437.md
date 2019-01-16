@@ -34,10 +34,15 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Only remove durable bindings for durable queues. ([`65babdb30`](https://github.com/rabbitmq/rabbitmq-server/commit/65babdb30055dfcb827e077e80af8b9abddff905))
+* Extract function, add logging ([`13646d73c`](https://github.com/rabbitmq/rabbitmq-server/commit/13646d73cd1bdffc496908f8b6256514f07a07a5))
+* Wording ([`b07bbf7bb`](https://github.com/rabbitmq/rabbitmq-server/commit/b07bbf7bbe8a690e7979c1ca2975d8f39d1f5e96))
+* Upgrade functions are expected to return a 'ok' ([`252de442a`](https://github.com/rabbitmq/rabbitmq-server/commit/252de442a33507cf2b9b477a2b7234695c8560e7))
 * Remove use of accept_ack ([`3d3312473`](https://github.com/rabbitmq/rabbitmq-server/commit/3d3312473b2f6fbf7c0600c605416f5e285b08e7))
 * Change quorum queue delete timeout ([`bddfe15cb`](https://github.com/rabbitmq/rabbitmq-server/commit/bddfe15cb4ddbcb2c9d2d05ce99bfd5ad6fc03fc))
 * Log this as a warning ([`1e644f471`](https://github.com/rabbitmq/rabbitmq-server/commit/1e644f471b59525d213d0c54d4fd1bf749ae06ea))
 * Improve quorum queue deletion ([`014319f84`](https://github.com/rabbitmq/rabbitmq-server/commit/014319f84004186e080894b75c9357594d7a18d8))
+* Add an upgrade function to remove all default bindings. ([`2b7f157b4`](https://github.com/rabbitmq/rabbitmq-server/commit/2b7f157b4a6d2dcee6622b8cd6afc4326d0adb54))
 * Make mandatory based on route data only ([`2593ee9e9`](https://github.com/rabbitmq/rabbitmq-server/commit/2593ee9e9f4f8ff1e0821f04f89df5ea46ce420d))
 * Remove an unused record ([`3def8cc86`](https://github.com/rabbitmq/rabbitmq-server/commit/3def8cc86cbfb347c0fd4044088b8fcb9cad6c17))
 * Add waiting consumers when listing consumers in QQ ([`4502b9180`](https://github.com/rabbitmq/rabbitmq-server/commit/4502b9180e099a3ee9009ed99c9e2ba11d66b9b7))
@@ -844,10 +849,15 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Only remove durable bindings for durable queues. ([`65babdb30`](https://github.com/rabbitmq/rabbitmq-server/commit/65babdb30055dfcb827e077e80af8b9abddff905))
+* Extract function, add logging ([`13646d73c`](https://github.com/rabbitmq/rabbitmq-server/commit/13646d73cd1bdffc496908f8b6256514f07a07a5))
+* Wording ([`b07bbf7bb`](https://github.com/rabbitmq/rabbitmq-server/commit/b07bbf7bbe8a690e7979c1ca2975d8f39d1f5e96))
+* Upgrade functions are expected to return a 'ok' ([`252de442a`](https://github.com/rabbitmq/rabbitmq-server/commit/252de442a33507cf2b9b477a2b7234695c8560e7))
 * Remove use of accept_ack ([`3d3312473`](https://github.com/rabbitmq/rabbitmq-server/commit/3d3312473b2f6fbf7c0600c605416f5e285b08e7))
 * Change quorum queue delete timeout ([`bddfe15cb`](https://github.com/rabbitmq/rabbitmq-server/commit/bddfe15cb4ddbcb2c9d2d05ce99bfd5ad6fc03fc))
 * Log this as a warning ([`1e644f471`](https://github.com/rabbitmq/rabbitmq-server/commit/1e644f471b59525d213d0c54d4fd1bf749ae06ea))
 * Improve quorum queue deletion ([`014319f84`](https://github.com/rabbitmq/rabbitmq-server/commit/014319f84004186e080894b75c9357594d7a18d8))
+* Add an upgrade function to remove all default bindings. ([`2b7f157b4`](https://github.com/rabbitmq/rabbitmq-server/commit/2b7f157b4a6d2dcee6622b8cd6afc4326d0adb54))
 * Make mandatory based on route data only ([`2593ee9e9`](https://github.com/rabbitmq/rabbitmq-server/commit/2593ee9e9f4f8ff1e0821f04f89df5ea46ce420d))
 * Remove an unused record ([`3def8cc86`](https://github.com/rabbitmq/rabbitmq-server/commit/3def8cc86cbfb347c0fd4044088b8fcb9cad6c17))
 * Add waiting consumers when listing consumers in QQ ([`4502b9180`](https://github.com/rabbitmq/rabbitmq-server/commit/4502b9180e099a3ee9009ed99c9e2ba11d66b9b7))
