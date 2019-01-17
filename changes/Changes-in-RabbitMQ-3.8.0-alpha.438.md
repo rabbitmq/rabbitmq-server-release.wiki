@@ -7,6 +7,7 @@ Commits since `v3.8.0-beta.1`:
 * Use heartbeat_timeout/0 in more places ([`9052a79`](https://github.com/rabbitmq/rabbitmq-common/commit/9052a79dfda07a6c574803e054bb84b8c00a350c))
 * Introduce a new type, heartbeat_timeout, for documentation purposes ([`39fce88`](https://github.com/rabbitmq/rabbitmq-common/commit/39fce8898e438e2961e8851df029c97b6b102b0f))
 * Debug the start of heartbeat senders ([`616f18d`](https://github.com/rabbitmq/rabbitmq-common/commit/616f18d9a3d8a6b2a3ef018321cf12885c5c188f))
+* Integrate single active consumer with metrics ([`b3192ef`](https://github.com/rabbitmq/rabbitmq-common/commit/b3192efab13f5cfc38793c2c97a6837ff0af9571))
 * Bump (c) year in startup banner ([`79b69f4`](https://github.com/rabbitmq/rabbitmq-common/commit/79b69f4b5132c40c7f4555882ad65ffebefa0ad3))
 * Update rabbitmq-components.mk ([`b39c3fa`](https://github.com/rabbitmq/rabbitmq-common/commit/b39c3faf206ebf5574e512284055e87a92cccc3f))
 * Travis CI: Use Ubuntu Xenial image ([`fbecf9e`](https://github.com/rabbitmq/rabbitmq-common/commit/fbecf9e854155b9fc87c4111bdaf0b0a8e30b2dd))
@@ -34,7 +35,10 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Fix test setup ([`ffc233c1a`](https://github.com/rabbitmq/rabbitmq-server/commit/ffc233c1a2fe8b18b7ae6e9738646a4133b07067))
+* Monitor waiting consumers when entering state ([`caef9d207`](https://github.com/rabbitmq/rabbitmq-server/commit/caef9d20782b30a44efa3d2707446018f4c32e7b))
 * Only remove durable bindings for durable queues. ([`65babdb30`](https://github.com/rabbitmq/rabbitmq-server/commit/65babdb30055dfcb827e077e80af8b9abddff905))
+* Add single active field when listing consumers ([`a80f65683`](https://github.com/rabbitmq/rabbitmq-server/commit/a80f6568321d596d5fbe26edddc05d070a87a114))
 * Extract function, add logging ([`13646d73c`](https://github.com/rabbitmq/rabbitmq-server/commit/13646d73cd1bdffc496908f8b6256514f07a07a5))
 * Wording ([`b07bbf7bb`](https://github.com/rabbitmq/rabbitmq-server/commit/b07bbf7bbe8a690e7979c1ca2975d8f39d1f5e96))
 * Upgrade functions are expected to return a 'ok' ([`252de442a`](https://github.com/rabbitmq/rabbitmq-server/commit/252de442a33507cf2b9b477a2b7234695c8560e7))
@@ -42,6 +46,7 @@ Commits since `v3.8.0-beta.1`:
 * Change quorum queue delete timeout ([`bddfe15cb`](https://github.com/rabbitmq/rabbitmq-server/commit/bddfe15cb4ddbcb2c9d2d05ce99bfd5ad6fc03fc))
 * Log this as a warning ([`1e644f471`](https://github.com/rabbitmq/rabbitmq-server/commit/1e644f471b59525d213d0c54d4fd1bf749ae06ea))
 * Improve quorum queue deletion ([`014319f84`](https://github.com/rabbitmq/rabbitmq-server/commit/014319f84004186e080894b75c9357594d7a18d8))
+* Integrate single active consumer with metrics ([`bc0586580`](https://github.com/rabbitmq/rabbitmq-server/commit/bc05865808fe0bb965f1301dc7b0da272dd03426))
 * Add an upgrade function to remove all default bindings. ([`2b7f157b4`](https://github.com/rabbitmq/rabbitmq-server/commit/2b7f157b4a6d2dcee6622b8cd6afc4326d0adb54))
 * Make mandatory based on route data only ([`2593ee9e9`](https://github.com/rabbitmq/rabbitmq-server/commit/2593ee9e9f4f8ff1e0821f04f89df5ea46ce420d))
 * Remove an unused record ([`3def8cc86`](https://github.com/rabbitmq/rabbitmq-server/commit/3def8cc86cbfb347c0fd4044088b8fcb9cad6c17))
@@ -49,6 +54,7 @@ Commits since `v3.8.0-beta.1`:
 * (Un)suspect waiting consumers when node goes down or up ([`2755617b7`](https://github.com/rabbitmq/rabbitmq-server/commit/2755617b7a85208e13f0d00c9a36772672363be7))
 * Fixed years in copyright ([`dd1a33264`](https://github.com/rabbitmq/rabbitmq-server/commit/dd1a33264272c13def7601ebf216bf996c271c0b))
 * Unregister waiting consumers in QQ when channel goes down ([`e7bc1d4c0`](https://github.com/rabbitmq/rabbitmq-server/commit/e7bc1d4c07ca924d85ffb8461077caba32b21ea3))
+* Add single active consumer monitoring info to classic queue ([`b9aeacf9a`](https://github.com/rabbitmq/rabbitmq-server/commit/b9aeacf9a0fa17c5a6afb0efe9e271ee27f8468f))
 * Debug log message ([`a3f0b3f8c`](https://github.com/rabbitmq/rabbitmq-server/commit/a3f0b3f8c3cc3a0fce411513c32be441c89d0f3d))
 * Update rabbitmq-components.mk ([`c8d043063`](https://github.com/rabbitmq/rabbitmq-server/commit/c8d0430630c4c5c3b22f02f5c469f0217a8241b5))
 * Update to sysmon_handler 1.1.0 ([`e300a0c8b`](https://github.com/rabbitmq/rabbitmq-server/commit/e300a0c8b417c09849453f0a7beab846843568b8))
@@ -434,6 +440,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Add single active consumer flag in consumer metrics ([`bd4b4a6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bd4b4a6abd93d84a72eed4c46fee05d3699de848))
+* Filter single active consumer pid ([`53cdd0b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/53cdd0be37e43e48649c564604f47add7c51d07d))
 * Update rabbitmq-components.mk ([`35e18f1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/35e18f184c2aaa7b4813315f1e8284192a0ce927))
 * Update rabbitmq-components.mk ([`e306f27`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e306f27a36066025d5c3000009a38ec9db7f8cf2))
 * Travis CI: Update config from rabbitmq-common ([`fdc7629`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fdc76290c654364c9176a45047878414f62f0c6b))
@@ -446,7 +454,10 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* fix consumer_created test setup ([`588b35a9`](https://github.com/rabbitmq/rabbitmq-management/commit/588b35a9daad4efbaed747d0b1183f43307a7957))
 * Define ConnectionRefusedError on Python 2.x ([`941e7d4b`](https://github.com/rabbitmq/rabbitmq-management/commit/941e7d4beb63a9341051f5adb77e8bf5d2b6e947))
+* Add column for single active consumer in consumers view ([`49584d96`](https://github.com/rabbitmq/rabbitmq-management/commit/49584d96a0fa3b6a063da2b5b27e113d8935bc0b))
+* Support x-single-active-consumer queue parameter ([`1c4cdf52`](https://github.com/rabbitmq/rabbitmq-management/commit/1c4cdf5264c1709c89b0ef1073f2296fd8ea86e8))
 * Update rabbitmq-components.mk ([`f04db7f2`](https://github.com/rabbitmq/rabbitmq-management/commit/f04db7f24f8a77f67ff5b556cdc57cdd54248baf))
 * Update rabbitmq-components.mk ([`569444cd`](https://github.com/rabbitmq/rabbitmq-management/commit/569444cd9e867bc439da9c048855f75699fff037))
 * Travis CI: Update config from rabbitmq-common ([`daf7bbf5`](https://github.com/rabbitmq/rabbitmq-management/commit/daf7bbf5cb0743163df6510173bffb42924dee80))
@@ -736,6 +747,7 @@ Commits since `v3.7.4`:
 * Use heartbeat_timeout/0 in more places ([`9052a79`](https://github.com/rabbitmq/rabbitmq-common/commit/9052a79dfda07a6c574803e054bb84b8c00a350c))
 * Introduce a new type, heartbeat_timeout, for documentation purposes ([`39fce88`](https://github.com/rabbitmq/rabbitmq-common/commit/39fce8898e438e2961e8851df029c97b6b102b0f))
 * Debug the start of heartbeat senders ([`616f18d`](https://github.com/rabbitmq/rabbitmq-common/commit/616f18d9a3d8a6b2a3ef018321cf12885c5c188f))
+* Integrate single active consumer with metrics ([`b3192ef`](https://github.com/rabbitmq/rabbitmq-common/commit/b3192efab13f5cfc38793c2c97a6837ff0af9571))
 * Bump (c) year in startup banner ([`79b69f4`](https://github.com/rabbitmq/rabbitmq-common/commit/79b69f4b5132c40c7f4555882ad65ffebefa0ad3))
 * Update rabbitmq-components.mk ([`b39c3fa`](https://github.com/rabbitmq/rabbitmq-common/commit/b39c3faf206ebf5574e512284055e87a92cccc3f))
 * Travis CI: Use Ubuntu Xenial image ([`fbecf9e`](https://github.com/rabbitmq/rabbitmq-common/commit/fbecf9e854155b9fc87c4111bdaf0b0a8e30b2dd))
@@ -849,7 +861,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Fix test setup ([`ffc233c1a`](https://github.com/rabbitmq/rabbitmq-server/commit/ffc233c1a2fe8b18b7ae6e9738646a4133b07067))
+* Monitor waiting consumers when entering state ([`caef9d207`](https://github.com/rabbitmq/rabbitmq-server/commit/caef9d20782b30a44efa3d2707446018f4c32e7b))
 * Only remove durable bindings for durable queues. ([`65babdb30`](https://github.com/rabbitmq/rabbitmq-server/commit/65babdb30055dfcb827e077e80af8b9abddff905))
+* Add single active field when listing consumers ([`a80f65683`](https://github.com/rabbitmq/rabbitmq-server/commit/a80f6568321d596d5fbe26edddc05d070a87a114))
 * Extract function, add logging ([`13646d73c`](https://github.com/rabbitmq/rabbitmq-server/commit/13646d73cd1bdffc496908f8b6256514f07a07a5))
 * Wording ([`b07bbf7bb`](https://github.com/rabbitmq/rabbitmq-server/commit/b07bbf7bbe8a690e7979c1ca2975d8f39d1f5e96))
 * Upgrade functions are expected to return a 'ok' ([`252de442a`](https://github.com/rabbitmq/rabbitmq-server/commit/252de442a33507cf2b9b477a2b7234695c8560e7))
@@ -857,6 +872,7 @@ Commits since `v3.7.4`:
 * Change quorum queue delete timeout ([`bddfe15cb`](https://github.com/rabbitmq/rabbitmq-server/commit/bddfe15cb4ddbcb2c9d2d05ce99bfd5ad6fc03fc))
 * Log this as a warning ([`1e644f471`](https://github.com/rabbitmq/rabbitmq-server/commit/1e644f471b59525d213d0c54d4fd1bf749ae06ea))
 * Improve quorum queue deletion ([`014319f84`](https://github.com/rabbitmq/rabbitmq-server/commit/014319f84004186e080894b75c9357594d7a18d8))
+* Integrate single active consumer with metrics ([`bc0586580`](https://github.com/rabbitmq/rabbitmq-server/commit/bc05865808fe0bb965f1301dc7b0da272dd03426))
 * Add an upgrade function to remove all default bindings. ([`2b7f157b4`](https://github.com/rabbitmq/rabbitmq-server/commit/2b7f157b4a6d2dcee6622b8cd6afc4326d0adb54))
 * Make mandatory based on route data only ([`2593ee9e9`](https://github.com/rabbitmq/rabbitmq-server/commit/2593ee9e9f4f8ff1e0821f04f89df5ea46ce420d))
 * Remove an unused record ([`3def8cc86`](https://github.com/rabbitmq/rabbitmq-server/commit/3def8cc86cbfb347c0fd4044088b8fcb9cad6c17))
@@ -864,6 +880,7 @@ Commits since `v3.7.4`:
 * (Un)suspect waiting consumers when node goes down or up ([`2755617b7`](https://github.com/rabbitmq/rabbitmq-server/commit/2755617b7a85208e13f0d00c9a36772672363be7))
 * Fixed years in copyright ([`dd1a33264`](https://github.com/rabbitmq/rabbitmq-server/commit/dd1a33264272c13def7601ebf216bf996c271c0b))
 * Unregister waiting consumers in QQ when channel goes down ([`e7bc1d4c0`](https://github.com/rabbitmq/rabbitmq-server/commit/e7bc1d4c07ca924d85ffb8461077caba32b21ea3))
+* Add single active consumer monitoring info to classic queue ([`b9aeacf9a`](https://github.com/rabbitmq/rabbitmq-server/commit/b9aeacf9a0fa17c5a6afb0efe9e271ee27f8468f))
 * Debug log message ([`a3f0b3f8c`](https://github.com/rabbitmq/rabbitmq-server/commit/a3f0b3f8c3cc3a0fce411513c32be441c89d0f3d))
 * Update rabbitmq-components.mk ([`c8d043063`](https://github.com/rabbitmq/rabbitmq-server/commit/c8d0430630c4c5c3b22f02f5c469f0217a8241b5))
 * Update to sysmon_handler 1.1.0 ([`e300a0c8b`](https://github.com/rabbitmq/rabbitmq-server/commit/e300a0c8b417c09849453f0a7beab846843568b8))
@@ -2083,6 +2100,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add single active consumer flag in consumer metrics ([`bd4b4a6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bd4b4a6abd93d84a72eed4c46fee05d3699de848))
+* Filter single active consumer pid ([`53cdd0b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/53cdd0be37e43e48649c564604f47add7c51d07d))
 * Update rabbitmq-components.mk ([`35e18f1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/35e18f184c2aaa7b4813315f1e8284192a0ce927))
 * Update rabbitmq-components.mk ([`e306f27`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e306f27a36066025d5c3000009a38ec9db7f8cf2))
 * Travis CI: Update config from rabbitmq-common ([`fdc7629`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fdc76290c654364c9176a45047878414f62f0c6b))
@@ -2137,7 +2156,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* fix consumer_created test setup ([`588b35a9`](https://github.com/rabbitmq/rabbitmq-management/commit/588b35a9daad4efbaed747d0b1183f43307a7957))
 * Define ConnectionRefusedError on Python 2.x ([`941e7d4b`](https://github.com/rabbitmq/rabbitmq-management/commit/941e7d4beb63a9341051f5adb77e8bf5d2b6e947))
+* Add column for single active consumer in consumers view ([`49584d96`](https://github.com/rabbitmq/rabbitmq-management/commit/49584d96a0fa3b6a063da2b5b27e113d8935bc0b))
+* Support x-single-active-consumer queue parameter ([`1c4cdf52`](https://github.com/rabbitmq/rabbitmq-management/commit/1c4cdf5264c1709c89b0ef1073f2296fd8ea86e8))
 * Update rabbitmq-components.mk ([`f04db7f2`](https://github.com/rabbitmq/rabbitmq-management/commit/f04db7f24f8a77f67ff5b556cdc57cdd54248baf))
 * Update rabbitmq-components.mk ([`569444cd`](https://github.com/rabbitmq/rabbitmq-management/commit/569444cd9e867bc439da9c048855f75699fff037))
 * Travis CI: Update config from rabbitmq-common ([`daf7bbf5`](https://github.com/rabbitmq/rabbitmq-management/commit/daf7bbf5cb0743163df6510173bffb42924dee80))
