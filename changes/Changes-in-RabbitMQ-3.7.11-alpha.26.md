@@ -4,6 +4,10 @@
 
 Commits since `v3.7.10`:
 
+* Travis: test on Erlang 20.3 as well ([`8d1bcb6`](https://github.com/rabbitmq/rabbitmq-common/commit/8d1bcb668fc65572372a0785232c4cffac394501))
+* Use heartbeat_timeout/0 in more places ([`35770a0`](https://github.com/rabbitmq/rabbitmq-common/commit/35770a02697898f32646a1dace8627b111eb1d74))
+* Introduce a new type, heartbeat_timeout, for documentation purposes ([`332eb2b`](https://github.com/rabbitmq/rabbitmq-common/commit/332eb2bb8a174b8f0e65b8a5c35041ee49a28c54))
+* Merge pull request #293 from rabbitmq/lrb-heartbeat-debugging ([`cd39c66`](https://github.com/rabbitmq/rabbitmq-common/commit/cd39c665f53ff6904c715a91c609bd2758316dd0))
 * rabbitmq-components.mk: Add sysmon_handler 1.1.0 ([`311385c`](https://github.com/rabbitmq/rabbitmq-common/commit/311385c5da5a3316245d292802fa816a1782b0f9))
 * include/rabbit.hrl: Bump the required Erlang/OTP version to 20.3 ([`fff43ce`](https://github.com/rabbitmq/rabbitmq-common/commit/fff43ceb6a67fc88b24f0185babd9b7f782e9c52))
 * Travis CI: Erlang 20.3 seems to be unavailable on Ubuntu Xenial image... ([`60686cb`](https://github.com/rabbitmq/rabbitmq-common/commit/60686cb720487ebc63ef55121e3bd0404a955eea))
@@ -16,6 +20,7 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Merge pull request #1836 from rabbitmq/rabbitmq-server-1835 ([`d512eee58`](https://github.com/rabbitmq/rabbitmq-server/commit/d512eee58b43d6f7e853d92490ba4a1ae8512108))
 * Update (c) year ([`66705ebb2`](https://github.com/rabbitmq/rabbitmq-server/commit/66705ebb2c08e4836d3c6debbdaf53772a376e66))
 * OTP 21 compatibility ([`c723f91c8`](https://github.com/rabbitmq/rabbitmq-server/commit/c723f91c835b2aed3ca3a551b7c2d9b4a45973d2))
 * Pre Erlang 21 stacktrace ([`62e267ff8`](https://github.com/rabbitmq/rabbitmq-server/commit/62e267ff868619b188a93238112facf18ada6be9))
@@ -176,6 +181,7 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Define ConnectionRefusedError on Python 2.x ([`8dd204a7`](https://github.com/rabbitmq/rabbitmq-management/commit/8dd204a73575b818f6a8fdd1c5ea3a7f76d024b6))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 20.3 ([`0d43bc82`](https://github.com/rabbitmq/rabbitmq-management/commit/0d43bc827fc6eb5fe446460f43245da7b8748555))
 * Update rabbitmq-components.mk ([`c3094e2b`](https://github.com/rabbitmq/rabbitmq-management/commit/c3094e2badbc7de0d8cd7c1e3020996e07f3b194))
 
@@ -291,6 +297,10 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Travis: test on Erlang 20.3 as well ([`8d1bcb6`](https://github.com/rabbitmq/rabbitmq-common/commit/8d1bcb668fc65572372a0785232c4cffac394501))
+* Use heartbeat_timeout/0 in more places ([`35770a0`](https://github.com/rabbitmq/rabbitmq-common/commit/35770a02697898f32646a1dace8627b111eb1d74))
+* Introduce a new type, heartbeat_timeout, for documentation purposes ([`332eb2b`](https://github.com/rabbitmq/rabbitmq-common/commit/332eb2bb8a174b8f0e65b8a5c35041ee49a28c54))
+* Merge pull request #293 from rabbitmq/lrb-heartbeat-debugging ([`cd39c66`](https://github.com/rabbitmq/rabbitmq-common/commit/cd39c665f53ff6904c715a91c609bd2758316dd0))
 * rabbitmq-components.mk: Add sysmon_handler 1.1.0 ([`311385c`](https://github.com/rabbitmq/rabbitmq-common/commit/311385c5da5a3316245d292802fa816a1782b0f9))
 * include/rabbit.hrl: Bump the required Erlang/OTP version to 20.3 ([`fff43ce`](https://github.com/rabbitmq/rabbitmq-common/commit/fff43ceb6a67fc88b24f0185babd9b7f782e9c52))
 * Travis CI: Erlang 20.3 seems to be unavailable on Ubuntu Xenial image... ([`60686cb`](https://github.com/rabbitmq/rabbitmq-common/commit/60686cb720487ebc63ef55121e3bd0404a955eea))
@@ -303,6 +313,7 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Merge pull request #1836 from rabbitmq/rabbitmq-server-1835 ([`d512eee58`](https://github.com/rabbitmq/rabbitmq-server/commit/d512eee58b43d6f7e853d92490ba4a1ae8512108))
 * Update (c) year ([`66705ebb2`](https://github.com/rabbitmq/rabbitmq-server/commit/66705ebb2c08e4836d3c6debbdaf53772a376e66))
 * OTP 21 compatibility ([`c723f91c8`](https://github.com/rabbitmq/rabbitmq-server/commit/c723f91c835b2aed3ca3a551b7c2d9b4a45973d2))
 * Pre Erlang 21 stacktrace ([`62e267ff8`](https://github.com/rabbitmq/rabbitmq-server/commit/62e267ff868619b188a93238112facf18ada6be9))
@@ -463,6 +474,7 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Define ConnectionRefusedError on Python 2.x ([`8dd204a7`](https://github.com/rabbitmq/rabbitmq-management/commit/8dd204a73575b818f6a8fdd1c5ea3a7f76d024b6))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 20.3 ([`0d43bc82`](https://github.com/rabbitmq/rabbitmq-management/commit/0d43bc827fc6eb5fe446460f43245da7b8748555))
 * Update rabbitmq-components.mk ([`c3094e2b`](https://github.com/rabbitmq/rabbitmq-management/commit/c3094e2badbc7de0d8cd7c1e3020996e07f3b194))
 
