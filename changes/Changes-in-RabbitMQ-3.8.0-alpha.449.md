@@ -326,6 +326,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Add client ID to connection metadata ([`01a833c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/01a833c5b318e9d2b9525d10122dec61f8b3b830))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`8b73aed`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8b73aede8a620c3db81184fd55d406964079d92b))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`9079373`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/90793733759454d1d09acfda99227817cdaf8d37))
 * Update rabbitmq-components.mk ([`16d457c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/16d457cca0e0bfb5e485f2b8aae179759577935d))
@@ -457,6 +458,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Truncate client ID, product and platform info at 120 characters ([`893f78fd`](https://github.com/rabbitmq/rabbitmq-management/commit/893f78fd356bfd0f312c344cd4fa7f906a2333e4))
+* Display client ID in connection list ([`e5d252b2`](https://github.com/rabbitmq/rabbitmq-management/commit/e5d252b27f713f172acd446f725f759b9bd2869d))
 * fix consumer_created test setup ([`588b35a9`](https://github.com/rabbitmq/rabbitmq-management/commit/588b35a9daad4efbaed747d0b1183f43307a7957))
 * Define ConnectionRefusedError on Python 2.x ([`941e7d4b`](https://github.com/rabbitmq/rabbitmq-management/commit/941e7d4beb63a9341051f5adb77e8bf5d2b6e947))
 * Add column for single active consumer in consumers view ([`49584d96`](https://github.com/rabbitmq/rabbitmq-management/commit/49584d96a0fa3b6a063da2b5b27e113d8935bc0b))
@@ -1788,6 +1791,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Add client ID to connection metadata ([`01a833c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/01a833c5b318e9d2b9525d10122dec61f8b3b830))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`8b73aed`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8b73aede8a620c3db81184fd55d406964079d92b))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`9079373`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/90793733759454d1d09acfda99227817cdaf8d37))
 * Update rabbitmq-components.mk ([`16d457c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/16d457cca0e0bfb5e485f2b8aae179759577935d))
@@ -2162,6 +2166,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Truncate client ID, product and platform info at 120 characters ([`893f78fd`](https://github.com/rabbitmq/rabbitmq-management/commit/893f78fd356bfd0f312c344cd4fa7f906a2333e4))
+* Display client ID in connection list ([`e5d252b2`](https://github.com/rabbitmq/rabbitmq-management/commit/e5d252b27f713f172acd446f725f759b9bd2869d))
 * fix consumer_created test setup ([`588b35a9`](https://github.com/rabbitmq/rabbitmq-management/commit/588b35a9daad4efbaed747d0b1183f43307a7957))
 * Define ConnectionRefusedError on Python 2.x ([`941e7d4b`](https://github.com/rabbitmq/rabbitmq-management/commit/941e7d4beb63a9341051f5adb77e8bf5d2b6e947))
 * Add column for single active consumer in consumers view ([`49584d96`](https://github.com/rabbitmq/rabbitmq-management/commit/49584d96a0fa3b6a063da2b5b27e113d8935bc0b))
