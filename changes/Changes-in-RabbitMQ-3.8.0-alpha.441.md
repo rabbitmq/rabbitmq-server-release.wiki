@@ -35,6 +35,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Introduce rabbit:is_booted/0, is_booting/0 ([`267755365`](https://github.com/rabbitmq/rabbitmq-server/commit/267755365ab4fa2fd2568d86399806c442c7fd61))
+* Export rabbit:is_booting/1 ([`c5ae45e2c`](https://github.com/rabbitmq/rabbitmq-server/commit/c5ae45e2c8f26393c061ebc647c7b7cb56d0917e))
 * rabbit_fifo: refactoring ([`365cfd054`](https://github.com/rabbitmq/rabbitmq-server/commit/365cfd054e543efe399eae8a319fd92ec30ae35b))
 * Fix test setup ([`ffc233c1a`](https://github.com/rabbitmq/rabbitmq-server/commit/ffc233c1a2fe8b18b7ae6e9738646a4133b07067))
 * Monitor waiting consumers when entering state ([`caef9d207`](https://github.com/rabbitmq/rabbitmq-server/commit/caef9d20782b30a44efa3d2707446018f4c32e7b))
@@ -862,6 +864,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Introduce rabbit:is_booted/0, is_booting/0 ([`267755365`](https://github.com/rabbitmq/rabbitmq-server/commit/267755365ab4fa2fd2568d86399806c442c7fd61))
+* Export rabbit:is_booting/1 ([`c5ae45e2c`](https://github.com/rabbitmq/rabbitmq-server/commit/c5ae45e2c8f26393c061ebc647c7b7cb56d0917e))
 * rabbit_fifo: refactoring ([`365cfd054`](https://github.com/rabbitmq/rabbitmq-server/commit/365cfd054e543efe399eae8a319fd92ec30ae35b))
 * Fix test setup ([`ffc233c1a`](https://github.com/rabbitmq/rabbitmq-server/commit/ffc233c1a2fe8b18b7ae6e9738646a4133b07067))
 * Monitor waiting consumers when entering state ([`caef9d207`](https://github.com/rabbitmq/rabbitmq-server/commit/caef9d20782b30a44efa3d2707446018f4c32e7b))
