@@ -18,22 +18,10 @@ Commits since `v3.7.10`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.10`:
+Commits since `v3.7.11-rc.1`:
 
-* Merge pull request #1836 from rabbitmq/rabbitmq-server-1835 ([`d512eee58`](https://github.com/rabbitmq/rabbitmq-server/commit/d512eee58b43d6f7e853d92490ba4a1ae8512108))
-* Update (c) year ([`66705ebb2`](https://github.com/rabbitmq/rabbitmq-server/commit/66705ebb2c08e4836d3c6debbdaf53772a376e66))
-* OTP 21 compatibility ([`c723f91c8`](https://github.com/rabbitmq/rabbitmq-server/commit/c723f91c835b2aed3ca3a551b7c2d9b4a45973d2))
-* Pre Erlang 21 stacktrace ([`62e267ff8`](https://github.com/rabbitmq/rabbitmq-server/commit/62e267ff868619b188a93238112facf18ada6be9))
-* Merge pull request #1821 from rabbitmq/lrb-update-sysmon_handler ([`ec7a8c284`](https://github.com/rabbitmq/rabbitmq-server/commit/ec7a8c284f41f640f13e89c6a3c0ef007a93edc0))
-* Merge pull request #1816 from rabbitmq/rabbitmq-server-952 ([`1475256a2`](https://github.com/rabbitmq/rabbitmq-server/commit/1475256a275d0fded72df8e512b99625a0d6274e))
-* Update rabbitmq-components.mk ([`2be5a23ff`](https://github.com/rabbitmq/rabbitmq-server/commit/2be5a23ff37db78f5cfd9bec044ef04ed845d782))
-* Travis CI: Update config from rabbitmq-common ([`efd2206e5`](https://github.com/rabbitmq/rabbitmq-server/commit/efd2206e56a90b6d96db929f1b42e24eb31e8869))
-* Makefile: Add verbose testsuites to slow testsuites ([`185a202c7`](https://github.com/rabbitmq/rabbitmq-server/commit/185a202c75cd01468c1a4d34e5816844b2dbe1e1))
-* Makefile: Update the list of slow testsuites ([`f78b48e73`](https://github.com/rabbitmq/rabbitmq-server/commit/f78b48e73b55863e827883d556bfc1da61ba4c29))
-* per_vhost_connection_limit_partitions: Check connections count in a loop ([`308f6900e`](https://github.com/rabbitmq/rabbitmq-server/commit/308f6900e0f87771fd772ab6b0d74195fd55b329))
-* Travis CI: Update config from rabbitmq-common ([`592ca479d`](https://github.com/rabbitmq/rabbitmq-server/commit/592ca479daa13400d9217d89e53b0ea1c87d1037))
-* Travis CI: Update config from rabbitmq-common ([`333d8467a`](https://github.com/rabbitmq/rabbitmq-server/commit/333d8467a225ed9a8bde199f80843d2e05dcdc6d))
-* New style config file example: list settings added in 3.7.9 and 3.7.10 ([`924916132`](https://github.com/rabbitmq/rabbitmq-server/commit/9249161323e30384c85ac3e5d395b8b0d5277eab))
+* Introduce rabbit:is_booted/0, is_booting/0 ([`2ba9e19a0`](https://github.com/rabbitmq/rabbitmq-server/commit/2ba9e19a08cd79e09090414ad28996a11e806492))
+* Export rabbit:is_booting/1 ([`d107329ec`](https://github.com/rabbitmq/rabbitmq-server/commit/d107329ec014d66330e4e0aca6f0937fbc0115f2))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -114,11 +102,9 @@ Commits since `v3.7.10`:
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.7.10`:
+Commits since `v3.7.11-rc.1`:
 
-* .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 20.3 ([`16870c4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/16870c41cd4f4509bca1aaa9eefe277e7f529cb5))
-* Update rabbitmq-components.mk ([`943b0f3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/943b0f3ccb31ff94ea716436a38735f1dca300a8))
-* Use {active,once} instead of async_recv ([`b1dbf17`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1dbf17a68b780fe037eb92892c5bca591ad4d4b))
+* Add client ID to connection metadata ([`a250e50`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a250e5043f8c03328a4b51de2d282c6755b18bcf))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
@@ -179,11 +165,10 @@ Commits since `v3.7.10`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.7.10`:
+Commits since `v3.7.11-rc.1`:
 
-* Define ConnectionRefusedError on Python 2.x ([`8dd204a7`](https://github.com/rabbitmq/rabbitmq-management/commit/8dd204a73575b818f6a8fdd1c5ea3a7f76d024b6))
-* .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 20.3 ([`0d43bc82`](https://github.com/rabbitmq/rabbitmq-management/commit/0d43bc827fc6eb5fe446460f43245da7b8748555))
-* Update rabbitmq-components.mk ([`c3094e2b`](https://github.com/rabbitmq/rabbitmq-management/commit/c3094e2badbc7de0d8cd7c1e3020996e07f3b194))
+* Truncate client ID, product and platform info at 120 characters ([`c68bd9a8`](https://github.com/rabbitmq/rabbitmq-management/commit/c68bd9a8035cb385482c9f77939c311da22ce7a5))
+* Display client ID in connection list ([`fb664b32`](https://github.com/rabbitmq/rabbitmq-management/commit/fb664b3211c6d0dcb66be861643561c4e0085033))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -306,6 +291,8 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Introduce rabbit:is_booted/0, is_booting/0 ([`2ba9e19a0`](https://github.com/rabbitmq/rabbitmq-server/commit/2ba9e19a08cd79e09090414ad28996a11e806492))
+* Export rabbit:is_booting/1 ([`d107329ec`](https://github.com/rabbitmq/rabbitmq-server/commit/d107329ec014d66330e4e0aca6f0937fbc0115f2))
 * Merge pull request #1836 from rabbitmq/rabbitmq-server-1835 ([`d512eee58`](https://github.com/rabbitmq/rabbitmq-server/commit/d512eee58b43d6f7e853d92490ba4a1ae8512108))
 * Update (c) year ([`66705ebb2`](https://github.com/rabbitmq/rabbitmq-server/commit/66705ebb2c08e4836d3c6debbdaf53772a376e66))
 * OTP 21 compatibility ([`c723f91c8`](https://github.com/rabbitmq/rabbitmq-server/commit/c723f91c835b2aed3ca3a551b7c2d9b4a45973d2))
@@ -402,6 +389,7 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Add client ID to connection metadata ([`a250e50`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a250e5043f8c03328a4b51de2d282c6755b18bcf))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 20.3 ([`16870c4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/16870c41cd4f4509bca1aaa9eefe277e7f529cb5))
 * Update rabbitmq-components.mk ([`943b0f3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/943b0f3ccb31ff94ea716436a38735f1dca300a8))
 * Use {active,once} instead of async_recv ([`b1dbf17`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1dbf17a68b780fe037eb92892c5bca591ad4d4b))
@@ -467,6 +455,8 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Truncate client ID, product and platform info at 120 characters ([`c68bd9a8`](https://github.com/rabbitmq/rabbitmq-management/commit/c68bd9a8035cb385482c9f77939c311da22ce7a5))
+* Display client ID in connection list ([`fb664b32`](https://github.com/rabbitmq/rabbitmq-management/commit/fb664b3211c6d0dcb66be861643561c4e0085033))
 * Define ConnectionRefusedError on Python 2.x ([`8dd204a7`](https://github.com/rabbitmq/rabbitmq-management/commit/8dd204a73575b818f6a8fdd1c5ea3a7f76d024b6))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 20.3 ([`0d43bc82`](https://github.com/rabbitmq/rabbitmq-management/commit/0d43bc827fc6eb5fe446460f43245da7b8748555))
 * Update rabbitmq-components.mk ([`c3094e2b`](https://github.com/rabbitmq/rabbitmq-management/commit/c3094e2badbc7de0d8cd7c1e3020996e07f3b194))
