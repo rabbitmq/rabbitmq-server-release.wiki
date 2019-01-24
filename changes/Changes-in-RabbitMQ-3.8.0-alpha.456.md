@@ -404,6 +404,9 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Add test for default_topic_exchange, fixup parse_routing ([`892c1d0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/892c1d0cb01994bcab2e7a42e236c2d2fc0c2c9b))
+* Add cuttlefish config and test ([`74a5838`](https://github.com/rabbitmq/rabbitmq-stomp/commit/74a5838f7f019b821cd9f868ea372f662d08f723))
+* Add rabbitmq_stomp.default_topic_exchange configuration parameter ([`f09fcc9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f09fcc9bd6d30b507c642885fe820259b4d22e48))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`efa7c41`](https://github.com/rabbitmq/rabbitmq-stomp/commit/efa7c413cbd039c3128e98abc0fca024e075e878))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`0d8da1a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0d8da1a441fe88ab66b5c9c2f7910b003d966e27))
 * Update rabbitmq-components.mk ([`c87c6a5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c87c6a5c2425305c473a6ed7cf4c2623a13a4d0a))
@@ -1987,6 +1990,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add test for default_topic_exchange, fixup parse_routing ([`892c1d0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/892c1d0cb01994bcab2e7a42e236c2d2fc0c2c9b))
+* Add cuttlefish config and test ([`74a5838`](https://github.com/rabbitmq/rabbitmq-stomp/commit/74a5838f7f019b821cd9f868ea372f662d08f723))
+* Add rabbitmq_stomp.default_topic_exchange configuration parameter ([`f09fcc9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f09fcc9bd6d30b507c642885fe820259b4d22e48))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`efa7c41`](https://github.com/rabbitmq/rabbitmq-stomp/commit/efa7c413cbd039c3128e98abc0fca024e075e878))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`0d8da1a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0d8da1a441fe88ab66b5c9c2f7910b003d966e27))
 * Update rabbitmq-components.mk ([`c87c6a5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c87c6a5c2425305c473a6ed7cf4c2623a13a4d0a))
