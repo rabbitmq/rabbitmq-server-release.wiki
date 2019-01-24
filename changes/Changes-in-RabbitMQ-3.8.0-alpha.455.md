@@ -35,6 +35,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* backing_queue_SUITE:: Move `get_queue_sup_pid()` from rabbitmq-ct-helpers ([`3ec8ffffe`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec8ffffe780d66c451da07a6e35b78d93fa0bd2))
+* dynamic_qq_SUITE: "force delete" was implemented, remove the TODO ([`d0fd11fff`](https://github.com/rabbitmq/rabbitmq-server/commit/d0fd11fff9ae41d2b649f8b250f49bc71ed9843c))
 * Fix dynamic_qq test expectation ([`e96e06cfd`](https://github.com/rabbitmq/rabbitmq-server/commit/e96e06cfd6878fd174b56908f289869c912d7f16))
 * Always copy rabbit.schema file ([`07abb476f`](https://github.com/rabbitmq/rabbitmq-server/commit/07abb476f212dd5159bddef397f1377998afcfc7))
 * Introduce rabbit:is_booted/0, is_booting/0 ([`267755365`](https://github.com/rabbitmq/rabbitmq-server/commit/267755365ab4fa2fd2568d86399806c442c7fd61))
@@ -869,6 +871,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* backing_queue_SUITE:: Move `get_queue_sup_pid()` from rabbitmq-ct-helpers ([`3ec8ffffe`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec8ffffe780d66c451da07a6e35b78d93fa0bd2))
+* dynamic_qq_SUITE: "force delete" was implemented, remove the TODO ([`d0fd11fff`](https://github.com/rabbitmq/rabbitmq-server/commit/d0fd11fff9ae41d2b649f8b250f49bc71ed9843c))
 * Fix dynamic_qq test expectation ([`e96e06cfd`](https://github.com/rabbitmq/rabbitmq-server/commit/e96e06cfd6878fd174b56908f289869c912d7f16))
 * Always copy rabbit.schema file ([`07abb476f`](https://github.com/rabbitmq/rabbitmq-server/commit/07abb476f212dd5159bddef397f1377998afcfc7))
 * Introduce rabbit:is_booted/0, is_booting/0 ([`267755365`](https://github.com/rabbitmq/rabbitmq-server/commit/267755365ab4fa2fd2568d86399806c442c7fd61))
