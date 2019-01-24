@@ -35,6 +35,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Fix dynamic_qq test expectation ([`e96e06cfd`](https://github.com/rabbitmq/rabbitmq-server/commit/e96e06cfd6878fd174b56908f289869c912d7f16))
+* Always copy rabbit.schema file ([`07abb476f`](https://github.com/rabbitmq/rabbitmq-server/commit/07abb476f212dd5159bddef397f1377998afcfc7))
 * Introduce rabbit:is_booted/0, is_booting/0 ([`267755365`](https://github.com/rabbitmq/rabbitmq-server/commit/267755365ab4fa2fd2568d86399806c442c7fd61))
 * Export rabbit:is_booting/1 ([`c5ae45e2c`](https://github.com/rabbitmq/rabbitmq-server/commit/c5ae45e2c8f26393c061ebc647c7b7cb56d0917e))
 * rabbit_fifo: refactoring ([`365cfd054`](https://github.com/rabbitmq/rabbitmq-server/commit/365cfd054e543efe399eae8a319fd92ec30ae35b))
@@ -867,6 +869,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Fix dynamic_qq test expectation ([`e96e06cfd`](https://github.com/rabbitmq/rabbitmq-server/commit/e96e06cfd6878fd174b56908f289869c912d7f16))
+* Always copy rabbit.schema file ([`07abb476f`](https://github.com/rabbitmq/rabbitmq-server/commit/07abb476f212dd5159bddef397f1377998afcfc7))
 * Introduce rabbit:is_booted/0, is_booting/0 ([`267755365`](https://github.com/rabbitmq/rabbitmq-server/commit/267755365ab4fa2fd2568d86399806c442c7fd61))
 * Export rabbit:is_booting/1 ([`c5ae45e2c`](https://github.com/rabbitmq/rabbitmq-server/commit/c5ae45e2c8f26393c061ebc647c7b7cb56d0917e))
 * rabbit_fifo: refactoring ([`365cfd054`](https://github.com/rabbitmq/rabbitmq-server/commit/365cfd054e543efe399eae8a319fd92ec30ae35b))
