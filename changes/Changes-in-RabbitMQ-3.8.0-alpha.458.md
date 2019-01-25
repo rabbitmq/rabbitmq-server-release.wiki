@@ -35,6 +35,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* rabbitmq-plugins.8: document more flags, link to the relevant doc guide ([`f1bb0e1ca`](https://github.com/rabbitmq/rabbitmq-server/commit/f1bb0e1caacec32a0807ed1961c74dc78c0ecae1))
 * Man page edits and updates ([`f0832597c`](https://github.com/rabbitmq/rabbitmq-server/commit/f0832597c59f1ba6b848d7e73fcba69523580f1b))
 * Man pages: update dates ([`9b3d69855`](https://github.com/rabbitmq/rabbitmq-server/commit/9b3d69855c4db292cf821f505d5e89d8570ba389))
 * backing_queue_SUITE:: Move `get_queue_sup_pid()` from rabbitmq-ct-helpers ([`3ec8ffffe`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec8ffffe780d66c451da07a6e35b78d93fa0bd2))
@@ -877,6 +878,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-plugins.8: document more flags, link to the relevant doc guide ([`f1bb0e1ca`](https://github.com/rabbitmq/rabbitmq-server/commit/f1bb0e1caacec32a0807ed1961c74dc78c0ecae1))
 * Man page edits and updates ([`f0832597c`](https://github.com/rabbitmq/rabbitmq-server/commit/f0832597c59f1ba6b848d7e73fcba69523580f1b))
 * Man pages: update dates ([`9b3d69855`](https://github.com/rabbitmq/rabbitmq-server/commit/9b3d69855c4db292cf821f505d5e89d8570ba389))
 * backing_queue_SUITE:: Move `get_queue_sup_pid()` from rabbitmq-ct-helpers ([`3ec8ffffe`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec8ffffe780d66c451da07a6e35b78d93fa0bd2))
