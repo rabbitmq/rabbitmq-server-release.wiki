@@ -35,9 +35,13 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Ensure purge clears out returned messages ([`07bfd2bb1`](https://github.com/rabbitmq/rabbitmq-server/commit/07bfd2bb198356967a1a01c9783ad1b818fb2d60))
 * rabbitmq-plugins.8: document more flags, link to the relevant doc guide ([`f1bb0e1ca`](https://github.com/rabbitmq/rabbitmq-server/commit/f1bb0e1caacec32a0807ed1961c74dc78c0ecae1))
 * Man page edits and updates ([`f0832597c`](https://github.com/rabbitmq/rabbitmq-server/commit/f0832597c59f1ba6b848d7e73fcba69523580f1b))
 * Man pages: update dates ([`9b3d69855`](https://github.com/rabbitmq/rabbitmq-server/commit/9b3d69855c4db292cf821f505d5e89d8570ba389))
+* remove a few stale TODOs ([`944ba28d3`](https://github.com/rabbitmq/rabbitmq-server/commit/944ba28d32e5a607b99b599c1704dadedace8e21))
+* tidy up ([`99905173c`](https://github.com/rabbitmq/rabbitmq-server/commit/99905173ca5cac6dc23567653d01b28141487ad4))
+* Quorum queue queue length limit by byte size and number of messages ([`08bded2fa`](https://github.com/rabbitmq/rabbitmq-server/commit/08bded2fa243a15a9c7ced2b040066ad586104f1))
 * backing_queue_SUITE:: Move `get_queue_sup_pid()` from rabbitmq-ct-helpers ([`3ec8ffffe`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec8ffffe780d66c451da07a6e35b78d93fa0bd2))
 * dynamic_qq_SUITE: "force delete" was implemented, remove the TODO ([`d0fd11fff`](https://github.com/rabbitmq/rabbitmq-server/commit/d0fd11fff9ae41d2b649f8b250f49bc71ed9843c))
 * Fix dynamic_qq test expectation ([`e96e06cfd`](https://github.com/rabbitmq/rabbitmq-server/commit/e96e06cfd6878fd174b56908f289869c912d7f16))
@@ -878,9 +882,13 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Ensure purge clears out returned messages ([`07bfd2bb1`](https://github.com/rabbitmq/rabbitmq-server/commit/07bfd2bb198356967a1a01c9783ad1b818fb2d60))
 * rabbitmq-plugins.8: document more flags, link to the relevant doc guide ([`f1bb0e1ca`](https://github.com/rabbitmq/rabbitmq-server/commit/f1bb0e1caacec32a0807ed1961c74dc78c0ecae1))
 * Man page edits and updates ([`f0832597c`](https://github.com/rabbitmq/rabbitmq-server/commit/f0832597c59f1ba6b848d7e73fcba69523580f1b))
 * Man pages: update dates ([`9b3d69855`](https://github.com/rabbitmq/rabbitmq-server/commit/9b3d69855c4db292cf821f505d5e89d8570ba389))
+* remove a few stale TODOs ([`944ba28d3`](https://github.com/rabbitmq/rabbitmq-server/commit/944ba28d32e5a607b99b599c1704dadedace8e21))
+* tidy up ([`99905173c`](https://github.com/rabbitmq/rabbitmq-server/commit/99905173ca5cac6dc23567653d01b28141487ad4))
+* Quorum queue queue length limit by byte size and number of messages ([`08bded2fa`](https://github.com/rabbitmq/rabbitmq-server/commit/08bded2fa243a15a9c7ced2b040066ad586104f1))
 * backing_queue_SUITE:: Move `get_queue_sup_pid()` from rabbitmq-ct-helpers ([`3ec8ffffe`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec8ffffe780d66c451da07a6e35b78d93fa0bd2))
 * dynamic_qq_SUITE: "force delete" was implemented, remove the TODO ([`d0fd11fff`](https://github.com/rabbitmq/rabbitmq-server/commit/d0fd11fff9ae41d2b649f8b250f49bc71ed9843c))
 * Fix dynamic_qq test expectation ([`e96e06cfd`](https://github.com/rabbitmq/rabbitmq-server/commit/e96e06cfd6878fd174b56908f289869c912d7f16))
