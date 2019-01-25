@@ -35,6 +35,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Man page edits and updates ([`f0832597c`](https://github.com/rabbitmq/rabbitmq-server/commit/f0832597c59f1ba6b848d7e73fcba69523580f1b))
+* Man pages: update dates ([`9b3d69855`](https://github.com/rabbitmq/rabbitmq-server/commit/9b3d69855c4db292cf821f505d5e89d8570ba389))
 * backing_queue_SUITE:: Move `get_queue_sup_pid()` from rabbitmq-ct-helpers ([`3ec8ffffe`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec8ffffe780d66c451da07a6e35b78d93fa0bd2))
 * dynamic_qq_SUITE: "force delete" was implemented, remove the TODO ([`d0fd11fff`](https://github.com/rabbitmq/rabbitmq-server/commit/d0fd11fff9ae41d2b649f8b250f49bc71ed9843c))
 * Fix dynamic_qq test expectation ([`e96e06cfd`](https://github.com/rabbitmq/rabbitmq-server/commit/e96e06cfd6878fd174b56908f289869c912d7f16))
@@ -730,6 +732,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Fedora/RPM: update service description ([`036a35f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/036a35f81b3375d90133892c99a4d19df4d94b88))
 * Update rabbitmq-components.mk ([`5ceae5a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5ceae5a23661a7300b707288bebd1d2378f8490c))
 * Update rabbitmq-components.mk ([`c23617d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c23617dd508642481d95a57911a406464dae2afb))
 * Makefile: Restore cache.ets conditionally ([`bb42b82`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bb42b8275f21c387e43596cc26097531ad96b9ce))
@@ -874,6 +877,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Man page edits and updates ([`f0832597c`](https://github.com/rabbitmq/rabbitmq-server/commit/f0832597c59f1ba6b848d7e73fcba69523580f1b))
+* Man pages: update dates ([`9b3d69855`](https://github.com/rabbitmq/rabbitmq-server/commit/9b3d69855c4db292cf821f505d5e89d8570ba389))
 * backing_queue_SUITE:: Move `get_queue_sup_pid()` from rabbitmq-ct-helpers ([`3ec8ffffe`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec8ffffe780d66c451da07a6e35b78d93fa0bd2))
 * dynamic_qq_SUITE: "force delete" was implemented, remove the TODO ([`d0fd11fff`](https://github.com/rabbitmq/rabbitmq-server/commit/d0fd11fff9ae41d2b649f8b250f49bc71ed9843c))
 * Fix dynamic_qq test expectation ([`e96e06cfd`](https://github.com/rabbitmq/rabbitmq-server/commit/e96e06cfd6878fd174b56908f289869c912d7f16))
@@ -2968,6 +2973,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fedora/RPM: update service description ([`036a35f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/036a35f81b3375d90133892c99a4d19df4d94b88))
 * Update rabbitmq-components.mk ([`5ceae5a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5ceae5a23661a7300b707288bebd1d2378f8490c))
 * Update rabbitmq-components.mk ([`c23617d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c23617dd508642481d95a57911a406464dae2afb))
 * Makefile: Restore cache.ets conditionally ([`bb42b82`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bb42b8275f21c387e43596cc26097531ad96b9ce))
