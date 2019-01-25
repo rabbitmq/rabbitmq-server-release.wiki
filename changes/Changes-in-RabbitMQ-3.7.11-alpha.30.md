@@ -136,11 +136,11 @@ Commits since `v3.7.10`:
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
-Commits since `v3.7.10`:
+Commits since `v3.7.11-rc.1`:
 
-* .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 20.3 ([`de73b0d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/de73b0da3bee6a91945d34495723120b700546c6))
-* Update rabbitmq-components.mk ([`20cbaae`](https://github.com/rabbitmq/rabbitmq-stomp/commit/20cbaaec5514ed7848780def8457d2c8a8bc49b7))
-* Use {active,once} instead of async_recv ([`827638c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/827638ccde3d056cfded8d49c0c268d8284e22e6))
+* Add test for default_topic_exchange, fixup parse_routing ([`5166874`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5166874ae30daa85be50bceeb47a9128a1ae5c75))
+* Add cuttlefish config and test ([`25dbebd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/25dbebda54841f659dbba4bd61b51e9ea4a69006))
+* Add rabbitmq_stomp.default_topic_exchange configuration parameter ([`5ac71b8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5ac71b85907ba1f235195ae89ada92f6d6ea0b47))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
@@ -426,6 +426,9 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Add test for default_topic_exchange, fixup parse_routing ([`5166874`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5166874ae30daa85be50bceeb47a9128a1ae5c75))
+* Add cuttlefish config and test ([`25dbebd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/25dbebda54841f659dbba4bd61b51e9ea4a69006))
+* Add rabbitmq_stomp.default_topic_exchange configuration parameter ([`5ac71b8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5ac71b85907ba1f235195ae89ada92f6d6ea0b47))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 20.3 ([`de73b0d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/de73b0da3bee6a91945d34495723120b700546c6))
 * Update rabbitmq-components.mk ([`20cbaae`](https://github.com/rabbitmq/rabbitmq-stomp/commit/20cbaaec5514ed7848780def8457d2c8a8bc49b7))
 * Use {active,once} instead of async_recv ([`827638c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/827638ccde3d056cfded8d49c0c268d8284e22e6))
