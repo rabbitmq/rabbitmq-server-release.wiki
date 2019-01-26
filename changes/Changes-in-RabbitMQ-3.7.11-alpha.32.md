@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.11-rc.1
+# Changes since RabbitMQ 3.7.11-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -272,12 +272,6 @@ Commits since `v3.7.10`:
 
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 20.3 ([`86f846a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/86f846a46bea2d5c731b8c6087b609a35b78886d))
 * Update rabbitmq-components.mk ([`a680faf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a680fafdb0e75f6eddb53921947fdddef1dd3872))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.11-rc.1`:
-
-* Fedora/RPM: update service description ([`6cca993`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6cca9932032f2134501144c0f8a75aff8e1d6f02))
 
 # Changes since RabbitMQ 3.7.10
 
@@ -581,6 +575,7 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Add package changelog entries for 3.7.11-rc.2 ([`b9a1168`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b9a1168d403b1de6990d213ac9b14b96b6e5fcbe))
 * Fedora/RPM: update service description ([`6cca993`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6cca9932032f2134501144c0f8a75aff8e1d6f02))
 * Add package changelog entries for 3.7.11-rc.1 ([`d55615f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d55615fdfdecbbbdb8f3339e1af1fe85eedb2039))
 * Update rabbitmq-components.mk ([`6facea6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6facea67dca6fddea1eb7fed149d06a0ab25e774))
