@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.1`:
 
+* Add activity status field to consumer created ([`0931ca1`](https://github.com/rabbitmq/rabbitmq-common/commit/0931ca1dfcbb4cc51eb8cf87fa2bb9cd770a38b2))
 * Use heartbeat_timeout/0 in more places ([`9052a79`](https://github.com/rabbitmq/rabbitmq-common/commit/9052a79dfda07a6c574803e054bb84b8c00a350c))
 * Introduce a new type, heartbeat_timeout, for documentation purposes ([`39fce88`](https://github.com/rabbitmq/rabbitmq-common/commit/39fce8898e438e2961e8851df029c97b6b102b0f))
 * Debug the start of heartbeat senders ([`616f18d`](https://github.com/rabbitmq/rabbitmq-common/commit/616f18d9a3d8a6b2a3ef018321cf12885c5c188f))
@@ -35,6 +36,16 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Remove code that sets syslog listen IP ([`9ffe57e56`](https://github.com/rabbitmq/rabbitmq-server/commit/9ffe57e5617263aee33a03d79e82d017e7cb9f30))
+* Fix basic get message ready count ([`649b8c95e`](https://github.com/rabbitmq/rabbitmq-server/commit/649b8c95e6e138b8bfeb9bbd724225c0e2693791))
+* Spacing ([`b7065eac8`](https://github.com/rabbitmq/rabbitmq-server/commit/b7065eac8c6e0240c2f78ac37d952e7a4d5301e6))
+* Reintroduce the comment added in b0dd88351314cb4e0afca79cafa6bf315b42cbee ([`3e5e5a56a`](https://github.com/rabbitmq/rabbitmq-server/commit/3e5e5a56a50e7edb0fa52c43eca71298fd1cbdf0))
+* rabbit:await_startup: progress reporting ([`17379bad3`](https://github.com/rabbitmq/rabbitmq-server/commit/17379bad3b79ccb30b09de52870a03f3072df22e))
+* await_startup: use default timeouts in ms, naming ([`44dabcf6c`](https://github.com/rabbitmq/rabbitmq-server/commit/44dabcf6c2bbfb79caaf83ac341bb3f2338be3be))
+* Add comment ([`b0dd88351`](https://github.com/rabbitmq/rabbitmq-server/commit/b0dd88351314cb4e0afca79cafa6bf315b42cbee))
+* rabbit:await_startup/{0,1,2}: move spec definitions to definition ([`57ca9b001`](https://github.com/rabbitmq/rabbitmq-server/commit/57ca9b00105f9156d35f0418280177709249589d))
+* rabbit:await_startup/2: correct type spec ([`9be6dc071`](https://github.com/rabbitmq/rabbitmq-server/commit/9be6dc0717cc0caa615d28d39113d81ec9008df7))
+* Introduce rabbit:await_startup/2 ([`a20dc8309`](https://github.com/rabbitmq/rabbitmq-server/commit/a20dc83096299b11122ffdbf428b17ce7cdb1e5d))
 * Ensure purge clears out returned messages ([`07bfd2bb1`](https://github.com/rabbitmq/rabbitmq-server/commit/07bfd2bb198356967a1a01c9783ad1b818fb2d60))
 * rabbitmq-plugins.8: document more flags, link to the relevant doc guide ([`f1bb0e1ca`](https://github.com/rabbitmq/rabbitmq-server/commit/f1bb0e1caacec32a0807ed1961c74dc78c0ecae1))
 * Man page edits and updates ([`f0832597c`](https://github.com/rabbitmq/rabbitmq-server/commit/f0832597c59f1ba6b848d7e73fcba69523580f1b))
@@ -45,9 +56,12 @@ Commits since `v3.8.0-beta.1`:
 * backing_queue_SUITE:: Move `get_queue_sup_pid()` from rabbitmq-ct-helpers ([`3ec8ffffe`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec8ffffe780d66c451da07a6e35b78d93fa0bd2))
 * dynamic_qq_SUITE: "force delete" was implemented, remove the TODO ([`d0fd11fff`](https://github.com/rabbitmq/rabbitmq-server/commit/d0fd11fff9ae41d2b649f8b250f49bc71ed9843c))
 * Fix dynamic_qq test expectation ([`e96e06cfd`](https://github.com/rabbitmq/rabbitmq-server/commit/e96e06cfd6878fd174b56908f289869c912d7f16))
+* Add consumer activity status to metrics ([`9eaa79d5f`](https://github.com/rabbitmq/rabbitmq-server/commit/9eaa79d5f80ec3025ce0dbbac5e81a60437dec7c))
 * Always copy rabbit.schema file ([`07abb476f`](https://github.com/rabbitmq/rabbitmq-server/commit/07abb476f212dd5159bddef397f1377998afcfc7))
+* Return active and activity status when listing consumers ([`9f40da59d`](https://github.com/rabbitmq/rabbitmq-server/commit/9f40da59d21e38c68659580338224d14c2a29337))
 * Introduce rabbit:is_booted/0, is_booting/0 ([`267755365`](https://github.com/rabbitmq/rabbitmq-server/commit/267755365ab4fa2fd2568d86399806c442c7fd61))
 * Export rabbit:is_booting/1 ([`c5ae45e2c`](https://github.com/rabbitmq/rabbitmq-server/commit/c5ae45e2c8f26393c061ebc647c7b7cb56d0917e))
+* Update active flag for consumers ([`84675c2e4`](https://github.com/rabbitmq/rabbitmq-server/commit/84675c2e4d3c32dad2333bc1830ca83640af749e))
 * rabbit_fifo: refactoring ([`365cfd054`](https://github.com/rabbitmq/rabbitmq-server/commit/365cfd054e543efe399eae8a319fd92ec30ae35b))
 * Fix test setup ([`ffc233c1a`](https://github.com/rabbitmq/rabbitmq-server/commit/ffc233c1a2fe8b18b7ae6e9738646a4133b07067))
 * Monitor waiting consumers when entering state ([`caef9d207`](https://github.com/rabbitmq/rabbitmq-server/commit/caef9d20782b30a44efa3d2707446018f4c32e7b))
@@ -458,6 +472,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Add activity status to consumer metrics ([`d6a7dfd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d6a7dfd3da59cbd69076d73619eefbba23dd26a2))
+* Update active consumer flag ([`a725239`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a7252399fb09ce3b4e0cccd0d7c489b3fe8eae7e))
 * Add single active consumer flag in consumer metrics ([`bd4b4a6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bd4b4a6abd93d84a72eed4c46fee05d3699de848))
 * Filter single active consumer pid ([`53cdd0b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/53cdd0be37e43e48649c564604f47add7c51d07d))
 * Update rabbitmq-components.mk ([`35e18f1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/35e18f184c2aaa7b4813315f1e8284192a0ce927))
@@ -472,8 +488,10 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Add consumer activity status column ([`d748e1b6`](https://github.com/rabbitmq/rabbitmq-management/commit/d748e1b642d05331bbfaaf8685b27801b1c55bdf))
 * Truncate client ID, product and platform info at 120 characters ([`893f78fd`](https://github.com/rabbitmq/rabbitmq-management/commit/893f78fd356bfd0f312c344cd4fa7f906a2333e4))
 * Display client ID in connection list ([`e5d252b2`](https://github.com/rabbitmq/rabbitmq-management/commit/e5d252b27f713f172acd446f725f759b9bd2869d))
+* Add help and link to explain active consumer flag ([`69cf5f1f`](https://github.com/rabbitmq/rabbitmq-management/commit/69cf5f1fa705e90dce151cf432771cdee089726a))
 * fix consumer_created test setup ([`588b35a9`](https://github.com/rabbitmq/rabbitmq-management/commit/588b35a9daad4efbaed747d0b1183f43307a7957))
 * Define ConnectionRefusedError on Python 2.x ([`941e7d4b`](https://github.com/rabbitmq/rabbitmq-management/commit/941e7d4beb63a9341051f5adb77e8bf5d2b6e947))
 * Add column for single active consumer in consumers view ([`49584d96`](https://github.com/rabbitmq/rabbitmq-management/commit/49584d96a0fa3b6a063da2b5b27e113d8935bc0b))
@@ -737,6 +755,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Add make target for displaying GitHub release stats ([`f2dc1e9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f2dc1e94a08c65851c8d3e6e7e5afb6a893c4faa))
 * Fedora/RPM: update service description ([`036a35f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/036a35f81b3375d90133892c99a4d19df4d94b88))
 * Update rabbitmq-components.mk ([`5ceae5a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5ceae5a23661a7300b707288bebd1d2378f8490c))
 * Update rabbitmq-components.mk ([`c23617d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c23617dd508642481d95a57911a406464dae2afb))
@@ -765,6 +784,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.7.4`:
 
+* Add activity status field to consumer created ([`0931ca1`](https://github.com/rabbitmq/rabbitmq-common/commit/0931ca1dfcbb4cc51eb8cf87fa2bb9cd770a38b2))
 * Use heartbeat_timeout/0 in more places ([`9052a79`](https://github.com/rabbitmq/rabbitmq-common/commit/9052a79dfda07a6c574803e054bb84b8c00a350c))
 * Introduce a new type, heartbeat_timeout, for documentation purposes ([`39fce88`](https://github.com/rabbitmq/rabbitmq-common/commit/39fce8898e438e2961e8851df029c97b6b102b0f))
 * Debug the start of heartbeat senders ([`616f18d`](https://github.com/rabbitmq/rabbitmq-common/commit/616f18d9a3d8a6b2a3ef018321cf12885c5c188f))
@@ -882,6 +902,16 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Remove code that sets syslog listen IP ([`9ffe57e56`](https://github.com/rabbitmq/rabbitmq-server/commit/9ffe57e5617263aee33a03d79e82d017e7cb9f30))
+* Fix basic get message ready count ([`649b8c95e`](https://github.com/rabbitmq/rabbitmq-server/commit/649b8c95e6e138b8bfeb9bbd724225c0e2693791))
+* Spacing ([`b7065eac8`](https://github.com/rabbitmq/rabbitmq-server/commit/b7065eac8c6e0240c2f78ac37d952e7a4d5301e6))
+* Reintroduce the comment added in b0dd88351314cb4e0afca79cafa6bf315b42cbee ([`3e5e5a56a`](https://github.com/rabbitmq/rabbitmq-server/commit/3e5e5a56a50e7edb0fa52c43eca71298fd1cbdf0))
+* rabbit:await_startup: progress reporting ([`17379bad3`](https://github.com/rabbitmq/rabbitmq-server/commit/17379bad3b79ccb30b09de52870a03f3072df22e))
+* await_startup: use default timeouts in ms, naming ([`44dabcf6c`](https://github.com/rabbitmq/rabbitmq-server/commit/44dabcf6c2bbfb79caaf83ac341bb3f2338be3be))
+* Add comment ([`b0dd88351`](https://github.com/rabbitmq/rabbitmq-server/commit/b0dd88351314cb4e0afca79cafa6bf315b42cbee))
+* rabbit:await_startup/{0,1,2}: move spec definitions to definition ([`57ca9b001`](https://github.com/rabbitmq/rabbitmq-server/commit/57ca9b00105f9156d35f0418280177709249589d))
+* rabbit:await_startup/2: correct type spec ([`9be6dc071`](https://github.com/rabbitmq/rabbitmq-server/commit/9be6dc0717cc0caa615d28d39113d81ec9008df7))
+* Introduce rabbit:await_startup/2 ([`a20dc8309`](https://github.com/rabbitmq/rabbitmq-server/commit/a20dc83096299b11122ffdbf428b17ce7cdb1e5d))
 * Ensure purge clears out returned messages ([`07bfd2bb1`](https://github.com/rabbitmq/rabbitmq-server/commit/07bfd2bb198356967a1a01c9783ad1b818fb2d60))
 * rabbitmq-plugins.8: document more flags, link to the relevant doc guide ([`f1bb0e1ca`](https://github.com/rabbitmq/rabbitmq-server/commit/f1bb0e1caacec32a0807ed1961c74dc78c0ecae1))
 * Man page edits and updates ([`f0832597c`](https://github.com/rabbitmq/rabbitmq-server/commit/f0832597c59f1ba6b848d7e73fcba69523580f1b))
@@ -892,9 +922,12 @@ Commits since `v3.7.4`:
 * backing_queue_SUITE:: Move `get_queue_sup_pid()` from rabbitmq-ct-helpers ([`3ec8ffffe`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec8ffffe780d66c451da07a6e35b78d93fa0bd2))
 * dynamic_qq_SUITE: "force delete" was implemented, remove the TODO ([`d0fd11fff`](https://github.com/rabbitmq/rabbitmq-server/commit/d0fd11fff9ae41d2b649f8b250f49bc71ed9843c))
 * Fix dynamic_qq test expectation ([`e96e06cfd`](https://github.com/rabbitmq/rabbitmq-server/commit/e96e06cfd6878fd174b56908f289869c912d7f16))
+* Add consumer activity status to metrics ([`9eaa79d5f`](https://github.com/rabbitmq/rabbitmq-server/commit/9eaa79d5f80ec3025ce0dbbac5e81a60437dec7c))
 * Always copy rabbit.schema file ([`07abb476f`](https://github.com/rabbitmq/rabbitmq-server/commit/07abb476f212dd5159bddef397f1377998afcfc7))
+* Return active and activity status when listing consumers ([`9f40da59d`](https://github.com/rabbitmq/rabbitmq-server/commit/9f40da59d21e38c68659580338224d14c2a29337))
 * Introduce rabbit:is_booted/0, is_booting/0 ([`267755365`](https://github.com/rabbitmq/rabbitmq-server/commit/267755365ab4fa2fd2568d86399806c442c7fd61))
 * Export rabbit:is_booting/1 ([`c5ae45e2c`](https://github.com/rabbitmq/rabbitmq-server/commit/c5ae45e2c8f26393c061ebc647c7b7cb56d0917e))
+* Update active flag for consumers ([`84675c2e4`](https://github.com/rabbitmq/rabbitmq-server/commit/84675c2e4d3c32dad2333bc1830ca83640af749e))
 * rabbit_fifo: refactoring ([`365cfd054`](https://github.com/rabbitmq/rabbitmq-server/commit/365cfd054e543efe399eae8a319fd92ec30ae35b))
 * Fix test setup ([`ffc233c1a`](https://github.com/rabbitmq/rabbitmq-server/commit/ffc233c1a2fe8b18b7ae6e9738646a4133b07067))
 * Monitor waiting consumers when entering state ([`caef9d207`](https://github.com/rabbitmq/rabbitmq-server/commit/caef9d20782b30a44efa3d2707446018f4c32e7b))
@@ -2139,6 +2172,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add activity status to consumer metrics ([`d6a7dfd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d6a7dfd3da59cbd69076d73619eefbba23dd26a2))
+* Update active consumer flag ([`a725239`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a7252399fb09ce3b4e0cccd0d7c489b3fe8eae7e))
 * Add single active consumer flag in consumer metrics ([`bd4b4a6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bd4b4a6abd93d84a72eed4c46fee05d3699de848))
 * Filter single active consumer pid ([`53cdd0b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/53cdd0be37e43e48649c564604f47add7c51d07d))
 * Update rabbitmq-components.mk ([`35e18f1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/35e18f184c2aaa7b4813315f1e8284192a0ce927))
@@ -2195,8 +2230,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Add consumer activity status column ([`d748e1b6`](https://github.com/rabbitmq/rabbitmq-management/commit/d748e1b642d05331bbfaaf8685b27801b1c55bdf))
 * Truncate client ID, product and platform info at 120 characters ([`893f78fd`](https://github.com/rabbitmq/rabbitmq-management/commit/893f78fd356bfd0f312c344cd4fa7f906a2333e4))
 * Display client ID in connection list ([`e5d252b2`](https://github.com/rabbitmq/rabbitmq-management/commit/e5d252b27f713f172acd446f725f759b9bd2869d))
+* Add help and link to explain active consumer flag ([`69cf5f1f`](https://github.com/rabbitmq/rabbitmq-management/commit/69cf5f1fa705e90dce151cf432771cdee089726a))
 * fix consumer_created test setup ([`588b35a9`](https://github.com/rabbitmq/rabbitmq-management/commit/588b35a9daad4efbaed747d0b1183f43307a7957))
 * Define ConnectionRefusedError on Python 2.x ([`941e7d4b`](https://github.com/rabbitmq/rabbitmq-management/commit/941e7d4beb63a9341051f5adb77e8bf5d2b6e947))
 * Add column for single active consumer in consumers view ([`49584d96`](https://github.com/rabbitmq/rabbitmq-management/commit/49584d96a0fa3b6a063da2b5b27e113d8935bc0b))
@@ -2983,6 +3020,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add make target for displaying GitHub release stats ([`f2dc1e9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f2dc1e94a08c65851c8d3e6e7e5afb6a893c4faa))
 * Fedora/RPM: update service description ([`036a35f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/036a35f81b3375d90133892c99a4d19df4d94b88))
 * Update rabbitmq-components.mk ([`5ceae5a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5ceae5a23661a7300b707288bebd1d2378f8490c))
 * Update rabbitmq-components.mk ([`c23617d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c23617dd508642481d95a57911a406464dae2afb))
