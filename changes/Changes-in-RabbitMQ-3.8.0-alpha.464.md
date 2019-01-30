@@ -490,6 +490,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Show x-max-length-bytes for quorum queues ([`22997e1e`](https://github.com/rabbitmq/rabbitmq-management/commit/22997e1e5b5c8e76597f77abede9b24aa5f84f0e))
 * Add consumer activity status column ([`d748e1b6`](https://github.com/rabbitmq/rabbitmq-management/commit/d748e1b642d05331bbfaaf8685b27801b1c55bdf))
 * Truncate client ID, product and platform info at 120 characters ([`893f78fd`](https://github.com/rabbitmq/rabbitmq-management/commit/893f78fd356bfd0f312c344cd4fa7f906a2333e4))
 * Display client ID in connection list ([`e5d252b2`](https://github.com/rabbitmq/rabbitmq-management/commit/e5d252b27f713f172acd446f725f759b9bd2869d))
@@ -519,6 +520,7 @@ Commits since `v3.8.0-beta.1`:
 * Add in augmented details to queue information ([`d9c44158`](https://github.com/rabbitmq/rabbitmq-management/commit/d9c441585a1a01a18dc24b30a49695b949947595))
 * RabbitMQ may return a range that represents last minute, do not double-add it. Sort the list of ranges returned by RabbitMQ ([`189f9d20`](https://github.com/rabbitmq/rabbitmq-management/commit/189f9d20bde756a8c6f6bf90b845867e1a661e22))
 * Add sample retention policies to overview ([`2d42fc6e`](https://github.com/rabbitmq/rabbitmq-management/commit/2d42fc6e20fb3c809df0c6723d00a1e9d4fb52bd))
+* Show x-max-length for quorum queues ([`4610d4c1`](https://github.com/rabbitmq/rabbitmq-management/commit/4610d4c11320f69933bf272f8d18bb459f89bd7f))
 * Take mode into account before accessing queue variable ([`bb1f5b85`](https://github.com/rabbitmq/rabbitmq-management/commit/bb1f5b851706710d32dc151399225078287e7674))
 * Take timeout case into account ([`39023dec`](https://github.com/rabbitmq/rabbitmq-management/commit/39023dec8a97768ea96bd2923cfd6112256b05b6))
 * Update rabbitmq-components.mk ([`3351ef17`](https://github.com/rabbitmq/rabbitmq-management/commit/3351ef1739cdddd2602419c41036880b8d00b9e2))
@@ -2234,6 +2236,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Show x-max-length-bytes for quorum queues ([`22997e1e`](https://github.com/rabbitmq/rabbitmq-management/commit/22997e1e5b5c8e76597f77abede9b24aa5f84f0e))
 * Add consumer activity status column ([`d748e1b6`](https://github.com/rabbitmq/rabbitmq-management/commit/d748e1b642d05331bbfaaf8685b27801b1c55bdf))
 * Truncate client ID, product and platform info at 120 characters ([`893f78fd`](https://github.com/rabbitmq/rabbitmq-management/commit/893f78fd356bfd0f312c344cd4fa7f906a2333e4))
 * Display client ID in connection list ([`e5d252b2`](https://github.com/rabbitmq/rabbitmq-management/commit/e5d252b27f713f172acd446f725f759b9bd2869d))
@@ -2263,6 +2266,7 @@ Commits since `v3.7.4`:
 * Add in augmented details to queue information ([`d9c44158`](https://github.com/rabbitmq/rabbitmq-management/commit/d9c441585a1a01a18dc24b30a49695b949947595))
 * RabbitMQ may return a range that represents last minute, do not double-add it. Sort the list of ranges returned by RabbitMQ ([`189f9d20`](https://github.com/rabbitmq/rabbitmq-management/commit/189f9d20bde756a8c6f6bf90b845867e1a661e22))
 * Add sample retention policies to overview ([`2d42fc6e`](https://github.com/rabbitmq/rabbitmq-management/commit/2d42fc6e20fb3c809df0c6723d00a1e9d4fb52bd))
+* Show x-max-length for quorum queues ([`4610d4c1`](https://github.com/rabbitmq/rabbitmq-management/commit/4610d4c11320f69933bf272f8d18bb459f89bd7f))
 * Take mode into account before accessing queue variable ([`bb1f5b85`](https://github.com/rabbitmq/rabbitmq-management/commit/bb1f5b851706710d32dc151399225078287e7674))
 * Take timeout case into account ([`39023dec`](https://github.com/rabbitmq/rabbitmq-management/commit/39023dec8a97768ea96bd2923cfd6112256b05b6))
 * Update rabbitmq-components.mk ([`3351ef17`](https://github.com/rabbitmq/rabbitmq-management/commit/3351ef1739cdddd2602419c41036880b8d00b9e2))
