@@ -36,6 +36,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Disable large heap sysmon messages ([`41fcb5857`](https://github.com/rabbitmq/rabbitmq-server/commit/41fcb5857af4d5a8a5428c2dc41b9f6946f29969))
 * Remove code that sets syslog listen IP ([`9ffe57e56`](https://github.com/rabbitmq/rabbitmq-server/commit/9ffe57e5617263aee33a03d79e82d017e7cb9f30))
 * Fix basic get message ready count ([`649b8c95e`](https://github.com/rabbitmq/rabbitmq-server/commit/649b8c95e6e138b8bfeb9bbd724225c0e2693791))
 * Spacing ([`b7065eac8`](https://github.com/rabbitmq/rabbitmq-server/commit/b7065eac8c6e0240c2f78ac37d952e7a4d5301e6))
@@ -409,6 +410,7 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Update (c) year ([`5c4990a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c4990ae54c890e90bf1d1e43baddebc440f13b9))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`856de5f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/856de5f8df6da4e0ec7e1cbda6a9b4ec01b7f6f4))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`60b9283`](https://github.com/rabbitmq/rabbitmq-shovel/commit/60b92833d897715b31410a86790abde969088f28))
 * Update rabbitmq-components.mk ([`0c3b25e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0c3b25e0d90a8de77fa3ac672da83cd953b3be3e))
@@ -902,6 +904,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Disable large heap sysmon messages ([`41fcb5857`](https://github.com/rabbitmq/rabbitmq-server/commit/41fcb5857af4d5a8a5428c2dc41b9f6946f29969))
 * Remove code that sets syslog listen IP ([`9ffe57e56`](https://github.com/rabbitmq/rabbitmq-server/commit/9ffe57e5617263aee33a03d79e82d017e7cb9f30))
 * Fix basic get message ready count ([`649b8c95e`](https://github.com/rabbitmq/rabbitmq-server/commit/649b8c95e6e138b8bfeb9bbd724225c0e2693791))
 * Spacing ([`b7065eac8`](https://github.com/rabbitmq/rabbitmq-server/commit/b7065eac8c6e0240c2f78ac37d952e7a4d5301e6))
@@ -1995,6 +1998,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update (c) year ([`5c4990a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c4990ae54c890e90bf1d1e43baddebc440f13b9))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`856de5f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/856de5f8df6da4e0ec7e1cbda6a9b4ec01b7f6f4))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`60b9283`](https://github.com/rabbitmq/rabbitmq-shovel/commit/60b92833d897715b31410a86790abde969088f28))
 * Update rabbitmq-components.mk ([`0c3b25e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0c3b25e0d90a8de77fa3ac672da83cd953b3be3e))
