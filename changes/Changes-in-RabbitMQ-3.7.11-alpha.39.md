@@ -18,14 +18,17 @@ Commits since `v3.7.10`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.11-rc.1`:
+Commits since `v3.7.11-rc.2`:
 
-* rabbitmq-plugins.8: document more flags, link to the relevant doc guide ([`cbd9ec203`](https://github.com/rabbitmq/rabbitmq-server/commit/cbd9ec203ef6a9ce36e925b398e7af26d0a3780f))
-* Man page edits and updates ([`68f487cc3`](https://github.com/rabbitmq/rabbitmq-server/commit/68f487cc35d9265bfc914d1b1229616449661eab))
-* Man pages: update dates ([`a41e1bcc9`](https://github.com/rabbitmq/rabbitmq-server/commit/a41e1bcc9b162a18d55577267baccd75dbd19586))
-* Always copy rabbit.schema file ([`22f207593`](https://github.com/rabbitmq/rabbitmq-server/commit/22f20759359e8d61d3deabf7af5b4fbaed1b86f1))
-* Introduce rabbit:is_booted/0, is_booting/0 ([`2ba9e19a0`](https://github.com/rabbitmq/rabbitmq-server/commit/2ba9e19a08cd79e09090414ad28996a11e806492))
-* Export rabbit:is_booting/1 ([`d107329ec`](https://github.com/rabbitmq/rabbitmq-server/commit/d107329ec014d66330e4e0aca6f0937fbc0115f2))
+* Adapt man page styling for recent website CSS changes ([`e1b0cd5fd`](https://github.com/rabbitmq/rabbitmq-server/commit/e1b0cd5fd8bd6bc35c929d498f1a514a2a859537))
+* rabbitmqctl(8): correct a reference ([`c87fb9d87`](https://github.com/rabbitmq/rabbitmq-server/commit/c87fb9d87ab18ca353396538406abb14617cc985))
+* Disable large heap sysmon messages ([`e8ab0f0aa`](https://github.com/rabbitmq/rabbitmq-server/commit/e8ab0f0aa022e956dfd54bb30d7485ccb91e2ac8))
+* Remove code that sets syslog listen IP ([`7d1165839`](https://github.com/rabbitmq/rabbitmq-server/commit/7d1165839bc5b391f835cf2b7ed09e56ca14b017))
+* Remove a duplicate spec ([`6c1fd29b2`](https://github.com/rabbitmq/rabbitmq-server/commit/6c1fd29b2264532b7547f51d5bf23eec7784a2b7))
+* Spacing ([`1d78c243f`](https://github.com/rabbitmq/rabbitmq-server/commit/1d78c243f026baa96fee96c1b5ab0f47b19d6184))
+* Reintroduce the comment added in b0dd88351314cb4e0afca79cafa6bf315b42cbee ([`33dfc15b7`](https://github.com/rabbitmq/rabbitmq-server/commit/33dfc15b7bb03765dfb6cd65d9fec2597a0c2449))
+* rabbit:await_startup: progress reporting ([`8e427b3bc`](https://github.com/rabbitmq/rabbitmq-server/commit/8e427b3bcee2d9ad2bf0856aa245acccc17568ea))
+* await_startup: use default timeouts in ms, naming Per #1848 review. Pair @gerhard. (cherry picked from commit 44dabcf6c2bbfb79caaf83ac341bb3f2338be3be) ([`86bc6d95d`](https://github.com/rabbitmq/rabbitmq-server/commit/86bc6d95df715a69b3ce356e502d22bb8453b9b6))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -133,10 +136,10 @@ Commits since `v3.7.10`:
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
-Commits since `v3.7.10`:
+Commits since `v3.7.11-rc.2`:
 
-* .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 20.3 ([`6135fa4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6135fa42d1b6752e74b13ce989d0313124dacf43))
-* Update rabbitmq-components.mk ([`a9af39a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a9af39a2e7198638a22ca4b27b9f434bb5dbbaa4))
+* Merge pull request #49 from rabbitmq/mk-idempotent-rabbit_shovel_dyn_worker_sup_sup-start-link ([`e5371ef`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e5371ef33957381fd69947ce20df084a07e005a3))
+* Update (c) year ([`99a8476`](https://github.com/rabbitmq/rabbitmq-shovel/commit/99a847628a9ec271e7685643a42f3b5d59778687))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
@@ -169,10 +172,9 @@ Commits since `v3.7.10`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.7.11-rc.1`:
+Commits since `v3.7.11-rc.2`:
 
-* Truncate client ID, product and platform info at 120 characters ([`c68bd9a8`](https://github.com/rabbitmq/rabbitmq-management/commit/c68bd9a8035cb385482c9f77939c311da22ce7a5))
-* Display client ID in connection list ([`fb664b32`](https://github.com/rabbitmq/rabbitmq-management/commit/fb664b3211c6d0dcb66be861643561c4e0085033))
+* Merge pull request #655 from rabbitmq/rabbitmqadmin-pycodestyle ([`0de2a24b`](https://github.com/rabbitmq/rabbitmq-management/commit/0de2a24bf8b1c617215849499a6f4b951f68b32d))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -295,6 +297,15 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Adapt man page styling for recent website CSS changes ([`e1b0cd5fd`](https://github.com/rabbitmq/rabbitmq-server/commit/e1b0cd5fd8bd6bc35c929d498f1a514a2a859537))
+* rabbitmqctl(8): correct a reference ([`c87fb9d87`](https://github.com/rabbitmq/rabbitmq-server/commit/c87fb9d87ab18ca353396538406abb14617cc985))
+* Disable large heap sysmon messages ([`e8ab0f0aa`](https://github.com/rabbitmq/rabbitmq-server/commit/e8ab0f0aa022e956dfd54bb30d7485ccb91e2ac8))
+* Remove code that sets syslog listen IP ([`7d1165839`](https://github.com/rabbitmq/rabbitmq-server/commit/7d1165839bc5b391f835cf2b7ed09e56ca14b017))
+* Remove a duplicate spec ([`6c1fd29b2`](https://github.com/rabbitmq/rabbitmq-server/commit/6c1fd29b2264532b7547f51d5bf23eec7784a2b7))
+* Spacing ([`1d78c243f`](https://github.com/rabbitmq/rabbitmq-server/commit/1d78c243f026baa96fee96c1b5ab0f47b19d6184))
+* Reintroduce the comment added in b0dd88351314cb4e0afca79cafa6bf315b42cbee ([`33dfc15b7`](https://github.com/rabbitmq/rabbitmq-server/commit/33dfc15b7bb03765dfb6cd65d9fec2597a0c2449))
+* rabbit:await_startup: progress reporting ([`8e427b3bc`](https://github.com/rabbitmq/rabbitmq-server/commit/8e427b3bcee2d9ad2bf0856aa245acccc17568ea))
+* await_startup: use default timeouts in ms, naming Per #1848 review. Pair @gerhard. (cherry picked from commit 44dabcf6c2bbfb79caaf83ac341bb3f2338be3be) ([`86bc6d95d`](https://github.com/rabbitmq/rabbitmq-server/commit/86bc6d95df715a69b3ce356e502d22bb8453b9b6))
 * rabbitmq-plugins.8: document more flags, link to the relevant doc guide ([`cbd9ec203`](https://github.com/rabbitmq/rabbitmq-server/commit/cbd9ec203ef6a9ce36e925b398e7af26d0a3780f))
 * Man page edits and updates ([`68f487cc3`](https://github.com/rabbitmq/rabbitmq-server/commit/68f487cc35d9265bfc914d1b1229616449661eab))
 * Man pages: update dates ([`a41e1bcc9`](https://github.com/rabbitmq/rabbitmq-server/commit/a41e1bcc9b162a18d55577267baccd75dbd19586))
@@ -427,6 +438,8 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Merge pull request #49 from rabbitmq/mk-idempotent-rabbit_shovel_dyn_worker_sup_sup-start-link ([`e5371ef`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e5371ef33957381fd69947ce20df084a07e005a3))
+* Update (c) year ([`99a8476`](https://github.com/rabbitmq/rabbitmq-shovel/commit/99a847628a9ec271e7685643a42f3b5d59778687))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 20.3 ([`6135fa4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6135fa42d1b6752e74b13ce989d0313124dacf43))
 * Update rabbitmq-components.mk ([`a9af39a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a9af39a2e7198638a22ca4b27b9f434bb5dbbaa4))
 
@@ -466,6 +479,7 @@ Commits since `v3.7.10`:
 
 Commits since `v3.7.10`:
 
+* Merge pull request #655 from rabbitmq/rabbitmqadmin-pycodestyle ([`0de2a24b`](https://github.com/rabbitmq/rabbitmq-management/commit/0de2a24bf8b1c617215849499a6f4b951f68b32d))
 * Truncate client ID, product and platform info at 120 characters ([`c68bd9a8`](https://github.com/rabbitmq/rabbitmq-management/commit/c68bd9a8035cb385482c9f77939c311da22ce7a5))
 * Display client ID in connection list ([`fb664b32`](https://github.com/rabbitmq/rabbitmq-management/commit/fb664b3211c6d0dcb66be861643561c4e0085033))
 * Define ConnectionRefusedError on Python 2.x ([`8dd204a7`](https://github.com/rabbitmq/rabbitmq-management/commit/8dd204a73575b818f6a8fdd1c5ea3a7f76d024b6))
