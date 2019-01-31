@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.0-beta.1
+# Changes since RabbitMQ 3.8.0-beta.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -36,6 +36,8 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Adapt man page styling for recent website CSS changes ([`affcfca9c`](https://github.com/rabbitmq/rabbitmq-server/commit/affcfca9c6696cf790d1153b534cd431c4dce40c))
+* rabbitmqctl(8): correct a reference ([`209dcac8d`](https://github.com/rabbitmq/rabbitmq-server/commit/209dcac8d6eeb3c9a8f9ad77d78f4738106bc805))
 * Disable large heap sysmon messages ([`41fcb5857`](https://github.com/rabbitmq/rabbitmq-server/commit/41fcb5857af4d5a8a5428c2dc41b9f6946f29969))
 * Remove code that sets syslog listen IP ([`9ffe57e56`](https://github.com/rabbitmq/rabbitmq-server/commit/9ffe57e5617263aee33a03d79e82d017e7cb9f30))
 * Fix basic get message ready count ([`649b8c95e`](https://github.com/rabbitmq/rabbitmq-server/commit/649b8c95e6e138b8bfeb9bbd724225c0e2693791))
@@ -759,33 +761,6 @@ Commits since `v3.8.0-beta.1`:
 * Update rabbitmq-components.mk ([`0775038`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/07750380a4beb81963cecd36187c82d4a11b22a8))
 * Update rabbitmq-components.mk ([`9b1cbf8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9b1cbf89f23baa33239367c22852391d2a2a0007))
 
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.0-beta.1`:
-
-* Add make target for displaying GitHub release stats ([`f2dc1e9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f2dc1e94a08c65851c8d3e6e7e5afb6a893c4faa))
-* Fedora/RPM: update service description ([`036a35f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/036a35f81b3375d90133892c99a4d19df4d94b88))
-* Update rabbitmq-components.mk ([`5ceae5a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5ceae5a23661a7300b707288bebd1d2378f8490c))
-* Update rabbitmq-components.mk ([`c23617d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c23617dd508642481d95a57911a406464dae2afb))
-* Makefile: Restore cache.ets conditionally ([`bb42b82`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bb42b8275f21c387e43596cc26097531ad96b9ce))
-* Makefile: Use separate flags for GNU tar and BSD tar ([`651923b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/651923b10a77ac9e3bf45474261aea0041c027f3))
-* Makefile: Only remove $@.git-times.txt at the end ([`a704fbf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a704fbfc03a07f840ae27725f794e2755b3c3d6d))
-* Makefile: Only format timestamp if the dependency is a Git repository ([`16d396f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/16d396f71ddc86225153b265ee4182617343c7eb))
-* Makefile: Fix strftime format for rabbitmq-server-release timestamp ([`7e66f22`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7e66f22befc9804793eff0c7959eece9f9417add))
-* Makefile: Make the source archive build reproducible ([`e435bc6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e435bc6886dfd9311d1c26e0ab615f8a62931215))
-* Update rabbitmq-components.mk ([`40f3e9f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/40f3e9fb0d6d3aeec40fae384115874375bdae02))
-* Update rabbitmq-components.mk ([`588ad8f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/588ad8f24367f54ab8faa87cd002f37cc9fdedd0))
-* Update rabbitmq-components.mk ([`b52ff90`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b52ff90d3075c30c86cebd63aaed06fdd98ae6e0))
-* Update rabbitmq-components.mk ([`49c14ed`](https://github.com/rabbitmq/rabbitmq-server-release/commit/49c14ed8420085435a23f7163af389b38468f540))
-* Use ocf_attribute_target instead of crm_node ([`c587ba7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c587ba79eb3d01b66ead9ad99e0076bc28b0c4ff))
-* Revert "No need to use a global var here" ([`6aeff4a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6aeff4af605dbc2a06c4c89fe1dbf444a295e57a))
-* No need to use a global var here ([`d4de444`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d4de4443a905286c966b79a661f749104233a755))
-* Add document describing how to set up an env for Linux packaging ([`5e5b0d4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5e5b0d4cb0325df43b2118877211f76c534e6fbf))
-* Windows doc tweaks ([`cb6c45d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/cb6c45dbfe303be1a986fe821f0e2a087e0b569c))
-* Add instructions to build Windows package on Windows ([`7925efa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7925efada97ece4f3bb857fed0d01d6a85a06add))
-* Use temp file instead of pipeline in case a command is missing - it will make make exit ([`d94020b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d94020b741b5dadacb2623f4dffef712d9e0df15))
-* Remove use of elinks and mandoc ([`d3f8412`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d3f84126fb1ff87be57cac51fe42f98a5c1025ee))
-
 # Changes since RabbitMQ 3.7.0
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -910,6 +885,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Adapt man page styling for recent website CSS changes ([`affcfca9c`](https://github.com/rabbitmq/rabbitmq-server/commit/affcfca9c6696cf790d1153b534cd431c4dce40c))
+* rabbitmqctl(8): correct a reference ([`209dcac8d`](https://github.com/rabbitmq/rabbitmq-server/commit/209dcac8d6eeb3c9a8f9ad77d78f4738106bc805))
 * Disable large heap sysmon messages ([`41fcb5857`](https://github.com/rabbitmq/rabbitmq-server/commit/41fcb5857af4d5a8a5428c2dc41b9f6946f29969))
 * Remove code that sets syslog listen IP ([`9ffe57e56`](https://github.com/rabbitmq/rabbitmq-server/commit/9ffe57e5617263aee33a03d79e82d017e7cb9f30))
 * Fix basic get message ready count ([`649b8c95e`](https://github.com/rabbitmq/rabbitmq-server/commit/649b8c95e6e138b8bfeb9bbd724225c0e2693791))
@@ -3036,6 +3013,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add package changelog entries for 3.8.0-beta.2 ([`d84f639`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d84f639d5da430a19a45b2027c961598941999fc))
 * Add make target for displaying GitHub release stats ([`f2dc1e9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f2dc1e94a08c65851c8d3e6e7e5afb6a893c4faa))
 * Fedora/RPM: update service description ([`036a35f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/036a35f81b3375d90133892c99a4d19df4d94b88))
 * Update rabbitmq-components.mk ([`5ceae5a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5ceae5a23661a7300b707288bebd1d2378f8490c))
