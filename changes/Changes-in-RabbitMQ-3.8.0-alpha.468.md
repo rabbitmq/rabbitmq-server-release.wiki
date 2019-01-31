@@ -411,6 +411,7 @@ Commits since `v3.8.0-beta.1`:
 Commits since `v3.8.0-beta.1`:
 
 * Update (c) year ([`5c4990a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c4990ae54c890e90bf1d1e43baddebc440f13b9))
+* Make rabbit_shovel_dyn_worker_sup_sup:start_link/0 idempotent ([`d3f8531`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d3f8531425a6149ab43da7414bdc4bc6edbfc040))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`856de5f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/856de5f8df6da4e0ec7e1cbda6a9b4ec01b7f6f4))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`60b9283`](https://github.com/rabbitmq/rabbitmq-shovel/commit/60b92833d897715b31410a86790abde969088f28))
 * Update rabbitmq-components.mk ([`0c3b25e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0c3b25e0d90a8de77fa3ac672da83cd953b3be3e))
@@ -490,6 +491,9 @@ Commits since `v3.8.0-beta.1`:
 
 Commits since `v3.8.0-beta.1`:
 
+* Update rabbitmqadmin ([`e723a265`](https://github.com/rabbitmq/rabbitmq-management/commit/e723a265850ccdf54b9461aee203bc5f63d32699))
+* Two more warnings ([`80f9b4e0`](https://github.com/rabbitmq/rabbitmq-management/commit/80f9b4e086a4d329bdf06a7469d2f9a1f9e488ef))
+* Fix almost all Flake8/pycodestyle warnings ([`affb02df`](https://github.com/rabbitmq/rabbitmq-management/commit/affb02df7c9fe00820454e92bc71f374f6caa476))
 * Show x-max-length-bytes for quorum queues ([`22997e1e`](https://github.com/rabbitmq/rabbitmq-management/commit/22997e1e5b5c8e76597f77abede9b24aa5f84f0e))
 * Add consumer activity status column ([`d748e1b6`](https://github.com/rabbitmq/rabbitmq-management/commit/d748e1b642d05331bbfaaf8685b27801b1c55bdf))
 * Truncate client ID, product and platform info at 120 characters ([`893f78fd`](https://github.com/rabbitmq/rabbitmq-management/commit/893f78fd356bfd0f312c344cd4fa7f906a2333e4))
@@ -2001,6 +2005,7 @@ Commits since `v3.7.0`:
 Commits since `v3.7.0`:
 
 * Update (c) year ([`5c4990a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c4990ae54c890e90bf1d1e43baddebc440f13b9))
+* Make rabbit_shovel_dyn_worker_sup_sup:start_link/0 idempotent ([`d3f8531`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d3f8531425a6149ab43da7414bdc4bc6edbfc040))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`856de5f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/856de5f8df6da4e0ec7e1cbda6a9b4ec01b7f6f4))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`60b9283`](https://github.com/rabbitmq/rabbitmq-shovel/commit/60b92833d897715b31410a86790abde969088f28))
 * Update rabbitmq-components.mk ([`0c3b25e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0c3b25e0d90a8de77fa3ac672da83cd953b3be3e))
@@ -2236,6 +2241,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update rabbitmqadmin ([`e723a265`](https://github.com/rabbitmq/rabbitmq-management/commit/e723a265850ccdf54b9461aee203bc5f63d32699))
+* Two more warnings ([`80f9b4e0`](https://github.com/rabbitmq/rabbitmq-management/commit/80f9b4e086a4d329bdf06a7469d2f9a1f9e488ef))
+* Fix almost all Flake8/pycodestyle warnings ([`affb02df`](https://github.com/rabbitmq/rabbitmq-management/commit/affb02df7c9fe00820454e92bc71f374f6caa476))
 * Show x-max-length-bytes for quorum queues ([`22997e1e`](https://github.com/rabbitmq/rabbitmq-management/commit/22997e1e5b5c8e76597f77abede9b24aa5f84f0e))
 * Add consumer activity status column ([`d748e1b6`](https://github.com/rabbitmq/rabbitmq-management/commit/d748e1b642d05331bbfaaf8685b27801b1c55bdf))
 * Truncate client ID, product and platform info at 120 characters ([`893f78fd`](https://github.com/rabbitmq/rabbitmq-management/commit/893f78fd356bfd0f312c344cd4fa7f906a2333e4))
