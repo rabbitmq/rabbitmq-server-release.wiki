@@ -10,6 +10,8 @@ Commits since `v3.7.11`:
 
 Commits since `v3.7.11`:
 
+* Formatting ([`668809b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/668809b78004675b61f8898e8a9a8bb0efcde6ff))
+* Handle socket write failures and log them ([`52dbaae`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/52dbaae254ce64bc905957f743d6cf080eb3bd68))
 * Cosmetics ([`cce7f25`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cce7f2534d6bce48d47790ba1c10d97dba4e821d))
 * New tests for retainer translation. ([`fb66b0f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fb66b0f820ea2cb9e09f02bd9266dd05214e1d7e))
 * Use translation for retained messages. ([`84bc848`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84bc84816efad952dfdc2c7c229bd8244cc38a97))
@@ -26,6 +28,8 @@ Commits since `v3.7.11`:
 
 Commits since `v3.7.11`:
 
+* Formatting ([`668809b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/668809b78004675b61f8898e8a9a8bb0efcde6ff))
+* Handle socket write failures and log them ([`52dbaae`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/52dbaae254ce64bc905957f743d6cf080eb3bd68))
 * Cosmetics ([`cce7f25`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cce7f2534d6bce48d47790ba1c10d97dba4e821d))
 * New tests for retainer translation. ([`fb66b0f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fb66b0f820ea2cb9e09f02bd9266dd05214e1d7e))
 * Use translation for retained messages. ([`84bc848`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84bc84816efad952dfdc2c7c229bd8244cc38a97))
