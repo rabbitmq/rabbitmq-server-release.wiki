@@ -1,5 +1,14 @@
 # Changes since RabbitMQ 3.7.11
 
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.11`:
+
+* While at it, update the PR template as well ([`59a4f6c6e`](https://github.com/rabbitmq/rabbitmq-server/commit/59a4f6c6e0d9e363f4b0c2100ae222258a2b9bc0))
+* Wording ([`66b789de1`](https://github.com/rabbitmq/rabbitmq-server/commit/66b789de1c45a34f915da04f536f20d3824cb1ea))
+* fix template because variable-width font is used ([`7a8b36edd`](https://github.com/rabbitmq/rabbitmq-server/commit/7a8b36eddb8f5f838cf5029b065f4ad427323c5e))
+* Make the GitHub issue template shorter and more to the point ([`5ce2a53eb`](https://github.com/rabbitmq/rabbitmq-server/commit/5ce2a53ebf055c5339fe701d311b890004e79351))
+
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
 Commits since `v3.7.11`:
@@ -17,6 +26,15 @@ Commits since `v3.7.11`:
 * Use translation for retained messages. ([`84bc848`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84bc84816efad952dfdc2c7c229bd8244cc38a97))
 
 # Changes since RabbitMQ 3.7.11
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.11`:
+
+* While at it, update the PR template as well ([`59a4f6c6e`](https://github.com/rabbitmq/rabbitmq-server/commit/59a4f6c6e0d9e363f4b0c2100ae222258a2b9bc0))
+* Wording ([`66b789de1`](https://github.com/rabbitmq/rabbitmq-server/commit/66b789de1c45a34f915da04f536f20d3824cb1ea))
+* fix template because variable-width font is used ([`7a8b36edd`](https://github.com/rabbitmq/rabbitmq-server/commit/7a8b36eddb8f5f838cf5029b065f4ad427323c5e))
+* Make the GitHub issue template shorter and more to the point ([`5ce2a53eb`](https://github.com/rabbitmq/rabbitmq-server/commit/5ce2a53ebf055c5339fe701d311b890004e79351))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
