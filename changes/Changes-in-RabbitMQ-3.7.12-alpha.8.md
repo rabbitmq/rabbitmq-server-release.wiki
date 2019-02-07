@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.11
+# Changes since RabbitMQ 3.7.12-rc.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -77,3 +77,9 @@ Commits since `v3.7.11`:
 * Cosmetics ([`cce7f25`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cce7f2534d6bce48d47790ba1c10d97dba4e821d))
 * New tests for retainer translation. ([`fb66b0f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fb66b0f820ea2cb9e09f02bd9266dd05214e1d7e))
 * Use translation for retained messages. ([`84bc848`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84bc84816efad952dfdc2c7c229bd8244cc38a97))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.11`:
+
+* Add package changelog entries for 3.7.12-rc.1 ([`fe38c49`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fe38c49351a864025c3df02c869e302894ed28e0))
