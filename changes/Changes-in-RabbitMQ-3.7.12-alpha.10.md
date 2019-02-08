@@ -2,9 +2,9 @@
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.7.11`:
+Commits since `v3.7.12-rc.1`:
 
-* Fix many Dialyzer warnings ([`484295f`](https://github.com/rabbitmq/rabbitmq-common/commit/484295fbd340ee278aa58f587ea584e92aa684ab))
+* Handle empty binary payload when delivering message ([`96735aa`](https://github.com/rabbitmq/rabbitmq-common/commit/96735aa85df2cb37f8c8f3ab3873aae77816be58))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
@@ -30,13 +30,10 @@ Commits since `v3.7.11`:
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.7.11`:
+Commits since `v3.7.12-rc.1`:
 
-* Formatting ([`668809b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/668809b78004675b61f8898e8a9a8bb0efcde6ff))
-* Handle socket write failures and log them ([`52dbaae`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/52dbaae254ce64bc905957f743d6cf080eb3bd68))
-* Cosmetics ([`cce7f25`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cce7f2534d6bce48d47790ba1c10d97dba4e821d))
-* New tests for retainer translation. ([`fb66b0f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fb66b0f820ea2cb9e09f02bd9266dd05214e1d7e))
-* Use translation for retained messages. ([`84bc848`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84bc84816efad952dfdc2c7c229bd8244cc38a97))
+* Wording ([`313ad34`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/313ad34a584abc1ef12fc6ddfa4c0d1b48a261dd))
+* Handle duplicate CONNECT frame ([`d445654`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d445654d08274f1ad1ef81453c80523885601f46))
 
 # Changes since RabbitMQ 3.7.11
 
@@ -44,6 +41,7 @@ Commits since `v3.7.11`:
 
 Commits since `v3.7.11`:
 
+* Handle empty binary payload when delivering message ([`96735aa`](https://github.com/rabbitmq/rabbitmq-common/commit/96735aa85df2cb37f8c8f3ab3873aae77816be58))
 * Fix many Dialyzer warnings ([`484295f`](https://github.com/rabbitmq/rabbitmq-common/commit/484295fbd340ee278aa58f587ea584e92aa684ab))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
@@ -72,6 +70,8 @@ Commits since `v3.7.11`:
 
 Commits since `v3.7.11`:
 
+* Wording ([`313ad34`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/313ad34a584abc1ef12fc6ddfa4c0d1b48a261dd))
+* Handle duplicate CONNECT frame ([`d445654`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d445654d08274f1ad1ef81453c80523885601f46))
 * Formatting ([`668809b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/668809b78004675b61f8898e8a9a8bb0efcde6ff))
 * Handle socket write failures and log them ([`52dbaae`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/52dbaae254ce64bc905957f743d6cf080eb3bd68))
 * Cosmetics ([`cce7f25`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cce7f2534d6bce48d47790ba1c10d97dba4e821d))
