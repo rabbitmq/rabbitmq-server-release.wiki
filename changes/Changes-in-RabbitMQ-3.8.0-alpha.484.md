@@ -96,6 +96,8 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Wording ([`b191556`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1915568ddb310f35738eb925e0c555889e433f2))
+* Handle duplicate CONNECT frame ([`dfbeda6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dfbeda666fb14970968cb74dfd9864f55319b66a))
 * Handle socket write failures and log them ([`65afbf9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/65afbf9907264476142c9d9d7aeb51f9205c4965))
 * Formatting ([`5cc0ba8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5cc0ba82ac81108372166372f888be4b81883cd2))
 * Cosmetics ([`1bada32`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1bada329f3b6e70c3b628cc36d843d4824585245))
@@ -1275,6 +1277,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Wording ([`b191556`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1915568ddb310f35738eb925e0c555889e433f2))
+* Handle duplicate CONNECT frame ([`dfbeda6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dfbeda666fb14970968cb74dfd9864f55319b66a))
 * Handle socket write failures and log them ([`65afbf9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/65afbf9907264476142c9d9d7aeb51f9205c4965))
 * Formatting ([`5cc0ba8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5cc0ba82ac81108372166372f888be4b81883cd2))
 * Cosmetics ([`1bada32`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1bada329f3b6e70c3b628cc36d843d4824585245))
