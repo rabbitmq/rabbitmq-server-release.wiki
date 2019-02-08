@@ -4,6 +4,8 @@
 
 Commits since `v3.8.0-beta.2`:
 
+* fix whitespaces ([`84345e8`](https://github.com/rabbitmq/rabbitmq-common/commit/84345e82c360381d0d8da0237ff2d47d58cc49f2))
+* rabbit_log_ldap external sink was added ([`4b63414`](https://github.com/rabbitmq/rabbitmq-common/commit/4b634140afabd1a845e758aab17a4b891bc1d11b))
 * Handle empty binary payload when delivering message ([`84b7d8d`](https://github.com/rabbitmq/rabbitmq-common/commit/84b7d8d629a75e7bcfa46121b93edf095be81c8b))
 * Fix many Dialyzer warnings ([`9a4a308`](https://github.com/rabbitmq/rabbitmq-common/commit/9a4a308cf046f8cdc21e3a14340c5f5e60e3d510))
 * Rename rabbit_log_ra ([`e41e625`](https://github.com/rabbitmq/rabbitmq-common/commit/e41e62572ae5de0277e48c2b663c418fbc72d95d))
@@ -22,6 +24,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Update unit_log_config_SUITE now that we have an LDAP sink ([`8f0bf2e26`](https://github.com/rabbitmq/rabbitmq-server/commit/8f0bf2e26b8409d7d8bf13075e871e2d39c5516f))
 * Add Cuttlefish mapping for RA logging category ([`c29976435`](https://github.com/rabbitmq/rabbitmq-server/commit/c29976435e844e4b1ff50909b14fac471ee2eb72))
 * rabbitmqctl_integration_SUITE: Use `?assertMatch()` ([`e43dd17ef`](https://github.com/rabbitmq/rabbitmq-server/commit/e43dd17efb135c6f54b8450e40c61d4ed61008c7))
 * unit_SUITE: Set the `feature_flags_file` app parameter ([`e54a003bd`](https://github.com/rabbitmq/rabbitmq-server/commit/e54a003bdc6d139b4c13636ea37854a4746b62f8))
@@ -85,6 +88,14 @@ Commits since `v3.8.0-beta.2`:
 
 * Fixed typo ([`dd42a0e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dd42a0e2a5cd8cb96d7c0d876e81f0853ac8cf4b))
 
+## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
+
+Commits since `v3.8.0-beta.2`:
+
+* Drive by change: use a Bionic VM to run OpenLDAP for tests ([`af672c1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/af672c1e671c0c722bc74be59c407299207d0242))
+* Drive by change: Lager adds a trailing new line ([`0f2d2ae`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0f2d2aea539f984bf6172bd9b1be82a82324790c))
+* replace rabbit_log by rabbit_log_ldap ([`0e6bda5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0e6bda500e6d5b9d0c38386c22df77abd8ddb5cc))
+
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
 Commits since `v3.8.0-beta.2`:
@@ -143,6 +154,8 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.7.4`:
 
+* fix whitespaces ([`84345e8`](https://github.com/rabbitmq/rabbitmq-common/commit/84345e82c360381d0d8da0237ff2d47d58cc49f2))
+* rabbit_log_ldap external sink was added ([`4b63414`](https://github.com/rabbitmq/rabbitmq-common/commit/4b634140afabd1a845e758aab17a4b891bc1d11b))
 * Handle empty binary payload when delivering message ([`84b7d8d`](https://github.com/rabbitmq/rabbitmq-common/commit/84b7d8d629a75e7bcfa46121b93edf095be81c8b))
 * Fix many Dialyzer warnings ([`9a4a308`](https://github.com/rabbitmq/rabbitmq-common/commit/9a4a308cf046f8cdc21e3a14340c5f5e60e3d510))
 * Rename rabbit_log_ra ([`e41e625`](https://github.com/rabbitmq/rabbitmq-common/commit/e41e62572ae5de0277e48c2b663c418fbc72d95d))
@@ -274,6 +287,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Update unit_log_config_SUITE now that we have an LDAP sink ([`8f0bf2e26`](https://github.com/rabbitmq/rabbitmq-server/commit/8f0bf2e26b8409d7d8bf13075e871e2d39c5516f))
 * Add Cuttlefish mapping for RA logging category ([`c29976435`](https://github.com/rabbitmq/rabbitmq-server/commit/c29976435e844e4b1ff50909b14fac471ee2eb72))
 * rabbitmqctl_integration_SUITE: Use `?assertMatch()` ([`e43dd17ef`](https://github.com/rabbitmq/rabbitmq-server/commit/e43dd17efb135c6f54b8450e40c61d4ed61008c7))
 * unit_SUITE: Set the `feature_flags_file` app parameter ([`e54a003bd`](https://github.com/rabbitmq/rabbitmq-server/commit/e54a003bdc6d139b4c13636ea37854a4746b62f8))
@@ -983,6 +997,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Drive by change: use a Bionic VM to run OpenLDAP for tests ([`af672c1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/af672c1e671c0c722bc74be59c407299207d0242))
+* Drive by change: Lager adds a trailing new line ([`0f2d2ae`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0f2d2aea539f984bf6172bd9b1be82a82324790c))
+* replace rabbit_log by rabbit_log_ldap ([`0e6bda5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0e6bda500e6d5b9d0c38386c22df77abd8ddb5cc))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`1309a46`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1309a46201d7c84cf9b042602f13d458f77e9e8e))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`1b6b8a9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1b6b8a9134ecbb71bba9ff8da69326a9fee020ae))
 * Update rabbitmq-components.mk ([`539fe66`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/539fe66e49da98d9ca86df34ac3e99d478ecd171))
