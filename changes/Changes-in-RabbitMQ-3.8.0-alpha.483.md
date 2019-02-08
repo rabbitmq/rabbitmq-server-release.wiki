@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.2`:
 
+* Handle empty binary payload when delivering message ([`84b7d8d`](https://github.com/rabbitmq/rabbitmq-common/commit/84b7d8d629a75e7bcfa46121b93edf095be81c8b))
 * Fix many Dialyzer warnings ([`9a4a308`](https://github.com/rabbitmq/rabbitmq-common/commit/9a4a308cf046f8cdc21e3a14340c5f5e60e3d510))
 * Rename rabbit_log_ra ([`e41e625`](https://github.com/rabbitmq/rabbitmq-common/commit/e41e62572ae5de0277e48c2b663c418fbc72d95d))
 * Fix errors reported by Dialyzer ([`c9169fe`](https://github.com/rabbitmq/rabbitmq-common/commit/c9169fe6ad0f65e0d3c34c5e793274d0f1568fe6))
@@ -21,6 +22,11 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Add Cuttlefish mapping for RA logging category ([`c29976435`](https://github.com/rabbitmq/rabbitmq-server/commit/c29976435e844e4b1ff50909b14fac471ee2eb72))
+* rabbitmqctl_integration_SUITE: Use `?assertMatch()` ([`e43dd17ef`](https://github.com/rabbitmq/rabbitmq-server/commit/e43dd17efb135c6f54b8450e40c61d4ed61008c7))
+* unit_SUITE: Set the `feature_flags_file` app parameter ([`e54a003bd`](https://github.com/rabbitmq/rabbitmq-server/commit/e54a003bdc6d139b4c13636ea37854a4746b62f8))
+* dead_lettering_SUITE, publisher_confirms_parallel_SUITE: Handle case where quorum queues are unsupported ([`61c35e0b8`](https://github.com/rabbitmq/rabbitmq-server/commit/61c35e0b8c2b9855c4ecde3a23c0efe56b0b9a21))
+* rabbit_feature_flags: Require the `feature_flags_file` app parameter ([`943da0969`](https://github.com/rabbitmq/rabbitmq-server/commit/943da0969bca15a38d9e449db22323b5377c1c49))
 * rabbitmq-diagnostics(8): format examples correctly ([`c83616862`](https://github.com/rabbitmq/rabbitmq-server/commit/c83616862145e9d3206d70834973636688f1d2f9))
 * New man page: rabbitmq-diagnostics(8) ([`67de91c9d`](https://github.com/rabbitmq/rabbitmq-server/commit/67de91c9dd5259fc00d30d2c13729b1d9d339654))
 * Update test expectations now that we have one more sink ([`f1e8d9e9a`](https://github.com/rabbitmq/rabbitmq-server/commit/f1e8d9e9a1da37deae0eb66d41cd797a438aaf89))
@@ -83,6 +89,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Update unit_inbroker suite to support amqqeueue module. ([`a3586b3`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3586b3b60fef35273acd4fa37c7a9419f76f48a))
 * Make #amqqueue{} a private record ([`4d77807`](https://github.com/rabbitmq/rabbitmq-federation/commit/4d77807fcf9bf1520b9d200480b2b8afb3bb8e0a))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
@@ -134,6 +141,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Handle empty binary payload when delivering message ([`84b7d8d`](https://github.com/rabbitmq/rabbitmq-common/commit/84b7d8d629a75e7bcfa46121b93edf095be81c8b))
 * Fix many Dialyzer warnings ([`9a4a308`](https://github.com/rabbitmq/rabbitmq-common/commit/9a4a308cf046f8cdc21e3a14340c5f5e60e3d510))
 * Rename rabbit_log_ra ([`e41e625`](https://github.com/rabbitmq/rabbitmq-common/commit/e41e62572ae5de0277e48c2b663c418fbc72d95d))
 * Fix errors reported by Dialyzer ([`c9169fe`](https://github.com/rabbitmq/rabbitmq-common/commit/c9169fe6ad0f65e0d3c34c5e793274d0f1568fe6))
@@ -264,6 +272,11 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Add Cuttlefish mapping for RA logging category ([`c29976435`](https://github.com/rabbitmq/rabbitmq-server/commit/c29976435e844e4b1ff50909b14fac471ee2eb72))
+* rabbitmqctl_integration_SUITE: Use `?assertMatch()` ([`e43dd17ef`](https://github.com/rabbitmq/rabbitmq-server/commit/e43dd17efb135c6f54b8450e40c61d4ed61008c7))
+* unit_SUITE: Set the `feature_flags_file` app parameter ([`e54a003bd`](https://github.com/rabbitmq/rabbitmq-server/commit/e54a003bdc6d139b4c13636ea37854a4746b62f8))
+* dead_lettering_SUITE, publisher_confirms_parallel_SUITE: Handle case where quorum queues are unsupported ([`61c35e0b8`](https://github.com/rabbitmq/rabbitmq-server/commit/61c35e0b8c2b9855c4ecde3a23c0efe56b0b9a21))
+* rabbit_feature_flags: Require the `feature_flags_file` app parameter ([`943da0969`](https://github.com/rabbitmq/rabbitmq-server/commit/943da0969bca15a38d9e449db22323b5377c1c49))
 * rabbitmq-diagnostics(8): format examples correctly ([`c83616862`](https://github.com/rabbitmq/rabbitmq-server/commit/c83616862145e9d3206d70834973636688f1d2f9))
 * New man page: rabbitmq-diagnostics(8) ([`67de91c9d`](https://github.com/rabbitmq/rabbitmq-server/commit/67de91c9dd5259fc00d30d2c13729b1d9d339654))
 * Update test expectations now that we have one more sink ([`f1e8d9e9a`](https://github.com/rabbitmq/rabbitmq-server/commit/f1e8d9e9a1da37deae0eb66d41cd797a438aaf89))
@@ -1184,6 +1197,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update unit_inbroker suite to support amqqeueue module. ([`a3586b3`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3586b3b60fef35273acd4fa37c7a9419f76f48a))
 * Make #amqqueue{} a private record ([`4d77807`](https://github.com/rabbitmq/rabbitmq-federation/commit/4d77807fcf9bf1520b9d200480b2b8afb3bb8e0a))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`3f6d1d2`](https://github.com/rabbitmq/rabbitmq-federation/commit/3f6d1d29b67f07884cb9c74bd3e12c81fc597c64))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`bc19b61`](https://github.com/rabbitmq/rabbitmq-federation/commit/bc19b61233c1718114a266bbcdb5100392b757cf))
