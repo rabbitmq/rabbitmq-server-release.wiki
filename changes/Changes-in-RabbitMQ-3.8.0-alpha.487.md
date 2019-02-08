@@ -24,7 +24,10 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* fix rabbit_fifo test setup ([`bda3e339a`](https://github.com/rabbitmq/rabbitmq-server/commit/bda3e339a4712e54272375e0c635c5a100d02cb3))
+* Remove rabbit_fifo_client priority toggle ([`e20974599`](https://github.com/rabbitmq/rabbitmq-server/commit/e209745998c6e8da859bf4e42388f93dcdc564f6))
 * Update unit_log_config_SUITE now that we have an LDAP sink ([`8f0bf2e26`](https://github.com/rabbitmq/rabbitmq-server/commit/8f0bf2e26b8409d7d8bf13075e871e2d39c5516f))
+* QQ: Repair amqqrecord leader info on tick ([`ea122fb06`](https://github.com/rabbitmq/rabbitmq-server/commit/ea122fb064c1420120f689ed469a5ae908db898f))
 * Add Cuttlefish mapping for RA logging category ([`c29976435`](https://github.com/rabbitmq/rabbitmq-server/commit/c29976435e844e4b1ff50909b14fac471ee2eb72))
 * rabbitmqctl_integration_SUITE: Use `?assertMatch()` ([`e43dd17ef`](https://github.com/rabbitmq/rabbitmq-server/commit/e43dd17efb135c6f54b8450e40c61d4ed61008c7))
 * unit_SUITE: Set the `feature_flags_file` app parameter ([`e54a003bd`](https://github.com/rabbitmq/rabbitmq-server/commit/e54a003bdc6d139b4c13636ea37854a4746b62f8))
@@ -100,6 +103,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* unit_inbroker_SUITE: Create `#amqqueue{}` on the broker ([`dfec413`](https://github.com/rabbitmq/rabbitmq-federation/commit/dfec4133e90f49ccfc730aec5b8034fcad2b6f7b))
 * Update unit_inbroker suite to support amqqeueue module. ([`a3586b3`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3586b3b60fef35273acd4fa37c7a9419f76f48a))
 * Make #amqqueue{} a private record ([`4d77807`](https://github.com/rabbitmq/rabbitmq-federation/commit/4d77807fcf9bf1520b9d200480b2b8afb3bb8e0a))
 
@@ -287,7 +291,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* fix rabbit_fifo test setup ([`bda3e339a`](https://github.com/rabbitmq/rabbitmq-server/commit/bda3e339a4712e54272375e0c635c5a100d02cb3))
+* Remove rabbit_fifo_client priority toggle ([`e20974599`](https://github.com/rabbitmq/rabbitmq-server/commit/e209745998c6e8da859bf4e42388f93dcdc564f6))
 * Update unit_log_config_SUITE now that we have an LDAP sink ([`8f0bf2e26`](https://github.com/rabbitmq/rabbitmq-server/commit/8f0bf2e26b8409d7d8bf13075e871e2d39c5516f))
+* QQ: Repair amqqrecord leader info on tick ([`ea122fb06`](https://github.com/rabbitmq/rabbitmq-server/commit/ea122fb064c1420120f689ed469a5ae908db898f))
 * Add Cuttlefish mapping for RA logging category ([`c29976435`](https://github.com/rabbitmq/rabbitmq-server/commit/c29976435e844e4b1ff50909b14fac471ee2eb72))
 * rabbitmqctl_integration_SUITE: Use `?assertMatch()` ([`e43dd17ef`](https://github.com/rabbitmq/rabbitmq-server/commit/e43dd17efb135c6f54b8450e40c61d4ed61008c7))
 * unit_SUITE: Set the `feature_flags_file` app parameter ([`e54a003bd`](https://github.com/rabbitmq/rabbitmq-server/commit/e54a003bdc6d139b4c13636ea37854a4746b62f8))
@@ -1216,6 +1223,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* unit_inbroker_SUITE: Create `#amqqueue{}` on the broker ([`dfec413`](https://github.com/rabbitmq/rabbitmq-federation/commit/dfec4133e90f49ccfc730aec5b8034fcad2b6f7b))
 * Update unit_inbroker suite to support amqqeueue module. ([`a3586b3`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3586b3b60fef35273acd4fa37c7a9419f76f48a))
 * Make #amqqueue{} a private record ([`4d77807`](https://github.com/rabbitmq/rabbitmq-federation/commit/4d77807fcf9bf1520b9d200480b2b8afb3bb8e0a))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`3f6d1d2`](https://github.com/rabbitmq/rabbitmq-federation/commit/3f6d1d29b67f07884cb9c74bd3e12c81fc597c64))
