@@ -35,6 +35,13 @@ Commits since `v3.7.12-rc.1`:
 * Wording ([`313ad34`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/313ad34a584abc1ef12fc6ddfa4c0d1b48a261dd))
 * Handle duplicate CONNECT frame ([`d445654`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d445654d08274f1ad1ef81453c80523885601f46))
 
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.12-rc.2`:
+
+* Use rabbit_mgmt_util:read_complete_body/1 in several more places ([`5d5857b4`](https://github.com/rabbitmq/rabbitmq-management/commit/5d5857b46fa37b65d445d68f84fdf34eca26df2b))
+* Consume request body in full ([`b2422ee6`](https://github.com/rabbitmq/rabbitmq-management/commit/b2422ee6903add6863535256d4100db953116401))
+
 # Changes since RabbitMQ 3.7.11
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -88,6 +95,13 @@ Commits since `v3.7.11`:
 * Cosmetics ([`cce7f25`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cce7f2534d6bce48d47790ba1c10d97dba4e821d))
 * New tests for retainer translation. ([`fb66b0f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fb66b0f820ea2cb9e09f02bd9266dd05214e1d7e))
 * Use translation for retained messages. ([`84bc848`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84bc84816efad952dfdc2c7c229bd8244cc38a97))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.11`:
+
+* Use rabbit_mgmt_util:read_complete_body/1 in several more places ([`5d5857b4`](https://github.com/rabbitmq/rabbitmq-management/commit/5d5857b46fa37b65d445d68f84fdf34eca26df2b))
+* Consume request body in full ([`b2422ee6`](https://github.com/rabbitmq/rabbitmq-management/commit/b2422ee6903add6863535256d4100db953116401))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
