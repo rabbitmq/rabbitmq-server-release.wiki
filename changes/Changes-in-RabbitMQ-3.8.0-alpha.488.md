@@ -137,6 +137,8 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Use rabbit_mgmt_util:read_complete_body/1 in several more places ([`f5ee7d1c`](https://github.com/rabbitmq/rabbitmq-management/commit/f5ee7d1c2af3cd71004558261f6e7c0af1563c77))
+* Consume request body in full ([`7f9783a8`](https://github.com/rabbitmq/rabbitmq-management/commit/7f9783a82b41c40d301297092fb0909b68ffbbcc))
 * rabbit_mgmt_db: Add the new `active` and `activity_status` fields in consumer stats ([`925393d6`](https://github.com/rabbitmq/rabbitmq-management/commit/925393d61399e89bc7c581e1adc6ff678f570494))
 * rabbit_mgmt_http_SUITE: Skip quorum queue tests if quorum queues are unsupported ([`3f7c2640`](https://github.com/rabbitmq/rabbitmq-management/commit/3f7c264011978b345d4296de04b78665d05f642e))
 * rabbit_mgmt_db: Convert several stats to RabbitMQ post-3.7.x format if needed ([`a5e8cff8`](https://github.com/rabbitmq/rabbitmq-management/commit/a5e8cff81f324f9053491e78eb6a17263f9e6955))
@@ -1695,6 +1697,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Use rabbit_mgmt_util:read_complete_body/1 in several more places ([`f5ee7d1c`](https://github.com/rabbitmq/rabbitmq-management/commit/f5ee7d1c2af3cd71004558261f6e7c0af1563c77))
+* Consume request body in full ([`7f9783a8`](https://github.com/rabbitmq/rabbitmq-management/commit/7f9783a82b41c40d301297092fb0909b68ffbbcc))
 * rabbit_mgmt_db: Add the new `active` and `activity_status` fields in consumer stats ([`925393d6`](https://github.com/rabbitmq/rabbitmq-management/commit/925393d61399e89bc7c581e1adc6ff678f570494))
 * rabbit_mgmt_http_SUITE: Skip quorum queue tests if quorum queues are unsupported ([`3f7c2640`](https://github.com/rabbitmq/rabbitmq-management/commit/3f7c264011978b345d4296de04b78665d05f642e))
 * rabbit_mgmt_db: Convert several stats to RabbitMQ post-3.7.x format if needed ([`a5e8cff8`](https://github.com/rabbitmq/rabbitmq-management/commit/a5e8cff81f324f9053491e78eb6a17263f9e6955))
