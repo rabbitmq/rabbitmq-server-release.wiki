@@ -10,9 +10,11 @@ Commits since `v3.7.12-rc.1`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.12-rc.1`:
+Commits since `v3.7.12-rc.2`:
 
-* Update unit_log_config_SUITE now that we have an LDAP sink ([`937e4ce3e`](https://github.com/rabbitmq/rabbitmq-server/commit/937e4ce3e91ccf75329fb9b75b71bf46877f5934))
+* rabbitmq-diagnostics(8): wording ([`37fbc130b`](https://github.com/rabbitmq/rabbitmq-server/commit/37fbc130be5bb9963db65ac0b52a92d3f8267e2f))
+* rabbitmq.conf.example: minor edits ([`b4c1d09ac`](https://github.com/rabbitmq/rabbitmq-server/commit/b4c1d09acbb56594f297b930e0998b772f225729))
+* Default num_acceptors.ssl is 10 ([`2c31b3b7a`](https://github.com/rabbitmq/rabbitmq-server/commit/2c31b3b7ac0df9ebbc678b0e1c5ca47d1cbd0753))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
@@ -34,6 +36,13 @@ Commits since `v3.7.12-rc.1`:
 
 * Wording ([`313ad34`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/313ad34a584abc1ef12fc6ddfa4c0d1b48a261dd))
 * Handle duplicate CONNECT frame ([`d445654`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d445654d08274f1ad1ef81453c80523885601f46))
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `v3.7.12-rc.2`:
+
+* Add tests to for AMQP1.0 shovel message properties parsing. ([`14f0e83`](https://github.com/rabbitmq/rabbitmq-shovel/commit/14f0e8347c7e4fd8ce4bb339e992e4e801aedd04))
+* Fix error when trying to set properties for AMQP 1.0 ([`b647d07`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b647d0771457f60671b605bf8a05c0f88e80c1e8))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
@@ -57,6 +66,9 @@ Commits since `v3.7.11`:
 
 Commits since `v3.7.11`:
 
+* rabbitmq-diagnostics(8): wording ([`37fbc130b`](https://github.com/rabbitmq/rabbitmq-server/commit/37fbc130be5bb9963db65ac0b52a92d3f8267e2f))
+* rabbitmq.conf.example: minor edits ([`b4c1d09ac`](https://github.com/rabbitmq/rabbitmq-server/commit/b4c1d09acbb56594f297b930e0998b772f225729))
+* Default num_acceptors.ssl is 10 ([`2c31b3b7a`](https://github.com/rabbitmq/rabbitmq-server/commit/2c31b3b7ac0df9ebbc678b0e1c5ca47d1cbd0753))
 * Update unit_log_config_SUITE now that we have an LDAP sink ([`937e4ce3e`](https://github.com/rabbitmq/rabbitmq-server/commit/937e4ce3e91ccf75329fb9b75b71bf46877f5934))
 * rabbitmq-diagnostics(8): format examples correctly ([`7fe42d047`](https://github.com/rabbitmq/rabbitmq-server/commit/7fe42d047224a70b70fe8fdaeab835f69c16c634))
 * New man page: rabbitmq-diagnostics(8) ([`ed4f058e7`](https://github.com/rabbitmq/rabbitmq-server/commit/ed4f058e78aac0b52dc0223f48ab55099fe36392))
@@ -95,6 +107,13 @@ Commits since `v3.7.11`:
 * Cosmetics ([`cce7f25`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cce7f2534d6bce48d47790ba1c10d97dba4e821d))
 * New tests for retainer translation. ([`fb66b0f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fb66b0f820ea2cb9e09f02bd9266dd05214e1d7e))
 * Use translation for retained messages. ([`84bc848`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84bc84816efad952dfdc2c7c229bd8244cc38a97))
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `v3.7.11`:
+
+* Add tests to for AMQP1.0 shovel message properties parsing. ([`14f0e83`](https://github.com/rabbitmq/rabbitmq-shovel/commit/14f0e8347c7e4fd8ce4bb339e992e4e801aedd04))
+* Fix error when trying to set properties for AMQP 1.0 ([`b647d07`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b647d0771457f60671b605bf8a05c0f88e80c1e8))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
