@@ -51,6 +51,12 @@ Commits since `v3.7.12-rc.2`:
 * Use rabbit_mgmt_util:read_complete_body/1 in several more places ([`5d5857b4`](https://github.com/rabbitmq/rabbitmq-management/commit/5d5857b46fa37b65d445d68f84fdf34eca26df2b))
 * Consume request body in full ([`b2422ee6`](https://github.com/rabbitmq/rabbitmq-management/commit/b2422ee6903add6863535256d4100db953116401))
 
+## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
+
+Commits since `v3.7.12-rc.2`:
+
+* Use more parameters in the HTTP API tests to create AMQP1.0 shovels. ([`3a8f756`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3a8f756a084b07a477f5436b357cb0c1ed5f8350))
+
 # Changes since RabbitMQ 3.7.11
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -121,6 +127,12 @@ Commits since `v3.7.11`:
 
 * Use rabbit_mgmt_util:read_complete_body/1 in several more places ([`5d5857b4`](https://github.com/rabbitmq/rabbitmq-management/commit/5d5857b46fa37b65d445d68f84fdf34eca26df2b))
 * Consume request body in full ([`b2422ee6`](https://github.com/rabbitmq/rabbitmq-management/commit/b2422ee6903add6863535256d4100db953116401))
+
+## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
+
+Commits since `v3.7.11`:
+
+* Use more parameters in the HTTP API tests to create AMQP1.0 shovels. ([`3a8f756`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3a8f756a084b07a477f5436b357cb0c1ed5f8350))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
