@@ -24,6 +24,8 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* rabbitmq.conf.example: minor edits ([`2d2e79ea9`](https://github.com/rabbitmq/rabbitmq-server/commit/2d2e79ea9cbebd8ae25ce77131b01ddfd8b59b53))
+* Default num_acceptors.ssl is 10 ([`c9ec03025`](https://github.com/rabbitmq/rabbitmq-server/commit/c9ec0302524c0d204f07cc119539ef2a04f6ec51))
 * fix rabbit_fifo test setup ([`bda3e339a`](https://github.com/rabbitmq/rabbitmq-server/commit/bda3e339a4712e54272375e0c635c5a100d02cb3))
 * Remove rabbit_fifo_client priority toggle ([`e20974599`](https://github.com/rabbitmq/rabbitmq-server/commit/e209745998c6e8da859bf4e42388f93dcdc564f6))
 * Update unit_log_config_SUITE now that we have an LDAP sink ([`8f0bf2e26`](https://github.com/rabbitmq/rabbitmq-server/commit/8f0bf2e26b8409d7d8bf13075e871e2d39c5516f))
@@ -124,6 +126,13 @@ Commits since `v3.8.0-beta.2`:
 Commits since `v3.8.0-beta.2`:
 
 * Make #amqqueue{} a private record ([`916ab31`](https://github.com/rabbitmq/rabbitmq-sharding/commit/916ab31a55ed3b3584a95f428d3bb481a574d7b5))
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `v3.8.0-beta.2`:
+
+* Add tests to for AMQP1.0 shovel message properties parsing. ([`6e510cd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6e510cd0bb1c48f52a2b9c2e4a0a7447827bfc45))
+* Fix error when trying to set properties for AMQP 1.0 ([`ff4359f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ff4359fc1b2870b3d9942787b17a773eaa3829f5))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
@@ -293,6 +302,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq.conf.example: minor edits ([`2d2e79ea9`](https://github.com/rabbitmq/rabbitmq-server/commit/2d2e79ea9cbebd8ae25ce77131b01ddfd8b59b53))
+* Default num_acceptors.ssl is 10 ([`c9ec03025`](https://github.com/rabbitmq/rabbitmq-server/commit/c9ec0302524c0d204f07cc119539ef2a04f6ec51))
 * fix rabbit_fifo test setup ([`bda3e339a`](https://github.com/rabbitmq/rabbitmq-server/commit/bda3e339a4712e54272375e0c635c5a100d02cb3))
 * Remove rabbit_fifo_client priority toggle ([`e20974599`](https://github.com/rabbitmq/rabbitmq-server/commit/e209745998c6e8da859bf4e42388f93dcdc564f6))
 * Update unit_log_config_SUITE now that we have an LDAP sink ([`8f0bf2e26`](https://github.com/rabbitmq/rabbitmq-server/commit/8f0bf2e26b8409d7d8bf13075e871e2d39c5516f))
@@ -1457,6 +1468,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add tests to for AMQP1.0 shovel message properties parsing. ([`6e510cd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6e510cd0bb1c48f52a2b9c2e4a0a7447827bfc45))
+* Fix error when trying to set properties for AMQP 1.0 ([`ff4359f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ff4359fc1b2870b3d9942787b17a773eaa3829f5))
 * Update (c) year ([`5c4990a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c4990ae54c890e90bf1d1e43baddebc440f13b9))
 * Make rabbit_shovel_dyn_worker_sup_sup:start_link/0 idempotent ([`d3f8531`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d3f8531425a6149ab43da7414bdc4bc6edbfc040))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`856de5f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/856de5f8df6da4e0ec7e1cbda6a9b4ec01b7f6f4))
