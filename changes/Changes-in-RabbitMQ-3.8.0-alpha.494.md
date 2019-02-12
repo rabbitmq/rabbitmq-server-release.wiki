@@ -24,6 +24,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* rabbitmq-diagnostics(8): wording ([`4e4887f48`](https://github.com/rabbitmq/rabbitmq-server/commit/4e4887f48b9b92c68e85df232d7db29122d6845b))
 * rabbitmq.conf.example: minor edits ([`2d2e79ea9`](https://github.com/rabbitmq/rabbitmq-server/commit/2d2e79ea9cbebd8ae25ce77131b01ddfd8b59b53))
 * Default num_acceptors.ssl is 10 ([`c9ec03025`](https://github.com/rabbitmq/rabbitmq-server/commit/c9ec0302524c0d204f07cc119539ef2a04f6ec51))
 * fix rabbit_fifo test setup ([`bda3e339a`](https://github.com/rabbitmq/rabbitmq-server/commit/bda3e339a4712e54272375e0c635c5a100d02cb3))
@@ -308,6 +309,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-diagnostics(8): wording ([`4e4887f48`](https://github.com/rabbitmq/rabbitmq-server/commit/4e4887f48b9b92c68e85df232d7db29122d6845b))
 * rabbitmq.conf.example: minor edits ([`2d2e79ea9`](https://github.com/rabbitmq/rabbitmq-server/commit/2d2e79ea9cbebd8ae25ce77131b01ddfd8b59b53))
 * Default num_acceptors.ssl is 10 ([`c9ec03025`](https://github.com/rabbitmq/rabbitmq-server/commit/c9ec0302524c0d204f07cc119539ef2a04f6ec51))
 * fix rabbit_fifo test setup ([`bda3e339a`](https://github.com/rabbitmq/rabbitmq-server/commit/bda3e339a4712e54272375e0c635c5a100d02cb3))
