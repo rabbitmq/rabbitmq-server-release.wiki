@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.2`:
 
+* Bump erlang version requirement. ([`c656ad0`](https://github.com/rabbitmq/rabbitmq-common/commit/c656ad0b91a731d7429ec2dc3c4ca8131c05bb8e))
 * fix whitespaces ([`84345e8`](https://github.com/rabbitmq/rabbitmq-common/commit/84345e82c360381d0d8da0237ff2d47d58cc49f2))
 * rabbit_log_ldap external sink was added ([`4b63414`](https://github.com/rabbitmq/rabbitmq-common/commit/4b634140afabd1a845e758aab17a4b891bc1d11b))
 * Handle empty binary payload when delivering message ([`84b7d8d`](https://github.com/rabbitmq/rabbitmq-common/commit/84b7d8d629a75e7bcfa46121b93edf095be81c8b))
@@ -176,6 +177,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Bump erlang version requirement. ([`c656ad0`](https://github.com/rabbitmq/rabbitmq-common/commit/c656ad0b91a731d7429ec2dc3c4ca8131c05bb8e))
 * fix whitespaces ([`84345e8`](https://github.com/rabbitmq/rabbitmq-common/commit/84345e82c360381d0d8da0237ff2d47d58cc49f2))
 * rabbit_log_ldap external sink was added ([`4b63414`](https://github.com/rabbitmq/rabbitmq-common/commit/4b634140afabd1a845e758aab17a4b891bc1d11b))
 * Handle empty binary payload when delivering message ([`84b7d8d`](https://github.com/rabbitmq/rabbitmq-common/commit/84b7d8d629a75e7bcfa46121b93edf095be81c8b))
