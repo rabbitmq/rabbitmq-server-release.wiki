@@ -156,6 +156,12 @@ Commits since `v3.8.0-beta.2`:
 * formatters.js: Fix a typo ([`9501142c`](https://github.com/rabbitmq/rabbitmq-management/commit/9501142c61db52b79565b2750777837c4e6e6653))
 * Add queue: move type before name ([`72ada598`](https://github.com/rabbitmq/rabbitmq-management/commit/72ada5982a1353815efeafe4fcb075521892328e))
 
+## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
+
+Commits since `v3.8.0-beta.2`:
+
+* Use more parameters in the HTTP API tests to create AMQP1.0 shovels. ([`31df424`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/31df424890ea167afa05a058ce5fb9e321db3760))
+
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
 Commits since `v3.8.0-beta.2`:
@@ -1947,6 +1953,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use more parameters in the HTTP API tests to create AMQP1.0 shovels. ([`31df424`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/31df424890ea167afa05a058ce5fb9e321db3760))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`b62c7a9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b62c7a991731ff546677022eb73a1d959042b80d))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`612aed7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/612aed78f436b45bcc510b43ce475bc9c7df80d9))
 * Update rabbitmq-components.mk ([`e5ec4e4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e5ec4e4b9ea60352180e4fcd4f06893afc95fe4c))
