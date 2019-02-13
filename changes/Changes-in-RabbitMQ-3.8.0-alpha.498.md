@@ -45,6 +45,10 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Use the new feature flags helper in `rabbit_ct_broker_helpers` ([`375f74323`](https://github.com/rabbitmq/rabbitmq-server/commit/375f743238ba75376f038544cb6199bbd637bf5b))
+* dynamic_ha suite: remove a racy assertion ([`8ee96662e`](https://github.com/rabbitmq/rabbitmq-server/commit/8ee96662e87386fd9fd1c7e3524bf9cc7f541617))
+* Compile ([`4ee79b92d`](https://github.com/rabbitmq/rabbitmq-server/commit/4ee79b92dde8fe9062213126e1c25d88b455c345))
+* An attempt to make dynamic_ha suite more resilient ([`89bf313f7`](https://github.com/rabbitmq/rabbitmq-server/commit/89bf313f7ddfe6f5d47b4c8378e25182997f8f81))
 * Fix a type that caused a Dialyzer warning ([`19665bb3f`](https://github.com/rabbitmq/rabbitmq-server/commit/19665bb3fd8e7c257703633f5550b35fb0775199))
 * spelling: within ([`a80805682`](https://github.com/rabbitmq/rabbitmq-server/commit/a808056828c8fbf880a2c8a3f6d9da1a92807d0c))
 * spelling: variable ([`b57e8470e`](https://github.com/rabbitmq/rabbitmq-server/commit/b57e8470edcb38ef1d3a881be887dc572e704fb6))
@@ -585,6 +589,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Use the new feature flags helper in `rabbit_ct_broker_helpers` ([`375f74323`](https://github.com/rabbitmq/rabbitmq-server/commit/375f743238ba75376f038544cb6199bbd637bf5b))
+* dynamic_ha suite: remove a racy assertion ([`8ee96662e`](https://github.com/rabbitmq/rabbitmq-server/commit/8ee96662e87386fd9fd1c7e3524bf9cc7f541617))
+* Compile ([`4ee79b92d`](https://github.com/rabbitmq/rabbitmq-server/commit/4ee79b92dde8fe9062213126e1c25d88b455c345))
+* An attempt to make dynamic_ha suite more resilient ([`89bf313f7`](https://github.com/rabbitmq/rabbitmq-server/commit/89bf313f7ddfe6f5d47b4c8378e25182997f8f81))
 * Fix a type that caused a Dialyzer warning ([`19665bb3f`](https://github.com/rabbitmq/rabbitmq-server/commit/19665bb3fd8e7c257703633f5550b35fb0775199))
 * spelling: within ([`a80805682`](https://github.com/rabbitmq/rabbitmq-server/commit/a808056828c8fbf880a2c8a3f6d9da1a92807d0c))
 * spelling: variable ([`b57e8470e`](https://github.com/rabbitmq/rabbitmq-server/commit/b57e8470edcb38ef1d3a881be887dc572e704fb6))
