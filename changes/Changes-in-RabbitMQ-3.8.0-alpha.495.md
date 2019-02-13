@@ -168,6 +168,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Update rabbitmq-components.mk ([`6f66d2e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6f66d2edcf12e95a52539ecadab06dec58bd56e3))
 * Debian: require OTP 21.2 ([`d60ae2a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d60ae2aeeed18b66ba7f6f5eed6d67289a3658fb))
 * Require OTP 21.2 ([`14930de`](https://github.com/rabbitmq/rabbitmq-server-release/commit/14930de569ef6749cfed02cf60323d0e98a637fc))
 
@@ -2525,6 +2526,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`6f66d2e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6f66d2edcf12e95a52539ecadab06dec58bd56e3))
 * Debian: require OTP 21.2 ([`d60ae2a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d60ae2aeeed18b66ba7f6f5eed6d67289a3658fb))
 * Require OTP 21.2 ([`14930de`](https://github.com/rabbitmq/rabbitmq-server-release/commit/14930de569ef6749cfed02cf60323d0e98a637fc))
 * Add package changelog entries for 3.8.0-beta.2 ([`d84f639`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d84f639d5da430a19a45b2027c961598941999fc))
