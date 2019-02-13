@@ -29,6 +29,7 @@ Commits since `v3.7.12-rc.2`:
 
 Commits since `v3.7.12-rc.2`:
 
+* An attempt to make dynamic_ha suite more resilient ([`37d5d1814`](https://github.com/rabbitmq/rabbitmq-server/commit/37d5d18149320fc0dde8f7d11ff592f87f69ab64))
 * spelling: variable ([`eb1b137da`](https://github.com/rabbitmq/rabbitmq-server/commit/eb1b137dae0f08e068c0f6ba9e8a17735ccb0810))
 * spelling: support ([`96b798449`](https://github.com/rabbitmq/rabbitmq-server/commit/96b7984496b54d4dcbe5e8229c23da7e0f65a2c7))
 * spelling: simplified ([`557ed38b5`](https://github.com/rabbitmq/rabbitmq-server/commit/557ed38b591e4cdd2eab6686ea513bcd8819915d))
@@ -339,6 +340,7 @@ Commits since `v3.7.11`:
 
 Commits since `v3.7.11`:
 
+* An attempt to make dynamic_ha suite more resilient ([`37d5d1814`](https://github.com/rabbitmq/rabbitmq-server/commit/37d5d18149320fc0dde8f7d11ff592f87f69ab64))
 * spelling: variable ([`eb1b137da`](https://github.com/rabbitmq/rabbitmq-server/commit/eb1b137dae0f08e068c0f6ba9e8a17735ccb0810))
 * spelling: support ([`96b798449`](https://github.com/rabbitmq/rabbitmq-server/commit/96b7984496b54d4dcbe5e8229c23da7e0f65a2c7))
 * spelling: simplified ([`557ed38b5`](https://github.com/rabbitmq/rabbitmq-server/commit/557ed38b591e4cdd2eab6686ea513bcd8819915d))
