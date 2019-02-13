@@ -198,6 +198,16 @@ Commits since `v3.7.12-rc.2`:
 
 Commits since `v3.7.12-rc.2`:
 
+* spelling: abstract ([`77640654`](https://github.com/rabbitmq/rabbitmq-management/commit/77640654d0422ac0e10db796fe10c7c1bea257bb))
+* spelling: augmentation ([`2f321299`](https://github.com/rabbitmq/rabbitmq-management/commit/2f321299adc37cd5c17a4fbdd61538143cad377d))
+* spelling: definitions ([`86833440`](https://github.com/rabbitmq/rabbitmq-management/commit/86833440d621ec9421b7dec22a82246cae1eab0f))
+* spelling: github ([`f641053b`](https://github.com/rabbitmq/rabbitmq-management/commit/f641053bb8d66f05b7a46c50c1307ef77c67aad7))
+* spelling: integer ([`191c13ed`](https://github.com/rabbitmq/rabbitmq-management/commit/191c13ed06258deda1dc88066c1b1060a25a2d1e))
+* spelling: javascript ([`4745175d`](https://github.com/rabbitmq/rabbitmq-management/commit/4745175dc28112db433e80a7f3cb6aedb28528d2))
+* spelling: policy ([`b1cffdcf`](https://github.com/rabbitmq/rabbitmq-management/commit/b1cffdcf2ca1cbde6de6a93faa7ac2c7ea4e6081))
+* spelling: protocol ([`979dcc7e`](https://github.com/rabbitmq/rabbitmq-management/commit/979dcc7e35cb39ccf45bd4c13eb6a74fba8e36de))
+* spelling: rabbitmq ([`a799180e`](https://github.com/rabbitmq/rabbitmq-management/commit/a799180e9d69d1d7ff207f71a629e55176b76a3e))
+* spelling: requested ([`d3777dc8`](https://github.com/rabbitmq/rabbitmq-management/commit/d3777dc8bec74f7fd4a56c8aa99a541d3e339fd2))
 * Update rabbitmq-components.mk ([`5842ed1f`](https://github.com/rabbitmq/rabbitmq-management/commit/5842ed1f85b4e5edc19d31716b0e3c082bb336df))
 * Use rabbit_mgmt_util:read_complete_body/1 in several more places ([`5d5857b4`](https://github.com/rabbitmq/rabbitmq-management/commit/5d5857b46fa37b65d445d68f84fdf34eca26df2b))
 * Consume request body in full ([`b2422ee6`](https://github.com/rabbitmq/rabbitmq-management/commit/b2422ee6903add6863535256d4100db953116401))
@@ -521,6 +531,16 @@ Commits since `v3.7.11`:
 
 Commits since `v3.7.11`:
 
+* spelling: abstract ([`77640654`](https://github.com/rabbitmq/rabbitmq-management/commit/77640654d0422ac0e10db796fe10c7c1bea257bb))
+* spelling: augmentation ([`2f321299`](https://github.com/rabbitmq/rabbitmq-management/commit/2f321299adc37cd5c17a4fbdd61538143cad377d))
+* spelling: definitions ([`86833440`](https://github.com/rabbitmq/rabbitmq-management/commit/86833440d621ec9421b7dec22a82246cae1eab0f))
+* spelling: github ([`f641053b`](https://github.com/rabbitmq/rabbitmq-management/commit/f641053bb8d66f05b7a46c50c1307ef77c67aad7))
+* spelling: integer ([`191c13ed`](https://github.com/rabbitmq/rabbitmq-management/commit/191c13ed06258deda1dc88066c1b1060a25a2d1e))
+* spelling: javascript ([`4745175d`](https://github.com/rabbitmq/rabbitmq-management/commit/4745175dc28112db433e80a7f3cb6aedb28528d2))
+* spelling: policy ([`b1cffdcf`](https://github.com/rabbitmq/rabbitmq-management/commit/b1cffdcf2ca1cbde6de6a93faa7ac2c7ea4e6081))
+* spelling: protocol ([`979dcc7e`](https://github.com/rabbitmq/rabbitmq-management/commit/979dcc7e35cb39ccf45bd4c13eb6a74fba8e36de))
+* spelling: rabbitmq ([`a799180e`](https://github.com/rabbitmq/rabbitmq-management/commit/a799180e9d69d1d7ff207f71a629e55176b76a3e))
+* spelling: requested ([`d3777dc8`](https://github.com/rabbitmq/rabbitmq-management/commit/d3777dc8bec74f7fd4a56c8aa99a541d3e339fd2))
 * Update rabbitmq-components.mk ([`5842ed1f`](https://github.com/rabbitmq/rabbitmq-management/commit/5842ed1f85b4e5edc19d31716b0e3c082bb336df))
 * Use rabbit_mgmt_util:read_complete_body/1 in several more places ([`5d5857b4`](https://github.com/rabbitmq/rabbitmq-management/commit/5d5857b46fa37b65d445d68f84fdf34eca26df2b))
 * Consume request body in full ([`b2422ee6`](https://github.com/rabbitmq/rabbitmq-management/commit/b2422ee6903add6863535256d4100db953116401))
