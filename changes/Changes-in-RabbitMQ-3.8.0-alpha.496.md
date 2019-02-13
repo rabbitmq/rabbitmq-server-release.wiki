@@ -4,7 +4,27 @@
 
 Commits since `v3.8.0-beta.2`:
 
+* Fix a typo in rabbitmq-components.mk ([`9eab758`](https://github.com/rabbitmq/rabbitmq-common/commit/9eab758d179b500b3ee70beedb3ebd282c285992))
 * Bump erlang version requirement. ([`c656ad0`](https://github.com/rabbitmq/rabbitmq-common/commit/c656ad0b91a731d7429ec2dc3c4ca8131c05bb8e))
+* spelling: synchronization ([`8498b6c`](https://github.com/rabbitmq/rabbitmq-common/commit/8498b6c2044b2831d98603eac270a40208c59a0d))
+* spelling: subsequently ([`7b54897`](https://github.com/rabbitmq/rabbitmq-common/commit/7b54897d3b9ad121109b914e5c4603c8b480ed03))
+* spelling: significant ([`e8add2b`](https://github.com/rabbitmq/rabbitmq-common/commit/e8add2b6af337de1eb4982585cecabf34afcca83))
+* spelling: requests ([`d41cfe9`](https://github.com/rabbitmq/rabbitmq-common/commit/d41cfe9454d2971ac67e988f4af8e4ee01402061))
+* spelling: registered ([`d5e8cab`](https://github.com/rabbitmq/rabbitmq-common/commit/d5e8cab0672d5548c53f55f84a535bc83e278e66))
+* spelling: protocol ([`f9629cd`](https://github.com/rabbitmq/rabbitmq-common/commit/f9629cd4ca74fa07bf5778cb4ad8e6855fcd7352))
+* spelling: originally ([`08a316f`](https://github.com/rabbitmq/rabbitmq-common/commit/08a316fd9365069a1db83630756af17559b76f97))
+* spelling: occurring ([`2ff7143`](https://github.com/rabbitmq/rabbitmq-common/commit/2ff71432078ad6044924f0b393f4be6700cc1b98))
+* spelling: messages ([`95559d3`](https://github.com/rabbitmq/rabbitmq-common/commit/95559d34e71857c862593eef7ee2456c4f8a6ac5))
+* spelling: javascript ([`d6064a5`](https://github.com/rabbitmq/rabbitmq-common/commit/d6064a55a6a44cc309b2cbc2be5052b748f76166))
+* spelling: implicitly ([`9ee37e3`](https://github.com/rabbitmq/rabbitmq-common/commit/9ee37e30b8e1a603c440226624fe94fcf6e8d884))
+* spelling: grammar ([`95f4610`](https://github.com/rabbitmq/rabbitmq-common/commit/95f461046c4e64673cf0c9f4373a3e25e86836b7))
+* spelling: function ([`f2a9507`](https://github.com/rabbitmq/rabbitmq-common/commit/f2a9507a67ac37b81698af9a31d02078604643ad))
+* spelling: explicitly ([`a5c2eb3`](https://github.com/rabbitmq/rabbitmq-common/commit/a5c2eb3ef6f3f95b238ee0f73c2d73d49fd639d3))
+* spelling: during ([`f506faf`](https://github.com/rabbitmq/rabbitmq-common/commit/f506fafde830ccef9c85f28fd97f1b2503937212))
+* spelling: chosen ([`2cee4fa`](https://github.com/rabbitmq/rabbitmq-common/commit/2cee4fa47c479e37892817558afcdcc6e9286267))
+* spelling: asynchronous ([`022165a`](https://github.com/rabbitmq/rabbitmq-common/commit/022165aaaf20bd20bc14250a35e235f61b524263))
+* spelling: aggregator ([`c70f7c3`](https://github.com/rabbitmq/rabbitmq-common/commit/c70f7c306b431101ba41904081b4c1aeb3f43c5a))
+* spelling: additional ([`fef5cf4`](https://github.com/rabbitmq/rabbitmq-common/commit/fef5cf4b0aee7da72ad9e69e89e7aec89e4890d1))
 * fix whitespaces ([`84345e8`](https://github.com/rabbitmq/rabbitmq-common/commit/84345e82c360381d0d8da0237ff2d47d58cc49f2))
 * rabbit_log_ldap external sink was added ([`4b63414`](https://github.com/rabbitmq/rabbitmq-common/commit/4b634140afabd1a845e758aab17a4b891bc1d11b))
 * Handle empty binary payload when delivering message ([`84b7d8d`](https://github.com/rabbitmq/rabbitmq-common/commit/84b7d8d629a75e7bcfa46121b93edf095be81c8b))
@@ -25,7 +45,69 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Fix a type that caused a Dialyzer warning ([`19665bb3f`](https://github.com/rabbitmq/rabbitmq-server/commit/19665bb3fd8e7c257703633f5550b35fb0775199))
+* spelling: within ([`a80805682`](https://github.com/rabbitmq/rabbitmq-server/commit/a808056828c8fbf880a2c8a3f6d9da1a92807d0c))
+* spelling: variable ([`b57e8470e`](https://github.com/rabbitmq/rabbitmq-server/commit/b57e8470edcb38ef1d3a881be887dc572e704fb6))
+* spelling: theoretically ([`287ad1914`](https://github.com/rabbitmq/rabbitmq-server/commit/287ad1914970692e0da689d9622c6198ae0ab9b0))
+* spelling: synchronous ([`d84011fd9`](https://github.com/rabbitmq/rabbitmq-server/commit/d84011fd92fcca1f5e89dcba56d3d3cd75d16b75))
+* spelling: support ([`2e6f56a6b`](https://github.com/rabbitmq/rabbitmq-server/commit/2e6f56a6b337d6382f069061e08660ef8c08bd92))
+* spelling: specifying ([`a641ea84c`](https://github.com/rabbitmq/rabbitmq-server/commit/a641ea84c6416d7a9f78d2611e70c3bd15d9678b))
+* spelling: simplified ([`fe6dbc80e`](https://github.com/rabbitmq/rabbitmq-server/commit/fe6dbc80e9ac0c4d068fcb4f90040d323c2786dd))
+* spelling: runtime ([`386b4aeb4`](https://github.com/rabbitmq/rabbitmq-server/commit/386b4aeb4f12008ef0f32baf955b33670cc8ddaa))
+* spelling: rotation ([`16203b7a1`](https://github.com/rabbitmq/rabbitmq-server/commit/16203b7a161423326f5e2421a7768bff944ef482))
+* spelling: resetting ([`8d8bafb4d`](https://github.com/rabbitmq/rabbitmq-server/commit/8d8bafb4d76cd84d06103a7ebfe26b913c3cd87d))
+* spelling: relevant ([`8e90d7a0e`](https://github.com/rabbitmq/rabbitmq-server/commit/8e90d7a0e6fa4d7ded1d8b74e348ae9720878a1a))
+* spelling: registry ([`a63918b34`](https://github.com/rabbitmq/rabbitmq-server/commit/a63918b344a00873cf8602bc03a3911c894f2d1d))
+* spelling: refresh ([`e589c09d3`](https://github.com/rabbitmq/rabbitmq-server/commit/e589c09d3ac69e44cacbbbe249d7ad13d1c88bf0))
+* spelling: redirect ([`d241d8a48`](https://github.com/rabbitmq/rabbitmq-server/commit/d241d8a485325e862c05e57dea7b734698df3f2f))
+* spelling: redelivered ([`b45691921`](https://github.com/rabbitmq/rabbitmq-server/commit/b45691921bca3c83511e1f72d17d864b086dcc88))
+* spelling: queuing ([`155f120b8`](https://github.com/rabbitmq/rabbitmq-server/commit/155f120b820b6540d78b458e29c765debbd550fb))
+* spelling: protocol ([`e6280a4b3`](https://github.com/rabbitmq/rabbitmq-server/commit/e6280a4b3072f0e2be0e7fb08291c3eb82744202))
+* spelling: priority ([`a98cc4475`](https://github.com/rabbitmq/rabbitmq-server/commit/a98cc44754d6a4a2f8660d46f52f885bffb60518))
+* spelling: predicate ([`d836f5dd0`](https://github.com/rabbitmq/rabbitmq-server/commit/d836f5dd0cd38759da5103240f787adaed3ba783))
+* spelling: possibilities ([`53246285a`](https://github.com/rabbitmq/rabbitmq-server/commit/53246285a759bf0d1c9be220c9de71dd2557ae6f))
+* spelling: positives ([`a18ee7c56`](https://github.com/rabbitmq/rabbitmq-server/commit/a18ee7c56451d1ed0c6f57dd17c8a6f9af57d4b4))
+* spelling: permutation ([`26dc44f14`](https://github.com/rabbitmq/rabbitmq-server/commit/26dc44f149e4a81a06fb7cbd2a314239a8b07b1a))
+* spelling: overridden ([`386e6cdb4`](https://github.com/rabbitmq/rabbitmq-server/commit/386e6cdb4d2984110314d29a729bacc14195a9ca))
+* spelling: output ([`b0ffedc07`](https://github.com/rabbitmq/rabbitmq-server/commit/b0ffedc07963e589b413e8406ce638b189c9843f))
+* spelling: optimisation (en-GB) ([`064ca0e5e`](https://github.com/rabbitmq/rabbitmq-server/commit/064ca0e5e224d0adbbcf19a84a7d082ffdf9e604))
+* spelling: notification ([`bce274354`](https://github.com/rabbitmq/rabbitmq-server/commit/bce27435428646049a6908008ee976781810e6a4))
+* spelling: monitor ([`adba2dabc`](https://github.com/rabbitmq/rabbitmq-server/commit/adba2dabc4f4f92e7b2d6db00e7fd335dbf983e9))
+* spelling: maximum ([`ebf2f62f7`](https://github.com/rabbitmq/rabbitmq-server/commit/ebf2f62f74a94d8437a2942d5d358a91804305b9))
+* spelling: maintenance ([`bddee8466`](https://github.com/rabbitmq/rabbitmq-server/commit/bddee8466b753f81188a6a4b8b2563296a281b66))
+* spelling: macro ([`ecc2e3129`](https://github.com/rabbitmq/rabbitmq-server/commit/ecc2e31293163bfd37b2fa380468113e3c2766f6))
+* spelling: javascript ([`9778d9282`](https://github.com/rabbitmq/rabbitmq-server/commit/9778d9282689d2ced85f2be414ff15856ce4645e))
+* spelling: invocation ([`3125a7518`](https://github.com/rabbitmq/rabbitmq-server/commit/3125a7518ac5d3fdf94ad0b65e789cd4c2d73050))
+* spelling: inconsistent ([`e19218a1a`](https://github.com/rabbitmq/rabbitmq-server/commit/e19218a1adbb5f54b26683b28385f23c62a9be27))
+* spelling: include ([`09910e87d`](https://github.com/rabbitmq/rabbitmq-server/commit/09910e87dbd4ef72d8ae7f28b19b796aff4b2d7e))
+* spelling: ideally ([`159e3c995`](https://github.com/rabbitmq/rabbitmq-server/commit/159e3c995b2a42833b1ec66ec1acfd3782aa8d7f))
+* spelling: greater ([`39a18bbc7`](https://github.com/rabbitmq/rabbitmq-server/commit/39a18bbc7f6d2a82d4a300831c60d5889f84a9de))
+* spelling: float ([`5c97af004`](https://github.com/rabbitmq/rabbitmq-server/commit/5c97af004d496c6d281d2bd8db0c5b648d478825))
+* spelling: explicitly ([`565b27e40`](https://github.com/rabbitmq/rabbitmq-server/commit/565b27e403571c307f568f691fcc8275a662e730))
+* spelling: existent ([`899aa2269`](https://github.com/rabbitmq/rabbitmq-server/commit/899aa2269954097f81818cffe0c35cad8fc9b1d0))
+* spelling: exception ([`38e25d2af`](https://github.com/rabbitmq/rabbitmq-server/commit/38e25d2af3e583ca9e374fe602b466b08abab5ae))
+* spelling: everything ([`62a60e2fc`](https://github.com/rabbitmq/rabbitmq-server/commit/62a60e2fca7aa39596e8502a6715339ea68c7c24))
+* spelling: doesn't ([`07a81567b`](https://github.com/rabbitmq/rabbitmq-server/commit/07a81567b0289e6988597679a78d68d0b1aa4872))
+* spelling: discovery ([`1bc1485ff`](https://github.com/rabbitmq/rabbitmq-server/commit/1bc1485ff2ea40b0afae9fe81aeb60c82a97fa70))
+* spelling: disabled ([`39edd608f`](https://github.com/rabbitmq/rabbitmq-server/commit/39edd608f8635b69d0f9a58f8d16dff12056c5f2))
+* spelling: directory ([`c5bd21b80`](https://github.com/rabbitmq/rabbitmq-server/commit/c5bd21b801a1c539fb2a45f6f2458085e351a994))
+* spelling: delegate ([`c8e7b97bc`](https://github.com/rabbitmq/rabbitmq-server/commit/c8e7b97bc546f455cd7b09cca3c07c160126b976))
+* spelling: deferring ([`5b92abec0`](https://github.com/rabbitmq/rabbitmq-server/commit/5b92abec017cc0c154a9b176bdd9dbeb7972caf4))
+* spelling: connection ([`97f244a7c`](https://github.com/rabbitmq/rabbitmq-server/commit/97f244a7cd9a9b558821268acecbdbfed65c3abd))
+* spelling: conflicts ([`2863787ff`](https://github.com/rabbitmq/rabbitmq-server/commit/2863787ff97dafb5d24122809566d551a9674be7))
+* spelling: confirming ([`c8b2b4f78`](https://github.com/rabbitmq/rabbitmq-server/commit/c8b2b4f78f608bd03023c87f09ac949d61d9fb8b))
+* spelling: compared ([`0ca363d53`](https://github.com/rabbitmq/rabbitmq-server/commit/0ca363d53754d69bafccb890760d17aea700e826))
+* spelling: cancelled ([`29d8a7825`](https://github.com/rabbitmq/rabbitmq-server/commit/29d8a782563af7b80b9290fcf33b051d6ff2bebb))
+* spelling: between ([`2477b791f`](https://github.com/rabbitmq/rabbitmq-server/commit/2477b791f91b0fd890e784db7e0ec47b67fe6dc9))
+* spelling: arguments ([`7a01dbe60`](https://github.com/rabbitmq/rabbitmq-server/commit/7a01dbe60a2919fa97a2139ac9cb79fbaf0b8a91))
+* spelling: abstract ([`3600f5287`](https://github.com/rabbitmq/rabbitmq-server/commit/3600f52873d3c1beb6348e1c864dc557dc377a52))
+* rabbif_fifo: refactor and fix tests ([`fb97086d7`](https://github.com/rabbitmq/rabbitmq-server/commit/fb97086d7bd1c309803515789eb91b2e4e254de5))
+* Fix a spec that caused two warnings ([`b49c242a5`](https://github.com/rabbitmq/rabbitmq-server/commit/b49c242a52a6458f3a3520c634c986576e24629e))
+* Fix another Dialyzer warning ([`8f237eabf`](https://github.com/rabbitmq/rabbitmq-server/commit/8f237eabfb12f3b012c566bfe1cacd2e1e5969e4))
+* Fix more Dialyzer warnings ([`a8379746a`](https://github.com/rabbitmq/rabbitmq-server/commit/a8379746a511e04d397f6d33b155f912b87e95c4))
 * rabbitmq-diagnostics(8): wording ([`4e4887f48`](https://github.com/rabbitmq/rabbitmq-server/commit/4e4887f48b9b92c68e85df232d7db29122d6845b))
+* Do not return unacked messages in basic.cancel by quorum queues ([`7afb62dd9`](https://github.com/rabbitmq/rabbitmq-server/commit/7afb62dd97400511d5171c7d468d7250e255d3ab))
+* Move some quorum queue tests to a generic queue type suite. ([`f80034544`](https://github.com/rabbitmq/rabbitmq-server/commit/f80034544e7786796d08764e94818340ee73ace3))
 * rabbitmq.conf.example: minor edits ([`2d2e79ea9`](https://github.com/rabbitmq/rabbitmq-server/commit/2d2e79ea9cbebd8ae25ce77131b01ddfd8b59b53))
 * Default num_acceptors.ssl is 10 ([`c9ec03025`](https://github.com/rabbitmq/rabbitmq-server/commit/c9ec0302524c0d204f07cc119539ef2a04f6ec51))
 * fix rabbit_fifo test setup ([`bda3e339a`](https://github.com/rabbitmq/rabbitmq-server/commit/bda3e339a4712e54272375e0c635c5a100d02cb3))
@@ -83,38 +165,85 @@ Commits since `v3.8.0-beta.2`:
 * move ra logging shim ([`6ff8e97a0`](https://github.com/rabbitmq/rabbitmq-server/commit/6ff8e97a086fe9bc6f05d7d5013de68a7d3dec94))
 * Configure Ra to log using lager ([`3489e3537`](https://github.com/rabbitmq/rabbitmq-server/commit/3489e3537d96b488d33521c506161bcf9706188c))
 
+## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`0d07b23`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/0d07b23c207aba3e2f05156da653d0fa9d5b3439))
+
+## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`78c4ae1`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/78c4ae1e3ab2ebf2c7caa3b4073905276fadcc8f))
+
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
 Commits since `v3.8.0-beta.2`:
 
+* Update rabbitmq-components.mk ([`ff8157a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ff8157a8d3300dfedcf9667110ccc81bf56e0d6a))
 * amqp10_client_SUITE: Test and enable the `quorum_queue` feature flag ([`20a598c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/20a598cd2669dd769f1052aa8ef57534251d097b))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
 Commits since `v3.8.0-beta.2`:
 
+* Update rabbitmq-components.mk ([`1779798`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/17797987a46c2b4f0029bd6c4640ee8ed3901800))
 * Fixed typo ([`dd42a0e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dd42a0e2a5cd8cb96d7c0d876e81f0853ac8cf4b))
+
+## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`98d8d4b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/98d8d4bddd00f22d8ef14463ce5b010cf6e74678))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
 Commits since `v3.8.0-beta.2`:
 
+* Update rabbitmq-components.mk ([`d864184`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d86418493b41e2943ec1f91ccdb61af95d0ec5dd))
 * Drive by change: use a Bionic VM to run OpenLDAP for tests ([`af672c1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/af672c1e671c0c722bc74be59c407299207d0242))
 * Drive by change: Lager adds a trailing new line ([`0f2d2ae`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0f2d2aea539f984bf6172bd9b1be82a82324790c))
 * replace rabbit_log by rabbit_log_ldap ([`0e6bda5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0e6bda500e6d5b9d0c38386c22df77abd8ddb5cc))
+
+## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`1a0af38`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1a0af389747309cf22efe29e5e0598e02ba4e21b))
+
+## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`e6d59ab`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e6d59ab34c3bfa39a0c0c2fa29f098f82d8b6c5f))
+
+## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`bce1328`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bce1328249b67e40b665f03e8f72d160e39fc1b2))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
 Commits since `v3.8.0-beta.2`:
 
+* Update rabbitmq-components.mk ([`e1ac96d`](https://github.com/rabbitmq/rabbitmq-federation/commit/e1ac96d76b060ab30733ec98ca8c76895b5c5e45))
 * unit_inbroker_SUITE: Create `#amqqueue{}` on the broker ([`dfec413`](https://github.com/rabbitmq/rabbitmq-federation/commit/dfec4133e90f49ccfc730aec5b8034fcad2b6f7b))
 * Update unit_inbroker suite to support amqqeueue module. ([`a3586b3`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3586b3b60fef35273acd4fa37c7a9419f76f48a))
 * Make #amqqueue{} a private record ([`4d77807`](https://github.com/rabbitmq/rabbitmq-federation/commit/4d77807fcf9bf1520b9d200480b2b8afb3bb8e0a))
+
+## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`9fe887c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9fe887cab0301619363da2eb5985ca67097113d3))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
 Commits since `v3.8.0-beta.2`:
 
+* Update rabbitmq-components.mk ([`26173cf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/26173cfd3c021a4ead3d77422c9aaaabee6f588b))
 * Wording ([`b191556`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1915568ddb310f35738eb925e0c555889e433f2))
 * Handle duplicate CONNECT frame ([`dfbeda6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dfbeda666fb14970968cb74dfd9864f55319b66a))
 * Handle socket write failures and log them ([`65afbf9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/65afbf9907264476142c9d9d7aeb51f9205c4965))
@@ -123,23 +252,56 @@ Commits since `v3.8.0-beta.2`:
 * New tests for retainer translation. ([`66be7fb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/66be7fb34372da8f4fa2eb76e9be33316b49d991))
 * Use translation for retained messages. ([`a68c1b8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a68c1b8298d14e6201b1bcda20c1e334a6a324fb))
 
+## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`b1499d8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b1499d8631f1c92ba5d4cddc1c2dd69cb57334f7))
+
+## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`3fcf150`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3fcf150f64a95b1e2b45a9a596075c3e39e4ae04))
+
 ## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
 
 Commits since `v3.8.0-beta.2`:
 
+* Update rabbitmq-components.mk ([`ea0b7d3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ea0b7d3bcbbc263c3b17693a91563992bc01c642))
 * Make #amqqueue{} a private record ([`916ab31`](https://github.com/rabbitmq/rabbitmq-sharding/commit/916ab31a55ed3b3584a95f428d3bb481a574d7b5))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
 Commits since `v3.8.0-beta.2`:
 
+* Update rabbitmq-components.mk ([`8c0732d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8c0732d95c189922019c5d6331d0332aca2bd600))
 * Add tests to for AMQP1.0 shovel message properties parsing. ([`6e510cd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6e510cd0bb1c48f52a2b9c2e4a0a7447827bfc45))
 * Fix error when trying to set properties for AMQP 1.0 ([`ff4359f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ff4359fc1b2870b3d9942787b17a773eaa3829f5))
+
+## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`fc3a94e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fc3a94ea97d1d1fd5a14c4878e2510c079bb19a4))
+
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`d30b076`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d30b07616b7aecc19eacd5db2df13dc95ae595c7))
+
+## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`fa2dd4f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fa2dd4ff4daa0bd3a6cca3669ca2e7f5a0686859))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
 Commits since `v3.8.0-beta.2`:
 
+* Update rabbitmq-components.mk ([`8e7e0f6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8e7e0f64a62075a631dde02c0239ba69fafabfc9))
 * rabbit_mgmt_data_compat: New `fill_consumer_active_fields()` function ([`bf95c15`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bf95c15eb9d3b1446498f1cb96608601cad90802))
 * rabbit_mgmt_data: Convert several stats to RabbitMQ 3.7.x format if needed ([`49a11b1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/49a11b1eb1c187aed425dc86b076de0a6133c201))
 * Make #amqqueue{} a private record ([`25a7734`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/25a773433f480f5c6e15042395ee7494f44669d5))
@@ -148,6 +310,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Update rabbitmq-components.mk ([`78fb53aa`](https://github.com/rabbitmq/rabbitmq-management/commit/78fb53aaf1558a152d83296b286370549c7fba70))
 * Use rabbit_mgmt_util:read_complete_body/1 in several more places ([`f5ee7d1c`](https://github.com/rabbitmq/rabbitmq-management/commit/f5ee7d1c2af3cd71004558261f6e7c0af1563c77))
 * Consume request body in full ([`7f9783a8`](https://github.com/rabbitmq/rabbitmq-management/commit/7f9783a82b41c40d301297092fb0909b68ffbbcc))
 * rabbit_mgmt_db: Add the new `active` and `activity_status` fields in consumer stats ([`925393d6`](https://github.com/rabbitmq/rabbitmq-management/commit/925393d61399e89bc7c581e1adc6ff678f570494))
@@ -158,11 +321,90 @@ Commits since `v3.8.0-beta.2`:
 * formatters.js: Fix a typo ([`9501142c`](https://github.com/rabbitmq/rabbitmq-management/commit/9501142c61db52b79565b2750777837c4e6e6653))
 * Add queue: move type before name ([`72ada598`](https://github.com/rabbitmq/rabbitmq-management/commit/72ada5982a1353815efeafe4fcb075521892328e))
 
+## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`08e23dd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/08e23ddab854c8a3c7b4923c249460fc711ac54d))
+
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
 Commits since `v3.8.0-beta.2`:
 
+* Update rabbitmq-components.mk ([`2587ea4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2587ea4d9ce3a667e31651a2ceb00232c737ee9d))
 * Use more parameters in the HTTP API tests to create AMQP1.0 shovels. ([`31df424`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/31df424890ea167afa05a058ce5fb9e321db3760))
+
+## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`d2e6aff`](https://github.com/rabbitmq/rabbitmq-top/commit/d2e6affb43ed8040e81a2e2f5e8a95e58bed43c5))
+
+## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`1d0df08`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1d0df0854b75efb4ef9baa75d19ac7582d8f185f))
+
+## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`d36f2ab`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d36f2ab9cec0e574c28f06547e88bc03b6eb783c))
+
+## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`28bf1af`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/28bf1af71156c64a0e633776762bcff42fab0c4b))
+
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`84bf663`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/84bf663caad6b394ea43dfc236929d8492a95ec7))
+
+## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`4812bb4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4812bb460851b6a3c2a21892846bb1abbd27f7b2))
+
+## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`9b5983c`](https://github.com/rabbitmq/rabbitmq-aws/commit/9b5983c55da2cd047641eca90723e3684bcf2b77))
+
+## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`f0e9d70`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f0e9d70c641f559267c888c18d7a7ffd86fcaa26))
+
+## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`fa75480`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fa754802f2cb8642af986bd41a919e7a97bddc1b))
+
+## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`430d3f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/430d3f25d76f92c07f3d5094295be4e11b86d175))
+
+## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`edab3dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/edab3dcf7fffe8d9816a58482f11f6f33076b3f9))
+
+## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
+
+Commits since `v3.8.0-beta.2`:
+
+* Update rabbitmq-components.mk ([`f1f9f78`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f1f9f78015705e04348efa06c8944f704631411e))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
@@ -178,7 +420,27 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Fix a typo in rabbitmq-components.mk ([`9eab758`](https://github.com/rabbitmq/rabbitmq-common/commit/9eab758d179b500b3ee70beedb3ebd282c285992))
 * Bump erlang version requirement. ([`c656ad0`](https://github.com/rabbitmq/rabbitmq-common/commit/c656ad0b91a731d7429ec2dc3c4ca8131c05bb8e))
+* spelling: synchronization ([`8498b6c`](https://github.com/rabbitmq/rabbitmq-common/commit/8498b6c2044b2831d98603eac270a40208c59a0d))
+* spelling: subsequently ([`7b54897`](https://github.com/rabbitmq/rabbitmq-common/commit/7b54897d3b9ad121109b914e5c4603c8b480ed03))
+* spelling: significant ([`e8add2b`](https://github.com/rabbitmq/rabbitmq-common/commit/e8add2b6af337de1eb4982585cecabf34afcca83))
+* spelling: requests ([`d41cfe9`](https://github.com/rabbitmq/rabbitmq-common/commit/d41cfe9454d2971ac67e988f4af8e4ee01402061))
+* spelling: registered ([`d5e8cab`](https://github.com/rabbitmq/rabbitmq-common/commit/d5e8cab0672d5548c53f55f84a535bc83e278e66))
+* spelling: protocol ([`f9629cd`](https://github.com/rabbitmq/rabbitmq-common/commit/f9629cd4ca74fa07bf5778cb4ad8e6855fcd7352))
+* spelling: originally ([`08a316f`](https://github.com/rabbitmq/rabbitmq-common/commit/08a316fd9365069a1db83630756af17559b76f97))
+* spelling: occurring ([`2ff7143`](https://github.com/rabbitmq/rabbitmq-common/commit/2ff71432078ad6044924f0b393f4be6700cc1b98))
+* spelling: messages ([`95559d3`](https://github.com/rabbitmq/rabbitmq-common/commit/95559d34e71857c862593eef7ee2456c4f8a6ac5))
+* spelling: javascript ([`d6064a5`](https://github.com/rabbitmq/rabbitmq-common/commit/d6064a55a6a44cc309b2cbc2be5052b748f76166))
+* spelling: implicitly ([`9ee37e3`](https://github.com/rabbitmq/rabbitmq-common/commit/9ee37e30b8e1a603c440226624fe94fcf6e8d884))
+* spelling: grammar ([`95f4610`](https://github.com/rabbitmq/rabbitmq-common/commit/95f461046c4e64673cf0c9f4373a3e25e86836b7))
+* spelling: function ([`f2a9507`](https://github.com/rabbitmq/rabbitmq-common/commit/f2a9507a67ac37b81698af9a31d02078604643ad))
+* spelling: explicitly ([`a5c2eb3`](https://github.com/rabbitmq/rabbitmq-common/commit/a5c2eb3ef6f3f95b238ee0f73c2d73d49fd639d3))
+* spelling: during ([`f506faf`](https://github.com/rabbitmq/rabbitmq-common/commit/f506fafde830ccef9c85f28fd97f1b2503937212))
+* spelling: chosen ([`2cee4fa`](https://github.com/rabbitmq/rabbitmq-common/commit/2cee4fa47c479e37892817558afcdcc6e9286267))
+* spelling: asynchronous ([`022165a`](https://github.com/rabbitmq/rabbitmq-common/commit/022165aaaf20bd20bc14250a35e235f61b524263))
+* spelling: aggregator ([`c70f7c3`](https://github.com/rabbitmq/rabbitmq-common/commit/c70f7c306b431101ba41904081b4c1aeb3f43c5a))
+* spelling: additional ([`fef5cf4`](https://github.com/rabbitmq/rabbitmq-common/commit/fef5cf4b0aee7da72ad9e69e89e7aec89e4890d1))
 * fix whitespaces ([`84345e8`](https://github.com/rabbitmq/rabbitmq-common/commit/84345e82c360381d0d8da0237ff2d47d58cc49f2))
 * rabbit_log_ldap external sink was added ([`4b63414`](https://github.com/rabbitmq/rabbitmq-common/commit/4b634140afabd1a845e758aab17a4b891bc1d11b))
 * Handle empty binary payload when delivering message ([`84b7d8d`](https://github.com/rabbitmq/rabbitmq-common/commit/84b7d8d629a75e7bcfa46121b93edf095be81c8b))
@@ -312,7 +574,69 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Fix a type that caused a Dialyzer warning ([`19665bb3f`](https://github.com/rabbitmq/rabbitmq-server/commit/19665bb3fd8e7c257703633f5550b35fb0775199))
+* spelling: within ([`a80805682`](https://github.com/rabbitmq/rabbitmq-server/commit/a808056828c8fbf880a2c8a3f6d9da1a92807d0c))
+* spelling: variable ([`b57e8470e`](https://github.com/rabbitmq/rabbitmq-server/commit/b57e8470edcb38ef1d3a881be887dc572e704fb6))
+* spelling: theoretically ([`287ad1914`](https://github.com/rabbitmq/rabbitmq-server/commit/287ad1914970692e0da689d9622c6198ae0ab9b0))
+* spelling: synchronous ([`d84011fd9`](https://github.com/rabbitmq/rabbitmq-server/commit/d84011fd92fcca1f5e89dcba56d3d3cd75d16b75))
+* spelling: support ([`2e6f56a6b`](https://github.com/rabbitmq/rabbitmq-server/commit/2e6f56a6b337d6382f069061e08660ef8c08bd92))
+* spelling: specifying ([`a641ea84c`](https://github.com/rabbitmq/rabbitmq-server/commit/a641ea84c6416d7a9f78d2611e70c3bd15d9678b))
+* spelling: simplified ([`fe6dbc80e`](https://github.com/rabbitmq/rabbitmq-server/commit/fe6dbc80e9ac0c4d068fcb4f90040d323c2786dd))
+* spelling: runtime ([`386b4aeb4`](https://github.com/rabbitmq/rabbitmq-server/commit/386b4aeb4f12008ef0f32baf955b33670cc8ddaa))
+* spelling: rotation ([`16203b7a1`](https://github.com/rabbitmq/rabbitmq-server/commit/16203b7a161423326f5e2421a7768bff944ef482))
+* spelling: resetting ([`8d8bafb4d`](https://github.com/rabbitmq/rabbitmq-server/commit/8d8bafb4d76cd84d06103a7ebfe26b913c3cd87d))
+* spelling: relevant ([`8e90d7a0e`](https://github.com/rabbitmq/rabbitmq-server/commit/8e90d7a0e6fa4d7ded1d8b74e348ae9720878a1a))
+* spelling: registry ([`a63918b34`](https://github.com/rabbitmq/rabbitmq-server/commit/a63918b344a00873cf8602bc03a3911c894f2d1d))
+* spelling: refresh ([`e589c09d3`](https://github.com/rabbitmq/rabbitmq-server/commit/e589c09d3ac69e44cacbbbe249d7ad13d1c88bf0))
+* spelling: redirect ([`d241d8a48`](https://github.com/rabbitmq/rabbitmq-server/commit/d241d8a485325e862c05e57dea7b734698df3f2f))
+* spelling: redelivered ([`b45691921`](https://github.com/rabbitmq/rabbitmq-server/commit/b45691921bca3c83511e1f72d17d864b086dcc88))
+* spelling: queuing ([`155f120b8`](https://github.com/rabbitmq/rabbitmq-server/commit/155f120b820b6540d78b458e29c765debbd550fb))
+* spelling: protocol ([`e6280a4b3`](https://github.com/rabbitmq/rabbitmq-server/commit/e6280a4b3072f0e2be0e7fb08291c3eb82744202))
+* spelling: priority ([`a98cc4475`](https://github.com/rabbitmq/rabbitmq-server/commit/a98cc44754d6a4a2f8660d46f52f885bffb60518))
+* spelling: predicate ([`d836f5dd0`](https://github.com/rabbitmq/rabbitmq-server/commit/d836f5dd0cd38759da5103240f787adaed3ba783))
+* spelling: possibilities ([`53246285a`](https://github.com/rabbitmq/rabbitmq-server/commit/53246285a759bf0d1c9be220c9de71dd2557ae6f))
+* spelling: positives ([`a18ee7c56`](https://github.com/rabbitmq/rabbitmq-server/commit/a18ee7c56451d1ed0c6f57dd17c8a6f9af57d4b4))
+* spelling: permutation ([`26dc44f14`](https://github.com/rabbitmq/rabbitmq-server/commit/26dc44f149e4a81a06fb7cbd2a314239a8b07b1a))
+* spelling: overridden ([`386e6cdb4`](https://github.com/rabbitmq/rabbitmq-server/commit/386e6cdb4d2984110314d29a729bacc14195a9ca))
+* spelling: output ([`b0ffedc07`](https://github.com/rabbitmq/rabbitmq-server/commit/b0ffedc07963e589b413e8406ce638b189c9843f))
+* spelling: optimisation (en-GB) ([`064ca0e5e`](https://github.com/rabbitmq/rabbitmq-server/commit/064ca0e5e224d0adbbcf19a84a7d082ffdf9e604))
+* spelling: notification ([`bce274354`](https://github.com/rabbitmq/rabbitmq-server/commit/bce27435428646049a6908008ee976781810e6a4))
+* spelling: monitor ([`adba2dabc`](https://github.com/rabbitmq/rabbitmq-server/commit/adba2dabc4f4f92e7b2d6db00e7fd335dbf983e9))
+* spelling: maximum ([`ebf2f62f7`](https://github.com/rabbitmq/rabbitmq-server/commit/ebf2f62f74a94d8437a2942d5d358a91804305b9))
+* spelling: maintenance ([`bddee8466`](https://github.com/rabbitmq/rabbitmq-server/commit/bddee8466b753f81188a6a4b8b2563296a281b66))
+* spelling: macro ([`ecc2e3129`](https://github.com/rabbitmq/rabbitmq-server/commit/ecc2e31293163bfd37b2fa380468113e3c2766f6))
+* spelling: javascript ([`9778d9282`](https://github.com/rabbitmq/rabbitmq-server/commit/9778d9282689d2ced85f2be414ff15856ce4645e))
+* spelling: invocation ([`3125a7518`](https://github.com/rabbitmq/rabbitmq-server/commit/3125a7518ac5d3fdf94ad0b65e789cd4c2d73050))
+* spelling: inconsistent ([`e19218a1a`](https://github.com/rabbitmq/rabbitmq-server/commit/e19218a1adbb5f54b26683b28385f23c62a9be27))
+* spelling: include ([`09910e87d`](https://github.com/rabbitmq/rabbitmq-server/commit/09910e87dbd4ef72d8ae7f28b19b796aff4b2d7e))
+* spelling: ideally ([`159e3c995`](https://github.com/rabbitmq/rabbitmq-server/commit/159e3c995b2a42833b1ec66ec1acfd3782aa8d7f))
+* spelling: greater ([`39a18bbc7`](https://github.com/rabbitmq/rabbitmq-server/commit/39a18bbc7f6d2a82d4a300831c60d5889f84a9de))
+* spelling: float ([`5c97af004`](https://github.com/rabbitmq/rabbitmq-server/commit/5c97af004d496c6d281d2bd8db0c5b648d478825))
+* spelling: explicitly ([`565b27e40`](https://github.com/rabbitmq/rabbitmq-server/commit/565b27e403571c307f568f691fcc8275a662e730))
+* spelling: existent ([`899aa2269`](https://github.com/rabbitmq/rabbitmq-server/commit/899aa2269954097f81818cffe0c35cad8fc9b1d0))
+* spelling: exception ([`38e25d2af`](https://github.com/rabbitmq/rabbitmq-server/commit/38e25d2af3e583ca9e374fe602b466b08abab5ae))
+* spelling: everything ([`62a60e2fc`](https://github.com/rabbitmq/rabbitmq-server/commit/62a60e2fca7aa39596e8502a6715339ea68c7c24))
+* spelling: doesn't ([`07a81567b`](https://github.com/rabbitmq/rabbitmq-server/commit/07a81567b0289e6988597679a78d68d0b1aa4872))
+* spelling: discovery ([`1bc1485ff`](https://github.com/rabbitmq/rabbitmq-server/commit/1bc1485ff2ea40b0afae9fe81aeb60c82a97fa70))
+* spelling: disabled ([`39edd608f`](https://github.com/rabbitmq/rabbitmq-server/commit/39edd608f8635b69d0f9a58f8d16dff12056c5f2))
+* spelling: directory ([`c5bd21b80`](https://github.com/rabbitmq/rabbitmq-server/commit/c5bd21b801a1c539fb2a45f6f2458085e351a994))
+* spelling: delegate ([`c8e7b97bc`](https://github.com/rabbitmq/rabbitmq-server/commit/c8e7b97bc546f455cd7b09cca3c07c160126b976))
+* spelling: deferring ([`5b92abec0`](https://github.com/rabbitmq/rabbitmq-server/commit/5b92abec017cc0c154a9b176bdd9dbeb7972caf4))
+* spelling: connection ([`97f244a7c`](https://github.com/rabbitmq/rabbitmq-server/commit/97f244a7cd9a9b558821268acecbdbfed65c3abd))
+* spelling: conflicts ([`2863787ff`](https://github.com/rabbitmq/rabbitmq-server/commit/2863787ff97dafb5d24122809566d551a9674be7))
+* spelling: confirming ([`c8b2b4f78`](https://github.com/rabbitmq/rabbitmq-server/commit/c8b2b4f78f608bd03023c87f09ac949d61d9fb8b))
+* spelling: compared ([`0ca363d53`](https://github.com/rabbitmq/rabbitmq-server/commit/0ca363d53754d69bafccb890760d17aea700e826))
+* spelling: cancelled ([`29d8a7825`](https://github.com/rabbitmq/rabbitmq-server/commit/29d8a782563af7b80b9290fcf33b051d6ff2bebb))
+* spelling: between ([`2477b791f`](https://github.com/rabbitmq/rabbitmq-server/commit/2477b791f91b0fd890e784db7e0ec47b67fe6dc9))
+* spelling: arguments ([`7a01dbe60`](https://github.com/rabbitmq/rabbitmq-server/commit/7a01dbe60a2919fa97a2139ac9cb79fbaf0b8a91))
+* spelling: abstract ([`3600f5287`](https://github.com/rabbitmq/rabbitmq-server/commit/3600f52873d3c1beb6348e1c864dc557dc377a52))
+* rabbif_fifo: refactor and fix tests ([`fb97086d7`](https://github.com/rabbitmq/rabbitmq-server/commit/fb97086d7bd1c309803515789eb91b2e4e254de5))
+* Fix a spec that caused two warnings ([`b49c242a5`](https://github.com/rabbitmq/rabbitmq-server/commit/b49c242a52a6458f3a3520c634c986576e24629e))
+* Fix another Dialyzer warning ([`8f237eabf`](https://github.com/rabbitmq/rabbitmq-server/commit/8f237eabfb12f3b012c566bfe1cacd2e1e5969e4))
+* Fix more Dialyzer warnings ([`a8379746a`](https://github.com/rabbitmq/rabbitmq-server/commit/a8379746a511e04d397f6d33b155f912b87e95c4))
 * rabbitmq-diagnostics(8): wording ([`4e4887f48`](https://github.com/rabbitmq/rabbitmq-server/commit/4e4887f48b9b92c68e85df232d7db29122d6845b))
+* Do not return unacked messages in basic.cancel by quorum queues ([`7afb62dd9`](https://github.com/rabbitmq/rabbitmq-server/commit/7afb62dd97400511d5171c7d468d7250e255d3ab))
+* Move some quorum queue tests to a generic queue type suite. ([`f80034544`](https://github.com/rabbitmq/rabbitmq-server/commit/f80034544e7786796d08764e94818340ee73ace3))
 * rabbitmq.conf.example: minor edits ([`2d2e79ea9`](https://github.com/rabbitmq/rabbitmq-server/commit/2d2e79ea9cbebd8ae25ce77131b01ddfd8b59b53))
 * Default num_acceptors.ssl is 10 ([`c9ec03025`](https://github.com/rabbitmq/rabbitmq-server/commit/c9ec0302524c0d204f07cc119539ef2a04f6ec51))
 * fix rabbit_fifo test setup ([`bda3e339a`](https://github.com/rabbitmq/rabbitmq-server/commit/bda3e339a4712e54272375e0c635c5a100d02cb3))
@@ -796,6 +1120,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`0d07b23`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/0d07b23c207aba3e2f05156da653d0fa9d5b3439))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`942dd58`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/942dd58ee1990c5aeb7de9e09c9fd4b7d9168c30))
 * Update rabbitmq-components.mk ([`a7172f3`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/a7172f30613257c7b9c31763489d7a5d7beb2460))
 * Update rabbitmq-components.mk ([`9bfe600`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/9bfe6007369bd2bbaf407eb6b0ae8987ad7694fa))
@@ -832,6 +1157,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`78c4ae1`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/78c4ae1e3ab2ebf2c7caa3b4073905276fadcc8f))
 * Update rabbitmq-components.mk ([`c4c1327`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/c4c132721e64e9bca08cf912a11ef1f00b336667))
 * Update rabbitmq-components.mk ([`0308663`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/0308663f70c2393740333f0cb4ef8bb657ed7101))
 * Update rabbitmq-components.mk ([`c5a5a3d`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/c5a5a3d5b1d77518e6bf5477812b10efe449642f))
@@ -882,6 +1208,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`ff8157a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ff8157a8d3300dfedcf9667110ccc81bf56e0d6a))
 * amqp10_client_SUITE: Test and enable the `quorum_queue` feature flag ([`20a598c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/20a598cd2669dd769f1052aa8ef57534251d097b))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`8db1544`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8db1544f966ca04a67e966410292cec4872c3661))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`e14b298`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e14b2984ffd6e198cf34e1c4eff4ee5ea05a9cfe))
@@ -920,6 +1247,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`1779798`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/17797987a46c2b4f0029bd6c4640ee8ed3901800))
 * Fixed typo ([`dd42a0e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dd42a0e2a5cd8cb96d7c0d876e81f0853ac8cf4b))
 * Support the cache_refusals conf setting ([`15ff82e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/15ff82e53925ea2ed36000bf3895ad17fddb7cf0))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`40f2dee`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/40f2deecfae03e5d55ba1147254ad213faaa5c23))
@@ -964,6 +1292,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`98d8d4b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/98d8d4bddd00f22d8ef14463ce5b010cf6e74678))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`65b06b1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/65b06b10e10c7185939df0f6ef971a57fa5027e1))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`0d0d8d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0d0d8d7e2f5c02e3f518d89d83e69d78169fe4cb))
 * Update rabbitmq-components.mk ([`41ac6ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/41ac6ad5dd51ee3aac3d0e31b45e9d8f9f3264bd))
@@ -1028,6 +1357,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Update rabbitmq-components.mk ([`d864184`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d86418493b41e2943ec1f91ccdb61af95d0ec5dd))
 * Drive by change: use a Bionic VM to run OpenLDAP for tests ([`af672c1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/af672c1e671c0c722bc74be59c407299207d0242))
 * Drive by change: Lager adds a trailing new line ([`0f2d2ae`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0f2d2aea539f984bf6172bd9b1be82a82324790c))
 * replace rabbit_log by rabbit_log_ldap ([`0e6bda5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0e6bda500e6d5b9d0c38386c22df77abd8ddb5cc))
@@ -1089,6 +1419,7 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`1a0af38`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1a0af389747309cf22efe29e5e0598e02ba4e21b))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`8e76ba7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8e76ba7baf9a217db6ef96661494e9ead3cd3c0a))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`596505b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/596505b4ac7c59a55ff95c1b9be1219a8adc38c0))
 * Update rabbitmq-components.mk ([`a1132db`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a1132dbc7aa36f3e6f8fca7d1de918bc9a297688))
@@ -1121,6 +1452,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`e6d59ab`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e6d59ab34c3bfa39a0c0c2fa29f098f82d8b6c5f))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`76ab455`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/76ab4558b99ccd7e310c28ca269c160a8e973371))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`33fc69a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/33fc69ad3276f42a0a1b046885076110168cbeeb))
 * Update rabbitmq-components.mk ([`d8f50e4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d8f50e42f5e694b1a9a32c0dcbacffe3675d91b7))
@@ -1204,6 +1536,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`bce1328`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bce1328249b67e40b665f03e8f72d160e39fc1b2))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`04e25d3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/04e25d361e0e008364e4efad1f519332253d029a))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`5378283`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5378283f0a7f378765fed240159b8ce6254703d4))
 * Default exchange bindings are implicit as of rabbitmq/rabbitmq-server#1721 ([`aa0ecd1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/aa0ecd18e4143ab4a1ca67da00842d718923b6cc))
@@ -1247,6 +1580,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update rabbitmq-components.mk ([`e1ac96d`](https://github.com/rabbitmq/rabbitmq-federation/commit/e1ac96d76b060ab30733ec98ca8c76895b5c5e45))
 * unit_inbroker_SUITE: Create `#amqqueue{}` on the broker ([`dfec413`](https://github.com/rabbitmq/rabbitmq-federation/commit/dfec4133e90f49ccfc730aec5b8034fcad2b6f7b))
 * Update unit_inbroker suite to support amqqeueue module. ([`a3586b3`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3586b3b60fef35273acd4fa37c7a9419f76f48a))
 * Make #amqqueue{} a private record ([`4d77807`](https://github.com/rabbitmq/rabbitmq-federation/commit/4d77807fcf9bf1520b9d200480b2b8afb3bb8e0a))
@@ -1295,6 +1629,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`9fe887c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9fe887cab0301619363da2eb5985ca67097113d3))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`9fd1660`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9fd1660b82d907ea39f69277649e8eeb46a0c016))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`766968e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/766968e75e05b34b61c41368c440bb4314cdb414))
 * Update rabbitmq-components.mk ([`defc150`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/defc150596874c3a0bc75fcd5617f2e1fb49cdb5))
@@ -1326,6 +1661,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Update rabbitmq-components.mk ([`26173cf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/26173cfd3c021a4ead3d77422c9aaaabee6f588b))
 * Wording ([`b191556`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1915568ddb310f35738eb925e0c555889e433f2))
 * Handle duplicate CONNECT frame ([`dfbeda6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dfbeda666fb14970968cb74dfd9864f55319b66a))
 * Handle socket write failures and log them ([`65afbf9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/65afbf9907264476142c9d9d7aeb51f9205c4965))
@@ -1384,6 +1720,7 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`b1499d8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b1499d8631f1c92ba5d4cddc1c2dd69cb57334f7))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`6126f1f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6126f1f1eeeb0f84a0c0b6347b34e394fec5816f))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`096aac2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/096aac2ed6821f61efee62d596039e19953a28a5))
 * Update rabbitmq-components.mk ([`e2fd8c2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e2fd8c215448d38cdc3c2c5825fc1e839d772734))
@@ -1415,6 +1752,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`3fcf150`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3fcf150f64a95b1e2b45a9a596075c3e39e4ae04))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`793648e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/793648e103d3165ab11b8256e56028ccff82ede1))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`0fbd527`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0fbd5271d628194fb0d84aad0a5b5aed236b8e3a))
 * Update rabbitmq-components.mk ([`79bee38`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/79bee38d724b67901e6299c59e595eceda3dacbc))
@@ -1446,6 +1784,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`ea0b7d3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ea0b7d3bcbbc263c3b17693a91563992bc01c642))
 * Make #amqqueue{} a private record ([`916ab31`](https://github.com/rabbitmq/rabbitmq-sharding/commit/916ab31a55ed3b3584a95f428d3bb481a574d7b5))
 * Update rabbitmq-components.mk ([`c494d6d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c494d6d29ad38610e9d1099d16280c01d8b97865))
 * Update rabbitmq-components.mk ([`1c568d3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1c568d3955e1973c5ebf7526662e451401078465))
@@ -1479,6 +1818,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`8c0732d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8c0732d95c189922019c5d6331d0332aca2bd600))
 * Add tests to for AMQP1.0 shovel message properties parsing. ([`6e510cd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6e510cd0bb1c48f52a2b9c2e4a0a7447827bfc45))
 * Fix error when trying to set properties for AMQP 1.0 ([`ff4359f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ff4359fc1b2870b3d9942787b17a773eaa3829f5))
 * Update (c) year ([`5c4990a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5c4990ae54c890e90bf1d1e43baddebc440f13b9))
@@ -1526,6 +1866,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`fc3a94e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fc3a94ea97d1d1fd5a14c4878e2510c079bb19a4))
 * Add test for default_topic_exchange, fixup parse_routing ([`892c1d0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/892c1d0cb01994bcab2e7a42e236c2d2fc0c2c9b))
 * Add cuttlefish config and test ([`74a5838`](https://github.com/rabbitmq/rabbitmq-stomp/commit/74a5838f7f019b821cd9f868ea372f662d08f723))
 * Add rabbitmq_stomp.default_topic_exchange configuration parameter ([`f09fcc9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f09fcc9bd6d30b507c642885fe820259b4d22e48))
@@ -1578,6 +1919,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`d30b076`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d30b07616b7aecc19eacd5db2df13dc95ae595c7))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`80e457b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/80e457b0f83ae2c6b21a3a5f8e6af5e7b176ddb5))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`bf4faac`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bf4faac33ebb8c7bb2a9470883a41a3c68f04efe))
 * Update rabbitmq-components.mk ([`d0a02ba`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d0a02ba5eff48485642ac8214cda4f3744ceee4d))
@@ -1621,6 +1963,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`fa2dd4f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fa2dd4ff4daa0bd3a6cca3669ca2e7f5a0686859))
 * Closes #36 ([`a66a362`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a66a362b4b48ff266ee3f90bfa916b558ea565cd))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`dd64f0e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd64f0e940bd06fbc39a616898653be8b6335c05))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`a6ba4d4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a6ba4d40cdecfb0b76659154c12cda9a623a482d))
@@ -1660,6 +2003,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`8e7e0f6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8e7e0f64a62075a631dde02c0239ba69fafabfc9))
 * rabbit_mgmt_data_compat: New `fill_consumer_active_fields()` function ([`bf95c15`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bf95c15eb9d3b1446498f1cb96608601cad90802))
 * rabbit_mgmt_data: Convert several stats to RabbitMQ 3.7.x format if needed ([`49a11b1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/49a11b1eb1c187aed425dc86b076de0a6133c201))
 * Make #amqqueue{} a private record ([`25a7734`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/25a773433f480f5c6e15042395ee7494f44669d5))
@@ -1721,6 +2065,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update rabbitmq-components.mk ([`78fb53aa`](https://github.com/rabbitmq/rabbitmq-management/commit/78fb53aaf1558a152d83296b286370549c7fba70))
 * Use rabbit_mgmt_util:read_complete_body/1 in several more places ([`f5ee7d1c`](https://github.com/rabbitmq/rabbitmq-management/commit/f5ee7d1c2af3cd71004558261f6e7c0af1563c77))
 * Consume request body in full ([`7f9783a8`](https://github.com/rabbitmq/rabbitmq-management/commit/7f9783a82b41c40d301297092fb0909b68ffbbcc))
 * rabbit_mgmt_db: Add the new `active` and `activity_status` fields in consumer stats ([`925393d6`](https://github.com/rabbitmq/rabbitmq-management/commit/925393d61399e89bc7c581e1adc6ff678f570494))
@@ -1926,6 +2271,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`08e23dd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/08e23ddab854c8a3c7b4923c249460fc711ac54d))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`c3ffc0c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c3ffc0c5852504b8babe0370fea841fef408ab44))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`c58e50f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c58e50fafab0baddf6937dd4c5930715ea086525))
 * Update rabbitmq-components.mk ([`1518c83`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1518c83377389fba5cad9e8aa43423efd07ced50))
@@ -1958,6 +2304,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`2587ea4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2587ea4d9ce3a667e31651a2ceb00232c737ee9d))
 * Use more parameters in the HTTP API tests to create AMQP1.0 shovels. ([`31df424`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/31df424890ea167afa05a058ce5fb9e321db3760))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`b62c7a9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b62c7a991731ff546677022eb73a1d959042b80d))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`612aed7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/612aed78f436b45bcc510b43ce475bc9c7df80d9))
@@ -1998,6 +2345,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`d2e6aff`](https://github.com/rabbitmq/rabbitmq-top/commit/d2e6affb43ed8040e81a2e2f5e8a95e58bed43c5))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`71fc3b0`](https://github.com/rabbitmq/rabbitmq-top/commit/71fc3b03137c6f1fc6a5f80dd1d87621781323a4))
 * Update rabbitmq-components.mk ([`ee0b87c`](https://github.com/rabbitmq/rabbitmq-top/commit/ee0b87c5c147fe92b6c9a6b6e563dedb2974e65a))
 * Update rabbitmq-components.mk ([`5634835`](https://github.com/rabbitmq/rabbitmq-top/commit/5634835f3d74276ade05f47a647d6fb6c68e1f4b))
@@ -2035,6 +2383,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`1d0df08`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1d0df0854b75efb4ef9baa75d19ac7582d8f185f))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`0ec58e6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0ec58e6032d3da6b1647d66f64b1a6e984f998ab))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`f64bd63`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f64bd63f88819c486548fae60265aeb42a190fbc))
 * Update rabbitmq-components.mk ([`ad47989`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ad47989f5a34cf725774dc2da8139760060c36ec))
@@ -2074,6 +2423,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`d36f2ab`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d36f2ab9cec0e574c28f06547e88bc03b6eb783c))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`800d3c5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/800d3c5ba800e8285d41eb72264affa1ddbe0afc))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`ee644d6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ee644d61ac6254afdb71a98a7c8d30d8c305fa5e))
 * Update rabbitmq-components.mk ([`fed92ba`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fed92bac09065aa1d84372b60c76ad4948daa812))
@@ -2137,6 +2487,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`28bf1af`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/28bf1af71156c64a0e633776762bcff42fab0c4b))
 * Update rabbitmq-components.mk ([`06fe8e3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/06fe8e36158ae9c06da15ec56ec9302f24b9e483))
 * Update rabbitmq-components.mk ([`a834bb0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a834bb050199e9cdad1bb3c1553a57ee0328b3cf))
 * Update rabbitmq-components.mk ([`d608605`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d6086051104d777acc2a9c0af65c31da43c66bf0))
@@ -2164,6 +2515,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`84bf663`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/84bf663caad6b394ea43dfc236929d8492a95ec7))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`0b177da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0b177da61d92f9f798e8cb10c405effc8ebbece7))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`d9bc387`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d9bc387d918c388646666cacdcada3e02664ddb2))
 * Update rabbitmq-components.mk ([`06a933c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/06a933c38e744cd522439fee6fc91df4c24e8614))
@@ -2221,6 +2573,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`4812bb4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4812bb460851b6a3c2a21892846bb1abbd27f7b2))
 * Update rabbitmq-components.mk ([`9eca114`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9eca114eae1092e9017ee150948659476cf6f797))
 * Update rabbitmq-components.mk ([`06350ba`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/06350baa67315bce9126513d0fe62f9c79b578f0))
 * Update rabbitmq-components.mk ([`70b7843`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/70b7843e3143a1a3d73b04980925859addef8a8b))
@@ -2248,6 +2601,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`9b5983c`](https://github.com/rabbitmq/rabbitmq-aws/commit/9b5983c55da2cd047641eca90723e3684bcf2b77))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`f6acff0`](https://github.com/rabbitmq/rabbitmq-aws/commit/f6acff0d4d931a9fb10fa83a18807e5b48d8724c))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`779c6f2`](https://github.com/rabbitmq/rabbitmq-aws/commit/779c6f2cfe8b417c980680986a828853b306d16f))
 * Update rabbitmq-components.mk ([`972c39c`](https://github.com/rabbitmq/rabbitmq-aws/commit/972c39c968889b94d04132349af4b27d80babd62))
@@ -2283,6 +2637,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`f0e9d70`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f0e9d70c641f559267c888c18d7a7ffd86fcaa26))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`49b1b5c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/49b1b5ccc06a3f4242bb94e0ad9b759ff8148cf3))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`3eb89c9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3eb89c9da161d77fa6cdd58b31df3b52f9f0e8b6))
 * Set connect and request timeouts ([`85783c4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/85783c4ba75a042a0570995dbc3cc1900e5d8cdd))
@@ -2319,6 +2674,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update rabbitmq-components.mk ([`fa75480`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fa754802f2cb8642af986bd41a919e7a97bddc1b))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`b7d3dee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b7d3dee1872a7f0fd13efd44a674fdb827dbc8e3))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`7acc982`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7acc982ecd9fd9c56f12868d1af51b77425bcac7))
 * Set connect and request timeouts ([`6ab87c9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6ab87c9ba536df75b3b992f956a7792be9b004af))
@@ -2364,6 +2720,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`430d3f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/430d3f25d76f92c07f3d5094295be4e11b86d175))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`c37e6e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c37e6e1abb4dd7ea2ccc13916608db06052e3250))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`f581f57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f581f575cfd4fab3d6762cde89001e28d4ddd9b7))
 * Update rabbitmq-components.mk ([`3fd9504`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3fd95040ad13d33f866f09f470c769c7e83dca15))
@@ -2425,6 +2782,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`edab3dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/edab3dcf7fffe8d9816a58482f11f6f33076b3f9))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`791c793`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/791c793bc3870def9b0b9abcd1ad503f6bd708a2))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`dc15501`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dc155016b83ef1c74c13938412869099b9a5c965))
 * Update rabbitmq-components.mk ([`d5ca7d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d5ca7d2bf5dd994336a9d6e69924dc1b1f68d520))
@@ -2475,6 +2833,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`f1f9f78`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f1f9f78015705e04348efa06c8944f704631411e))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`a484bda`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a484bdaa22ef075513e518028a0f70b4194f2e03))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`8f8ae3f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8f8ae3fd7bcf34fd097ba10ad9ba3b57c2dc9a11))
 * Update rabbitmq-components.mk ([`e0d73db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e0d73dbbe035abc76884ac31a7019df828161020))
