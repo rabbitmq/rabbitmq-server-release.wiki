@@ -29,6 +29,9 @@ Commits since `v3.7.12-rc.2`:
 
 Commits since `v3.7.12-rc.2`:
 
+* Remove inet_dist_listen_min / max from ini schema since they do not work ([`260098ecd`](https://github.com/rabbitmq/rabbitmq-server/commit/260098ecd053ec10e407ec65ac2a17512f4d4455))
+* Assing RABBITMQ_CONFIG_ARG_FILE variable ([`68d52f96b`](https://github.com/rabbitmq/rabbitmq-server/commit/68d52f96bd14d79f9cfd8789637d935182365edc))
+* dynamic_ha suite: remove a racy assertion ([`d934a5972`](https://github.com/rabbitmq/rabbitmq-server/commit/d934a5972da1ed2eceafd2828e2f48a984a55f86))
 * An attempt to make dynamic_ha suite more resilient ([`37d5d1814`](https://github.com/rabbitmq/rabbitmq-server/commit/37d5d18149320fc0dde8f7d11ff592f87f69ab64))
 * spelling: variable ([`eb1b137da`](https://github.com/rabbitmq/rabbitmq-server/commit/eb1b137dae0f08e068c0f6ba9e8a17735ccb0810))
 * spelling: support ([`96b798449`](https://github.com/rabbitmq/rabbitmq-server/commit/96b7984496b54d4dcbe5e8229c23da7e0f65a2c7))
@@ -340,6 +343,9 @@ Commits since `v3.7.11`:
 
 Commits since `v3.7.11`:
 
+* Remove inet_dist_listen_min / max from ini schema since they do not work ([`260098ecd`](https://github.com/rabbitmq/rabbitmq-server/commit/260098ecd053ec10e407ec65ac2a17512f4d4455))
+* Assing RABBITMQ_CONFIG_ARG_FILE variable ([`68d52f96b`](https://github.com/rabbitmq/rabbitmq-server/commit/68d52f96bd14d79f9cfd8789637d935182365edc))
+* dynamic_ha suite: remove a racy assertion ([`d934a5972`](https://github.com/rabbitmq/rabbitmq-server/commit/d934a5972da1ed2eceafd2828e2f48a984a55f86))
 * An attempt to make dynamic_ha suite more resilient ([`37d5d1814`](https://github.com/rabbitmq/rabbitmq-server/commit/37d5d18149320fc0dde8f7d11ff592f87f69ab64))
 * spelling: variable ([`eb1b137da`](https://github.com/rabbitmq/rabbitmq-server/commit/eb1b137dae0f08e068c0f6ba9e8a17735ccb0810))
 * spelling: support ([`96b798449`](https://github.com/rabbitmq/rabbitmq-server/commit/96b7984496b54d4dcbe5e8229c23da7e0f65a2c7))
