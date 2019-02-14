@@ -45,6 +45,8 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Remove inet_dist_listen_min / max from ini schema since they do not work ([`de2818537`](https://github.com/rabbitmq/rabbitmq-server/commit/de2818537e2e1c4bf773c2b7d9b23059e562f393))
+* Assing RABBITMQ_CONFIG_ARG_FILE variable ([`58b0c9ca9`](https://github.com/rabbitmq/rabbitmq-server/commit/58b0c9ca97c7b416e4cf39d66e8d68ef90ccbc99))
 * Use the new feature flags helper in `rabbit_ct_broker_helpers` ([`375f74323`](https://github.com/rabbitmq/rabbitmq-server/commit/375f743238ba75376f038544cb6199bbd637bf5b))
 * dynamic_ha suite: remove a racy assertion ([`8ee96662e`](https://github.com/rabbitmq/rabbitmq-server/commit/8ee96662e87386fd9fd1c7e3524bf9cc7f541617))
 * Compile ([`4ee79b92d`](https://github.com/rabbitmq/rabbitmq-server/commit/4ee79b92dde8fe9062213126e1c25d88b455c345))
@@ -589,6 +591,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Remove inet_dist_listen_min / max from ini schema since they do not work ([`de2818537`](https://github.com/rabbitmq/rabbitmq-server/commit/de2818537e2e1c4bf773c2b7d9b23059e562f393))
+* Assing RABBITMQ_CONFIG_ARG_FILE variable ([`58b0c9ca9`](https://github.com/rabbitmq/rabbitmq-server/commit/58b0c9ca97c7b416e4cf39d66e8d68ef90ccbc99))
 * Use the new feature flags helper in `rabbit_ct_broker_helpers` ([`375f74323`](https://github.com/rabbitmq/rabbitmq-server/commit/375f743238ba75376f038544cb6199bbd637bf5b))
 * dynamic_ha suite: remove a racy assertion ([`8ee96662e`](https://github.com/rabbitmq/rabbitmq-server/commit/8ee96662e87386fd9fd1c7e3524bf9cc7f541617))
 * Compile ([`4ee79b92d`](https://github.com/rabbitmq/rabbitmq-server/commit/4ee79b92dde8fe9062213126e1c25d88b455c345))
