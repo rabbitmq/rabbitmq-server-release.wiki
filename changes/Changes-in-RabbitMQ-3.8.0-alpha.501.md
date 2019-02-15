@@ -317,6 +317,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* feature-flags.ejs: Center `Enable`button in the column ([`780a852b`](https://github.com/rabbitmq/rabbitmq-management/commit/780a852b5813ea0a37d774840b185a0be094b799))
 * spelling: requested ([`90a491d9`](https://github.com/rabbitmq/rabbitmq-management/commit/90a491d9542c622d5638f4da69d3866c898706da))
 * spelling: rabbitmq ([`c710e187`](https://github.com/rabbitmq/rabbitmq-management/commit/c710e187bce4b3023d7686906083c2ae7a1edeea))
 * spelling: protocol ([`6cf0bb43`](https://github.com/rabbitmq/rabbitmq-management/commit/6cf0bb436bbdd11c4cb9ade97913b4f7ce07307b))
@@ -2090,6 +2091,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* feature-flags.ejs: Center `Enable`button in the column ([`780a852b`](https://github.com/rabbitmq/rabbitmq-management/commit/780a852b5813ea0a37d774840b185a0be094b799))
 * spelling: requested ([`90a491d9`](https://github.com/rabbitmq/rabbitmq-management/commit/90a491d9542c622d5638f4da69d3866c898706da))
 * spelling: rabbitmq ([`c710e187`](https://github.com/rabbitmq/rabbitmq-management/commit/c710e187bce4b3023d7686906083c2ae7a1edeea))
 * spelling: protocol ([`6cf0bb43`](https://github.com/rabbitmq/rabbitmq-management/commit/6cf0bb436bbdd11c4cb9ade97913b4f7ce07307b))
