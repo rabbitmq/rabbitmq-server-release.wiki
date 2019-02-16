@@ -45,6 +45,9 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Filter duplicate default exchange binding in `rabbit_binding:list_for_destination/1` ([`51569c4dd`](https://github.com/rabbitmq/rabbitmq-server/commit/51569c4dd01ecf68cd74b1ba87f780dbf2b4dc77))
+* Revert error handling removal for backwards compatibility. ([`13cc3098d`](https://github.com/rabbitmq/rabbitmq-server/commit/13cc3098d82086744c092fb40b8fcf1312bae7f3))
+* Do not fail on bind/unbind operations if the binding records are inconsistent. ([`13985a751`](https://github.com/rabbitmq/rabbitmq-server/commit/13985a751795184c75b150a9dfbca48becdcdfd6))
 * Remove inet_dist_listen_* configuration ([`c32870a6d`](https://github.com/rabbitmq/rabbitmq-server/commit/c32870a6dd57f467991ac1f49316ef1ada9e6dfb))
 * Remove inet_dist_listen_min / max from ini schema since they do not work ([`de2818537`](https://github.com/rabbitmq/rabbitmq-server/commit/de2818537e2e1c4bf773c2b7d9b23059e562f393))
 * Assing RABBITMQ_CONFIG_ARG_FILE variable ([`58b0c9ca9`](https://github.com/rabbitmq/rabbitmq-server/commit/58b0c9ca97c7b416e4cf39d66e8d68ef90ccbc99))
@@ -593,6 +596,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Filter duplicate default exchange binding in `rabbit_binding:list_for_destination/1` ([`51569c4dd`](https://github.com/rabbitmq/rabbitmq-server/commit/51569c4dd01ecf68cd74b1ba87f780dbf2b4dc77))
+* Revert error handling removal for backwards compatibility. ([`13cc3098d`](https://github.com/rabbitmq/rabbitmq-server/commit/13cc3098d82086744c092fb40b8fcf1312bae7f3))
+* Do not fail on bind/unbind operations if the binding records are inconsistent. ([`13985a751`](https://github.com/rabbitmq/rabbitmq-server/commit/13985a751795184c75b150a9dfbca48becdcdfd6))
 * Remove inet_dist_listen_* configuration ([`c32870a6d`](https://github.com/rabbitmq/rabbitmq-server/commit/c32870a6dd57f467991ac1f49316ef1ada9e6dfb))
 * Remove inet_dist_listen_min / max from ini schema since they do not work ([`de2818537`](https://github.com/rabbitmq/rabbitmq-server/commit/de2818537e2e1c4bf773c2b7d9b23059e562f393))
 * Assing RABBITMQ_CONFIG_ARG_FILE variable ([`58b0c9ca9`](https://github.com/rabbitmq/rabbitmq-server/commit/58b0c9ca97c7b416e4cf39d66e8d68ef90ccbc99))
