@@ -45,6 +45,12 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Grammar ([`bcb0f5087`](https://github.com/rabbitmq/rabbitmq-server/commit/bcb0f50879d935bebba8a4b880a66c44829b0d91))
+* Queue ownership check: provide more details in the messaage ([`be8658f7c`](https://github.com/rabbitmq/rabbitmq-server/commit/be8658f7c36b78451fb52fa707f425d0f50fe67f))
+* Check exclusive owner before durable argument ([`4f853ad02`](https://github.com/rabbitmq/rabbitmq-server/commit/4f853ad021d61daab3dc1a8a7612d8512d1f45e7))
+* add test for 'network' type arbitrary channel sources ([`f2a01fda8`](https://github.com/rabbitmq/rabbitmq-server/commit/f2a01fda8a2079939604a7201659039ad2e501a0))
+* store and retrieve channel source from state ([`f71ace363`](https://github.com/rabbitmq/rabbitmq-server/commit/f71ace363e55e9aca922c00831b49d420217b439))
+* Introduce originating source to channels, to help avoid synchronous channel requests back to the connection process ([`2a80aa97a`](https://github.com/rabbitmq/rabbitmq-server/commit/2a80aa97ac361b11679af6c755807c68ad8b7b2a))
 * Filter duplicate default exchange binding in `rabbit_binding:list_for_destination/1` ([`51569c4dd`](https://github.com/rabbitmq/rabbitmq-server/commit/51569c4dd01ecf68cd74b1ba87f780dbf2b4dc77))
 * Revert error handling removal for backwards compatibility. ([`13cc3098d`](https://github.com/rabbitmq/rabbitmq-server/commit/13cc3098d82086744c092fb40b8fcf1312bae7f3))
 * Do not fail on bind/unbind operations if the binding records are inconsistent. ([`13985a751`](https://github.com/rabbitmq/rabbitmq-server/commit/13985a751795184c75b150a9dfbca48becdcdfd6))
@@ -324,6 +330,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* set channel source (as ?MODULE) for the rabbit_channel:handle_method/6 rpc call executed in rabbit_mgmt_util. ([`19607ade`](https://github.com/rabbitmq/rabbitmq-management/commit/19607ade5ccefd272caf60124142cbffc52ddcaf))
 * feature-flags.ejs: Center `Enable`button in the column ([`780a852b`](https://github.com/rabbitmq/rabbitmq-management/commit/780a852b5813ea0a37d774840b185a0be094b799))
 * spelling: requested ([`90a491d9`](https://github.com/rabbitmq/rabbitmq-management/commit/90a491d9542c622d5638f4da69d3866c898706da))
 * spelling: rabbitmq ([`c710e187`](https://github.com/rabbitmq/rabbitmq-management/commit/c710e187bce4b3023d7686906083c2ae7a1edeea))
@@ -600,6 +607,12 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Grammar ([`bcb0f5087`](https://github.com/rabbitmq/rabbitmq-server/commit/bcb0f50879d935bebba8a4b880a66c44829b0d91))
+* Queue ownership check: provide more details in the messaage ([`be8658f7c`](https://github.com/rabbitmq/rabbitmq-server/commit/be8658f7c36b78451fb52fa707f425d0f50fe67f))
+* Check exclusive owner before durable argument ([`4f853ad02`](https://github.com/rabbitmq/rabbitmq-server/commit/4f853ad021d61daab3dc1a8a7612d8512d1f45e7))
+* add test for 'network' type arbitrary channel sources ([`f2a01fda8`](https://github.com/rabbitmq/rabbitmq-server/commit/f2a01fda8a2079939604a7201659039ad2e501a0))
+* store and retrieve channel source from state ([`f71ace363`](https://github.com/rabbitmq/rabbitmq-server/commit/f71ace363e55e9aca922c00831b49d420217b439))
+* Introduce originating source to channels, to help avoid synchronous channel requests back to the connection process ([`2a80aa97a`](https://github.com/rabbitmq/rabbitmq-server/commit/2a80aa97ac361b11679af6c755807c68ad8b7b2a))
 * Filter duplicate default exchange binding in `rabbit_binding:list_for_destination/1` ([`51569c4dd`](https://github.com/rabbitmq/rabbitmq-server/commit/51569c4dd01ecf68cd74b1ba87f780dbf2b4dc77))
 * Revert error handling removal for backwards compatibility. ([`13cc3098d`](https://github.com/rabbitmq/rabbitmq-server/commit/13cc3098d82086744c092fb40b8fcf1312bae7f3))
 * Do not fail on bind/unbind operations if the binding records are inconsistent. ([`13985a751`](https://github.com/rabbitmq/rabbitmq-server/commit/13985a751795184c75b150a9dfbca48becdcdfd6))
@@ -2105,6 +2118,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* set channel source (as ?MODULE) for the rabbit_channel:handle_method/6 rpc call executed in rabbit_mgmt_util. ([`19607ade`](https://github.com/rabbitmq/rabbitmq-management/commit/19607ade5ccefd272caf60124142cbffc52ddcaf))
 * feature-flags.ejs: Center `Enable`button in the column ([`780a852b`](https://github.com/rabbitmq/rabbitmq-management/commit/780a852b5813ea0a37d774840b185a0be094b799))
 * spelling: requested ([`90a491d9`](https://github.com/rabbitmq/rabbitmq-management/commit/90a491d9542c622d5638f4da69d3866c898706da))
 * spelling: rabbitmq ([`c710e187`](https://github.com/rabbitmq/rabbitmq-management/commit/c710e187bce4b3023d7686906083c2ae7a1edeea))
