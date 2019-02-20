@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.2`:
 
+* Try to make node name mismatch message clearer, provide a hint ([`f17b7f5`](https://github.com/rabbitmq/rabbitmq-common/commit/f17b7f54310177d89a9e469e57266d5e4686dd88))
 * Fix a typo in rabbitmq-components.mk ([`9eab758`](https://github.com/rabbitmq/rabbitmq-common/commit/9eab758d179b500b3ee70beedb3ebd282c285992))
 * Bump erlang version requirement. ([`c656ad0`](https://github.com/rabbitmq/rabbitmq-common/commit/c656ad0b91a731d7429ec2dc3c4ca8131c05bb8e))
 * spelling: synchronization ([`8498b6c`](https://github.com/rabbitmq/rabbitmq-common/commit/8498b6c2044b2831d98603eac270a40208c59a0d))
@@ -454,6 +455,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Try to make node name mismatch message clearer, provide a hint ([`f17b7f5`](https://github.com/rabbitmq/rabbitmq-common/commit/f17b7f54310177d89a9e469e57266d5e4686dd88))
 * Fix a typo in rabbitmq-components.mk ([`9eab758`](https://github.com/rabbitmq/rabbitmq-common/commit/9eab758d179b500b3ee70beedb3ebd282c285992))
 * Bump erlang version requirement. ([`c656ad0`](https://github.com/rabbitmq/rabbitmq-common/commit/c656ad0b91a731d7429ec2dc3c4ca8131c05bb8e))
 * spelling: synchronization ([`8498b6c`](https://github.com/rabbitmq/rabbitmq-common/commit/8498b6c2044b2831d98603eac270a40208c59a0d))
