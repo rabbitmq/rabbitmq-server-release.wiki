@@ -30,6 +30,12 @@ Commits since `v3.7.12`:
 
 * set channel source (as ?MODULE) for the rabbit_channel:handle_method/6 rpc call executed in rabbit_mgmt_util. ([`1934e04a`](https://github.com/rabbitmq/rabbitmq-management/commit/1934e04ab880a8a2ac3381086a1d6e3f620a5873))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.12`:
+
+* Debian, RPM: Don't source `/etc/profile` in the `postinst` script ([`8397a4a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8397a4a796572ba66dd41464678f7197217a3bda))
+
 # Changes since RabbitMQ 3.7.12
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
@@ -61,3 +67,9 @@ Commits since `v3.7.12`:
 Commits since `v3.7.12`:
 
 * set channel source (as ?MODULE) for the rabbit_channel:handle_method/6 rpc call executed in rabbit_mgmt_util. ([`1934e04a`](https://github.com/rabbitmq/rabbitmq-management/commit/1934e04ab880a8a2ac3381086a1d6e3f620a5873))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.12`:
+
+* Debian, RPM: Don't source `/etc/profile` in the `postinst` script ([`8397a4a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8397a4a796572ba66dd41464678f7197217a3bda))
