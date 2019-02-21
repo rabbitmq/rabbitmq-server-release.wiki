@@ -46,8 +46,15 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Quorum queue shrinking/growing: improve log messages ([`aee6ef638`](https://github.com/rabbitmq/rabbitmq-server/commit/aee6ef638e9e25d5e687aa937fe8c93a2410ed3e))
+* Change rabbit_quorum_queue:grow/3 ([`496986d10`](https://github.com/rabbitmq/rabbitmq-server/commit/496986d10a27d52718a8b3273e896f98f456d2ad))
 * rabbitmq-env: Pass remote node name ro child rabbitmqctl(8) ([`d32660c5f`](https://github.com/rabbitmq/rabbitmq-server/commit/d32660c5fc2abc6250ff9df2393eef2d407e7351))
+* Add integration test for grow command ([`2856a2f92`](https://github.com/rabbitmq/rabbitmq-server/commit/2856a2f921ac5b63a469689881f2da251d472ae2))
+* Add rabbit_quorum_queue:grow/4 function ([`a9fe3b07f`](https://github.com/rabbitmq/rabbitmq-server/commit/a9fe3b07ffd74b2b1fa66a175b9f0005ed7fbaeb))
+* Rename test suite for consistency ([`e4000af43`](https://github.com/rabbitmq/rabbitmq-server/commit/e4000af432e401338ccc747cd1f94bc983bfc95b))
+* Quorum queue suite: CT logging tweaks ([`2a788486d`](https://github.com/rabbitmq/rabbitmq-server/commit/2a788486dfbc6f5f47e8e905675400e4ed38431b))
 * Improve queue index migration ([`8f7b78c8b`](https://github.com/rabbitmq/rabbitmq-server/commit/8f7b78c8b19624d83cc8b8edf287cbb11f83a413))
+* Add cluster size to shrink result ([`ed13f5398`](https://github.com/rabbitmq/rabbitmq-server/commit/ed13f5398197f5ff735c2c1b97519ecc0d22dd6f))
 * Grammar ([`bcb0f5087`](https://github.com/rabbitmq/rabbitmq-server/commit/bcb0f50879d935bebba8a4b880a66c44829b0d91))
 * Queue ownership check: provide more details in the messaage ([`be8658f7c`](https://github.com/rabbitmq/rabbitmq-server/commit/be8658f7c36b78451fb52fa707f425d0f50fe67f))
 * Check exclusive owner before durable argument ([`4f853ad02`](https://github.com/rabbitmq/rabbitmq-server/commit/4f853ad021d61daab3dc1a8a7612d8512d1f45e7))
@@ -57,6 +64,8 @@ Commits since `v3.8.0-beta.2`:
 * Filter duplicate default exchange binding in `rabbit_binding:list_for_destination/1` ([`51569c4dd`](https://github.com/rabbitmq/rabbitmq-server/commit/51569c4dd01ecf68cd74b1ba87f780dbf2b4dc77))
 * Revert error handling removal for backwards compatibility. ([`13cc3098d`](https://github.com/rabbitmq/rabbitmq-server/commit/13cc3098d82086744c092fb40b8fcf1312bae7f3))
 * Do not fail on bind/unbind operations if the binding records are inconsistent. ([`13985a751`](https://github.com/rabbitmq/rabbitmq-server/commit/13985a751795184c75b150a9dfbca48becdcdfd6))
+* Disallow removal of the last quorum member ([`8e6701b31`](https://github.com/rabbitmq/rabbitmq-server/commit/8e6701b310679eb1b05e4a80ab42e6e1b1af0768))
+* Add shrink_all/1 function ([`b06264101`](https://github.com/rabbitmq/rabbitmq-server/commit/b062641019a849f2c80118bf33c0882335cda431))
 * Remove inet_dist_listen_* configuration ([`c32870a6d`](https://github.com/rabbitmq/rabbitmq-server/commit/c32870a6dd57f467991ac1f49316ef1ada9e6dfb))
 * Remove inet_dist_listen_min / max from ini schema since they do not work ([`de2818537`](https://github.com/rabbitmq/rabbitmq-server/commit/de2818537e2e1c4bf773c2b7d9b23059e562f393))
 * Assing RABBITMQ_CONFIG_ARG_FILE variable ([`58b0c9ca9`](https://github.com/rabbitmq/rabbitmq-server/commit/58b0c9ca97c7b416e4cf39d66e8d68ef90ccbc99))
@@ -613,8 +622,15 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Quorum queue shrinking/growing: improve log messages ([`aee6ef638`](https://github.com/rabbitmq/rabbitmq-server/commit/aee6ef638e9e25d5e687aa937fe8c93a2410ed3e))
+* Change rabbit_quorum_queue:grow/3 ([`496986d10`](https://github.com/rabbitmq/rabbitmq-server/commit/496986d10a27d52718a8b3273e896f98f456d2ad))
 * rabbitmq-env: Pass remote node name ro child rabbitmqctl(8) ([`d32660c5f`](https://github.com/rabbitmq/rabbitmq-server/commit/d32660c5fc2abc6250ff9df2393eef2d407e7351))
+* Add integration test for grow command ([`2856a2f92`](https://github.com/rabbitmq/rabbitmq-server/commit/2856a2f921ac5b63a469689881f2da251d472ae2))
+* Add rabbit_quorum_queue:grow/4 function ([`a9fe3b07f`](https://github.com/rabbitmq/rabbitmq-server/commit/a9fe3b07ffd74b2b1fa66a175b9f0005ed7fbaeb))
+* Rename test suite for consistency ([`e4000af43`](https://github.com/rabbitmq/rabbitmq-server/commit/e4000af432e401338ccc747cd1f94bc983bfc95b))
+* Quorum queue suite: CT logging tweaks ([`2a788486d`](https://github.com/rabbitmq/rabbitmq-server/commit/2a788486dfbc6f5f47e8e905675400e4ed38431b))
 * Improve queue index migration ([`8f7b78c8b`](https://github.com/rabbitmq/rabbitmq-server/commit/8f7b78c8b19624d83cc8b8edf287cbb11f83a413))
+* Add cluster size to shrink result ([`ed13f5398`](https://github.com/rabbitmq/rabbitmq-server/commit/ed13f5398197f5ff735c2c1b97519ecc0d22dd6f))
 * Grammar ([`bcb0f5087`](https://github.com/rabbitmq/rabbitmq-server/commit/bcb0f50879d935bebba8a4b880a66c44829b0d91))
 * Queue ownership check: provide more details in the messaage ([`be8658f7c`](https://github.com/rabbitmq/rabbitmq-server/commit/be8658f7c36b78451fb52fa707f425d0f50fe67f))
 * Check exclusive owner before durable argument ([`4f853ad02`](https://github.com/rabbitmq/rabbitmq-server/commit/4f853ad021d61daab3dc1a8a7612d8512d1f45e7))
@@ -624,6 +640,8 @@ Commits since `v3.7.4`:
 * Filter duplicate default exchange binding in `rabbit_binding:list_for_destination/1` ([`51569c4dd`](https://github.com/rabbitmq/rabbitmq-server/commit/51569c4dd01ecf68cd74b1ba87f780dbf2b4dc77))
 * Revert error handling removal for backwards compatibility. ([`13cc3098d`](https://github.com/rabbitmq/rabbitmq-server/commit/13cc3098d82086744c092fb40b8fcf1312bae7f3))
 * Do not fail on bind/unbind operations if the binding records are inconsistent. ([`13985a751`](https://github.com/rabbitmq/rabbitmq-server/commit/13985a751795184c75b150a9dfbca48becdcdfd6))
+* Disallow removal of the last quorum member ([`8e6701b31`](https://github.com/rabbitmq/rabbitmq-server/commit/8e6701b310679eb1b05e4a80ab42e6e1b1af0768))
+* Add shrink_all/1 function ([`b06264101`](https://github.com/rabbitmq/rabbitmq-server/commit/b062641019a849f2c80118bf33c0882335cda431))
 * Remove inet_dist_listen_* configuration ([`c32870a6d`](https://github.com/rabbitmq/rabbitmq-server/commit/c32870a6dd57f467991ac1f49316ef1ada9e6dfb))
 * Remove inet_dist_listen_min / max from ini schema since they do not work ([`de2818537`](https://github.com/rabbitmq/rabbitmq-server/commit/de2818537e2e1c4bf773c2b7d9b23059e562f393))
 * Assing RABBITMQ_CONFIG_ARG_FILE variable ([`58b0c9ca9`](https://github.com/rabbitmq/rabbitmq-server/commit/58b0c9ca97c7b416e4cf39d66e8d68ef90ccbc99))
