@@ -46,6 +46,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Handle mixed version clusters in test suite ([`d256c7856`](https://github.com/rabbitmq/rabbitmq-server/commit/d256c78560a9d73fb39d7c159eedc00768a35dc2))
 * rabbit_fifo: formatting ([`14a098064`](https://github.com/rabbitmq/rabbitmq-server/commit/14a09806440e06d7a7ff77551f68610d916c597a))
 * Quorum queue shrinking/growing: improve log messages ([`aee6ef638`](https://github.com/rabbitmq/rabbitmq-server/commit/aee6ef638e9e25d5e687aa937fe8c93a2410ed3e))
 * Change rabbit_quorum_queue:grow/3 ([`496986d10`](https://github.com/rabbitmq/rabbitmq-server/commit/496986d10a27d52718a8b3273e896f98f456d2ad))
@@ -624,6 +625,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Handle mixed version clusters in test suite ([`d256c7856`](https://github.com/rabbitmq/rabbitmq-server/commit/d256c78560a9d73fb39d7c159eedc00768a35dc2))
 * rabbit_fifo: formatting ([`14a098064`](https://github.com/rabbitmq/rabbitmq-server/commit/14a09806440e06d7a7ff77551f68610d916c597a))
 * Quorum queue shrinking/growing: improve log messages ([`aee6ef638`](https://github.com/rabbitmq/rabbitmq-server/commit/aee6ef638e9e25d5e687aa937fe8c93a2410ed3e))
 * Change rabbit_quorum_queue:grow/3 ([`496986d10`](https://github.com/rabbitmq/rabbitmq-server/commit/496986d10a27d52718a8b3273e896f98f456d2ad))
