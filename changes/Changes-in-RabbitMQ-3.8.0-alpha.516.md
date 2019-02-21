@@ -217,6 +217,8 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Wording ([`761e17f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/761e17fdde5fdd264c0aa0969d085427ba297055))
+* Description for help command ([`927e787`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/927e78760d9113930e7bfe862fd313727e1d9a0f))
 * Update rabbitmq-components.mk ([`ff8157a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ff8157a8d3300dfedcf9667110ccc81bf56e0d6a))
 * amqp10_client_SUITE: Test and enable the `quorum_queue` feature flag ([`20a598c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/20a598cd2669dd769f1052aa8ef57534251d097b))
 
@@ -264,6 +266,8 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Wording ([`96710cc`](https://github.com/rabbitmq/rabbitmq-federation/commit/96710cc3e38f3417e86f0d86288f497503e9cdf1))
+* Description for help command. ([`b4292b4`](https://github.com/rabbitmq/rabbitmq-federation/commit/b4292b4b92ed49081346d76e20be98c0947e0ecf))
 * Update rabbitmq-components.mk ([`e1ac96d`](https://github.com/rabbitmq/rabbitmq-federation/commit/e1ac96d76b060ab30733ec98ca8c76895b5c5e45))
 * unit_inbroker_SUITE: Create `#amqqueue{}` on the broker ([`dfec413`](https://github.com/rabbitmq/rabbitmq-federation/commit/dfec4133e90f49ccfc730aec5b8034fcad2b6f7b))
 * Update unit_inbroker suite to support amqqeueue module. ([`a3586b3`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3586b3b60fef35273acd4fa37c7a9419f76f48a))
@@ -279,6 +283,8 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Wording ([`cfda5b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cfda5b6f9a28022af9b56ac2bedf186ecec8083f))
+* Description for help command. ([`c293add`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c293add749bf8d5cfb1b07785a71bd55d5c91195))
 * Update rabbitmq-components.mk ([`26173cf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/26173cfd3c021a4ead3d77422c9aaaabee6f588b))
 * Wording ([`b191556`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1915568ddb310f35738eb925e0c555889e433f2))
 * Handle duplicate CONNECT frame ([`dfbeda6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dfbeda666fb14970968cb74dfd9864f55319b66a))
@@ -321,6 +327,8 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Wording ([`e581f4d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e581f4d4b97e8ffe769dc3a29c94a329367ddeea))
+* Description for help command. ([`74260e3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/74260e33e153ece216465cc6645f638be7d4110a))
 * Update rabbitmq-components.mk ([`fc3a94e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fc3a94ea97d1d1fd5a14c4878e2510c079bb19a4))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
@@ -1296,6 +1304,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Wording ([`761e17f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/761e17fdde5fdd264c0aa0969d085427ba297055))
+* Description for help command ([`927e787`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/927e78760d9113930e7bfe862fd313727e1d9a0f))
 * Update rabbitmq-components.mk ([`ff8157a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ff8157a8d3300dfedcf9667110ccc81bf56e0d6a))
 * amqp10_client_SUITE: Test and enable the `quorum_queue` feature flag ([`20a598c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/20a598cd2669dd769f1052aa8ef57534251d097b))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`8db1544`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8db1544f966ca04a67e966410292cec4872c3661))
@@ -1668,6 +1678,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Wording ([`96710cc`](https://github.com/rabbitmq/rabbitmq-federation/commit/96710cc3e38f3417e86f0d86288f497503e9cdf1))
+* Description for help command. ([`b4292b4`](https://github.com/rabbitmq/rabbitmq-federation/commit/b4292b4b92ed49081346d76e20be98c0947e0ecf))
 * Update rabbitmq-components.mk ([`e1ac96d`](https://github.com/rabbitmq/rabbitmq-federation/commit/e1ac96d76b060ab30733ec98ca8c76895b5c5e45))
 * unit_inbroker_SUITE: Create `#amqqueue{}` on the broker ([`dfec413`](https://github.com/rabbitmq/rabbitmq-federation/commit/dfec4133e90f49ccfc730aec5b8034fcad2b6f7b))
 * Update unit_inbroker suite to support amqqeueue module. ([`a3586b3`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3586b3b60fef35273acd4fa37c7a9419f76f48a))
@@ -1749,6 +1761,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Wording ([`cfda5b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cfda5b6f9a28022af9b56ac2bedf186ecec8083f))
+* Description for help command. ([`c293add`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c293add749bf8d5cfb1b07785a71bd55d5c91195))
 * Update rabbitmq-components.mk ([`26173cf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/26173cfd3c021a4ead3d77422c9aaaabee6f588b))
 * Wording ([`b191556`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1915568ddb310f35738eb925e0c555889e433f2))
 * Handle duplicate CONNECT frame ([`dfbeda6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dfbeda666fb14970968cb74dfd9864f55319b66a))
@@ -1956,6 +1970,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Wording ([`e581f4d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e581f4d4b97e8ffe769dc3a29c94a329367ddeea))
+* Description for help command. ([`74260e3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/74260e33e153ece216465cc6645f638be7d4110a))
 * Update rabbitmq-components.mk ([`fc3a94e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fc3a94ea97d1d1fd5a14c4878e2510c079bb19a4))
 * Add test for default_topic_exchange, fixup parse_routing ([`892c1d0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/892c1d0cb01994bcab2e7a42e236c2d2fc0c2c9b))
 * Add cuttlefish config and test ([`74a5838`](https://github.com/rabbitmq/rabbitmq-stomp/commit/74a5838f7f019b821cd9f868ea372f662d08f723))
