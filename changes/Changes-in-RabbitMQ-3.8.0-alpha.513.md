@@ -311,6 +311,8 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Wording ([`bb97f13`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bb97f13590db234316602b7786c2d01a69782c52))
+* Description for help command. ([`0439100`](https://github.com/rabbitmq/rabbitmq-shovel/commit/04391004973c636813a9ccd9548ef32433382e8c))
 * Update rabbitmq-components.mk ([`8c0732d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8c0732d95c189922019c5d6331d0332aca2bd600))
 * Add tests to for AMQP1.0 shovel message properties parsing. ([`6e510cd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6e510cd0bb1c48f52a2b9c2e4a0a7447827bfc45))
 * Fix error when trying to set properties for AMQP 1.0 ([`ff4359f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ff4359fc1b2870b3d9942787b17a773eaa3829f5))
@@ -1904,6 +1906,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Wording ([`bb97f13`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bb97f13590db234316602b7786c2d01a69782c52))
+* Description for help command. ([`0439100`](https://github.com/rabbitmq/rabbitmq-shovel/commit/04391004973c636813a9ccd9548ef32433382e8c))
 * Update rabbitmq-components.mk ([`8c0732d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8c0732d95c189922019c5d6331d0332aca2bd600))
 * Add tests to for AMQP1.0 shovel message properties parsing. ([`6e510cd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6e510cd0bb1c48f52a2b9c2e4a0a7447827bfc45))
 * Fix error when trying to set properties for AMQP 1.0 ([`ff4359f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ff4359fc1b2870b3d9942787b17a773eaa3829f5))
