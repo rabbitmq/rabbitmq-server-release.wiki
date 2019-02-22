@@ -4,6 +4,7 @@
 
 Commits since `v3.7.12`:
 
+* Introduce rabbit_runtime:gc_all_processes/0 ([`a94a7b5`](https://github.com/rabbitmq/rabbitmq-common/commit/a94a7b5f06b1f7749bc1cb04d74023b12635cf4a))
 * Try to make node name mismatch message clearer, provide a hint ([`503b841`](https://github.com/rabbitmq/rabbitmq-common/commit/503b84111fc1d7b35ab956c9847fb32ab4174b8b))
 * Fix additional Dialyzer errors ([`57604f8`](https://github.com/rabbitmq/rabbitmq-common/commit/57604f8f133994db241939cc7ec12c1275ef0f03))
 * Fix errors reported by Dialyzer ([`1285d48`](https://github.com/rabbitmq/rabbitmq-common/commit/1285d485e58f943d4445cae2a2a2c203e0b521a7))
@@ -64,6 +65,7 @@ Commits since `v3.7.12`:
 
 Commits since `v3.7.12`:
 
+* Introduce rabbit_runtime:gc_all_processes/0 ([`a94a7b5`](https://github.com/rabbitmq/rabbitmq-common/commit/a94a7b5f06b1f7749bc1cb04d74023b12635cf4a))
 * Try to make node name mismatch message clearer, provide a hint ([`503b841`](https://github.com/rabbitmq/rabbitmq-common/commit/503b84111fc1d7b35ab956c9847fb32ab4174b8b))
 * Fix additional Dialyzer errors ([`57604f8`](https://github.com/rabbitmq/rabbitmq-common/commit/57604f8f133994db241939cc7ec12c1275ef0f03))
 * Fix errors reported by Dialyzer ([`1285d48`](https://github.com/rabbitmq/rabbitmq-common/commit/1285d485e58f943d4445cae2a2a2c203e0b521a7))
