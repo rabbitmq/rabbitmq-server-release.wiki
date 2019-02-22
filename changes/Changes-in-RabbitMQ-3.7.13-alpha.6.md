@@ -40,6 +40,12 @@ Commits since `v3.7.12`:
 
 * Provide scheme defualts when parsing URIs ([`22ed0c5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/22ed0c548b16851eaaee625cb67faaa5aa24081c))
 
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
+
+Commits since `v3.7.12`:
+
+* Merge pull request #70 from rabbitmq/rabbitmq-trust-store-68 ([`b43268d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b43268da49278f2caa287aa6adaba7adbf67518f))
+
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.7.12`:
@@ -93,6 +99,12 @@ Commits since `v3.7.12`:
 Commits since `v3.7.12`:
 
 * Provide scheme defualts when parsing URIs ([`22ed0c5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/22ed0c548b16851eaaee625cb67faaa5aa24081c))
+
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
+
+Commits since `v3.7.12`:
+
+* Merge pull request #70 from rabbitmq/rabbitmq-trust-store-68 ([`b43268d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b43268da49278f2caa287aa6adaba7adbf67518f))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
