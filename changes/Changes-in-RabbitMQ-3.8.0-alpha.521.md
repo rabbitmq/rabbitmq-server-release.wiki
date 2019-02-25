@@ -328,6 +328,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Fixed rabbitmq-plugins link ([`31997b9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/31997b9f1d2aa88aee7fe33cf43ad4333d62e373))
 * Wording ([`e581f4d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e581f4d4b97e8ffe769dc3a29c94a329367ddeea))
 * Description for help command. ([`74260e3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/74260e33e153ece216465cc6645f638be7d4110a))
 * Update rabbitmq-components.mk ([`fc3a94e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fc3a94ea97d1d1fd5a14c4878e2510c079bb19a4))
@@ -1973,6 +1974,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fixed rabbitmq-plugins link ([`31997b9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/31997b9f1d2aa88aee7fe33cf43ad4333d62e373))
 * Wording ([`e581f4d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e581f4d4b97e8ffe769dc3a29c94a329367ddeea))
 * Description for help command. ([`74260e3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/74260e33e153ece216465cc6645f638be7d4110a))
 * Update rabbitmq-components.mk ([`fc3a94e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fc3a94ea97d1d1fd5a14c4878e2510c079bb19a4))
