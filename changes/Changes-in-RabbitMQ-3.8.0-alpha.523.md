@@ -47,6 +47,20 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* These tests use CT now ([`4fd34a4a0`](https://github.com/rabbitmq/rabbitmq-server/commit/4fd34a4a05e926a016bf31a1f2e496aa6a172d13))
+* Naming ([`6101e3573`](https://github.com/rabbitmq/rabbitmq-server/commit/6101e3573ebe68b8c48bf3e9eba69979b844063a))
+* Remove file added by mistake ([`20d3d6a11`](https://github.com/rabbitmq/rabbitmq-server/commit/20d3d6a11dd4836a904cdcb2c7f27b26e2db9611))
+* Handle premature termination in conn tracking handler ([`0dccf404e`](https://github.com/rabbitmq/rabbitmq-server/commit/0dccf404e4825da1a281bbe2ba21dc8bfa5b282f))
+* Introduce new dlx reason for delivery limit ([`0ec29e051`](https://github.com/rabbitmq/rabbitmq-server/commit/0ec29e0519d80405c6bc5dcf5f3c92ff001e4928))
+* Formatting ([`fecd996a4`](https://github.com/rabbitmq/rabbitmq-server/commit/fecd996a4b2d0b79fbe2f870ed48f7299a59b56e))
+* Move rabbit_fifo unit tests into own SUITE ([`20bc8c429`](https://github.com/rabbitmq/rabbitmq-server/commit/20bc8c429b6a3e1056e73056afec2bba5299743e))
+* Restructure rabbit_fifo state ([`be93004b3`](https://github.com/rabbitmq/rabbitmq-server/commit/be93004b3028c4b41e05b01b330a206aaa3e30ea))
+* fix dialyzer issues ([`99ee5fb79`](https://github.com/rabbitmq/rabbitmq-server/commit/99ee5fb79f060d80833e4d26f4cd0896457f74b2))
+* Add nodeup commands to rabbit_fifo_prop ([`9e9eeb5fc`](https://github.com/rabbitmq/rabbitmq-server/commit/9e9eeb5fc6b35784bd1b6de110f6b58ce965fe8c))
+* Fix rabbit_fifo poison handling ([`723972b3c`](https://github.com/rabbitmq/rabbitmq-server/commit/723972b3cbdf63e836c26150540b868833f30df8))
+* Remove poison message from indexes ([`e66284166`](https://github.com/rabbitmq/rabbitmq-server/commit/e66284166322fce2a22218ecd5941d15f589a330))
+* Include poison message handling in snapshot testing ([`6980462e6`](https://github.com/rabbitmq/rabbitmq-server/commit/6980462e6d373e567485668420b25356fc884e1d))
+* Poison handling in quorum queues ([`8a3d3e654`](https://github.com/rabbitmq/rabbitmq-server/commit/8a3d3e654b66a3fa53b45bd949b92accf19974da))
 * Handle mixed version clusters in test suite ([`d256c7856`](https://github.com/rabbitmq/rabbitmq-server/commit/d256c78560a9d73fb39d7c159eedc00768a35dc2))
 * rabbit_fifo: formatting ([`14a098064`](https://github.com/rabbitmq/rabbitmq-server/commit/14a09806440e06d7a7ff77551f68610d916c597a))
 * Quorum queue shrinking/growing: improve log messages ([`aee6ef638`](https://github.com/rabbitmq/rabbitmq-server/commit/aee6ef638e9e25d5e687aa937fe8c93a2410ed3e))
@@ -640,6 +654,20 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* These tests use CT now ([`4fd34a4a0`](https://github.com/rabbitmq/rabbitmq-server/commit/4fd34a4a05e926a016bf31a1f2e496aa6a172d13))
+* Naming ([`6101e3573`](https://github.com/rabbitmq/rabbitmq-server/commit/6101e3573ebe68b8c48bf3e9eba69979b844063a))
+* Remove file added by mistake ([`20d3d6a11`](https://github.com/rabbitmq/rabbitmq-server/commit/20d3d6a11dd4836a904cdcb2c7f27b26e2db9611))
+* Handle premature termination in conn tracking handler ([`0dccf404e`](https://github.com/rabbitmq/rabbitmq-server/commit/0dccf404e4825da1a281bbe2ba21dc8bfa5b282f))
+* Introduce new dlx reason for delivery limit ([`0ec29e051`](https://github.com/rabbitmq/rabbitmq-server/commit/0ec29e0519d80405c6bc5dcf5f3c92ff001e4928))
+* Formatting ([`fecd996a4`](https://github.com/rabbitmq/rabbitmq-server/commit/fecd996a4b2d0b79fbe2f870ed48f7299a59b56e))
+* Move rabbit_fifo unit tests into own SUITE ([`20bc8c429`](https://github.com/rabbitmq/rabbitmq-server/commit/20bc8c429b6a3e1056e73056afec2bba5299743e))
+* Restructure rabbit_fifo state ([`be93004b3`](https://github.com/rabbitmq/rabbitmq-server/commit/be93004b3028c4b41e05b01b330a206aaa3e30ea))
+* fix dialyzer issues ([`99ee5fb79`](https://github.com/rabbitmq/rabbitmq-server/commit/99ee5fb79f060d80833e4d26f4cd0896457f74b2))
+* Add nodeup commands to rabbit_fifo_prop ([`9e9eeb5fc`](https://github.com/rabbitmq/rabbitmq-server/commit/9e9eeb5fc6b35784bd1b6de110f6b58ce965fe8c))
+* Fix rabbit_fifo poison handling ([`723972b3c`](https://github.com/rabbitmq/rabbitmq-server/commit/723972b3cbdf63e836c26150540b868833f30df8))
+* Remove poison message from indexes ([`e66284166`](https://github.com/rabbitmq/rabbitmq-server/commit/e66284166322fce2a22218ecd5941d15f589a330))
+* Include poison message handling in snapshot testing ([`6980462e6`](https://github.com/rabbitmq/rabbitmq-server/commit/6980462e6d373e567485668420b25356fc884e1d))
+* Poison handling in quorum queues ([`8a3d3e654`](https://github.com/rabbitmq/rabbitmq-server/commit/8a3d3e654b66a3fa53b45bd949b92accf19974da))
 * Handle mixed version clusters in test suite ([`d256c7856`](https://github.com/rabbitmq/rabbitmq-server/commit/d256c78560a9d73fb39d7c159eedc00768a35dc2))
 * rabbit_fifo: formatting ([`14a098064`](https://github.com/rabbitmq/rabbitmq-server/commit/14a09806440e06d7a7ff77551f68610d916c597a))
 * Quorum queue shrinking/growing: improve log messages ([`aee6ef638`](https://github.com/rabbitmq/rabbitmq-server/commit/aee6ef638e9e25d5e687aa937fe8c93a2410ed3e))
