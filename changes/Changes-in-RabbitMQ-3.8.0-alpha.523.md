@@ -487,6 +487,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Add rabbitmq-queues(8) to the list of scripts to install ([`3a366d9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a366d9b0988d7f769168b341e30d3784aa2c55e))
 * Debian, RPM: Don't source `/etc/profile` in the `postinst` script ([`c87cfe8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c87cfe80ab92500107e90ea85381782a11093f2e))
 * Update rabbitmq-components.mk ([`6f66d2e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6f66d2edcf12e95a52539ecadab06dec58bd56e3))
 * Debian: require OTP 21.2 ([`d60ae2a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d60ae2aeeed18b66ba7f6f5eed6d67289a3658fb))
@@ -3040,6 +3041,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add rabbitmq-queues(8) to the list of scripts to install ([`3a366d9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a366d9b0988d7f769168b341e30d3784aa2c55e))
 * Debian, RPM: Don't source `/etc/profile` in the `postinst` script ([`c87cfe8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c87cfe80ab92500107e90ea85381782a11093f2e))
 * Update rabbitmq-components.mk ([`6f66d2e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6f66d2edcf12e95a52539ecadab06dec58bd56e3))
 * Debian: require OTP 21.2 ([`d60ae2a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d60ae2aeeed18b66ba7f6f5eed6d67289a3658fb))
