@@ -248,6 +248,9 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Post space-separated tags, add tests ([`857daef`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/857daefe575e4c2af6c92c643eeb598d81380b04))
+* Bump Spring Boot dependency ([`9b2460e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b2460ec05ab3dd421979956f302504e6848bdbf))
+* Pass tags to http backends ([`ccc3f33`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ccc3f339d9b0b55b79e61b9b78c33196242f71f3))
 * Update README.md ([`b6ed590`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b6ed590ec7a4a4a9db99d9958da7305daf727a2b))
 * Update rabbitmq-components.mk ([`98d8d4b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/98d8d4bddd00f22d8ef14463ce5b010cf6e74678))
 
@@ -1425,6 +1428,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Post space-separated tags, add tests ([`857daef`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/857daefe575e4c2af6c92c643eeb598d81380b04))
+* Bump Spring Boot dependency ([`9b2460e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b2460ec05ab3dd421979956f302504e6848bdbf))
+* Pass tags to http backends ([`ccc3f33`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ccc3f339d9b0b55b79e61b9b78c33196242f71f3))
 * Update README.md ([`b6ed590`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b6ed590ec7a4a4a9db99d9958da7305daf727a2b))
 * Update rabbitmq-components.mk ([`98d8d4b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/98d8d4bddd00f22d8ef14463ce5b010cf6e74678))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`65b06b1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/65b06b10e10c7185939df0f6ef971a57fa5027e1))
