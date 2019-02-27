@@ -248,6 +248,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Update README.md ([`b6ed590`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b6ed590ec7a4a4a9db99d9958da7305daf727a2b))
 * Update rabbitmq-components.mk ([`98d8d4b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/98d8d4bddd00f22d8ef14463ce5b010cf6e74678))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
@@ -1424,6 +1425,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update README.md ([`b6ed590`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b6ed590ec7a4a4a9db99d9958da7305daf727a2b))
 * Update rabbitmq-components.mk ([`98d8d4b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/98d8d4bddd00f22d8ef14463ce5b010cf6e74678))
 * .travis.yml: use 21.2 as 21.2.2 builds are no available ([`65b06b1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/65b06b10e10c7185939df0f6ef971a57fa5027e1))
 * .travis.yml: sync Erlang and Elixir versions, require Erlang/OTP 21.2 ([`0d0d8d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0d0d8d7e2f5c02e3f518d89d83e69d78169fe4cb))
