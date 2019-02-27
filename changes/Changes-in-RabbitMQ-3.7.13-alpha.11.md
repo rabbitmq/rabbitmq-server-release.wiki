@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.13-beta.1
+# Changes since RabbitMQ 3.7.13-rc.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -107,5 +107,6 @@ Commits since `v3.7.12`:
 
 Commits since `v3.7.12`:
 
+* Add package changelog entries for 3.7.13-rc.1 ([`50e8245`](https://github.com/rabbitmq/rabbitmq-server-release/commit/50e82452436a4000025474269672e8ac39581426))
 * Add package changelog entries for 3.7.13-beta.1 ([`480815a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/480815a6836959aed93cfc5a6a666a11afafce22))
 * Debian, RPM: Don't source `/etc/profile` in the `postinst` script ([`8397a4a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8397a4a796572ba66dd41464678f7197217a3bda))
