@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.2`:
 
+* Fix rabbit_pbe for OTP-22 ([`a686a47`](https://github.com/rabbitmq/rabbitmq-common/commit/a686a4750a3b6479b496bae69fe44d55ba0bbd60))
 * Introduce rabbit_runtime:gc_all_processes/0 ([`4d65090`](https://github.com/rabbitmq/rabbitmq-common/commit/4d6509044a114e02f2f5ec951cff110eba130d57))
 * Try to make node name mismatch message clearer, provide a hint ([`f17b7f5`](https://github.com/rabbitmq/rabbitmq-common/commit/f17b7f54310177d89a9e469e57266d5e4686dd88))
 * Fix a typo in rabbitmq-components.mk ([`9eab758`](https://github.com/rabbitmq/rabbitmq-common/commit/9eab758d179b500b3ee70beedb3ebd282c285992))
@@ -248,6 +249,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* README updates ([`e385b33`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e385b3328b9d84c8b158f9fad08a6507351164fa))
 * Post space-separated tags, add tests ([`857daef`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/857daefe575e4c2af6c92c643eeb598d81380b04))
 * Bump Spring Boot dependency ([`9b2460e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b2460ec05ab3dd421979956f302504e6848bdbf))
 * Pass tags to http backends ([`ccc3f33`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ccc3f339d9b0b55b79e61b9b78c33196242f71f3))
@@ -503,6 +505,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.7.4`:
 
+* Fix rabbit_pbe for OTP-22 ([`a686a47`](https://github.com/rabbitmq/rabbitmq-common/commit/a686a4750a3b6479b496bae69fe44d55ba0bbd60))
 * Introduce rabbit_runtime:gc_all_processes/0 ([`4d65090`](https://github.com/rabbitmq/rabbitmq-common/commit/4d6509044a114e02f2f5ec951cff110eba130d57))
 * Try to make node name mismatch message clearer, provide a hint ([`f17b7f5`](https://github.com/rabbitmq/rabbitmq-common/commit/f17b7f54310177d89a9e469e57266d5e4686dd88))
 * Fix a typo in rabbitmq-components.mk ([`9eab758`](https://github.com/rabbitmq/rabbitmq-common/commit/9eab758d179b500b3ee70beedb3ebd282c285992))
@@ -1428,6 +1431,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* README updates ([`e385b33`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e385b3328b9d84c8b158f9fad08a6507351164fa))
 * Post space-separated tags, add tests ([`857daef`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/857daefe575e4c2af6c92c643eeb598d81380b04))
 * Bump Spring Boot dependency ([`9b2460e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b2460ec05ab3dd421979956f302504e6848bdbf))
 * Pass tags to http backends ([`ccc3f33`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ccc3f339d9b0b55b79e61b9b78c33196242f71f3))
