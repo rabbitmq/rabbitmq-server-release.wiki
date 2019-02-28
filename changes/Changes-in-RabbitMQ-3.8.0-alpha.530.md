@@ -48,6 +48,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* rabbit_fifo_SUITE: Fix include of `rabbit_fifo.hrl` ([`be587ad38`](https://github.com/rabbitmq/rabbitmq-server/commit/be587ad38fd9ac276e7ae9f4ceda12af004d9806))
 * Handle error triples, improve logging ([`85da67124`](https://github.com/rabbitmq/rabbitmq-server/commit/85da67124d789ad8b9c23f70d419ef67702263fc))
 * Ensure resources are cleaned up ([`dc2a0ab47`](https://github.com/rabbitmq/rabbitmq-server/commit/dc2a0ab4712a5ecf821b7d19cb5277d860343729))
 * These tests use CT now ([`4fd34a4a0`](https://github.com/rabbitmq/rabbitmq-server/commit/4fd34a4a05e926a016bf31a1f2e496aa6a172d13))
@@ -664,6 +665,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_fifo_SUITE: Fix include of `rabbit_fifo.hrl` ([`be587ad38`](https://github.com/rabbitmq/rabbitmq-server/commit/be587ad38fd9ac276e7ae9f4ceda12af004d9806))
 * Handle error triples, improve logging ([`85da67124`](https://github.com/rabbitmq/rabbitmq-server/commit/85da67124d789ad8b9c23f70d419ef67702263fc))
 * Ensure resources are cleaned up ([`dc2a0ab47`](https://github.com/rabbitmq/rabbitmq-server/commit/dc2a0ab4712a5ecf821b7d19cb5277d860343729))
 * These tests use CT now ([`4fd34a4a0`](https://github.com/rabbitmq/rabbitmq-server/commit/4fd34a4a05e926a016bf31a1f2e496aa6a172d13))
