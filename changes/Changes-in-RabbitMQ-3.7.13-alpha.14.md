@@ -11,16 +11,24 @@ Commits since `v3.7.12`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.13-beta.1`:
+Commits since `v3.7.13-rc.1`:
 
-* Remove file added by mistake ([`20160cf2f`](https://github.com/rabbitmq/rabbitmq-server/commit/20160cf2f23cbbe4787fe9096b9bde9c2674ac7e))
-* Merge pull request #1898 from rabbitmq/defend-conn-created-tracking ([`147731601`](https://github.com/rabbitmq/rabbitmq-server/commit/14773160122937d5025f971ad1714cc7911f6b70))
+* Merge pull request #1902 from rabbitmq/rabbitmq-server-1901 ([`a124288c1`](https://github.com/rabbitmq/rabbitmq-server/commit/a124288c12d9687aa995317ce3ad1b2962e67952))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
 Commits since `v3.7.12`:
 
 * Provide scheme defualts when parsing URIs ([`22ed0c5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/22ed0c548b16851eaaee625cb67faaa5aa24081c))
+
+## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
+
+Commits since `v3.7.13-rc.1`:
+
+* README updates ([`731befa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/731befaaeabdc8a04c2d56d67fcf1aa2f6556a37))
+* Post space-separated tags, add tests ([`1055031`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/10550310f60a2c9f2bf58c5e49321e1d33023674))
+* Bump Spring Boot dependency ([`03172cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/03172cf2e3d48646152f0b9eb14f66162aaf899f))
+* Pass tags to http backends ([`95a8ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/95a8ae11b7a87b65fcbb8594972cd259a8a78ec8))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
@@ -55,6 +63,7 @@ Commits since `v3.7.12`:
 
 Commits since `v3.7.12`:
 
+* Merge pull request #1902 from rabbitmq/rabbitmq-server-1901 ([`a124288c1`](https://github.com/rabbitmq/rabbitmq-server/commit/a124288c12d9687aa995317ce3ad1b2962e67952))
 * Remove file added by mistake ([`20160cf2f`](https://github.com/rabbitmq/rabbitmq-server/commit/20160cf2f23cbbe4787fe9096b9bde9c2674ac7e))
 * Merge pull request #1898 from rabbitmq/defend-conn-created-tracking ([`147731601`](https://github.com/rabbitmq/rabbitmq-server/commit/14773160122937d5025f971ad1714cc7911f6b70))
 * rabbitmq-env: Pass remote node name ro child rabbitmqctl(8) ([`815b182c0`](https://github.com/rabbitmq/rabbitmq-server/commit/815b182c056b861879eae9fe2478ccce60c210a2))
@@ -84,6 +93,15 @@ Commits since `v3.7.12`:
 Commits since `v3.7.12`:
 
 * Provide scheme defualts when parsing URIs ([`22ed0c5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/22ed0c548b16851eaaee625cb67faaa5aa24081c))
+
+## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
+
+Commits since `v3.7.12`:
+
+* README updates ([`731befa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/731befaaeabdc8a04c2d56d67fcf1aa2f6556a37))
+* Post space-separated tags, add tests ([`1055031`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/10550310f60a2c9f2bf58c5e49321e1d33023674))
+* Bump Spring Boot dependency ([`03172cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/03172cf2e3d48646152f0b9eb14f66162aaf899f))
+* Pass tags to http backends ([`95a8ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/95a8ae11b7a87b65fcbb8594972cd259a8a78ec8))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
