@@ -1,19 +1,22 @@
 # Changes since RabbitMQ 3.7.13-rc.2
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.13-rc.1`:
+
+* Fix rabbit_pbe for OTP-22 ([`2cb748b`](https://github.com/rabbitmq/rabbitmq-common/commit/2cb748b68d4046f6832a9eb72683e2583da86178))
+
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.13-rc.1`:
 
 * Merge pull request #1902 from rabbitmq/rabbitmq-server-1901 ([`a124288c1`](https://github.com/rabbitmq/rabbitmq-server/commit/a124288c12d9687aa995317ce3ad1b2962e67952))
 
-## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
+## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
-Commits since `v3.7.13-rc.1`:
+Commits since `v3.7.13-rc.2`:
 
-* README updates ([`731befa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/731befaaeabdc8a04c2d56d67fcf1aa2f6556a37))
-* Post space-separated tags, add tests ([`1055031`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/10550310f60a2c9f2bf58c5e49321e1d33023674))
-* Bump Spring Boot dependency ([`03172cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/03172cf2e3d48646152f0b9eb14f66162aaf899f))
-* Pass tags to http backends ([`95a8ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/95a8ae11b7a87b65fcbb8594972cd259a8a78ec8))
+* Add roundtrip to 091 test ([`7a8ee4d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7a8ee4de5c03c71fd90c26316c7c5ede74004dbd))
 
 # Changes since RabbitMQ 3.7.12
 
@@ -21,6 +24,7 @@ Commits since `v3.7.13-rc.1`:
 
 Commits since `v3.7.12`:
 
+* Fix rabbit_pbe for OTP-22 ([`2cb748b`](https://github.com/rabbitmq/rabbitmq-common/commit/2cb748b68d4046f6832a9eb72683e2583da86178))
 * Introduce rabbit_runtime:gc_all_processes/0 ([`a94a7b5`](https://github.com/rabbitmq/rabbitmq-common/commit/a94a7b5f06b1f7749bc1cb04d74023b12635cf4a))
 * Try to make node name mismatch message clearer, provide a hint ([`503b841`](https://github.com/rabbitmq/rabbitmq-common/commit/503b84111fc1d7b35ab956c9847fb32ab4174b8b))
 * Fix additional Dialyzer errors ([`57604f8`](https://github.com/rabbitmq/rabbitmq-common/commit/57604f8f133994db241939cc7ec12c1275ef0f03))
@@ -60,6 +64,12 @@ Commits since `v3.7.12`:
 Commits since `v3.7.12`:
 
 * Provide scheme defualts when parsing URIs ([`22ed0c5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/22ed0c548b16851eaaee625cb67faaa5aa24081c))
+
+## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
+
+Commits since `v3.7.12`:
+
+* Add roundtrip to 091 test ([`7a8ee4d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7a8ee4de5c03c71fd90c26316c7c5ede74004dbd))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
