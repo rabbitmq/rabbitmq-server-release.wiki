@@ -48,6 +48,8 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Handle error triples, improve logging ([`85da67124`](https://github.com/rabbitmq/rabbitmq-server/commit/85da67124d789ad8b9c23f70d419ef67702263fc))
+* Ensure resources are cleaned up ([`dc2a0ab47`](https://github.com/rabbitmq/rabbitmq-server/commit/dc2a0ab4712a5ecf821b7d19cb5277d860343729))
 * These tests use CT now ([`4fd34a4a0`](https://github.com/rabbitmq/rabbitmq-server/commit/4fd34a4a05e926a016bf31a1f2e496aa6a172d13))
 * Naming ([`6101e3573`](https://github.com/rabbitmq/rabbitmq-server/commit/6101e3573ebe68b8c48bf3e9eba69979b844063a))
 * Remove file added by mistake ([`20d3d6a11`](https://github.com/rabbitmq/rabbitmq-server/commit/20d3d6a11dd4836a904cdcb2c7f27b26e2db9611))
@@ -662,6 +664,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Handle error triples, improve logging ([`85da67124`](https://github.com/rabbitmq/rabbitmq-server/commit/85da67124d789ad8b9c23f70d419ef67702263fc))
+* Ensure resources are cleaned up ([`dc2a0ab47`](https://github.com/rabbitmq/rabbitmq-server/commit/dc2a0ab4712a5ecf821b7d19cb5277d860343729))
 * These tests use CT now ([`4fd34a4a0`](https://github.com/rabbitmq/rabbitmq-server/commit/4fd34a4a05e926a016bf31a1f2e496aa6a172d13))
 * Naming ([`6101e3573`](https://github.com/rabbitmq/rabbitmq-server/commit/6101e3573ebe68b8c48bf3e9eba69979b844063a))
 * Remove file added by mistake ([`20d3d6a11`](https://github.com/rabbitmq/rabbitmq-server/commit/20d3d6a11dd4836a904cdcb2c7f27b26e2db9611))
