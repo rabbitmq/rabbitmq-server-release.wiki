@@ -51,6 +51,7 @@ Commits since `v3.8.0-beta.2`:
 * rabbit_fifo_SUITE: Fix include of `rabbit_fifo.hrl` ([`be587ad38`](https://github.com/rabbitmq/rabbitmq-server/commit/be587ad38fd9ac276e7ae9f4ceda12af004d9806))
 * Handle error triples, improve logging ([`85da67124`](https://github.com/rabbitmq/rabbitmq-server/commit/85da67124d789ad8b9c23f70d419ef67702263fc))
 * Ensure resources are cleaned up ([`dc2a0ab47`](https://github.com/rabbitmq/rabbitmq-server/commit/dc2a0ab4712a5ecf821b7d19cb5277d860343729))
+* Less aggressive locking for bindings add/reomve. ([`e494ea4b2`](https://github.com/rabbitmq/rabbitmq-server/commit/e494ea4b20b2a02e217bf0549c27e9a47caa4643))
 * These tests use CT now ([`4fd34a4a0`](https://github.com/rabbitmq/rabbitmq-server/commit/4fd34a4a05e926a016bf31a1f2e496aa6a172d13))
 * Naming ([`6101e3573`](https://github.com/rabbitmq/rabbitmq-server/commit/6101e3573ebe68b8c48bf3e9eba69979b844063a))
 * Remove file added by mistake ([`20d3d6a11`](https://github.com/rabbitmq/rabbitmq-server/commit/20d3d6a11dd4836a904cdcb2c7f27b26e2db9611))
@@ -236,6 +237,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Add roundtrip to 091 test ([`38f8290`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/38f82906b42cf0e73b1c830ff912be00237c010c))
 * Wording ([`761e17f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/761e17fdde5fdd264c0aa0969d085427ba297055))
 * Description for help command ([`927e787`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/927e78760d9113930e7bfe862fd313727e1d9a0f))
 * Update rabbitmq-components.mk ([`ff8157a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ff8157a8d3300dfedcf9667110ccc81bf56e0d6a))
@@ -668,6 +670,7 @@ Commits since `v3.7.4`:
 * rabbit_fifo_SUITE: Fix include of `rabbit_fifo.hrl` ([`be587ad38`](https://github.com/rabbitmq/rabbitmq-server/commit/be587ad38fd9ac276e7ae9f4ceda12af004d9806))
 * Handle error triples, improve logging ([`85da67124`](https://github.com/rabbitmq/rabbitmq-server/commit/85da67124d789ad8b9c23f70d419ef67702263fc))
 * Ensure resources are cleaned up ([`dc2a0ab47`](https://github.com/rabbitmq/rabbitmq-server/commit/dc2a0ab4712a5ecf821b7d19cb5277d860343729))
+* Less aggressive locking for bindings add/reomve. ([`e494ea4b2`](https://github.com/rabbitmq/rabbitmq-server/commit/e494ea4b20b2a02e217bf0549c27e9a47caa4643))
 * These tests use CT now ([`4fd34a4a0`](https://github.com/rabbitmq/rabbitmq-server/commit/4fd34a4a05e926a016bf31a1f2e496aa6a172d13))
 * Naming ([`6101e3573`](https://github.com/rabbitmq/rabbitmq-server/commit/6101e3573ebe68b8c48bf3e9eba69979b844063a))
 * Remove file added by mistake ([`20d3d6a11`](https://github.com/rabbitmq/rabbitmq-server/commit/20d3d6a11dd4836a904cdcb2c7f27b26e2db9611))
@@ -1351,6 +1354,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add roundtrip to 091 test ([`38f8290`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/38f82906b42cf0e73b1c830ff912be00237c010c))
 * Wording ([`761e17f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/761e17fdde5fdd264c0aa0969d085427ba297055))
 * Description for help command ([`927e787`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/927e78760d9113930e7bfe862fd313727e1d9a0f))
 * Update rabbitmq-components.mk ([`ff8157a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ff8157a8d3300dfedcf9667110ccc81bf56e0d6a))
