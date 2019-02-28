@@ -1,25 +1,10 @@
-# Changes since RabbitMQ 3.7.13-rc.1
-
-## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
-
-Commits since `v3.7.12`:
-
-* Introduce rabbit_runtime:gc_all_processes/0 ([`a94a7b5`](https://github.com/rabbitmq/rabbitmq-common/commit/a94a7b5f06b1f7749bc1cb04d74023b12635cf4a))
-* Try to make node name mismatch message clearer, provide a hint ([`503b841`](https://github.com/rabbitmq/rabbitmq-common/commit/503b84111fc1d7b35ab956c9847fb32ab4174b8b))
-* Fix additional Dialyzer errors ([`57604f8`](https://github.com/rabbitmq/rabbitmq-common/commit/57604f8f133994db241939cc7ec12c1275ef0f03))
-* Fix errors reported by Dialyzer ([`1285d48`](https://github.com/rabbitmq/rabbitmq-common/commit/1285d485e58f943d4445cae2a2a2c203e0b521a7))
+# Changes since RabbitMQ 3.7.13-rc.2
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.13-rc.1`:
 
 * Merge pull request #1902 from rabbitmq/rabbitmq-server-1901 ([`a124288c1`](https://github.com/rabbitmq/rabbitmq-server/commit/a124288c12d9687aa995317ce3ad1b2962e67952))
-
-## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
-
-Commits since `v3.7.12`:
-
-* Provide scheme defualts when parsing URIs ([`22ed0c5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/22ed0c548b16851eaaee625cb67faaa5aa24081c))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
@@ -29,24 +14,6 @@ Commits since `v3.7.13-rc.1`:
 * Post space-separated tags, add tests ([`1055031`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/10550310f60a2c9f2bf58c5e49321e1d33023674))
 * Bump Spring Boot dependency ([`03172cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/03172cf2e3d48646152f0b9eb14f66162aaf899f))
 * Pass tags to http backends ([`95a8ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/95a8ae11b7a87b65fcbb8594972cd259a8a78ec8))
-
-## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
-
-Commits since `v3.7.13-beta.1`:
-
-* Fixed rabbitmq-plugins link ([`270beb5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/270beb5124ed5548902e8fdea046dfca02bee2a5))
-
-## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
-
-Commits since `v3.7.12`:
-
-* Merge pull request #70 from rabbitmq/rabbitmq-trust-store-68 ([`b43268d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b43268da49278f2caa287aa6adaba7adbf67518f))
-
-## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
-
-Commits since `v3.7.12`:
-
-* set channel source (as ?MODULE) for the rabbit_channel:handle_method/6 rpc call executed in rabbit_mgmt_util. ([`1934e04a`](https://github.com/rabbitmq/rabbitmq-management/commit/1934e04ab880a8a2ac3381086a1d6e3f620a5873))
 
 # Changes since RabbitMQ 3.7.12
 
@@ -125,6 +92,7 @@ Commits since `v3.7.12`:
 
 Commits since `v3.7.12`:
 
+* Add package changelog entries for 3.7.13-rc.2 ([`fa1f166`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fa1f1660089a9e4ed665d10b98d78d82a0182acb))
 * Add package changelog entries for 3.7.13-rc.1 ([`50e8245`](https://github.com/rabbitmq/rabbitmq-server-release/commit/50e82452436a4000025474269672e8ac39581426))
 * Add package changelog entries for 3.7.13-beta.1 ([`480815a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/480815a6836959aed93cfc5a6a666a11afafce22))
 * Debian, RPM: Don't source `/etc/profile` in the `postinst` script ([`8397a4a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8397a4a796572ba66dd41464678f7197217a3bda))
