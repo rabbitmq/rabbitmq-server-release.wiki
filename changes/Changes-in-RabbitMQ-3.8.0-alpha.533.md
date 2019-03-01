@@ -4,6 +4,9 @@
 
 Commits since `v3.8.0-beta.2`:
 
+* rabbit_pretty_stdout: Honor the `UseColors` flag in `*_table()` ([`db7f580`](https://github.com/rabbitmq/rabbitmq-common/commit/db7f580c2b9c9c0460676fc6de3efe328519af3d))
+* rabbitmq-run.mk: Set `$LEAVE_PLUGINS_DISABLED` to start broker without plugins ([`7074b75`](https://github.com/rabbitmq/rabbitmq-common/commit/7074b75291b37a78d939771ab917b701d6be9971))
+* rabbitmq-run.mk: Allow to set `$RABBITMQ_PLUGINS_DIR` when starting a broker ([`88d85ed`](https://github.com/rabbitmq/rabbitmq-common/commit/88d85ed0db95da1ebdf0e8a775a72bb5a35f412c))
 * Fix rabbit_pbe for OTP-22 ([`a686a47`](https://github.com/rabbitmq/rabbitmq-common/commit/a686a4750a3b6479b496bae69fe44d55ba0bbd60))
 * Introduce rabbit_runtime:gc_all_processes/0 ([`4d65090`](https://github.com/rabbitmq/rabbitmq-common/commit/4d6509044a114e02f2f5ec951cff110eba130d57))
 * Try to make node name mismatch message clearer, provide a hint ([`f17b7f5`](https://github.com/rabbitmq/rabbitmq-common/commit/f17b7f54310177d89a9e469e57266d5e4686dd88))
@@ -510,6 +513,9 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.7.4`:
 
+* rabbit_pretty_stdout: Honor the `UseColors` flag in `*_table()` ([`db7f580`](https://github.com/rabbitmq/rabbitmq-common/commit/db7f580c2b9c9c0460676fc6de3efe328519af3d))
+* rabbitmq-run.mk: Set `$LEAVE_PLUGINS_DISABLED` to start broker without plugins ([`7074b75`](https://github.com/rabbitmq/rabbitmq-common/commit/7074b75291b37a78d939771ab917b701d6be9971))
+* rabbitmq-run.mk: Allow to set `$RABBITMQ_PLUGINS_DIR` when starting a broker ([`88d85ed`](https://github.com/rabbitmq/rabbitmq-common/commit/88d85ed0db95da1ebdf0e8a775a72bb5a35f412c))
 * Fix rabbit_pbe for OTP-22 ([`a686a47`](https://github.com/rabbitmq/rabbitmq-common/commit/a686a4750a3b6479b496bae69fe44d55ba0bbd60))
 * Introduce rabbit_runtime:gc_all_processes/0 ([`4d65090`](https://github.com/rabbitmq/rabbitmq-common/commit/4d6509044a114e02f2f5ec951cff110eba130d57))
 * Try to make node name mismatch message clearer, provide a hint ([`f17b7f5`](https://github.com/rabbitmq/rabbitmq-common/commit/f17b7f54310177d89a9e469e57266d5e4686dd88))
