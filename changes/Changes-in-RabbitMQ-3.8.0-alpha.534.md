@@ -387,6 +387,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Change stats merge function to concatenat strings ([`4a770520`](https://github.com/rabbitmq/rabbitmq-management/commit/4a770520d3d3cf3f6f68481e8868bc2c34570681))
 * Add delivery limit argument ([`d8bc763b`](https://github.com/rabbitmq/rabbitmq-management/commit/d8bc763b8dad3c9c8315e0c3d82d4d1d324d6122))
 * set channel source (as ?MODULE) for the rabbit_channel:handle_method/6 rpc call executed in rabbit_mgmt_util. ([`19607ade`](https://github.com/rabbitmq/rabbitmq-management/commit/19607ade5ccefd272caf60124142cbffc52ddcaf))
 * feature-flags.ejs: Center `Enable`button in the column ([`780a852b`](https://github.com/rabbitmq/rabbitmq-management/commit/780a852b5813ea0a37d774840b185a0be094b799))
@@ -2235,6 +2236,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Change stats merge function to concatenat strings ([`4a770520`](https://github.com/rabbitmq/rabbitmq-management/commit/4a770520d3d3cf3f6f68481e8868bc2c34570681))
 * Add delivery limit argument ([`d8bc763b`](https://github.com/rabbitmq/rabbitmq-management/commit/d8bc763b8dad3c9c8315e0c3d82d4d1d324d6122))
 * set channel source (as ?MODULE) for the rabbit_channel:handle_method/6 rpc call executed in rabbit_mgmt_util. ([`19607ade`](https://github.com/rabbitmq/rabbitmq-management/commit/19607ade5ccefd272caf60124142cbffc52ddcaf))
 * feature-flags.ejs: Center `Enable`button in the column ([`780a852b`](https://github.com/rabbitmq/rabbitmq-management/commit/780a852b5813ea0a37d774840b185a0be094b799))
