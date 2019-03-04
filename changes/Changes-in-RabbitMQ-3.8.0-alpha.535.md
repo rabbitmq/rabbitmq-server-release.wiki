@@ -51,9 +51,19 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* rabbit_fifo_prop_SUITE: `fake_pid` was removed ([`b5b8ecd2e`](https://github.com/rabbitmq/rabbitmq-server/commit/b5b8ecd2e62d96ec9c5da40f4848ab63c0280e4b))
+* Remove a helper test erlc considers unused, per discussion with @kjnilsson ([`933c176c9`](https://github.com/rabbitmq/rabbitmq-server/commit/933c176c95be6cec082389b501787797690f51ba))
+* Feature flags: Handle plugins' feature flags only present on some nodes ([`564bca6b6`](https://github.com/rabbitmq/rabbitmq-server/commit/564bca6b67e7d4a9f15d343e19fe41e7ec1787c5))
+* rabbit_ff_extra: Honor the `UseColors` flag ([`8fa76df35`](https://github.com/rabbitmq/rabbitmq-server/commit/8fa76df354eb0156af232453cfcefd4087b63b81))
+* Makefile: Add `feature_flags_SUITE` to the slow testsuites ([`58b26d291`](https://github.com/rabbitmq/rabbitmq-server/commit/58b26d291019b46b581ec1aeb76da2bff4042635))
+* Emit inactive when no consumer can be activated ([`c806b07a4`](https://github.com/rabbitmq/rabbitmq-server/commit/c806b07a48ef79b08c54e26a20b41df4b9697e38))
+* Tweak qourum queue tick interval for tests ([`ec7f0188e`](https://github.com/rabbitmq/rabbitmq-server/commit/ec7f0188e86e7588b0cd99a9744c2ebad33fa682))
+* Ensure waiting consumers can receive credit ([`1485ca841`](https://github.com/rabbitmq/rabbitmq-server/commit/1485ca841451c50e05674fe90aa9763820464706))
 * rabbit_fifo_SUITE: Fix include of `rabbit_fifo.hrl` ([`be587ad38`](https://github.com/rabbitmq/rabbitmq-server/commit/be587ad38fd9ac276e7ae9f4ceda12af004d9806))
 * Handle error triples, improve logging ([`85da67124`](https://github.com/rabbitmq/rabbitmq-server/commit/85da67124d789ad8b9c23f70d419ef67702263fc))
 * Ensure resources are cleaned up ([`dc2a0ab47`](https://github.com/rabbitmq/rabbitmq-server/commit/dc2a0ab4712a5ecf821b7d19cb5277d860343729))
+* rabbit_fifo: cancel should not remove single active consumer ([`449281873`](https://github.com/rabbitmq/rabbitmq-server/commit/44928187312c9ffaaa272a4daa85211b4d400e34))
+* rabbit_fifo: change single active consumer on noconnection ([`3b0adfda4`](https://github.com/rabbitmq/rabbitmq-server/commit/3b0adfda40edf59496ff9f6d994a11c27971a3f5))
 * Less aggressive locking for bindings add/reomve. ([`e494ea4b2`](https://github.com/rabbitmq/rabbitmq-server/commit/e494ea4b20b2a02e217bf0549c27e9a47caa4643))
 * These tests use CT now ([`4fd34a4a0`](https://github.com/rabbitmq/rabbitmq-server/commit/4fd34a4a05e926a016bf31a1f2e496aa6a172d13))
 * Naming ([`6101e3573`](https://github.com/rabbitmq/rabbitmq-server/commit/6101e3573ebe68b8c48bf3e9eba69979b844063a))
@@ -674,9 +684,19 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_fifo_prop_SUITE: `fake_pid` was removed ([`b5b8ecd2e`](https://github.com/rabbitmq/rabbitmq-server/commit/b5b8ecd2e62d96ec9c5da40f4848ab63c0280e4b))
+* Remove a helper test erlc considers unused, per discussion with @kjnilsson ([`933c176c9`](https://github.com/rabbitmq/rabbitmq-server/commit/933c176c95be6cec082389b501787797690f51ba))
+* Feature flags: Handle plugins' feature flags only present on some nodes ([`564bca6b6`](https://github.com/rabbitmq/rabbitmq-server/commit/564bca6b67e7d4a9f15d343e19fe41e7ec1787c5))
+* rabbit_ff_extra: Honor the `UseColors` flag ([`8fa76df35`](https://github.com/rabbitmq/rabbitmq-server/commit/8fa76df354eb0156af232453cfcefd4087b63b81))
+* Makefile: Add `feature_flags_SUITE` to the slow testsuites ([`58b26d291`](https://github.com/rabbitmq/rabbitmq-server/commit/58b26d291019b46b581ec1aeb76da2bff4042635))
+* Emit inactive when no consumer can be activated ([`c806b07a4`](https://github.com/rabbitmq/rabbitmq-server/commit/c806b07a48ef79b08c54e26a20b41df4b9697e38))
+* Tweak qourum queue tick interval for tests ([`ec7f0188e`](https://github.com/rabbitmq/rabbitmq-server/commit/ec7f0188e86e7588b0cd99a9744c2ebad33fa682))
+* Ensure waiting consumers can receive credit ([`1485ca841`](https://github.com/rabbitmq/rabbitmq-server/commit/1485ca841451c50e05674fe90aa9763820464706))
 * rabbit_fifo_SUITE: Fix include of `rabbit_fifo.hrl` ([`be587ad38`](https://github.com/rabbitmq/rabbitmq-server/commit/be587ad38fd9ac276e7ae9f4ceda12af004d9806))
 * Handle error triples, improve logging ([`85da67124`](https://github.com/rabbitmq/rabbitmq-server/commit/85da67124d789ad8b9c23f70d419ef67702263fc))
 * Ensure resources are cleaned up ([`dc2a0ab47`](https://github.com/rabbitmq/rabbitmq-server/commit/dc2a0ab4712a5ecf821b7d19cb5277d860343729))
+* rabbit_fifo: cancel should not remove single active consumer ([`449281873`](https://github.com/rabbitmq/rabbitmq-server/commit/44928187312c9ffaaa272a4daa85211b4d400e34))
+* rabbit_fifo: change single active consumer on noconnection ([`3b0adfda4`](https://github.com/rabbitmq/rabbitmq-server/commit/3b0adfda40edf59496ff9f6d994a11c27971a3f5))
 * Less aggressive locking for bindings add/reomve. ([`e494ea4b2`](https://github.com/rabbitmq/rabbitmq-server/commit/e494ea4b20b2a02e217bf0549c27e9a47caa4643))
 * These tests use CT now ([`4fd34a4a0`](https://github.com/rabbitmq/rabbitmq-server/commit/4fd34a4a05e926a016bf31a1f2e496aa6a172d13))
 * Naming ([`6101e3573`](https://github.com/rabbitmq/rabbitmq-server/commit/6101e3573ebe68b8c48bf3e9eba69979b844063a))
