@@ -388,6 +388,7 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Format {terminated_by, Name} status for queues. ([`01f1b1c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/01f1b1c25447f271904082694544ba3b66b011a4))
 * Update rabbitmq-components.mk ([`8e7e0f6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8e7e0f64a62075a631dde02c0239ba69fafabfc9))
 * rabbit_mgmt_data_compat: New `fill_consumer_active_fields()` function ([`bf95c15`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bf95c15eb9d3b1446498f1cb96608601cad90802))
 * rabbit_mgmt_data: Convert several stats to RabbitMQ 3.7.x format if needed ([`49a11b1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/49a11b1eb1c187aed425dc86b076de0a6133c201))
@@ -397,6 +398,8 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Remove type check ([`02bccbce`](https://github.com/rabbitmq/rabbitmq-management/commit/02bccbcee187e204fa10ce67152cca37f3079efb))
+* Format terminated status for queues as yellow. ([`c11ce360`](https://github.com/rabbitmq/rabbitmq-management/commit/c11ce360d50fbe3d1781b6005e27c320ea2681f0))
 * Change stats merge function to concatenat strings ([`4a770520`](https://github.com/rabbitmq/rabbitmq-management/commit/4a770520d3d3cf3f6f68481e8868bc2c34570681))
 * Add delivery limit argument ([`d8bc763b`](https://github.com/rabbitmq/rabbitmq-management/commit/d8bc763b8dad3c9c8315e0c3d82d4d1d324d6122))
 * set channel source (as ?MODULE) for the rabbit_channel:handle_method/6 rpc call executed in rabbit_mgmt_util. ([`19607ade`](https://github.com/rabbitmq/rabbitmq-management/commit/19607ade5ccefd272caf60124142cbffc52ddcaf))
@@ -2194,6 +2197,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Format {terminated_by, Name} status for queues. ([`01f1b1c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/01f1b1c25447f271904082694544ba3b66b011a4))
 * Update rabbitmq-components.mk ([`8e7e0f6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8e7e0f64a62075a631dde02c0239ba69fafabfc9))
 * rabbit_mgmt_data_compat: New `fill_consumer_active_fields()` function ([`bf95c15`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bf95c15eb9d3b1446498f1cb96608601cad90802))
 * rabbit_mgmt_data: Convert several stats to RabbitMQ 3.7.x format if needed ([`49a11b1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/49a11b1eb1c187aed425dc86b076de0a6133c201))
@@ -2256,6 +2260,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Remove type check ([`02bccbce`](https://github.com/rabbitmq/rabbitmq-management/commit/02bccbcee187e204fa10ce67152cca37f3079efb))
+* Format terminated status for queues as yellow. ([`c11ce360`](https://github.com/rabbitmq/rabbitmq-management/commit/c11ce360d50fbe3d1781b6005e27c320ea2681f0))
 * Change stats merge function to concatenat strings ([`4a770520`](https://github.com/rabbitmq/rabbitmq-management/commit/4a770520d3d3cf3f6f68481e8868bc2c34570681))
 * Add delivery limit argument ([`d8bc763b`](https://github.com/rabbitmq/rabbitmq-management/commit/d8bc763b8dad3c9c8315e0c3d82d4d1d324d6122))
 * set channel source (as ?MODULE) for the rabbit_channel:handle_method/6 rpc call executed in rabbit_mgmt_util. ([`19607ade`](https://github.com/rabbitmq/rabbitmq-management/commit/19607ade5ccefd272caf60124142cbffc52ddcaf))
