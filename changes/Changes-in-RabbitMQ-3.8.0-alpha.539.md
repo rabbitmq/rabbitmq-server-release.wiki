@@ -398,6 +398,9 @@ Commits since `v3.8.0-beta.2`:
 
 Commits since `v3.8.0-beta.2`:
 
+* Clarify /api/vhost-limits/vhost/name PUT request ([`fce084e8`](https://github.com/rabbitmq/rabbitmq-management/commit/fce084e8ee2adca8d0e3d2ad1de9b20286c1fe27))
+* /api/vhost-limits/{vhost} does not support PUT ([`904b36fe`](https://github.com/rabbitmq/rabbitmq-management/commit/904b36fe1fc6d44a4556deec41fd3809685909a4))
+* rabbitmqadmin: add a missing mandatory parameter to {declare,delete} vhost_limit ([`e0e839c3`](https://github.com/rabbitmq/rabbitmq-management/commit/e0e839c37697f60e45ff329fd3150cf2bad0e44f))
 * Remove type check ([`02bccbce`](https://github.com/rabbitmq/rabbitmq-management/commit/02bccbcee187e204fa10ce67152cca37f3079efb))
 * Format terminated status for queues as yellow. ([`c11ce360`](https://github.com/rabbitmq/rabbitmq-management/commit/c11ce360d50fbe3d1781b6005e27c320ea2681f0))
 * Change stats merge function to concatenat strings ([`4a770520`](https://github.com/rabbitmq/rabbitmq-management/commit/4a770520d3d3cf3f6f68481e8868bc2c34570681))
@@ -2260,6 +2263,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Clarify /api/vhost-limits/vhost/name PUT request ([`fce084e8`](https://github.com/rabbitmq/rabbitmq-management/commit/fce084e8ee2adca8d0e3d2ad1de9b20286c1fe27))
+* /api/vhost-limits/{vhost} does not support PUT ([`904b36fe`](https://github.com/rabbitmq/rabbitmq-management/commit/904b36fe1fc6d44a4556deec41fd3809685909a4))
+* rabbitmqadmin: add a missing mandatory parameter to {declare,delete} vhost_limit ([`e0e839c3`](https://github.com/rabbitmq/rabbitmq-management/commit/e0e839c37697f60e45ff329fd3150cf2bad0e44f))
 * Remove type check ([`02bccbce`](https://github.com/rabbitmq/rabbitmq-management/commit/02bccbcee187e204fa10ce67152cca37f3079efb))
 * Format terminated status for queues as yellow. ([`c11ce360`](https://github.com/rabbitmq/rabbitmq-management/commit/c11ce360d50fbe3d1781b6005e27c320ea2681f0))
 * Change stats merge function to concatenat strings ([`4a770520`](https://github.com/rabbitmq/rabbitmq-management/commit/4a770520d3d3cf3f6f68481e8868bc2c34570681))
