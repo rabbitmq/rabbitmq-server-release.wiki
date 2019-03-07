@@ -1,5 +1,12 @@
 # Changes since RabbitMQ 3.8.0-beta.3
 
+## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
+
+Commits since `v3.8.0-beta.3`:
+
+* Make link sup sup startup idempotent ([`ab6f0b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/ab6f0b9baeb3855633d600644ecf24d0ba5368be))
+* Drive by change: format this message as one line ([`4d57e21`](https://github.com/rabbitmq/rabbitmq-federation/commit/4d57e2196d56602e3413fea8f8f857b9051c7101))
+
 # Changes since RabbitMQ 3.7.0
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -1243,6 +1250,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Make link sup sup startup idempotent ([`ab6f0b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/ab6f0b9baeb3855633d600644ecf24d0ba5368be))
+* Drive by change: format this message as one line ([`4d57e21`](https://github.com/rabbitmq/rabbitmq-federation/commit/4d57e2196d56602e3413fea8f8f857b9051c7101))
 * Wording ([`96710cc`](https://github.com/rabbitmq/rabbitmq-federation/commit/96710cc3e38f3417e86f0d86288f497503e9cdf1))
 * Description for help command. ([`b4292b4`](https://github.com/rabbitmq/rabbitmq-federation/commit/b4292b4b92ed49081346d76e20be98c0947e0ecf))
 * Update rabbitmq-components.mk ([`e1ac96d`](https://github.com/rabbitmq/rabbitmq-federation/commit/e1ac96d76b060ab30733ec98ca8c76895b5c5e45))
