@@ -2,21 +2,38 @@
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.7.13-rc.1`:
+Commits since `v3.7.13-rc.2`:
 
 * Fix rabbit_pbe for OTP-22 ([`2cb748b`](https://github.com/rabbitmq/rabbitmq-common/commit/2cb748b68d4046f6832a9eb72683e2583da86178))
-
-## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
-
-Commits since `v3.7.13-rc.1`:
-
-* Merge pull request #1902 from rabbitmq/rabbitmq-server-1901 ([`a124288c1`](https://github.com/rabbitmq/rabbitmq-server/commit/a124288c12d9687aa995317ce3ad1b2962e67952))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
 Commits since `v3.7.13-rc.2`:
 
 * Add roundtrip to 091 test ([`7a8ee4d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7a8ee4de5c03c71fd90c26316c7c5ede74004dbd))
+
+## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
+
+Commits since `v3.7.13-rc.2`:
+
+* v3.7.x backport ([`9870352`](https://github.com/rabbitmq/rabbitmq-federation/commit/9870352765cfbc894dd2cd1cc241dd082f2a154d))
+* Merge pull request #85 from rabbitmq/mk-idempotent-rabbit_federation_exchange_link_sup_sup ([`fc3bf93`](https://github.com/rabbitmq/rabbitmq-federation/commit/fc3bf939c9a942ceb69d0c63c6c48b5acb67b0a0))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.13-rc.2`:
+
+* Merge pull request #75 from rabbitmq/management_terminated_queue_status ([`9233c31`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9233c317f4020640a7a819d95aadd74bf3012a75))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.13-rc.2`:
+
+* Merge pull request #670 from rabbitmq/rabbitmq-management-666-docs ([`e4ec8457`](https://github.com/rabbitmq/rabbitmq-management/commit/e4ec84571903bad793210b49a7a84240986907a4))
+* Merge pull request #669 from rabbitmq/remove-unused-put-from-vhost-limits-endpoint ([`59110905`](https://github.com/rabbitmq/rabbitmq-management/commit/591109053af23f57210f79e3fa5a0d6a44aa0655))
+* Merge pull request #668 from rabbitmq/rabbitmq-management-667 ([`1807aa12`](https://github.com/rabbitmq/rabbitmq-management/commit/1807aa121c09a8afa1aab1d8177115eb4ef981e0))
+* Merge pull request #664 from rabbitmq/management_terminated_queue_status ([`2abe8c04`](https://github.com/rabbitmq/rabbitmq-management/commit/2abe8c048c4abec60b3d41c66b72cb67e1618f76))
+* Change stats merge function to concatenat strings ([`ac57af55`](https://github.com/rabbitmq/rabbitmq-management/commit/ac57af558f15ff9f8432ae3dba4b51b8c605d118))
 
 # Changes since RabbitMQ 3.7.12
 
@@ -80,6 +97,13 @@ Commits since `v3.7.12`:
 * Bump Spring Boot dependency ([`03172cf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/03172cf2e3d48646152f0b9eb14f66162aaf899f))
 * Pass tags to http backends ([`95a8ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/95a8ae11b7a87b65fcbb8594972cd259a8a78ec8))
 
+## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
+
+Commits since `v3.7.12`:
+
+* v3.7.x backport ([`9870352`](https://github.com/rabbitmq/rabbitmq-federation/commit/9870352765cfbc894dd2cd1cc241dd082f2a154d))
+* Merge pull request #85 from rabbitmq/mk-idempotent-rabbit_federation_exchange_link_sup_sup ([`fc3bf93`](https://github.com/rabbitmq/rabbitmq-federation/commit/fc3bf939c9a942ceb69d0c63c6c48b5acb67b0a0))
+
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
 Commits since `v3.7.12`:
@@ -92,10 +116,21 @@ Commits since `v3.7.12`:
 
 * Merge pull request #70 from rabbitmq/rabbitmq-trust-store-68 ([`b43268d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b43268da49278f2caa287aa6adaba7adbf67518f))
 
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.12`:
+
+* Merge pull request #75 from rabbitmq/management_terminated_queue_status ([`9233c31`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9233c317f4020640a7a819d95aadd74bf3012a75))
+
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.7.12`:
 
+* Merge pull request #670 from rabbitmq/rabbitmq-management-666-docs ([`e4ec8457`](https://github.com/rabbitmq/rabbitmq-management/commit/e4ec84571903bad793210b49a7a84240986907a4))
+* Merge pull request #669 from rabbitmq/remove-unused-put-from-vhost-limits-endpoint ([`59110905`](https://github.com/rabbitmq/rabbitmq-management/commit/591109053af23f57210f79e3fa5a0d6a44aa0655))
+* Merge pull request #668 from rabbitmq/rabbitmq-management-667 ([`1807aa12`](https://github.com/rabbitmq/rabbitmq-management/commit/1807aa121c09a8afa1aab1d8177115eb4ef981e0))
+* Merge pull request #664 from rabbitmq/management_terminated_queue_status ([`2abe8c04`](https://github.com/rabbitmq/rabbitmq-management/commit/2abe8c048c4abec60b3d41c66b72cb67e1618f76))
+* Change stats merge function to concatenat strings ([`ac57af55`](https://github.com/rabbitmq/rabbitmq-management/commit/ac57af558f15ff9f8432ae3dba4b51b8c605d118))
 * set channel source (as ?MODULE) for the rabbit_channel:handle_method/6 rpc call executed in rabbit_mgmt_util. ([`1934e04a`](https://github.com/rabbitmq/rabbitmq-management/commit/1934e04ab880a8a2ac3381086a1d6e3f620a5873))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
