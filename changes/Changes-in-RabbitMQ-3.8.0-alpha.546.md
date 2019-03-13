@@ -1,11 +1,46 @@
 # Changes since RabbitMQ 3.8.0-beta.3
 
+## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
+
+Commits since `v3.8.0-beta.3`:
+
+* URL Cleanup ([`85981f2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/85981f26a17676a4a5345080dd989e4b927c2dd0))
+
+## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
+
+Commits since `v3.8.0-beta.3`:
+
+* URL Cleanup ([`1df76ee`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1df76eef220e4ac44a13013bfe60f9e7613d9557))
+
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
 Commits since `v3.8.0-beta.3`:
 
 * Make link sup sup startup idempotent ([`ab6f0b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/ab6f0b9baeb3855633d600644ecf24d0ba5368be))
 * Drive by change: format this message as one line ([`4d57e21`](https://github.com/rabbitmq/rabbitmq-federation/commit/4d57e2196d56602e3413fea8f8f857b9051c7101))
+
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `v3.8.0-beta.3`:
+
+* URL Cleanup ([`8cd707b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8cd707ba2a772140c45c954a419c5409a003299e))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.8.0-beta.3`:
+
+* Cosmetics ([`7976a92b`](https://github.com/rabbitmq/rabbitmq-management/commit/7976a92b7e5140cabc5774e9de4932f7135c6255))
+* Add some tests for #665 ([`d04f87ab`](https://github.com/rabbitmq/rabbitmq-management/commit/d04f87ab97624294784c11fc21116a0149b75cd2))
+* Update rabbitmqctl(8) man page link ([`20c137cb`](https://github.com/rabbitmq/rabbitmq-management/commit/20c137cb0d17c81fe394269b1bc4da73ce85cbb3))
+* Add some error logging ([`9420834c`](https://github.com/rabbitmq/rabbitmq-management/commit/9420834ce3b4854bf2182a05deea304f45ec196f))
+* file:list_dir does not include directory itself ([`e3530a54`](https://github.com/rabbitmq/rabbitmq-management/commit/e3530a5489b99413b3bf5440c31813c6497f669a))
+* Allow loading definitions from file or directory ([`2ca24e9a`](https://github.com/rabbitmq/rabbitmq-management/commit/2ca24e9a3fd0d5247d6cbaa6ee58eb52005ca654))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.0-beta.3`:
+
+* RPM: Fix service restart after upgrade ([`e0947d3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e0947d3f77154db151222c4fcda29be481c3336b))
 
 # Changes since RabbitMQ 3.7.0
 
@@ -870,6 +905,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* URL Cleanup ([`85981f2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/85981f26a17676a4a5345080dd989e4b927c2dd0))
 * Add roundtrip to 091 test ([`38f8290`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/38f82906b42cf0e73b1c830ff912be00237c010c))
 * Wording ([`761e17f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/761e17fdde5fdd264c0aa0969d085427ba297055))
 * Description for help command ([`927e787`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/927e78760d9113930e7bfe862fd313727e1d9a0f))
@@ -957,6 +993,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* URL Cleanup ([`1df76ee`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1df76eef220e4ac44a13013bfe60f9e7613d9557))
 * README updates ([`e385b33`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e385b3328b9d84c8b158f9fad08a6507351164fa))
 * Post space-separated tags, add tests ([`857daef`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/857daefe575e4c2af6c92c643eeb598d81380b04))
 * Bump Spring Boot dependency ([`9b2460e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b2460ec05ab3dd421979956f302504e6848bdbf))
@@ -1335,6 +1372,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* URL Cleanup ([`8cd707b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8cd707ba2a772140c45c954a419c5409a003299e))
 * Wording ([`cfda5b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cfda5b6f9a28022af9b56ac2bedf186ecec8083f))
 * Description for help command. ([`c293add`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c293add749bf8d5cfb1b07785a71bd55d5c91195))
 * Update rabbitmq-components.mk ([`26173cf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/26173cfd3c021a4ead3d77422c9aaaabee6f588b))
@@ -1748,6 +1786,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Cosmetics ([`7976a92b`](https://github.com/rabbitmq/rabbitmq-management/commit/7976a92b7e5140cabc5774e9de4932f7135c6255))
+* Add some tests for #665 ([`d04f87ab`](https://github.com/rabbitmq/rabbitmq-management/commit/d04f87ab97624294784c11fc21116a0149b75cd2))
+* Update rabbitmqctl(8) man page link ([`20c137cb`](https://github.com/rabbitmq/rabbitmq-management/commit/20c137cb0d17c81fe394269b1bc4da73ce85cbb3))
+* Add some error logging ([`9420834c`](https://github.com/rabbitmq/rabbitmq-management/commit/9420834ce3b4854bf2182a05deea304f45ec196f))
+* file:list_dir does not include directory itself ([`e3530a54`](https://github.com/rabbitmq/rabbitmq-management/commit/e3530a5489b99413b3bf5440c31813c6497f669a))
+* Allow loading definitions from file or directory ([`2ca24e9a`](https://github.com/rabbitmq/rabbitmq-management/commit/2ca24e9a3fd0d5247d6cbaa6ee58eb52005ca654))
 * Clarify /api/vhost-limits/vhost/name PUT request ([`fce084e8`](https://github.com/rabbitmq/rabbitmq-management/commit/fce084e8ee2adca8d0e3d2ad1de9b20286c1fe27))
 * /api/vhost-limits/{vhost} does not support PUT ([`904b36fe`](https://github.com/rabbitmq/rabbitmq-management/commit/904b36fe1fc6d44a4556deec41fd3809685909a4))
 * rabbitmqadmin: add a missing mandatory parameter to {declare,delete} vhost_limit ([`e0e839c3`](https://github.com/rabbitmq/rabbitmq-management/commit/e0e839c37697f60e45ff329fd3150cf2bad0e44f))
@@ -2588,6 +2632,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* RPM: Fix service restart after upgrade ([`e0947d3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e0947d3f77154db151222c4fcda29be481c3336b))
 * Add package changelog entries for 3.8.0-beta.3 ([`a8aa87e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a8aa87e0a018b3f3ba34bc4f9dde4146eded53f5))
 * Add rabbitmq-queues(8) to the list of scripts to install ([`3a366d9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a366d9b0988d7f769168b341e30d3784aa2c55e))
 * Debian, RPM: Don't source `/etc/profile` in the `postinst` script ([`c87cfe8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c87cfe80ab92500107e90ea85381782a11093f2e))
