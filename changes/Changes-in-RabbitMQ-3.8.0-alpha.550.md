@@ -10,6 +10,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Fix snapshot bug in rabbit_fifo ([`c46020f15`](https://github.com/rabbitmq/rabbitmq-server/commit/c46020f15646febe2d32653defa0e94e55ff144a))
 * Simplify further with a macro, suggested by @dumbbell ([`f18fdcecf`](https://github.com/rabbitmq/rabbitmq-server/commit/f18fdcecf9322c446e0082e774decd26100bc956))
 * rabbit_auth_mechanism_amqplain: refactor, improve error message ([`dca81782e`](https://github.com/rabbitmq/rabbitmq-server/commit/dca81782e82189c992afecb99035d3797756147c))
 * Allow shortstr in AMQPlain authentication method ([`5e97011b9`](https://github.com/rabbitmq/rabbitmq-server/commit/5e97011b9869a0ff579290df6e3bf8ab315b5c6e))
@@ -224,6 +225,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Fix snapshot bug in rabbit_fifo ([`c46020f15`](https://github.com/rabbitmq/rabbitmq-server/commit/c46020f15646febe2d32653defa0e94e55ff144a))
 * Simplify further with a macro, suggested by @dumbbell ([`f18fdcecf`](https://github.com/rabbitmq/rabbitmq-server/commit/f18fdcecf9322c446e0082e774decd26100bc956))
 * rabbit_auth_mechanism_amqplain: refactor, improve error message ([`dca81782e`](https://github.com/rabbitmq/rabbitmq-server/commit/dca81782e82189c992afecb99035d3797756147c))
 * Allow shortstr in AMQPlain authentication method ([`5e97011b9`](https://github.com/rabbitmq/rabbitmq-server/commit/5e97011b9869a0ff579290df6e3bf8ab315b5c6e))
