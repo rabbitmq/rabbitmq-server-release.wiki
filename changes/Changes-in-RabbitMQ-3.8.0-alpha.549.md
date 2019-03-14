@@ -1,5 +1,20 @@
 # Changes since RabbitMQ 3.8.0-beta.3
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.8.0-beta.3`:
+
+* Replace use of erl_call with rabbitmqctl ([`3515997`](https://github.com/rabbitmq/rabbitmq-common/commit/3515997267a991f04441f21025e0dd0c2e6ffa5c))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.8.0-beta.3`:
+
+* Simplify further with a macro, suggested by @dumbbell ([`f18fdcecf`](https://github.com/rabbitmq/rabbitmq-server/commit/f18fdcecf9322c446e0082e774decd26100bc956))
+* rabbit_auth_mechanism_amqplain: refactor, improve error message ([`dca81782e`](https://github.com/rabbitmq/rabbitmq-server/commit/dca81782e82189c992afecb99035d3797756147c))
+* Allow shortstr in AMQPlain authentication method ([`5e97011b9`](https://github.com/rabbitmq/rabbitmq-server/commit/5e97011b9869a0ff579290df6e3bf8ab315b5c6e))
+* URL Cleanup ([`92f9678be`](https://github.com/rabbitmq/rabbitmq-server/commit/92f9678be3ccd7aac4533b237ca8ca002762d4a8))
+
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
 Commits since `v3.8.0-beta.3`:
@@ -48,6 +63,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.7.4`:
 
+* Replace use of erl_call with rabbitmqctl ([`3515997`](https://github.com/rabbitmq/rabbitmq-common/commit/3515997267a991f04441f21025e0dd0c2e6ffa5c))
 * rabbit_pretty_stdout: Honor the `UseColors` flag in `*_table()` ([`db7f580`](https://github.com/rabbitmq/rabbitmq-common/commit/db7f580c2b9c9c0460676fc6de3efe328519af3d))
 * rabbitmq-run.mk: Set `$LEAVE_PLUGINS_DISABLED` to start broker without plugins ([`7074b75`](https://github.com/rabbitmq/rabbitmq-common/commit/7074b75291b37a78d939771ab917b701d6be9971))
 * rabbitmq-run.mk: Allow to set `$RABBITMQ_PLUGINS_DIR` when starting a broker ([`88d85ed`](https://github.com/rabbitmq/rabbitmq-common/commit/88d85ed0db95da1ebdf0e8a775a72bb5a35f412c))
@@ -208,6 +224,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Simplify further with a macro, suggested by @dumbbell ([`f18fdcecf`](https://github.com/rabbitmq/rabbitmq-server/commit/f18fdcecf9322c446e0082e774decd26100bc956))
+* rabbit_auth_mechanism_amqplain: refactor, improve error message ([`dca81782e`](https://github.com/rabbitmq/rabbitmq-server/commit/dca81782e82189c992afecb99035d3797756147c))
+* Allow shortstr in AMQPlain authentication method ([`5e97011b9`](https://github.com/rabbitmq/rabbitmq-server/commit/5e97011b9869a0ff579290df6e3bf8ab315b5c6e))
+* URL Cleanup ([`92f9678be`](https://github.com/rabbitmq/rabbitmq-server/commit/92f9678be3ccd7aac4533b237ca8ca002762d4a8))
 * rabbit_fifo_prop_SUITE: `fake_pid` was removed ([`b5b8ecd2e`](https://github.com/rabbitmq/rabbitmq-server/commit/b5b8ecd2e62d96ec9c5da40f4848ab63c0280e4b))
 * Remove a helper test erlc considers unused, per discussion with @kjnilsson ([`933c176c9`](https://github.com/rabbitmq/rabbitmq-server/commit/933c176c95be6cec082389b501787797690f51ba))
 * Feature flags: Handle plugins' feature flags only present on some nodes ([`564bca6b6`](https://github.com/rabbitmq/rabbitmq-server/commit/564bca6b67e7d4a9f15d343e19fe41e7ec1787c5))
