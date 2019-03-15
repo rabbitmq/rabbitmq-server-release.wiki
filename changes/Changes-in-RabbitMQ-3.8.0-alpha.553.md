@@ -96,6 +96,9 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Add a spec for rabbit_federation_util:fail/2 ([`80a37a2`](https://github.com/rabbitmq/rabbitmq-federation/commit/80a37a2afa538defb9ed2138c8a6eac43ed1e289))
+* One less Dialyzer warning ([`cf2c6fd`](https://github.com/rabbitmq/rabbitmq-federation/commit/cf2c6fdee0de3f16b750aae753658c111b888680))
+* Correctly handle already_started case ([`d16441f`](https://github.com/rabbitmq/rabbitmq-federation/commit/d16441ff0d9969f12fd64b1afd17adbce9b8aa91))
 * Update rabbitmq-components.mk ([`3f47289`](https://github.com/rabbitmq/rabbitmq-federation/commit/3f472895e934a5f29abbcdd5b03107ac2db789fe))
 * Update rabbitmq-components.mk ([`53979d6`](https://github.com/rabbitmq/rabbitmq-federation/commit/53979d620c316c3763c1a42e8b9ea978d6cffeed))
 * Make link sup sup startup idempotent ([`ab6f0b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/ab6f0b9baeb3855633d600644ecf24d0ba5368be))
@@ -1571,6 +1574,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Add a spec for rabbit_federation_util:fail/2 ([`80a37a2`](https://github.com/rabbitmq/rabbitmq-federation/commit/80a37a2afa538defb9ed2138c8a6eac43ed1e289))
+* One less Dialyzer warning ([`cf2c6fd`](https://github.com/rabbitmq/rabbitmq-federation/commit/cf2c6fdee0de3f16b750aae753658c111b888680))
+* Correctly handle already_started case ([`d16441f`](https://github.com/rabbitmq/rabbitmq-federation/commit/d16441ff0d9969f12fd64b1afd17adbce9b8aa91))
 * Update rabbitmq-components.mk ([`3f47289`](https://github.com/rabbitmq/rabbitmq-federation/commit/3f472895e934a5f29abbcdd5b03107ac2db789fe))
 * Update rabbitmq-components.mk ([`53979d6`](https://github.com/rabbitmq/rabbitmq-federation/commit/53979d620c316c3763c1a42e8b9ea978d6cffeed))
 * Make link sup sup startup idempotent ([`ab6f0b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/ab6f0b9baeb3855633d600644ecf24d0ba5368be))
