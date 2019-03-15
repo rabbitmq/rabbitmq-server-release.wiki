@@ -56,6 +56,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Update rabbitmq-components.mk ([`a688342`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a68834290a349f265bf67d48421b73c9ec2b1a50))
+* Update rabbitmq-components.mk ([`e8fdf95`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e8fdf955bba18753055a80a1e37d7d4d232e5fd7))
 * RPM: Fix service restart after upgrade ([`e0947d3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e0947d3f77154db151222c4fcda29be481c3336b))
 
 # Changes since RabbitMQ 3.7.0
@@ -2654,6 +2656,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`a688342`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a68834290a349f265bf67d48421b73c9ec2b1a50))
+* Update rabbitmq-components.mk ([`e8fdf95`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e8fdf955bba18753055a80a1e37d7d4d232e5fd7))
 * RPM: Fix service restart after upgrade ([`e0947d3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e0947d3f77154db151222c4fcda29be481c3336b))
 * Add package changelog entries for 3.8.0-beta.3 ([`a8aa87e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a8aa87e0a018b3f3ba34bc4f9dde4146eded53f5))
 * Add rabbitmq-queues(8) to the list of scripts to install ([`3a366d9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a366d9b0988d7f769168b341e30d3784aa2c55e))
