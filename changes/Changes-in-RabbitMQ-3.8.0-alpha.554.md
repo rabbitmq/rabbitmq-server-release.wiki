@@ -12,6 +12,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Type spec: amqqueue:get_policy/1 returns a proplist ([`2f8053da4`](https://github.com/rabbitmq/rabbitmq-server/commit/2f8053da4213e4d4d5df5c2f6dc6871b7054d844))
 * Update rabbitmq-components.mk ([`d2622b4dc`](https://github.com/rabbitmq/rabbitmq-server/commit/d2622b4dc6685d3af1ed08791fd081fcbc61494b))
 * Update rabbitmq-components.mk ([`b214fd5b0`](https://github.com/rabbitmq/rabbitmq-server/commit/b214fd5b0f3fb3688de5ee46ad6a0afdffb4e6c4))
 * Fix snapshot bug in rabbit_fifo ([`c46020f15`](https://github.com/rabbitmq/rabbitmq-server/commit/c46020f15646febe2d32653defa0e94e55ff144a))
@@ -463,6 +464,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Type spec: amqqueue:get_policy/1 returns a proplist ([`2f8053da4`](https://github.com/rabbitmq/rabbitmq-server/commit/2f8053da4213e4d4d5df5c2f6dc6871b7054d844))
 * Update rabbitmq-components.mk ([`d2622b4dc`](https://github.com/rabbitmq/rabbitmq-server/commit/d2622b4dc6685d3af1ed08791fd081fcbc61494b))
 * Update rabbitmq-components.mk ([`b214fd5b0`](https://github.com/rabbitmq/rabbitmq-server/commit/b214fd5b0f3fb3688de5ee46ad6a0afdffb4e6c4))
 * Fix snapshot bug in rabbit_fifo ([`c46020f15`](https://github.com/rabbitmq/rabbitmq-server/commit/c46020f15646febe2d32653defa0e94e55ff144a))
