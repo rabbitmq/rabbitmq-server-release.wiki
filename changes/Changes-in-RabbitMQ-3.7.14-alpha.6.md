@@ -1,5 +1,12 @@
 # Changes since RabbitMQ 3.7.13
 
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.13`:
+
+* Merge branch 'thedrow-patch-1' ([`ff0e7f9e1`](https://github.com/rabbitmq/rabbitmq-server/commit/ff0e7f9e1df72b8d47f6453aae0ac7ae07b3d8d6))
+* Less aggressive locking for bindings add/reomve. ([`650f4aa41`](https://github.com/rabbitmq/rabbitmq-server/commit/650f4aa41983e8545d5238ccf0e060b58d48f889))
+
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
 Commits since `v3.7.13`:
@@ -27,10 +34,19 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Update rabbitmq-components.mk ([`a3399f1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a3399f1cdea3682d7aad795efc960391817808eb))
+* Update rabbitmq-components.mk ([`d4d7b85`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d4d7b8540ab1994a814ec71672346f5e511f201a))
 * Merge pull request #96 from rabbitmq/fix-service-restart-after-upgrade ([`1f1dc03`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1f1dc03b5da1ce845671e5a9d03e3b491920765a))
 
 # Changes since RabbitMQ 3.7.13
 
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.13`:
+
+* Merge branch 'thedrow-patch-1' ([`ff0e7f9e1`](https://github.com/rabbitmq/rabbitmq-server/commit/ff0e7f9e1df72b8d47f6453aae0ac7ae07b3d8d6))
+* Less aggressive locking for bindings add/reomve. ([`650f4aa41`](https://github.com/rabbitmq/rabbitmq-server/commit/650f4aa41983e8545d5238ccf0e060b58d48f889))
+
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
 Commits since `v3.7.13`:
@@ -58,4 +74,6 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Update rabbitmq-components.mk ([`a3399f1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a3399f1cdea3682d7aad795efc960391817808eb))
+* Update rabbitmq-components.mk ([`d4d7b85`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d4d7b8540ab1994a814ec71672346f5e511f201a))
 * Merge pull request #96 from rabbitmq/fix-service-restart-after-upgrade ([`1f1dc03`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1f1dc03b5da1ce845671e5a9d03e3b491920765a))
