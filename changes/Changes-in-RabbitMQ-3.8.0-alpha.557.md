@@ -173,6 +173,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Provide a help description for CLI tools ([`c167e0b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c167e0badbbbdbfebf9ba35710f4987edc42ea03))
 * Update rabbitmq-components.mk ([`8cda084`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8cda0843f09fd58488995a601199b0de167fd7e6))
 * Update rabbitmq-components.mk ([`82f2cba`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/82f2cbabda009f35cd2e95538d8ec05ba5945110))
 
@@ -2035,6 +2036,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Provide a help description for CLI tools ([`c167e0b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c167e0badbbbdbfebf9ba35710f4987edc42ea03))
 * Update rabbitmq-components.mk ([`8cda084`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8cda0843f09fd58488995a601199b0de167fd7e6))
 * Update rabbitmq-components.mk ([`82f2cba`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/82f2cbabda009f35cd2e95538d8ec05ba5945110))
 * Format {terminated_by, Name} status for queues. ([`01f1b1c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/01f1b1c25447f271904082694544ba3b66b011a4))
