@@ -186,6 +186,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Merge pull request #683 from velimir/upstream-uris ([`f0cd4e1a`](https://github.com/rabbitmq/rabbitmq-management/commit/f0cd4e1ae40ad9bdae50cdff34de9c2391a2463d))
 * Merge pull request #673 from spring-operator/polish-urls-remaining-master ([`a7b54919`](https://github.com/rabbitmq/rabbitmq-management/commit/a7b54919a97139a328f1438aeea572c8a7dc76de))
 * Update rabbitmq-components.mk ([`c5f94c84`](https://github.com/rabbitmq/rabbitmq-management/commit/c5f94c841595037207599f06c88bd82e9e7a3505))
 * Update rabbitmq-components.mk ([`0b623800`](https://github.com/rabbitmq/rabbitmq-management/commit/0b623800ac7ba31dd0ca46dce90bd7e6815e1e65))
@@ -491,6 +492,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Merge pull request #683 from velimir/upstream-uris ([`f0cd4e1a`](https://github.com/rabbitmq/rabbitmq-management/commit/f0cd4e1ae40ad9bdae50cdff34de9c2391a2463d))
 * Merge pull request #673 from spring-operator/polish-urls-remaining-master ([`a7b54919`](https://github.com/rabbitmq/rabbitmq-management/commit/a7b54919a97139a328f1438aeea572c8a7dc76de))
 * Update rabbitmq-components.mk ([`c5f94c84`](https://github.com/rabbitmq/rabbitmq-management/commit/c5f94c841595037207599f06c88bd82e9e7a3505))
 * Update rabbitmq-components.mk ([`0b623800`](https://github.com/rabbitmq/rabbitmq-management/commit/0b623800ac7ba31dd0ca46dce90bd7e6815e1e65))
