@@ -4,6 +4,7 @@
 
 Commits since `v3.7.13`:
 
+* rabbitmq-hexpm.mk: Always download the latest hexpm-cli ([`3ad8387`](https://github.com/rabbitmq/rabbitmq-common/commit/3ad838776648c6d51649b86d9036b95b6d8af4a1))
 * Update test expectations to match the change in f598196bc148797b3e0a13e28bd7f58a3997bc76 ([`fba932c`](https://github.com/rabbitmq/rabbitmq-common/commit/fba932c5a60258a13b6c745665bac6afb667b3f3))
 * Merge pull request #309 from spring-operator/polish-urls-remaining-master ([`89a0a18`](https://github.com/rabbitmq/rabbitmq-common/commit/89a0a185658f5a021b615674ffd97f41f1f196ea))
 * rabbitmq-hexpm.mk: Switch to hexpm-cli 0.3.0 ([`4d6c8c7`](https://github.com/rabbitmq/rabbitmq-common/commit/4d6c8c75ec5baac33543e7090a60b55e208a76f9))
@@ -310,6 +311,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* rabbitmq-hexpm.mk: Always download the latest hexpm-cli ([`3ad8387`](https://github.com/rabbitmq/rabbitmq-common/commit/3ad838776648c6d51649b86d9036b95b6d8af4a1))
 * Update test expectations to match the change in f598196bc148797b3e0a13e28bd7f58a3997bc76 ([`fba932c`](https://github.com/rabbitmq/rabbitmq-common/commit/fba932c5a60258a13b6c745665bac6afb667b3f3))
 * Merge pull request #309 from spring-operator/polish-urls-remaining-master ([`89a0a18`](https://github.com/rabbitmq/rabbitmq-common/commit/89a0a185658f5a021b615674ffd97f41f1f196ea))
 * rabbitmq-hexpm.mk: Switch to hexpm-cli 0.3.0 ([`4d6c8c7`](https://github.com/rabbitmq/rabbitmq-common/commit/4d6c8c75ec5baac33543e7090a60b55e208a76f9))
