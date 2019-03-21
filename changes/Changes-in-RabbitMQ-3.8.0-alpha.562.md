@@ -239,6 +239,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* allow uri with credentials formatter to accept multiple uris ([`a9ab603e`](https://github.com/rabbitmq/rabbitmq-management/commit/a9ab603e461245d03f81a2049c62785610445979))
 * URL Cleanup ([`4d27ab2d`](https://github.com/rabbitmq/rabbitmq-management/commit/4d27ab2dcfaa35753160d4e980befaef0d39be2e))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`85a34b75`](https://github.com/rabbitmq/rabbitmq-management/commit/85a34b75b7af67c624b56d2b06639c8ea3c38c9c))
 * Update rabbitmq-components.mk ([`ab84a472`](https://github.com/rabbitmq/rabbitmq-management/commit/ab84a47277dd086e93d898a54beea8367cde0461))
@@ -2246,6 +2247,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* allow uri with credentials formatter to accept multiple uris ([`a9ab603e`](https://github.com/rabbitmq/rabbitmq-management/commit/a9ab603e461245d03f81a2049c62785610445979))
 * URL Cleanup ([`4d27ab2d`](https://github.com/rabbitmq/rabbitmq-management/commit/4d27ab2dcfaa35753160d4e980befaef0d39be2e))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`85a34b75`](https://github.com/rabbitmq/rabbitmq-management/commit/85a34b75b7af67c624b56d2b06639c8ea3c38c9c))
 * Update rabbitmq-components.mk ([`ab84a472`](https://github.com/rabbitmq/rabbitmq-management/commit/ab84a47277dd086e93d898a54beea8367cde0461))
