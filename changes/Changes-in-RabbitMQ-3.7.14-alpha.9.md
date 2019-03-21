@@ -4,6 +4,9 @@
 
 Commits since `v3.7.13`:
 
+* Update test expectations to match the change in f598196bc148797b3e0a13e28bd7f58a3997bc76 ([`fba932c`](https://github.com/rabbitmq/rabbitmq-common/commit/fba932c5a60258a13b6c745665bac6afb667b3f3))
+* Merge pull request #309 from spring-operator/polish-urls-remaining-master ([`89a0a18`](https://github.com/rabbitmq/rabbitmq-common/commit/89a0a185658f5a021b615674ffd97f41f1f196ea))
+* rabbitmq-hexpm.mk: Switch to hexpm-cli 0.3.0 ([`4d6c8c7`](https://github.com/rabbitmq/rabbitmq-common/commit/4d6c8c75ec5baac33543e7090a60b55e208a76f9))
 * Recon 2.4.0 ([`11f0c81`](https://github.com/rabbitmq/rabbitmq-common/commit/11f0c817e8f2d962ba2b28c35983022b6d72ac42))
 * Lager 3.6.9 ([`da8c4f9`](https://github.com/rabbitmq/rabbitmq-common/commit/da8c4f911ffe74a3c82cbac0d9b4ae2b71fe0989))
 
@@ -11,6 +14,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Merge pull request #1949 from spring-operator/polish-urls-remaining-master ([`2f5ef79ef`](https://github.com/rabbitmq/rabbitmq-server/commit/2f5ef79effb1b3ca7a64f0fdf8b8c04c38ed00c9))
 * Merge pull request #1913 from rabbitmq/rabbitmq-server-1869 ([`3ab71e2e6`](https://github.com/rabbitmq/rabbitmq-server/commit/3ab71e2e6af99186eb4b8fa9cb0477a61ba5e104))
 * Merge pull request #1912 from rabbitmq/bump-lager-high-watermark-if-level-is-debug ([`4e062c01f`](https://github.com/rabbitmq/rabbitmq-server/commit/4e062c01f20e699a722fad85bc20348a7dea245c))
 * Update rabbitmq-components.mk ([`9144a8ba5`](https://github.com/rabbitmq/rabbitmq-server/commit/9144a8ba5a11f0bea3e9e3af332135dd6284319c))
@@ -36,6 +40,8 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Additional help content for CLI command ([`e262503`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e262503f854b186cdb396eb5429a52e8c2ae73a8))
+* URL Cleanup ([`fe35531`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fe3553126629b21887e1438ce4112fe17244cd59))
 * Update rabbitmq-components.mk ([`b5be4bc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b5be4bcfd1c20bf7746bb5bcb60f9f8bd486a35b))
 * Update rabbitmq-components.mk ([`6d4cda1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6d4cda185b53c5264ba4d53051db6546b0fde15e))
 * URL Cleanup ([`99ea04c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/99ea04cc92c9679f6bcf6c23e854532672a5a3d9))
@@ -87,6 +93,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Help section improvements for CLI commands ([`6fba7b7`](https://github.com/rabbitmq/rabbitmq-federation/commit/6fba7b7d92e35515da3747f5f53e06803af2a4fd))
 * Add a spec for rabbit_federation_util:fail/2 ([`86ce549`](https://github.com/rabbitmq/rabbitmq-federation/commit/86ce5493be62c430d12e3f8a9b1808fd43a0d398))
 * One less Dialyzer warning ([`545fde7`](https://github.com/rabbitmq/rabbitmq-federation/commit/545fde7c1b9e4fb107782816af42bc485bcff52c))
 * Merge pull request #87 from rabbitmq/lrb-fix-already_started ([`37a388f`](https://github.com/rabbitmq/rabbitmq-federation/commit/37a388f1d6ba3c9d68bcd94b20d977653b7a1989))
@@ -104,6 +111,8 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Additional help content for CLI command ([`0c4a594`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0c4a594e4e69a0f4330d291c663d25633d13dada))
+* Handle 21.3 tls_alert error format. ([`c818072`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c818072ceca06c48a2c6fbac60195efeb1a3f784))
 * URL Cleanup ([`29ae3a3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/29ae3a37942afc07f75f0f4d9e6be4dd64292bd2))
 * Update rabbitmq-components.mk ([`b832e6e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b832e6e538900b5bd592fdf572725a9849ccd8b9))
 * Update rabbitmq-components.mk ([`386e936`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/386e936d3308112b75841abd26b21eddd228434b))
@@ -134,6 +143,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Additional help content for CLI commands ([`3ccfccd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3ccfccd5ddfc043a6fb5f8bfa7049eea067776ba))
 * Update rabbitmq-components.mk ([`37940a5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/37940a55a965b52514d14f0f981cf34e67855d30))
 * Update rabbitmq-components.mk ([`92c8fb8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/92c8fb85109e3ced232e73236fa44b87d8e2e831))
 
@@ -141,6 +151,8 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Additional help content for CLI command ([`fbbfd84`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fbbfd8423c43ecd3101d5cd3c6d247ad15ec9301))
+* Handle 21.3 tls_alert error format. ([`4f97b91`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4f97b91d2d90052ffc3e199850805979ec16ee3d))
 * Update rabbitmq-components.mk ([`064e054`](https://github.com/rabbitmq/rabbitmq-stomp/commit/064e054c868db65cdb1d4ef4a808536cdf7058e0))
 * Update rabbitmq-components.mk ([`0ce9ba3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0ce9ba340adea738da97a8cb63bd2ad984255f3e))
 
@@ -148,6 +160,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Handle OTP-21.3 TLS errors. ([`183f47f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/183f47f6928c19427ccc4d82d2de60ecc59a6eb9))
 * Update rabbitmq-components.mk ([`0a4f7aa`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0a4f7aa6f39f9f8981ef97ea1e10ed49bbe5ca95))
 * Update rabbitmq-components.mk ([`f058ab8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f058ab84a73f0a916feae316818b0e8c96e2202e))
 
@@ -155,6 +168,9 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* URL Cleanup ([`3bbe27c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3bbe27cf09359c3c3c859e35f3763cb9a30b98ed))
+* Use HTTP in this test, references 9591e227e45e8c98b60e770af1d0bcc16b391414 ([`778ef95`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/778ef95ea97f083cd0b83137c8e88149750b73d5))
+* Merge pull request #37 from spring-operator/polish-urls-remaining-master ([`dd9d670`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd9d6707bdb77be449c90f5f7fe21ef10147ee03))
 * Update rabbitmq-components.mk ([`b5c1a76`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b5c1a76a767d2a167282fbfcf8e0d7f4ceeccc5c))
 * Update rabbitmq-components.mk ([`f613bb6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f613bb6da13aec37645581195973ce11c48d9b9e))
 
@@ -162,6 +178,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Provide a help description for CLI tools ([`2e53025`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2e5302565c7f12af3952f3152d623681b204e831))
 * Update rabbitmq-components.mk ([`fc5143d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fc5143db78fc2238528e49fe64c122fe718210c0))
 * Update rabbitmq-components.mk ([`1e5c0f8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1e5c0f85a2e5b1f600f17239d6eaf34a30523dc3))
 
@@ -169,6 +186,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Merge pull request #673 from spring-operator/polish-urls-remaining-master ([`a7b54919`](https://github.com/rabbitmq/rabbitmq-management/commit/a7b54919a97139a328f1438aeea572c8a7dc76de))
 * Update rabbitmq-components.mk ([`c5f94c84`](https://github.com/rabbitmq/rabbitmq-management/commit/c5f94c841595037207599f06c88bd82e9e7a3505))
 * Update rabbitmq-components.mk ([`0b623800`](https://github.com/rabbitmq/rabbitmq-management/commit/0b623800ac7ba31dd0ca46dce90bd7e6815e1e65))
 * Cosmetics ([`2182747d`](https://github.com/rabbitmq/rabbitmq-management/commit/2182747d930c424af856913d3bfb12b995c97ef8))
@@ -238,6 +256,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Rename some types to make it build on 21.3. ([`82b00ea`](https://github.com/rabbitmq/rabbitmq-aws/commit/82b00ea999d73e53083eacdde325b15abd09690f))
 * Update rabbitmq-components.mk ([`32dc878`](https://github.com/rabbitmq/rabbitmq-aws/commit/32dc878d194ee63ec223ddee71d6ce2b995860eb))
 * Update rabbitmq-components.mk ([`430c1a2`](https://github.com/rabbitmq/rabbitmq-aws/commit/430c1a287b0190060e67817b413da4d97a30e96b))
 
@@ -290,6 +309,9 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Update test expectations to match the change in f598196bc148797b3e0a13e28bd7f58a3997bc76 ([`fba932c`](https://github.com/rabbitmq/rabbitmq-common/commit/fba932c5a60258a13b6c745665bac6afb667b3f3))
+* Merge pull request #309 from spring-operator/polish-urls-remaining-master ([`89a0a18`](https://github.com/rabbitmq/rabbitmq-common/commit/89a0a185658f5a021b615674ffd97f41f1f196ea))
+* rabbitmq-hexpm.mk: Switch to hexpm-cli 0.3.0 ([`4d6c8c7`](https://github.com/rabbitmq/rabbitmq-common/commit/4d6c8c75ec5baac33543e7090a60b55e208a76f9))
 * Recon 2.4.0 ([`11f0c81`](https://github.com/rabbitmq/rabbitmq-common/commit/11f0c817e8f2d962ba2b28c35983022b6d72ac42))
 * Lager 3.6.9 ([`da8c4f9`](https://github.com/rabbitmq/rabbitmq-common/commit/da8c4f911ffe74a3c82cbac0d9b4ae2b71fe0989))
 
@@ -297,6 +319,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Merge pull request #1949 from spring-operator/polish-urls-remaining-master ([`2f5ef79ef`](https://github.com/rabbitmq/rabbitmq-server/commit/2f5ef79effb1b3ca7a64f0fdf8b8c04c38ed00c9))
 * Merge pull request #1913 from rabbitmq/rabbitmq-server-1869 ([`3ab71e2e6`](https://github.com/rabbitmq/rabbitmq-server/commit/3ab71e2e6af99186eb4b8fa9cb0477a61ba5e104))
 * Merge pull request #1912 from rabbitmq/bump-lager-high-watermark-if-level-is-debug ([`4e062c01f`](https://github.com/rabbitmq/rabbitmq-server/commit/4e062c01f20e699a722fad85bc20348a7dea245c))
 * Update rabbitmq-components.mk ([`9144a8ba5`](https://github.com/rabbitmq/rabbitmq-server/commit/9144a8ba5a11f0bea3e9e3af332135dd6284319c))
@@ -322,6 +345,8 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Additional help content for CLI command ([`e262503`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e262503f854b186cdb396eb5429a52e8c2ae73a8))
+* URL Cleanup ([`fe35531`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fe3553126629b21887e1438ce4112fe17244cd59))
 * Update rabbitmq-components.mk ([`b5be4bc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b5be4bcfd1c20bf7746bb5bcb60f9f8bd486a35b))
 * Update rabbitmq-components.mk ([`6d4cda1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6d4cda185b53c5264ba4d53051db6546b0fde15e))
 * URL Cleanup ([`99ea04c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/99ea04cc92c9679f6bcf6c23e854532672a5a3d9))
@@ -373,6 +398,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Help section improvements for CLI commands ([`6fba7b7`](https://github.com/rabbitmq/rabbitmq-federation/commit/6fba7b7d92e35515da3747f5f53e06803af2a4fd))
 * Add a spec for rabbit_federation_util:fail/2 ([`86ce549`](https://github.com/rabbitmq/rabbitmq-federation/commit/86ce5493be62c430d12e3f8a9b1808fd43a0d398))
 * One less Dialyzer warning ([`545fde7`](https://github.com/rabbitmq/rabbitmq-federation/commit/545fde7c1b9e4fb107782816af42bc485bcff52c))
 * Merge pull request #87 from rabbitmq/lrb-fix-already_started ([`37a388f`](https://github.com/rabbitmq/rabbitmq-federation/commit/37a388f1d6ba3c9d68bcd94b20d977653b7a1989))
@@ -390,6 +416,8 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Additional help content for CLI command ([`0c4a594`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0c4a594e4e69a0f4330d291c663d25633d13dada))
+* Handle 21.3 tls_alert error format. ([`c818072`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c818072ceca06c48a2c6fbac60195efeb1a3f784))
 * URL Cleanup ([`29ae3a3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/29ae3a37942afc07f75f0f4d9e6be4dd64292bd2))
 * Update rabbitmq-components.mk ([`b832e6e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b832e6e538900b5bd592fdf572725a9849ccd8b9))
 * Update rabbitmq-components.mk ([`386e936`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/386e936d3308112b75841abd26b21eddd228434b))
@@ -420,6 +448,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Additional help content for CLI commands ([`3ccfccd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3ccfccd5ddfc043a6fb5f8bfa7049eea067776ba))
 * Update rabbitmq-components.mk ([`37940a5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/37940a55a965b52514d14f0f981cf34e67855d30))
 * Update rabbitmq-components.mk ([`92c8fb8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/92c8fb85109e3ced232e73236fa44b87d8e2e831))
 
@@ -427,6 +456,8 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Additional help content for CLI command ([`fbbfd84`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fbbfd8423c43ecd3101d5cd3c6d247ad15ec9301))
+* Handle 21.3 tls_alert error format. ([`4f97b91`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4f97b91d2d90052ffc3e199850805979ec16ee3d))
 * Update rabbitmq-components.mk ([`064e054`](https://github.com/rabbitmq/rabbitmq-stomp/commit/064e054c868db65cdb1d4ef4a808536cdf7058e0))
 * Update rabbitmq-components.mk ([`0ce9ba3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0ce9ba340adea738da97a8cb63bd2ad984255f3e))
 
@@ -434,6 +465,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Handle OTP-21.3 TLS errors. ([`183f47f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/183f47f6928c19427ccc4d82d2de60ecc59a6eb9))
 * Update rabbitmq-components.mk ([`0a4f7aa`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0a4f7aa6f39f9f8981ef97ea1e10ed49bbe5ca95))
 * Update rabbitmq-components.mk ([`f058ab8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f058ab84a73f0a916feae316818b0e8c96e2202e))
 
@@ -441,6 +473,9 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* URL Cleanup ([`3bbe27c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3bbe27cf09359c3c3c859e35f3763cb9a30b98ed))
+* Use HTTP in this test, references 9591e227e45e8c98b60e770af1d0bcc16b391414 ([`778ef95`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/778ef95ea97f083cd0b83137c8e88149750b73d5))
+* Merge pull request #37 from spring-operator/polish-urls-remaining-master ([`dd9d670`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd9d6707bdb77be449c90f5f7fe21ef10147ee03))
 * Update rabbitmq-components.mk ([`b5c1a76`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b5c1a76a767d2a167282fbfcf8e0d7f4ceeccc5c))
 * Update rabbitmq-components.mk ([`f613bb6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f613bb6da13aec37645581195973ce11c48d9b9e))
 
@@ -448,6 +483,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Provide a help description for CLI tools ([`2e53025`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2e5302565c7f12af3952f3152d623681b204e831))
 * Update rabbitmq-components.mk ([`fc5143d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fc5143db78fc2238528e49fe64c122fe718210c0))
 * Update rabbitmq-components.mk ([`1e5c0f8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1e5c0f85a2e5b1f600f17239d6eaf34a30523dc3))
 
@@ -455,6 +491,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Merge pull request #673 from spring-operator/polish-urls-remaining-master ([`a7b54919`](https://github.com/rabbitmq/rabbitmq-management/commit/a7b54919a97139a328f1438aeea572c8a7dc76de))
 * Update rabbitmq-components.mk ([`c5f94c84`](https://github.com/rabbitmq/rabbitmq-management/commit/c5f94c841595037207599f06c88bd82e9e7a3505))
 * Update rabbitmq-components.mk ([`0b623800`](https://github.com/rabbitmq/rabbitmq-management/commit/0b623800ac7ba31dd0ca46dce90bd7e6815e1e65))
 * Cosmetics ([`2182747d`](https://github.com/rabbitmq/rabbitmq-management/commit/2182747d930c424af856913d3bfb12b995c97ef8))
@@ -524,6 +561,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Rename some types to make it build on 21.3. ([`82b00ea`](https://github.com/rabbitmq/rabbitmq-aws/commit/82b00ea999d73e53083eacdde325b15abd09690f))
 * Update rabbitmq-components.mk ([`32dc878`](https://github.com/rabbitmq/rabbitmq-aws/commit/32dc878d194ee63ec223ddee71d6ce2b995860eb))
 * Update rabbitmq-components.mk ([`430c1a2`](https://github.com/rabbitmq/rabbitmq-aws/commit/430c1a287b0190060e67817b413da4d97a30e96b))
 
