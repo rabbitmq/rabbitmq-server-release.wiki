@@ -51,6 +51,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* URL Cleanup ([`97e24ce`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/97e24cec149710ca9d64edbcdbedaa7b9b528693))
 * URL Cleanup ([`3fc9422`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3fc94228f1c93008f7210063b8191d62eb825232))
 * Update rabbitmq-components.mk ([`01fb1e1`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/01fb1e10204e7170263e3c5d4a61e3242c096194))
 * Update rabbitmq-components.mk ([`b7e346a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b7e346ab5faf4fee17199ce7694b91458ed5df36))
@@ -125,6 +126,11 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Error message wording ([`29e6db9`](https://github.com/rabbitmq/rabbitmq-federation/commit/29e6db986c319bf990f9261b75100dfdc7bfeda1))
+* Minor test improvements ([`b73915c`](https://github.com/rabbitmq/rabbitmq-federation/commit/b73915ce117726f307c3b8fb0f6ec0b7337c927d))
+* Change regex to pattern ([`5a82a96`](https://github.com/rabbitmq/rabbitmq-federation/commit/5a82a960b4c04848dfe190a99926812d0d48bf06))
+* Implement some tests ([`71cc270`](https://github.com/rabbitmq/rabbitmq-federation/commit/71cc2708c1ef24b5a5d4806ee3e002aa2873eae3))
+* Implement federation-upstream-regex upstream parameter ([`2541a23`](https://github.com/rabbitmq/rabbitmq-federation/commit/2541a23929570f65869f45946863540a669514a8))
 * URL Cleanup ([`0588525`](https://github.com/rabbitmq/rabbitmq-federation/commit/05885252817997d5f051fb20ecc39b3f2d8133c5))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`c9dcf16`](https://github.com/rabbitmq/rabbitmq-federation/commit/c9dcf16e9257ef42209195a54c1337fffe94c27f))
 * Help section improvements for CLI commands ([`f1cd777`](https://github.com/rabbitmq/rabbitmq-federation/commit/f1cd7773a46c03d77eb4bb98c69f6b09ccd061a6))
@@ -241,6 +247,7 @@ Commits since `v3.8.0-beta.3`:
 Commits since `v3.8.0-beta.3`:
 
 * allow uri with credentials formatter to accept multiple uris ([`a9ab603e`](https://github.com/rabbitmq/rabbitmq-management/commit/a9ab603e461245d03f81a2049c62785610445979))
+* URL Cleanup ([`758a2f6f`](https://github.com/rabbitmq/rabbitmq-management/commit/758a2f6fa1c46cab4b5eff21a0cd0a2da5f477fb))
 * URL Cleanup ([`4d27ab2d`](https://github.com/rabbitmq/rabbitmq-management/commit/4d27ab2dcfaa35753160d4e980befaef0d39be2e))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`85a34b75`](https://github.com/rabbitmq/rabbitmq-management/commit/85a34b75b7af67c624b56d2b06639c8ea3c38c9c))
 * Update rabbitmq-components.mk ([`ab84a472`](https://github.com/rabbitmq/rabbitmq-management/commit/ab84a47277dd086e93d898a54beea8367cde0461))
@@ -1227,6 +1234,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* URL Cleanup ([`97e24ce`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/97e24cec149710ca9d64edbcdbedaa7b9b528693))
 * URL Cleanup ([`3fc9422`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3fc94228f1c93008f7210063b8191d62eb825232))
 * Update rabbitmq-components.mk ([`01fb1e1`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/01fb1e10204e7170263e3c5d4a61e3242c096194))
 * Update rabbitmq-components.mk ([`b7e346a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b7e346ab5faf4fee17199ce7694b91458ed5df36))
@@ -1693,6 +1701,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Error message wording ([`29e6db9`](https://github.com/rabbitmq/rabbitmq-federation/commit/29e6db986c319bf990f9261b75100dfdc7bfeda1))
+* Minor test improvements ([`b73915c`](https://github.com/rabbitmq/rabbitmq-federation/commit/b73915ce117726f307c3b8fb0f6ec0b7337c927d))
+* Change regex to pattern ([`5a82a96`](https://github.com/rabbitmq/rabbitmq-federation/commit/5a82a960b4c04848dfe190a99926812d0d48bf06))
+* Implement some tests ([`71cc270`](https://github.com/rabbitmq/rabbitmq-federation/commit/71cc2708c1ef24b5a5d4806ee3e002aa2873eae3))
+* Implement federation-upstream-regex upstream parameter ([`2541a23`](https://github.com/rabbitmq/rabbitmq-federation/commit/2541a23929570f65869f45946863540a669514a8))
 * URL Cleanup ([`0588525`](https://github.com/rabbitmq/rabbitmq-federation/commit/05885252817997d5f051fb20ecc39b3f2d8133c5))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`c9dcf16`](https://github.com/rabbitmq/rabbitmq-federation/commit/c9dcf16e9257ef42209195a54c1337fffe94c27f))
 * Help section improvements for CLI commands ([`f1cd777`](https://github.com/rabbitmq/rabbitmq-federation/commit/f1cd7773a46c03d77eb4bb98c69f6b09ccd061a6))
@@ -2250,6 +2263,7 @@ Commits since `v3.7.0`:
 Commits since `v3.7.4`:
 
 * allow uri with credentials formatter to accept multiple uris ([`a9ab603e`](https://github.com/rabbitmq/rabbitmq-management/commit/a9ab603e461245d03f81a2049c62785610445979))
+* URL Cleanup ([`758a2f6f`](https://github.com/rabbitmq/rabbitmq-management/commit/758a2f6fa1c46cab4b5eff21a0cd0a2da5f477fb))
 * URL Cleanup ([`4d27ab2d`](https://github.com/rabbitmq/rabbitmq-management/commit/4d27ab2dcfaa35753160d4e980befaef0d39be2e))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`85a34b75`](https://github.com/rabbitmq/rabbitmq-management/commit/85a34b75b7af67c624b56d2b06639c8ea3c38c9c))
 * Update rabbitmq-components.mk ([`ab84a472`](https://github.com/rabbitmq/rabbitmq-management/commit/ab84a47277dd086e93d898a54beea8367cde0461))
