@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.3`:
 
+* rabbitmq-hexpm.mk: Always download the latest hexpm-cli ([`2ceacce`](https://github.com/rabbitmq/rabbitmq-common/commit/2ceaccecdcc8c2618e45b83f815d0acc1f9f0b12))
 * Update test expectations to match the change in f598196bc148797b3e0a13e28bd7f58a3997bc76 ([`a03948a`](https://github.com/rabbitmq/rabbitmq-common/commit/a03948a17e52bd8a9ed87d796dafb03a26601559))
 * URL Cleanup ([`f598196`](https://github.com/rabbitmq/rabbitmq-common/commit/f598196bc148797b3e0a13e28bd7f58a3997bc76))
 * Require Erlang 21.3 ([`36af3c1`](https://github.com/rabbitmq/rabbitmq-common/commit/36af3c14170478e74f80a0b5dfad883aca187b7b))
@@ -389,6 +390,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-hexpm.mk: Always download the latest hexpm-cli ([`2ceacce`](https://github.com/rabbitmq/rabbitmq-common/commit/2ceaccecdcc8c2618e45b83f815d0acc1f9f0b12))
 * Update test expectations to match the change in f598196bc148797b3e0a13e28bd7f58a3997bc76 ([`a03948a`](https://github.com/rabbitmq/rabbitmq-common/commit/a03948a17e52bd8a9ed87d796dafb03a26601559))
 * URL Cleanup ([`f598196`](https://github.com/rabbitmq/rabbitmq-common/commit/f598196bc148797b3e0a13e28bd7f58a3997bc76))
 * Require Erlang 21.3 ([`36af3c1`](https://github.com/rabbitmq/rabbitmq-common/commit/36af3c14170478e74f80a0b5dfad883aca187b7b))
