@@ -13,15 +13,9 @@ Commits since `v3.7.13`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.13`:
+Commits since `v3.7.14-rc.1`:
 
-* Merge pull request #1949 from spring-operator/polish-urls-remaining-master ([`2f5ef79ef`](https://github.com/rabbitmq/rabbitmq-server/commit/2f5ef79effb1b3ca7a64f0fdf8b8c04c38ed00c9))
-* Merge pull request #1913 from rabbitmq/rabbitmq-server-1869 ([`3ab71e2e6`](https://github.com/rabbitmq/rabbitmq-server/commit/3ab71e2e6af99186eb4b8fa9cb0477a61ba5e104))
-* Merge pull request #1912 from rabbitmq/bump-lager-high-watermark-if-level-is-debug ([`4e062c01f`](https://github.com/rabbitmq/rabbitmq-server/commit/4e062c01f20e699a722fad85bc20348a7dea245c))
-* Update rabbitmq-components.mk ([`9144a8ba5`](https://github.com/rabbitmq/rabbitmq-server/commit/9144a8ba5a11f0bea3e9e3af332135dd6284319c))
-* Update rabbitmq-components.mk ([`5694639c8`](https://github.com/rabbitmq/rabbitmq-server/commit/5694639c81fdcdb21f9930f43cc056ed31891935))
-* Merge branch 'thedrow-patch-1' ([`ff0e7f9e1`](https://github.com/rabbitmq/rabbitmq-server/commit/ff0e7f9e1df72b8d47f6453aae0ac7ae07b3d8d6))
-* Less aggressive locking for bindings add/reomve. ([`650f4aa41`](https://github.com/rabbitmq/rabbitmq-server/commit/650f4aa41983e8545d5238ccf0e060b58d48f889))
+* URL Cleanup ([`3d27b40be`](https://github.com/rabbitmq/rabbitmq-server/commit/3d27b40be7a96c60a60c814d39fffc60a5ebbde4))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -104,14 +98,9 @@ Commits since `v3.7.13`:
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.7.13`:
+Commits since `v3.7.14-rc.1`:
 
-* Additional help content for CLI command ([`0c4a594`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0c4a594e4e69a0f4330d291c663d25633d13dada))
-* Handle 21.3 tls_alert error format. ([`c818072`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c818072ceca06c48a2c6fbac60195efeb1a3f784))
-* URL Cleanup ([`29ae3a3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/29ae3a37942afc07f75f0f4d9e6be4dd64292bd2))
-* Update rabbitmq-components.mk ([`b832e6e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b832e6e538900b5bd592fdf572725a9849ccd8b9))
-* Update rabbitmq-components.mk ([`386e936`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/386e936d3308112b75841abd26b21eddd228434b))
-* URL Cleanup ([`265d480`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/265d4807943fe0357da6c2bcfa010bcc33913dd4))
+* URL Cleanup ([`696bf6d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/696bf6dc467cfc41400f4fe97006352ee7008913))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
@@ -299,6 +288,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* URL Cleanup ([`3d27b40be`](https://github.com/rabbitmq/rabbitmq-server/commit/3d27b40be7a96c60a60c814d39fffc60a5ebbde4))
 * Merge pull request #1949 from spring-operator/polish-urls-remaining-master ([`2f5ef79ef`](https://github.com/rabbitmq/rabbitmq-server/commit/2f5ef79effb1b3ca7a64f0fdf8b8c04c38ed00c9))
 * Merge pull request #1913 from rabbitmq/rabbitmq-server-1869 ([`3ab71e2e6`](https://github.com/rabbitmq/rabbitmq-server/commit/3ab71e2e6af99186eb4b8fa9cb0477a61ba5e104))
 * Merge pull request #1912 from rabbitmq/bump-lager-high-watermark-if-level-is-debug ([`4e062c01f`](https://github.com/rabbitmq/rabbitmq-server/commit/4e062c01f20e699a722fad85bc20348a7dea245c))
@@ -398,6 +388,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* URL Cleanup ([`696bf6d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/696bf6dc467cfc41400f4fe97006352ee7008913))
 * Additional help content for CLI command ([`0c4a594`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0c4a594e4e69a0f4330d291c663d25633d13dada))
 * Handle 21.3 tls_alert error format. ([`c818072`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c818072ceca06c48a2c6fbac60195efeb1a3f784))
 * URL Cleanup ([`29ae3a3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/29ae3a37942afc07f75f0f4d9e6be4dd64292bd2))
