@@ -18,12 +18,15 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* URL Cleanup ([`81b07f2ee`](https://github.com/rabbitmq/rabbitmq-server/commit/81b07f2eed4daa064b3b793e4fd6f1df52c5c7bd))
 * Quorum queue: make leader repair more defensive ([`58ca7b99a`](https://github.com/rabbitmq/rabbitmq-server/commit/58ca7b99a1092c5b6d73a9263712391eef1b5955))
 * URL Cleanup ([`c5568a9ed`](https://github.com/rabbitmq/rabbitmq-server/commit/c5568a9ed4f4d7e9e2fdfbbe3e1061939a0c3ccd))
 * Travis: use Erlang 21.3 ([`5368ee869`](https://github.com/rabbitmq/rabbitmq-server/commit/5368ee86954d91e8949d55c6ee5e704149ec854b))
 * rabbit_lager: Multiply high watermark on startup as well ([`6653a0cfb`](https://github.com/rabbitmq/rabbitmq-server/commit/6653a0cfbf9d5f99cd3e8e1ac865494279dd577b))
 * Type spec: amqqueue:get_policy/1 returns a proplist ([`2f8053da4`](https://github.com/rabbitmq/rabbitmq-server/commit/2f8053da4213e4d4d5df5c2f6dc6871b7054d844))
+* Explain why last_applied is initialised to -1 ([`6dce82e7c`](https://github.com/rabbitmq/rabbitmq-server/commit/6dce82e7c5847bfb01c380912b4a9d53d0deb9f7))
 * Add queue type to queue listing commands ([`e576234e9`](https://github.com/rabbitmq/rabbitmq-server/commit/e576234e94318f65dbbf2b98257071d42030382f))
+* Resend messages if first messages are lost ([`a81ce662d`](https://github.com/rabbitmq/rabbitmq-server/commit/a81ce662d0c06c15cb7d7d3ebd9aa1c328861768))
 * Update rabbitmq-components.mk ([`d2622b4dc`](https://github.com/rabbitmq/rabbitmq-server/commit/d2622b4dc6685d3af1ed08791fd081fcbc61494b))
 * Update rabbitmq-components.mk ([`b214fd5b0`](https://github.com/rabbitmq/rabbitmq-server/commit/b214fd5b0f3fb3688de5ee46ad6a0afdffb4e6c4))
 * Fix snapshot bug in rabbit_fifo ([`c46020f15`](https://github.com/rabbitmq/rabbitmq-server/commit/c46020f15646febe2d32653defa0e94e55ff144a))
@@ -155,6 +158,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* URL Cleanup ([`0409813`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/040981378fa4750f63004b06e3802632942fb5ac))
 * URL Cleanup ([`d367b61`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d367b61e4c83121a41b8ec3f5131488c3de6bded))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`54d6f76`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/54d6f767675cb96c9561192466ed95ca91774c46))
 * URL Cleanup ([`2fff109`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2fff109a3f6d8530cc35255c982d5412cb3235da))
@@ -566,12 +570,15 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* URL Cleanup ([`81b07f2ee`](https://github.com/rabbitmq/rabbitmq-server/commit/81b07f2eed4daa064b3b793e4fd6f1df52c5c7bd))
 * Quorum queue: make leader repair more defensive ([`58ca7b99a`](https://github.com/rabbitmq/rabbitmq-server/commit/58ca7b99a1092c5b6d73a9263712391eef1b5955))
 * URL Cleanup ([`c5568a9ed`](https://github.com/rabbitmq/rabbitmq-server/commit/c5568a9ed4f4d7e9e2fdfbbe3e1061939a0c3ccd))
 * Travis: use Erlang 21.3 ([`5368ee869`](https://github.com/rabbitmq/rabbitmq-server/commit/5368ee86954d91e8949d55c6ee5e704149ec854b))
 * rabbit_lager: Multiply high watermark on startup as well ([`6653a0cfb`](https://github.com/rabbitmq/rabbitmq-server/commit/6653a0cfbf9d5f99cd3e8e1ac865494279dd577b))
 * Type spec: amqqueue:get_policy/1 returns a proplist ([`2f8053da4`](https://github.com/rabbitmq/rabbitmq-server/commit/2f8053da4213e4d4d5df5c2f6dc6871b7054d844))
+* Explain why last_applied is initialised to -1 ([`6dce82e7c`](https://github.com/rabbitmq/rabbitmq-server/commit/6dce82e7c5847bfb01c380912b4a9d53d0deb9f7))
 * Add queue type to queue listing commands ([`e576234e9`](https://github.com/rabbitmq/rabbitmq-server/commit/e576234e94318f65dbbf2b98257071d42030382f))
+* Resend messages if first messages are lost ([`a81ce662d`](https://github.com/rabbitmq/rabbitmq-server/commit/a81ce662d0c06c15cb7d7d3ebd9aa1c328861768))
 * Update rabbitmq-components.mk ([`d2622b4dc`](https://github.com/rabbitmq/rabbitmq-server/commit/d2622b4dc6685d3af1ed08791fd081fcbc61494b))
 * Update rabbitmq-components.mk ([`b214fd5b0`](https://github.com/rabbitmq/rabbitmq-server/commit/b214fd5b0f3fb3688de5ee46ad6a0afdffb4e6c4))
 * Fix snapshot bug in rabbit_fifo ([`c46020f15`](https://github.com/rabbitmq/rabbitmq-server/commit/c46020f15646febe2d32653defa0e94e55ff144a))
@@ -1803,6 +1810,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* URL Cleanup ([`0409813`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/040981378fa4750f63004b06e3802632942fb5ac))
 * URL Cleanup ([`d367b61`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d367b61e4c83121a41b8ec3f5131488c3de6bded))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`54d6f76`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/54d6f767675cb96c9561192466ed95ca91774c46))
 * URL Cleanup ([`2fff109`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2fff109a3f6d8530cc35255c982d5412cb3235da))
