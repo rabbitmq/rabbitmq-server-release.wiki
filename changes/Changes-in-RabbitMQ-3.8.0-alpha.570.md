@@ -18,6 +18,9 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Pattern match in function heads ([`40a8ca2b7`](https://github.com/rabbitmq/rabbitmq-server/commit/40a8ca2b7a310bf6e6ea89ae35c6319000a2d5d9))
+* Update rabbit_disk_monitor.erl ([`2b0a03a32`](https://github.com/rabbitmq/rabbitmq-server/commit/2b0a03a32854d34fa45303fdbd20150b69cc6591))
+* Debug: Applying patch to disable disk_monitor on the fly by rabbitctl eval.   To disbale:     rabbitmqctl eval 'rabbit_disk_monitor:set_enabled(false).'   To re-enable:     rabbitmqctl eval 'rabbit_disk_monitor:set_enabled(true).' ([`3a490fa84`](https://github.com/rabbitmq/rabbitmq-server/commit/3a490fa848cdc23a53c884f3703d7f0f421200fc))
 * URL Cleanup ([`81b07f2ee`](https://github.com/rabbitmq/rabbitmq-server/commit/81b07f2eed4daa064b3b793e4fd6f1df52c5c7bd))
 * Quorum queue: make leader repair more defensive ([`58ca7b99a`](https://github.com/rabbitmq/rabbitmq-server/commit/58ca7b99a1092c5b6d73a9263712391eef1b5955))
 * URL Cleanup ([`c5568a9ed`](https://github.com/rabbitmq/rabbitmq-server/commit/c5568a9ed4f4d7e9e2fdfbbe3e1061939a0c3ccd))
@@ -570,6 +573,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Pattern match in function heads ([`40a8ca2b7`](https://github.com/rabbitmq/rabbitmq-server/commit/40a8ca2b7a310bf6e6ea89ae35c6319000a2d5d9))
+* Update rabbit_disk_monitor.erl ([`2b0a03a32`](https://github.com/rabbitmq/rabbitmq-server/commit/2b0a03a32854d34fa45303fdbd20150b69cc6591))
+* Debug: Applying patch to disable disk_monitor on the fly by rabbitctl eval.   To disbale:     rabbitmqctl eval 'rabbit_disk_monitor:set_enabled(false).'   To re-enable:     rabbitmqctl eval 'rabbit_disk_monitor:set_enabled(true).' ([`3a490fa84`](https://github.com/rabbitmq/rabbitmq-server/commit/3a490fa848cdc23a53c884f3703d7f0f421200fc))
 * URL Cleanup ([`81b07f2ee`](https://github.com/rabbitmq/rabbitmq-server/commit/81b07f2eed4daa064b3b793e4fd6f1df52c5c7bd))
 * Quorum queue: make leader repair more defensive ([`58ca7b99a`](https://github.com/rabbitmq/rabbitmq-server/commit/58ca7b99a1092c5b6d73a9263712391eef1b5955))
 * URL Cleanup ([`c5568a9ed`](https://github.com/rabbitmq/rabbitmq-server/commit/c5568a9ed4f4d7e9e2fdfbbe3e1061939a0c3ccd))
