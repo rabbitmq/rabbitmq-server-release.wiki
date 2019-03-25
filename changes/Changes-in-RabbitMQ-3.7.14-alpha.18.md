@@ -15,6 +15,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.14-rc.1`:
 
+* Merge branch 'masaki-furuta-toggle_disk_monitor' (cherry picked from commit 6e54d77439e2466ea41f0cbf2fc9600f02467157) ([`b85eec2b5`](https://github.com/rabbitmq/rabbitmq-server/commit/b85eec2b54786e9eb0537768594dcdea40785935))
 * URL Cleanup ([`3d27b40be`](https://github.com/rabbitmq/rabbitmq-server/commit/3d27b40be7a96c60a60c814d39fffc60a5ebbde4))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
@@ -288,6 +289,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Merge branch 'masaki-furuta-toggle_disk_monitor' (cherry picked from commit 6e54d77439e2466ea41f0cbf2fc9600f02467157) ([`b85eec2b5`](https://github.com/rabbitmq/rabbitmq-server/commit/b85eec2b54786e9eb0537768594dcdea40785935))
 * URL Cleanup ([`3d27b40be`](https://github.com/rabbitmq/rabbitmq-server/commit/3d27b40be7a96c60a60c814d39fffc60a5ebbde4))
 * Merge pull request #1949 from spring-operator/polish-urls-remaining-master ([`2f5ef79ef`](https://github.com/rabbitmq/rabbitmq-server/commit/2f5ef79effb1b3ca7a64f0fdf8b8c04c38ed00c9))
 * Merge pull request #1913 from rabbitmq/rabbitmq-server-1869 ([`3ab71e2e6`](https://github.com/rabbitmq/rabbitmq-server/commit/3ab71e2e6af99186eb4b8fa9cb0477a61ba5e104))
