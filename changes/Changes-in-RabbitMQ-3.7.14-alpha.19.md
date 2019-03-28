@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.14-rc.1
+# Changes since RabbitMQ 3.7.14-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -378,6 +378,7 @@ Commits since `v3.7.13`:
 
 Commits since `v3.7.13`:
 
+* Add package changelog entries for 3.7.14-rc.2 ([`947078e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/947078e005dcba7ead358d2e0d2b5777c2352347))
 * Add package changelog entries for 3.7.14-rc.1 ([`93c9772`](https://github.com/rabbitmq/rabbitmq-server-release/commit/93c97728a06b7cc1193ff87286a7696ed3d456a3))
 * Update rabbitmq-components.mk ([`a3399f1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a3399f1cdea3682d7aad795efc960391817808eb))
 * Update rabbitmq-components.mk ([`d4d7b85`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d4d7b8540ab1994a814ec71672346f5e511f201a))
