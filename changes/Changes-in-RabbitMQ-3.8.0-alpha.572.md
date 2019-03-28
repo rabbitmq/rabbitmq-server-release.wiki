@@ -4,10 +4,15 @@
 
 Commits since `v3.8.0-beta.3`:
 
+* Dialyzer: disable no_match for decompose_pid/1 ([`d623532`](https://github.com/rabbitmq/rabbitmq-common/commit/d623532870899d66e9b171713c40dd9c810f72ac))
+* We don't support aes_ctr before OTP-22 ([`5333aa5`](https://github.com/rabbitmq/rabbitmq-common/commit/5333aa561dc96036a7b99f6e7cadee587866149e))
+* gen_server2: don't emit deprecation warnings on OTP 22 ([`dd2d4a4`](https://github.com/rabbitmq/rabbitmq-common/commit/dd2d4a4fd05c7d1f92f07443f7b7cbe54f822d79))
+* Support the NEW_PID_EXT format introduced in OTP-22 ([`c1458ed`](https://github.com/rabbitmq/rabbitmq-common/commit/c1458ed41aa255e203da672c31ab67160cee627f))
 * rabbitmq-hexpm.mk: Always download the latest hexpm-cli ([`2ceacce`](https://github.com/rabbitmq/rabbitmq-common/commit/2ceaccecdcc8c2618e45b83f815d0acc1f9f0b12))
 * Update test expectations to match the change in f598196bc148797b3e0a13e28bd7f58a3997bc76 ([`a03948a`](https://github.com/rabbitmq/rabbitmq-common/commit/a03948a17e52bd8a9ed87d796dafb03a26601559))
 * URL Cleanup ([`f598196`](https://github.com/rabbitmq/rabbitmq-common/commit/f598196bc148797b3e0a13e28bd7f58a3997bc76))
 * Require Erlang 21.3 ([`36af3c1`](https://github.com/rabbitmq/rabbitmq-common/commit/36af3c14170478e74f80a0b5dfad883aca187b7b))
+* Make rabbit_pbe work for OTP-22 ([`16624e3`](https://github.com/rabbitmq/rabbitmq-common/commit/16624e371df3a705a2d32c59e36804c8533ea94a))
 * rabbitmq-hexpm.mk: Switch to hexpm-cli 0.3.0 ([`53d26da`](https://github.com/rabbitmq/rabbitmq-common/commit/53d26daa51985130f344145f7f3c849e60bdeeb6))
 * Revert "rabbitmq-run.mk: Increase lager message rate threshold from 50 to 5000" ([`2dff37d`](https://github.com/rabbitmq/rabbitmq-common/commit/2dff37d37d608658b96255bd257b2dc8ad023411))
 * Recon 2.4.0 ([`cb7742b`](https://github.com/rabbitmq/rabbitmq-common/commit/cb7742bcd34d421d6a76bd6fa74e08e97eadb0ed))
@@ -18,13 +23,18 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Add a no_return() type spec to silence a Dialyzer warning ([`da1807002`](https://github.com/rabbitmq/rabbitmq-server/commit/da1807002385ccfceea5fd0929ee41640ad2c746))
 * Pattern match in function heads ([`40a8ca2b7`](https://github.com/rabbitmq/rabbitmq-server/commit/40a8ca2b7a310bf6e6ea89ae35c6319000a2d5d9))
 * Update rabbit_disk_monitor.erl ([`2b0a03a32`](https://github.com/rabbitmq/rabbitmq-server/commit/2b0a03a32854d34fa45303fdbd20150b69cc6591))
 * Debug: Applying patch to disable disk_monitor on the fly by rabbitctl eval.   To disbale:     rabbitmqctl eval 'rabbit_disk_monitor:set_enabled(false).'   To re-enable:     rabbitmqctl eval 'rabbit_disk_monitor:set_enabled(true).' ([`3a490fa84`](https://github.com/rabbitmq/rabbitmq-server/commit/3a490fa848cdc23a53c884f3703d7f0f421200fc))
+* Disable test that cannot currently pass ([`b1f2b34cc`](https://github.com/rabbitmq/rabbitmq-server/commit/b1f2b34cc6e3bbab08b0055f7213a5cd662e470f))
 * URL Cleanup ([`81b07f2ee`](https://github.com/rabbitmq/rabbitmq-server/commit/81b07f2eed4daa064b3b793e4fd6f1df52c5c7bd))
 * Quorum queue: make leader repair more defensive ([`58ca7b99a`](https://github.com/rabbitmq/rabbitmq-server/commit/58ca7b99a1092c5b6d73a9263712391eef1b5955))
+* rabbit_fifo: propery tests for single active consumer ([`1ff2630ee`](https://github.com/rabbitmq/rabbitmq-server/commit/1ff2630eef3e7ddbc3841a888a05b24cd3c2aff9))
 * URL Cleanup ([`c5568a9ed`](https://github.com/rabbitmq/rabbitmq-server/commit/c5568a9ed4f4d7e9e2fdfbbe3e1061939a0c3ccd))
 * Travis: use Erlang 21.3 ([`5368ee869`](https://github.com/rabbitmq/rabbitmq-server/commit/5368ee86954d91e8949d55c6ee5e704149ec854b))
+* rabbit_fifo: Ensure checkout is performed ([`7d4fcc644`](https://github.com/rabbitmq/rabbitmq-server/commit/7d4fcc644718f749f86b5207dac435d2cccb5664))
+* rabbit_fifo bugfixes ([`568bbd358`](https://github.com/rabbitmq/rabbitmq-server/commit/568bbd358487195ee325e57c8b72ec7a5d7735ea))
 * rabbit_lager: Multiply high watermark on startup as well ([`6653a0cfb`](https://github.com/rabbitmq/rabbitmq-server/commit/6653a0cfbf9d5f99cd3e8e1ac865494279dd577b))
 * Type spec: amqqueue:get_policy/1 returns a proplist ([`2f8053da4`](https://github.com/rabbitmq/rabbitmq-server/commit/2f8053da4213e4d4d5df5c2f6dc6871b7054d844))
 * Explain why last_applied is initialised to -1 ([`6dce82e7c`](https://github.com/rabbitmq/rabbitmq-server/commit/6dce82e7c5847bfb01c380912b4a9d53d0deb9f7))
@@ -66,6 +76,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* CLI commands: provide more information to the new help command ([`6719de6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6719de646a0cd0b937f903b375e6aa297ec91d33))
 * URL Cleanup ([`a39661b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a39661bc1624378f9de34c129696567598103d41))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`8c56aa3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8c56aa390bda92e313ee477c05862a033d82e70d))
 * URL Cleanup ([`a7b688d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a7b688dc66c3e73241d2901541f7a591289d4115))
@@ -132,6 +143,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* CLI commands: provide more information to the new help command ([`127738a`](https://github.com/rabbitmq/rabbitmq-federation/commit/127738a3ed74dda138fc21c0136f55ef9f15a01b))
 * Error message wording ([`29e6db9`](https://github.com/rabbitmq/rabbitmq-federation/commit/29e6db986c319bf990f9261b75100dfdc7bfeda1))
 * Minor test improvements ([`b73915c`](https://github.com/rabbitmq/rabbitmq-federation/commit/b73915ce117726f307c3b8fb0f6ec0b7337c927d))
 * Change regex to pattern ([`5a82a96`](https://github.com/rabbitmq/rabbitmq-federation/commit/5a82a960b4c04848dfe190a99926812d0d48bf06))
@@ -161,6 +173,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* CLI tool: wording ([`0b51750`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0b517505bfea4d6e05f68602e42153e6a9135ec2))
+* CLI commands: provide more information to the new help command ([`28eb857`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/28eb8577e3e47f491b429f09d178a3053fd62f82))
 * URL Cleanup ([`0409813`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/040981378fa4750f63004b06e3802632942fb5ac))
 * URL Cleanup ([`d367b61`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d367b61e4c83121a41b8ec3f5131488c3de6bded))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`54d6f76`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/54d6f767675cb96c9561192466ed95ca91774c46))
@@ -201,6 +215,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* (c) year bump ([`e0e40d6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e0e40d6b9fc97be90746c6d5d587b009ca25545d))
+* CLI commands: provide more information to the new help command ([`947e1c8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/947e1c860f8d9c8f575c752bf033eb46ade8ee4f))
 * URL Cleanup ([`ffd6e79`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ffd6e79f91e2f95b4fc373eceac11e3d0d751297))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`5d52ea2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5d52ea292a472f98dcfc821bce37036602b09689))
 * Wording ([`054189d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/054189dc7c793bbf1e5752b8bdeef0479a8acbb2))
@@ -212,6 +228,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* CLI commands: provide more information to the new help command ([`515841d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/515841dff5f0893819fd1858dac7a07bd2c49253))
 * URL Cleanup ([`a0f15b2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a0f15b252dc9835403137741a8368458af0d92f2))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`695c1c9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/695c1c90c6caddda41f2e88b2244002facfc2402))
 * Additional help content for CLI command ([`885e475`](https://github.com/rabbitmq/rabbitmq-stomp/commit/885e4758471d8ed16c14ff901313f7fe4323fcc9))
@@ -253,6 +270,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Sort the list of exchange types returned by the HTTP API ([`a5f6f002`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f6f0024af338418b5002c6ba1931f7d4b57864))
 * allow uri with credentials formatter to accept multiple uris ([`a9ab603e`](https://github.com/rabbitmq/rabbitmq-management/commit/a9ab603e461245d03f81a2049c62785610445979))
 * URL Cleanup ([`758a2f6f`](https://github.com/rabbitmq/rabbitmq-management/commit/758a2f6fa1c46cab4b5eff21a0cd0a2da5f477fb))
 * URL Cleanup ([`4d27ab2d`](https://github.com/rabbitmq/rabbitmq-management/commit/4d27ab2dcfaa35753160d4e980befaef0d39be2e))
@@ -404,10 +422,15 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.7.4`:
 
+* Dialyzer: disable no_match for decompose_pid/1 ([`d623532`](https://github.com/rabbitmq/rabbitmq-common/commit/d623532870899d66e9b171713c40dd9c810f72ac))
+* We don't support aes_ctr before OTP-22 ([`5333aa5`](https://github.com/rabbitmq/rabbitmq-common/commit/5333aa561dc96036a7b99f6e7cadee587866149e))
+* gen_server2: don't emit deprecation warnings on OTP 22 ([`dd2d4a4`](https://github.com/rabbitmq/rabbitmq-common/commit/dd2d4a4fd05c7d1f92f07443f7b7cbe54f822d79))
+* Support the NEW_PID_EXT format introduced in OTP-22 ([`c1458ed`](https://github.com/rabbitmq/rabbitmq-common/commit/c1458ed41aa255e203da672c31ab67160cee627f))
 * rabbitmq-hexpm.mk: Always download the latest hexpm-cli ([`2ceacce`](https://github.com/rabbitmq/rabbitmq-common/commit/2ceaccecdcc8c2618e45b83f815d0acc1f9f0b12))
 * Update test expectations to match the change in f598196bc148797b3e0a13e28bd7f58a3997bc76 ([`a03948a`](https://github.com/rabbitmq/rabbitmq-common/commit/a03948a17e52bd8a9ed87d796dafb03a26601559))
 * URL Cleanup ([`f598196`](https://github.com/rabbitmq/rabbitmq-common/commit/f598196bc148797b3e0a13e28bd7f58a3997bc76))
 * Require Erlang 21.3 ([`36af3c1`](https://github.com/rabbitmq/rabbitmq-common/commit/36af3c14170478e74f80a0b5dfad883aca187b7b))
+* Make rabbit_pbe work for OTP-22 ([`16624e3`](https://github.com/rabbitmq/rabbitmq-common/commit/16624e371df3a705a2d32c59e36804c8533ea94a))
 * rabbitmq-hexpm.mk: Switch to hexpm-cli 0.3.0 ([`53d26da`](https://github.com/rabbitmq/rabbitmq-common/commit/53d26daa51985130f344145f7f3c849e60bdeeb6))
 * Revert "rabbitmq-run.mk: Increase lager message rate threshold from 50 to 5000" ([`2dff37d`](https://github.com/rabbitmq/rabbitmq-common/commit/2dff37d37d608658b96255bd257b2dc8ad023411))
 * Recon 2.4.0 ([`cb7742b`](https://github.com/rabbitmq/rabbitmq-common/commit/cb7742bcd34d421d6a76bd6fa74e08e97eadb0ed))
@@ -573,13 +596,18 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Add a no_return() type spec to silence a Dialyzer warning ([`da1807002`](https://github.com/rabbitmq/rabbitmq-server/commit/da1807002385ccfceea5fd0929ee41640ad2c746))
 * Pattern match in function heads ([`40a8ca2b7`](https://github.com/rabbitmq/rabbitmq-server/commit/40a8ca2b7a310bf6e6ea89ae35c6319000a2d5d9))
 * Update rabbit_disk_monitor.erl ([`2b0a03a32`](https://github.com/rabbitmq/rabbitmq-server/commit/2b0a03a32854d34fa45303fdbd20150b69cc6591))
 * Debug: Applying patch to disable disk_monitor on the fly by rabbitctl eval.   To disbale:     rabbitmqctl eval 'rabbit_disk_monitor:set_enabled(false).'   To re-enable:     rabbitmqctl eval 'rabbit_disk_monitor:set_enabled(true).' ([`3a490fa84`](https://github.com/rabbitmq/rabbitmq-server/commit/3a490fa848cdc23a53c884f3703d7f0f421200fc))
+* Disable test that cannot currently pass ([`b1f2b34cc`](https://github.com/rabbitmq/rabbitmq-server/commit/b1f2b34cc6e3bbab08b0055f7213a5cd662e470f))
 * URL Cleanup ([`81b07f2ee`](https://github.com/rabbitmq/rabbitmq-server/commit/81b07f2eed4daa064b3b793e4fd6f1df52c5c7bd))
 * Quorum queue: make leader repair more defensive ([`58ca7b99a`](https://github.com/rabbitmq/rabbitmq-server/commit/58ca7b99a1092c5b6d73a9263712391eef1b5955))
+* rabbit_fifo: propery tests for single active consumer ([`1ff2630ee`](https://github.com/rabbitmq/rabbitmq-server/commit/1ff2630eef3e7ddbc3841a888a05b24cd3c2aff9))
 * URL Cleanup ([`c5568a9ed`](https://github.com/rabbitmq/rabbitmq-server/commit/c5568a9ed4f4d7e9e2fdfbbe3e1061939a0c3ccd))
 * Travis: use Erlang 21.3 ([`5368ee869`](https://github.com/rabbitmq/rabbitmq-server/commit/5368ee86954d91e8949d55c6ee5e704149ec854b))
+* rabbit_fifo: Ensure checkout is performed ([`7d4fcc644`](https://github.com/rabbitmq/rabbitmq-server/commit/7d4fcc644718f749f86b5207dac435d2cccb5664))
+* rabbit_fifo bugfixes ([`568bbd358`](https://github.com/rabbitmq/rabbitmq-server/commit/568bbd358487195ee325e57c8b72ec7a5d7735ea))
 * rabbit_lager: Multiply high watermark on startup as well ([`6653a0cfb`](https://github.com/rabbitmq/rabbitmq-server/commit/6653a0cfbf9d5f99cd3e8e1ac865494279dd577b))
 * Type spec: amqqueue:get_policy/1 returns a proplist ([`2f8053da4`](https://github.com/rabbitmq/rabbitmq-server/commit/2f8053da4213e4d4d5df5c2f6dc6871b7054d844))
 * Explain why last_applied is initialised to -1 ([`6dce82e7c`](https://github.com/rabbitmq/rabbitmq-server/commit/6dce82e7c5847bfb01c380912b4a9d53d0deb9f7))
@@ -1303,6 +1331,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* CLI commands: provide more information to the new help command ([`6719de6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6719de646a0cd0b937f903b375e6aa297ec91d33))
 * URL Cleanup ([`a39661b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a39661bc1624378f9de34c129696567598103d41))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`8c56aa3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8c56aa390bda92e313ee477c05862a033d82e70d))
 * URL Cleanup ([`a7b688d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a7b688dc66c3e73241d2901541f7a591289d4115))
@@ -1714,6 +1743,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* CLI commands: provide more information to the new help command ([`127738a`](https://github.com/rabbitmq/rabbitmq-federation/commit/127738a3ed74dda138fc21c0136f55ef9f15a01b))
 * Error message wording ([`29e6db9`](https://github.com/rabbitmq/rabbitmq-federation/commit/29e6db986c319bf990f9261b75100dfdc7bfeda1))
 * Minor test improvements ([`b73915c`](https://github.com/rabbitmq/rabbitmq-federation/commit/b73915ce117726f307c3b8fb0f6ec0b7337c927d))
 * Change regex to pattern ([`5a82a96`](https://github.com/rabbitmq/rabbitmq-federation/commit/5a82a960b4c04848dfe190a99926812d0d48bf06))
@@ -1816,6 +1846,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* CLI tool: wording ([`0b51750`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0b517505bfea4d6e05f68602e42153e6a9135ec2))
+* CLI commands: provide more information to the new help command ([`28eb857`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/28eb8577e3e47f491b429f09d178a3053fd62f82))
 * URL Cleanup ([`0409813`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/040981378fa4750f63004b06e3802632942fb5ac))
 * URL Cleanup ([`d367b61`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d367b61e4c83121a41b8ec3f5131488c3de6bded))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`54d6f76`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/54d6f767675cb96c9561192466ed95ca91774c46))
@@ -1995,6 +2027,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* (c) year bump ([`e0e40d6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e0e40d6b9fc97be90746c6d5d587b009ca25545d))
+* CLI commands: provide more information to the new help command ([`947e1c8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/947e1c860f8d9c8f575c752bf033eb46ade8ee4f))
 * URL Cleanup ([`ffd6e79`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ffd6e79f91e2f95b4fc373eceac11e3d0d751297))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`5d52ea2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5d52ea292a472f98dcfc821bce37036602b09689))
 * Wording ([`054189d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/054189dc7c793bbf1e5752b8bdeef0479a8acbb2))
@@ -2051,6 +2085,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* CLI commands: provide more information to the new help command ([`515841d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/515841dff5f0893819fd1858dac7a07bd2c49253))
 * URL Cleanup ([`a0f15b2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a0f15b252dc9835403137741a8368458af0d92f2))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`695c1c9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/695c1c90c6caddda41f2e88b2244002facfc2402))
 * Additional help content for CLI command ([`885e475`](https://github.com/rabbitmq/rabbitmq-stomp/commit/885e4758471d8ed16c14ff901313f7fe4323fcc9))
@@ -2276,6 +2311,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Sort the list of exchange types returned by the HTTP API ([`a5f6f002`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f6f0024af338418b5002c6ba1931f7d4b57864))
 * allow uri with credentials formatter to accept multiple uris ([`a9ab603e`](https://github.com/rabbitmq/rabbitmq-management/commit/a9ab603e461245d03f81a2049c62785610445979))
 * URL Cleanup ([`758a2f6f`](https://github.com/rabbitmq/rabbitmq-management/commit/758a2f6fa1c46cab4b5eff21a0cd0a2da5f477fb))
 * URL Cleanup ([`4d27ab2d`](https://github.com/rabbitmq/rabbitmq-management/commit/4d27ab2dcfaa35753160d4e980befaef0d39be2e))
