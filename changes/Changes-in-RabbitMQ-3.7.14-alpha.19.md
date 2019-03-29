@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.14-rc.2
+# Changes since RabbitMQ 3.7.14
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -60,7 +60,7 @@ Commits since `v3.7.14-rc.1`:
 
 * URL Cleanup ([`a0de8f1c`](https://github.com/rabbitmq/rabbitmq-management/commit/a0de8f1c6ef1e4e696dd0ede7bb6f0e71f3b56f2))
 
-# Changes since RabbitMQ 3.7.13
+# Changes since RabbitMQ 3.7.14
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -373,13 +373,3 @@ Commits since `v3.7.13`:
 
 * Update rabbitmq-components.mk ([`399e521`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/399e521b312d4254f03b39b25a47a73cb206af7f))
 * Update rabbitmq-components.mk ([`0370e62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0370e629a216dd12ea20be11669f2a845a2e9725))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.13`:
-
-* Add package changelog entries for 3.7.14-rc.2 ([`947078e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/947078e005dcba7ead358d2e0d2b5777c2352347))
-* Add package changelog entries for 3.7.14-rc.1 ([`93c9772`](https://github.com/rabbitmq/rabbitmq-server-release/commit/93c97728a06b7cc1193ff87286a7696ed3d456a3))
-* Update rabbitmq-components.mk ([`a3399f1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a3399f1cdea3682d7aad795efc960391817808eb))
-* Update rabbitmq-components.mk ([`d4d7b85`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d4d7b8540ab1994a814ec71672346f5e511f201a))
-* Merge pull request #96 from rabbitmq/fix-service-restart-after-upgrade ([`1f1dc03`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1f1dc03b5da1ce845671e5a9d03e3b491920765a))
