@@ -412,6 +412,8 @@ Commits since `v3.8.0-beta.3`:
 Commits since `v3.8.0-beta.3`:
 
 * Debian, RPM: Require Erlang 21.3 ([`3bedc70`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3bedc70d927589c9f919ac3ba42d1db61d78c46e))
+* URL Cleanup ([`8bcebe2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8bcebe2185ca7f5d53a9a4bd11f81ee320f92e3d))
+* URL Cleanup ([`19b22db`](https://github.com/rabbitmq/rabbitmq-server-release/commit/19b22db1f48c0e6be0d79033810b4e51bcbdaeb1))
 * Update rabbitmq-components.mk ([`a688342`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a68834290a349f265bf67d48421b73c9ec2b1a50))
 * Update rabbitmq-components.mk ([`e8fdf95`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e8fdf955bba18753055a80a1e37d7d4d232e5fd7))
 * RPM: Fix service restart after upgrade ([`e0947d3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e0947d3f77154db151222c4fcda29be481c3336b))
@@ -3218,6 +3220,8 @@ Commits since `v3.7.0`:
 Commits since `v3.7.0`:
 
 * Debian, RPM: Require Erlang 21.3 ([`3bedc70`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3bedc70d927589c9f919ac3ba42d1db61d78c46e))
+* URL Cleanup ([`8bcebe2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8bcebe2185ca7f5d53a9a4bd11f81ee320f92e3d))
+* URL Cleanup ([`19b22db`](https://github.com/rabbitmq/rabbitmq-server-release/commit/19b22db1f48c0e6be0d79033810b4e51bcbdaeb1))
 * Update rabbitmq-components.mk ([`a688342`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a68834290a349f265bf67d48421b73c9ec2b1a50))
 * Update rabbitmq-components.mk ([`e8fdf95`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e8fdf955bba18753055a80a1e37d7d4d232e5fd7))
 * RPM: Fix service restart after upgrade ([`e0947d3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e0947d3f77154db151222c4fcda29be481c3336b))
