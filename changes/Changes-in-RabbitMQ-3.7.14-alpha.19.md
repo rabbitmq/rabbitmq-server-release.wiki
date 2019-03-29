@@ -60,6 +60,12 @@ Commits since `v3.7.14-rc.1`:
 
 * URL Cleanup ([`a0de8f1c`](https://github.com/rabbitmq/rabbitmq-management/commit/a0de8f1c6ef1e4e696dd0ede7bb6f0e71f3b56f2))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.14`:
+
+* URL Cleanup ([`ef30ac7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ef30ac755fc73ac0d53f2eeb8cbb97fa07318fd0))
+
 # Changes since RabbitMQ 3.7.14
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -373,3 +379,9 @@ Commits since `v3.7.13`:
 
 * Update rabbitmq-components.mk ([`399e521`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/399e521b312d4254f03b39b25a47a73cb206af7f))
 * Update rabbitmq-components.mk ([`0370e62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0370e629a216dd12ea20be11669f2a845a2e9725))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.14`:
+
+* URL Cleanup ([`ef30ac7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ef30ac755fc73ac0d53f2eeb8cbb97fa07318fd0))
