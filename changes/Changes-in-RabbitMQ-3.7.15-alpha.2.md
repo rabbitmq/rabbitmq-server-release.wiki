@@ -2,16 +2,15 @@
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.7.14-rc.1`:
+Commits since `v3.7.14`:
 
-* Dialyzer: disable no_match for decompose_pid/1 ([`3f95259`](https://github.com/rabbitmq/rabbitmq-common/commit/3f952598de850755c51223d9e1fa6335c82950b0))
-* gen_server2: don't emit deprecation warnings on OTP 22 ([`52c9453`](https://github.com/rabbitmq/rabbitmq-common/commit/52c9453f86cc375e75ca16124df55d072caaba7e))
-* Support the NEW_PID_EXT format introduced in OTP-22 ([`557ee86`](https://github.com/rabbitmq/rabbitmq-common/commit/557ee869ec59886a509c3fcfc163c2c3052734e6))
+* vm_memory_monitor: handle KB as well as kB ([`003efe4`](https://github.com/rabbitmq/rabbitmq-common/commit/003efe462991be56baf6796fb82c6282b03625ed))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.14`:
 
+* Merge pull request #1960 from rabbitmq/mnesia_use_ram_schema_on_consistency_check ([`b2734ec9b`](https://github.com/rabbitmq/rabbitmq-server/commit/b2734ec9bbd4eb3739905ed0388126a86f7f63b8))
 * Merge pull request #1963 from rabbitmq/rabbitmq-server-1962 ([`7ac67b43c`](https://github.com/rabbitmq/rabbitmq-server/commit/7ac67b43c2763bec82cdabed45b8d659b48e1231))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
@@ -68,22 +67,15 @@ Commits since `v3.7.14`:
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.7.13`:
+Commits since `v3.7.14`:
 
-* Dialyzer: disable no_match for decompose_pid/1 ([`3f95259`](https://github.com/rabbitmq/rabbitmq-common/commit/3f952598de850755c51223d9e1fa6335c82950b0))
-* gen_server2: don't emit deprecation warnings on OTP 22 ([`52c9453`](https://github.com/rabbitmq/rabbitmq-common/commit/52c9453f86cc375e75ca16124df55d072caaba7e))
-* Support the NEW_PID_EXT format introduced in OTP-22 ([`557ee86`](https://github.com/rabbitmq/rabbitmq-common/commit/557ee869ec59886a509c3fcfc163c2c3052734e6))
-* rabbitmq-hexpm.mk: Always download the latest hexpm-cli ([`3ad8387`](https://github.com/rabbitmq/rabbitmq-common/commit/3ad838776648c6d51649b86d9036b95b6d8af4a1))
-* Update test expectations to match the change in f598196bc148797b3e0a13e28bd7f58a3997bc76 ([`fba932c`](https://github.com/rabbitmq/rabbitmq-common/commit/fba932c5a60258a13b6c745665bac6afb667b3f3))
-* Merge pull request #309 from spring-operator/polish-urls-remaining-master ([`89a0a18`](https://github.com/rabbitmq/rabbitmq-common/commit/89a0a185658f5a021b615674ffd97f41f1f196ea))
-* rabbitmq-hexpm.mk: Switch to hexpm-cli 0.3.0 ([`4d6c8c7`](https://github.com/rabbitmq/rabbitmq-common/commit/4d6c8c75ec5baac33543e7090a60b55e208a76f9))
-* Recon 2.4.0 ([`11f0c81`](https://github.com/rabbitmq/rabbitmq-common/commit/11f0c817e8f2d962ba2b28c35983022b6d72ac42))
-* Lager 3.6.9 ([`da8c4f9`](https://github.com/rabbitmq/rabbitmq-common/commit/da8c4f911ffe74a3c82cbac0d9b4ae2b71fe0989))
+* vm_memory_monitor: handle KB as well as kB ([`003efe4`](https://github.com/rabbitmq/rabbitmq-common/commit/003efe462991be56baf6796fb82c6282b03625ed))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.14`:
 
+* Merge pull request #1960 from rabbitmq/mnesia_use_ram_schema_on_consistency_check ([`b2734ec9b`](https://github.com/rabbitmq/rabbitmq-server/commit/b2734ec9bbd4eb3739905ed0388126a86f7f63b8))
 * Merge pull request #1963 from rabbitmq/rabbitmq-server-1962 ([`7ac67b43c`](https://github.com/rabbitmq/rabbitmq-server/commit/7ac67b43c2763bec82cdabed45b8d659b48e1231))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
