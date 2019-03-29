@@ -23,7 +23,10 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Purge stale node state from quorum queues ([`9dfa931d3`](https://github.com/rabbitmq/rabbitmq-server/commit/9dfa931d3275513da2d63e2913eef94d2c936311))
 * Add a no_return() type spec to silence a Dialyzer warning ([`da1807002`](https://github.com/rabbitmq/rabbitmq-server/commit/da1807002385ccfceea5fd0929ee41640ad2c746))
+* Test successfull clustering if there is a garbage schema in the work dir ([`bba4a9e01`](https://github.com/rabbitmq/rabbitmq-server/commit/bba4a9e0185c78407371c570c8c35e11d6cc9643))
+* Use ram schema_location for mnesia consistency checks. ([`6e21ea660`](https://github.com/rabbitmq/rabbitmq-server/commit/6e21ea6602da4e8be990977d0c54b5246ba93de6))
 * Pattern match in function heads ([`40a8ca2b7`](https://github.com/rabbitmq/rabbitmq-server/commit/40a8ca2b7a310bf6e6ea89ae35c6319000a2d5d9))
 * Update rabbit_disk_monitor.erl ([`2b0a03a32`](https://github.com/rabbitmq/rabbitmq-server/commit/2b0a03a32854d34fa45303fdbd20150b69cc6591))
 * Debug: Applying patch to disable disk_monitor on the fly by rabbitctl eval.   To disbale:     rabbitmqctl eval 'rabbit_disk_monitor:set_enabled(false).'   To re-enable:     rabbitmqctl eval 'rabbit_disk_monitor:set_enabled(true).' ([`3a490fa84`](https://github.com/rabbitmq/rabbitmq-server/commit/3a490fa848cdc23a53c884f3703d7f0f421200fc))
@@ -270,6 +273,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Remove extra "to" ([`83ed1140`](https://github.com/rabbitmq/rabbitmq-management/commit/83ed1140e0ea8c87412272db9d2840bab4d5a813))
 * Sort the list of exchange types returned by the HTTP API ([`a5f6f002`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f6f0024af338418b5002c6ba1931f7d4b57864))
 * allow uri with credentials formatter to accept multiple uris ([`a9ab603e`](https://github.com/rabbitmq/rabbitmq-management/commit/a9ab603e461245d03f81a2049c62785610445979))
 * URL Cleanup ([`758a2f6f`](https://github.com/rabbitmq/rabbitmq-management/commit/758a2f6fa1c46cab4b5eff21a0cd0a2da5f477fb))
@@ -598,7 +602,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Purge stale node state from quorum queues ([`9dfa931d3`](https://github.com/rabbitmq/rabbitmq-server/commit/9dfa931d3275513da2d63e2913eef94d2c936311))
 * Add a no_return() type spec to silence a Dialyzer warning ([`da1807002`](https://github.com/rabbitmq/rabbitmq-server/commit/da1807002385ccfceea5fd0929ee41640ad2c746))
+* Test successfull clustering if there is a garbage schema in the work dir ([`bba4a9e01`](https://github.com/rabbitmq/rabbitmq-server/commit/bba4a9e0185c78407371c570c8c35e11d6cc9643))
+* Use ram schema_location for mnesia consistency checks. ([`6e21ea660`](https://github.com/rabbitmq/rabbitmq-server/commit/6e21ea6602da4e8be990977d0c54b5246ba93de6))
 * Pattern match in function heads ([`40a8ca2b7`](https://github.com/rabbitmq/rabbitmq-server/commit/40a8ca2b7a310bf6e6ea89ae35c6319000a2d5d9))
 * Update rabbit_disk_monitor.erl ([`2b0a03a32`](https://github.com/rabbitmq/rabbitmq-server/commit/2b0a03a32854d34fa45303fdbd20150b69cc6591))
 * Debug: Applying patch to disable disk_monitor on the fly by rabbitctl eval.   To disbale:     rabbitmqctl eval 'rabbit_disk_monitor:set_enabled(false).'   To re-enable:     rabbitmqctl eval 'rabbit_disk_monitor:set_enabled(true).' ([`3a490fa84`](https://github.com/rabbitmq/rabbitmq-server/commit/3a490fa848cdc23a53c884f3703d7f0f421200fc))
@@ -2313,6 +2320,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Remove extra "to" ([`83ed1140`](https://github.com/rabbitmq/rabbitmq-management/commit/83ed1140e0ea8c87412272db9d2840bab4d5a813))
 * Sort the list of exchange types returned by the HTTP API ([`a5f6f002`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f6f0024af338418b5002c6ba1931f7d4b57864))
 * allow uri with credentials formatter to accept multiple uris ([`a9ab603e`](https://github.com/rabbitmq/rabbitmq-management/commit/a9ab603e461245d03f81a2049c62785610445979))
 * URL Cleanup ([`758a2f6f`](https://github.com/rabbitmq/rabbitmq-management/commit/758a2f6fa1c46cab4b5eff21a0cd0a2da5f477fb))
