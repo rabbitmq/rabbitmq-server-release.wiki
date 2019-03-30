@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.3`:
 
+* vm_memory_monitor: handle KB as well as kB ([`0b51878`](https://github.com/rabbitmq/rabbitmq-common/commit/0b51878a13d30e2d33b6379edb7b7893a1ab9332))
 * Dialyzer: disable no_match for decompose_pid/1 ([`d623532`](https://github.com/rabbitmq/rabbitmq-common/commit/d623532870899d66e9b171713c40dd9c810f72ac))
 * We don't support aes_ctr before OTP-22 ([`5333aa5`](https://github.com/rabbitmq/rabbitmq-common/commit/5333aa561dc96036a7b99f6e7cadee587866149e))
 * gen_server2: don't emit deprecation warnings on OTP 22 ([`dd2d4a4`](https://github.com/rabbitmq/rabbitmq-common/commit/dd2d4a4fd05c7d1f92f07443f7b7cbe54f822d79))
@@ -25,6 +26,8 @@ Commits since `v3.8.0-beta.3`:
 
 * Purge stale node state from quorum queues ([`9dfa931d3`](https://github.com/rabbitmq/rabbitmq-server/commit/9dfa931d3275513da2d63e2913eef94d2c936311))
 * Add a no_return() type spec to silence a Dialyzer warning ([`da1807002`](https://github.com/rabbitmq/rabbitmq-server/commit/da1807002385ccfceea5fd0929ee41640ad2c746))
+* Rename function to convert forward slashes, use it in another place ([`4a441248c`](https://github.com/rabbitmq/rabbitmq-server/commit/4a441248c9b5544e5569f799ca0d93ec7541266e))
+* Fix issues with forward slashes ([`9cf2efa65`](https://github.com/rabbitmq/rabbitmq-server/commit/9cf2efa65980e9f9143a281acf0c3ca74a80a681))
 * Test successfull clustering if there is a garbage schema in the work dir ([`bba4a9e01`](https://github.com/rabbitmq/rabbitmq-server/commit/bba4a9e0185c78407371c570c8c35e11d6cc9643))
 * Use ram schema_location for mnesia consistency checks. ([`6e21ea660`](https://github.com/rabbitmq/rabbitmq-server/commit/6e21ea6602da4e8be990977d0c54b5246ba93de6))
 * Pattern match in function heads ([`40a8ca2b7`](https://github.com/rabbitmq/rabbitmq-server/commit/40a8ca2b7a310bf6e6ea89ae35c6319000a2d5d9))
@@ -428,6 +431,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.7.4`:
 
+* vm_memory_monitor: handle KB as well as kB ([`0b51878`](https://github.com/rabbitmq/rabbitmq-common/commit/0b51878a13d30e2d33b6379edb7b7893a1ab9332))
 * Dialyzer: disable no_match for decompose_pid/1 ([`d623532`](https://github.com/rabbitmq/rabbitmq-common/commit/d623532870899d66e9b171713c40dd9c810f72ac))
 * We don't support aes_ctr before OTP-22 ([`5333aa5`](https://github.com/rabbitmq/rabbitmq-common/commit/5333aa561dc96036a7b99f6e7cadee587866149e))
 * gen_server2: don't emit deprecation warnings on OTP 22 ([`dd2d4a4`](https://github.com/rabbitmq/rabbitmq-common/commit/dd2d4a4fd05c7d1f92f07443f7b7cbe54f822d79))
@@ -604,6 +608,8 @@ Commits since `v3.7.4`:
 
 * Purge stale node state from quorum queues ([`9dfa931d3`](https://github.com/rabbitmq/rabbitmq-server/commit/9dfa931d3275513da2d63e2913eef94d2c936311))
 * Add a no_return() type spec to silence a Dialyzer warning ([`da1807002`](https://github.com/rabbitmq/rabbitmq-server/commit/da1807002385ccfceea5fd0929ee41640ad2c746))
+* Rename function to convert forward slashes, use it in another place ([`4a441248c`](https://github.com/rabbitmq/rabbitmq-server/commit/4a441248c9b5544e5569f799ca0d93ec7541266e))
+* Fix issues with forward slashes ([`9cf2efa65`](https://github.com/rabbitmq/rabbitmq-server/commit/9cf2efa65980e9f9143a281acf0c3ca74a80a681))
 * Test successfull clustering if there is a garbage schema in the work dir ([`bba4a9e01`](https://github.com/rabbitmq/rabbitmq-server/commit/bba4a9e0185c78407371c570c8c35e11d6cc9643))
 * Use ram schema_location for mnesia consistency checks. ([`6e21ea660`](https://github.com/rabbitmq/rabbitmq-server/commit/6e21ea6602da4e8be990977d0c54b5246ba93de6))
 * Pattern match in function heads ([`40a8ca2b7`](https://github.com/rabbitmq/rabbitmq-server/commit/40a8ca2b7a310bf6e6ea89ae35c6319000a2d5d9))
