@@ -95,6 +95,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Ensure correct argument is passed for AuthzData ([`dc34313`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dc343139c157a3b264fc871c7ab27624e40ba5e2))
+* Rename Sock to AuthzData ([`9df9387`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9df9387e06cb3aca03304811c290ba5de714ea69))
 * URL Cleanup ([`798f184`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/798f184c0a926a4128b0d17cf3459fc8e40bf0a3))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`29d335e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/29d335ea028be2fa012659cca14be804bd22cdf4))
 * Update rabbitmq-components.mk ([`e5a3002`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e5a3002fcf6c517ea1c600dc6eb4c0b83aaad295))
@@ -114,6 +116,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Rename unused variable to reflect changes ([`11d8e74`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/11d8e744580bfba5b24f1e8cd7a86c821988ce8c))
 * URL Cleanup ([`953583a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/953583afef6ca271f0f71ab541646315235e499f))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`5530bef`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5530bef4a9b54c6503607518fb3480fde4ae5a31))
 * Update rabbitmq-components.mk ([`c4cd55b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c4cd55b4e6b9a5d81bc09314f83487e4325e1799))
@@ -1396,6 +1399,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Ensure correct argument is passed for AuthzData ([`dc34313`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dc343139c157a3b264fc871c7ab27624e40ba5e2))
+* Rename Sock to AuthzData ([`9df9387`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9df9387e06cb3aca03304811c290ba5de714ea69))
 * URL Cleanup ([`798f184`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/798f184c0a926a4128b0d17cf3459fc8e40bf0a3))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`29d335e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/29d335ea028be2fa012659cca14be804bd22cdf4))
 * Update rabbitmq-components.mk ([`e5a3002`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e5a3002fcf6c517ea1c600dc6eb4c0b83aaad295))
@@ -1520,6 +1525,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Rename unused variable to reflect changes ([`11d8e74`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/11d8e744580bfba5b24f1e8cd7a86c821988ce8c))
 * URL Cleanup ([`953583a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/953583afef6ca271f0f71ab541646315235e499f))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`5530bef`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5530bef4a9b54c6503607518fb3480fde4ae5a31))
 * Update rabbitmq-components.mk ([`c4cd55b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c4cd55b4e6b9a5d81bc09314f83487e4325e1799))
