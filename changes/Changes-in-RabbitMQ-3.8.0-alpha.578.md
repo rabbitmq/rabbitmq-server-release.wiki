@@ -281,6 +281,7 @@ Commits since `v3.8.0-beta.3`:
 
 * Remove extra "to" ([`83ed1140`](https://github.com/rabbitmq/rabbitmq-management/commit/83ed1140e0ea8c87412272db9d2840bab4d5a813))
 * Sort the list of exchange types returned by the HTTP API ([`a5f6f002`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f6f0024af338418b5002c6ba1931f7d4b57864))
+* Convert check_vhost_access/3 to new API ([`aa563ed3`](https://github.com/rabbitmq/rabbitmq-management/commit/aa563ed37b90f10d7a778b4c6a9612e2fc683437))
 * allow uri with credentials formatter to accept multiple uris ([`a9ab603e`](https://github.com/rabbitmq/rabbitmq-management/commit/a9ab603e461245d03f81a2049c62785610445979))
 * URL Cleanup ([`758a2f6f`](https://github.com/rabbitmq/rabbitmq-management/commit/758a2f6fa1c46cab4b5eff21a0cd0a2da5f477fb))
 * URL Cleanup ([`4d27ab2d`](https://github.com/rabbitmq/rabbitmq-management/commit/4d27ab2dcfaa35753160d4e980befaef0d39be2e))
@@ -2334,6 +2335,7 @@ Commits since `v3.7.4`:
 
 * Remove extra "to" ([`83ed1140`](https://github.com/rabbitmq/rabbitmq-management/commit/83ed1140e0ea8c87412272db9d2840bab4d5a813))
 * Sort the list of exchange types returned by the HTTP API ([`a5f6f002`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f6f0024af338418b5002c6ba1931f7d4b57864))
+* Convert check_vhost_access/3 to new API ([`aa563ed3`](https://github.com/rabbitmq/rabbitmq-management/commit/aa563ed37b90f10d7a778b4c6a9612e2fc683437))
 * allow uri with credentials formatter to accept multiple uris ([`a9ab603e`](https://github.com/rabbitmq/rabbitmq-management/commit/a9ab603e461245d03f81a2049c62785610445979))
 * URL Cleanup ([`758a2f6f`](https://github.com/rabbitmq/rabbitmq-management/commit/758a2f6fa1c46cab4b5eff21a0cd0a2da5f477fb))
 * URL Cleanup ([`4d27ab2d`](https://github.com/rabbitmq/rabbitmq-management/commit/4d27ab2dcfaa35753160d4e980befaef0d39be2e))
