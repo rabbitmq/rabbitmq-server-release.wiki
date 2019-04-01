@@ -106,6 +106,10 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Take peeraddr as binary() into account ([`9b62fd4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b62fd4891cafe029e77e88f89e011ed4a0e45a3))
+* Ensure tuple IP is formatted correctly ([`6911590`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/69115906b9504231e615ebb3548b69b61e3e28e0))
+* Remove unused code ([`a0e2389`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a0e23897031776ce0923be7ff0fe4d9dde244cec))
+* Modify check_vhost_access/3 to use map of data ([`b2ad3c7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b2ad3c71694330918228eaf9d9b692963d04a617))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`de75213`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/de75213a133a268cbab6190d9140df9d0a984217))
 * URL Cleanup ([`1578c0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1578c0f47dce02c14c6c21a4cd06d1a89cf8b7bd))
 * Update rabbitmq-components.mk ([`98d43a6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/98d43a6d5f61cb4cd36bcddb20bca7da9d29711c))
@@ -1451,6 +1455,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Take peeraddr as binary() into account ([`9b62fd4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b62fd4891cafe029e77e88f89e011ed4a0e45a3))
+* Ensure tuple IP is formatted correctly ([`6911590`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/69115906b9504231e615ebb3548b69b61e3e28e0))
+* Remove unused code ([`a0e2389`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a0e23897031776ce0923be7ff0fe4d9dde244cec))
+* Modify check_vhost_access/3 to use map of data ([`b2ad3c7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b2ad3c71694330918228eaf9d9b692963d04a617))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`de75213`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/de75213a133a268cbab6190d9140df9d0a984217))
 * URL Cleanup ([`1578c0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1578c0f47dce02c14c6c21a4cd06d1a89cf8b7bd))
 * Update rabbitmq-components.mk ([`98d43a6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/98d43a6d5f61cb4cd36bcddb20bca7da9d29711c))
