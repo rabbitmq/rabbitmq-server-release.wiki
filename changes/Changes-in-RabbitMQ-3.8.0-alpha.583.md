@@ -27,6 +27,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Quorum queue; make membership changes [more] idempotent ([`a1ab9545f`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ab9545f3644e6e14d36ff3a4223963c634fa8a))
 * Purge stale node state from quorum queues ([`9dfa931d3`](https://github.com/rabbitmq/rabbitmq-server/commit/9dfa931d3275513da2d63e2913eef94d2c936311))
 * Add a no_return() type spec to silence a Dialyzer warning ([`da1807002`](https://github.com/rabbitmq/rabbitmq-server/commit/da1807002385ccfceea5fd0929ee41640ad2c746))
 * Add comments ([`f5fb70b47`](https://github.com/rabbitmq/rabbitmq-server/commit/f5fb70b47ce2f508cea95b1c09e1adeaab70f3fc))
@@ -624,6 +625,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Quorum queue; make membership changes [more] idempotent ([`a1ab9545f`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ab9545f3644e6e14d36ff3a4223963c634fa8a))
 * Purge stale node state from quorum queues ([`9dfa931d3`](https://github.com/rabbitmq/rabbitmq-server/commit/9dfa931d3275513da2d63e2913eef94d2c936311))
 * Add a no_return() type spec to silence a Dialyzer warning ([`da1807002`](https://github.com/rabbitmq/rabbitmq-server/commit/da1807002385ccfceea5fd0929ee41640ad2c746))
 * Add comments ([`f5fb70b47`](https://github.com/rabbitmq/rabbitmq-server/commit/f5fb70b47ce2f508cea95b1c09e1adeaab70f3fc))
