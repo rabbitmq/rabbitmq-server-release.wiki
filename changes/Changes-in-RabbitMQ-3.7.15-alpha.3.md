@@ -25,6 +25,12 @@ Commits since `v3.7.14-rc.1`:
 
 * CLI commands: provide more information to the new help command ([`d58f9da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d58f9da064a3e2fc9ef1634fbf6d1802e3521a9a))
 
+## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
+
+Commits since `v3.7.14`:
+
+* Only cache based on client IP ([`1f11fc9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1f11fc9ab88981beed895382518bf52f39e59405))
+
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
 Commits since `v3.7.14-rc.1`:
@@ -106,10 +112,9 @@ Commits since `v3.7.13`:
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
-Commits since `v3.7.13`:
+Commits since `v3.7.14`:
 
-* Update rabbitmq-components.mk ([`0dce1e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0dce1e6c0731bb50590df7dd7cbafe766738a2d6))
-* Update rabbitmq-components.mk ([`631ed4e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/631ed4e77832788adb421980b1f4c5db05dabc80))
+* Only cache based on client IP ([`1f11fc9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1f11fc9ab88981beed895382518bf52f39e59405))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
