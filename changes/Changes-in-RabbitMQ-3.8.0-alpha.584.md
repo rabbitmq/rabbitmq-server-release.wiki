@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.3`:
 
+* Support both PID_EXT and NEW_PID_EXT simultaneously ([`6496707`](https://github.com/rabbitmq/rabbitmq-common/commit/649670721baa4b1767ed060f2a37db04c6620099))
 * vm_memory_monitor: handle KB as well as kB ([`0b51878`](https://github.com/rabbitmq/rabbitmq-common/commit/0b51878a13d30e2d33b6379edb7b7893a1ab9332))
 * Dialyzer: disable no_match for decompose_pid/1 ([`d623532`](https://github.com/rabbitmq/rabbitmq-common/commit/d623532870899d66e9b171713c40dd9c810f72ac))
 * We don't support aes_ctr before OTP-22 ([`5333aa5`](https://github.com/rabbitmq/rabbitmq-common/commit/5333aa561dc96036a7b99f6e7cadee587866149e))
@@ -447,6 +448,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.7.4`:
 
+* Support both PID_EXT and NEW_PID_EXT simultaneously ([`6496707`](https://github.com/rabbitmq/rabbitmq-common/commit/649670721baa4b1767ed060f2a37db04c6620099))
 * vm_memory_monitor: handle KB as well as kB ([`0b51878`](https://github.com/rabbitmq/rabbitmq-common/commit/0b51878a13d30e2d33b6379edb7b7893a1ab9332))
 * Dialyzer: disable no_match for decompose_pid/1 ([`d623532`](https://github.com/rabbitmq/rabbitmq-common/commit/d623532870899d66e9b171713c40dd9c810f72ac))
 * We don't support aes_ctr before OTP-22 ([`5333aa5`](https://github.com/rabbitmq/rabbitmq-common/commit/5333aa561dc96036a7b99f6e7cadee587866149e))
