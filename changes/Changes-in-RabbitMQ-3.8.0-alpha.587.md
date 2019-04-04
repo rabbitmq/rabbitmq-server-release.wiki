@@ -295,6 +295,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Fix function clause in bindings when using CORS headers. Enable OPTIONS method for bulk delete. ([`b7a71038`](https://github.com/rabbitmq/rabbitmq-management/commit/b7a71038f06e57e56b0425f919a594972a50ae47))
 * Remove extra "to" ([`83ed1140`](https://github.com/rabbitmq/rabbitmq-management/commit/83ed1140e0ea8c87412272db9d2840bab4d5a813))
 * Sort the list of exchange types returned by the HTTP API ([`a5f6f002`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f6f0024af338418b5002c6ba1931f7d4b57864))
 * Convert check_vhost_access/3 to new API ([`aa563ed3`](https://github.com/rabbitmq/rabbitmq-management/commit/aa563ed37b90f10d7a778b4c6a9612e2fc683437))
@@ -2365,6 +2366,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Fix function clause in bindings when using CORS headers. Enable OPTIONS method for bulk delete. ([`b7a71038`](https://github.com/rabbitmq/rabbitmq-management/commit/b7a71038f06e57e56b0425f919a594972a50ae47))
 * Remove extra "to" ([`83ed1140`](https://github.com/rabbitmq/rabbitmq-management/commit/83ed1140e0ea8c87412272db9d2840bab4d5a813))
 * Sort the list of exchange types returned by the HTTP API ([`a5f6f002`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f6f0024af338418b5002c6ba1931f7d4b57864))
 * Convert check_vhost_access/3 to new API ([`aa563ed3`](https://github.com/rabbitmq/rabbitmq-management/commit/aa563ed37b90f10d7a778b4c6a9612e2fc683437))
