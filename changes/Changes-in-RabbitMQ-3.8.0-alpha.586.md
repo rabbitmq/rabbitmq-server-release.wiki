@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.3`:
 
+* Handle missing getconf command ([`b6abe30`](https://github.com/rabbitmq/rabbitmq-common/commit/b6abe30f154db2e7c14a3fc9b96a0d9dc044da8a))
 * Support both PID_EXT and NEW_PID_EXT simultaneously ([`6496707`](https://github.com/rabbitmq/rabbitmq-common/commit/649670721baa4b1767ed060f2a37db04c6620099))
 * vm_memory_monitor: handle KB as well as kB ([`0b51878`](https://github.com/rabbitmq/rabbitmq-common/commit/0b51878a13d30e2d33b6379edb7b7893a1ab9332))
 * Dialyzer: disable no_match for decompose_pid/1 ([`d623532`](https://github.com/rabbitmq/rabbitmq-common/commit/d623532870899d66e9b171713c40dd9c810f72ac))
@@ -28,6 +29,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Retry Mnesia tables wait in the `quorum_queue` feature flag migration ([`09ab08906`](https://github.com/rabbitmq/rabbitmq-server/commit/09ab089066e8148ebe30ce3183958ea039470826))
 * Quorum queue; make membership changes [more] idempotent ([`a1ab9545f`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ab9545f3644e6e14d36ff3a4223963c634fa8a))
 * Purge stale node state from quorum queues ([`9dfa931d3`](https://github.com/rabbitmq/rabbitmq-server/commit/9dfa931d3275513da2d63e2913eef94d2c936311))
 * Add a no_return() type spec to silence a Dialyzer warning ([`da1807002`](https://github.com/rabbitmq/rabbitmq-server/commit/da1807002385ccfceea5fd0929ee41640ad2c746))
@@ -82,6 +84,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* activemq_ct_helpers: Skip test if waiting for ActiveMQ fails ([`ddd8ed5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/ddd8ed5b0f71a8127ff10df7a372d2c7612fe157))
 * URL Cleanup ([`97e24ce`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/97e24cec149710ca9d64edbcdbedaa7b9b528693))
 * URL Cleanup ([`3fc9422`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3fc94228f1c93008f7210063b8191d62eb825232))
 * Update rabbitmq-components.mk ([`01fb1e1`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/01fb1e10204e7170263e3c5d4a61e3242c096194))
@@ -448,6 +451,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.7.4`:
 
+* Handle missing getconf command ([`b6abe30`](https://github.com/rabbitmq/rabbitmq-common/commit/b6abe30f154db2e7c14a3fc9b96a0d9dc044da8a))
 * Support both PID_EXT and NEW_PID_EXT simultaneously ([`6496707`](https://github.com/rabbitmq/rabbitmq-common/commit/649670721baa4b1767ed060f2a37db04c6620099))
 * vm_memory_monitor: handle KB as well as kB ([`0b51878`](https://github.com/rabbitmq/rabbitmq-common/commit/0b51878a13d30e2d33b6379edb7b7893a1ab9332))
 * Dialyzer: disable no_match for decompose_pid/1 ([`d623532`](https://github.com/rabbitmq/rabbitmq-common/commit/d623532870899d66e9b171713c40dd9c810f72ac))
@@ -627,6 +631,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Retry Mnesia tables wait in the `quorum_queue` feature flag migration ([`09ab08906`](https://github.com/rabbitmq/rabbitmq-server/commit/09ab089066e8148ebe30ce3183958ea039470826))
 * Quorum queue; make membership changes [more] idempotent ([`a1ab9545f`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ab9545f3644e6e14d36ff3a4223963c634fa8a))
 * Purge stale node state from quorum queues ([`9dfa931d3`](https://github.com/rabbitmq/rabbitmq-server/commit/9dfa931d3275513da2d63e2913eef94d2c936311))
 * Add a no_return() type spec to silence a Dialyzer warning ([`da1807002`](https://github.com/rabbitmq/rabbitmq-server/commit/da1807002385ccfceea5fd0929ee41640ad2c746))
@@ -1316,6 +1321,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* activemq_ct_helpers: Skip test if waiting for ActiveMQ fails ([`ddd8ed5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/ddd8ed5b0f71a8127ff10df7a372d2c7612fe157))
 * URL Cleanup ([`97e24ce`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/97e24cec149710ca9d64edbcdbedaa7b9b528693))
 * URL Cleanup ([`3fc9422`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3fc94228f1c93008f7210063b8191d62eb825232))
 * Update rabbitmq-components.mk ([`01fb1e1`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/01fb1e10204e7170263e3c5d4a61e3242c096194))
