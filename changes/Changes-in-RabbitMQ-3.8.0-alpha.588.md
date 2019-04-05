@@ -295,6 +295,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Naming: catch_no_user_vhost => catch_no_such_user_or_vhost ([`255729b2`](https://github.com/rabbitmq/rabbitmq-management/commit/255729b2c06cc4e206d8b581ece6528a878437e0))
+* Catch failures when there is no user/vhost. ([`83e47583`](https://github.com/rabbitmq/rabbitmq-management/commit/83e4758312b2a2b7ffe21cc2b4d809f5399fa755))
 * Fix function clause in bindings when using CORS headers. Enable OPTIONS method for bulk delete. ([`b7a71038`](https://github.com/rabbitmq/rabbitmq-management/commit/b7a71038f06e57e56b0425f919a594972a50ae47))
 * Remove extra "to" ([`83ed1140`](https://github.com/rabbitmq/rabbitmq-management/commit/83ed1140e0ea8c87412272db9d2840bab4d5a813))
 * Sort the list of exchange types returned by the HTTP API ([`a5f6f002`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f6f0024af338418b5002c6ba1931f7d4b57864))
@@ -2366,6 +2368,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Naming: catch_no_user_vhost => catch_no_such_user_or_vhost ([`255729b2`](https://github.com/rabbitmq/rabbitmq-management/commit/255729b2c06cc4e206d8b581ece6528a878437e0))
+* Catch failures when there is no user/vhost. ([`83e47583`](https://github.com/rabbitmq/rabbitmq-management/commit/83e4758312b2a2b7ffe21cc2b4d809f5399fa755))
 * Fix function clause in bindings when using CORS headers. Enable OPTIONS method for bulk delete. ([`b7a71038`](https://github.com/rabbitmq/rabbitmq-management/commit/b7a71038f06e57e56b0425f919a594972a50ae47))
 * Remove extra "to" ([`83ed1140`](https://github.com/rabbitmq/rabbitmq-management/commit/83ed1140e0ea8c87412272db9d2840bab4d5a813))
 * Sort the list of exchange types returned by the HTTP API ([`a5f6f002`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f6f0024af338418b5002c6ba1931f7d4b57864))
