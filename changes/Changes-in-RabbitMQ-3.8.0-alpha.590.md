@@ -107,6 +107,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* rabbit_auth_cache_SUITE: Bump `random_timing` expiry to 30 seconds ([`7f18c09`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7f18c0955f911f02ec1729c26f4c1ad67c6f4473))
 * Ensure correct argument is passed for AuthzData ([`dc34313`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dc343139c157a3b264fc871c7ab27624e40ba5e2))
 * Rename Sock to AuthzData ([`9df9387`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9df9387e06cb3aca03304811c290ba5de714ea69))
 * URL Cleanup ([`798f184`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/798f184c0a926a4128b0d17cf3459fc8e40bf0a3))
@@ -1431,6 +1432,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* rabbit_auth_cache_SUITE: Bump `random_timing` expiry to 30 seconds ([`7f18c09`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7f18c0955f911f02ec1729c26f4c1ad67c6f4473))
 * Ensure correct argument is passed for AuthzData ([`dc34313`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dc343139c157a3b264fc871c7ab27624e40ba5e2))
 * Rename Sock to AuthzData ([`9df9387`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9df9387e06cb3aca03304811c290ba5de714ea69))
 * URL Cleanup ([`798f184`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/798f184c0a926a4128b0d17cf3459fc8e40bf0a3))
