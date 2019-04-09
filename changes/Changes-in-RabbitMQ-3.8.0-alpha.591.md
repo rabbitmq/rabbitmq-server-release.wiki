@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.3`:
 
+* rabbit_misc: Generate a `NEW_PID_EXT`-based binary in compose_pid/4 ([`b0ac08f`](https://github.com/rabbitmq/rabbitmq-common/commit/b0ac08f542b0feb9cd244358af50ab952e5656ca))
 * Handle missing getconf command ([`b6abe30`](https://github.com/rabbitmq/rabbitmq-common/commit/b6abe30f154db2e7c14a3fc9b96a0d9dc044da8a))
 * Support both PID_EXT and NEW_PID_EXT simultaneously ([`6496707`](https://github.com/rabbitmq/rabbitmq-common/commit/649670721baa4b1767ed060f2a37db04c6620099))
 * vm_memory_monitor: handle KB as well as kB ([`0b51878`](https://github.com/rabbitmq/rabbitmq-common/commit/0b51878a13d30e2d33b6379edb7b7893a1ab9332))
@@ -29,6 +30,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Restore rabbit_connection_tracking_handler:close_connections/3 ([`99e883e3f`](https://github.com/rabbitmq/rabbitmq-server/commit/99e883e3fedb58270ac6b6b8e83982f4ef3e7038))
+* Handle connection tracking events in a separate process. ([`d1b893fe6`](https://github.com/rabbitmq/rabbitmq-server/commit/d1b893fe637638cba5984ac3653f8148ec0e517d))
 * Retry Mnesia tables wait in the `quorum_queue` feature flag migration ([`09ab08906`](https://github.com/rabbitmq/rabbitmq-server/commit/09ab089066e8148ebe30ce3183958ea039470826))
 * Quorum queue; make membership changes [more] idempotent ([`a1ab9545f`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ab9545f3644e6e14d36ff3a4223963c634fa8a))
 * Purge stale node state from quorum queues ([`9dfa931d3`](https://github.com/rabbitmq/rabbitmq-server/commit/9dfa931d3275513da2d63e2913eef94d2c936311))
@@ -455,6 +458,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.7.4`:
 
+* rabbit_misc: Generate a `NEW_PID_EXT`-based binary in compose_pid/4 ([`b0ac08f`](https://github.com/rabbitmq/rabbitmq-common/commit/b0ac08f542b0feb9cd244358af50ab952e5656ca))
 * Handle missing getconf command ([`b6abe30`](https://github.com/rabbitmq/rabbitmq-common/commit/b6abe30f154db2e7c14a3fc9b96a0d9dc044da8a))
 * Support both PID_EXT and NEW_PID_EXT simultaneously ([`6496707`](https://github.com/rabbitmq/rabbitmq-common/commit/649670721baa4b1767ed060f2a37db04c6620099))
 * vm_memory_monitor: handle KB as well as kB ([`0b51878`](https://github.com/rabbitmq/rabbitmq-common/commit/0b51878a13d30e2d33b6379edb7b7893a1ab9332))
@@ -635,6 +639,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Restore rabbit_connection_tracking_handler:close_connections/3 ([`99e883e3f`](https://github.com/rabbitmq/rabbitmq-server/commit/99e883e3fedb58270ac6b6b8e83982f4ef3e7038))
+* Handle connection tracking events in a separate process. ([`d1b893fe6`](https://github.com/rabbitmq/rabbitmq-server/commit/d1b893fe637638cba5984ac3653f8148ec0e517d))
 * Retry Mnesia tables wait in the `quorum_queue` feature flag migration ([`09ab08906`](https://github.com/rabbitmq/rabbitmq-server/commit/09ab089066e8148ebe30ce3183958ea039470826))
 * Quorum queue; make membership changes [more] idempotent ([`a1ab9545f`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ab9545f3644e6e14d36ff3a4223963c634fa8a))
 * Purge stale node state from quorum queues ([`9dfa931d3`](https://github.com/rabbitmq/rabbitmq-server/commit/9dfa931d3275513da2d63e2913eef94d2c936311))
