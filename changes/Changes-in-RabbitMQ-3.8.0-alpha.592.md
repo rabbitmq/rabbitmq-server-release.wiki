@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.3`:
 
+* Don't support aes_ctr ciphers until OTP-22+ ([`d43f2eb`](https://github.com/rabbitmq/rabbitmq-common/commit/d43f2eb51900966ac4be567aaaf80c5ca912b222))
 * rabbit_misc: Generate a `NEW_PID_EXT`-based binary in compose_pid/4 ([`b0ac08f`](https://github.com/rabbitmq/rabbitmq-common/commit/b0ac08f542b0feb9cd244358af50ab952e5656ca))
 * Handle missing getconf command ([`b6abe30`](https://github.com/rabbitmq/rabbitmq-common/commit/b6abe30f154db2e7c14a3fc9b96a0d9dc044da8a))
 * Support both PID_EXT and NEW_PID_EXT simultaneously ([`6496707`](https://github.com/rabbitmq/rabbitmq-common/commit/649670721baa4b1767ed060f2a37db04c6620099))
@@ -458,6 +459,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.7.4`:
 
+* Don't support aes_ctr ciphers until OTP-22+ ([`d43f2eb`](https://github.com/rabbitmq/rabbitmq-common/commit/d43f2eb51900966ac4be567aaaf80c5ca912b222))
 * rabbit_misc: Generate a `NEW_PID_EXT`-based binary in compose_pid/4 ([`b0ac08f`](https://github.com/rabbitmq/rabbitmq-common/commit/b0ac08f542b0feb9cd244358af50ab952e5656ca))
 * Handle missing getconf command ([`b6abe30`](https://github.com/rabbitmq/rabbitmq-common/commit/b6abe30f154db2e7c14a3fc9b96a0d9dc044da8a))
 * Support both PID_EXT and NEW_PID_EXT simultaneously ([`6496707`](https://github.com/rabbitmq/rabbitmq-common/commit/649670721baa4b1767ed060f2a37db04c6620099))
