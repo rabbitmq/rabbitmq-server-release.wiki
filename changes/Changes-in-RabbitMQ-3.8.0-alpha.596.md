@@ -31,6 +31,9 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Reduce duplication ([`8daafd819`](https://github.com/rabbitmq/rabbitmq-server/commit/8daafd8191d77fca7194326042a2295c33ed0a9e))
+* Log amq.rabbitmq.log declaration failures as errors ([`383db8296`](https://github.com/rabbitmq/rabbitmq-server/commit/383db829635e6f3c25301c29635cc9c04bd71300))
+* Make sure amq.rabbitmq.log is accessible to client connections ([`12a8ca6d6`](https://github.com/rabbitmq/rabbitmq-server/commit/12a8ca6d6632d5452dca21c5a67ad5c21a6a4c97))
 * Restore rabbit_connection_tracking_handler:close_connections/3 ([`99e883e3f`](https://github.com/rabbitmq/rabbitmq-server/commit/99e883e3fedb58270ac6b6b8e83982f4ef3e7038))
 * Handle connection tracking events in a separate process. ([`d1b893fe6`](https://github.com/rabbitmq/rabbitmq-server/commit/d1b893fe637638cba5984ac3653f8148ec0e517d))
 * Retry Mnesia tables wait in the `quorum_queue` feature flag migration ([`09ab08906`](https://github.com/rabbitmq/rabbitmq-server/commit/09ab089066e8148ebe30ce3183958ea039470826))
@@ -111,6 +114,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Bigger timeouts to reduce false-positives ([`e74af6a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e74af6a07a622bea7dac799980e2ae739ecc1dc7))
 * rabbit_auth_cache_SUITE: Bump `random_timing` expiry to 30 seconds ([`7f18c09`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7f18c0955f911f02ec1729c26f4c1ad67c6f4473))
 * Ensure correct argument is passed for AuthzData ([`dc34313`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dc343139c157a3b264fc871c7ab27624e40ba5e2))
 * Rename Sock to AuthzData ([`9df9387`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9df9387e06cb3aca03304811c290ba5de714ea69))
@@ -300,6 +304,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Add queue type column in queues page ([`1f20e12d`](https://github.com/rabbitmq/rabbitmq-management/commit/1f20e12d9577b91c1e410d65aeb78a2f9e126f35))
 * Naming: catch_no_user_vhost => catch_no_such_user_or_vhost ([`255729b2`](https://github.com/rabbitmq/rabbitmq-management/commit/255729b2c06cc4e206d8b581ece6528a878437e0))
 * Catch failures when there is no user/vhost. ([`83e47583`](https://github.com/rabbitmq/rabbitmq-management/commit/83e4758312b2a2b7ffe21cc2b4d809f5399fa755))
 * Fix function clause in bindings when using CORS headers. Enable OPTIONS method for bulk delete. ([`b7a71038`](https://github.com/rabbitmq/rabbitmq-management/commit/b7a71038f06e57e56b0425f919a594972a50ae47))
@@ -341,6 +346,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Compiler warning ([`c533053`](https://github.com/rabbitmq/rabbitmq-top/commit/c533053a3ad39c9080135017182a8055e1f3e787))
+* Take undefined return value from ets:info into account ([`d9d29a4`](https://github.com/rabbitmq/rabbitmq-top/commit/d9d29a45412f817251f1e8b3bb5a1f4c5466e346))
 * URL Cleanup ([`e71b7c6`](https://github.com/rabbitmq/rabbitmq-top/commit/e71b7c60707abfaf22118c93c3d768f9b003b518))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`555e15d`](https://github.com/rabbitmq/rabbitmq-top/commit/555e15dcf17af862ebe47572747c74519f73e95c))
 * Update rabbitmq-components.mk ([`abebd0b`](https://github.com/rabbitmq/rabbitmq-top/commit/abebd0b1aa13be21b38643f84d07e5e0facb537c))
@@ -641,6 +648,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Reduce duplication ([`8daafd819`](https://github.com/rabbitmq/rabbitmq-server/commit/8daafd8191d77fca7194326042a2295c33ed0a9e))
+* Log amq.rabbitmq.log declaration failures as errors ([`383db8296`](https://github.com/rabbitmq/rabbitmq-server/commit/383db829635e6f3c25301c29635cc9c04bd71300))
+* Make sure amq.rabbitmq.log is accessible to client connections ([`12a8ca6d6`](https://github.com/rabbitmq/rabbitmq-server/commit/12a8ca6d6632d5452dca21c5a67ad5c21a6a4c97))
 * Restore rabbit_connection_tracking_handler:close_connections/3 ([`99e883e3f`](https://github.com/rabbitmq/rabbitmq-server/commit/99e883e3fedb58270ac6b6b8e83982f4ef3e7038))
 * Handle connection tracking events in a separate process. ([`d1b893fe6`](https://github.com/rabbitmq/rabbitmq-server/commit/d1b893fe637638cba5984ac3653f8148ec0e517d))
 * Retry Mnesia tables wait in the `quorum_queue` feature flag migration ([`09ab08906`](https://github.com/rabbitmq/rabbitmq-server/commit/09ab089066e8148ebe30ce3183958ea039470826))
@@ -1440,6 +1450,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Bigger timeouts to reduce false-positives ([`e74af6a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e74af6a07a622bea7dac799980e2ae739ecc1dc7))
 * rabbit_auth_cache_SUITE: Bump `random_timing` expiry to 30 seconds ([`7f18c09`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7f18c0955f911f02ec1729c26f4c1ad67c6f4473))
 * Ensure correct argument is passed for AuthzData ([`dc34313`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dc343139c157a3b264fc871c7ab27624e40ba5e2))
 * Rename Sock to AuthzData ([`9df9387`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9df9387e06cb3aca03304811c290ba5de714ea69))
@@ -2378,6 +2389,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Add queue type column in queues page ([`1f20e12d`](https://github.com/rabbitmq/rabbitmq-management/commit/1f20e12d9577b91c1e410d65aeb78a2f9e126f35))
 * Naming: catch_no_user_vhost => catch_no_such_user_or_vhost ([`255729b2`](https://github.com/rabbitmq/rabbitmq-management/commit/255729b2c06cc4e206d8b581ece6528a878437e0))
 * Catch failures when there is no user/vhost. ([`83e47583`](https://github.com/rabbitmq/rabbitmq-management/commit/83e4758312b2a2b7ffe21cc2b4d809f5399fa755))
 * Fix function clause in bindings when using CORS headers. Enable OPTIONS method for bulk delete. ([`b7a71038`](https://github.com/rabbitmq/rabbitmq-management/commit/b7a71038f06e57e56b0425f919a594972a50ae47))
@@ -2704,6 +2716,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Compiler warning ([`c533053`](https://github.com/rabbitmq/rabbitmq-top/commit/c533053a3ad39c9080135017182a8055e1f3e787))
+* Take undefined return value from ets:info into account ([`d9d29a4`](https://github.com/rabbitmq/rabbitmq-top/commit/d9d29a45412f817251f1e8b3bb5a1f4c5466e346))
 * URL Cleanup ([`e71b7c6`](https://github.com/rabbitmq/rabbitmq-top/commit/e71b7c60707abfaf22118c93c3d768f9b003b518))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`555e15d`](https://github.com/rabbitmq/rabbitmq-top/commit/555e15dcf17af862ebe47572747c74519f73e95c))
 * Update rabbitmq-components.mk ([`abebd0b`](https://github.com/rabbitmq/rabbitmq-top/commit/abebd0b1aa13be21b38643f84d07e5e0facb537c))
