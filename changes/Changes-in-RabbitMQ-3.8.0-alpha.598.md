@@ -294,6 +294,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Clean up of non-local queue stats ([`0126fee`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0126feed0ae7c587827fd3ee1cc9978c0f9c8adf))
 * URL Cleanup ([`2034e27`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2034e278a1c06772513812ac330dba04b4656535))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`7e49802`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7e49802cb70d2718f3d023edb17368389261d9e2))
 * Provide a help description for CLI tools ([`c167e0b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c167e0badbbbdbfebf9ba35710f4987edc42ea03))
@@ -306,10 +307,13 @@ Commits since `v3.8.0-beta.3`:
 
 * Add queue type column in queues page ([`1f20e12d`](https://github.com/rabbitmq/rabbitmq-management/commit/1f20e12d9577b91c1e410d65aeb78a2f9e126f35))
 * Naming: catch_no_user_vhost => catch_no_such_user_or_vhost ([`255729b2`](https://github.com/rabbitmq/rabbitmq-management/commit/255729b2c06cc4e206d8b581ece6528a878437e0))
+* Hide SAC label if x-single-active-consumer=false ([`41b6fcab`](https://github.com/rabbitmq/rabbitmq-management/commit/41b6fcab74314cfba905c26bebe3d36ea272b435))
 * Catch failures when there is no user/vhost. ([`83e47583`](https://github.com/rabbitmq/rabbitmq-management/commit/83e4758312b2a2b7ffe21cc2b4d809f5399fa755))
 * Fix function clause in bindings when using CORS headers. Enable OPTIONS method for bulk delete. ([`b7a71038`](https://github.com/rabbitmq/rabbitmq-management/commit/b7a71038f06e57e56b0425f919a594972a50ae47))
 * Remove extra "to" ([`83ed1140`](https://github.com/rabbitmq/rabbitmq-management/commit/83ed1140e0ea8c87412272db9d2840bab4d5a813))
+* Display in-memory stats for quorum queues ([`6172c81b`](https://github.com/rabbitmq/rabbitmq-management/commit/6172c81b3dbd7923c097b468adf2964e726cc24d))
 * Sort the list of exchange types returned by the HTTP API ([`a5f6f002`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f6f0024af338418b5002c6ba1931f7d4b57864))
+* Add x-max-in-memory-length and x-max-in-memory-bytes arguments to quorum queues ([`7c3fbd50`](https://github.com/rabbitmq/rabbitmq-management/commit/7c3fbd50ada8f73ee3051723ec4bed57976edfde))
 * Convert check_vhost_access/3 to new API ([`aa563ed3`](https://github.com/rabbitmq/rabbitmq-management/commit/aa563ed37b90f10d7a778b4c6a9612e2fc683437))
 * allow uri with credentials formatter to accept multiple uris ([`a9ab603e`](https://github.com/rabbitmq/rabbitmq-management/commit/a9ab603e461245d03f81a2049c62785610445979))
 * URL Cleanup ([`758a2f6f`](https://github.com/rabbitmq/rabbitmq-management/commit/758a2f6fa1c46cab4b5eff21a0cd0a2da5f477fb))
@@ -2321,6 +2325,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Clean up of non-local queue stats ([`0126fee`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0126feed0ae7c587827fd3ee1cc9978c0f9c8adf))
 * URL Cleanup ([`2034e27`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2034e278a1c06772513812ac330dba04b4656535))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`7e49802`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7e49802cb70d2718f3d023edb17368389261d9e2))
 * Provide a help description for CLI tools ([`c167e0b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c167e0badbbbdbfebf9ba35710f4987edc42ea03))
@@ -2391,10 +2396,13 @@ Commits since `v3.7.4`:
 
 * Add queue type column in queues page ([`1f20e12d`](https://github.com/rabbitmq/rabbitmq-management/commit/1f20e12d9577b91c1e410d65aeb78a2f9e126f35))
 * Naming: catch_no_user_vhost => catch_no_such_user_or_vhost ([`255729b2`](https://github.com/rabbitmq/rabbitmq-management/commit/255729b2c06cc4e206d8b581ece6528a878437e0))
+* Hide SAC label if x-single-active-consumer=false ([`41b6fcab`](https://github.com/rabbitmq/rabbitmq-management/commit/41b6fcab74314cfba905c26bebe3d36ea272b435))
 * Catch failures when there is no user/vhost. ([`83e47583`](https://github.com/rabbitmq/rabbitmq-management/commit/83e4758312b2a2b7ffe21cc2b4d809f5399fa755))
 * Fix function clause in bindings when using CORS headers. Enable OPTIONS method for bulk delete. ([`b7a71038`](https://github.com/rabbitmq/rabbitmq-management/commit/b7a71038f06e57e56b0425f919a594972a50ae47))
 * Remove extra "to" ([`83ed1140`](https://github.com/rabbitmq/rabbitmq-management/commit/83ed1140e0ea8c87412272db9d2840bab4d5a813))
+* Display in-memory stats for quorum queues ([`6172c81b`](https://github.com/rabbitmq/rabbitmq-management/commit/6172c81b3dbd7923c097b468adf2964e726cc24d))
 * Sort the list of exchange types returned by the HTTP API ([`a5f6f002`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f6f0024af338418b5002c6ba1931f7d4b57864))
+* Add x-max-in-memory-length and x-max-in-memory-bytes arguments to quorum queues ([`7c3fbd50`](https://github.com/rabbitmq/rabbitmq-management/commit/7c3fbd50ada8f73ee3051723ec4bed57976edfde))
 * Convert check_vhost_access/3 to new API ([`aa563ed3`](https://github.com/rabbitmq/rabbitmq-management/commit/aa563ed37b90f10d7a778b4c6a9612e2fc683437))
 * allow uri with credentials formatter to accept multiple uris ([`a9ab603e`](https://github.com/rabbitmq/rabbitmq-management/commit/a9ab603e461245d03f81a2049c62785610445979))
 * URL Cleanup ([`758a2f6f`](https://github.com/rabbitmq/rabbitmq-management/commit/758a2f6fa1c46cab4b5eff21a0cd0a2da5f477fb))
