@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.3`:
 
+* rabbit_ssl_options: Blacklist TLS 1.3 until Erlang client implementation is finished ([`e2737dc`](https://github.com/rabbitmq/rabbitmq-common/commit/e2737dc734ba304fb37c9a352e8e0e5f536f87a7))
 * Don't support aes_ctr ciphers until OTP-22+ ([`d43f2eb`](https://github.com/rabbitmq/rabbitmq-common/commit/d43f2eb51900966ac4be567aaaf80c5ca912b222))
 * rabbit_misc: Generate a `NEW_PID_EXT`-based binary in compose_pid/4 ([`b0ac08f`](https://github.com/rabbitmq/rabbitmq-common/commit/b0ac08f542b0feb9cd244358af50ab952e5656ca))
 * Handle missing getconf command ([`b6abe30`](https://github.com/rabbitmq/rabbitmq-common/commit/b6abe30f154db2e7c14a3fc9b96a0d9dc044da8a))
@@ -31,14 +32,33 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Fix rabbit_fifo tests ([`fc5eb6c73`](https://github.com/rabbitmq/rabbitmq-server/commit/fc5eb6c73b24773b80e8cbf8620cadbe4f98f462))
+* Fix tests by make quorum queue discovery defensive ([`fa3cad4ee`](https://github.com/rabbitmq/rabbitmq-server/commit/fa3cad4ee15b04f1564e11bdb94d9685e627f800))
+* correct log effect type ([`2ad83292a`](https://github.com/rabbitmq/rabbitmq-server/commit/2ad83292a53a7d86ad56c7adff245d28989e9b32))
+* Correct log effect return type ([`e2919659c`](https://github.com/rabbitmq/rabbitmq-server/commit/e2919659cb0e6537d4b43c3ad7cebf08ad1414be))
+* Update quorum queue supervisor for memory calculation ([`9e4a67f99`](https://github.com/rabbitmq/rabbitmq-server/commit/9e4a67f99a19e4dc0ba5d68ddb79abaadab2ab85))
+* Add code to declare amq.rabbitmq.log exchange immediately after the / vhost is added or recovered ([`10a834d4c`](https://github.com/rabbitmq/rabbitmq-server/commit/10a834d4c35dfd8affff45d5c0d2a1dc52fc7cd2))
+* Do not use transactions in connection tracking process. ([`e5df4e6ee`](https://github.com/rabbitmq/rabbitmq-server/commit/e5df4e6ee105900087744ed40e58b8041738b9cd))
+* amq.rabbitmq.log really should be an internal exchange ([`fb6a83b63`](https://github.com/rabbitmq/rabbitmq-server/commit/fb6a83b63b415042b8f512545f3a2d506f2d5e83))
+* Reset in-memory counts after purging ([`1c182e755`](https://github.com/rabbitmq/rabbitmq-server/commit/1c182e755f35b0b65a9137cb9d0c4ea027d01e97))
+* Fix prefix msgs types ([`6d931d531`](https://github.com/rabbitmq/rabbitmq-server/commit/6d931d531567e4d51e3606ae8b5e2c35e9a59e05))
 * Reduce duplication ([`8daafd819`](https://github.com/rabbitmq/rabbitmq-server/commit/8daafd8191d77fca7194326042a2295c33ed0a9e))
 * Log amq.rabbitmq.log declaration failures as errors ([`383db8296`](https://github.com/rabbitmq/rabbitmq-server/commit/383db829635e6f3c25301c29635cc9c04bd71300))
 * Make sure amq.rabbitmq.log is accessible to client connections ([`12a8ca6d6`](https://github.com/rabbitmq/rabbitmq-server/commit/12a8ca6d6632d5452dca21c5a67ad5c21a6a4c97))
+* Rename $ra_no_return to $ra_no_reply ([`0e416ead0`](https://github.com/rabbitmq/rabbitmq-server/commit/0e416ead07251c2a4c1d9ae57b7b176e33d6d792))
 * Restore rabbit_connection_tracking_handler:close_connections/3 ([`99e883e3f`](https://github.com/rabbitmq/rabbitmq-server/commit/99e883e3fedb58270ac6b6b8e83982f4ef3e7038))
 * Handle connection tracking events in a separate process. ([`d1b893fe6`](https://github.com/rabbitmq/rabbitmq-server/commit/d1b893fe637638cba5984ac3653f8148ec0e517d))
+* Test that the indexes in the log effect are never lower than previous release cursor ([`fb3c71cb8`](https://github.com/rabbitmq/rabbitmq-server/commit/fb3c71cb89f57ae28948280e13cbd3160055c444))
+* Apply memory limit on returns ([`27ae52584`](https://github.com/rabbitmq/rabbitmq-server/commit/27ae52584f210b46138ce2750024d23da7166753))
+* Fix in-memory counters ([`19f8dec83`](https://github.com/rabbitmq/rabbitmq-server/commit/19f8dec83bfa899cf7d43e532ca8a52c73213a97))
 * Retry Mnesia tables wait in the `quorum_queue` feature flag migration ([`09ab08906`](https://github.com/rabbitmq/rabbitmq-server/commit/09ab089066e8148ebe30ce3183958ea039470826))
 * Quorum queue; make membership changes [more] idempotent ([`a1ab9545f`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ab9545f3644e6e14d36ff3a4223963c634fa8a))
+* Publish in memory stats ([`74aac9756`](https://github.com/rabbitmq/rabbitmq-server/commit/74aac975655b4d419ac53c911768048234edbb9a))
+* Batch log effect ([`99c582845`](https://github.com/rabbitmq/rabbitmq-server/commit/99c5828455973c6a719a982aa453e4f946bc3f64))
 * Purge stale node state from quorum queues ([`9dfa931d3`](https://github.com/rabbitmq/rabbitmq-server/commit/9dfa931d3275513da2d63e2913eef94d2c936311))
+* Use in memory limit for quorum queue tests ([`029594e4f`](https://github.com/rabbitmq/rabbitmq-server/commit/029594e4f3341b2949dae90b84e48e8c9fdd963c))
+* Return msg in basic.get when in-memory limit is reached ([`b56ca1c9d`](https://github.com/rabbitmq/rabbitmq-server/commit/b56ca1c9de895c770b196ea46f887ee2abafb48c))
+* Quorum queue in memory message limits ([`ce55899c8`](https://github.com/rabbitmq/rabbitmq-server/commit/ce55899c883839230f6e3a6546bb4db9087905bb))
 * Add a no_return() type spec to silence a Dialyzer warning ([`da1807002`](https://github.com/rabbitmq/rabbitmq-server/commit/da1807002385ccfceea5fd0929ee41640ad2c746))
 * Add comments ([`f5fb70b47`](https://github.com/rabbitmq/rabbitmq-server/commit/f5fb70b47ce2f508cea95b1c09e1adeaab70f3fc))
 * Rename function to convert forward slashes, use it in another place ([`4a441248c`](https://github.com/rabbitmq/rabbitmq-server/commit/4a441248c9b5544e5569f799ca0d93ec7541266e))
@@ -471,6 +491,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.7.4`:
 
+* rabbit_ssl_options: Blacklist TLS 1.3 until Erlang client implementation is finished ([`e2737dc`](https://github.com/rabbitmq/rabbitmq-common/commit/e2737dc734ba304fb37c9a352e8e0e5f536f87a7))
 * Don't support aes_ctr ciphers until OTP-22+ ([`d43f2eb`](https://github.com/rabbitmq/rabbitmq-common/commit/d43f2eb51900966ac4be567aaaf80c5ca912b222))
 * rabbit_misc: Generate a `NEW_PID_EXT`-based binary in compose_pid/4 ([`b0ac08f`](https://github.com/rabbitmq/rabbitmq-common/commit/b0ac08f542b0feb9cd244358af50ab952e5656ca))
 * Handle missing getconf command ([`b6abe30`](https://github.com/rabbitmq/rabbitmq-common/commit/b6abe30f154db2e7c14a3fc9b96a0d9dc044da8a))
@@ -653,14 +674,33 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Fix rabbit_fifo tests ([`fc5eb6c73`](https://github.com/rabbitmq/rabbitmq-server/commit/fc5eb6c73b24773b80e8cbf8620cadbe4f98f462))
+* Fix tests by make quorum queue discovery defensive ([`fa3cad4ee`](https://github.com/rabbitmq/rabbitmq-server/commit/fa3cad4ee15b04f1564e11bdb94d9685e627f800))
+* correct log effect type ([`2ad83292a`](https://github.com/rabbitmq/rabbitmq-server/commit/2ad83292a53a7d86ad56c7adff245d28989e9b32))
+* Correct log effect return type ([`e2919659c`](https://github.com/rabbitmq/rabbitmq-server/commit/e2919659cb0e6537d4b43c3ad7cebf08ad1414be))
+* Update quorum queue supervisor for memory calculation ([`9e4a67f99`](https://github.com/rabbitmq/rabbitmq-server/commit/9e4a67f99a19e4dc0ba5d68ddb79abaadab2ab85))
+* Add code to declare amq.rabbitmq.log exchange immediately after the / vhost is added or recovered ([`10a834d4c`](https://github.com/rabbitmq/rabbitmq-server/commit/10a834d4c35dfd8affff45d5c0d2a1dc52fc7cd2))
+* Do not use transactions in connection tracking process. ([`e5df4e6ee`](https://github.com/rabbitmq/rabbitmq-server/commit/e5df4e6ee105900087744ed40e58b8041738b9cd))
+* amq.rabbitmq.log really should be an internal exchange ([`fb6a83b63`](https://github.com/rabbitmq/rabbitmq-server/commit/fb6a83b63b415042b8f512545f3a2d506f2d5e83))
+* Reset in-memory counts after purging ([`1c182e755`](https://github.com/rabbitmq/rabbitmq-server/commit/1c182e755f35b0b65a9137cb9d0c4ea027d01e97))
+* Fix prefix msgs types ([`6d931d531`](https://github.com/rabbitmq/rabbitmq-server/commit/6d931d531567e4d51e3606ae8b5e2c35e9a59e05))
 * Reduce duplication ([`8daafd819`](https://github.com/rabbitmq/rabbitmq-server/commit/8daafd8191d77fca7194326042a2295c33ed0a9e))
 * Log amq.rabbitmq.log declaration failures as errors ([`383db8296`](https://github.com/rabbitmq/rabbitmq-server/commit/383db829635e6f3c25301c29635cc9c04bd71300))
 * Make sure amq.rabbitmq.log is accessible to client connections ([`12a8ca6d6`](https://github.com/rabbitmq/rabbitmq-server/commit/12a8ca6d6632d5452dca21c5a67ad5c21a6a4c97))
+* Rename $ra_no_return to $ra_no_reply ([`0e416ead0`](https://github.com/rabbitmq/rabbitmq-server/commit/0e416ead07251c2a4c1d9ae57b7b176e33d6d792))
 * Restore rabbit_connection_tracking_handler:close_connections/3 ([`99e883e3f`](https://github.com/rabbitmq/rabbitmq-server/commit/99e883e3fedb58270ac6b6b8e83982f4ef3e7038))
 * Handle connection tracking events in a separate process. ([`d1b893fe6`](https://github.com/rabbitmq/rabbitmq-server/commit/d1b893fe637638cba5984ac3653f8148ec0e517d))
+* Test that the indexes in the log effect are never lower than previous release cursor ([`fb3c71cb8`](https://github.com/rabbitmq/rabbitmq-server/commit/fb3c71cb89f57ae28948280e13cbd3160055c444))
+* Apply memory limit on returns ([`27ae52584`](https://github.com/rabbitmq/rabbitmq-server/commit/27ae52584f210b46138ce2750024d23da7166753))
+* Fix in-memory counters ([`19f8dec83`](https://github.com/rabbitmq/rabbitmq-server/commit/19f8dec83bfa899cf7d43e532ca8a52c73213a97))
 * Retry Mnesia tables wait in the `quorum_queue` feature flag migration ([`09ab08906`](https://github.com/rabbitmq/rabbitmq-server/commit/09ab089066e8148ebe30ce3183958ea039470826))
 * Quorum queue; make membership changes [more] idempotent ([`a1ab9545f`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ab9545f3644e6e14d36ff3a4223963c634fa8a))
+* Publish in memory stats ([`74aac9756`](https://github.com/rabbitmq/rabbitmq-server/commit/74aac975655b4d419ac53c911768048234edbb9a))
+* Batch log effect ([`99c582845`](https://github.com/rabbitmq/rabbitmq-server/commit/99c5828455973c6a719a982aa453e4f946bc3f64))
 * Purge stale node state from quorum queues ([`9dfa931d3`](https://github.com/rabbitmq/rabbitmq-server/commit/9dfa931d3275513da2d63e2913eef94d2c936311))
+* Use in memory limit for quorum queue tests ([`029594e4f`](https://github.com/rabbitmq/rabbitmq-server/commit/029594e4f3341b2949dae90b84e48e8c9fdd963c))
+* Return msg in basic.get when in-memory limit is reached ([`b56ca1c9d`](https://github.com/rabbitmq/rabbitmq-server/commit/b56ca1c9de895c770b196ea46f887ee2abafb48c))
+* Quorum queue in memory message limits ([`ce55899c8`](https://github.com/rabbitmq/rabbitmq-server/commit/ce55899c883839230f6e3a6546bb4db9087905bb))
 * Add a no_return() type spec to silence a Dialyzer warning ([`da1807002`](https://github.com/rabbitmq/rabbitmq-server/commit/da1807002385ccfceea5fd0929ee41640ad2c746))
 * Add comments ([`f5fb70b47`](https://github.com/rabbitmq/rabbitmq-server/commit/f5fb70b47ce2f508cea95b1c09e1adeaab70f3fc))
 * Rename function to convert forward slashes, use it in another place ([`4a441248c`](https://github.com/rabbitmq/rabbitmq-server/commit/4a441248c9b5544e5569f799ca0d93ec7541266e))
