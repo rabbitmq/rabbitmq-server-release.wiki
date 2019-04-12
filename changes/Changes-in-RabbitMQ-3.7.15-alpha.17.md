@@ -44,6 +44,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Update a test to be forward compatible with rabbit:status/0 format changes ([`41d5ebf0`](https://github.com/rabbitmq/rabbitmq-management/commit/41d5ebf0a91600228a482547faafc81698d08c78))
 * Merge pull request #688 from rabbitmq/do_not_fail_on_no_user_vhost ([`8d3a3f1c`](https://github.com/rabbitmq/rabbitmq-management/commit/8d3a3f1ccbd3c494a00b7f2a4b1b724088b27f9e))
 * Merge pull request #687 from rabbitmq/cors_header_bindings ([`47832d83`](https://github.com/rabbitmq/rabbitmq-management/commit/47832d83ff07998c72e3b0497214acf31df5d227))
 
@@ -106,6 +107,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Update a test to be forward compatible with rabbit:status/0 format changes ([`41d5ebf0`](https://github.com/rabbitmq/rabbitmq-management/commit/41d5ebf0a91600228a482547faafc81698d08c78))
 * Merge pull request #688 from rabbitmq/do_not_fail_on_no_user_vhost ([`8d3a3f1c`](https://github.com/rabbitmq/rabbitmq-management/commit/8d3a3f1ccbd3c494a00b7f2a4b1b724088b27f9e))
 * Merge pull request #687 from rabbitmq/cors_header_bindings ([`47832d83`](https://github.com/rabbitmq/rabbitmq-management/commit/47832d83ff07998c72e3b0497214acf31df5d227))
 
