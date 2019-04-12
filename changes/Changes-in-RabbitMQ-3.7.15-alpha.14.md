@@ -4,6 +4,7 @@
 
 Commits since `v3.7.14`:
 
+* rabbit_ssl_options: Blacklist TLS 1.3 until Erlang client implementation is finished ([`122b2c9`](https://github.com/rabbitmq/rabbitmq-common/commit/122b2c9c50b68e008db6fe6d0d6d4086db503645))
 * Merge pull request #322 from rabbitmq/dont-support-ctr ([`bcf2894`](https://github.com/rabbitmq/rabbitmq-common/commit/bcf2894e2e4935063d6ddaa4708dff064d6d96c0))
 * Make rabbit_pbe work for OTP-22 ([`fb534d3`](https://github.com/rabbitmq/rabbitmq-common/commit/fb534d3bcf2c9550b39c9e0b7506166d9655cad2))
 * Merge pull request #322 from rabbitmq/dont-support-ctr Don't support aes_ctr ciphers until OTP-22+ (cherry picked from commit 2099137b8ce9bb5b53bdacb4edbe8d589576d2b6) ([`38ee6fd`](https://github.com/rabbitmq/rabbitmq-common/commit/38ee6fd8721932e99c8b3f22b2eeabc1382743f8))
@@ -16,6 +17,8 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Merge pull request #1975 from rabbitmq/connection_tracking_no_transactions ([`ca15b133f`](https://github.com/rabbitmq/rabbitmq-server/commit/ca15b133f8ca3657571119b33abb4e721d0d2fda))
+* Merge pull request #1976 from rabbitmq/rabbitmq-server-1973-2 ([`2ad481bba`](https://github.com/rabbitmq/rabbitmq-server/commit/2ad481bba170335a30efd57996abcfe399783e44))
 * Merge pull request #1974 from rabbitmq/rabbitmq-server-1973 ([`3af42998a`](https://github.com/rabbitmq/rabbitmq-server/commit/3af42998a738baa7bc9e423a6da85f2aa5f89af4))
 * Restore rabbit_connection_tracking_handler:close_connections/3 ([`6a108c181`](https://github.com/rabbitmq/rabbitmq-server/commit/6a108c181dd45dbd9a81778b75f6da6027908f6b))
 * Merge pull request #1971 from rabbitmq/connection_tracking_process ([`134e40d12`](https://github.com/rabbitmq/rabbitmq-server/commit/134e40d12fef83689d943ff103ee41f901c679ad))
@@ -63,6 +66,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* rabbit_ssl_options: Blacklist TLS 1.3 until Erlang client implementation is finished ([`122b2c9`](https://github.com/rabbitmq/rabbitmq-common/commit/122b2c9c50b68e008db6fe6d0d6d4086db503645))
 * Merge pull request #322 from rabbitmq/dont-support-ctr ([`bcf2894`](https://github.com/rabbitmq/rabbitmq-common/commit/bcf2894e2e4935063d6ddaa4708dff064d6d96c0))
 * Make rabbit_pbe work for OTP-22 ([`fb534d3`](https://github.com/rabbitmq/rabbitmq-common/commit/fb534d3bcf2c9550b39c9e0b7506166d9655cad2))
 * Merge pull request #322 from rabbitmq/dont-support-ctr Don't support aes_ctr ciphers until OTP-22+ (cherry picked from commit 2099137b8ce9bb5b53bdacb4edbe8d589576d2b6) ([`38ee6fd`](https://github.com/rabbitmq/rabbitmq-common/commit/38ee6fd8721932e99c8b3f22b2eeabc1382743f8))
@@ -75,6 +79,8 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Merge pull request #1975 from rabbitmq/connection_tracking_no_transactions ([`ca15b133f`](https://github.com/rabbitmq/rabbitmq-server/commit/ca15b133f8ca3657571119b33abb4e721d0d2fda))
+* Merge pull request #1976 from rabbitmq/rabbitmq-server-1973-2 ([`2ad481bba`](https://github.com/rabbitmq/rabbitmq-server/commit/2ad481bba170335a30efd57996abcfe399783e44))
 * Merge pull request #1974 from rabbitmq/rabbitmq-server-1973 ([`3af42998a`](https://github.com/rabbitmq/rabbitmq-server/commit/3af42998a738baa7bc9e423a6da85f2aa5f89af4))
 * Restore rabbit_connection_tracking_handler:close_connections/3 ([`6a108c181`](https://github.com/rabbitmq/rabbitmq-server/commit/6a108c181dd45dbd9a81778b75f6da6027908f6b))
 * Merge pull request #1971 from rabbitmq/connection_tracking_process ([`134e40d12`](https://github.com/rabbitmq/rabbitmq-server/commit/134e40d12fef83689d943ff103ee41f901c679ad))
