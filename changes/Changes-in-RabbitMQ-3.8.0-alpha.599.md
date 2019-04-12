@@ -305,6 +305,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Update a test to be forward compatible with rabbit:status/0 format changes ([`29f8b992`](https://github.com/rabbitmq/rabbitmq-management/commit/29f8b992e1e3863ff95a647fa96c33ab83e7a64a))
 * Add queue type column in queues page ([`1f20e12d`](https://github.com/rabbitmq/rabbitmq-management/commit/1f20e12d9577b91c1e410d65aeb78a2f9e126f35))
 * Naming: catch_no_user_vhost => catch_no_such_user_or_vhost ([`255729b2`](https://github.com/rabbitmq/rabbitmq-management/commit/255729b2c06cc4e206d8b581ece6528a878437e0))
 * Hide SAC label if x-single-active-consumer=false ([`41b6fcab`](https://github.com/rabbitmq/rabbitmq-management/commit/41b6fcab74314cfba905c26bebe3d36ea272b435))
@@ -2394,6 +2395,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update a test to be forward compatible with rabbit:status/0 format changes ([`29f8b992`](https://github.com/rabbitmq/rabbitmq-management/commit/29f8b992e1e3863ff95a647fa96c33ab83e7a64a))
 * Add queue type column in queues page ([`1f20e12d`](https://github.com/rabbitmq/rabbitmq-management/commit/1f20e12d9577b91c1e410d65aeb78a2f9e126f35))
 * Naming: catch_no_user_vhost => catch_no_such_user_or_vhost ([`255729b2`](https://github.com/rabbitmq/rabbitmq-management/commit/255729b2c06cc4e206d8b581ece6528a878437e0))
 * Hide SAC label if x-single-active-consumer=false ([`41b6fcab`](https://github.com/rabbitmq/rabbitmq-management/commit/41b6fcab74314cfba905c26bebe3d36ea272b435))
