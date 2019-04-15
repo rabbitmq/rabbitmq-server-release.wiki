@@ -17,6 +17,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Introduce rabbit_vhost:count/0 (cherry picked from commit dc3c04ffc3862d89d24f55594ae62ab0f8747fdd) (cherry picked from commit d43970fa5bafa972f442471a99fc74bba58bd10f) ([`da6ae4a46`](https://github.com/rabbitmq/rabbitmq-server/commit/da6ae4a46b22d5ba5fd26199d1a2fddc20f99ccf))
 * Merge pull request #1975 from rabbitmq/connection_tracking_no_transactions ([`ca15b133f`](https://github.com/rabbitmq/rabbitmq-server/commit/ca15b133f8ca3657571119b33abb4e721d0d2fda))
 * Merge pull request #1976 from rabbitmq/rabbitmq-server-1973-2 ([`2ad481bba`](https://github.com/rabbitmq/rabbitmq-server/commit/2ad481bba170335a30efd57996abcfe399783e44))
 * Merge pull request #1974 from rabbitmq/rabbitmq-server-1973 ([`3af42998a`](https://github.com/rabbitmq/rabbitmq-server/commit/3af42998a738baa7bc9e423a6da85f2aa5f89af4))
@@ -80,6 +81,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Introduce rabbit_vhost:count/0 (cherry picked from commit dc3c04ffc3862d89d24f55594ae62ab0f8747fdd) (cherry picked from commit d43970fa5bafa972f442471a99fc74bba58bd10f) ([`da6ae4a46`](https://github.com/rabbitmq/rabbitmq-server/commit/da6ae4a46b22d5ba5fd26199d1a2fddc20f99ccf))
 * Merge pull request #1975 from rabbitmq/connection_tracking_no_transactions ([`ca15b133f`](https://github.com/rabbitmq/rabbitmq-server/commit/ca15b133f8ca3657571119b33abb4e721d0d2fda))
 * Merge pull request #1976 from rabbitmq/rabbitmq-server-1973-2 ([`2ad481bba`](https://github.com/rabbitmq/rabbitmq-server/commit/2ad481bba170335a30efd57996abcfe399783e44))
 * Merge pull request #1974 from rabbitmq/rabbitmq-server-1973 ([`3af42998a`](https://github.com/rabbitmq/rabbitmq-server/commit/3af42998a738baa7bc9e423a6da85f2aa5f89af4))
