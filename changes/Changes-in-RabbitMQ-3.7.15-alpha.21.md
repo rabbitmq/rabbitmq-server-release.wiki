@@ -4,6 +4,7 @@
 
 Commits since `v3.7.14`:
 
+* rabbit_resource_monitor_misc:parse_information_unit/1: coerce input to a list ([`9051c08`](https://github.com/rabbitmq/rabbitmq-common/commit/9051c08064cc88e0f7bdc4205cc1bf93928ccd3d))
 * rabbit_ssl_options: Blacklist TLS 1.3 until Erlang client implementation is finished ([`122b2c9`](https://github.com/rabbitmq/rabbitmq-common/commit/122b2c9c50b68e008db6fe6d0d6d4086db503645))
 * Merge pull request #322 from rabbitmq/dont-support-ctr ([`bcf2894`](https://github.com/rabbitmq/rabbitmq-common/commit/bcf2894e2e4935063d6ddaa4708dff064d6d96c0))
 * Make rabbit_pbe work for OTP-22 ([`fb534d3`](https://github.com/rabbitmq/rabbitmq-common/commit/fb534d3bcf2c9550b39c9e0b7506166d9655cad2))
@@ -40,6 +41,13 @@ Commits since `v3.7.14`:
 * rabbit_auth_cache_SUITE: Bump `random_timing` expiry to 30 seconds ([`325be01`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/325be0168dc93d929c3138708731c3a2b4307bb6))
 * Use socket for underlying backend call in vhost check ([`340602f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/340602fa6dd4c665c9077ab7007ea391f639872c))
 * Only cache based on client IP ([`1f11fc9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1f11fc9ab88981beed895382518bf52f39e59405))
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `v3.7.14`:
+
+* Explain the change in #54 ([`bd52c24`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bd52c24ba842dfe4cf7652ee72258d387fed0338))
+* Merge pull request #54 from velimir/close-connection ([`e3ea81b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e3ea81b9c3d91839d782837e04d6d6cabb32ab7b))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
@@ -68,6 +76,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* rabbit_resource_monitor_misc:parse_information_unit/1: coerce input to a list ([`9051c08`](https://github.com/rabbitmq/rabbitmq-common/commit/9051c08064cc88e0f7bdc4205cc1bf93928ccd3d))
 * rabbit_ssl_options: Blacklist TLS 1.3 until Erlang client implementation is finished ([`122b2c9`](https://github.com/rabbitmq/rabbitmq-common/commit/122b2c9c50b68e008db6fe6d0d6d4086db503645))
 * Merge pull request #322 from rabbitmq/dont-support-ctr ([`bcf2894`](https://github.com/rabbitmq/rabbitmq-common/commit/bcf2894e2e4935063d6ddaa4708dff064d6d96c0))
 * Make rabbit_pbe work for OTP-22 ([`fb534d3`](https://github.com/rabbitmq/rabbitmq-common/commit/fb534d3bcf2c9550b39c9e0b7506166d9655cad2))
@@ -104,6 +113,13 @@ Commits since `v3.7.14`:
 * rabbit_auth_cache_SUITE: Bump `random_timing` expiry to 30 seconds ([`325be01`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/325be0168dc93d929c3138708731c3a2b4307bb6))
 * Use socket for underlying backend call in vhost check ([`340602f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/340602fa6dd4c665c9077ab7007ea391f639872c))
 * Only cache based on client IP ([`1f11fc9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1f11fc9ab88981beed895382518bf52f39e59405))
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `v3.7.14`:
+
+* Explain the change in #54 ([`bd52c24`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bd52c24ba842dfe4cf7652ee72258d387fed0338))
+* Merge pull request #54 from velimir/close-connection ([`e3ea81b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e3ea81b9c3d91839d782837e04d6d6cabb32ab7b))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
