@@ -4,6 +4,9 @@
 
 Commits since `v3.8.0-beta.3`:
 
+* rabbit_resource_monitor_misc:parse_information_unit/1: coerce input to a list ([`f5f6b1c`](https://github.com/rabbitmq/rabbitmq-common/commit/f5f6b1c11443d6883ff2ce01a2fa546117c4a5a7))
+* Revert "Clarify" ([`19e2c3f`](https://github.com/rabbitmq/rabbitmq-common/commit/19e2c3fbf255cdfbe0e854e68761c765c0d6438e))
+* Clarify ([`e29907b`](https://github.com/rabbitmq/rabbitmq-common/commit/e29907b8b06841a907b4379efb7219639218070d))
 * rabbit_ssl_options: Blacklist TLS 1.3 until Erlang client implementation is finished ([`e2737dc`](https://github.com/rabbitmq/rabbitmq-common/commit/e2737dc734ba304fb37c9a352e8e0e5f536f87a7))
 * Don't support aes_ctr ciphers until OTP-22+ ([`d43f2eb`](https://github.com/rabbitmq/rabbitmq-common/commit/d43f2eb51900966ac4be567aaaf80c5ca912b222))
 * rabbit_misc: Generate a `NEW_PID_EXT`-based binary in compose_pid/4 ([`b0ac08f`](https://github.com/rabbitmq/rabbitmq-common/commit/b0ac08f542b0feb9cd244358af50ab952e5656ca))
@@ -32,10 +35,22 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* clustering_management_SUITE: Support 3.7.x status format as well ([`ddb96a813`](https://github.com/rabbitmq/rabbitmq-server/commit/ddb96a813306758c2b4fa86cf7eb064290b09d86))
+* clustering_management_SUITE: Adapt `status_with_alarm` to the new `cluster_status` output ([`35bc1cd98`](https://github.com/rabbitmq/rabbitmq-server/commit/35bc1cd98c3d9033103fac630b838a8296319459))
+* rabbit: Compute `totals` in status() only if RabbitMQ is running ([`442768afd`](https://github.com/rabbitmq/rabbitmq-server/commit/442768afdcbdcf1c08d9ca90f1704cfceae4734f))
+* rabbit:status/0: include server version information ([`21520705b`](https://github.com/rabbitmq/rabbitmq-server/commit/21520705b0f12dad729d8c68cfac38bdd68def1e))
+* rabbit:status/0: include node's data directory ([`92f378a3a`](https://github.com/rabbitmq/rabbitmq-server/commit/92f378a3a19c08c5a0c424c05c9572db695a485d))
+* Introduce rabbit_vhost:count/0 ([`d43970fa5`](https://github.com/rabbitmq/rabbitmq-server/commit/d43970fa5bafa972f442471a99fc74bba58bd10f))
+* rabbit:status/0: new section on basic (topology) totals ([`e553ecbc0`](https://github.com/rabbitmq/rabbitmq-server/commit/e553ecbc0173ad4e1962c127e9e94e27b3adbad1))
+* Introduce rabbit_vhost:count/0 ([`dc3c04ffc`](https://github.com/rabbitmq/rabbitmq-server/commit/dc3c04ffc3862d89d24f55594ae62ab0f8747fdd))
+* rabbit:status/0: add config file, log file and enabled plugin info ([`b5c62a5a5`](https://github.com/rabbitmq/rabbitmq-server/commit/b5c62a5a56843c5c651fe7fc532c4f4ba6764aa0))
 * Fix rabbit_fifo tests ([`fc5eb6c73`](https://github.com/rabbitmq/rabbitmq-server/commit/fc5eb6c73b24773b80e8cbf8620cadbe4f98f462))
+* rabbit:alarms/0: return more information about the alarm ([`0500f4237`](https://github.com/rabbitmq/rabbitmq-server/commit/0500f4237ac9c55834293049065949f2836803e0))
 * Fix tests by make quorum queue discovery defensive ([`fa3cad4ee`](https://github.com/rabbitmq/rabbitmq-server/commit/fa3cad4ee15b04f1564e11bdb94d9685e627f800))
 * correct log effect type ([`2ad83292a`](https://github.com/rabbitmq/rabbitmq-server/commit/2ad83292a53a7d86ad56c7adff245d28989e9b32))
 * Correct log effect return type ([`e2919659c`](https://github.com/rabbitmq/rabbitmq-server/commit/e2919659cb0e6537d4b43c3ad7cebf08ad1414be))
+* Formatting ([`958f6cebe`](https://github.com/rabbitmq/rabbitmq-server/commit/958f6cebe2f491d0b1dec5687710464bd88d148d))
+* rabbit:listeners/0: return full listener records ([`62943b3ff`](https://github.com/rabbitmq/rabbitmq-server/commit/62943b3ff0e2406c289f49afd042a7a24606963a))
 * Update quorum queue supervisor for memory calculation ([`9e4a67f99`](https://github.com/rabbitmq/rabbitmq-server/commit/9e4a67f99a19e4dc0ba5d68ddb79abaadab2ab85))
 * Add code to declare amq.rabbitmq.log exchange immediately after the / vhost is added or recovered ([`10a834d4c`](https://github.com/rabbitmq/rabbitmq-server/commit/10a834d4c35dfd8affff45d5c0d2a1dc52fc7cd2))
 * Do not use transactions in connection tracking process. ([`e5df4e6ee`](https://github.com/rabbitmq/rabbitmq-server/commit/e5df4e6ee105900087744ed40e58b8041738b9cd))
@@ -269,6 +284,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Explain the change in #54 ([`b8aac44`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b8aac4484ca0de50ac182f62020228416f9ddda8))
+* close connections properly even if init step failed ([`ebbf625`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ebbf6251cb02a8f17ca2253ed54ee01876bc872f))
 * (c) year bump ([`e0e40d6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e0e40d6b9fc97be90746c6d5d587b009ca25545d))
 * CLI commands: provide more information to the new help command ([`947e1c8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/947e1c860f8d9c8f575c752bf033eb46ade8ee4f))
 * URL Cleanup ([`ffd6e79`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ffd6e79f91e2f95b4fc373eceac11e3d0d751297))
@@ -314,6 +331,9 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Add cuttlefish schema for agent/disable_metrics_collector ([`7628e2a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7628e2a2701c7e596a14bcb8d802543fa8a6ee54))
+* rabbit_mgmt_gc_SUITE: Skip `quorum_queue_stats` if quorum queues are unsupported ([`9a3fa51`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9a3fa51a83ec99861b88d4116ae4aebf6b1d563e))
+* Option to disable metrics collector on startup ([`6bfbbe9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6bfbbe9c46eb0ca44249f01aa103a424bd764d0a))
 * Clean up of non-local queue stats ([`0126fee`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0126feed0ae7c587827fd3ee1cc9978c0f9c8adf))
 * URL Cleanup ([`2034e27`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2034e278a1c06772513812ac330dba04b4656535))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`7e49802`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7e49802cb70d2718f3d023edb17368389261d9e2))
@@ -491,6 +511,9 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.7.4`:
 
+* rabbit_resource_monitor_misc:parse_information_unit/1: coerce input to a list ([`f5f6b1c`](https://github.com/rabbitmq/rabbitmq-common/commit/f5f6b1c11443d6883ff2ce01a2fa546117c4a5a7))
+* Revert "Clarify" ([`19e2c3f`](https://github.com/rabbitmq/rabbitmq-common/commit/19e2c3fbf255cdfbe0e854e68761c765c0d6438e))
+* Clarify ([`e29907b`](https://github.com/rabbitmq/rabbitmq-common/commit/e29907b8b06841a907b4379efb7219639218070d))
 * rabbit_ssl_options: Blacklist TLS 1.3 until Erlang client implementation is finished ([`e2737dc`](https://github.com/rabbitmq/rabbitmq-common/commit/e2737dc734ba304fb37c9a352e8e0e5f536f87a7))
 * Don't support aes_ctr ciphers until OTP-22+ ([`d43f2eb`](https://github.com/rabbitmq/rabbitmq-common/commit/d43f2eb51900966ac4be567aaaf80c5ca912b222))
 * rabbit_misc: Generate a `NEW_PID_EXT`-based binary in compose_pid/4 ([`b0ac08f`](https://github.com/rabbitmq/rabbitmq-common/commit/b0ac08f542b0feb9cd244358af50ab952e5656ca))
@@ -674,10 +697,22 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* clustering_management_SUITE: Support 3.7.x status format as well ([`ddb96a813`](https://github.com/rabbitmq/rabbitmq-server/commit/ddb96a813306758c2b4fa86cf7eb064290b09d86))
+* clustering_management_SUITE: Adapt `status_with_alarm` to the new `cluster_status` output ([`35bc1cd98`](https://github.com/rabbitmq/rabbitmq-server/commit/35bc1cd98c3d9033103fac630b838a8296319459))
+* rabbit: Compute `totals` in status() only if RabbitMQ is running ([`442768afd`](https://github.com/rabbitmq/rabbitmq-server/commit/442768afdcbdcf1c08d9ca90f1704cfceae4734f))
+* rabbit:status/0: include server version information ([`21520705b`](https://github.com/rabbitmq/rabbitmq-server/commit/21520705b0f12dad729d8c68cfac38bdd68def1e))
+* rabbit:status/0: include node's data directory ([`92f378a3a`](https://github.com/rabbitmq/rabbitmq-server/commit/92f378a3a19c08c5a0c424c05c9572db695a485d))
+* Introduce rabbit_vhost:count/0 ([`d43970fa5`](https://github.com/rabbitmq/rabbitmq-server/commit/d43970fa5bafa972f442471a99fc74bba58bd10f))
+* rabbit:status/0: new section on basic (topology) totals ([`e553ecbc0`](https://github.com/rabbitmq/rabbitmq-server/commit/e553ecbc0173ad4e1962c127e9e94e27b3adbad1))
+* Introduce rabbit_vhost:count/0 ([`dc3c04ffc`](https://github.com/rabbitmq/rabbitmq-server/commit/dc3c04ffc3862d89d24f55594ae62ab0f8747fdd))
+* rabbit:status/0: add config file, log file and enabled plugin info ([`b5c62a5a5`](https://github.com/rabbitmq/rabbitmq-server/commit/b5c62a5a56843c5c651fe7fc532c4f4ba6764aa0))
 * Fix rabbit_fifo tests ([`fc5eb6c73`](https://github.com/rabbitmq/rabbitmq-server/commit/fc5eb6c73b24773b80e8cbf8620cadbe4f98f462))
+* rabbit:alarms/0: return more information about the alarm ([`0500f4237`](https://github.com/rabbitmq/rabbitmq-server/commit/0500f4237ac9c55834293049065949f2836803e0))
 * Fix tests by make quorum queue discovery defensive ([`fa3cad4ee`](https://github.com/rabbitmq/rabbitmq-server/commit/fa3cad4ee15b04f1564e11bdb94d9685e627f800))
 * correct log effect type ([`2ad83292a`](https://github.com/rabbitmq/rabbitmq-server/commit/2ad83292a53a7d86ad56c7adff245d28989e9b32))
 * Correct log effect return type ([`e2919659c`](https://github.com/rabbitmq/rabbitmq-server/commit/e2919659cb0e6537d4b43c3ad7cebf08ad1414be))
+* Formatting ([`958f6cebe`](https://github.com/rabbitmq/rabbitmq-server/commit/958f6cebe2f491d0b1dec5687710464bd88d148d))
+* rabbit:listeners/0: return full listener records ([`62943b3ff`](https://github.com/rabbitmq/rabbitmq-server/commit/62943b3ff0e2406c289f49afd042a7a24606963a))
 * Update quorum queue supervisor for memory calculation ([`9e4a67f99`](https://github.com/rabbitmq/rabbitmq-server/commit/9e4a67f99a19e4dc0ba5d68ddb79abaadab2ab85))
 * Add code to declare amq.rabbitmq.log exchange immediately after the / vhost is added or recovered ([`10a834d4c`](https://github.com/rabbitmq/rabbitmq-server/commit/10a834d4c35dfd8affff45d5c0d2a1dc52fc7cd2))
 * Do not use transactions in connection tracking process. ([`e5df4e6ee`](https://github.com/rabbitmq/rabbitmq-server/commit/e5df4e6ee105900087744ed40e58b8041738b9cd))
@@ -2150,6 +2185,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Explain the change in #54 ([`b8aac44`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b8aac4484ca0de50ac182f62020228416f9ddda8))
+* close connections properly even if init step failed ([`ebbf625`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ebbf6251cb02a8f17ca2253ed54ee01876bc872f))
 * (c) year bump ([`e0e40d6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e0e40d6b9fc97be90746c6d5d587b009ca25545d))
 * CLI commands: provide more information to the new help command ([`947e1c8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/947e1c860f8d9c8f575c752bf033eb46ade8ee4f))
 * URL Cleanup ([`ffd6e79`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ffd6e79f91e2f95b4fc373eceac11e3d0d751297))
@@ -2366,6 +2403,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add cuttlefish schema for agent/disable_metrics_collector ([`7628e2a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7628e2a2701c7e596a14bcb8d802543fa8a6ee54))
+* rabbit_mgmt_gc_SUITE: Skip `quorum_queue_stats` if quorum queues are unsupported ([`9a3fa51`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9a3fa51a83ec99861b88d4116ae4aebf6b1d563e))
+* Option to disable metrics collector on startup ([`6bfbbe9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6bfbbe9c46eb0ca44249f01aa103a424bd764d0a))
 * Clean up of non-local queue stats ([`0126fee`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0126feed0ae7c587827fd3ee1cc9978c0f9c8adf))
 * URL Cleanup ([`2034e27`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2034e278a1c06772513812ac330dba04b4656535))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`7e49802`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7e49802cb70d2718f3d023edb17368389261d9e2))
