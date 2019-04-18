@@ -128,6 +128,9 @@ Commits since `v3.8.0-beta.3`:
 
 * activemq_ct_helpers: Skip test if waiting for ActiveMQ fails ([`ddd8ed5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/ddd8ed5b0f71a8127ff10df7a372d2c7612fe157))
 * URL Cleanup ([`97e24ce`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/97e24cec149710ca9d64edbcdbedaa7b9b528693))
+* update all the filters ([`b4454a4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b4454a4d6b080084d58ff6c96673e0bd6a893f38))
+* update ([`682343d`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/682343dedb0397213478b147756c3ea2a729e688))
+* dirty hack the filter ([`7d77047`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/7d7704739114a6ad8565d1a1bfa6570bf81241aa))
 * URL Cleanup ([`3fc9422`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3fc94228f1c93008f7210063b8191d62eb825232))
 * Update rabbitmq-components.mk ([`01fb1e1`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/01fb1e10204e7170263e3c5d4a61e3242c096194))
 * Update rabbitmq-components.mk ([`b7e346a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b7e346ab5faf4fee17199ce7694b91458ed5df36))
@@ -1425,6 +1428,9 @@ Commits since `v3.7.0`:
 
 * activemq_ct_helpers: Skip test if waiting for ActiveMQ fails ([`ddd8ed5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/ddd8ed5b0f71a8127ff10df7a372d2c7612fe157))
 * URL Cleanup ([`97e24ce`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/97e24cec149710ca9d64edbcdbedaa7b9b528693))
+* update all the filters ([`b4454a4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b4454a4d6b080084d58ff6c96673e0bd6a893f38))
+* update ([`682343d`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/682343dedb0397213478b147756c3ea2a729e688))
+* dirty hack the filter ([`7d77047`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/7d7704739114a6ad8565d1a1bfa6570bf81241aa))
 * URL Cleanup ([`3fc9422`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3fc94228f1c93008f7210063b8191d62eb825232))
 * Update rabbitmq-components.mk ([`01fb1e1`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/01fb1e10204e7170263e3c5d4a61e3242c096194))
 * Update rabbitmq-components.mk ([`b7e346a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b7e346ab5faf4fee17199ce7694b91458ed5df36))
