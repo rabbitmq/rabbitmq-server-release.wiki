@@ -4,6 +4,7 @@
 
 Commits since `v3.7.14`:
 
+* rabbit_pbe: Use the new `crypto:supports/1` function in Erlang 22 ([`70db02e`](https://github.com/rabbitmq/rabbitmq-common/commit/70db02e7c056b0f920fb3126df3de8d3f8f27038))
 * rabbit_resource_monitor_misc:parse_information_unit/1: coerce input to a list ([`9051c08`](https://github.com/rabbitmq/rabbitmq-common/commit/9051c08064cc88e0f7bdc4205cc1bf93928ccd3d))
 * rabbit_ssl_options: Blacklist TLS 1.3 until Erlang client implementation is finished ([`122b2c9`](https://github.com/rabbitmq/rabbitmq-common/commit/122b2c9c50b68e008db6fe6d0d6d4086db503645))
 * Merge pull request #322 from rabbitmq/dont-support-ctr ([`bcf2894`](https://github.com/rabbitmq/rabbitmq-common/commit/bcf2894e2e4935063d6ddaa4708dff064d6d96c0))
@@ -77,6 +78,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* rabbit_pbe: Use the new `crypto:supports/1` function in Erlang 22 ([`70db02e`](https://github.com/rabbitmq/rabbitmq-common/commit/70db02e7c056b0f920fb3126df3de8d3f8f27038))
 * rabbit_resource_monitor_misc:parse_information_unit/1: coerce input to a list ([`9051c08`](https://github.com/rabbitmq/rabbitmq-common/commit/9051c08064cc88e0f7bdc4205cc1bf93928ccd3d))
 * rabbit_ssl_options: Blacklist TLS 1.3 until Erlang client implementation is finished ([`122b2c9`](https://github.com/rabbitmq/rabbitmq-common/commit/122b2c9c50b68e008db6fe6d0d6d4086db503645))
 * Merge pull request #322 from rabbitmq/dont-support-ctr ([`bcf2894`](https://github.com/rabbitmq/rabbitmq-common/commit/bcf2894e2e4935063d6ddaa4708dff064d6d96c0))
