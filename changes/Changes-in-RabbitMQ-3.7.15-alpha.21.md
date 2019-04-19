@@ -68,6 +68,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Require Elixir 1.7.4 for building ([`bffb77a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bffb77ab85df59c2487e752b9a3df98d11fd74d0))
 * URL Cleanup ([`ef30ac7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ef30ac755fc73ac0d53f2eeb8cbb97fa07318fd0))
 
 # Changes since RabbitMQ 3.7.14
@@ -140,4 +141,5 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Require Elixir 1.7.4 for building ([`bffb77a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bffb77ab85df59c2487e752b9a3df98d11fd74d0))
 * URL Cleanup ([`ef30ac7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ef30ac755fc73ac0d53f2eeb8cbb97fa07318fd0))
