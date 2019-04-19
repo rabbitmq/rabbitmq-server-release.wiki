@@ -502,6 +502,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Require Elixir 1.7.4 for building ([`1b622c5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1b622c505f26645221ae7857241f68aa30646678))
 * Debian, RPM: Require Erlang 21.3 ([`3bedc70`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3bedc70d927589c9f919ac3ba42d1db61d78c46e))
 * URL Cleanup ([`8bcebe2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8bcebe2185ca7f5d53a9a4bd11f81ee320f92e3d))
 * URL Cleanup ([`19b22db`](https://github.com/rabbitmq/rabbitmq-server-release/commit/19b22db1f48c0e6be0d79033810b4e51bcbdaeb1))
@@ -3401,6 +3402,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Require Elixir 1.7.4 for building ([`1b622c5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1b622c505f26645221ae7857241f68aa30646678))
 * Debian, RPM: Require Erlang 21.3 ([`3bedc70`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3bedc70d927589c9f919ac3ba42d1db61d78c46e))
 * URL Cleanup ([`8bcebe2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8bcebe2185ca7f5d53a9a4bd11f81ee320f92e3d))
 * URL Cleanup ([`19b22db`](https://github.com/rabbitmq/rabbitmq-server-release/commit/19b22db1f48c0e6be0d79033810b4e51bcbdaeb1))
