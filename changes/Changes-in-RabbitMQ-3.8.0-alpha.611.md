@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.3`:
 
+* rabbit_pbe: Use the new `crypto:supports/1` function in Erlang 22 ([`0545cae`](https://github.com/rabbitmq/rabbitmq-common/commit/0545caefd8186dd5862d97e10ba4396e2886604d))
 * rabbit_misc: introduce rabbitmq_and_erlang_versions/0 ([`3109216`](https://github.com/rabbitmq/rabbitmq-common/commit/3109216517507652a4a72a4e105bcf0546ee1c4a))
 * rabbit_resource_monitor_misc:parse_information_unit/1: coerce input to a list ([`f5f6b1c`](https://github.com/rabbitmq/rabbitmq-common/commit/f5f6b1c11443d6883ff2ce01a2fa546117c4a5a7))
 * Revert "Clarify" ([`19e2c3f`](https://github.com/rabbitmq/rabbitmq-common/commit/19e2c3fbf255cdfbe0e854e68761c765c0d6438e))
@@ -517,6 +518,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.7.4`:
 
+* rabbit_pbe: Use the new `crypto:supports/1` function in Erlang 22 ([`0545cae`](https://github.com/rabbitmq/rabbitmq-common/commit/0545caefd8186dd5862d97e10ba4396e2886604d))
 * rabbit_misc: introduce rabbitmq_and_erlang_versions/0 ([`3109216`](https://github.com/rabbitmq/rabbitmq-common/commit/3109216517507652a4a72a4e105bcf0546ee1c4a))
 * rabbit_resource_monitor_misc:parse_information_unit/1: coerce input to a list ([`f5f6b1c`](https://github.com/rabbitmq/rabbitmq-common/commit/f5f6b1c11443d6883ff2ce01a2fa546117c4a5a7))
 * Revert "Clarify" ([`19e2c3f`](https://github.com/rabbitmq/rabbitmq-common/commit/19e2c3fbf255cdfbe0e854e68761c765c0d6438e))
