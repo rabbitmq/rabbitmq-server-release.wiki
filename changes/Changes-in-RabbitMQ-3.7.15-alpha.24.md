@@ -4,6 +4,8 @@
 
 Commits since `v3.7.14`:
 
+* rabbit_misc: introduce rabbitmq_and_erlang_versions/0 ([`1e1b189`](https://github.com/rabbitmq/rabbitmq-common/commit/1e1b1892af8db74d55b67341a97afcb15d8f80a3))
+* rabbit_pbe: Default cipher's name depends on Erlang version ([`59922cf`](https://github.com/rabbitmq/rabbitmq-common/commit/59922cf7be3214d220fad521fa348ebed49e2122))
 * rabbit_pbe: Use the new `crypto:supports/1` function in Erlang 22 ([`70db02e`](https://github.com/rabbitmq/rabbitmq-common/commit/70db02e7c056b0f920fb3126df3de8d3f8f27038))
 * rabbit_resource_monitor_misc:parse_information_unit/1: coerce input to a list ([`9051c08`](https://github.com/rabbitmq/rabbitmq-common/commit/9051c08064cc88e0f7bdc4205cc1bf93928ccd3d))
 * rabbit_ssl_options: Blacklist TLS 1.3 until Erlang client implementation is finished ([`122b2c9`](https://github.com/rabbitmq/rabbitmq-common/commit/122b2c9c50b68e008db6fe6d0d6d4086db503645))
@@ -19,6 +21,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Makefile: Remove cipher/hash/iterations default values from default app. env. ([`35c892081`](https://github.com/rabbitmq/rabbitmq-server/commit/35c892081923629fb5b6b0f598f0ddb4da1fd4fd))
 * Introduce rabbit_vhost:count/0 (cherry picked from commit dc3c04ffc3862d89d24f55594ae62ab0f8747fdd) (cherry picked from commit d43970fa5bafa972f442471a99fc74bba58bd10f) ([`da6ae4a46`](https://github.com/rabbitmq/rabbitmq-server/commit/da6ae4a46b22d5ba5fd26199d1a2fddc20f99ccf))
 * Merge pull request #1975 from rabbitmq/connection_tracking_no_transactions ([`ca15b133f`](https://github.com/rabbitmq/rabbitmq-server/commit/ca15b133f8ca3657571119b33abb4e721d0d2fda))
 * Merge pull request #1976 from rabbitmq/rabbitmq-server-1973-2 ([`2ad481bba`](https://github.com/rabbitmq/rabbitmq-server/commit/2ad481bba170335a30efd57996abcfe399783e44))
@@ -78,6 +81,8 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* rabbit_misc: introduce rabbitmq_and_erlang_versions/0 ([`1e1b189`](https://github.com/rabbitmq/rabbitmq-common/commit/1e1b1892af8db74d55b67341a97afcb15d8f80a3))
+* rabbit_pbe: Default cipher's name depends on Erlang version ([`59922cf`](https://github.com/rabbitmq/rabbitmq-common/commit/59922cf7be3214d220fad521fa348ebed49e2122))
 * rabbit_pbe: Use the new `crypto:supports/1` function in Erlang 22 ([`70db02e`](https://github.com/rabbitmq/rabbitmq-common/commit/70db02e7c056b0f920fb3126df3de8d3f8f27038))
 * rabbit_resource_monitor_misc:parse_information_unit/1: coerce input to a list ([`9051c08`](https://github.com/rabbitmq/rabbitmq-common/commit/9051c08064cc88e0f7bdc4205cc1bf93928ccd3d))
 * rabbit_ssl_options: Blacklist TLS 1.3 until Erlang client implementation is finished ([`122b2c9`](https://github.com/rabbitmq/rabbitmq-common/commit/122b2c9c50b68e008db6fe6d0d6d4086db503645))
@@ -93,6 +98,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Makefile: Remove cipher/hash/iterations default values from default app. env. ([`35c892081`](https://github.com/rabbitmq/rabbitmq-server/commit/35c892081923629fb5b6b0f598f0ddb4da1fd4fd))
 * Introduce rabbit_vhost:count/0 (cherry picked from commit dc3c04ffc3862d89d24f55594ae62ab0f8747fdd) (cherry picked from commit d43970fa5bafa972f442471a99fc74bba58bd10f) ([`da6ae4a46`](https://github.com/rabbitmq/rabbitmq-server/commit/da6ae4a46b22d5ba5fd26199d1a2fddc20f99ccf))
 * Merge pull request #1975 from rabbitmq/connection_tracking_no_transactions ([`ca15b133f`](https://github.com/rabbitmq/rabbitmq-server/commit/ca15b133f8ca3657571119b33abb4e721d0d2fda))
 * Merge pull request #1976 from rabbitmq/rabbitmq-server-1973-2 ([`2ad481bba`](https://github.com/rabbitmq/rabbitmq-server/commit/2ad481bba170335a30efd57996abcfe399783e44))
