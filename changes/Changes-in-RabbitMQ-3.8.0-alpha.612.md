@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.3`:
 
+* rabbit_pbe: Default cipher's name depends on Erlang version ([`4349c9b`](https://github.com/rabbitmq/rabbitmq-common/commit/4349c9b2e6c226996433c6bec14dded997410560))
 * rabbit_pbe: Use the new `crypto:supports/1` function in Erlang 22 ([`0545cae`](https://github.com/rabbitmq/rabbitmq-common/commit/0545caefd8186dd5862d97e10ba4396e2886604d))
 * rabbit_misc: introduce rabbitmq_and_erlang_versions/0 ([`3109216`](https://github.com/rabbitmq/rabbitmq-common/commit/3109216517507652a4a72a4e105bcf0546ee1c4a))
 * rabbit_resource_monitor_misc:parse_information_unit/1: coerce input to a list ([`f5f6b1c`](https://github.com/rabbitmq/rabbitmq-common/commit/f5f6b1c11443d6883ff2ce01a2fa546117c4a5a7))
@@ -37,6 +38,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Makefile: Remove cipher/hash/iterations default values from default app. env. ([`5325e06bc`](https://github.com/rabbitmq/rabbitmq-server/commit/5325e06bcff49f2c59f0acc496f83c8b233945a0))
 * clustering_management_SUITE: don't depend on `cluster_status` output, querry alarms via rpc ([`57b805435`](https://github.com/rabbitmq/rabbitmq-server/commit/57b8054359b30379a933bc825212952777af1792))
 * clustering_management_SUITE: Support 3.7.x status format as well ([`ddb96a813`](https://github.com/rabbitmq/rabbitmq-server/commit/ddb96a813306758c2b4fa86cf7eb064290b09d86))
 * clustering_management_SUITE: Adapt `status_with_alarm` to the new `cluster_status` output ([`35bc1cd98`](https://github.com/rabbitmq/rabbitmq-server/commit/35bc1cd98c3d9033103fac630b838a8296319459))
@@ -518,6 +520,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.7.4`:
 
+* rabbit_pbe: Default cipher's name depends on Erlang version ([`4349c9b`](https://github.com/rabbitmq/rabbitmq-common/commit/4349c9b2e6c226996433c6bec14dded997410560))
 * rabbit_pbe: Use the new `crypto:supports/1` function in Erlang 22 ([`0545cae`](https://github.com/rabbitmq/rabbitmq-common/commit/0545caefd8186dd5862d97e10ba4396e2886604d))
 * rabbit_misc: introduce rabbitmq_and_erlang_versions/0 ([`3109216`](https://github.com/rabbitmq/rabbitmq-common/commit/3109216517507652a4a72a4e105bcf0546ee1c4a))
 * rabbit_resource_monitor_misc:parse_information_unit/1: coerce input to a list ([`f5f6b1c`](https://github.com/rabbitmq/rabbitmq-common/commit/f5f6b1c11443d6883ff2ce01a2fa546117c4a5a7))
@@ -706,6 +709,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Makefile: Remove cipher/hash/iterations default values from default app. env. ([`5325e06bc`](https://github.com/rabbitmq/rabbitmq-server/commit/5325e06bcff49f2c59f0acc496f83c8b233945a0))
 * clustering_management_SUITE: don't depend on `cluster_status` output, querry alarms via rpc ([`57b805435`](https://github.com/rabbitmq/rabbitmq-server/commit/57b8054359b30379a933bc825212952777af1792))
 * clustering_management_SUITE: Support 3.7.x status format as well ([`ddb96a813`](https://github.com/rabbitmq/rabbitmq-server/commit/ddb96a813306758c2b4fa86cf7eb064290b09d86))
 * clustering_management_SUITE: Adapt `status_with_alarm` to the new `cluster_status` output ([`35bc1cd98`](https://github.com/rabbitmq/rabbitmq-server/commit/35bc1cd98c3d9033103fac630b838a8296319459))
