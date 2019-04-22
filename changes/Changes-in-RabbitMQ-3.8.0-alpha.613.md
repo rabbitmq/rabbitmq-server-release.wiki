@@ -436,6 +436,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Tests for #110 ([`7dff811`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7dff811dd6ed5469da3221bfe08a6f115df79018))
+* Allow fallback to default_login when using a CONNECT frame ([`7f4ee47`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7f4ee47a8369931b4f29597b8bfe1b098d41a927))
 * URL Cleanup ([`b19bf68`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b19bf68cfa55b304de57514ca43b1717c68b643b))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`4da4faf`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4da4faf750cc8c467b4f259b8175d93823f16f41))
 * Update rabbitmq-components.mk ([`87796f0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/87796f05fa1e04eb0ca1bdb1a860cfbeab1d68f0))
@@ -3010,6 +3012,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Tests for #110 ([`7dff811`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7dff811dd6ed5469da3221bfe08a6f115df79018))
+* Allow fallback to default_login when using a CONNECT frame ([`7f4ee47`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7f4ee47a8369931b4f29597b8bfe1b098d41a927))
 * URL Cleanup ([`b19bf68`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b19bf68cfa55b304de57514ca43b1717c68b643b))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`4da4faf`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4da4faf750cc8c467b4f259b8175d93823f16f41))
 * Update rabbitmq-components.mk ([`87796f0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/87796f05fa1e04eb0ca1bdb1a860cfbeab1d68f0))
