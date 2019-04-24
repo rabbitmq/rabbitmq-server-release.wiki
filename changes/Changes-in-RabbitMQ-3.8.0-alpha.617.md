@@ -180,6 +180,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Updated Readme.md to include HTTP Method in conf ([`71c18b0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/71c18b050b54f7d68d34d00a9ed63a393948920b))
 * Update rabbitmq-components.mk ([`de51570`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/de51570afedc3b20427beac4fe65ccf3c5d7b784))
 * Take peeraddr as binary() into account ([`9b62fd4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b62fd4891cafe029e77e88f89e011ed4a0e45a3))
 * Ensure tuple IP is formatted correctly ([`6911590`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/69115906b9504231e615ebb3548b69b61e3e28e0))
@@ -379,6 +380,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Add stats HTTP redirect test ([`853f6f38`](https://github.com/rabbitmq/rabbitmq-management/commit/853f6f38694cf799e1f07cff61a7fe940002037d))
+* Fold stats documentation into the main HTTP API doc guide ([`45da174e`](https://github.com/rabbitmq/rabbitmq-management/commit/45da174e718adfe28205957ac1ade07296691a53))
 * Fix missed rabbitmq-components.mk update ([`4f0a971b`](https://github.com/rabbitmq/rabbitmq-management/commit/4f0a971bcd79325046849a1d29215196c55552a6))
 * Fix bytes prefix symbol ([`de335bab`](https://github.com/rabbitmq/rabbitmq-management/commit/de335babb19e844ef9a5b19d76f3211cd49702ed))
 * Update a test to be forward compatible with rabbit:status/0 format changes ([`29f8b992`](https://github.com/rabbitmq/rabbitmq-management/commit/29f8b992e1e3863ff95a647fa96c33ab83e7a64a))
@@ -1673,6 +1676,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Updated Readme.md to include HTTP Method in conf ([`71c18b0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/71c18b050b54f7d68d34d00a9ed63a393948920b))
 * Update rabbitmq-components.mk ([`de51570`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/de51570afedc3b20427beac4fe65ccf3c5d7b784))
 * Take peeraddr as binary() into account ([`9b62fd4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b62fd4891cafe029e77e88f89e011ed4a0e45a3))
 * Ensure tuple IP is formatted correctly ([`6911590`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/69115906b9504231e615ebb3548b69b61e3e28e0))
@@ -2581,6 +2585,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Add stats HTTP redirect test ([`853f6f38`](https://github.com/rabbitmq/rabbitmq-management/commit/853f6f38694cf799e1f07cff61a7fe940002037d))
+* Fold stats documentation into the main HTTP API doc guide ([`45da174e`](https://github.com/rabbitmq/rabbitmq-management/commit/45da174e718adfe28205957ac1ade07296691a53))
 * Fix missed rabbitmq-components.mk update ([`4f0a971b`](https://github.com/rabbitmq/rabbitmq-management/commit/4f0a971bcd79325046849a1d29215196c55552a6))
 * Fix bytes prefix symbol ([`de335bab`](https://github.com/rabbitmq/rabbitmq-management/commit/de335babb19e844ef9a5b19d76f3211cd49702ed))
 * Update a test to be forward compatible with rabbit:status/0 format changes ([`29f8b992`](https://github.com/rabbitmq/rabbitmq-management/commit/29f8b992e1e3863ff95a647fa96c33ab83e7a64a))
