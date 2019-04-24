@@ -413,6 +413,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `164374321`:
 
+* Add persistent messages panels, improve panel grouping ([`16dd1e0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/16dd1e00a6d4e86cea4d14d482b73a7ce9d3530d))
 * Display more message metrics, simulate different types of publishers/consumers ([`10c2709`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/10c27093528cc7def57c080bd08231de5a84cbe8))
 * Fix eunit_formatters test dependency resolution ([`1af567c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1af567c2cc6ebeb8dffeb14ed1be570bafba28b2))
 * Set demo-friendly memory & disk-space limits ([`2b5f7c7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2b5f7c7d712457c100ce888503728314ade6d594))
@@ -2840,6 +2841,7 @@ Commits since `v3.7.4`:
 
 Commits since `164374321`:
 
+* Add persistent messages panels, improve panel grouping ([`16dd1e0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/16dd1e00a6d4e86cea4d14d482b73a7ce9d3530d))
 * Display more message metrics, simulate different types of publishers/consumers ([`10c2709`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/10c27093528cc7def57c080bd08231de5a84cbe8))
 * Fix eunit_formatters test dependency resolution ([`1af567c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1af567c2cc6ebeb8dffeb14ed1be570bafba28b2))
 * Set demo-friendly memory & disk-space limits ([`2b5f7c7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2b5f7c7d712457c100ce888503728314ade6d594))
