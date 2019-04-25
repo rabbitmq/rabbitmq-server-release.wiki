@@ -423,6 +423,13 @@ Commits since `v3.8.0-beta.3`:
 * file:list_dir does not include directory itself ([`e3530a54`](https://github.com/rabbitmq/rabbitmq-management/commit/e3530a5489b99413b3bf5440c31813c6497f669a))
 * Allow loading definitions from file or directory ([`2ca24e9a`](https://github.com/rabbitmq/rabbitmq-management/commit/2ca24e9a3fd0d5247d6cbaa6ee58eb52005ca654))
 
+## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
+
+Commits since `164374751`:
+
+* Wording improvements ([`c25e1f6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c25e1f614d4c941a1893d231b1cd9f47de3b1793))
+* Build Docker image based on latest alpha release ([`9d58958`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9d58958ac1df8efeb2d70fa81c75b26c42693b59))
+
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
 Commits since `v3.8.0-beta.3`:
@@ -2846,6 +2853,13 @@ Commits since `v3.7.4`:
 * Travis CI: Update config from rabbitmq-common ([`66f74a00`](https://github.com/rabbitmq/rabbitmq-management/commit/66f74a00d5fcf743933df0e2da5a2155fff3e56e))
 * Fix the rabbit_mgmt_wm_redirect handler ([`c0fa86a4`](https://github.com/rabbitmq/rabbitmq-management/commit/c0fa86a4620459c6c2b6b479698274b906c843ee))
 * Update rabbitmq-components.mk ([`a71a13c2`](https://github.com/rabbitmq/rabbitmq-management/commit/a71a13c2027bb1bfecf23ac32d6afd47068f4da8))
+
+## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
+
+Commits since `164374751`:
+
+* Wording improvements ([`c25e1f6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c25e1f614d4c941a1893d231b1cd9f47de3b1793))
+* Build Docker image based on latest alpha release ([`9d58958`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9d58958ac1df8efeb2d70fa81c75b26c42693b59))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
