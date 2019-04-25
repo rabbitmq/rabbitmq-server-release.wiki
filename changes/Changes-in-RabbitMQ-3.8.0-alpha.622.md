@@ -40,12 +40,24 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Rework log initialisation tests and boot error reporting ([`db74cf2ad`](https://github.com/rabbitmq/rabbitmq-server/commit/db74cf2ad35bd055a5d40e353a1c450b6992b8a5))
+* unit_inbroker_non_parallel suite: split log management test into two smaller ones ([`f51f528fe`](https://github.com/rabbitmq/rabbitmq-server/commit/f51f528fe9d397111cd08f237d1eda7074d2d16c))
+* Remove check for OTP-20.3 compatibility when formatting cipher_suites. ([`32a979d33`](https://github.com/rabbitmq/rabbitmq-server/commit/32a979d3318accf2971daa2cf09f3446c0e0a1b6))
+* Add functions to get erlang or openssl formatted ciphers. ([`310bf16da`](https://github.com/rabbitmq/rabbitmq-server/commit/310bf16da17c2594f601b10e781bfc7b34fa74da))
+* show output from cuttlefish when conf validation fails ([`531de0db9`](https://github.com/rabbitmq/rabbitmq-server/commit/531de0db9c2bc9301f7dbb835447bd53c0e25345))
 * Clarify unit symbols ([`28fd48740`](https://github.com/rabbitmq/rabbitmq-server/commit/28fd4874086595af0d4e31486f531388c07490f0))
 * Revert "Clarify unit symbols" ([`fa998503f`](https://github.com/rabbitmq/rabbitmq-server/commit/fa998503fac0fe2682c9a3e40545511062a0f71c))
 * Clarify unit symbols ([`738604543`](https://github.com/rabbitmq/rabbitmq-server/commit/738604543a31f6ba5c5b92f475a85295c636df33))
+* spelling ([`23fd689fb`](https://github.com/rabbitmq/rabbitmq-server/commit/23fd689fb96bd67f3dcde961b1e3a42c4a2b608f))
+* Move consumer timeout handler ([`08f7e2352`](https://github.com/rabbitmq/rabbitmq-server/commit/08f7e23527530ec771b38db3f711a43b192ed673))
+* Cancel tick timer if there are no pending acks ([`4642bf0d7`](https://github.com/rabbitmq/rabbitmq-server/commit/4642bf0d7bd168300fd443ea2beb059b86862e8b))
+* Move consumer timeout tests to own SUITE ([`ec76fef8a`](https://github.com/rabbitmq/rabbitmq-server/commit/ec76fef8a84f4dee56e422564cac5634ed89976f))
+* Refactor channel state ([`d389d045d`](https://github.com/rabbitmq/rabbitmq-server/commit/d389d045df3f60bb19511d3240f3cee7c1de534c))
+* Implement consumer channel timeouts ([`04e4d0b5b`](https://github.com/rabbitmq/rabbitmq-server/commit/04e4d0b5ba486abb16e873b4d3df6e8792b009e6))
 * Update rabbitmq-components.mk ([`9d898823c`](https://github.com/rabbitmq/rabbitmq-server/commit/9d898823c30ff0e56d97053764b2708a299c46eb))
 * Makefile: Remove cipher/hash/iterations default values from default app. env. ([`5325e06bc`](https://github.com/rabbitmq/rabbitmq-server/commit/5325e06bcff49f2c59f0acc496f83c8b233945a0))
 * clustering_management_SUITE: don't depend on `cluster_status` output, querry alarms via rpc ([`57b805435`](https://github.com/rabbitmq/rabbitmq-server/commit/57b8054359b30379a933bc825212952777af1792))
+* Report memory used by the ETS tables of the ra log ([`388bd440b`](https://github.com/rabbitmq/rabbitmq-server/commit/388bd440babf102d8d7d0289e23bdd5e7df8604b))
 * clustering_management_SUITE: Support 3.7.x status format as well ([`ddb96a813`](https://github.com/rabbitmq/rabbitmq-server/commit/ddb96a813306758c2b4fa86cf7eb064290b09d86))
 * clustering_management_SUITE: Adapt `status_with_alarm` to the new `cluster_status` output ([`35bc1cd98`](https://github.com/rabbitmq/rabbitmq-server/commit/35bc1cd98c3d9033103fac630b838a8296319459))
 * rabbit: Compute `totals` in status() only if RabbitMQ is running ([`442768afd`](https://github.com/rabbitmq/rabbitmq-server/commit/442768afdcbdcf1c08d9ca90f1704cfceae4734f))
@@ -384,6 +396,8 @@ Commits since `v3.8.0-beta.3`:
 * Fold stats documentation into the main HTTP API doc guide ([`45da174e`](https://github.com/rabbitmq/rabbitmq-management/commit/45da174e718adfe28205957ac1ade07296691a53))
 * Fix missed rabbitmq-components.mk update ([`4f0a971b`](https://github.com/rabbitmq/rabbitmq-management/commit/4f0a971bcd79325046849a1d29215196c55552a6))
 * Fix bytes prefix symbol ([`de335bab`](https://github.com/rabbitmq/rabbitmq-management/commit/de335babb19e844ef9a5b19d76f3211cd49702ed))
+* Set msg rates in overview to global and basic in queue pages ([`eb0711ca`](https://github.com/rabbitmq/rabbitmq-management/commit/eb0711cae9c55edfe8b43651e47e04ddec1b0917))
+* Display memory used by the ETS tables of the ra log ([`0634c8e4`](https://github.com/rabbitmq/rabbitmq-management/commit/0634c8e4be035864cbc1332c02f8c377dd970e6d))
 * Update a test to be forward compatible with rabbit:status/0 format changes ([`29f8b992`](https://github.com/rabbitmq/rabbitmq-management/commit/29f8b992e1e3863ff95a647fa96c33ab83e7a64a))
 * Stop management application if metrics collection is disabled ([`98c77bcc`](https://github.com/rabbitmq/rabbitmq-management/commit/98c77bcc969192f00ebeec05f514af3d9edd6a50))
 * Add queue type column in queues page ([`1f20e12d`](https://github.com/rabbitmq/rabbitmq-management/commit/1f20e12d9577b91c1e410d65aeb78a2f9e126f35))
@@ -408,24 +422,6 @@ Commits since `v3.8.0-beta.3`:
 * Add some error logging ([`9420834c`](https://github.com/rabbitmq/rabbitmq-management/commit/9420834ce3b4854bf2182a05deea304f45ec196f))
 * file:list_dir does not include directory itself ([`e3530a54`](https://github.com/rabbitmq/rabbitmq-management/commit/e3530a5489b99413b3bf5440c31813c6497f669a))
 * Allow loading definitions from file or directory ([`2ca24e9a`](https://github.com/rabbitmq/rabbitmq-management/commit/2ca24e9a3fd0d5247d6cbaa6ee58eb52005ca654))
-
-## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
-
-Commits since `164374321`:
-
-* Add persistent messages panels, improve panel grouping ([`16dd1e0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/16dd1e00a6d4e86cea4d14d482b73a7ce9d3530d))
-* Display more message metrics, simulate different types of publishers/consumers ([`10c2709`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/10c27093528cc7def57c080bd08231de5a84cbe8))
-* Fix eunit_formatters test dependency resolution ([`1af567c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1af567c2cc6ebeb8dffeb14ed1be570bafba28b2))
-* Set demo-friendly memory & disk-space limits ([`2b5f7c7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2b5f7c7d712457c100ce888503728314ade6d594))
-* Bump to latest rabbitmq-prometheus Docker image ([`52a83c4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52a83c406e14d9ed50f44891bfbbfd5bc842c29f))
-* Use today's date for the Docker image tag ([`fbc1cac`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fbc1cac126abd6d08e4df287e5c47de5bf6af325))
-* Make RabbitMQ container fd limit better-suited for demos ([`5203461`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5203461df41e737a05111cd0d04fabcff6ab8a03))
-* Add ctop make target ([`d38c972`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d38c972059ba4ce5a0639dea755da34f978213fe))
-* Publish messages as mandatory, with publisher confirms ([`4073e53`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4073e53b3925ecfa89cde40d8275104aadeda339))
-* Bump Docker image version used in docker-compose ([`c35c56b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c35c56befa1415863a3d59b90490f8ddd8040a48))
-* Lower docker-compose file version ([`37eef06`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/37eef06e65dfaf1cbb84d84cc5e4e79a37832267))
-* Use nc to check that all nodes are listening on AMQP ([`e3a215d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3a215d481943bb6481320d164dc89fda3fe99ad))
-* Build Docker image with the latest management & management_agent ([`79811af`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/79811afecb6139690098c2dfb0738606cb5294ab))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -779,12 +775,24 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Rework log initialisation tests and boot error reporting ([`db74cf2ad`](https://github.com/rabbitmq/rabbitmq-server/commit/db74cf2ad35bd055a5d40e353a1c450b6992b8a5))
+* unit_inbroker_non_parallel suite: split log management test into two smaller ones ([`f51f528fe`](https://github.com/rabbitmq/rabbitmq-server/commit/f51f528fe9d397111cd08f237d1eda7074d2d16c))
+* Remove check for OTP-20.3 compatibility when formatting cipher_suites. ([`32a979d33`](https://github.com/rabbitmq/rabbitmq-server/commit/32a979d3318accf2971daa2cf09f3446c0e0a1b6))
+* Add functions to get erlang or openssl formatted ciphers. ([`310bf16da`](https://github.com/rabbitmq/rabbitmq-server/commit/310bf16da17c2594f601b10e781bfc7b34fa74da))
+* show output from cuttlefish when conf validation fails ([`531de0db9`](https://github.com/rabbitmq/rabbitmq-server/commit/531de0db9c2bc9301f7dbb835447bd53c0e25345))
 * Clarify unit symbols ([`28fd48740`](https://github.com/rabbitmq/rabbitmq-server/commit/28fd4874086595af0d4e31486f531388c07490f0))
 * Revert "Clarify unit symbols" ([`fa998503f`](https://github.com/rabbitmq/rabbitmq-server/commit/fa998503fac0fe2682c9a3e40545511062a0f71c))
 * Clarify unit symbols ([`738604543`](https://github.com/rabbitmq/rabbitmq-server/commit/738604543a31f6ba5c5b92f475a85295c636df33))
+* spelling ([`23fd689fb`](https://github.com/rabbitmq/rabbitmq-server/commit/23fd689fb96bd67f3dcde961b1e3a42c4a2b608f))
+* Move consumer timeout handler ([`08f7e2352`](https://github.com/rabbitmq/rabbitmq-server/commit/08f7e23527530ec771b38db3f711a43b192ed673))
+* Cancel tick timer if there are no pending acks ([`4642bf0d7`](https://github.com/rabbitmq/rabbitmq-server/commit/4642bf0d7bd168300fd443ea2beb059b86862e8b))
+* Move consumer timeout tests to own SUITE ([`ec76fef8a`](https://github.com/rabbitmq/rabbitmq-server/commit/ec76fef8a84f4dee56e422564cac5634ed89976f))
+* Refactor channel state ([`d389d045d`](https://github.com/rabbitmq/rabbitmq-server/commit/d389d045df3f60bb19511d3240f3cee7c1de534c))
+* Implement consumer channel timeouts ([`04e4d0b5b`](https://github.com/rabbitmq/rabbitmq-server/commit/04e4d0b5ba486abb16e873b4d3df6e8792b009e6))
 * Update rabbitmq-components.mk ([`9d898823c`](https://github.com/rabbitmq/rabbitmq-server/commit/9d898823c30ff0e56d97053764b2708a299c46eb))
 * Makefile: Remove cipher/hash/iterations default values from default app. env. ([`5325e06bc`](https://github.com/rabbitmq/rabbitmq-server/commit/5325e06bcff49f2c59f0acc496f83c8b233945a0))
 * clustering_management_SUITE: don't depend on `cluster_status` output, querry alarms via rpc ([`57b805435`](https://github.com/rabbitmq/rabbitmq-server/commit/57b8054359b30379a933bc825212952777af1792))
+* Report memory used by the ETS tables of the ra log ([`388bd440b`](https://github.com/rabbitmq/rabbitmq-server/commit/388bd440babf102d8d7d0289e23bdd5e7df8604b))
 * clustering_management_SUITE: Support 3.7.x status format as well ([`ddb96a813`](https://github.com/rabbitmq/rabbitmq-server/commit/ddb96a813306758c2b4fa86cf7eb064290b09d86))
 * clustering_management_SUITE: Adapt `status_with_alarm` to the new `cluster_status` output ([`35bc1cd98`](https://github.com/rabbitmq/rabbitmq-server/commit/35bc1cd98c3d9033103fac630b838a8296319459))
 * rabbit: Compute `totals` in status() only if RabbitMQ is running ([`442768afd`](https://github.com/rabbitmq/rabbitmq-server/commit/442768afdcbdcf1c08d9ca90f1704cfceae4734f))
@@ -2591,6 +2599,8 @@ Commits since `v3.7.4`:
 * Fold stats documentation into the main HTTP API doc guide ([`45da174e`](https://github.com/rabbitmq/rabbitmq-management/commit/45da174e718adfe28205957ac1ade07296691a53))
 * Fix missed rabbitmq-components.mk update ([`4f0a971b`](https://github.com/rabbitmq/rabbitmq-management/commit/4f0a971bcd79325046849a1d29215196c55552a6))
 * Fix bytes prefix symbol ([`de335bab`](https://github.com/rabbitmq/rabbitmq-management/commit/de335babb19e844ef9a5b19d76f3211cd49702ed))
+* Set msg rates in overview to global and basic in queue pages ([`eb0711ca`](https://github.com/rabbitmq/rabbitmq-management/commit/eb0711cae9c55edfe8b43651e47e04ddec1b0917))
+* Display memory used by the ETS tables of the ra log ([`0634c8e4`](https://github.com/rabbitmq/rabbitmq-management/commit/0634c8e4be035864cbc1332c02f8c377dd970e6d))
 * Update a test to be forward compatible with rabbit:status/0 format changes ([`29f8b992`](https://github.com/rabbitmq/rabbitmq-management/commit/29f8b992e1e3863ff95a647fa96c33ab83e7a64a))
 * Stop management application if metrics collection is disabled ([`98c77bcc`](https://github.com/rabbitmq/rabbitmq-management/commit/98c77bcc969192f00ebeec05f514af3d9edd6a50))
 * Add queue type column in queues page ([`1f20e12d`](https://github.com/rabbitmq/rabbitmq-management/commit/1f20e12d9577b91c1e410d65aeb78a2f9e126f35))
@@ -2836,24 +2846,6 @@ Commits since `v3.7.4`:
 * Travis CI: Update config from rabbitmq-common ([`66f74a00`](https://github.com/rabbitmq/rabbitmq-management/commit/66f74a00d5fcf743933df0e2da5a2155fff3e56e))
 * Fix the rabbit_mgmt_wm_redirect handler ([`c0fa86a4`](https://github.com/rabbitmq/rabbitmq-management/commit/c0fa86a4620459c6c2b6b479698274b906c843ee))
 * Update rabbitmq-components.mk ([`a71a13c2`](https://github.com/rabbitmq/rabbitmq-management/commit/a71a13c2027bb1bfecf23ac32d6afd47068f4da8))
-
-## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
-
-Commits since `164374321`:
-
-* Add persistent messages panels, improve panel grouping ([`16dd1e0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/16dd1e00a6d4e86cea4d14d482b73a7ce9d3530d))
-* Display more message metrics, simulate different types of publishers/consumers ([`10c2709`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/10c27093528cc7def57c080bd08231de5a84cbe8))
-* Fix eunit_formatters test dependency resolution ([`1af567c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1af567c2cc6ebeb8dffeb14ed1be570bafba28b2))
-* Set demo-friendly memory & disk-space limits ([`2b5f7c7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2b5f7c7d712457c100ce888503728314ade6d594))
-* Bump to latest rabbitmq-prometheus Docker image ([`52a83c4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52a83c406e14d9ed50f44891bfbbfd5bc842c29f))
-* Use today's date for the Docker image tag ([`fbc1cac`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fbc1cac126abd6d08e4df287e5c47de5bf6af325))
-* Make RabbitMQ container fd limit better-suited for demos ([`5203461`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5203461df41e737a05111cd0d04fabcff6ab8a03))
-* Add ctop make target ([`d38c972`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d38c972059ba4ce5a0639dea755da34f978213fe))
-* Publish messages as mandatory, with publisher confirms ([`4073e53`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4073e53b3925ecfa89cde40d8275104aadeda339))
-* Bump Docker image version used in docker-compose ([`c35c56b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c35c56befa1415863a3d59b90490f8ddd8040a48))
-* Lower docker-compose file version ([`37eef06`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/37eef06e65dfaf1cbb84d84cc5e4e79a37832267))
-* Use nc to check that all nodes are listening on AMQP ([`e3a215d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3a215d481943bb6481320d164dc89fda3fe99ad))
-* Build Docker image with the latest management & management_agent ([`79811af`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/79811afecb6139690098c2dfb0738606cb5294ab))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
