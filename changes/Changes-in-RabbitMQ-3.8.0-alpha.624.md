@@ -427,6 +427,9 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `164374751`:
 
+* Add panel for dropped messages / s ([`c976f66`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c976f66804672c3eec8bf87532aa1b63335f85c1))
+* Add rabbit beam files relevant to rabbitmq/rabbitmq-server#1988 ([`96e3193`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/96e319320ade757e9b9a9703048a5e2c28f877ae))
+* Expose channel_exchange_drop_unroutable gauge ([`1ccd2f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1ccd2f2e187314d6c83087f35ae8fa05c868f79f))
 * Wording improvements ([`c25e1f6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c25e1f614d4c941a1893d231b1cd9f47de3b1793))
 * Build Docker image based on latest alpha release ([`9d58958`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9d58958ac1df8efeb2d70fa81c75b26c42693b59))
 
@@ -2858,6 +2861,9 @@ Commits since `v3.7.4`:
 
 Commits since `164374751`:
 
+* Add panel for dropped messages / s ([`c976f66`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c976f66804672c3eec8bf87532aa1b63335f85c1))
+* Add rabbit beam files relevant to rabbitmq/rabbitmq-server#1988 ([`96e3193`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/96e319320ade757e9b9a9703048a5e2c28f877ae))
+* Expose channel_exchange_drop_unroutable gauge ([`1ccd2f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1ccd2f2e187314d6c83087f35ae8fa05c868f79f))
 * Wording improvements ([`c25e1f6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c25e1f614d4c941a1893d231b1cd9f47de3b1793))
 * Build Docker image based on latest alpha release ([`9d58958`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9d58958ac1df8efeb2d70fa81c75b26c42693b59))
 
