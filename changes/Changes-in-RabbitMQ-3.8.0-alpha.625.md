@@ -427,6 +427,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `164374751`:
 
+* Explain better why some messages were returned vs dropped ([`7318c16`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7318c1625e721889a51f79a289c9c4def07120b8))
 * Add panel for dropped messages / s ([`c976f66`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c976f66804672c3eec8bf87532aa1b63335f85c1))
 * Add rabbit beam files relevant to rabbitmq/rabbitmq-server#1988 ([`96e3193`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/96e319320ade757e9b9a9703048a5e2c28f877ae))
 * Expose channel_exchange_drop_unroutable gauge ([`1ccd2f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1ccd2f2e187314d6c83087f35ae8fa05c868f79f))
@@ -2861,6 +2862,7 @@ Commits since `v3.7.4`:
 
 Commits since `164374751`:
 
+* Explain better why some messages were returned vs dropped ([`7318c16`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7318c1625e721889a51f79a289c9c4def07120b8))
 * Add panel for dropped messages / s ([`c976f66`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c976f66804672c3eec8bf87532aa1b63335f85c1))
 * Add rabbit beam files relevant to rabbitmq/rabbitmq-server#1988 ([`96e3193`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/96e319320ade757e9b9a9703048a5e2c28f877ae))
 * Expose channel_exchange_drop_unroutable gauge ([`1ccd2f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1ccd2f2e187314d6c83087f35ae8fa05c868f79f))
