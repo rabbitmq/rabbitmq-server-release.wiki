@@ -427,6 +427,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `164374751`:
 
+* Add global counts to RabbitMQ Overview dashboard ([`5095369`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5095369e89166b48bd9b1112d7be394fd9b82d1e))
+* Make all rates vary, force messages to be read from disk ([`44b6455`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44b64556e74b0087c78584f373a33b07119ff338))
 * Make use of PerfTest variable rate ([`b809964`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b8099641d379aa212db0fb61be5164268828606c))
 * Explain better why some messages were returned vs dropped ([`7318c16`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7318c1625e721889a51f79a289c9c4def07120b8))
 * Add panel for dropped messages / s ([`c976f66`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c976f66804672c3eec8bf87532aa1b63335f85c1))
@@ -2863,6 +2865,8 @@ Commits since `v3.7.4`:
 
 Commits since `164374751`:
 
+* Add global counts to RabbitMQ Overview dashboard ([`5095369`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5095369e89166b48bd9b1112d7be394fd9b82d1e))
+* Make all rates vary, force messages to be read from disk ([`44b6455`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44b64556e74b0087c78584f373a33b07119ff338))
 * Make use of PerfTest variable rate ([`b809964`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b8099641d379aa212db0fb61be5164268828606c))
 * Explain better why some messages were returned vs dropped ([`7318c16`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7318c1625e721889a51f79a289c9c4def07120b8))
 * Add panel for dropped messages / s ([`c976f66`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c976f66804672c3eec8bf87532aa1b63335f85c1))
