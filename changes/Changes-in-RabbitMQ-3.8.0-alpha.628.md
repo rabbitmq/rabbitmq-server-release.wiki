@@ -4,6 +4,8 @@
 
 Commits since `v3.8.0-beta.3`:
 
+* Move rabbit_queue_collector to rabbit_common repo. ([`dc0bfd1`](https://github.com/rabbitmq/rabbitmq-common/commit/dc0bfd15e36f38775d76f6cc6bc7d8bd63a51d9a))
+* channel_exchange_metrics now has one more metric: dropped unroutable messages ([`e36a842`](https://github.com/rabbitmq/rabbitmq-common/commit/e36a842ea7b978c5af2faa651faa7b30525796ef))
 * rabbit_pbe: Default cipher's name depends on Erlang version ([`4349c9b`](https://github.com/rabbitmq/rabbitmq-common/commit/4349c9b2e6c226996433c6bec14dded997410560))
 * rabbit_pbe: Use the new `crypto:supports/1` function in Erlang 22 ([`0545cae`](https://github.com/rabbitmq/rabbitmq-common/commit/0545caefd8186dd5862d97e10ba4396e2886604d))
 * rabbit_misc: introduce rabbitmq_and_erlang_versions/0 ([`3109216`](https://github.com/rabbitmq/rabbitmq-common/commit/3109216517507652a4a72a4e105bcf0546ee1c4a))
@@ -40,11 +42,19 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* rabbit_ssl: less confusing wording around xref exclusions ([`e237612ae`](https://github.com/rabbitmq/rabbitmq-server/commit/e237612ae74990aff612a79b617d1dad438aaf51))
+* xref: OTP 21/22 compatibility :( ([`bacfa02c4`](https://github.com/rabbitmq/rabbitmq-server/commit/bacfa02c4fa7deebe34d168788f9c3e134ba8fe5))
+* print cuttlefish validation error on a new line ([`c13fa8f8d`](https://github.com/rabbitmq/rabbitmq-server/commit/c13fa8f8dbc3c56239b59fffe88086daab1c224f))
 * Rework log initialisation tests and boot error reporting ([`db74cf2ad`](https://github.com/rabbitmq/rabbitmq-server/commit/db74cf2ad35bd055a5d40e353a1c450b6992b8a5))
 * unit_inbroker_non_parallel suite: split log management test into two smaller ones ([`f51f528fe`](https://github.com/rabbitmq/rabbitmq-server/commit/f51f528fe9d397111cd08f237d1eda7074d2d16c))
+* Update this test for #1904 ([`a359b43be`](https://github.com/rabbitmq/rabbitmq-server/commit/a359b43be83666346c1f878dc1421c3fc275022e))
 * Remove check for OTP-20.3 compatibility when formatting cipher_suites. ([`32a979d33`](https://github.com/rabbitmq/rabbitmq-server/commit/32a979d3318accf2971daa2cf09f3446c0e0a1b6))
 * Add functions to get erlang or openssl formatted ciphers. ([`310bf16da`](https://github.com/rabbitmq/rabbitmq-server/commit/310bf16da17c2594f601b10e781bfc7b34fa74da))
 * show output from cuttlefish when conf validation fails ([`531de0db9`](https://github.com/rabbitmq/rabbitmq-server/commit/531de0db9c2bc9301f7dbb835447bd53c0e25345))
+* Core metrics suite: publish unroutable messages, too (for #1904) ([`bfb7c7fda`](https://github.com/rabbitmq/rabbitmq-server/commit/bfb7c7fdaf385f90c30d1a74387428cd1670ce89))
+* Increment drop_unroutable un deliver_to_queues/2 ([`74e7a3922`](https://github.com/rabbitmq/rabbitmq-server/commit/74e7a392272880925337bde6f1c8c927e47f3bc2))
+* Move rabbit_queue_collector to rabbit_common repo. ([`d279ccfee`](https://github.com/rabbitmq/rabbitmq-server/commit/d279ccfee32764ad76517fb101015fa7ec77d9f5))
+* Track messages that were not routed anywhere and also not published as mandatory ([`733a1b130`](https://github.com/rabbitmq/rabbitmq-server/commit/733a1b130a225fdc34d45e9cfd54d62aae6cc53e))
 * Clarify unit symbols ([`28fd48740`](https://github.com/rabbitmq/rabbitmq-server/commit/28fd4874086595af0d4e31486f531388c07490f0))
 * Revert "Clarify unit symbols" ([`fa998503f`](https://github.com/rabbitmq/rabbitmq-server/commit/fa998503fac0fe2682c9a3e40545511062a0f71c))
 * Clarify unit symbols ([`738604543`](https://github.com/rabbitmq/rabbitmq-server/commit/738604543a31f6ba5c5b92f475a85295c636df33))
@@ -377,6 +387,11 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Typo ([`a9fc7e6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a9fc7e6510c93e7c48de59e5e6db9a9f73b2bdf3))
+* Export newly added functions ([`0f4d06f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0f4d06f26ddb30076522f2c8af5de6d1554ca4ae))
+* Hide drop_unroutable metric behind a feature flag ([`9421f13`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9421f139e6195254684ab4fe872553b1d8eb5d21))
+* rabbit_mgmt_metrics_collector:aggregate_entry/4: update to include a new metric ([`89602a6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/89602a688b95f089e7a0a2d1ce97fb9a854eb9c9))
+* New channel metric: dropped unroutable messages ([`297b9dd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/297b9dd2670a07ddddad8b0745bedf65e0ca0deb))
 * Update rabbitmq-components.mk ([`38a676b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/38a676b08a3101e987fe6170a6c8ae9e8247a9f3))
 * Add cuttlefish schema for agent/disable_metrics_collector ([`7628e2a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7628e2a2701c7e596a14bcb8d802543fa8a6ee54))
 * rabbit_mgmt_gc_SUITE: Skip `quorum_queue_stats` if quorum queues are unsupported ([`9a3fa51`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9a3fa51a83ec99861b88d4116ae4aebf6b1d563e))
@@ -392,6 +407,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Hide drop_unroutable metric behind a feature flag ([`c0f70a00`](https://github.com/rabbitmq/rabbitmq-management/commit/c0f70a00c1b3ffe2231192720a20e70ef08b8229))
+* New channel metric: dropped unroutable messages ([`733c8b89`](https://github.com/rabbitmq/rabbitmq-management/commit/733c8b89c83393be10153098aeb22a4e6907b7d4))
 * Add stats HTTP redirect test ([`853f6f38`](https://github.com/rabbitmq/rabbitmq-management/commit/853f6f38694cf799e1f07cff61a7fe940002037d))
 * Fold stats documentation into the main HTTP API doc guide ([`45da174e`](https://github.com/rabbitmq/rabbitmq-management/commit/45da174e718adfe28205957ac1ade07296691a53))
 * Fix missed rabbitmq-components.mk update ([`4f0a971b`](https://github.com/rabbitmq/rabbitmq-management/commit/4f0a971bcd79325046849a1d29215196c55552a6))
@@ -598,6 +615,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.7.4`:
 
+* Move rabbit_queue_collector to rabbit_common repo. ([`dc0bfd1`](https://github.com/rabbitmq/rabbitmq-common/commit/dc0bfd15e36f38775d76f6cc6bc7d8bd63a51d9a))
+* channel_exchange_metrics now has one more metric: dropped unroutable messages ([`e36a842`](https://github.com/rabbitmq/rabbitmq-common/commit/e36a842ea7b978c5af2faa651faa7b30525796ef))
 * rabbit_pbe: Default cipher's name depends on Erlang version ([`4349c9b`](https://github.com/rabbitmq/rabbitmq-common/commit/4349c9b2e6c226996433c6bec14dded997410560))
 * rabbit_pbe: Use the new `crypto:supports/1` function in Erlang 22 ([`0545cae`](https://github.com/rabbitmq/rabbitmq-common/commit/0545caefd8186dd5862d97e10ba4396e2886604d))
 * rabbit_misc: introduce rabbitmq_and_erlang_versions/0 ([`3109216`](https://github.com/rabbitmq/rabbitmq-common/commit/3109216517507652a4a72a4e105bcf0546ee1c4a))
@@ -789,11 +808,19 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_ssl: less confusing wording around xref exclusions ([`e237612ae`](https://github.com/rabbitmq/rabbitmq-server/commit/e237612ae74990aff612a79b617d1dad438aaf51))
+* xref: OTP 21/22 compatibility :( ([`bacfa02c4`](https://github.com/rabbitmq/rabbitmq-server/commit/bacfa02c4fa7deebe34d168788f9c3e134ba8fe5))
+* print cuttlefish validation error on a new line ([`c13fa8f8d`](https://github.com/rabbitmq/rabbitmq-server/commit/c13fa8f8dbc3c56239b59fffe88086daab1c224f))
 * Rework log initialisation tests and boot error reporting ([`db74cf2ad`](https://github.com/rabbitmq/rabbitmq-server/commit/db74cf2ad35bd055a5d40e353a1c450b6992b8a5))
 * unit_inbroker_non_parallel suite: split log management test into two smaller ones ([`f51f528fe`](https://github.com/rabbitmq/rabbitmq-server/commit/f51f528fe9d397111cd08f237d1eda7074d2d16c))
+* Update this test for #1904 ([`a359b43be`](https://github.com/rabbitmq/rabbitmq-server/commit/a359b43be83666346c1f878dc1421c3fc275022e))
 * Remove check for OTP-20.3 compatibility when formatting cipher_suites. ([`32a979d33`](https://github.com/rabbitmq/rabbitmq-server/commit/32a979d3318accf2971daa2cf09f3446c0e0a1b6))
 * Add functions to get erlang or openssl formatted ciphers. ([`310bf16da`](https://github.com/rabbitmq/rabbitmq-server/commit/310bf16da17c2594f601b10e781bfc7b34fa74da))
 * show output from cuttlefish when conf validation fails ([`531de0db9`](https://github.com/rabbitmq/rabbitmq-server/commit/531de0db9c2bc9301f7dbb835447bd53c0e25345))
+* Core metrics suite: publish unroutable messages, too (for #1904) ([`bfb7c7fda`](https://github.com/rabbitmq/rabbitmq-server/commit/bfb7c7fdaf385f90c30d1a74387428cd1670ce89))
+* Increment drop_unroutable un deliver_to_queues/2 ([`74e7a3922`](https://github.com/rabbitmq/rabbitmq-server/commit/74e7a392272880925337bde6f1c8c927e47f3bc2))
+* Move rabbit_queue_collector to rabbit_common repo. ([`d279ccfee`](https://github.com/rabbitmq/rabbitmq-server/commit/d279ccfee32764ad76517fb101015fa7ec77d9f5))
+* Track messages that were not routed anywhere and also not published as mandatory ([`733a1b130`](https://github.com/rabbitmq/rabbitmq-server/commit/733a1b130a225fdc34d45e9cfd54d62aae6cc53e))
 * Clarify unit symbols ([`28fd48740`](https://github.com/rabbitmq/rabbitmq-server/commit/28fd4874086595af0d4e31486f531388c07490f0))
 * Revert "Clarify unit symbols" ([`fa998503f`](https://github.com/rabbitmq/rabbitmq-server/commit/fa998503fac0fe2682c9a3e40545511062a0f71c))
 * Clarify unit symbols ([`738604543`](https://github.com/rabbitmq/rabbitmq-server/commit/738604543a31f6ba5c5b92f475a85295c636df33))
@@ -2536,6 +2563,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Typo ([`a9fc7e6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a9fc7e6510c93e7c48de59e5e6db9a9f73b2bdf3))
+* Export newly added functions ([`0f4d06f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0f4d06f26ddb30076522f2c8af5de6d1554ca4ae))
+* Hide drop_unroutable metric behind a feature flag ([`9421f13`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9421f139e6195254684ab4fe872553b1d8eb5d21))
+* rabbit_mgmt_metrics_collector:aggregate_entry/4: update to include a new metric ([`89602a6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/89602a688b95f089e7a0a2d1ce97fb9a854eb9c9))
+* New channel metric: dropped unroutable messages ([`297b9dd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/297b9dd2670a07ddddad8b0745bedf65e0ca0deb))
 * Update rabbitmq-components.mk ([`38a676b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/38a676b08a3101e987fe6170a6c8ae9e8247a9f3))
 * Add cuttlefish schema for agent/disable_metrics_collector ([`7628e2a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7628e2a2701c7e596a14bcb8d802543fa8a6ee54))
 * rabbit_mgmt_gc_SUITE: Skip `quorum_queue_stats` if quorum queues are unsupported ([`9a3fa51`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9a3fa51a83ec99861b88d4116ae4aebf6b1d563e))
@@ -2609,6 +2641,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Hide drop_unroutable metric behind a feature flag ([`c0f70a00`](https://github.com/rabbitmq/rabbitmq-management/commit/c0f70a00c1b3ffe2231192720a20e70ef08b8229))
+* New channel metric: dropped unroutable messages ([`733c8b89`](https://github.com/rabbitmq/rabbitmq-management/commit/733c8b89c83393be10153098aeb22a4e6907b7d4))
 * Add stats HTTP redirect test ([`853f6f38`](https://github.com/rabbitmq/rabbitmq-management/commit/853f6f38694cf799e1f07cff61a7fe940002037d))
 * Fold stats documentation into the main HTTP API doc guide ([`45da174e`](https://github.com/rabbitmq/rabbitmq-management/commit/45da174e718adfe28205957ac1ade07296691a53))
 * Fix missed rabbitmq-components.mk update ([`4f0a971b`](https://github.com/rabbitmq/rabbitmq-management/commit/4f0a971bcd79325046849a1d29215196c55552a6))
