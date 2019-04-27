@@ -258,6 +258,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Custom consumer tag for federaion. ([`e838dbe`](https://github.com/rabbitmq/rabbitmq-federation/commit/e838dbe1947c5cc20397b3257bc6ccaa3183fc07))
 * Chenge federation consumer name from "consumer" to "federation-link-<upstream_name>". ([`e734f73`](https://github.com/rabbitmq/rabbitmq-federation/commit/e734f73d0505713349e1f4f9572ed17eba4d560b))
 * Update rabbitmq-components.mk ([`ccba699`](https://github.com/rabbitmq/rabbitmq-federation/commit/ccba69925e2f49697ff8864d22608ceff18d6287))
 * CLI commands: provide more information to the new help command ([`127738a`](https://github.com/rabbitmq/rabbitmq-federation/commit/127738a3ed74dda138fc21c0136f55ef9f15a01b))
@@ -459,6 +460,8 @@ Commits since `164374751`:
 
 Commits since `v3.8.0-beta.3`:
 
+* fix consumer-tag name in help messages ([`45d095d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/45d095d44a56bd150c93cf1b90880cea3ca1c80f))
+* Allow to set and display consumer tag for federation. ([`93d3ec3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/93d3ec31087a5aa21453fa9e90eff748538fac51))
 * Update rabbitmq-components.mk ([`5006fbd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5006fbd6e69f2704e676c91529516bc0b1e5c34c))
 * URL Cleanup ([`7ed01ed`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7ed01ed6f1f5d6147c4478f5245bf5f118fc9cbf))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`fcad338`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fcad3380c27d5f9310711bb26b8a9fed0f60562f))
@@ -2052,6 +2055,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Custom consumer tag for federaion. ([`e838dbe`](https://github.com/rabbitmq/rabbitmq-federation/commit/e838dbe1947c5cc20397b3257bc6ccaa3183fc07))
 * Chenge federation consumer name from "consumer" to "federation-link-<upstream_name>". ([`e734f73`](https://github.com/rabbitmq/rabbitmq-federation/commit/e734f73d0505713349e1f4f9572ed17eba4d560b))
 * Update rabbitmq-components.mk ([`ccba699`](https://github.com/rabbitmq/rabbitmq-federation/commit/ccba69925e2f49697ff8864d22608ceff18d6287))
 * CLI commands: provide more information to the new help command ([`127738a`](https://github.com/rabbitmq/rabbitmq-federation/commit/127738a3ed74dda138fc21c0136f55ef9f15a01b))
@@ -2915,6 +2919,8 @@ Commits since `164374751`:
 
 Commits since `v3.7.0`:
 
+* fix consumer-tag name in help messages ([`45d095d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/45d095d44a56bd150c93cf1b90880cea3ca1c80f))
+* Allow to set and display consumer tag for federation. ([`93d3ec3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/93d3ec31087a5aa21453fa9e90eff748538fac51))
 * Update rabbitmq-components.mk ([`5006fbd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5006fbd6e69f2704e676c91529516bc0b1e5c34c))
 * URL Cleanup ([`7ed01ed`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7ed01ed6f1f5d6147c4478f5245bf5f118fc9cbf))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`fcad338`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fcad3380c27d5f9310711bb26b8a9fed0f60562f))
