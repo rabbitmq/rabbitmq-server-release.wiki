@@ -258,6 +258,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Chenge federation consumer name from "consumer" to "federation-link-<upstream_name>". ([`e734f73`](https://github.com/rabbitmq/rabbitmq-federation/commit/e734f73d0505713349e1f4f9572ed17eba4d560b))
 * Update rabbitmq-components.mk ([`ccba699`](https://github.com/rabbitmq/rabbitmq-federation/commit/ccba69925e2f49697ff8864d22608ceff18d6287))
 * CLI commands: provide more information to the new help command ([`127738a`](https://github.com/rabbitmq/rabbitmq-federation/commit/127738a3ed74dda138fc21c0136f55ef9f15a01b))
 * Error message wording ([`29e6db9`](https://github.com/rabbitmq/rabbitmq-federation/commit/29e6db986c319bf990f9261b75100dfdc7bfeda1))
@@ -2051,6 +2052,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Chenge federation consumer name from "consumer" to "federation-link-<upstream_name>". ([`e734f73`](https://github.com/rabbitmq/rabbitmq-federation/commit/e734f73d0505713349e1f4f9572ed17eba4d560b))
 * Update rabbitmq-components.mk ([`ccba699`](https://github.com/rabbitmq/rabbitmq-federation/commit/ccba69925e2f49697ff8864d22608ceff18d6287))
 * CLI commands: provide more information to the new help command ([`127738a`](https://github.com/rabbitmq/rabbitmq-federation/commit/127738a3ed74dda138fc21c0136f55ef9f15a01b))
 * Error message wording ([`29e6db9`](https://github.com/rabbitmq/rabbitmq-federation/commit/29e6db986c319bf990f9261b75100dfdc7bfeda1))
