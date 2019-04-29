@@ -447,6 +447,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `164374751`:
 
+* Make use of variable message size ([`f3405f7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f3405f7f174ac6325abce7282473d87bdf915a83))
 * Add vhosts instead of exchanges in global counts ([`4f068d9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4f068d992216afa896af90b83b361ac61e4e3fc4))
 * Add global counts to RabbitMQ Overview dashboard ([`5095369`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5095369e89166b48bd9b1112d7be394fd9b82d1e))
 * Make all rates vary, force messages to be read from disk ([`44b6455`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44b64556e74b0087c78584f373a33b07119ff338))
@@ -2909,6 +2910,7 @@ Commits since `v3.7.4`:
 
 Commits since `164374751`:
 
+* Make use of variable message size ([`f3405f7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f3405f7f174ac6325abce7282473d87bdf915a83))
 * Add vhosts instead of exchanges in global counts ([`4f068d9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4f068d992216afa896af90b83b361ac61e4e3fc4))
 * Add global counts to RabbitMQ Overview dashboard ([`5095369`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5095369e89166b48bd9b1112d7be394fd9b82d1e))
 * Make all rates vary, force messages to be read from disk ([`44b6455`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44b64556e74b0087c78584f373a33b07119ff338))
