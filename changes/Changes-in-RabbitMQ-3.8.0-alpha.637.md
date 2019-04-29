@@ -410,6 +410,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Merge sendfile default using maps ([`f5546e2d`](https://github.com/rabbitmq/rabbitmq-management/commit/f5546e2dc33c178f46af9eddf3a6fce89a7fef76))
+* Disable sendfile in cowboy by default. ([`e7e1f75d`](https://github.com/rabbitmq/rabbitmq-management/commit/e7e1f75d7affe12be29c09663da79302ab378202))
 * Hide drop_unroutable metric behind a feature flag ([`c0f70a00`](https://github.com/rabbitmq/rabbitmq-management/commit/c0f70a00c1b3ffe2231192720a20e70ef08b8229))
 * New channel metric: dropped unroutable messages ([`733c8b89`](https://github.com/rabbitmq/rabbitmq-management/commit/733c8b89c83393be10153098aeb22a4e6907b7d4))
 * Add stats HTTP redirect test ([`853f6f38`](https://github.com/rabbitmq/rabbitmq-management/commit/853f6f38694cf799e1f07cff61a7fe940002037d))
@@ -2652,6 +2654,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Merge sendfile default using maps ([`f5546e2d`](https://github.com/rabbitmq/rabbitmq-management/commit/f5546e2dc33c178f46af9eddf3a6fce89a7fef76))
+* Disable sendfile in cowboy by default. ([`e7e1f75d`](https://github.com/rabbitmq/rabbitmq-management/commit/e7e1f75d7affe12be29c09663da79302ab378202))
 * Hide drop_unroutable metric behind a feature flag ([`c0f70a00`](https://github.com/rabbitmq/rabbitmq-management/commit/c0f70a00c1b3ffe2231192720a20e70ef08b8229))
 * New channel metric: dropped unroutable messages ([`733c8b89`](https://github.com/rabbitmq/rabbitmq-management/commit/733c8b89c83393be10153098aeb22a4e6907b7d4))
 * Add stats HTTP redirect test ([`853f6f38`](https://github.com/rabbitmq/rabbitmq-management/commit/853f6f38694cf799e1f07cff61a7fe940002037d))
