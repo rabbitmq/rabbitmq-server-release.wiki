@@ -576,6 +576,7 @@ Commits since `v3.8.0-beta.3`:
 Commits since `v3.8.0-beta.3`:
 
 * Update rabbitmq-components.mk ([`618591b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/618591b496da5f031d280c06c199bcb068f65ded))
+* URL Cleanup ([`9060073`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/90600735d023aa1b529a8f3366718c575387ec17))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`a931246`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a93124677c987a660bb98fb8cbe711ab5c12d9d7))
 * Update rabbitmq-components.mk ([`9cec692`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9cec69206408d3f9cb06c21dcb99427bce7fae0e))
 * Update rabbitmq-components.mk ([`b4aa6c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b4aa6c00d0487a3928096765a2eb75ef8e512c4d))
@@ -3429,6 +3430,7 @@ Commits since `v3.7.4`:
 Commits since `v3.7.0`:
 
 * Update rabbitmq-components.mk ([`618591b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/618591b496da5f031d280c06c199bcb068f65ded))
+* URL Cleanup ([`9060073`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/90600735d023aa1b529a8f3366718c575387ec17))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`a931246`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a93124677c987a660bb98fb8cbe711ab5c12d9d7))
 * Update rabbitmq-components.mk ([`9cec692`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9cec69206408d3f9cb06c21dcb99427bce7fae0e))
 * Update rabbitmq-components.mk ([`b4aa6c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b4aa6c00d0487a3928096765a2eb75ef8e512c4d))
