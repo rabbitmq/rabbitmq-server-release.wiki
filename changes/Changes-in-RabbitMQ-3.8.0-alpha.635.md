@@ -42,6 +42,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* rabbit_ssl: support Erlang 21 and 22 suite formatting API ([`ba831a6a7`](https://github.com/rabbitmq/rabbitmq-server/commit/ba831a6a747b3bbe51f7b380ef22bcf33be19a8f))
 * rabbit_ssl: less confusing wording around xref exclusions ([`e237612ae`](https://github.com/rabbitmq/rabbitmq-server/commit/e237612ae74990aff612a79b617d1dad438aaf51))
 * xref: OTP 21/22 compatibility :( ([`bacfa02c4`](https://github.com/rabbitmq/rabbitmq-server/commit/bacfa02c4fa7deebe34d168788f9c3e134ba8fe5))
 * print cuttlefish validation error on a new line ([`c13fa8f8d`](https://github.com/rabbitmq/rabbitmq-server/commit/c13fa8f8dbc3c56239b59fffe88086daab1c224f))
@@ -446,6 +447,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `164374751`:
 
+* Add vhosts instead of exchanges in global counts ([`4f068d9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4f068d992216afa896af90b83b361ac61e4e3fc4))
 * Add global counts to RabbitMQ Overview dashboard ([`5095369`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5095369e89166b48bd9b1112d7be394fd9b82d1e))
 * Make all rates vary, force messages to be read from disk ([`44b6455`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44b64556e74b0087c78584f373a33b07119ff338))
 * Make use of PerfTest variable rate ([`b809964`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b8099641d379aa212db0fb61be5164268828606c))
@@ -813,6 +815,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_ssl: support Erlang 21 and 22 suite formatting API ([`ba831a6a7`](https://github.com/rabbitmq/rabbitmq-server/commit/ba831a6a747b3bbe51f7b380ef22bcf33be19a8f))
 * rabbit_ssl: less confusing wording around xref exclusions ([`e237612ae`](https://github.com/rabbitmq/rabbitmq-server/commit/e237612ae74990aff612a79b617d1dad438aaf51))
 * xref: OTP 21/22 compatibility :( ([`bacfa02c4`](https://github.com/rabbitmq/rabbitmq-server/commit/bacfa02c4fa7deebe34d168788f9c3e134ba8fe5))
 * print cuttlefish validation error on a new line ([`c13fa8f8d`](https://github.com/rabbitmq/rabbitmq-server/commit/c13fa8f8dbc3c56239b59fffe88086daab1c224f))
@@ -2906,6 +2909,7 @@ Commits since `v3.7.4`:
 
 Commits since `164374751`:
 
+* Add vhosts instead of exchanges in global counts ([`4f068d9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4f068d992216afa896af90b83b361ac61e4e3fc4))
 * Add global counts to RabbitMQ Overview dashboard ([`5095369`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5095369e89166b48bd9b1112d7be394fd9b82d1e))
 * Make all rates vary, force messages to be read from disk ([`44b6455`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44b64556e74b0087c78584f373a33b07119ff338))
 * Make use of PerfTest variable rate ([`b809964`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b8099641d379aa212db0fb61be5164268828606c))
