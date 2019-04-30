@@ -23,6 +23,8 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* A testcase to verify confirms-rejects race condition fixed in 8b37501451d2ef66dbf16b62b84684b74157dcbc. ([`bf57fa286`](https://github.com/rabbitmq/rabbitmq-server/commit/bf57fa286eb053b38b61aa64bc678c70e21d0d2d))
+* Merge pull request #1719 from rabbitmq/rejects-confirms-interdependency ([`b0ef14c1f`](https://github.com/rabbitmq/rabbitmq-server/commit/b0ef14c1ffd6261cb7761a8657d0cd81b36902dc))
 * rabbit_ssl: more xref ignores for OTP version-specific fns ([`eb10d7c0c`](https://github.com/rabbitmq/rabbitmq-server/commit/eb10d7c0cdbe91904b3f1cf6d0fec53a7df037a2))
 * rabbit_ssl: support OTP 20.3, 21.3 and 22 (current master) cipher suite API ([`9abec52ef`](https://github.com/rabbitmq/rabbitmq-server/commit/9abec52efd4660fcd8e2210d610faabef08ba33c))
 * Merge pull request #1989 from rabbitmq/rabbitmq-erlang-client-91 ([`1985af6b0`](https://github.com/rabbitmq/rabbitmq-server/commit/1985af6b0f5fae4a7a58f7f88f205f9d04f8cca1))
@@ -308,6 +310,8 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* A testcase to verify confirms-rejects race condition fixed in 8b37501451d2ef66dbf16b62b84684b74157dcbc. ([`bf57fa286`](https://github.com/rabbitmq/rabbitmq-server/commit/bf57fa286eb053b38b61aa64bc678c70e21d0d2d))
+* Merge pull request #1719 from rabbitmq/rejects-confirms-interdependency ([`b0ef14c1f`](https://github.com/rabbitmq/rabbitmq-server/commit/b0ef14c1ffd6261cb7761a8657d0cd81b36902dc))
 * rabbit_ssl: more xref ignores for OTP version-specific fns ([`eb10d7c0c`](https://github.com/rabbitmq/rabbitmq-server/commit/eb10d7c0cdbe91904b3f1cf6d0fec53a7df037a2))
 * rabbit_ssl: support OTP 20.3, 21.3 and 22 (current master) cipher suite API ([`9abec52ef`](https://github.com/rabbitmq/rabbitmq-server/commit/9abec52efd4660fcd8e2210d610faabef08ba33c))
 * Merge pull request #1989 from rabbitmq/rabbitmq-erlang-client-91 ([`1985af6b0`](https://github.com/rabbitmq/rabbitmq-server/commit/1985af6b0f5fae4a7a58f7f88f205f9d04f8cca1))
