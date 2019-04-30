@@ -179,6 +179,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Merge pull request #698 from rabbitmq/disable-sendfile ([`fa89a420`](https://github.com/rabbitmq/rabbitmq-management/commit/fa89a420213ca31b0de1383ef186e8e8e51d956b))
 * Merge pull request #693 from rabbitmq/overview-rates ([`bf20ab26`](https://github.com/rabbitmq/rabbitmq-management/commit/bf20ab26e61fa4a6c24f96926251dc3f338c221a))
 * Merge pull request #694 from rabbitmq/fix_si_unit_symbol ([`307744eb`](https://github.com/rabbitmq/rabbitmq-management/commit/307744eb897492f12210462e2fd6a8dfb90d069d))
 * Update rabbitmq-components.mk ([`aa8642b3`](https://github.com/rabbitmq/rabbitmq-management/commit/aa8642b326aa6e26f5780740a9390a62d5129ae8))
@@ -463,6 +464,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Merge pull request #698 from rabbitmq/disable-sendfile ([`fa89a420`](https://github.com/rabbitmq/rabbitmq-management/commit/fa89a420213ca31b0de1383ef186e8e8e51d956b))
 * Merge pull request #693 from rabbitmq/overview-rates ([`bf20ab26`](https://github.com/rabbitmq/rabbitmq-management/commit/bf20ab26e61fa4a6c24f96926251dc3f338c221a))
 * Merge pull request #694 from rabbitmq/fix_si_unit_symbol ([`307744eb`](https://github.com/rabbitmq/rabbitmq-management/commit/307744eb897492f12210462e2fd6a8dfb90d069d))
 * Update rabbitmq-components.mk ([`aa8642b3`](https://github.com/rabbitmq/rabbitmq-management/commit/aa8642b326aa6e26f5780740a9390a62d5129ae8))
