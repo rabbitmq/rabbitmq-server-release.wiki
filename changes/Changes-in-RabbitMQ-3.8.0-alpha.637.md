@@ -609,6 +609,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Update rabbitmq-components.mk ([`fabf901`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fabf9012aece6d51a0d5e7d1e927c7e54a34984e))
 * Update rabbitmq-components.mk ([`fb5f110`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fb5f110ae46c5280d7ff6fcbe4464bb41b3adb58))
 * Add rabbitmq_prometheus plugin ([`248462a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/248462a7982e4c0fdaf34d2f7edd1a54e0f771c2))
 * Require Elixir 1.7.4 for building ([`1b622c5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1b622c505f26645221ae7857241f68aa30646678))
@@ -3618,6 +3619,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`fabf901`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fabf9012aece6d51a0d5e7d1e927c7e54a34984e))
 * Update rabbitmq-components.mk ([`fb5f110`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fb5f110ae46c5280d7ff6fcbe4464bb41b3adb58))
 * Add rabbitmq_prometheus plugin ([`248462a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/248462a7982e4c0fdaf34d2f7edd1a54e0f771c2))
 * Require Elixir 1.7.4 for building ([`1b622c5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1b622c505f26645221ae7857241f68aa30646678))
