@@ -131,6 +131,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Fix "like" expression in message selector ([`9f6c5ae`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9f6c5ae404a0958b4e14f5ab7c94028c2030117e))
 * Update rabbitmq-components.mk ([`1f5ff3a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1f5ff3a72a88498ebf8c5f917a8541a7ee686b56))
 * Update rabbitmq-components.mk ([`536bf58`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/536bf585729b4e6db530f28d3e304d92b3d6d08a))
 
@@ -458,6 +459,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Fix "like" expression in message selector ([`9f6c5ae`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9f6c5ae404a0958b4e14f5ab7c94028c2030117e))
 * Update rabbitmq-components.mk ([`1f5ff3a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1f5ff3a72a88498ebf8c5f917a8541a7ee686b56))
 * Update rabbitmq-components.mk ([`536bf58`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/536bf585729b4e6db530f28d3e304d92b3d6d08a))
 
