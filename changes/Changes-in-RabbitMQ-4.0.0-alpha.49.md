@@ -346,6 +346,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Fix "like" expression in message selector ([`3a10c11`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3a10c1133cc725a61c5221efc800c9ffa1df4118))
 * Update rabbitmq-components.mk ([`cac7298`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cac72988cbaca5b21ed12844e9b14e6fb4360fcc))
 * Update rabbitmq-components.mk ([`62c7ce2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/62c7ce2a18886759ebb00c2206172d7475671138))
 * Update rabbitmq-components.mk ([`84bd881`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/84bd881d1cd67e71b26dfb61ba8c7478f7ce248a))
@@ -503,6 +504,10 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Hide disc/RAM node type if mnevis is present ([`ade8cf10`](https://github.com/rabbitmq/rabbitmq-management/commit/ade8cf10630d800a7d3d0922b1fa38585e358748))
+* Add Mnevis leader info to node page, modify node page to show Info like overview ([`098f75ec`](https://github.com/rabbitmq/rabbitmq-management/commit/098f75ec77915485387d47951f0591f9d19cc34c))
+* Add leader information ([`64f5ed7f`](https://github.com/rabbitmq/rabbitmq-management/commit/64f5ed7f14cfacb3d443a9d57e43bd67b1c607ba))
+* Add is_leader to nodes data ([`303fec4c`](https://github.com/rabbitmq/rabbitmq-management/commit/303fec4c56fcc64ffee8400c67f9c35840392673))
 * Update rabbitmq-components.mk ([`388c32ed`](https://github.com/rabbitmq/rabbitmq-management/commit/388c32edd395ad24f28efea8081632e718dd2775))
 * Update rabbitmq-components.mk ([`b1a03ed7`](https://github.com/rabbitmq/rabbitmq-management/commit/b1a03ed781526cd4afd5633f64c73ec437b0acf6))
 * Update rabbitmq-components.mk ([`ec466908`](https://github.com/rabbitmq/rabbitmq-management/commit/ec4669082cff428e2c63b086dc5e9c0d0a958c4d))
@@ -2320,6 +2325,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Fix "like" expression in message selector ([`3a10c11`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3a10c1133cc725a61c5221efc800c9ffa1df4118))
 * Update rabbitmq-components.mk ([`cac7298`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cac72988cbaca5b21ed12844e9b14e6fb4360fcc))
 * Update rabbitmq-components.mk ([`62c7ce2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/62c7ce2a18886759ebb00c2206172d7475671138))
 * Update rabbitmq-components.mk ([`84bd881`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/84bd881d1cd67e71b26dfb61ba8c7478f7ce248a))
@@ -2872,6 +2878,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Hide disc/RAM node type if mnevis is present ([`ade8cf10`](https://github.com/rabbitmq/rabbitmq-management/commit/ade8cf10630d800a7d3d0922b1fa38585e358748))
+* Add Mnevis leader info to node page, modify node page to show Info like overview ([`098f75ec`](https://github.com/rabbitmq/rabbitmq-management/commit/098f75ec77915485387d47951f0591f9d19cc34c))
+* Add leader information ([`64f5ed7f`](https://github.com/rabbitmq/rabbitmq-management/commit/64f5ed7f14cfacb3d443a9d57e43bd67b1c607ba))
+* Add is_leader to nodes data ([`303fec4c`](https://github.com/rabbitmq/rabbitmq-management/commit/303fec4c56fcc64ffee8400c67f9c35840392673))
 * Update rabbitmq-components.mk ([`388c32ed`](https://github.com/rabbitmq/rabbitmq-management/commit/388c32edd395ad24f28efea8081632e718dd2775))
 * Update rabbitmq-components.mk ([`b1a03ed7`](https://github.com/rabbitmq/rabbitmq-management/commit/b1a03ed781526cd4afd5633f64c73ec437b0acf6))
 * Update rabbitmq-components.mk ([`ec466908`](https://github.com/rabbitmq/rabbitmq-management/commit/ec4669082cff428e2c63b086dc5e9c0d0a958c4d))
