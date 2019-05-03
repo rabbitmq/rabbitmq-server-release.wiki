@@ -24,6 +24,8 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* rabbit_queue_location_validator: Fix pattern in validate_policy/1 ([`a744484d5`](https://github.com/rabbitmq/rabbitmq-server/commit/a744484d53837e6ea41a353c481dd3f0b60bf06c))
+* Merge pull request #1999 from rabbitmq/queue-master-location-validation ([`792598eb4`](https://github.com/rabbitmq/rabbitmq-server/commit/792598eb4697ef7b35c48f76a41217dd9d9504af))
 * Update rabbitmq-components.mk ([`e459bda99`](https://github.com/rabbitmq/rabbitmq-server/commit/e459bda99786db53b4bdaf05004dca89ade48b67))
 * Merge pull request #1994 from rabbitmq/rabbitmq-server-1980 ([`27641a71d`](https://github.com/rabbitmq/rabbitmq-server/commit/27641a71d1c08d64255bfc0ddc45602d7dbf8862))
 * Merge pull request #1719 from rabbitmq/rejects-confirms-interdependency ([`415a6a5a3`](https://github.com/rabbitmq/rabbitmq-server/commit/415a6a5a31da3bdd9c293cea001f70a5329d7121))
@@ -352,6 +354,8 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* rabbit_queue_location_validator: Fix pattern in validate_policy/1 ([`a744484d5`](https://github.com/rabbitmq/rabbitmq-server/commit/a744484d53837e6ea41a353c481dd3f0b60bf06c))
+* Merge pull request #1999 from rabbitmq/queue-master-location-validation ([`792598eb4`](https://github.com/rabbitmq/rabbitmq-server/commit/792598eb4697ef7b35c48f76a41217dd9d9504af))
 * Update rabbitmq-components.mk ([`e459bda99`](https://github.com/rabbitmq/rabbitmq-server/commit/e459bda99786db53b4bdaf05004dca89ade48b67))
 * Merge pull request #1994 from rabbitmq/rabbitmq-server-1980 ([`27641a71d`](https://github.com/rabbitmq/rabbitmq-server/commit/27641a71d1c08d64255bfc0ddc45602d7dbf8862))
 * Merge pull request #1719 from rabbitmq/rejects-confirms-interdependency ([`415a6a5a3`](https://github.com/rabbitmq/rabbitmq-server/commit/415a6a5a31da3bdd9c293cea001f70a5329d7121))
