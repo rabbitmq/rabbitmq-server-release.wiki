@@ -643,6 +643,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Add GitHub templates ([`490b721`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/490b721fa64112c0389e6938e5fb4930eea559d9))
 * Update rabbitmq-components.mk ([`2cf65d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2cf65d488bdc54e0b34875d73f019a7433fab725))
 * Update rabbitmq-components.mk ([`cb59542`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cb59542c2851d92b628f3e6b7b101d87d626c0f0))
 * Update rabbitmq-components.mk ([`9e3ae94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9e3ae94123e48677d0b1080c0e616fe21f8ae1e3))
@@ -3531,6 +3532,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add GitHub templates ([`490b721`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/490b721fa64112c0389e6938e5fb4930eea559d9))
 * Update rabbitmq-components.mk ([`2cf65d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2cf65d488bdc54e0b34875d73f019a7433fab725))
 * Update rabbitmq-components.mk ([`cb59542`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cb59542c2851d92b628f3e6b7b101d87d626c0f0))
 * Update rabbitmq-components.mk ([`9e3ae94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9e3ae94123e48677d0b1080c0e616fe21f8ae1e3))
