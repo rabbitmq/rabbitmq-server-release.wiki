@@ -46,6 +46,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* feature_flags_SUITE: Bump testcase timeout to 10 minutes ([`a4033d826`](https://github.com/rabbitmq/rabbitmq-server/commit/a4033d826ed4f7546019753cb98b1cdca1939210))
 * rabbit_feature_flags: Export initialize_registry/1 for the testsuite ([`9dacdfead`](https://github.com/rabbitmq/rabbitmq-server/commit/9dacdfeade55697fb0f713a9feb8ca0089774c74))
 * Log consumer timeout as a warning ([`1bdd460e6`](https://github.com/rabbitmq/rabbitmq-server/commit/1bdd460e60d758412ef2a5dc9d3861136e05833f))
 * Drive by change: squash a compiler warning ([`c655cfc0d`](https://github.com/rabbitmq/rabbitmq-server/commit/c655cfc0d87eb52ba28703be569ba4f74540d7aa))
@@ -201,6 +202,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Get default_vhost setting from rabbitmq_amqp1_0 application first. ([`7a5dbf2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7a5dbf2519255100a0c1632076fc2f33ced93f9b))
 * Update rabbitmq-components.mk ([`2773455`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/277345550e0caaeb00b7fdd0bee34585ff741145))
 * Update rabbitmq-components.mk ([`e3dfab7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e3dfab79c25394165ffd3c4f718f3e69be086f1d))
 * Update rabbitmq-components.mk ([`04a52f4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/04a52f4e3f0ca2204fd023b9542dd48e966862e6))
@@ -940,6 +942,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* feature_flags_SUITE: Bump testcase timeout to 10 minutes ([`a4033d826`](https://github.com/rabbitmq/rabbitmq-server/commit/a4033d826ed4f7546019753cb98b1cdca1939210))
 * rabbit_feature_flags: Export initialize_registry/1 for the testsuite ([`9dacdfead`](https://github.com/rabbitmq/rabbitmq-server/commit/9dacdfeade55697fb0f713a9feb8ca0089774c74))
 * Log consumer timeout as a warning ([`1bdd460e6`](https://github.com/rabbitmq/rabbitmq-server/commit/1bdd460e60d758412ef2a5dc9d3861136e05833f))
 * Drive by change: squash a compiler warning ([`c655cfc0d`](https://github.com/rabbitmq/rabbitmq-server/commit/c655cfc0d87eb52ba28703be569ba4f74540d7aa))
@@ -1777,6 +1780,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Get default_vhost setting from rabbitmq_amqp1_0 application first. ([`7a5dbf2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7a5dbf2519255100a0c1632076fc2f33ced93f9b))
 * Update rabbitmq-components.mk ([`2773455`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/277345550e0caaeb00b7fdd0bee34585ff741145))
 * Update rabbitmq-components.mk ([`e3dfab7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e3dfab79c25394165ffd3c4f718f3e69be086f1d))
 * Update rabbitmq-components.mk ([`04a52f4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/04a52f4e3f0ca2204fd023b9542dd48e966862e6))
