@@ -46,6 +46,17 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* rabbit_feature_flags: Export initialize_registry/1 for the testsuite ([`9dacdfead`](https://github.com/rabbitmq/rabbitmq-server/commit/9dacdfeade55697fb0f713a9feb8ca0089774c74))
+* Log consumer timeout as a warning ([`1bdd460e6`](https://github.com/rabbitmq/rabbitmq-server/commit/1bdd460e60d758412ef2a5dc9d3861136e05833f))
+* Drive by change: squash a compiler warning ([`c655cfc0d`](https://github.com/rabbitmq/rabbitmq-server/commit/c655cfc0d87eb52ba28703be569ba4f74540d7aa))
+* When consumer hits an ack timeout, log timeout value used ([`b89cea1e5`](https://github.com/rabbitmq/rabbitmq-server/commit/b89cea1e569de387243b31d6900bb95da3aab03b))
+* rabbit_queue_location_validator: Fix pattern in validate_policy/1 ([`3976d87c9`](https://github.com/rabbitmq/rabbitmq-server/commit/3976d87c9a3e2e4e45a7519ab52157a82524fd0a))
+* Wording, explain ([`0222ee638`](https://github.com/rabbitmq/rabbitmq-server/commit/0222ee638c1470be813804cf77a12833186ca8be))
+* Test invalid policy returns an error ([`6ea0a721e`](https://github.com/rabbitmq/rabbitmq-server/commit/6ea0a721eab1c0611264eb004286ef4394da0278))
+* Policy validation must return 'ok' or an error ([`4df419870`](https://github.com/rabbitmq/rabbitmq-server/commit/4df419870b664ed5ebd336207a1a33691839fc9c))
+* feature_flags_SUITE: Do not depend on the `quorum_queue` feature flag ([`70a5250db`](https://github.com/rabbitmq/rabbitmq-server/commit/70a5250db2445e124e0c10dc8d2bdfa2173b84bb))
+* formatting ([`3a60fafb0`](https://github.com/rabbitmq/rabbitmq-server/commit/3a60fafb0892378d83d2181b1aa7e312f214544f))
+* Always close channel on consumer timeout ([`9933cc448`](https://github.com/rabbitmq/rabbitmq-server/commit/9933cc44876cd5b277a0ecf3c7a2e31f636384c7))
 * Update rabbitmq-components.mk ([`45402b945`](https://github.com/rabbitmq/rabbitmq-server/commit/45402b9454a12f6b1a9be3ff1827ed4ee74da7d1))
 * Update rabbitmq-components.mk ([`1e9971cf3`](https://github.com/rabbitmq/rabbitmq-server/commit/1e9971cf316561aafa85f2d270e7aeba8cf9ab2c))
 * rabbit_ff_extra: Use stdout_formatter to display `info()` table ([`6610ea762`](https://github.com/rabbitmq/rabbitmq-server/commit/6610ea76255fef89904793e3ee6da6f326bf2166))
@@ -657,6 +668,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Add GitHub templates ([`6d97e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6d97e2eafd243c359bc8c9fafaeb18431bb05b67))
 * Update rabbitmq-components.mk ([`430e48f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/430e48f01632be1caf89f6246f489dc60faa72a6))
 * Update rabbitmq-components.mk ([`e7bb9e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e7bb9e848cef48a2edb80b541d8952af3969a8be))
 * Update rabbitmq-components.mk ([`476dbcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/476dbcda22499702d399a4e45eabbb7a5d167f0c))
@@ -671,6 +683,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Add GitHub templates ([`7136811`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7136811728b9a9325b28a9025052fa52647d4e0b))
 * Update rabbitmq-components.mk ([`f5f917a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f5f917aef2c5c5c6ea5bf10c0a732d5b3ea131f9))
 * Update rabbitmq-components.mk ([`b63bd08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b63bd086509323ba1782f3b62e14ba27bdbfbf89))
 * Update rabbitmq-components.mk ([`d4acbfd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d4acbfd38123a2857ab7df73557ce7a4d68189d7))
@@ -684,6 +697,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Add GitHub templates ([`28c5f18`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/28c5f1849bfc39e886c3534407743fd09e3430d3))
 * Update rabbitmq-components.mk ([`ca0700f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ca0700ff032215ded2f3cc03799bf5351f79fa8b))
 * Update rabbitmq-components.mk ([`a4f6514`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a4f6514a88a1a69fa0231b4c356544ed6386b2ce))
 * Update rabbitmq-components.mk ([`9d5667e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9d5667e5aae99e0ef87fe1e80df58bebd930c2a3))
@@ -697,6 +711,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Add GitHub templates ([`97d9b29`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/97d9b29d9d8d02b15c9afc5efb5bad5f95c3a165))
 * Update rabbitmq-components.mk ([`675b60a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/675b60aaf2f0af0375d214e19da9229678a89119))
 * Update rabbitmq-components.mk ([`de63a1d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/de63a1dc0c6b3e690dc2b7d65337975c396750b6))
 * Update rabbitmq-components.mk ([`b84b575`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b84b575a12b1b17b61370512898986b74f4f5f97))
@@ -925,6 +940,17 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_feature_flags: Export initialize_registry/1 for the testsuite ([`9dacdfead`](https://github.com/rabbitmq/rabbitmq-server/commit/9dacdfeade55697fb0f713a9feb8ca0089774c74))
+* Log consumer timeout as a warning ([`1bdd460e6`](https://github.com/rabbitmq/rabbitmq-server/commit/1bdd460e60d758412ef2a5dc9d3861136e05833f))
+* Drive by change: squash a compiler warning ([`c655cfc0d`](https://github.com/rabbitmq/rabbitmq-server/commit/c655cfc0d87eb52ba28703be569ba4f74540d7aa))
+* When consumer hits an ack timeout, log timeout value used ([`b89cea1e5`](https://github.com/rabbitmq/rabbitmq-server/commit/b89cea1e569de387243b31d6900bb95da3aab03b))
+* rabbit_queue_location_validator: Fix pattern in validate_policy/1 ([`3976d87c9`](https://github.com/rabbitmq/rabbitmq-server/commit/3976d87c9a3e2e4e45a7519ab52157a82524fd0a))
+* Wording, explain ([`0222ee638`](https://github.com/rabbitmq/rabbitmq-server/commit/0222ee638c1470be813804cf77a12833186ca8be))
+* Test invalid policy returns an error ([`6ea0a721e`](https://github.com/rabbitmq/rabbitmq-server/commit/6ea0a721eab1c0611264eb004286ef4394da0278))
+* Policy validation must return 'ok' or an error ([`4df419870`](https://github.com/rabbitmq/rabbitmq-server/commit/4df419870b664ed5ebd336207a1a33691839fc9c))
+* feature_flags_SUITE: Do not depend on the `quorum_queue` feature flag ([`70a5250db`](https://github.com/rabbitmq/rabbitmq-server/commit/70a5250db2445e124e0c10dc8d2bdfa2173b84bb))
+* formatting ([`3a60fafb0`](https://github.com/rabbitmq/rabbitmq-server/commit/3a60fafb0892378d83d2181b1aa7e312f214544f))
+* Always close channel on consumer timeout ([`9933cc448`](https://github.com/rabbitmq/rabbitmq-server/commit/9933cc44876cd5b277a0ecf3c7a2e31f636384c7))
 * Update rabbitmq-components.mk ([`45402b945`](https://github.com/rabbitmq/rabbitmq-server/commit/45402b9454a12f6b1a9be3ff1827ed4ee74da7d1))
 * Update rabbitmq-components.mk ([`1e9971cf3`](https://github.com/rabbitmq/rabbitmq-server/commit/1e9971cf316561aafa85f2d270e7aeba8cf9ab2c))
 * rabbit_ff_extra: Use stdout_formatter to display `info()` table ([`6610ea762`](https://github.com/rabbitmq/rabbitmq-server/commit/6610ea76255fef89904793e3ee6da6f326bf2166))
@@ -3578,6 +3604,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Add GitHub templates ([`6d97e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6d97e2eafd243c359bc8c9fafaeb18431bb05b67))
 * Update rabbitmq-components.mk ([`430e48f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/430e48f01632be1caf89f6246f489dc60faa72a6))
 * Update rabbitmq-components.mk ([`e7bb9e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e7bb9e848cef48a2edb80b541d8952af3969a8be))
 * Update rabbitmq-components.mk ([`476dbcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/476dbcda22499702d399a4e45eabbb7a5d167f0c))
@@ -3633,6 +3660,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Add GitHub templates ([`7136811`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7136811728b9a9325b28a9025052fa52647d4e0b))
 * Update rabbitmq-components.mk ([`f5f917a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f5f917aef2c5c5c6ea5bf10c0a732d5b3ea131f9))
 * Update rabbitmq-components.mk ([`b63bd08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b63bd086509323ba1782f3b62e14ba27bdbfbf89))
 * Update rabbitmq-components.mk ([`d4acbfd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d4acbfd38123a2857ab7df73557ce7a4d68189d7))
@@ -3703,6 +3731,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add GitHub templates ([`28c5f18`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/28c5f1849bfc39e886c3534407743fd09e3430d3))
 * Update rabbitmq-components.mk ([`ca0700f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ca0700ff032215ded2f3cc03799bf5351f79fa8b))
 * Update rabbitmq-components.mk ([`a4f6514`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a4f6514a88a1a69fa0231b4c356544ed6386b2ce))
 * Update rabbitmq-components.mk ([`9d5667e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9d5667e5aae99e0ef87fe1e80df58bebd930c2a3))
@@ -3762,6 +3791,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add GitHub templates ([`97d9b29`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/97d9b29d9d8d02b15c9afc5efb5bad5f95c3a165))
 * Update rabbitmq-components.mk ([`675b60a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/675b60aaf2f0af0375d214e19da9229678a89119))
 * Update rabbitmq-components.mk ([`de63a1d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/de63a1dc0c6b3e690dc2b7d65337975c396750b6))
 * Update rabbitmq-components.mk ([`b84b575`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b84b575a12b1b17b61370512898986b74f4f5f97))
