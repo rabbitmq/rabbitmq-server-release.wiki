@@ -324,6 +324,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Update rabbitmq-components.mk ([`4a1959c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4a1959c0328607fa9019225457a742cc59b35afd))
 * Update rabbitmq-components.mk ([`751ef12`](https://github.com/rabbitmq/rabbitmq-server-release/commit/751ef1231aa0739610cf61ff058ecdc14ba151dc))
 * Update rabbitmq-components.mk ([`45ad53f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/45ad53fe540464b3e1984bf214ae5fed53d74c43))
 * Require Elixir 1.7.4 for building ([`bffb77a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bffb77ab85df59c2487e752b9a3df98d11fd74d0))
@@ -655,6 +656,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Update rabbitmq-components.mk ([`4a1959c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4a1959c0328607fa9019225457a742cc59b35afd))
 * Update rabbitmq-components.mk ([`751ef12`](https://github.com/rabbitmq/rabbitmq-server-release/commit/751ef1231aa0739610cf61ff058ecdc14ba151dc))
 * Update rabbitmq-components.mk ([`45ad53f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/45ad53fe540464b3e1984bf214ae5fed53d74c43))
 * Require Elixir 1.7.4 for building ([`bffb77a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bffb77ab85df59c2487e752b9a3df98d11fd74d0))
