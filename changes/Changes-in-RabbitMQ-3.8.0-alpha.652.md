@@ -197,6 +197,7 @@ Commits since `v3.8.0-beta.3`:
 * URL Cleanup ([`3fc9422`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3fc94228f1c93008f7210063b8191d62eb825232))
 * Update rabbitmq-components.mk ([`01fb1e1`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/01fb1e10204e7170263e3c5d4a61e3242c096194))
 * Update rabbitmq-components.mk ([`b7e346a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b7e346ab5faf4fee17199ce7694b91458ed5df36))
+* Add function to request flow state from sender ([`d8cb95c`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/d8cb95c4ab02ead73ead652b67227533bd44129e))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
@@ -1739,6 +1740,7 @@ Commits since `v3.7.0`:
 * URL Cleanup ([`3fc9422`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3fc94228f1c93008f7210063b8191d62eb825232))
 * Update rabbitmq-components.mk ([`01fb1e1`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/01fb1e10204e7170263e3c5d4a61e3242c096194))
 * Update rabbitmq-components.mk ([`b7e346a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b7e346ab5faf4fee17199ce7694b91458ed5df36))
+* Add function to request flow state from sender ([`d8cb95c`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/d8cb95c4ab02ead73ead652b67227533bd44129e))
 * Provide scheme defualts when parsing URIs ([`3a48aa0`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3a48aa0284ab240ced74350dbb952474c4973b36))
 * Update rabbitmq-components.mk ([`78c4ae1`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/78c4ae1e3ab2ebf2c7caa3b4073905276fadcc8f))
 * Update rabbitmq-components.mk ([`c4c1327`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/c4c132721e64e9bca08cf912a11ef1f00b336667))
