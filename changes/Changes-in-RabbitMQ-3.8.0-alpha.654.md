@@ -46,6 +46,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Fix type issues with send_drained message ([`8a7e2963f`](https://github.com/rabbitmq/rabbitmq-server/commit/8a7e2963fbdc4ebccd70a4a4ff0c0ed74e7718e6))
 * feature_flags_SUITE: Bump testcase timeout to 10 minutes ([`a4033d826`](https://github.com/rabbitmq/rabbitmq-server/commit/a4033d826ed4f7546019753cb98b1cdca1939210))
 * rabbit_feature_flags: Export initialize_registry/1 for the testsuite ([`9dacdfead`](https://github.com/rabbitmq/rabbitmq-server/commit/9dacdfeade55697fb0f713a9feb8ca0089774c74))
 * Log consumer timeout as a warning ([`1bdd460e6`](https://github.com/rabbitmq/rabbitmq-server/commit/1bdd460e60d758412ef2a5dc9d3861136e05833f))
@@ -203,6 +204,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* better handle resource access failures ([`73dcaca`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/73dcaca7b02f16b61416e8b06d8a93bc62bc4d93))
 * Get default_vhost setting from rabbitmq_amqp1_0 application first. ([`7a5dbf2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7a5dbf2519255100a0c1632076fc2f33ced93f9b))
 * Update rabbitmq-components.mk ([`2773455`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/277345550e0caaeb00b7fdd0bee34585ff741145))
 * Update rabbitmq-components.mk ([`e3dfab7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e3dfab79c25394165ffd3c4f718f3e69be086f1d))
@@ -408,6 +410,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Improve amqp 1.0 error handling ([`3316cce`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3316ccede5102335d3c7d3642474e92c1a5c8629))
 * Update rabbitmq-components.mk ([`53cd49d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/53cd49d8526009b7d9829d41300111f123a80843))
 * Update rabbitmq-components.mk ([`ba1cc6a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ba1cc6a2256b5c82f271622ca42289a8907348cb))
 * Update rabbitmq-components.mk ([`1d7618d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1d7618dc4ee4cc054023d9fa7a524433f56ace50))
@@ -954,6 +957,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Fix type issues with send_drained message ([`8a7e2963f`](https://github.com/rabbitmq/rabbitmq-server/commit/8a7e2963fbdc4ebccd70a4a4ff0c0ed74e7718e6))
 * feature_flags_SUITE: Bump testcase timeout to 10 minutes ([`a4033d826`](https://github.com/rabbitmq/rabbitmq-server/commit/a4033d826ed4f7546019753cb98b1cdca1939210))
 * rabbit_feature_flags: Export initialize_registry/1 for the testsuite ([`9dacdfead`](https://github.com/rabbitmq/rabbitmq-server/commit/9dacdfeade55697fb0f713a9feb8ca0089774c74))
 * Log consumer timeout as a warning ([`1bdd460e6`](https://github.com/rabbitmq/rabbitmq-server/commit/1bdd460e60d758412ef2a5dc9d3861136e05833f))
@@ -1793,6 +1797,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* better handle resource access failures ([`73dcaca`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/73dcaca7b02f16b61416e8b06d8a93bc62bc4d93))
 * Get default_vhost setting from rabbitmq_amqp1_0 application first. ([`7a5dbf2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7a5dbf2519255100a0c1632076fc2f33ced93f9b))
 * Update rabbitmq-components.mk ([`2773455`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/277345550e0caaeb00b7fdd0bee34585ff741145))
 * Update rabbitmq-components.mk ([`e3dfab7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e3dfab79c25394165ffd3c4f718f3e69be086f1d))
@@ -2555,6 +2560,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Improve amqp 1.0 error handling ([`3316cce`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3316ccede5102335d3c7d3642474e92c1a5c8629))
 * Update rabbitmq-components.mk ([`53cd49d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/53cd49d8526009b7d9829d41300111f123a80843))
 * Update rabbitmq-components.mk ([`ba1cc6a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ba1cc6a2256b5c82f271622ca42289a8907348cb))
 * Update rabbitmq-components.mk ([`1d7618d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1d7618dc4ee4cc054023d9fa7a524433f56ace50))
