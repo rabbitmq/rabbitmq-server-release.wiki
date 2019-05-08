@@ -186,6 +186,8 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* URI parser: allow the container_id to be set ([`e838dde`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/e838dde4a3f20878e97e776ba2d6d114878feb9c))
+* Uri parser: return error when path segments are used ([`8ef26ea`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/8ef26ead733f5366f8127518a81911c9e64589d1))
 * Update rabbitmq-components.mk ([`8dfa74f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/8dfa74f8c9971c20fd6267390aafec0f61706d52))
 * Update rabbitmq-components.mk ([`3bbe0fd`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3bbe0fd4e8d07333405417bfbf5d7301fa66f06e))
 * Update rabbitmq-components.mk ([`3545ced`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3545ceda16d3e245bbc42915b9f520b694cc56aa))
@@ -1732,6 +1734,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* URI parser: allow the container_id to be set ([`e838dde`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/e838dde4a3f20878e97e776ba2d6d114878feb9c))
+* Uri parser: return error when path segments are used ([`8ef26ea`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/8ef26ead733f5366f8127518a81911c9e64589d1))
 * Update rabbitmq-components.mk ([`8dfa74f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/8dfa74f8c9971c20fd6267390aafec0f61706d52))
 * Update rabbitmq-components.mk ([`3bbe0fd`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3bbe0fd4e8d07333405417bfbf5d7301fa66f06e))
 * Update rabbitmq-components.mk ([`3545ced`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3545ceda16d3e245bbc42915b9f520b694cc56aa))
