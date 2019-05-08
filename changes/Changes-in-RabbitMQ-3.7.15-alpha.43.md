@@ -190,6 +190,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Merge pull request #57 from rabbitmq/better-amqp10-error-handling ([`1e83575`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1e83575bf11133ae2cf847358d357d52a6aa5ff0))
 * Update rabbitmq-components.mk ([`cafb147`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cafb147ef217b48a8bee1b5bec592251bd3904f0))
 * Update rabbitmq-components.mk ([`dfe35cf`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dfe35cf67ec488c18e1c4e2ae0cd03b9a2901783))
 * Update rabbitmq-components.mk ([`fe1b765`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fe1b7656f0dbf6029893d660352e9d081b678d97))
@@ -560,6 +561,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Merge pull request #57 from rabbitmq/better-amqp10-error-handling ([`1e83575`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1e83575bf11133ae2cf847358d357d52a6aa5ff0))
 * Update rabbitmq-components.mk ([`cafb147`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cafb147ef217b48a8bee1b5bec592251bd3904f0))
 * Update rabbitmq-components.mk ([`dfe35cf`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dfe35cf67ec488c18e1c4e2ae0cd03b9a2901783))
 * Update rabbitmq-components.mk ([`fe1b765`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fe1b7656f0dbf6029893d660352e9d081b678d97))
