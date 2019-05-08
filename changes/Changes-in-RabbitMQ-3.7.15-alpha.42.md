@@ -75,6 +75,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Merge pull request #85 from rabbitmq/access-failures ([`28ea54f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/28ea54f0f0c4a39c36ed41f956ef4985a7283671))
 * Update rabbitmq-components.mk ([`0cff220`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0cff2209b3fcff453f153160593e3281f5a81dd6))
 * Merge pull request #86 from rabbitmq/default_vhost_setting_application ([`5e269b1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5e269b179f7e5d5c7bb82911d77179862e962efb))
 * Update rabbitmq-components.mk ([`8413c6e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8413c6eee00327d8b92236c9b593fa190b970d24))
@@ -444,6 +445,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Merge pull request #85 from rabbitmq/access-failures ([`28ea54f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/28ea54f0f0c4a39c36ed41f956ef4985a7283671))
 * Update rabbitmq-components.mk ([`0cff220`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0cff2209b3fcff453f153160593e3281f5a81dd6))
 * Merge pull request #86 from rabbitmq/default_vhost_setting_application ([`5e269b1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5e269b179f7e5d5c7bb82911d77179862e962efb))
 * Update rabbitmq-components.mk ([`8413c6e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8413c6eee00327d8b92236c9b593fa190b970d24))
