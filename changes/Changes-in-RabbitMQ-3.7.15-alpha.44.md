@@ -64,12 +64,9 @@ Commits since `v3.7.14`:
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
-Commits since `v3.7.14`:
+Commits since `v3.7.15-beta.1`:
 
-* Update rabbitmq-components.mk ([`8cab386`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/8cab386126e2ae64a68ed159161903547431133e))
-* Update rabbitmq-components.mk ([`372ceb4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/372ceb4d71b020d56516a76dcd0c32623a853d7d))
-* Update rabbitmq-components.mk ([`0697d7d`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/0697d7d26fb84dfa0a77f5e4ea18c85a8c28be18))
-* activemq_ct_helpers: Skip test if waiting for ActiveMQ fails ([`31da745`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/31da745766f0266ac48f66d9ad725d55b240db70))
+* Merge pull request #38 from rabbitmq/uri-parser-improvements ([`9259f2f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/9259f2f079fa49be61419a20283f6aeee60f62ab))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
@@ -427,6 +424,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Merge pull request #38 from rabbitmq/uri-parser-improvements ([`9259f2f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/9259f2f079fa49be61419a20283f6aeee60f62ab))
 * Update rabbitmq-components.mk ([`8cab386`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/8cab386126e2ae64a68ed159161903547431133e))
 * Update rabbitmq-components.mk ([`372ceb4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/372ceb4d71b020d56516a76dcd0c32623a853d7d))
 * Update rabbitmq-components.mk ([`0697d7d`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/0697d7d26fb84dfa0a77f5e4ea18c85a8c28be18))
