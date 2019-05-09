@@ -228,17 +228,9 @@ Commits since `v3.7.14`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.7.14`:
+Commits since `v3.7.15-beta.1`:
 
-* Update rabbitmq-components.mk ([`d96add6e`](https://github.com/rabbitmq/rabbitmq-management/commit/d96add6e340ce0ad1f6f1d95fe9dccf97ca6b6f6))
-* Update rabbitmq-components.mk ([`02a52fba`](https://github.com/rabbitmq/rabbitmq-management/commit/02a52fba0c423cb3fb52613e201dbb5a0647f1df))
-* Merge pull request #698 from rabbitmq/disable-sendfile ([`fa89a420`](https://github.com/rabbitmq/rabbitmq-management/commit/fa89a420213ca31b0de1383ef186e8e8e51d956b))
-* Merge pull request #693 from rabbitmq/overview-rates ([`bf20ab26`](https://github.com/rabbitmq/rabbitmq-management/commit/bf20ab26e61fa4a6c24f96926251dc3f338c221a))
-* Merge pull request #694 from rabbitmq/fix_si_unit_symbol ([`307744eb`](https://github.com/rabbitmq/rabbitmq-management/commit/307744eb897492f12210462e2fd6a8dfb90d069d))
-* Update rabbitmq-components.mk ([`aa8642b3`](https://github.com/rabbitmq/rabbitmq-management/commit/aa8642b326aa6e26f5780740a9390a62d5129ae8))
-* Update a test to be forward compatible with rabbit:status/0 format changes ([`41d5ebf0`](https://github.com/rabbitmq/rabbitmq-management/commit/41d5ebf0a91600228a482547faafc81698d08c78))
-* Merge pull request #688 from rabbitmq/do_not_fail_on_no_user_vhost ([`8d3a3f1c`](https://github.com/rabbitmq/rabbitmq-management/commit/8d3a3f1ccbd3c494a00b7f2a4b1b724088b27f9e))
-* Merge pull request #687 from rabbitmq/cors_header_bindings ([`47832d83`](https://github.com/rabbitmq/rabbitmq-management/commit/47832d83ff07998c72e3b0497214acf31df5d227))
+* Merge pull request #700 from johanrhodin/patch-2 ([`074ff5bb`](https://github.com/rabbitmq/rabbitmq-management/commit/074ff5bbf662b3303d03fa2ca6b8671fe8277c9a))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -592,6 +584,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Merge pull request #700 from johanrhodin/patch-2 ([`074ff5bb`](https://github.com/rabbitmq/rabbitmq-management/commit/074ff5bbf662b3303d03fa2ca6b8671fe8277c9a))
 * Update rabbitmq-components.mk ([`d96add6e`](https://github.com/rabbitmq/rabbitmq-management/commit/d96add6e340ce0ad1f6f1d95fe9dccf97ca6b6f6))
 * Update rabbitmq-components.mk ([`02a52fba`](https://github.com/rabbitmq/rabbitmq-management/commit/02a52fba0c423cb3fb52613e201dbb5a0647f1df))
 * Merge pull request #698 from rabbitmq/disable-sendfile ([`fa89a420`](https://github.com/rabbitmq/rabbitmq-management/commit/fa89a420213ca31b0de1383ef186e8e8e51d956b))
