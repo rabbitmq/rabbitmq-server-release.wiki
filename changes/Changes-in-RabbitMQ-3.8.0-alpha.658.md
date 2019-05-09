@@ -499,6 +499,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Adjust info box for export definitions ([`909225f3`](https://github.com/rabbitmq/rabbitmq-management/commit/909225f38804afb65f2f966bda8061d926163afb))
 * Update rabbitmq-components.mk ([`388c32ed`](https://github.com/rabbitmq/rabbitmq-management/commit/388c32edd395ad24f28efea8081632e718dd2775))
 * Update rabbitmq-components.mk ([`b1a03ed7`](https://github.com/rabbitmq/rabbitmq-management/commit/b1a03ed781526cd4afd5633f64c73ec437b0acf6))
 * Update rabbitmq-components.mk ([`ec466908`](https://github.com/rabbitmq/rabbitmq-management/commit/ec4669082cff428e2c63b086dc5e9c0d0a958c4d))
@@ -536,17 +537,6 @@ Commits since `v3.8.0-beta.3`:
 * Add some error logging ([`9420834c`](https://github.com/rabbitmq/rabbitmq-management/commit/9420834ce3b4854bf2182a05deea304f45ec196f))
 * file:list_dir does not include directory itself ([`e3530a54`](https://github.com/rabbitmq/rabbitmq-management/commit/e3530a5489b99413b3bf5440c31813c6497f669a))
 * Allow loading definitions from file or directory ([`2ca24e9a`](https://github.com/rabbitmq/rabbitmq-management/commit/2ca24e9a3fd0d5247d6cbaa6ee58eb52005ca654))
-
-## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
-
-Commits since `164374397`:
-
-* Increase msg redelivered / s thresholds to 20 & 100 ([`80dbf66`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/80dbf667c6ffed8afafbe02239e07d296a3bb70c))
-* Force connection, channel & queue churn ([`a900b6b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a900b6b65bf8b91958132fb06b0f26c75d740d45))
-* Add redelivered thresholds & make unroutable panels red ([`8be1e02`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8be1e021d8a6f9687e287ed80bc88427a7139107))
-* Add consumer that nacks messages every 0.5s ([`623f4ee`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/623f4ee95d2febbf1795aa52ff0a89e0ad901ed6))
-* Fix basic.get metrics on Grafana dashboard ([`2fe33ef`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2fe33efc37acb6d0f825431a6183dca2513844fa))
-* Bump Erlang to latest stable, 21.3.8 ([`cad394f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cad394f8d3911aa743f275c24507e8d385102944))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -2880,6 +2870,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Adjust info box for export definitions ([`909225f3`](https://github.com/rabbitmq/rabbitmq-management/commit/909225f38804afb65f2f966bda8061d926163afb))
 * Update rabbitmq-components.mk ([`388c32ed`](https://github.com/rabbitmq/rabbitmq-management/commit/388c32edd395ad24f28efea8081632e718dd2775))
 * Update rabbitmq-components.mk ([`b1a03ed7`](https://github.com/rabbitmq/rabbitmq-management/commit/b1a03ed781526cd4afd5633f64c73ec437b0acf6))
 * Update rabbitmq-components.mk ([`ec466908`](https://github.com/rabbitmq/rabbitmq-management/commit/ec4669082cff428e2c63b086dc5e9c0d0a958c4d))
@@ -3138,17 +3129,6 @@ Commits since `v3.7.4`:
 * Travis CI: Update config from rabbitmq-common ([`66f74a00`](https://github.com/rabbitmq/rabbitmq-management/commit/66f74a00d5fcf743933df0e2da5a2155fff3e56e))
 * Fix the rabbit_mgmt_wm_redirect handler ([`c0fa86a4`](https://github.com/rabbitmq/rabbitmq-management/commit/c0fa86a4620459c6c2b6b479698274b906c843ee))
 * Update rabbitmq-components.mk ([`a71a13c2`](https://github.com/rabbitmq/rabbitmq-management/commit/a71a13c2027bb1bfecf23ac32d6afd47068f4da8))
-
-## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
-
-Commits since `164374397`:
-
-* Increase msg redelivered / s thresholds to 20 & 100 ([`80dbf66`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/80dbf667c6ffed8afafbe02239e07d296a3bb70c))
-* Force connection, channel & queue churn ([`a900b6b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a900b6b65bf8b91958132fb06b0f26c75d740d45))
-* Add redelivered thresholds & make unroutable panels red ([`8be1e02`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8be1e021d8a6f9687e287ed80bc88427a7139107))
-* Add consumer that nacks messages every 0.5s ([`623f4ee`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/623f4ee95d2febbf1795aa52ff0a89e0ad901ed6))
-* Fix basic.get metrics on Grafana dashboard ([`2fe33ef`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2fe33efc37acb6d0f825431a6183dca2513844fa))
-* Bump Erlang to latest stable, 21.3.8 ([`cad394f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cad394f8d3911aa743f275c24507e8d385102944))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
