@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.3`:
 
+* Fix start-brokers / start-cluster make target ([`6804748`](https://github.com/rabbitmq/rabbitmq-common/commit/680474858756e9b7d3e14bdc1f0b4fa5cddc799d))
 * Update prometheus to v4.3.0 to benefit from global_labels ([`7e132bc`](https://github.com/rabbitmq/rabbitmq-common/commit/7e132bca78ba5f797717fafc4bc995414af46089))
 * Update rabbitmq-components.mk ([`98c23dc`](https://github.com/rabbitmq/rabbitmq-common/commit/98c23dcb9b740314bc852ce7fb78dd0a61f0b77f))
 * rabbit_pretty_stdout: Remove module ([`8fb9090`](https://github.com/rabbitmq/rabbitmq-common/commit/8fb9090f47df336cf012ab233ac800765f2739d1))
@@ -46,7 +47,11 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.8.0-beta.3`:
 
+* Compaction: more logging, a test ([`a8deb7500`](https://github.com/rabbitmq/rabbitmq-server/commit/a8deb7500646b2b73d15cedbe4d3ea4d3dd07b2b))
 * Fix type issues with send_drained message ([`8a7e2963f`](https://github.com/rabbitmq/rabbitmq-server/commit/8a7e2963fbdc4ebccd70a4a4ff0c0ed74e7718e6))
+* Ditto ([`4b281fcd2`](https://github.com/rabbitmq/rabbitmq-server/commit/4b281fcd28d335846acd6ef9bc7f8730ae071f59))
+* Log deferred file compaction at debug level ([`423d54e22`](https://github.com/rabbitmq/rabbitmq-server/commit/423d54e22e25c9a10c8740ac53f8f3e2a82baa77))
+* Move check for reader to action function for message store GC. ([`4b4e8a7f4`](https://github.com/rabbitmq/rabbitmq-server/commit/4b4e8a7f4b0101170835df87622606d22104da1f))
 * feature_flags_SUITE: Bump testcase timeout to 10 minutes ([`a4033d826`](https://github.com/rabbitmq/rabbitmq-server/commit/a4033d826ed4f7546019753cb98b1cdca1939210))
 * rabbit_feature_flags: Export initialize_registry/1 for the testsuite ([`9dacdfead`](https://github.com/rabbitmq/rabbitmq-server/commit/9dacdfeade55697fb0f713a9feb8ca0089774c74))
 * Log consumer timeout as a warning ([`1bdd460e6`](https://github.com/rabbitmq/rabbitmq-server/commit/1bdd460e60d758412ef2a5dc9d3861136e05833f))
@@ -752,6 +757,7 @@ Commits since `v3.8.0-beta.3`:
 
 Commits since `v3.7.4`:
 
+* Fix start-brokers / start-cluster make target ([`6804748`](https://github.com/rabbitmq/rabbitmq-common/commit/680474858756e9b7d3e14bdc1f0b4fa5cddc799d))
 * Update prometheus to v4.3.0 to benefit from global_labels ([`7e132bc`](https://github.com/rabbitmq/rabbitmq-common/commit/7e132bca78ba5f797717fafc4bc995414af46089))
 * Update rabbitmq-components.mk ([`98c23dc`](https://github.com/rabbitmq/rabbitmq-common/commit/98c23dcb9b740314bc852ce7fb78dd0a61f0b77f))
 * rabbit_pretty_stdout: Remove module ([`8fb9090`](https://github.com/rabbitmq/rabbitmq-common/commit/8fb9090f47df336cf012ab233ac800765f2739d1))
@@ -949,7 +955,11 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Compaction: more logging, a test ([`a8deb7500`](https://github.com/rabbitmq/rabbitmq-server/commit/a8deb7500646b2b73d15cedbe4d3ea4d3dd07b2b))
 * Fix type issues with send_drained message ([`8a7e2963f`](https://github.com/rabbitmq/rabbitmq-server/commit/8a7e2963fbdc4ebccd70a4a4ff0c0ed74e7718e6))
+* Ditto ([`4b281fcd2`](https://github.com/rabbitmq/rabbitmq-server/commit/4b281fcd28d335846acd6ef9bc7f8730ae071f59))
+* Log deferred file compaction at debug level ([`423d54e22`](https://github.com/rabbitmq/rabbitmq-server/commit/423d54e22e25c9a10c8740ac53f8f3e2a82baa77))
+* Move check for reader to action function for message store GC. ([`4b4e8a7f4`](https://github.com/rabbitmq/rabbitmq-server/commit/4b4e8a7f4b0101170835df87622606d22104da1f))
 * feature_flags_SUITE: Bump testcase timeout to 10 minutes ([`a4033d826`](https://github.com/rabbitmq/rabbitmq-server/commit/a4033d826ed4f7546019753cb98b1cdca1939210))
 * rabbit_feature_flags: Export initialize_registry/1 for the testsuite ([`9dacdfead`](https://github.com/rabbitmq/rabbitmq-server/commit/9dacdfeade55697fb0f713a9feb8ca0089774c74))
 * Log consumer timeout as a warning ([`1bdd460e6`](https://github.com/rabbitmq/rabbitmq-server/commit/1bdd460e60d758412ef2a5dc9d3861136e05833f))
