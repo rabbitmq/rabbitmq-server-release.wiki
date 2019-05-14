@@ -1,26 +1,5 @@
 # Changes since RabbitMQ 3.7.15-beta.1
 
-## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
-
-Commits since `v3.7.14`:
-
-* rabbitmq-components.mk: Pin stdout_formatter version to 0.2.2 ([`f53a0d2`](https://github.com/rabbitmq/rabbitmq-common/commit/f53a0d256cb7d1660a3a44e5bffcbab712eec9a9))
-* Update rabbitmq-components.mk ([`9b93f06`](https://github.com/rabbitmq/rabbitmq-common/commit/9b93f06b08855b4141361cc619a1b2e726e157fb))
-* Merge pull request #325 from rabbitmq/rabbitmq-erlang-client-91 ([`8e147d2`](https://github.com/rabbitmq/rabbitmq-common/commit/8e147d271c0b0c97bb4c048a4046cf4d7392b498))
-* Add rabbitmq-prometheus to rabbitmq-components.mk ([`9dddc08`](https://github.com/rabbitmq/rabbitmq-common/commit/9dddc0801953aab64b71a83e925ef63c9d72396a))
-* rabbit_misc: introduce rabbitmq_and_erlang_versions/0 ([`1e1b189`](https://github.com/rabbitmq/rabbitmq-common/commit/1e1b1892af8db74d55b67341a97afcb15d8f80a3))
-* rabbit_pbe: Default cipher's name depends on Erlang version ([`59922cf`](https://github.com/rabbitmq/rabbitmq-common/commit/59922cf7be3214d220fad521fa348ebed49e2122))
-* rabbit_pbe: Use the new `crypto:supports/1` function in Erlang 22 ([`70db02e`](https://github.com/rabbitmq/rabbitmq-common/commit/70db02e7c056b0f920fb3126df3de8d3f8f27038))
-* rabbit_resource_monitor_misc:parse_information_unit/1: coerce input to a list ([`9051c08`](https://github.com/rabbitmq/rabbitmq-common/commit/9051c08064cc88e0f7bdc4205cc1bf93928ccd3d))
-* rabbit_ssl_options: Blacklist TLS 1.3 until Erlang client implementation is finished ([`122b2c9`](https://github.com/rabbitmq/rabbitmq-common/commit/122b2c9c50b68e008db6fe6d0d6d4086db503645))
-* Merge pull request #322 from rabbitmq/dont-support-ctr ([`bcf2894`](https://github.com/rabbitmq/rabbitmq-common/commit/bcf2894e2e4935063d6ddaa4708dff064d6d96c0))
-* Make rabbit_pbe work for OTP-22 ([`fb534d3`](https://github.com/rabbitmq/rabbitmq-common/commit/fb534d3bcf2c9550b39c9e0b7506166d9655cad2))
-* Merge pull request #322 from rabbitmq/dont-support-ctr Don't support aes_ctr ciphers until OTP-22+ (cherry picked from commit 2099137b8ce9bb5b53bdacb4edbe8d589576d2b6) ([`38ee6fd`](https://github.com/rabbitmq/rabbitmq-common/commit/38ee6fd8721932e99c8b3f22b2eeabc1382743f8))
-* rabbit_misc: Generate a `NEW_PID_EXT`-based binary in compose_pid/4 ([`f9b5e71`](https://github.com/rabbitmq/rabbitmq-common/commit/f9b5e717dae44584643c5a95f745d220b8cb6ae4))
-* Merge pull request #319 from rabbitmq/rabbit-common-318 ([`fc2ea79`](https://github.com/rabbitmq/rabbitmq-common/commit/fc2ea79ba568b13652c29bda99f2d610f969dc44))
-* Merge pull request #317 from rabbitmq/new_pid_ext-otp22-bis ([`afe29f8`](https://github.com/rabbitmq/rabbitmq-common/commit/afe29f848581c39084c0d74ebba2366c6963c329))
-* vm_memory_monitor: handle KB as well as kB ([`003efe4`](https://github.com/rabbitmq/rabbitmq-common/commit/003efe462991be56baf6796fb82c6282b03625ed))
-
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
 Commits since `v3.7.15-beta.1`:
@@ -33,34 +12,11 @@ Commits since `v3.7.15-beta.1`:
 
 * Merge pull request #700 from johanrhodin/patch-2 ([`074ff5bb`](https://github.com/rabbitmq/rabbitmq-management/commit/074ff5bbf662b3303d03fa2ca6b8671fe8277c9a))
 
-## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
-
-Commits since `v3.7.14`:
-
-* Update rabbitmq-components.mk ([`e364608`](https://github.com/rabbitmq/rabbitmq-aws/commit/e3646083a185371e053428ae34aaf2d12577c84f))
-* Update rabbitmq-components.mk ([`c827608`](https://github.com/rabbitmq/rabbitmq-aws/commit/c82760818d6b6ee1bdf1937ba709f0db090be45e))
-* Update rabbitmq-components.mk ([`c72a56e`](https://github.com/rabbitmq/rabbitmq-aws/commit/c72a56ebb52f343b6a5a23a758e90e92a7997483))
-
-## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
-
-Commits since `v3.7.14`:
-
-* Update rabbitmq-components.mk ([`9fd263d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9fd263d521e36fe995c49005412f1cec15a75637))
-* Update rabbitmq-components.mk ([`bde5616`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bde5616a5b7869249279de4d30e08da826ca04fd))
-* Update rabbitmq-components.mk ([`5414f90`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5414f90f502f7f87ea5ebaa0cc16beb6b8a949be))
-
-## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
-
-Commits since `v3.7.14`:
-
-* Update rabbitmq-components.mk ([`55e6742`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/55e6742727621b5d65343fea4d14e351f1067828))
-* Update rabbitmq-components.mk ([`d783695`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d783695b7f5aef0bb00e4e5e2fbdc042f62e3060))
-* Update rabbitmq-components.mk ([`3d34e48`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3d34e4854699f61cbc5bbeae2b0eb0ed578bab73))
-
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
 Commits since `v3.7.15-beta.1`:
 
+* Update rabbitmq-components.mk ([`296a3ae`](https://github.com/rabbitmq/rabbitmq-server-release/commit/296a3ae4d81c5da3a3d410a4f7d340de655eb01d))
 * Update rabbitmq-components.mk ([`a87a115`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a87a1158bf475484fd3684d98681c4105011f52f))
 
 # Changes since RabbitMQ 3.7.14
@@ -430,6 +386,7 @@ Commits since `v3.7.14`:
 
 Commits since `v3.7.14`:
 
+* Update rabbitmq-components.mk ([`296a3ae`](https://github.com/rabbitmq/rabbitmq-server-release/commit/296a3ae4d81c5da3a3d410a4f7d340de655eb01d))
 * Update rabbitmq-components.mk ([`a87a115`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a87a1158bf475484fd3684d98681c4105011f52f))
 * Add package changelog entries for 3.7.15-beta.1 ([`e1946c9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e1946c9ca609b689bc9dc688736021e138abafc0))
 * Update rabbitmq-components.mk ([`4a1959c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4a1959c0328607fa9019225457a742cc59b35afd))
