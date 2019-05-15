@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.0-beta.3
+# Changes since RabbitMQ 3.8.0-beta.4
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -736,20 +736,9 @@ Commits since `v3.8.0-beta.3`:
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
-Commits since `v3.8.0-beta.3`:
+Commits since `v3.8.0-beta.4`:
 
-* Update rabbitmq-components.mk ([`77404ab`](https://github.com/rabbitmq/rabbitmq-server-release/commit/77404ab79d039b7531fb0f245befa6b2daf42718))
-* Update rabbitmq-components.mk ([`598f25b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/598f25b5e8ac889d0b84da391e9f7059ff4df1a9))
-* Update rabbitmq-components.mk ([`fabf901`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fabf9012aece6d51a0d5e7d1e927c7e54a34984e))
-* Update rabbitmq-components.mk ([`fb5f110`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fb5f110ae46c5280d7ff6fcbe4464bb41b3adb58))
-* Add rabbitmq_prometheus plugin ([`248462a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/248462a7982e4c0fdaf34d2f7edd1a54e0f771c2))
-* Require Elixir 1.7.4 for building ([`1b622c5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1b622c505f26645221ae7857241f68aa30646678))
-* Debian, RPM: Require Erlang 21.3 ([`3bedc70`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3bedc70d927589c9f919ac3ba42d1db61d78c46e))
-* URL Cleanup ([`8bcebe2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8bcebe2185ca7f5d53a9a4bd11f81ee320f92e3d))
-* URL Cleanup ([`19b22db`](https://github.com/rabbitmq/rabbitmq-server-release/commit/19b22db1f48c0e6be0d79033810b4e51bcbdaeb1))
-* Update rabbitmq-components.mk ([`a688342`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a68834290a349f265bf67d48421b73c9ec2b1a50))
-* Update rabbitmq-components.mk ([`e8fdf95`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e8fdf955bba18753055a80a1e37d7d4d232e5fd7))
-* RPM: Fix service restart after upgrade ([`e0947d3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e0947d3f77154db151222c4fcda29be481c3336b))
+* Update rabbitmq-components.mk ([`1545def`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1545def6b52b80fc45628270904710b5b8beb3da))
 
 # Changes since RabbitMQ 3.7.0
 
@@ -3879,6 +3868,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`1545def`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1545def6b52b80fc45628270904710b5b8beb3da))
+* Add package changelog entries for 3.8.0-beta.4 ([`51946c2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/51946c2baf16ecf6db056e034efb129e857cbff9))
 * Update rabbitmq-components.mk ([`77404ab`](https://github.com/rabbitmq/rabbitmq-server-release/commit/77404ab79d039b7531fb0f245befa6b2daf42718))
 * Update rabbitmq-components.mk ([`598f25b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/598f25b5e8ac889d0b84da391e9f7059ff4df1a9))
 * Update rabbitmq-components.mk ([`fabf901`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fabf9012aece6d51a0d5e7d1e927c7e54a34984e))
