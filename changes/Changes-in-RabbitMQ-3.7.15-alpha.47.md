@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.15-beta.1
+# Changes since RabbitMQ 3.7.15
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -321,16 +321,7 @@ Commits since `v3.7.15-beta.1`:
 * Update rabbitmq-components.mk ([`e9e77ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e9e77ed2f2cefae301fb4d9366cb10fe96a19f7e))
 * Update rabbitmq-components.mk ([`da4e0c5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/da4e0c502ae233dd5ef3b5cc2e341776f6771940))
 
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.15-beta.1`:
-
-* Update rabbitmq-components.mk ([`d71c495`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d71c49513d63da63b99534ae7c1b5ea553b0b52a))
-* Debian: Bump Erlang support upper limit to 22.0 ([`0b0d693`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0b0d6939a925f85d85baf3b6ceddf227ae32e06f))
-* Update rabbitmq-components.mk ([`296a3ae`](https://github.com/rabbitmq/rabbitmq-server-release/commit/296a3ae4d81c5da3a3d410a4f7d340de655eb01d))
-* Update rabbitmq-components.mk ([`a87a115`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a87a1158bf475484fd3684d98681c4105011f52f))
-
-# Changes since RabbitMQ 3.7.14
+# Changes since RabbitMQ 3.7.15
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -826,18 +817,3 @@ Commits since `v3.7.14`:
 * Update rabbitmq-components.mk ([`a07cfb2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a07cfb200bc241981b33641d6ecb760ad8b1004f))
 * Update rabbitmq-components.mk ([`b6a2987`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b6a298711c5ab6d1140794b43b6a7b2d915d8102))
 * Update rabbitmq-components.mk ([`1984cb3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1984cb33ab43b2cee725f11523ab346731d76fef))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.14`:
-
-* Update rabbitmq-components.mk ([`d71c495`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d71c49513d63da63b99534ae7c1b5ea553b0b52a))
-* Debian: Bump Erlang support upper limit to 22.0 ([`0b0d693`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0b0d6939a925f85d85baf3b6ceddf227ae32e06f))
-* Update rabbitmq-components.mk ([`296a3ae`](https://github.com/rabbitmq/rabbitmq-server-release/commit/296a3ae4d81c5da3a3d410a4f7d340de655eb01d))
-* Update rabbitmq-components.mk ([`a87a115`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a87a1158bf475484fd3684d98681c4105011f52f))
-* Add package changelog entries for 3.7.15-beta.1 ([`e1946c9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e1946c9ca609b689bc9dc688736021e138abafc0))
-* Update rabbitmq-components.mk ([`4a1959c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4a1959c0328607fa9019225457a742cc59b35afd))
-* Update rabbitmq-components.mk ([`751ef12`](https://github.com/rabbitmq/rabbitmq-server-release/commit/751ef1231aa0739610cf61ff058ecdc14ba151dc))
-* Update rabbitmq-components.mk ([`45ad53f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/45ad53fe540464b3e1984bf214ae5fed53d74c43))
-* Require Elixir 1.7.4 for building ([`bffb77a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bffb77ab85df59c2487e752b9a3df98d11fd74d0))
-* URL Cleanup ([`ef30ac7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ef30ac755fc73ac0d53f2eeb8cbb97fa07318fd0))
