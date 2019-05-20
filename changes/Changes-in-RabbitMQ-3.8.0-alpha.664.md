@@ -239,6 +239,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Display the number of Erlang Distribution links ([`f22d6bc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f22d6bc6cb53dd88c9aebf3e021a74896dcbc50d))
 * Update rabbitmq-components.mk ([`4e1ba7f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4e1ba7f861892b3f2bb72ef97ad754670b0a52cf))
 * Update rabbitmq-components.mk ([`9cd00b4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9cd00b447e8bc9c0b5fd5c7ec5c8531e235a35f6))
 * Update rabbitmq-components.mk ([`d8b222e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d8b222e06d0919b04f1fcd84f170537909b22cf4))
@@ -2904,6 +2905,7 @@ Commits since `v3.7.4`:
 
 Commits since `165831668`:
 
+* Display the number of Erlang Distribution links ([`f22d6bc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f22d6bc6cb53dd88c9aebf3e021a74896dcbc50d))
 * Update rabbitmq-components.mk ([`4e1ba7f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4e1ba7f861892b3f2bb72ef97ad754670b0a52cf))
 * Update rabbitmq-components.mk ([`9cd00b4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9cd00b447e8bc9c0b5fd5c7ec5c8531e235a35f6))
 * Update rabbitmq-components.mk ([`d8b222e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d8b222e06d0919b04f1fcd84f170537909b22cf4))
