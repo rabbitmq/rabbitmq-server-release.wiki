@@ -58,12 +58,9 @@ Commits since `v3.7.15-beta.1`:
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
-Commits since `v3.7.15-beta.1`:
+Commits since `v3.7.15`:
 
-* Update rabbitmq-components.mk ([`36aabd1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/36aabd1a8abe34211ccdd7bc101315384073c15f))
-* Update rabbitmq-components.mk ([`c8a0e82`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c8a0e8253858ebe56f8a738239ee06409c788ce5))
-* Update rabbitmq-components.mk ([`4d28b72`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4d28b7235974f8adb9c0ae977223d882a0c15a69))
-* Update rabbitmq-components.mk ([`31c7069`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/31c70698d19c16ea3713190f33f6222343c0b651))
+* Merge pull request #91 from mentels/do-not-error-on-deny-from-http-server ([`d2d1a45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d2d1a4520900718e3c9a4df9df6ca4221c90acfd))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
@@ -444,16 +441,9 @@ Commits since `v3.7.14`:
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
-Commits since `v3.7.14`:
+Commits since `v3.7.15`:
 
-* Update rabbitmq-components.mk ([`36aabd1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/36aabd1a8abe34211ccdd7bc101315384073c15f))
-* Update rabbitmq-components.mk ([`c8a0e82`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c8a0e8253858ebe56f8a738239ee06409c788ce5))
-* Update rabbitmq-components.mk ([`4d28b72`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4d28b7235974f8adb9c0ae977223d882a0c15a69))
-* Update rabbitmq-components.mk ([`31c7069`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/31c70698d19c16ea3713190f33f6222343c0b651))
-* Update rabbitmq-components.mk ([`f8c4ef1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f8c4ef107bb4ef0f8a189a7cd90b67585eafaa6d))
-* Update rabbitmq-components.mk ([`27a694f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/27a694f7207b3b205fdd4adeb5cc3501d5113c60))
-* Merge pull request #88 from soumen1102/soumen1102-readme.md-updated ([`c223d1b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c223d1b7c49383aca2e418971f1b65d9131643ad))
-* Update rabbitmq-components.mk ([`0a00a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0a00a7a8f40046e70391ac795cc8d7c4ea3375c3))
+* Merge pull request #91 from mentels/do-not-error-on-deny-from-http-server ([`d2d1a45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d2d1a4520900718e3c9a4df9df6ca4221c90acfd))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
