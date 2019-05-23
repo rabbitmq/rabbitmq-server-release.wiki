@@ -70,6 +70,8 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Correctly recognise when access is denied for user ([`1396605`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1396605f5a95a0d5f0de9cd6cf897d82d17b180b))
+* Add tests for user authentication ([`eed7c72`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/eed7c7261d65ad08b9eeb3ee85bb5128069e59d8))
 * Update rabbitmq-components.mk ([`559cced`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/559ccedbc9cbfde159aea10c493addc724ca7c00))
 * Update rabbitmq-components.mk ([`ea17ccf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ea17ccf2ac48e3a6117e18cef6b3e959fa2c4fda))
 * Update rabbitmq-components.mk ([`27ed9a7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/27ed9a7bdb118d7ecf9897c6ecad0ff39b98f1d1))
@@ -239,6 +241,12 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Fix invalid docker-compose ([`a309802`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3098029d407f0636ca74c854c4050e0b08054de))
+* Pin RabbitMQ nodes to colours in all Grafana panesl ([`afbe27d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/afbe27d763c5586e596a4b0e376c3245c2e2d5fe))
+* Do not install Grafana plugins all the time ([`51b77f4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/51b77f4dd6f6688053a2b1a4be3f3127630c5c8f))
+* Bump Grafana, Prometheus & PerfTest versions to latest ([`49156aa`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/49156aa9888a7fc4f72a1506761970e625cffcd5))
+* Bump Erlang/OTP to 22.0.1 in Docker image ([`84a50b7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/84a50b766f73671677b760bec98539cd6957c7ad))
+* Stress Erlang Distribution metrics on OTP 21 ([`09b0c1d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/09b0c1dc1553a3566fca63f44f05219fa7049222))
 * Display the number of Erlang Distribution links ([`f22d6bc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f22d6bc6cb53dd88c9aebf3e021a74896dcbc50d))
 * Update rabbitmq-components.mk ([`4e1ba7f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4e1ba7f861892b3f2bb72ef97ad754670b0a52cf))
 * Update rabbitmq-components.mk ([`9cd00b4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9cd00b447e8bc9c0b5fd5c7ec5c8531e235a35f6))
@@ -1591,6 +1599,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Correctly recognise when access is denied for user ([`1396605`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1396605f5a95a0d5f0de9cd6cf897d82d17b180b))
+* Add tests for user authentication ([`eed7c72`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/eed7c7261d65ad08b9eeb3ee85bb5128069e59d8))
 * Update rabbitmq-components.mk ([`559cced`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/559ccedbc9cbfde159aea10c493addc724ca7c00))
 * Update rabbitmq-components.mk ([`ea17ccf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ea17ccf2ac48e3a6117e18cef6b3e959fa2c4fda))
 * Update rabbitmq-components.mk ([`27ed9a7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/27ed9a7bdb118d7ecf9897c6ecad0ff39b98f1d1))
@@ -2905,6 +2915,12 @@ Commits since `v3.7.4`:
 
 Commits since `165831668`:
 
+* Fix invalid docker-compose ([`a309802`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3098029d407f0636ca74c854c4050e0b08054de))
+* Pin RabbitMQ nodes to colours in all Grafana panesl ([`afbe27d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/afbe27d763c5586e596a4b0e376c3245c2e2d5fe))
+* Do not install Grafana plugins all the time ([`51b77f4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/51b77f4dd6f6688053a2b1a4be3f3127630c5c8f))
+* Bump Grafana, Prometheus & PerfTest versions to latest ([`49156aa`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/49156aa9888a7fc4f72a1506761970e625cffcd5))
+* Bump Erlang/OTP to 22.0.1 in Docker image ([`84a50b7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/84a50b766f73671677b760bec98539cd6957c7ad))
+* Stress Erlang Distribution metrics on OTP 21 ([`09b0c1d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/09b0c1dc1553a3566fca63f44f05219fa7049222))
 * Display the number of Erlang Distribution links ([`f22d6bc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f22d6bc6cb53dd88c9aebf3e021a74896dcbc50d))
 * Update rabbitmq-components.mk ([`4e1ba7f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4e1ba7f861892b3f2bb72ef97ad754670b0a52cf))
 * Update rabbitmq-components.mk ([`9cd00b4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9cd00b447e8bc9c0b5fd5c7ec5c8531e235a35f6))
