@@ -70,6 +70,8 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Update error message in the assertion ([`91db3cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/91db3cd5ca34296f5e1f67bc0c19deb7935614b3))
+* Error message wording ([`4c84938`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4c84938a11539c2cbe255ad19a69b5aac5c94e09))
 * Correctly recognise when access is denied for user ([`1396605`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1396605f5a95a0d5f0de9cd6cf897d82d17b180b))
 * Add tests for user authentication ([`eed7c72`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/eed7c7261d65ad08b9eeb3ee85bb5128069e59d8))
 * Update rabbitmq-components.mk ([`559cced`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/559ccedbc9cbfde159aea10c493addc724ca7c00))
@@ -1599,6 +1601,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update error message in the assertion ([`91db3cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/91db3cd5ca34296f5e1f67bc0c19deb7935614b3))
+* Error message wording ([`4c84938`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4c84938a11539c2cbe255ad19a69b5aac5c94e09))
 * Correctly recognise when access is denied for user ([`1396605`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1396605f5a95a0d5f0de9cd6cf897d82d17b180b))
 * Add tests for user authentication ([`eed7c72`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/eed7c7261d65ad08b9eeb3ee85bb5128069e59d8))
 * Update rabbitmq-components.mk ([`559cced`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/559ccedbc9cbfde159aea10c493addc724ca7c00))
