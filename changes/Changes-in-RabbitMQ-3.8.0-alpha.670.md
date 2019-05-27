@@ -14,6 +14,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Improve quorum_status command ([`ee12c561b`](https://github.com/rabbitmq/rabbitmq-server/commit/ee12c561b5f073d4a3b5a19863ef582c34c7016e))
 * Update rabbitmq-components.mk ([`ba0436b30`](https://github.com/rabbitmq/rabbitmq-server/commit/ba0436b30bbb5682116d0bcbbfb10a3565ab40f0))
 * Update rabbitmq-components.mk ([`5a6732d00`](https://github.com/rabbitmq/rabbitmq-server/commit/5a6732d006b048260c95528f50bb145b20ec23a3))
 * Update rabbitmq-components.mk ([`99350b03b`](https://github.com/rabbitmq/rabbitmq-server/commit/99350b03b19b46c55d9dc9bc32c7e0982c3aae76))
@@ -611,6 +612,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Improve quorum_status command ([`ee12c561b`](https://github.com/rabbitmq/rabbitmq-server/commit/ee12c561b5f073d4a3b5a19863ef582c34c7016e))
 * Update rabbitmq-components.mk ([`ba0436b30`](https://github.com/rabbitmq/rabbitmq-server/commit/ba0436b30bbb5682116d0bcbbfb10a3565ab40f0))
 * Update rabbitmq-components.mk ([`5a6732d00`](https://github.com/rabbitmq/rabbitmq-server/commit/5a6732d006b048260c95528f50bb145b20ec23a3))
 * Update rabbitmq-components.mk ([`99350b03b`](https://github.com/rabbitmq/rabbitmq-server/commit/99350b03b19b46c55d9dc9bc32c7e0982c3aae76))
