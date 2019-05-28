@@ -14,6 +14,8 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Improving confirms test stability and error reporting ([`fcae73682`](https://github.com/rabbitmq/rabbitmq-server/commit/fcae7368286fa50b7cacfb34509eff07362e4df9))
+* Improve error handling and increase timeout in confirm-reject test ([`eab930480`](https://github.com/rabbitmq/rabbitmq-server/commit/eab9304802eb090589b5a43e1014784cd52420ef))
 * Improve quorum_status command ([`ee12c561b`](https://github.com/rabbitmq/rabbitmq-server/commit/ee12c561b5f073d4a3b5a19863ef582c34c7016e))
 * Update rabbitmq-components.mk ([`ba0436b30`](https://github.com/rabbitmq/rabbitmq-server/commit/ba0436b30bbb5682116d0bcbbfb10a3565ab40f0))
 * Update rabbitmq-components.mk ([`5a6732d00`](https://github.com/rabbitmq/rabbitmq-server/commit/5a6732d006b048260c95528f50bb145b20ec23a3))
@@ -612,6 +614,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Improving confirms test stability and error reporting ([`fcae73682`](https://github.com/rabbitmq/rabbitmq-server/commit/fcae7368286fa50b7cacfb34509eff07362e4df9))
+* Improve error handling and increase timeout in confirm-reject test ([`eab930480`](https://github.com/rabbitmq/rabbitmq-server/commit/eab9304802eb090589b5a43e1014784cd52420ef))
 * Improve quorum_status command ([`ee12c561b`](https://github.com/rabbitmq/rabbitmq-server/commit/ee12c561b5f073d4a3b5a19863ef582c34c7016e))
 * Update rabbitmq-components.mk ([`ba0436b30`](https://github.com/rabbitmq/rabbitmq-server/commit/ba0436b30bbb5682116d0bcbbfb10a3565ab40f0))
 * Update rabbitmq-components.mk ([`5a6732d00`](https://github.com/rabbitmq/rabbitmq-server/commit/5a6732d006b048260c95528f50bb145b20ec23a3))
