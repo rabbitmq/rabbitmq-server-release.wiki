@@ -11,13 +11,9 @@ Commits since `v3.7.15-beta.1`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.15-beta.1`:
+Commits since `v3.7.15`:
 
-* Update rabbitmq-components.mk ([`75d4c592c`](https://github.com/rabbitmq/rabbitmq-server/commit/75d4c592cf4ce53590d8f5f17e1521b7c39c037b))
-* Update rabbitmq-components.mk ([`b3b360057`](https://github.com/rabbitmq/rabbitmq-server/commit/b3b3600570499625d2b0d584c7b5f776eb1aba74))
-* Update rabbitmq-components.mk ([`1a99cf8d9`](https://github.com/rabbitmq/rabbitmq-server/commit/1a99cf8d93189c6be69a7957dba33658ae4b125e))
-* Add a dependency on observer_cli, closes #2006 ([`d3ffef231`](https://github.com/rabbitmq/rabbitmq-server/commit/d3ffef2317f6507dfcbbec43682a94b230045698))
-* Merge pull request #2001 from rabbitmq/rabbitmq-server-2000 ([`02b823477`](https://github.com/rabbitmq/rabbitmq-server/commit/02b82347791574d640302964132b6ec0873fd457))
+* Merge pull request #2018 from rabbitmq/rabbitmq-cli-302 ([`8abcd89ad`](https://github.com/rabbitmq/rabbitmq-server/commit/8abcd89ad483fafd420008c7ebfb0455ef6ff6ea))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -349,41 +345,9 @@ Commits since `v3.7.14`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.14`:
+Commits since `v3.7.15`:
 
-* Update rabbitmq-components.mk ([`75d4c592c`](https://github.com/rabbitmq/rabbitmq-server/commit/75d4c592cf4ce53590d8f5f17e1521b7c39c037b))
-* Update rabbitmq-components.mk ([`b3b360057`](https://github.com/rabbitmq/rabbitmq-server/commit/b3b3600570499625d2b0d584c7b5f776eb1aba74))
-* Update rabbitmq-components.mk ([`1a99cf8d9`](https://github.com/rabbitmq/rabbitmq-server/commit/1a99cf8d93189c6be69a7957dba33658ae4b125e))
-* Add a dependency on observer_cli, closes #2006 ([`d3ffef231`](https://github.com/rabbitmq/rabbitmq-server/commit/d3ffef2317f6507dfcbbec43682a94b230045698))
-* Merge pull request #2001 from rabbitmq/rabbitmq-server-2000 ([`02b823477`](https://github.com/rabbitmq/rabbitmq-server/commit/02b82347791574d640302964132b6ec0873fd457))
-* Update rabbitmq-components.mk ([`3371e14c0`](https://github.com/rabbitmq/rabbitmq-server/commit/3371e14c06a9f51d68cd96ce1b6121820b35202e))
-* rabbit_queue_location_validator: Fix pattern in validate_policy/1 ([`a744484d5`](https://github.com/rabbitmq/rabbitmq-server/commit/a744484d53837e6ea41a353c481dd3f0b60bf06c))
-* Merge pull request #1999 from rabbitmq/queue-master-location-validation ([`792598eb4`](https://github.com/rabbitmq/rabbitmq-server/commit/792598eb4697ef7b35c48f76a41217dd9d9504af))
-* Update rabbitmq-components.mk ([`e459bda99`](https://github.com/rabbitmq/rabbitmq-server/commit/e459bda99786db53b4bdaf05004dca89ade48b67))
-* Merge pull request #1994 from rabbitmq/rabbitmq-server-1980 ([`27641a71d`](https://github.com/rabbitmq/rabbitmq-server/commit/27641a71d1c08d64255bfc0ddc45602d7dbf8862))
-* Merge pull request #1719 from rabbitmq/rejects-confirms-interdependency ([`415a6a5a3`](https://github.com/rabbitmq/rabbitmq-server/commit/415a6a5a31da3bdd9c293cea001f70a5329d7121))
-* A testcase to verify confirms-rejects race condition fixed in 8b37501451d2ef66dbf16b62b84684b74157dcbc. ([`bf57fa286`](https://github.com/rabbitmq/rabbitmq-server/commit/bf57fa286eb053b38b61aa64bc678c70e21d0d2d))
-* Merge pull request #1719 from rabbitmq/rejects-confirms-interdependency ([`b0ef14c1f`](https://github.com/rabbitmq/rabbitmq-server/commit/b0ef14c1ffd6261cb7761a8657d0cd81b36902dc))
-* rabbit_ssl: more xref ignores for OTP version-specific fns ([`eb10d7c0c`](https://github.com/rabbitmq/rabbitmq-server/commit/eb10d7c0cdbe91904b3f1cf6d0fec53a7df037a2))
-* rabbit_ssl: support OTP 20.3, 21.3 and 22 (current master) cipher suite API ([`9abec52ef`](https://github.com/rabbitmq/rabbitmq-server/commit/9abec52efd4660fcd8e2210d610faabef08ba33c))
-* Merge pull request #1989 from rabbitmq/rabbitmq-erlang-client-91 ([`1985af6b0`](https://github.com/rabbitmq/rabbitmq-server/commit/1985af6b0f5fae4a7a58f7f88f205f9d04f8cca1))
-* Merge pull request #1993 from velimir/newline-config-validation ([`296f88384`](https://github.com/rabbitmq/rabbitmq-server/commit/296f88384a2ff9bf8ae84c5997d4054347b808cc))
-* rabbit_ssl: more xref excludes of OTP version-specific functions ([`f022f22e3`](https://github.com/rabbitmq/rabbitmq-server/commit/f022f22e30cbb4f740605a7057c66a6a50764861))
-* xref: ignore OTP version-specific functions ([`a39237e5f`](https://github.com/rabbitmq/rabbitmq-server/commit/a39237e5f14cc75c8582f2c16073d62872edaddb))
-* rabbit_ssl: exclude missing functions from Dialyzer warnings ([`dc00d191d`](https://github.com/rabbitmq/rabbitmq-server/commit/dc00d191dd55ade723d020a9c7980df77c7bc4d5))
-* Merge branch 'velimir-schema-check-boot-failed' ([`26c4ecaa1`](https://github.com/rabbitmq/rabbitmq-server/commit/26c4ecaa1cba670b57801276d3ba7c499e447909))
-* Add functions to get erlang or openssl formatted ciphers. ([`babb99cd1`](https://github.com/rabbitmq/rabbitmq-server/commit/babb99cd1e217254f73b703781f85be60fe520af))
-* Merge pull request #1987 from rabbitmq/clarify_si_unit_symbols ([`4bf892d1d`](https://github.com/rabbitmq/rabbitmq-server/commit/4bf892d1da7c7464f71e058d4637ec194bf8e9ff))
-* Update rabbitmq-components.mk ([`c5e68bdac`](https://github.com/rabbitmq/rabbitmq-server/commit/c5e68bdac791acaa17f5cf69f23618876765c3e1))
-* Makefile: Remove cipher/hash/iterations default values from default app. env. ([`35c892081`](https://github.com/rabbitmq/rabbitmq-server/commit/35c892081923629fb5b6b0f598f0ddb4da1fd4fd))
-* Introduce rabbit_vhost:count/0 (cherry picked from commit dc3c04ffc3862d89d24f55594ae62ab0f8747fdd) (cherry picked from commit d43970fa5bafa972f442471a99fc74bba58bd10f) ([`da6ae4a46`](https://github.com/rabbitmq/rabbitmq-server/commit/da6ae4a46b22d5ba5fd26199d1a2fddc20f99ccf))
-* Merge pull request #1975 from rabbitmq/connection_tracking_no_transactions ([`ca15b133f`](https://github.com/rabbitmq/rabbitmq-server/commit/ca15b133f8ca3657571119b33abb4e721d0d2fda))
-* Merge pull request #1976 from rabbitmq/rabbitmq-server-1973-2 ([`2ad481bba`](https://github.com/rabbitmq/rabbitmq-server/commit/2ad481bba170335a30efd57996abcfe399783e44))
-* Merge pull request #1974 from rabbitmq/rabbitmq-server-1973 ([`3af42998a`](https://github.com/rabbitmq/rabbitmq-server/commit/3af42998a738baa7bc9e423a6da85f2aa5f89af4))
-* Restore rabbit_connection_tracking_handler:close_connections/3 ([`6a108c181`](https://github.com/rabbitmq/rabbitmq-server/commit/6a108c181dd45dbd9a81778b75f6da6027908f6b))
-* Merge pull request #1971 from rabbitmq/connection_tracking_process ([`134e40d12`](https://github.com/rabbitmq/rabbitmq-server/commit/134e40d12fef83689d943ff103ee41f901c679ad))
-* Merge pull request #1960 from rabbitmq/mnesia_use_ram_schema_on_consistency_check ([`b2734ec9b`](https://github.com/rabbitmq/rabbitmq-server/commit/b2734ec9bbd4eb3739905ed0388126a86f7f63b8))
-* Merge pull request #1963 from rabbitmq/rabbitmq-server-1962 ([`7ac67b43c`](https://github.com/rabbitmq/rabbitmq-server/commit/7ac67b43c2763bec82cdabed45b8d659b48e1231))
+* Merge pull request #2018 from rabbitmq/rabbitmq-cli-302 ([`8abcd89ad`](https://github.com/rabbitmq/rabbitmq-server/commit/8abcd89ad483fafd420008c7ebfb0455ef6ff6ea))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
