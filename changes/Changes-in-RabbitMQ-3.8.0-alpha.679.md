@@ -333,6 +333,10 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Don't include max_connections into socket options ([`5e9e067`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5e9e067f9af48afa7e72fef5610d1e2462821b4e))
+* Make sure web_mqtt.tcp.max_connections accepts 'infinity' as value ([`38e50a1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/38e50a14b0ec1b040d787d312bab15cab35a7ae0))
+* Default max_connections to infinity ([`fdcd6b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fdcd6b4feca73cfddc8eb787232475b3e6cfec30))
+* Make web_mqtt.tcp.max_connections configurable via ini-style config file ([`be17b33`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/be17b332ee337aff50ba2df1383e114956cfd631))
 * Update rabbitmq-components.mk ([`dcf7d02`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dcf7d02ef1cfbed1a79c77a31ecb5112bb8f4889))
 * Update rabbitmq-components.mk ([`c30a435`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c30a4351504fb5c739d25df9a6dff8f976da8f37))
 * Update rabbitmq-components.mk ([`a8abbf5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a8abbf5efe4d0fcbfc8919a676cfc8c00693ac58))
@@ -353,6 +357,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Configure Ranch to use max_connections value of 'infinity' by default ([`cf1829d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cf1829d0b273be08294b63dbc06aeabb5c1326ee))
 * Update rabbitmq-components.mk ([`f6c0b81`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6c0b81189a8d48572cc2cc806f552bf55e7259f))
 * Update rabbitmq-components.mk ([`fba9c60`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fba9c6039a1cdb87f8de89887d695c8265d21f29))
 * Update rabbitmq-components.mk ([`9747d11`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9747d11944de12ef557148e41001767d57364429))
@@ -3217,6 +3222,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Don't include max_connections into socket options ([`5e9e067`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5e9e067f9af48afa7e72fef5610d1e2462821b4e))
+* Make sure web_mqtt.tcp.max_connections accepts 'infinity' as value ([`38e50a1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/38e50a14b0ec1b040d787d312bab15cab35a7ae0))
+* Default max_connections to infinity ([`fdcd6b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fdcd6b4feca73cfddc8eb787232475b3e6cfec30))
+* Make web_mqtt.tcp.max_connections configurable via ini-style config file ([`be17b33`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/be17b332ee337aff50ba2df1383e114956cfd631))
 * Update rabbitmq-components.mk ([`dcf7d02`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dcf7d02ef1cfbed1a79c77a31ecb5112bb8f4889))
 * Update rabbitmq-components.mk ([`c30a435`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c30a4351504fb5c739d25df9a6dff8f976da8f37))
 * Update rabbitmq-components.mk ([`a8abbf5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a8abbf5efe4d0fcbfc8919a676cfc8c00693ac58))
@@ -3334,6 +3343,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Configure Ranch to use max_connections value of 'infinity' by default ([`cf1829d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cf1829d0b273be08294b63dbc06aeabb5c1326ee))
 * Update rabbitmq-components.mk ([`f6c0b81`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6c0b81189a8d48572cc2cc806f552bf55e7259f))
 * Update rabbitmq-components.mk ([`fba9c60`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fba9c6039a1cdb87f8de89887d695c8265d21f29))
 * Update rabbitmq-components.mk ([`9747d11`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9747d11944de12ef557148e41001767d57364429))
