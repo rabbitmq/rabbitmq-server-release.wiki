@@ -282,6 +282,9 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `166419953`:
 
+* Bump to latest RabbitMQ & PerfTest images ([`57eae07`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57eae0791a8dd4f8a57c0e8f484d1009c2488fd9))
+* Layer on top of latest 3.8.0 alpha ([`9a8ce16`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a8ce1645546f53ddc5e07cf32f1e36843870a83))
+* Re-sync with the official image Dockerfile ([`5aaec6c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5aaec6cdd3ba4349ff63a196df99db65b97d670c))
 * Show legends on process states ([`be6a0aa`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/be6a0aa3b9e16d1579b23a37bcce6708f3e39f54))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
@@ -2995,6 +2998,9 @@ Commits since `v3.7.4`:
 
 Commits since `166419953`:
 
+* Bump to latest RabbitMQ & PerfTest images ([`57eae07`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57eae0791a8dd4f8a57c0e8f484d1009c2488fd9))
+* Layer on top of latest 3.8.0 alpha ([`9a8ce16`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a8ce1645546f53ddc5e07cf32f1e36843870a83))
+* Re-sync with the official image Dockerfile ([`5aaec6c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5aaec6cdd3ba4349ff63a196df99db65b97d670c))
 * Show legends on process states ([`be6a0aa`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/be6a0aa3b9e16d1579b23a37bcce6708f3e39f54))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
