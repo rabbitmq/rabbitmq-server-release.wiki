@@ -443,6 +443,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Consider exit code 69 as success again ([`e4bb947`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e4bb947a3e985397d9cd0e84f28000d99820f88d))
 * Update rabbitmq-components.mk ([`20425a8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/20425a856fd83dedfab996636ba5e976909e37a1))
 * Update rabbitmq-components.mk ([`d63f51d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d63f51dea7a26ad11353c99b92720725fbf04e77))
 * Update rabbitmq-components.mk ([`3b69281`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3b69281ca223c82ed1f2d03cb10dead0e5b0c8d9))
@@ -3832,6 +3833,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Consider exit code 69 as success again ([`e4bb947`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e4bb947a3e985397d9cd0e84f28000d99820f88d))
 * Update rabbitmq-components.mk ([`20425a8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/20425a856fd83dedfab996636ba5e976909e37a1))
 * Update rabbitmq-components.mk ([`d63f51d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d63f51dea7a26ad11353c99b92720725fbf04e77))
 * Update rabbitmq-components.mk ([`3b69281`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3b69281ca223c82ed1f2d03cb10dead0e5b0c8d9))
