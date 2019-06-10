@@ -26,6 +26,12 @@ Commits since `v3.7.15`:
 
 * Merge pull request #114 from rabbitmq/rabbitmq-web-stomp-113 ([`62edc40`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/62edc40af03ee91b806f883d830e0765026eb716))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #104 from walro/patch-1 ([`ce85230`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ce8523073bd064e642ba3cc99dc6ca6b38f7a0a0))
+
 # Changes since RabbitMQ 3.7.15
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
@@ -53,3 +59,9 @@ Commits since `v3.7.15`:
 Commits since `v3.7.15`:
 
 * Merge pull request #114 from rabbitmq/rabbitmq-web-stomp-113 ([`62edc40`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/62edc40af03ee91b806f883d830e0765026eb716))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #104 from walro/patch-1 ([`ce85230`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ce8523073bd064e642ba3cc99dc6ca6b38f7a0a0))
