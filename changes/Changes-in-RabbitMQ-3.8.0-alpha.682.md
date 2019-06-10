@@ -282,6 +282,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `166419953`:
 
+* Add link to Publishers guide from Messages published / s panel ([`eef11e8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eef11e85e500737516fc7c4397d408708f8ccc3d))
 * Update to latest RabbitMQ 3.8 alpha ([`bd5d6b7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bd5d6b7c27a0a5ef86fbdaf0ff24fbc23e38ed15))
 * Update to latest perf-test ([`ebc5d8b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ebc5d8b4b125719269d7720e7e1f8d97987a1d0c))
 * Bump to latest RabbitMQ & PerfTest images ([`57eae07`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57eae0791a8dd4f8a57c0e8f484d1009c2488fd9))
@@ -3005,6 +3006,7 @@ Commits since `v3.7.4`:
 
 Commits since `166419953`:
 
+* Add link to Publishers guide from Messages published / s panel ([`eef11e8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eef11e85e500737516fc7c4397d408708f8ccc3d))
 * Update to latest RabbitMQ 3.8 alpha ([`bd5d6b7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bd5d6b7c27a0a5ef86fbdaf0ff24fbc23e38ed15))
 * Update to latest perf-test ([`ebc5d8b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ebc5d8b4b125719269d7720e7e1f8d97987a1d0c))
 * Bump to latest RabbitMQ & PerfTest images ([`57eae07`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57eae0791a8dd4f8a57c0e8f484d1009c2488fd9))
