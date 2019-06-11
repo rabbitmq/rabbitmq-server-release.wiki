@@ -4,6 +4,8 @@
 
 Commits since `v3.7.15`:
 
+* Head message timestamp: make the test more robust ([`b15d151b6`](https://github.com/rabbitmq/rabbitmq-server/commit/b15d151b6b3268176b7896969db7a5b692a5b89a))
+* Reference a public IPv4 that has a PTR record ([`6c6ff7ef8`](https://github.com/rabbitmq/rabbitmq-server/commit/6c6ff7ef8e55800460df4e1563b2086f8562c783))
 * Merge pull request #2018 from rabbitmq/rabbitmq-cli-302 ([`8abcd89ad`](https://github.com/rabbitmq/rabbitmq-server/commit/8abcd89ad483fafd420008c7ebfb0455ef6ff6ea))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
@@ -38,6 +40,8 @@ Commits since `v3.7.15`:
 
 Commits since `v3.7.15`:
 
+* Head message timestamp: make the test more robust ([`b15d151b6`](https://github.com/rabbitmq/rabbitmq-server/commit/b15d151b6b3268176b7896969db7a5b692a5b89a))
+* Reference a public IPv4 that has a PTR record ([`6c6ff7ef8`](https://github.com/rabbitmq/rabbitmq-server/commit/6c6ff7ef8e55800460df4e1563b2086f8562c783))
 * Merge pull request #2018 from rabbitmq/rabbitmq-cli-302 ([`8abcd89ad`](https://github.com/rabbitmq/rabbitmq-server/commit/8abcd89ad483fafd420008c7ebfb0455ef6ff6ea))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
