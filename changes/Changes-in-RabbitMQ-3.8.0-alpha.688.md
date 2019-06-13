@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.4`:
 
+* New Lager sink for Shovel ([`a6973f8`](https://github.com/rabbitmq/rabbitmq-common/commit/a6973f81b7edac813876e28bf6a4ab0e17b80692))
 * Update rabbitmq-components.mk ([`87f41e4`](https://github.com/rabbitmq/rabbitmq-common/commit/87f41e4c475e9b8177966d40adf58578cf3ff572))
 * Modify authz to propagate protocol-specific context ([`89ce877`](https://github.com/rabbitmq/rabbitmq-common/commit/89ce877bdfe63cd08273fd4676b39b9f04e343a5))
 * rabbitmq-components.mk: Take observer_cli from Hex.pm ([`51dfa3c`](https://github.com/rabbitmq/rabbitmq-common/commit/51dfa3c1fcadad65e7518fb8eebf3229adfdd41e))
@@ -16,6 +17,9 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* amqqueue*: Uniformize API ([`b7f3fd9a8`](https://github.com/rabbitmq/rabbitmq-server/commit/b7f3fd9a8edfcb5a8c818493440363ce0cc7c790))
+* include/amqqueue.hrl: Fix indentation ([`1f5f8bb08`](https://github.com/rabbitmq/rabbitmq-server/commit/1f5f8bb0863a3ddf14d2044bab5834ef8adba4b1))
+* Update log configuration tests for rabbitmq/rabbitmq-common#328 ([`e8949fe0a`](https://github.com/rabbitmq/rabbitmq-server/commit/e8949fe0afdca1049098533ca88039a46933cdaf))
 * Head message timestamp: make the test more robust ([`aea77c7ef`](https://github.com/rabbitmq/rabbitmq-server/commit/aea77c7efdc2e318d6e7d2f822113a02449702bd))
 * Reference a public IPv4 that has a PTR record ([`f613fd037`](https://github.com/rabbitmq/rabbitmq-server/commit/f613fd0372e1a89b9991534f0bae3553f345de4c))
 * Be more tolerant in rabbit_channel:get_amqp_params/2 ([`7ce71c3f5`](https://github.com/rabbitmq/rabbitmq-server/commit/7ce71c3f5fd9d13949caa907343b0443762f67bf))
@@ -250,6 +254,11 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Avoid double quoting of Shovel names in log entries ([`db95a76`](https://github.com/rabbitmq/rabbitmq-shovel/commit/db95a76fc78299c435b78499485691e5cd9acc16))
+* Refactor worker lifecycle event logging ([`6a1d12f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6a1d12f0040dadf66d161e110a585122c523c4e0))
+* Handle queue-length option in worker sup ([`d9a481f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d9a481f7cc615b52caa3dd0c02cab9a5ee1fc3af))
+* Correct log message ([`db64d59`](https://github.com/rabbitmq/rabbitmq-shovel/commit/db64d59cf8d4d90402a6cf8ea5ab72f495b14013))
+* Rework Shovel restarts ([`8a1e3ba`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8a1e3bace72b52c5daa975ed6cb218ac6a08b7cf))
 * Update rabbitmq-components.mk ([`4144c41`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4144c410e78468b060f6950d220836c7a22e3516))
 * Call rabbit_access_control:check_vhost_access with empty context ([`fa00d4d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fa00d4de166504c2493b87e36fd3e6883f9615e2))
 * Compile ([`5a0557e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5a0557e43b3d8c8191b147c9692c19f88e19344c))
@@ -322,6 +331,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `166419953`:
 
+* Use latest RabbitMQ 3.8.0 alpha release ([`a8b5551`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8b555173c42f9aaad3371f38d1fffc4203ab6ff))
 * Respond to learnings from a LRE PromStack & Erlang Distribution metrics ([`3598810`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3598810d8422c8e41d14d7af6fc96a5b63769337))
 * Add link to Publishers guide from Messages published / s panel ([`eef11e8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eef11e85e500737516fc7c4397d408708f8ccc3d))
 * Update to latest RabbitMQ 3.8 alpha ([`bd5d6b7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bd5d6b7c27a0a5ef86fbdaf0ff24fbc23e38ed15))
@@ -498,6 +508,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.7.4`:
 
+* New Lager sink for Shovel ([`a6973f8`](https://github.com/rabbitmq/rabbitmq-common/commit/a6973f81b7edac813876e28bf6a4ab0e17b80692))
 * Update rabbitmq-components.mk ([`87f41e4`](https://github.com/rabbitmq/rabbitmq-common/commit/87f41e4c475e9b8177966d40adf58578cf3ff572))
 * Modify authz to propagate protocol-specific context ([`89ce877`](https://github.com/rabbitmq/rabbitmq-common/commit/89ce877bdfe63cd08273fd4676b39b9f04e343a5))
 * rabbitmq-components.mk: Take observer_cli from Hex.pm ([`51dfa3c`](https://github.com/rabbitmq/rabbitmq-common/commit/51dfa3c1fcadad65e7518fb8eebf3229adfdd41e))
@@ -703,6 +714,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* amqqueue*: Uniformize API ([`b7f3fd9a8`](https://github.com/rabbitmq/rabbitmq-server/commit/b7f3fd9a8edfcb5a8c818493440363ce0cc7c790))
+* include/amqqueue.hrl: Fix indentation ([`1f5f8bb08`](https://github.com/rabbitmq/rabbitmq-server/commit/1f5f8bb0863a3ddf14d2044bab5834ef8adba4b1))
+* Update log configuration tests for rabbitmq/rabbitmq-common#328 ([`e8949fe0a`](https://github.com/rabbitmq/rabbitmq-server/commit/e8949fe0afdca1049098533ca88039a46933cdaf))
 * Head message timestamp: make the test more robust ([`aea77c7ef`](https://github.com/rabbitmq/rabbitmq-server/commit/aea77c7efdc2e318d6e7d2f822113a02449702bd))
 * Reference a public IPv4 that has a PTR record ([`f613fd037`](https://github.com/rabbitmq/rabbitmq-server/commit/f613fd0372e1a89b9991534f0bae3553f345de4c))
 * Be more tolerant in rabbit_channel:get_amqp_params/2 ([`7ce71c3f5`](https://github.com/rabbitmq/rabbitmq-server/commit/7ce71c3f5fd9d13949caa907343b0443762f67bf))
@@ -2466,6 +2480,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Avoid double quoting of Shovel names in log entries ([`db95a76`](https://github.com/rabbitmq/rabbitmq-shovel/commit/db95a76fc78299c435b78499485691e5cd9acc16))
+* Refactor worker lifecycle event logging ([`6a1d12f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6a1d12f0040dadf66d161e110a585122c523c4e0))
+* Handle queue-length option in worker sup ([`d9a481f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d9a481f7cc615b52caa3dd0c02cab9a5ee1fc3af))
+* Correct log message ([`db64d59`](https://github.com/rabbitmq/rabbitmq-shovel/commit/db64d59cf8d4d90402a6cf8ea5ab72f495b14013))
+* Rework Shovel restarts ([`8a1e3ba`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8a1e3bace72b52c5daa975ed6cb218ac6a08b7cf))
 * Update rabbitmq-components.mk ([`4144c41`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4144c410e78468b060f6950d220836c7a22e3516))
 * Call rabbit_access_control:check_vhost_access with empty context ([`fa00d4d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fa00d4de166504c2493b87e36fd3e6883f9615e2))
 * Compile ([`5a0557e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5a0557e43b3d8c8191b147c9692c19f88e19344c))
@@ -3088,6 +3107,7 @@ Commits since `v3.7.4`:
 
 Commits since `166419953`:
 
+* Use latest RabbitMQ 3.8.0 alpha release ([`a8b5551`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8b555173c42f9aaad3371f38d1fffc4203ab6ff))
 * Respond to learnings from a LRE PromStack & Erlang Distribution metrics ([`3598810`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3598810d8422c8e41d14d7af6fc96a5b63769337))
 * Add link to Publishers guide from Messages published / s panel ([`eef11e8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eef11e85e500737516fc7c4397d408708f8ccc3d))
 * Update to latest RabbitMQ 3.8 alpha ([`bd5d6b7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bd5d6b7c27a0a5ef86fbdaf0ff24fbc23e38ed15))
