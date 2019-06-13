@@ -1,9 +1,16 @@
 # Changes since RabbitMQ 3.7.15
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #328 from rabbitmq/rabbitmq-shovel-60 ([`34e48f9`](https://github.com/rabbitmq/rabbitmq-common/commit/34e48f9b2dcbc14feebd75e3f8a76023fb5ff0b4))
+
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.15`:
 
+* Merge pull request #2031 from rabbitmq/rabbitmq-shovel-60 ([`e4960d3ba`](https://github.com/rabbitmq/rabbitmq-server/commit/e4960d3bada243c8c2fa3bb252a3420ce63c8c65))
 * Reject a message before discarding it from BQ. ([`7399b798f`](https://github.com/rabbitmq/rabbitmq-server/commit/7399b798f56f7fa9b9e5b19f71bc5d7ec9382494))
 * Head message timestamp: make the test more robust ([`b15d151b6`](https://github.com/rabbitmq/rabbitmq-server/commit/b15d151b6b3268176b7896969db7a5b692a5b89a))
 * Reference a public IPv4 that has a PTR record ([`6c6ff7ef8`](https://github.com/rabbitmq/rabbitmq-server/commit/6c6ff7ef8e55800460df4e1563b2086f8562c783))
@@ -16,6 +23,12 @@ Commits since `v3.7.15`:
 * Update error message in the assertion ([`e17ad0a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e17ad0a210ad3fb219591e8b45a8fe2f032224dc))
 * Error message wording ([`3036c49`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3036c49f43076aa0efdfbfe8970024ccfec19a83))
 * Merge pull request #91 from mentels/do-not-error-on-deny-from-http-server ([`d2d1a45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d2d1a4520900718e3c9a4df9df6ca4221c90acfd))
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #61 from rabbitmq/rabbitmq-shovel-60 ([`6c0070c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6c0070cfbda30ccd9c36d6444fbe42dbe209241b))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
@@ -37,10 +50,17 @@ Commits since `v3.7.15`:
 
 # Changes since RabbitMQ 3.7.15
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #328 from rabbitmq/rabbitmq-shovel-60 ([`34e48f9`](https://github.com/rabbitmq/rabbitmq-common/commit/34e48f9b2dcbc14feebd75e3f8a76023fb5ff0b4))
+
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.15`:
 
+* Merge pull request #2031 from rabbitmq/rabbitmq-shovel-60 ([`e4960d3ba`](https://github.com/rabbitmq/rabbitmq-server/commit/e4960d3bada243c8c2fa3bb252a3420ce63c8c65))
 * Reject a message before discarding it from BQ. ([`7399b798f`](https://github.com/rabbitmq/rabbitmq-server/commit/7399b798f56f7fa9b9e5b19f71bc5d7ec9382494))
 * Head message timestamp: make the test more robust ([`b15d151b6`](https://github.com/rabbitmq/rabbitmq-server/commit/b15d151b6b3268176b7896969db7a5b692a5b89a))
 * Reference a public IPv4 that has a PTR record ([`6c6ff7ef8`](https://github.com/rabbitmq/rabbitmq-server/commit/6c6ff7ef8e55800460df4e1563b2086f8562c783))
@@ -53,6 +73,12 @@ Commits since `v3.7.15`:
 * Update error message in the assertion ([`e17ad0a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e17ad0a210ad3fb219591e8b45a8fe2f032224dc))
 * Error message wording ([`3036c49`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3036c49f43076aa0efdfbfe8970024ccfec19a83))
 * Merge pull request #91 from mentels/do-not-error-on-deny-from-http-server ([`d2d1a45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d2d1a4520900718e3c9a4df9df6ca4221c90acfd))
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #61 from rabbitmq/rabbitmq-shovel-60 ([`6c0070c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6c0070cfbda30ccd9c36d6444fbe42dbe209241b))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
