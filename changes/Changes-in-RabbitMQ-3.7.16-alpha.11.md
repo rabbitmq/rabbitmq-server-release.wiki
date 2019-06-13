@@ -4,12 +4,15 @@
 
 Commits since `v3.7.15`:
 
+* Merge pull request #329 from rabbitmq/rabbitmq-server-2030 ([`629d808`](https://github.com/rabbitmq/rabbitmq-common/commit/629d8082909e3cc98bd7b19534bf592f45ae3c84))
 * Merge pull request #328 from rabbitmq/rabbitmq-shovel-60 ([`34e48f9`](https://github.com/rabbitmq/rabbitmq-common/commit/34e48f9b2dcbc14feebd75e3f8a76023fb5ff0b4))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.15`:
 
+* Merge pull request #2034 from rabbitmq/rabbitmq-server-2030 ([`22f34d5ea`](https://github.com/rabbitmq/rabbitmq-server/commit/22f34d5ea40f1d327fc23db4f6e99524c6f52036))
+* Merge pull request #2033 from rabbitmq/rabbitmq-cli-330 ([`71e830fa9`](https://github.com/rabbitmq/rabbitmq-server/commit/71e830fa90b3d67bc00deb3f2e602da8a94104ae))
 * Merge pull request #2031 from rabbitmq/rabbitmq-shovel-60 ([`e4960d3ba`](https://github.com/rabbitmq/rabbitmq-server/commit/e4960d3bada243c8c2fa3bb252a3420ce63c8c65))
 * Reject a message before discarding it from BQ. ([`7399b798f`](https://github.com/rabbitmq/rabbitmq-server/commit/7399b798f56f7fa9b9e5b19f71bc5d7ec9382494))
 * Head message timestamp: make the test more robust ([`b15d151b6`](https://github.com/rabbitmq/rabbitmq-server/commit/b15d151b6b3268176b7896969db7a5b692a5b89a))
@@ -54,12 +57,15 @@ Commits since `v3.7.15`:
 
 Commits since `v3.7.15`:
 
+* Merge pull request #329 from rabbitmq/rabbitmq-server-2030 ([`629d808`](https://github.com/rabbitmq/rabbitmq-common/commit/629d8082909e3cc98bd7b19534bf592f45ae3c84))
 * Merge pull request #328 from rabbitmq/rabbitmq-shovel-60 ([`34e48f9`](https://github.com/rabbitmq/rabbitmq-common/commit/34e48f9b2dcbc14feebd75e3f8a76023fb5ff0b4))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.15`:
 
+* Merge pull request #2034 from rabbitmq/rabbitmq-server-2030 ([`22f34d5ea`](https://github.com/rabbitmq/rabbitmq-server/commit/22f34d5ea40f1d327fc23db4f6e99524c6f52036))
+* Merge pull request #2033 from rabbitmq/rabbitmq-cli-330 ([`71e830fa9`](https://github.com/rabbitmq/rabbitmq-server/commit/71e830fa90b3d67bc00deb3f2e602da8a94104ae))
 * Merge pull request #2031 from rabbitmq/rabbitmq-shovel-60 ([`e4960d3ba`](https://github.com/rabbitmq/rabbitmq-server/commit/e4960d3bada243c8c2fa3bb252a3420ce63c8c65))
 * Reject a message before discarding it from BQ. ([`7399b798f`](https://github.com/rabbitmq/rabbitmq-server/commit/7399b798f56f7fa9b9e5b19f71bc5d7ec9382494))
 * Head message timestamp: make the test more robust ([`b15d151b6`](https://github.com/rabbitmq/rabbitmq-server/commit/b15d151b6b3268176b7896969db7a5b692a5b89a))
