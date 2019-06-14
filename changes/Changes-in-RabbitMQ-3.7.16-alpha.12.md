@@ -11,6 +11,7 @@ Commits since `v3.7.15`:
 
 Commits since `v3.7.15`:
 
+* Merge pull request #1982 from rabbitmq/rabbitmq_prelaunch_ipv6 ([`f3de582a9`](https://github.com/rabbitmq/rabbitmq-server/commit/f3de582a935d686ce9610c8a0103761dd2c57a1a))
 * Merge pull request #2034 from rabbitmq/rabbitmq-server-2030 ([`22f34d5ea`](https://github.com/rabbitmq/rabbitmq-server/commit/22f34d5ea40f1d327fc23db4f6e99524c6f52036))
 * Merge pull request #2033 from rabbitmq/rabbitmq-cli-330 ([`71e830fa9`](https://github.com/rabbitmq/rabbitmq-server/commit/71e830fa90b3d67bc00deb3f2e602da8a94104ae))
 * Merge pull request #2031 from rabbitmq/rabbitmq-shovel-60 ([`e4960d3ba`](https://github.com/rabbitmq/rabbitmq-server/commit/e4960d3bada243c8c2fa3bb252a3420ce63c8c65))
@@ -64,6 +65,7 @@ Commits since `v3.7.15`:
 
 Commits since `v3.7.15`:
 
+* Merge pull request #1982 from rabbitmq/rabbitmq_prelaunch_ipv6 ([`f3de582a9`](https://github.com/rabbitmq/rabbitmq-server/commit/f3de582a935d686ce9610c8a0103761dd2c57a1a))
 * Merge pull request #2034 from rabbitmq/rabbitmq-server-2030 ([`22f34d5ea`](https://github.com/rabbitmq/rabbitmq-server/commit/22f34d5ea40f1d327fc23db4f6e99524c6f52036))
 * Merge pull request #2033 from rabbitmq/rabbitmq-cli-330 ([`71e830fa9`](https://github.com/rabbitmq/rabbitmq-server/commit/71e830fa90b3d67bc00deb3f2e602da8a94104ae))
 * Merge pull request #2031 from rabbitmq/rabbitmq-shovel-60 ([`e4960d3ba`](https://github.com/rabbitmq/rabbitmq-server/commit/e4960d3bada243c8c2fa3bb252a3420ce63c8c65))
