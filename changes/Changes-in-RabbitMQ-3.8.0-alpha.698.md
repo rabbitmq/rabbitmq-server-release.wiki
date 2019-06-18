@@ -326,6 +326,11 @@ Commits since `v3.8.0-beta.4`:
 Commits since `v3.8.0-beta.4`:
 
 * Prefer assertMatch over pattern matching for better failure reporting ([`797464c1`](https://github.com/rabbitmq/rabbitmq-management/commit/797464c1480b6808a1532a8d90c729e250a06fbc))
+* Log message wording ([`622e8d20`](https://github.com/rabbitmq/rabbitmq-management/commit/622e8d2067618cb97614f6f741d59000ff1ae06d))
+* Use fewer vhosts in this test ([`aa4b62ee`](https://github.com/rabbitmq/rabbitmq-management/commit/aa4b62ee55c9ed8ca5dbaafc8a93c7976106c631))
+* Report definitions import progress to the client. ([`7ba700e4`](https://github.com/rabbitmq/rabbitmq-management/commit/7ba700e4cd010a3dc678793ca3384867a982e949))
+* Test long definitions import ([`0bbbd508`](https://github.com/rabbitmq/rabbitmq-management/commit/0bbbd508a0321d18a19e6e7a8ac11fd79b73cca3))
+* Disable idle_timeout for definitions import. ([`1d61236b`](https://github.com/rabbitmq/rabbitmq-management/commit/1d61236bedee2301e8d106acf0c19c05877b885f))
 * Propagate validation error when importing definitions from a directory. ([`36e9dd8b`](https://github.com/rabbitmq/rabbitmq-management/commit/36e9dd8ba70d8ec46f09ba7549c86fa244768430))
 * Expose pending raft command metric ([`cf9d6a7a`](https://github.com/rabbitmq/rabbitmq-management/commit/cf9d6a7af9bdabb2765cba8a5cb097f47b2cce90))
 * Update rabbitmq-components.mk ([`e353a29a`](https://github.com/rabbitmq/rabbitmq-management/commit/e353a29a7679628413d0fece614e42e4fc665177))
@@ -2859,6 +2864,11 @@ Commits since `v3.7.0`:
 Commits since `v3.7.4`:
 
 * Prefer assertMatch over pattern matching for better failure reporting ([`797464c1`](https://github.com/rabbitmq/rabbitmq-management/commit/797464c1480b6808a1532a8d90c729e250a06fbc))
+* Log message wording ([`622e8d20`](https://github.com/rabbitmq/rabbitmq-management/commit/622e8d2067618cb97614f6f741d59000ff1ae06d))
+* Use fewer vhosts in this test ([`aa4b62ee`](https://github.com/rabbitmq/rabbitmq-management/commit/aa4b62ee55c9ed8ca5dbaafc8a93c7976106c631))
+* Report definitions import progress to the client. ([`7ba700e4`](https://github.com/rabbitmq/rabbitmq-management/commit/7ba700e4cd010a3dc678793ca3384867a982e949))
+* Test long definitions import ([`0bbbd508`](https://github.com/rabbitmq/rabbitmq-management/commit/0bbbd508a0321d18a19e6e7a8ac11fd79b73cca3))
+* Disable idle_timeout for definitions import. ([`1d61236b`](https://github.com/rabbitmq/rabbitmq-management/commit/1d61236bedee2301e8d106acf0c19c05877b885f))
 * Propagate validation error when importing definitions from a directory. ([`36e9dd8b`](https://github.com/rabbitmq/rabbitmq-management/commit/36e9dd8ba70d8ec46f09ba7549c86fa244768430))
 * Expose pending raft command metric ([`cf9d6a7a`](https://github.com/rabbitmq/rabbitmq-management/commit/cf9d6a7af9bdabb2765cba8a5cb097f47b2cce90))
 * Update rabbitmq-components.mk ([`e353a29a`](https://github.com/rabbitmq/rabbitmq-management/commit/e353a29a7679628413d0fece614e42e4fc665177))
