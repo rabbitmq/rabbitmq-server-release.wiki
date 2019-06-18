@@ -45,6 +45,7 @@ Commits since `v3.7.15`:
 
 Commits since `v3.7.15`:
 
+* Merge pull request #711 from rabbitmq/definitions_import_timeout ([`b0472381`](https://github.com/rabbitmq/rabbitmq-management/commit/b04723811e4495a7c8f5626b29a9176cb183dd02))
 * Merge pull request #710 from rabbitmq/multiple_definitions_import_error ([`7013f96e`](https://github.com/rabbitmq/rabbitmq-management/commit/7013f96e172222089258962affd63b08ebf78c22))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
@@ -113,6 +114,7 @@ Commits since `v3.7.15`:
 
 Commits since `v3.7.15`:
 
+* Merge pull request #711 from rabbitmq/definitions_import_timeout ([`b0472381`](https://github.com/rabbitmq/rabbitmq-management/commit/b04723811e4495a7c8f5626b29a9176cb183dd02))
 * Merge pull request #710 from rabbitmq/multiple_definitions_import_error ([`7013f96e`](https://github.com/rabbitmq/rabbitmq-management/commit/7013f96e172222089258962affd63b08ebf78c22))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
