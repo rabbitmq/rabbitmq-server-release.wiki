@@ -325,6 +325,8 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Prefer assertMatch over pattern matching for better failure reporting ([`797464c1`](https://github.com/rabbitmq/rabbitmq-management/commit/797464c1480b6808a1532a8d90c729e250a06fbc))
+* Propagate validation error when importing definitions from a directory. ([`36e9dd8b`](https://github.com/rabbitmq/rabbitmq-management/commit/36e9dd8ba70d8ec46f09ba7549c86fa244768430))
 * Expose pending raft command metric ([`cf9d6a7a`](https://github.com/rabbitmq/rabbitmq-management/commit/cf9d6a7af9bdabb2765cba8a5cb097f47b2cce90))
 * Update rabbitmq-components.mk ([`e353a29a`](https://github.com/rabbitmq/rabbitmq-management/commit/e353a29a7679628413d0fece614e42e4fc665177))
 * Call rabbit_access_control:check_vhost_access with empty context ([`d15450d0`](https://github.com/rabbitmq/rabbitmq-management/commit/d15450d0c065dc70c70439566346b7e120163f0c))
@@ -2856,6 +2858,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Prefer assertMatch over pattern matching for better failure reporting ([`797464c1`](https://github.com/rabbitmq/rabbitmq-management/commit/797464c1480b6808a1532a8d90c729e250a06fbc))
+* Propagate validation error when importing definitions from a directory. ([`36e9dd8b`](https://github.com/rabbitmq/rabbitmq-management/commit/36e9dd8ba70d8ec46f09ba7549c86fa244768430))
 * Expose pending raft command metric ([`cf9d6a7a`](https://github.com/rabbitmq/rabbitmq-management/commit/cf9d6a7af9bdabb2765cba8a5cb097f47b2cce90))
 * Update rabbitmq-components.mk ([`e353a29a`](https://github.com/rabbitmq/rabbitmq-management/commit/e353a29a7679628413d0fece614e42e4fc665177))
 * Call rabbit_access_control:check_vhost_access with empty context ([`d15450d0`](https://github.com/rabbitmq/rabbitmq-management/commit/d15450d0c065dc70c70439566346b7e120163f0c))
