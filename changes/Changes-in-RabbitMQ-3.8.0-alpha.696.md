@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.4`:
 
+* Make default worker pool size configurable ([`8b5c232`](https://github.com/rabbitmq/rabbitmq-common/commit/8b5c2326c84a669d45f9d6309d27368f6e5e2f54))
 * New Lager sink for Shovel ([`a6973f8`](https://github.com/rabbitmq/rabbitmq-common/commit/a6973f81b7edac813876e28bf6a4ab0e17b80692))
 * Update rabbitmq-components.mk ([`87f41e4`](https://github.com/rabbitmq/rabbitmq-common/commit/87f41e4c475e9b8177966d40adf58578cf3ff572))
 * Modify authz to propagate protocol-specific context ([`89ce877`](https://github.com/rabbitmq/rabbitmq-common/commit/89ce877bdfe63cd08273fd4676b39b9f04e343a5))
@@ -17,6 +18,9 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Replace spaces by underscores when forging module name ([`2f958a03a`](https://github.com/rabbitmq/rabbitmq-server/commit/2f958a03a04d781ad39290d0a12ee4b5d6f8201a))
+* Make default worker pool size configurable ([`3df5316ed`](https://github.com/rabbitmq/rabbitmq-server/commit/3df5316ed1d6cbe61dbaf4e2f1855393b1096eec))
+* Schema information in mnesia for cli command ([`e94bdc7a9`](https://github.com/rabbitmq/rabbitmq-server/commit/e94bdc7a916a1b3773ca0395bf4ff7f474d850db))
 * amqqueue*: Uniformize API ([`b7f3fd9a8`](https://github.com/rabbitmq/rabbitmq-server/commit/b7f3fd9a8edfcb5a8c818493440363ce0cc7c790))
 * include/amqqueue.hrl: Fix indentation ([`1f5f8bb08`](https://github.com/rabbitmq/rabbitmq-server/commit/1f5f8bb0863a3ddf14d2044bab5834ef8adba4b1))
 * Update log configuration tests for rabbitmq/rabbitmq-common#328 ([`e8949fe0a`](https://github.com/rabbitmq/rabbitmq-server/commit/e8949fe0afdca1049098533ca88039a46933cdaf))
@@ -28,6 +32,7 @@ Commits since `v3.8.0-beta.4`:
 * Reject a message before discarding it from BQ. ([`e5fd6b64c`](https://github.com/rabbitmq/rabbitmq-server/commit/e5fd6b64c2aa7f82cc0213bea18c909dfbd741d4))
 * Add channel info for pending raft commands ([`4cb3420e3`](https://github.com/rabbitmq/rabbitmq-server/commit/4cb3420e382908a5c3b00a941a9c0fd01ba1f96f))
 * Update rabbitmq-components.mk ([`dd8d05ae1`](https://github.com/rabbitmq/rabbitmq-server/commit/dd8d05ae16b3b7e6e6f92f7316e3280fb8c9378f))
+* Add RABBITMQ_SERVER_ADDITIONAL_ERL_ARGS ([`db790908c`](https://github.com/rabbitmq/rabbitmq-server/commit/db790908c3ed1a2398d4cf61f0613858f2ccfa9a))
 * Type fixes to keep dialyzer happy ([`1170d6020`](https://github.com/rabbitmq/rabbitmq-server/commit/1170d60200ff61997257373e17eae428df200594))
 * Propagate protocol-specific context to authorization ([`f843f1b40`](https://github.com/rabbitmq/rabbitmq-server/commit/f843f1b40dd9bed0c7341cc642e677c05a5203fa))
 * 'check' function for health check of virtual hosts ([`d6f4bdc10`](https://github.com/rabbitmq/rabbitmq-server/commit/d6f4bdc10a7e752e4b19a1db0e5c5a7d83a3fccd))
@@ -99,6 +104,8 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Add Maven wrapper to Spring Boot example ([`30b568a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/30b568acc3b9a3eabb52f6e4cff01b77c6a80254))
+* Add debug interceptor to Spring Boot example ([`4b808f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4b808f5abf070ed1d1f6f227c1341837b3202b23))
 * Propagate protocol-specific context to HTTP backend ([`28168f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/28168f506763391b51699942a5779288e69a5012))
 * Add topic URL in example readme ([`d53afdd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d53afddf4e4bbba7bd2ef1eadefa251958b3cca7))
 * Update rabbitmq-components.mk ([`772de5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/772de5db431b5537d3847ad8120b700c52704452))
@@ -285,6 +292,8 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Cosmetics: prefer application:application:ensure_all_started/1 ([`b556135`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b556135857fe8b2b570e3f955740702277425436))
+* HTTP proxy support ([`f7e03d0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f7e03d046495a658ec6dd693f9d107365b698ba8))
 * Update rabbitmq-components.mk ([`576d60d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/576d60d48a19533c7ff9d664bbd1ce1897890d74))
 * Update rabbitmq-components.mk ([`21fe851`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/21fe851e5336bcbbce15de2bfa833dc25e97c22b))
 * Update rabbitmq-components.mk ([`2835754`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2835754cfbb3ba6499d30b8c0231314afd367cdf))
@@ -331,6 +340,10 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `166419953`:
 
+* Improve node naming, standardise the colour pinning regex ([`4f2b7e2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4f2b7e2ffc51facdaf29a266dc73cdb1a42d0d8b))
+* Improve node colour pinning ([`7c00625`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7c006258fb6b2a079f0343afe46f3870d2780ce5))
+* Increase erlang_vm_dist_node_queue_size threshold to 64MB & expand info ([`5d96381`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5d9638122bc4a0b013497e7ab8535315ae338f94))
+* Fix erlang_vm_dist_node_queue_size graph ([`056449f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/056449f20ef22331ebbe4eda724554a494cf4633))
 * Use latest RabbitMQ 3.8.0 alpha release ([`a8b5551`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8b555173c42f9aaad3371f38d1fffc4203ab6ff))
 * Respond to learnings from a LRE PromStack & Erlang Distribution metrics ([`3598810`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3598810d8422c8e41d14d7af6fc96a5b63769337))
 * Add link to Publishers guide from Messages published / s panel ([`eef11e8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eef11e85e500737516fc7c4397d408708f8ccc3d))
@@ -387,6 +400,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Add connection info module ([`28bfec6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/28bfec646c2654ee9d89a7ba43680da62c662137))
 * Don't include max_connections into socket options ([`5e9e067`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5e9e067f9af48afa7e72fef5610d1e2462821b4e))
 * Make sure web_mqtt.tcp.max_connections accepts 'infinity' as value ([`38e50a1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/38e50a14b0ec1b040d787d312bab15cab35a7ae0))
 * Default max_connections to infinity ([`fdcd6b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fdcd6b4feca73cfddc8eb787232475b3e6cfec30))
@@ -508,6 +522,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.7.4`:
 
+* Make default worker pool size configurable ([`8b5c232`](https://github.com/rabbitmq/rabbitmq-common/commit/8b5c2326c84a669d45f9d6309d27368f6e5e2f54))
 * New Lager sink for Shovel ([`a6973f8`](https://github.com/rabbitmq/rabbitmq-common/commit/a6973f81b7edac813876e28bf6a4ab0e17b80692))
 * Update rabbitmq-components.mk ([`87f41e4`](https://github.com/rabbitmq/rabbitmq-common/commit/87f41e4c475e9b8177966d40adf58578cf3ff572))
 * Modify authz to propagate protocol-specific context ([`89ce877`](https://github.com/rabbitmq/rabbitmq-common/commit/89ce877bdfe63cd08273fd4676b39b9f04e343a5))
@@ -714,6 +729,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Replace spaces by underscores when forging module name ([`2f958a03a`](https://github.com/rabbitmq/rabbitmq-server/commit/2f958a03a04d781ad39290d0a12ee4b5d6f8201a))
+* Make default worker pool size configurable ([`3df5316ed`](https://github.com/rabbitmq/rabbitmq-server/commit/3df5316ed1d6cbe61dbaf4e2f1855393b1096eec))
+* Schema information in mnesia for cli command ([`e94bdc7a9`](https://github.com/rabbitmq/rabbitmq-server/commit/e94bdc7a916a1b3773ca0395bf4ff7f474d850db))
 * amqqueue*: Uniformize API ([`b7f3fd9a8`](https://github.com/rabbitmq/rabbitmq-server/commit/b7f3fd9a8edfcb5a8c818493440363ce0cc7c790))
 * include/amqqueue.hrl: Fix indentation ([`1f5f8bb08`](https://github.com/rabbitmq/rabbitmq-server/commit/1f5f8bb0863a3ddf14d2044bab5834ef8adba4b1))
 * Update log configuration tests for rabbitmq/rabbitmq-common#328 ([`e8949fe0a`](https://github.com/rabbitmq/rabbitmq-server/commit/e8949fe0afdca1049098533ca88039a46933cdaf))
@@ -725,6 +743,7 @@ Commits since `v3.7.4`:
 * Reject a message before discarding it from BQ. ([`e5fd6b64c`](https://github.com/rabbitmq/rabbitmq-server/commit/e5fd6b64c2aa7f82cc0213bea18c909dfbd741d4))
 * Add channel info for pending raft commands ([`4cb3420e3`](https://github.com/rabbitmq/rabbitmq-server/commit/4cb3420e382908a5c3b00a941a9c0fd01ba1f96f))
 * Update rabbitmq-components.mk ([`dd8d05ae1`](https://github.com/rabbitmq/rabbitmq-server/commit/dd8d05ae16b3b7e6e6f92f7316e3280fb8c9378f))
+* Add RABBITMQ_SERVER_ADDITIONAL_ERL_ARGS ([`db790908c`](https://github.com/rabbitmq/rabbitmq-server/commit/db790908c3ed1a2398d4cf61f0613858f2ccfa9a))
 * Type fixes to keep dialyzer happy ([`1170d6020`](https://github.com/rabbitmq/rabbitmq-server/commit/1170d60200ff61997257373e17eae428df200594))
 * Propagate protocol-specific context to authorization ([`f843f1b40`](https://github.com/rabbitmq/rabbitmq-server/commit/f843f1b40dd9bed0c7341cc642e677c05a5203fa))
 * 'check' function for health check of virtual hosts ([`d6f4bdc10`](https://github.com/rabbitmq/rabbitmq-server/commit/d6f4bdc10a7e752e4b19a1db0e5c5a7d83a3fccd))
@@ -1730,6 +1749,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add Maven wrapper to Spring Boot example ([`30b568a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/30b568acc3b9a3eabb52f6e4cff01b77c6a80254))
+* Add debug interceptor to Spring Boot example ([`4b808f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4b808f5abf070ed1d1f6f227c1341837b3202b23))
 * Propagate protocol-specific context to HTTP backend ([`28168f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/28168f506763391b51699942a5779288e69a5012))
 * Add topic URL in example readme ([`d53afdd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d53afddf4e4bbba7bd2ef1eadefa251958b3cca7))
 * Update rabbitmq-components.mk ([`772de5d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/772de5db431b5537d3847ad8120b700c52704452))
@@ -2633,6 +2654,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Cosmetics: prefer application:application:ensure_all_started/1 ([`b556135`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b556135857fe8b2b570e3f955740702277425436))
+* HTTP proxy support ([`f7e03d0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f7e03d046495a658ec6dd693f9d107365b698ba8))
 * Update rabbitmq-components.mk ([`576d60d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/576d60d48a19533c7ff9d664bbd1ce1897890d74))
 * Update rabbitmq-components.mk ([`21fe851`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/21fe851e5336bcbbce15de2bfa833dc25e97c22b))
 * Update rabbitmq-components.mk ([`2835754`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2835754cfbb3ba6499d30b8c0231314afd367cdf))
@@ -3107,6 +3130,10 @@ Commits since `v3.7.4`:
 
 Commits since `166419953`:
 
+* Improve node naming, standardise the colour pinning regex ([`4f2b7e2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4f2b7e2ffc51facdaf29a266dc73cdb1a42d0d8b))
+* Improve node colour pinning ([`7c00625`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7c006258fb6b2a079f0343afe46f3870d2780ce5))
+* Increase erlang_vm_dist_node_queue_size threshold to 64MB & expand info ([`5d96381`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5d9638122bc4a0b013497e7ab8535315ae338f94))
+* Fix erlang_vm_dist_node_queue_size graph ([`056449f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/056449f20ef22331ebbe4eda724554a494cf4633))
 * Use latest RabbitMQ 3.8.0 alpha release ([`a8b5551`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8b555173c42f9aaad3371f38d1fffc4203ab6ff))
 * Respond to learnings from a LRE PromStack & Erlang Distribution metrics ([`3598810`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3598810d8422c8e41d14d7af6fc96a5b63769337))
 * Add link to Publishers guide from Messages published / s panel ([`eef11e8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eef11e85e500737516fc7c4397d408708f8ccc3d))
@@ -3331,6 +3358,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add connection info module ([`28bfec6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/28bfec646c2654ee9d89a7ba43680da62c662137))
 * Don't include max_connections into socket options ([`5e9e067`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5e9e067f9af48afa7e72fef5610d1e2462821b4e))
 * Make sure web_mqtt.tcp.max_connections accepts 'infinity' as value ([`38e50a1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/38e50a14b0ec1b040d787d312bab15cab35a7ae0))
 * Default max_connections to infinity ([`fdcd6b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fdcd6b4feca73cfddc8eb787232475b3e6cfec30))
