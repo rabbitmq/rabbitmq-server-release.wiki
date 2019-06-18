@@ -41,6 +41,12 @@ Commits since `v3.7.15`:
 
 * Merge pull request #72 from rabbitmq/rabbitmq-trust-store-69 ([`16a3d00`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/16a3d00e215caa738f2d39524169e19217ace7cb))
 
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #710 from rabbitmq/multiple_definitions_import_error ([`7013f96e`](https://github.com/rabbitmq/rabbitmq-management/commit/7013f96e172222089258962affd63b08ebf78c22))
+
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
 Commits since `v3.7.15`:
@@ -102,6 +108,12 @@ Commits since `v3.7.15`:
 Commits since `v3.7.15`:
 
 * Merge pull request #72 from rabbitmq/rabbitmq-trust-store-69 ([`16a3d00`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/16a3d00e215caa738f2d39524169e19217ace7cb))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #710 from rabbitmq/multiple_definitions_import_error ([`7013f96e`](https://github.com/rabbitmq/rabbitmq-management/commit/7013f96e172222089258962affd63b08ebf78c22))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
