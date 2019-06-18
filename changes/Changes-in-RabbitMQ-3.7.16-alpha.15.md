@@ -11,6 +11,7 @@ Commits since `v3.7.15`:
 
 Commits since `v3.7.15`:
 
+* Replace spaces by underscores when forging module name ([`5316f7659`](https://github.com/rabbitmq/rabbitmq-server/commit/5316f765907a7db8724a632f02872c6a92e6ede7))
 * Merge pull request #1982 from rabbitmq/rabbitmq_prelaunch_ipv6 ([`f3de582a9`](https://github.com/rabbitmq/rabbitmq-server/commit/f3de582a935d686ce9610c8a0103761dd2c57a1a))
 * Merge pull request #2034 from rabbitmq/rabbitmq-server-2030 ([`22f34d5ea`](https://github.com/rabbitmq/rabbitmq-server/commit/22f34d5ea40f1d327fc23db4f6e99524c6f52036))
 * Merge pull request #2033 from rabbitmq/rabbitmq-cli-330 ([`71e830fa9`](https://github.com/rabbitmq/rabbitmq-server/commit/71e830fa90b3d67bc00deb3f2e602da8a94104ae))
@@ -34,10 +35,17 @@ Commits since `v3.7.15`:
 
 * Merge pull request #61 from rabbitmq/rabbitmq-shovel-60 ([`6c0070c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6c0070cfbda30ccd9c36d6444fbe42dbe209241b))
 
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #72 from rabbitmq/rabbitmq-trust-store-69 ([`16a3d00`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/16a3d00e215caa738f2d39524169e19217ace7cb))
+
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
 Commits since `v3.7.15`:
 
+* Add connection info module ([`853b633`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/853b63355948e6789d6fb47830f74dbe70b1fd5b))
 * Merge pull request #56 from rabbitmq/rabbitmq-web-mqtt-55 ([`ae53175`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ae53175908ac34518ceb0a63c7ff6a7921eae1c4))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
@@ -65,6 +73,7 @@ Commits since `v3.7.15`:
 
 Commits since `v3.7.15`:
 
+* Replace spaces by underscores when forging module name ([`5316f7659`](https://github.com/rabbitmq/rabbitmq-server/commit/5316f765907a7db8724a632f02872c6a92e6ede7))
 * Merge pull request #1982 from rabbitmq/rabbitmq_prelaunch_ipv6 ([`f3de582a9`](https://github.com/rabbitmq/rabbitmq-server/commit/f3de582a935d686ce9610c8a0103761dd2c57a1a))
 * Merge pull request #2034 from rabbitmq/rabbitmq-server-2030 ([`22f34d5ea`](https://github.com/rabbitmq/rabbitmq-server/commit/22f34d5ea40f1d327fc23db4f6e99524c6f52036))
 * Merge pull request #2033 from rabbitmq/rabbitmq-cli-330 ([`71e830fa9`](https://github.com/rabbitmq/rabbitmq-server/commit/71e830fa90b3d67bc00deb3f2e602da8a94104ae))
@@ -88,10 +97,17 @@ Commits since `v3.7.15`:
 
 * Merge pull request #61 from rabbitmq/rabbitmq-shovel-60 ([`6c0070c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6c0070cfbda30ccd9c36d6444fbe42dbe209241b))
 
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #72 from rabbitmq/rabbitmq-trust-store-69 ([`16a3d00`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/16a3d00e215caa738f2d39524169e19217ace7cb))
+
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
 Commits since `v3.7.15`:
 
+* Add connection info module ([`853b633`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/853b63355948e6789d6fb47830f74dbe70b1fd5b))
 * Merge pull request #56 from rabbitmq/rabbitmq-web-mqtt-55 ([`ae53175`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ae53175908ac34518ceb0a63c7ff6a7921eae1c4))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
