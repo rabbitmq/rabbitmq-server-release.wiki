@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.16-beta.1
+# Changes since RabbitMQ 3.7.16-rc.3
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -60,14 +60,6 @@ Commits since `v3.7.15`:
 Commits since `v3.7.15`:
 
 * Merge pull request #114 from rabbitmq/rabbitmq-web-stomp-113 ([`62edc40`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/62edc40af03ee91b806f883d830e0765026eb716))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.16-beta.1`:
-
-* Revert "Manual change log updates for 3.7.16~rc.1" ([`7f9f6f7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7f9f6f76fb1097574c4083dbee486dc050399b21))
-* Manual change log updates for 3.7.16~rc.1 ([`79df744`](https://github.com/rabbitmq/rabbitmq-server-release/commit/79df744a649e7de74d2f23b6f0e53eb07e1efc99))
-* Revert "Add package changelog entries for 3.7.16-beta.1" ([`3ade5e2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3ade5e2fe9a605e46266910d81ff47e124a4290e))
 
 # Changes since RabbitMQ 3.7.15
 
@@ -136,6 +128,7 @@ Commits since `v3.7.15`:
 
 Commits since `v3.7.15`:
 
+* Add package changelog entries for 3.7.16-rc.3 ([`e3806f1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e3806f14bfdb04881ca74f5cfd86f949113bb9f1))
 * Revert "Manual change log updates for 3.7.16~rc.1" ([`7f9f6f7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7f9f6f76fb1097574c4083dbee486dc050399b21))
 * Manual change log updates for 3.7.16~rc.1 ([`79df744`](https://github.com/rabbitmq/rabbitmq-server-release/commit/79df744a649e7de74d2f23b6f0e53eb07e1efc99))
 * Revert "Add package changelog entries for 3.7.16-beta.1" ([`3ade5e2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3ade5e2fe9a605e46266910d81ff47e124a4290e))
