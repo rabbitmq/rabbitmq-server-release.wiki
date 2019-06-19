@@ -18,6 +18,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Delete server if add_member fails ([`9a371273a`](https://github.com/rabbitmq/rabbitmq-server/commit/9a371273abf8877b8cde4b6df5a2746fa035349c))
 * Replace spaces by underscores when forging module name ([`2f958a03a`](https://github.com/rabbitmq/rabbitmq-server/commit/2f958a03a04d781ad39290d0a12ee4b5d6f8201a))
 * Make default worker pool size configurable ([`3df5316ed`](https://github.com/rabbitmq/rabbitmq-server/commit/3df5316ed1d6cbe61dbaf4e2f1855393b1096eec))
 * Schema information in mnesia for cli command ([`e94bdc7a9`](https://github.com/rabbitmq/rabbitmq-server/commit/e94bdc7a916a1b3773ca0395bf4ff7f474d850db))
@@ -736,6 +737,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Delete server if add_member fails ([`9a371273a`](https://github.com/rabbitmq/rabbitmq-server/commit/9a371273abf8877b8cde4b6df5a2746fa035349c))
 * Replace spaces by underscores when forging module name ([`2f958a03a`](https://github.com/rabbitmq/rabbitmq-server/commit/2f958a03a04d781ad39290d0a12ee4b5d6f8201a))
 * Make default worker pool size configurable ([`3df5316ed`](https://github.com/rabbitmq/rabbitmq-server/commit/3df5316ed1d6cbe61dbaf4e2f1855393b1096eec))
 * Schema information in mnesia for cli command ([`e94bdc7a9`](https://github.com/rabbitmq/rabbitmq-server/commit/e94bdc7a916a1b3773ca0395bf4ff7f474d850db))
