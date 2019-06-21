@@ -348,6 +348,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `166419953`:
 
+* Bump Erlang to latest stable & RabbitMQ to latest alpha ([`08cad8b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08cad8bd3d6809a7e5f58fed1dbf8e8a8b5869c2))
 * Clarify for which alarms publishers get blocked ([`45027f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/45027f22a21e142f15d7fadbf6e5c9ef3c70e348))
 * Improve node naming, standardise the colour pinning regex ([`4f2b7e2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4f2b7e2ffc51facdaf29a266dc73cdb1a42d0d8b))
 * Improve node colour pinning ([`7c00625`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7c006258fb6b2a079f0343afe46f3870d2780ce5))
@@ -3147,6 +3148,7 @@ Commits since `v3.7.4`:
 
 Commits since `166419953`:
 
+* Bump Erlang to latest stable & RabbitMQ to latest alpha ([`08cad8b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08cad8bd3d6809a7e5f58fed1dbf8e8a8b5869c2))
 * Clarify for which alarms publishers get blocked ([`45027f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/45027f22a21e142f15d7fadbf6e5c9ef3c70e348))
 * Improve node naming, standardise the colour pinning regex ([`4f2b7e2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4f2b7e2ffc51facdaf29a266dc73cdb1a42d0d8b))
 * Improve node colour pinning ([`7c00625`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7c006258fb6b2a079f0343afe46f3870d2780ce5))
