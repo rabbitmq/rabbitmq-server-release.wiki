@@ -18,6 +18,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* add test for cleanup of exclusive queues in case of restart or partition ([`6d39f9efc`](https://github.com/rabbitmq/rabbitmq-server/commit/6d39f9efc4b3737e489ab67476925f4900852801))
 * Delete server if add_member fails ([`9a371273a`](https://github.com/rabbitmq/rabbitmq-server/commit/9a371273abf8877b8cde4b6df5a2746fa035349c))
 * Replace spaces by underscores when forging module name ([`2f958a03a`](https://github.com/rabbitmq/rabbitmq-server/commit/2f958a03a04d781ad39290d0a12ee4b5d6f8201a))
 * Make default worker pool size configurable ([`3df5316ed`](https://github.com/rabbitmq/rabbitmq-server/commit/3df5316ed1d6cbe61dbaf4e2f1855393b1096eec))
@@ -739,6 +740,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* add test for cleanup of exclusive queues in case of restart or partition ([`6d39f9efc`](https://github.com/rabbitmq/rabbitmq-server/commit/6d39f9efc4b3737e489ab67476925f4900852801))
 * Delete server if add_member fails ([`9a371273a`](https://github.com/rabbitmq/rabbitmq-server/commit/9a371273abf8877b8cde4b6df5a2746fa035349c))
 * Replace spaces by underscores when forging module name ([`2f958a03a`](https://github.com/rabbitmq/rabbitmq-server/commit/2f958a03a04d781ad39290d0a12ee4b5d6f8201a))
 * Make default worker pool size configurable ([`3df5316ed`](https://github.com/rabbitmq/rabbitmq-server/commit/3df5316ed1d6cbe61dbaf4e2f1855393b1096eec))
