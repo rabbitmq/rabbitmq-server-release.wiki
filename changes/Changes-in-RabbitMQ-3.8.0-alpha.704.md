@@ -18,7 +18,9 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Set ra wal_max_size_bytes default if not set ([`4e0211db3`](https://github.com/rabbitmq/rabbitmq-server/commit/4e0211db31e04330960b19903b1b23c2507f52b5))
 * add test for cleanup of exclusive queues in case of restart or partition ([`6d39f9efc`](https://github.com/rabbitmq/rabbitmq-server/commit/6d39f9efc4b3737e489ab67476925f4900852801))
+* pass metrics key ([`ccf2604e6`](https://github.com/rabbitmq/rabbitmq-server/commit/ccf2604e6b3168ef705d2205496377036ad0344e))
 * Delete server if add_member fails ([`9a371273a`](https://github.com/rabbitmq/rabbitmq-server/commit/9a371273abf8877b8cde4b6df5a2746fa035349c))
 * Replace spaces by underscores when forging module name ([`2f958a03a`](https://github.com/rabbitmq/rabbitmq-server/commit/2f958a03a04d781ad39290d0a12ee4b5d6f8201a))
 * Make default worker pool size configurable ([`3df5316ed`](https://github.com/rabbitmq/rabbitmq-server/commit/3df5316ed1d6cbe61dbaf4e2f1855393b1096eec))
@@ -349,6 +351,14 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `166419953`:
 
+* Update Docker image to latest ([`1121f0e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1121f0e48d020d74b7615006189970deb1bf7b33))
+* Use rabbit master, no need to copy this specific file into the image ([`bfeb4a4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bfeb4a47736635739a859e7c46dedb00d1251e4e))
+* Explain Raft panels & add link to QQ docs ([`59c883a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/59c883a5a3db4a2cf02c9dd29126cc3fa1b50615))
+* Improve Erlang Dist & Overview dashboards based on recent learnings ([`1370d8f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1370d8f3db06eb3784b92f729a7be267d62cf917))
+* Visualise Ra entry commit latency & members with many log entries ([`3c05e3b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3c05e3bb55126a265faff856e50283144de29aac))
+* Build Docker image with latest ra metrics tweaks ([`19b0bc7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/19b0bc795fdef8315b04c6d91c5f34c41bd7aaf6))
+* Enable rabbitmq_top plugin ([`17ea1b6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17ea1b6885024ccee0ac1e446b9d2f02ae1ed77f))
+* Add first version of RabbitMQ Raft metrics ([`e3ccca8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3ccca854e0e3535c93c46ca9bcefa2c2c8a5377))
 * Bump Erlang to latest stable & RabbitMQ to latest alpha ([`08cad8b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08cad8bd3d6809a7e5f58fed1dbf8e8a8b5869c2))
 * Clarify for which alarms publishers get blocked ([`45027f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/45027f22a21e142f15d7fadbf6e5c9ef3c70e348))
 * Improve node naming, standardise the colour pinning regex ([`4f2b7e2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4f2b7e2ffc51facdaf29a266dc73cdb1a42d0d8b))
@@ -519,6 +529,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* packaging: Log Elixir version before compiling ([`4a15ad5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4a15ad52d43d5f80a4bb82afe0da8e615dd0d179))
 * Consider exit code 69 as success again ([`e4bb947`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e4bb947a3e985397d9cd0e84f28000d99820f88d))
 * Update rabbitmq-components.mk ([`20425a8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/20425a856fd83dedfab996636ba5e976909e37a1))
 * Update rabbitmq-components.mk ([`d63f51d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d63f51dea7a26ad11353c99b92720725fbf04e77))
@@ -740,7 +751,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Set ra wal_max_size_bytes default if not set ([`4e0211db3`](https://github.com/rabbitmq/rabbitmq-server/commit/4e0211db31e04330960b19903b1b23c2507f52b5))
 * add test for cleanup of exclusive queues in case of restart or partition ([`6d39f9efc`](https://github.com/rabbitmq/rabbitmq-server/commit/6d39f9efc4b3737e489ab67476925f4900852801))
+* pass metrics key ([`ccf2604e6`](https://github.com/rabbitmq/rabbitmq-server/commit/ccf2604e6b3168ef705d2205496377036ad0344e))
 * Delete server if add_member fails ([`9a371273a`](https://github.com/rabbitmq/rabbitmq-server/commit/9a371273abf8877b8cde4b6df5a2746fa035349c))
 * Replace spaces by underscores when forging module name ([`2f958a03a`](https://github.com/rabbitmq/rabbitmq-server/commit/2f958a03a04d781ad39290d0a12ee4b5d6f8201a))
 * Make default worker pool size configurable ([`3df5316ed`](https://github.com/rabbitmq/rabbitmq-server/commit/3df5316ed1d6cbe61dbaf4e2f1855393b1096eec))
@@ -3150,6 +3163,14 @@ Commits since `v3.7.4`:
 
 Commits since `166419953`:
 
+* Update Docker image to latest ([`1121f0e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1121f0e48d020d74b7615006189970deb1bf7b33))
+* Use rabbit master, no need to copy this specific file into the image ([`bfeb4a4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bfeb4a47736635739a859e7c46dedb00d1251e4e))
+* Explain Raft panels & add link to QQ docs ([`59c883a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/59c883a5a3db4a2cf02c9dd29126cc3fa1b50615))
+* Improve Erlang Dist & Overview dashboards based on recent learnings ([`1370d8f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1370d8f3db06eb3784b92f729a7be267d62cf917))
+* Visualise Ra entry commit latency & members with many log entries ([`3c05e3b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3c05e3bb55126a265faff856e50283144de29aac))
+* Build Docker image with latest ra metrics tweaks ([`19b0bc7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/19b0bc795fdef8315b04c6d91c5f34c41bd7aaf6))
+* Enable rabbitmq_top plugin ([`17ea1b6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17ea1b6885024ccee0ac1e446b9d2f02ae1ed77f))
+* Add first version of RabbitMQ Raft metrics ([`e3ccca8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3ccca854e0e3535c93c46ca9bcefa2c2c8a5377))
 * Bump Erlang to latest stable & RabbitMQ to latest alpha ([`08cad8b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08cad8bd3d6809a7e5f58fed1dbf8e8a8b5869c2))
 * Clarify for which alarms publishers get blocked ([`45027f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/45027f22a21e142f15d7fadbf6e5c9ef3c70e348))
 * Improve node naming, standardise the colour pinning regex ([`4f2b7e2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4f2b7e2ffc51facdaf29a266dc73cdb1a42d0d8b))
@@ -3985,6 +4006,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* packaging: Log Elixir version before compiling ([`4a15ad5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4a15ad52d43d5f80a4bb82afe0da8e615dd0d179))
 * Consider exit code 69 as success again ([`e4bb947`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e4bb947a3e985397d9cd0e84f28000d99820f88d))
 * Update rabbitmq-components.mk ([`20425a8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/20425a856fd83dedfab996636ba5e976909e37a1))
 * Update rabbitmq-components.mk ([`d63f51d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d63f51dea7a26ad11353c99b92720725fbf04e77))
