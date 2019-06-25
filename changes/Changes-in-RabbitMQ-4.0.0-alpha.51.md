@@ -650,6 +650,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* packaging: Log Elixir version before compiling ([`4a15ad5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4a15ad52d43d5f80a4bb82afe0da8e615dd0d179))
 * Consider exit code 69 as success again ([`e4bb947`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e4bb947a3e985397d9cd0e84f28000d99820f88d))
 * Update rabbitmq-components.mk ([`20425a8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/20425a856fd83dedfab996636ba5e976909e37a1))
 * Update rabbitmq-components.mk ([`d63f51d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d63f51dea7a26ad11353c99b92720725fbf04e77))
@@ -4044,6 +4045,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* packaging: Log Elixir version before compiling ([`4a15ad5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4a15ad52d43d5f80a4bb82afe0da8e615dd0d179))
 * Consider exit code 69 as success again ([`e4bb947`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e4bb947a3e985397d9cd0e84f28000d99820f88d))
 * Update rabbitmq-components.mk ([`20425a8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/20425a856fd83dedfab996636ba5e976909e37a1))
 * Update rabbitmq-components.mk ([`d63f51d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d63f51dea7a26ad11353c99b92720725fbf04e77))
