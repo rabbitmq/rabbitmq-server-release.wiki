@@ -352,6 +352,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `166419953`:
 
+* Enable quorum queue feature flag when runnin e2e metrics tests ([`19719e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/19719e615d6787f7030a75133c29399d608759ee))
 * Update Docker image to latest ([`1121f0e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1121f0e48d020d74b7615006189970deb1bf7b33))
 * Use rabbit master, no need to copy this specific file into the image ([`bfeb4a4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bfeb4a47736635739a859e7c46dedb00d1251e4e))
 * Explain Raft panels & add link to QQ docs ([`59c883a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/59c883a5a3db4a2cf02c9dd29126cc3fa1b50615))
@@ -3165,6 +3166,7 @@ Commits since `v3.7.4`:
 
 Commits since `166419953`:
 
+* Enable quorum queue feature flag when runnin e2e metrics tests ([`19719e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/19719e615d6787f7030a75133c29399d608759ee))
 * Update Docker image to latest ([`1121f0e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1121f0e48d020d74b7615006189970deb1bf7b33))
 * Use rabbit master, no need to copy this specific file into the image ([`bfeb4a4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bfeb4a47736635739a859e7c46dedb00d1251e4e))
 * Explain Raft panels & add link to QQ docs ([`59c883a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/59c883a5a3db4a2cf02c9dd29126cc3fa1b50615))
