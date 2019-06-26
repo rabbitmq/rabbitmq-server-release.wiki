@@ -109,6 +109,10 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* examples/README edits ([`869d098`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/869d09894de33e1d399b6b82ef9f435885f7195c))
+* Wording ([`f7fc522`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f7fc5227e19d85d1e5e7b1448c696823c409a28a))
+* Add docker files, update readme ([`813b3ee`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/813b3eee1e687ef8fcd4bd744cc8f479a5c94cb2))
+* Disable csfr check, update allowed hostname in settings, setup looging ([`64b8f17`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/64b8f17f70ae9752f305375e2c157104ab3d3330))
 * Add Maven wrapper to Spring Boot example ([`30b568a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/30b568acc3b9a3eabb52f6e4cff01b77c6a80254))
 * Add debug interceptor to Spring Boot example ([`4b808f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4b808f5abf070ed1d1f6f227c1341837b3202b23))
 * Propagate protocol-specific context to HTTP backend ([`28168f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/28168f506763391b51699942a5779288e69a5012))
@@ -350,34 +354,10 @@ Commits since `v3.8.0-beta.4`:
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
-Commits since `166419953`:
+Commits since `166819045`:
 
-* Make it easy to spin up various containers, e.g. metrics qq ([`44fd91d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44fd91d623cf7fa56c4dbb72a3633a2676494d9f))
-* Build Docker image with latest alpha & make it easier next time ([`5efefa7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5efefa730efb807795a85b2189cd744c867f83c0))
-* Enable quorum queue feature flag when runnin e2e metrics tests ([`19719e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/19719e615d6787f7030a75133c29399d608759ee))
-* Update Docker image to latest ([`1121f0e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1121f0e48d020d74b7615006189970deb1bf7b33))
-* Use rabbit master, no need to copy this specific file into the image ([`bfeb4a4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bfeb4a47736635739a859e7c46dedb00d1251e4e))
-* Explain Raft panels & add link to QQ docs ([`59c883a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/59c883a5a3db4a2cf02c9dd29126cc3fa1b50615))
-* Improve Erlang Dist & Overview dashboards based on recent learnings ([`1370d8f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1370d8f3db06eb3784b92f729a7be267d62cf917))
-* Visualise Ra entry commit latency & members with many log entries ([`3c05e3b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3c05e3bb55126a265faff856e50283144de29aac))
-* Build Docker image with latest ra metrics tweaks ([`19b0bc7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/19b0bc795fdef8315b04c6d91c5f34c41bd7aaf6))
-* Enable rabbitmq_top plugin ([`17ea1b6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17ea1b6885024ccee0ac1e446b9d2f02ae1ed77f))
-* Add first version of RabbitMQ Raft metrics ([`e3ccca8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3ccca854e0e3535c93c46ca9bcefa2c2c8a5377))
-* Bump Erlang to latest stable & RabbitMQ to latest alpha ([`08cad8b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08cad8bd3d6809a7e5f58fed1dbf8e8a8b5869c2))
-* Clarify for which alarms publishers get blocked ([`45027f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/45027f22a21e142f15d7fadbf6e5c9ef3c70e348))
-* Improve node naming, standardise the colour pinning regex ([`4f2b7e2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4f2b7e2ffc51facdaf29a266dc73cdb1a42d0d8b))
-* Improve node colour pinning ([`7c00625`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7c006258fb6b2a079f0343afe46f3870d2780ce5))
-* Increase erlang_vm_dist_node_queue_size threshold to 64MB & expand info ([`5d96381`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5d9638122bc4a0b013497e7ab8535315ae338f94))
-* Fix erlang_vm_dist_node_queue_size graph ([`056449f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/056449f20ef22331ebbe4eda724554a494cf4633))
-* Use latest RabbitMQ 3.8.0 alpha release ([`a8b5551`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8b555173c42f9aaad3371f38d1fffc4203ab6ff))
-* Respond to learnings from a LRE PromStack & Erlang Distribution metrics ([`3598810`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3598810d8422c8e41d14d7af6fc96a5b63769337))
-* Add link to Publishers guide from Messages published / s panel ([`eef11e8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eef11e85e500737516fc7c4397d408708f8ccc3d))
-* Update to latest RabbitMQ 3.8 alpha ([`bd5d6b7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bd5d6b7c27a0a5ef86fbdaf0ff24fbc23e38ed15))
-* Update to latest perf-test ([`ebc5d8b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ebc5d8b4b125719269d7720e7e1f8d97987a1d0c))
-* Bump to latest RabbitMQ & PerfTest images ([`57eae07`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57eae0791a8dd4f8a57c0e8f484d1009c2488fd9))
-* Layer on top of latest 3.8.0 alpha ([`9a8ce16`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a8ce1645546f53ddc5e07cf32f1e36843870a83))
-* Re-sync with the official image Dockerfile ([`5aaec6c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5aaec6cdd3ba4349ff63a196df99db65b97d670c))
-* Show legends on process states ([`be6a0aa`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/be6a0aa3b9e16d1579b23a37bcce6708f3e39f54))
+* Do not allow entry commit latency to display below 0 on RabbitMQ Raft ([`74d9e92`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/74d9e92643ef379566a578e14add0cb7b6f61825))
+* Fix messages redelivered critical threshold on RabbitMQ Overview ([`45d7e41`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/45d7e413a6528fcd6c6ef4a3273da613405e8d54))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -533,6 +513,9 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* rabbitmq-mix.mk: Ensure `$HOME` does not come from the command line ([`6821381`](https://github.com/rabbitmq/rabbitmq-server-release/commit/68213819aa4a6738cb1762b6597d211171f6ac9e))
+* packaging/generic-unix: Make tarball suffix configurable ([`678c1d4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/678c1d423e765c5438e637fc387c3a3dff34e0d9))
+* packaging: Set `$HOME` on Make command lines ([`7062ac9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7062ac95126aa0f40eedaffc13dad0d0d0a4e907))
 * packaging: Log Elixir version before compiling ([`4a15ad5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4a15ad52d43d5f80a4bb82afe0da8e615dd0d179))
 * Consider exit code 69 as success again ([`e4bb947`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e4bb947a3e985397d9cd0e84f28000d99820f88d))
 * Update rabbitmq-components.mk ([`20425a8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/20425a856fd83dedfab996636ba5e976909e37a1))
@@ -1780,6 +1763,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* examples/README edits ([`869d098`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/869d09894de33e1d399b6b82ef9f435885f7195c))
+* Wording ([`f7fc522`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f7fc5227e19d85d1e5e7b1448c696823c409a28a))
+* Add docker files, update readme ([`813b3ee`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/813b3eee1e687ef8fcd4bd744cc8f479a5c94cb2))
+* Disable csfr check, update allowed hostname in settings, setup looging ([`64b8f17`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/64b8f17f70ae9752f305375e2c157104ab3d3330))
 * Add Maven wrapper to Spring Boot example ([`30b568a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/30b568acc3b9a3eabb52f6e4cff01b77c6a80254))
 * Add debug interceptor to Spring Boot example ([`4b808f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4b808f5abf070ed1d1f6f227c1341837b3202b23))
 * Propagate protocol-specific context to HTTP backend ([`28168f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/28168f506763391b51699942a5779288e69a5012))
@@ -3166,34 +3153,10 @@ Commits since `v3.7.4`:
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
-Commits since `166419953`:
+Commits since `166819045`:
 
-* Make it easy to spin up various containers, e.g. metrics qq ([`44fd91d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44fd91d623cf7fa56c4dbb72a3633a2676494d9f))
-* Build Docker image with latest alpha & make it easier next time ([`5efefa7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5efefa730efb807795a85b2189cd744c867f83c0))
-* Enable quorum queue feature flag when runnin e2e metrics tests ([`19719e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/19719e615d6787f7030a75133c29399d608759ee))
-* Update Docker image to latest ([`1121f0e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1121f0e48d020d74b7615006189970deb1bf7b33))
-* Use rabbit master, no need to copy this specific file into the image ([`bfeb4a4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bfeb4a47736635739a859e7c46dedb00d1251e4e))
-* Explain Raft panels & add link to QQ docs ([`59c883a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/59c883a5a3db4a2cf02c9dd29126cc3fa1b50615))
-* Improve Erlang Dist & Overview dashboards based on recent learnings ([`1370d8f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1370d8f3db06eb3784b92f729a7be267d62cf917))
-* Visualise Ra entry commit latency & members with many log entries ([`3c05e3b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3c05e3bb55126a265faff856e50283144de29aac))
-* Build Docker image with latest ra metrics tweaks ([`19b0bc7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/19b0bc795fdef8315b04c6d91c5f34c41bd7aaf6))
-* Enable rabbitmq_top plugin ([`17ea1b6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17ea1b6885024ccee0ac1e446b9d2f02ae1ed77f))
-* Add first version of RabbitMQ Raft metrics ([`e3ccca8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3ccca854e0e3535c93c46ca9bcefa2c2c8a5377))
-* Bump Erlang to latest stable & RabbitMQ to latest alpha ([`08cad8b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08cad8bd3d6809a7e5f58fed1dbf8e8a8b5869c2))
-* Clarify for which alarms publishers get blocked ([`45027f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/45027f22a21e142f15d7fadbf6e5c9ef3c70e348))
-* Improve node naming, standardise the colour pinning regex ([`4f2b7e2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4f2b7e2ffc51facdaf29a266dc73cdb1a42d0d8b))
-* Improve node colour pinning ([`7c00625`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7c006258fb6b2a079f0343afe46f3870d2780ce5))
-* Increase erlang_vm_dist_node_queue_size threshold to 64MB & expand info ([`5d96381`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5d9638122bc4a0b013497e7ab8535315ae338f94))
-* Fix erlang_vm_dist_node_queue_size graph ([`056449f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/056449f20ef22331ebbe4eda724554a494cf4633))
-* Use latest RabbitMQ 3.8.0 alpha release ([`a8b5551`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8b555173c42f9aaad3371f38d1fffc4203ab6ff))
-* Respond to learnings from a LRE PromStack & Erlang Distribution metrics ([`3598810`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3598810d8422c8e41d14d7af6fc96a5b63769337))
-* Add link to Publishers guide from Messages published / s panel ([`eef11e8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eef11e85e500737516fc7c4397d408708f8ccc3d))
-* Update to latest RabbitMQ 3.8 alpha ([`bd5d6b7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bd5d6b7c27a0a5ef86fbdaf0ff24fbc23e38ed15))
-* Update to latest perf-test ([`ebc5d8b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ebc5d8b4b125719269d7720e7e1f8d97987a1d0c))
-* Bump to latest RabbitMQ & PerfTest images ([`57eae07`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57eae0791a8dd4f8a57c0e8f484d1009c2488fd9))
-* Layer on top of latest 3.8.0 alpha ([`9a8ce16`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a8ce1645546f53ddc5e07cf32f1e36843870a83))
-* Re-sync with the official image Dockerfile ([`5aaec6c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5aaec6cdd3ba4349ff63a196df99db65b97d670c))
-* Show legends on process states ([`be6a0aa`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/be6a0aa3b9e16d1579b23a37bcce6708f3e39f54))
+* Do not allow entry commit latency to display below 0 on RabbitMQ Raft ([`74d9e92`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/74d9e92643ef379566a578e14add0cb7b6f61825))
+* Fix messages redelivered critical threshold on RabbitMQ Overview ([`45d7e41`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/45d7e413a6528fcd6c6ef4a3273da613405e8d54))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -4014,6 +3977,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* rabbitmq-mix.mk: Ensure `$HOME` does not come from the command line ([`6821381`](https://github.com/rabbitmq/rabbitmq-server-release/commit/68213819aa4a6738cb1762b6597d211171f6ac9e))
+* packaging/generic-unix: Make tarball suffix configurable ([`678c1d4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/678c1d423e765c5438e637fc387c3a3dff34e0d9))
+* packaging: Set `$HOME` on Make command lines ([`7062ac9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7062ac95126aa0f40eedaffc13dad0d0d0a4e907))
 * packaging: Log Elixir version before compiling ([`4a15ad5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4a15ad52d43d5f80a4bb82afe0da8e615dd0d179))
 * Consider exit code 69 as success again ([`e4bb947`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e4bb947a3e985397d9cd0e84f28000d99820f88d))
 * Update rabbitmq-components.mk ([`20425a8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/20425a856fd83dedfab996636ba5e976909e37a1))
