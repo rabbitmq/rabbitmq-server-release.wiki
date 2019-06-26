@@ -352,6 +352,8 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `166419953`:
 
+* Make it easy to spin up various containers, e.g. metrics qq ([`44fd91d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44fd91d623cf7fa56c4dbb72a3633a2676494d9f))
+* Build Docker image with latest alpha & make it easier next time ([`5efefa7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5efefa730efb807795a85b2189cd744c867f83c0))
 * Enable quorum queue feature flag when runnin e2e metrics tests ([`19719e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/19719e615d6787f7030a75133c29399d608759ee))
 * Update Docker image to latest ([`1121f0e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1121f0e48d020d74b7615006189970deb1bf7b33))
 * Use rabbit master, no need to copy this specific file into the image ([`bfeb4a4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bfeb4a47736635739a859e7c46dedb00d1251e4e))
@@ -3166,6 +3168,8 @@ Commits since `v3.7.4`:
 
 Commits since `166419953`:
 
+* Make it easy to spin up various containers, e.g. metrics qq ([`44fd91d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44fd91d623cf7fa56c4dbb72a3633a2676494d9f))
+* Build Docker image with latest alpha & make it easier next time ([`5efefa7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5efefa730efb807795a85b2189cd744c867f83c0))
 * Enable quorum queue feature flag when runnin e2e metrics tests ([`19719e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/19719e615d6787f7030a75133c29399d608759ee))
 * Update Docker image to latest ([`1121f0e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1121f0e48d020d74b7615006189970deb1bf7b33))
 * Use rabbit master, no need to copy this specific file into the image ([`bfeb4a4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bfeb4a47736635739a859e7c46dedb00d1251e4e))
