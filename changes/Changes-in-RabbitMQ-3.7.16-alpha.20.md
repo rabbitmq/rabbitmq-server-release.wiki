@@ -16,6 +16,9 @@ Commits since `v3.7.16-rc.3`:
 
 Commits since `v3.7.16-rc.3`:
 
+* rabbitmq-mix.mk: Ensure `$HOME` does not come from the command line ([`74058bb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/74058bbbe7d6088a8ca1c8f86f2931ddb8ff6f29))
+* packaging/generic-unix: Make tarball suffix configurable ([`a8496ac`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a8496ac401e0eae579d9b43c88950bd9b7af3705))
+* packaging: Set `$HOME` on Make command lines ([`058348d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/058348dc0e9eb1abf7319164339346d583d444b1))
 * packaging: Log Elixir version before compiling ([`76bae9f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/76bae9f8eabf3c34d09acb64e336ede2d80087af))
 * Add package changelog entries for 3.7.16-beta.1 ([`f59673d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f59673da5eb324c8a20bfa11909f366a7b59c67a))
 
@@ -88,6 +91,9 @@ Commits since `v3.7.15`:
 
 Commits since `v3.7.15`:
 
+* rabbitmq-mix.mk: Ensure `$HOME` does not come from the command line ([`74058bb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/74058bbbe7d6088a8ca1c8f86f2931ddb8ff6f29))
+* packaging/generic-unix: Make tarball suffix configurable ([`a8496ac`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a8496ac401e0eae579d9b43c88950bd9b7af3705))
+* packaging: Set `$HOME` on Make command lines ([`058348d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/058348dc0e9eb1abf7319164339346d583d444b1))
 * packaging: Log Elixir version before compiling ([`76bae9f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/76bae9f8eabf3c34d09acb64e336ede2d80087af))
 * Add package changelog entries for 3.7.16-beta.1 ([`f59673d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f59673da5eb324c8a20bfa11909f366a7b59c67a))
 * Add package changelog entries for 3.7.16-rc.3 ([`e3806f1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e3806f14bfdb04881ca74f5cfd86f949113bb9f1))
