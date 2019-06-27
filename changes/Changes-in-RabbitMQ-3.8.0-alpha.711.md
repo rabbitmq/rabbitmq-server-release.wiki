@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.4`:
 
+* rabbitmq-mix.mk: Moved to rabbitmq-server-release ([`5ab267b`](https://github.com/rabbitmq/rabbitmq-common/commit/5ab267bc18ab7e23b2cb56e895a3d56042b6ffe6))
 * rabbitmq-*test.mk: Fix latest regressions on our side w.r.t *-on-concourse ([`eb2ffde`](https://github.com/rabbitmq/rabbitmq-common/commit/eb2ffde1b7153c420153e7041d402992799045f3))
 * Make default worker pool size configurable ([`8b5c232`](https://github.com/rabbitmq/rabbitmq-common/commit/8b5c2326c84a669d45f9d6309d27368f6e5e2f54))
 * New Lager sink for Shovel ([`a6973f8`](https://github.com/rabbitmq/rabbitmq-common/commit/a6973f81b7edac813876e28bf6a4ab0e17b80692))
@@ -531,6 +532,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-mix.mk: Moved to rabbitmq-server-release ([`5ab267b`](https://github.com/rabbitmq/rabbitmq-common/commit/5ab267bc18ab7e23b2cb56e895a3d56042b6ffe6))
 * rabbitmq-*test.mk: Fix latest regressions on our side w.r.t *-on-concourse ([`eb2ffde`](https://github.com/rabbitmq/rabbitmq-common/commit/eb2ffde1b7153c420153e7041d402992799045f3))
 * Make default worker pool size configurable ([`8b5c232`](https://github.com/rabbitmq/rabbitmq-common/commit/8b5c2326c84a669d45f9d6309d27368f6e5e2f54))
 * New Lager sink for Shovel ([`a6973f8`](https://github.com/rabbitmq/rabbitmq-common/commit/a6973f81b7edac813876e28bf6a4ab0e17b80692))
