@@ -4,6 +4,7 @@
 
 Commits since `v3.7.16-rc.3`:
 
+* rabbitmq-mix.mk: Moved to rabbitmq-server-release ([`845049e`](https://github.com/rabbitmq/rabbitmq-common/commit/845049e57302b72eb07857c441a1dca5432983de))
 * rabbitmq-*test.mk: Fix latest regressions on our side w.r.t *-on-concourse ([`a3a809f`](https://github.com/rabbitmq/rabbitmq-common/commit/a3a809f3861aec3f0ae8d4dbab5adf3e866280c1))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
@@ -11,6 +12,12 @@ Commits since `v3.7.16-rc.3`:
 Commits since `v3.7.16-rc.3`:
 
 * fix cleanup of exclusive queues in case of restart or partition ([`8cc35f639`](https://github.com/rabbitmq/rabbitmq-server/commit/8cc35f639aacb39f2372df67d336bdcf74ca0ef6))
+
+## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
+
+Commits since `v3.7.16-rc.3`:
+
+* Merge branch 'd21d3q-master' ([`77adb24`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/77adb241f6a50f2b28c86e6c335a3d3d07633092))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
@@ -28,6 +35,7 @@ Commits since `v3.7.16-rc.3`:
 
 Commits since `v3.7.15`:
 
+* rabbitmq-mix.mk: Moved to rabbitmq-server-release ([`845049e`](https://github.com/rabbitmq/rabbitmq-common/commit/845049e57302b72eb07857c441a1dca5432983de))
 * rabbitmq-*test.mk: Fix latest regressions on our side w.r.t *-on-concourse ([`a3a809f`](https://github.com/rabbitmq/rabbitmq-common/commit/a3a809f3861aec3f0ae8d4dbab5adf3e866280c1))
 * Merge pull request #329 from rabbitmq/rabbitmq-server-2030 ([`629d808`](https://github.com/rabbitmq/rabbitmq-common/commit/629d8082909e3cc98bd7b19534bf592f45ae3c84))
 * Merge pull request #328 from rabbitmq/rabbitmq-shovel-60 ([`34e48f9`](https://github.com/rabbitmq/rabbitmq-common/commit/34e48f9b2dcbc14feebd75e3f8a76023fb5ff0b4))
@@ -51,6 +59,7 @@ Commits since `v3.7.15`:
 
 Commits since `v3.7.15`:
 
+* Merge branch 'd21d3q-master' ([`77adb24`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/77adb241f6a50f2b28c86e6c335a3d3d07633092))
 * Update error message in the assertion ([`e17ad0a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e17ad0a210ad3fb219591e8b45a8fe2f032224dc))
 * Error message wording ([`3036c49`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3036c49f43076aa0efdfbfe8970024ccfec19a83))
 * Merge pull request #91 from mentels/do-not-error-on-deny-from-http-server ([`d2d1a45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d2d1a4520900718e3c9a4df9df6ca4221c90acfd))
