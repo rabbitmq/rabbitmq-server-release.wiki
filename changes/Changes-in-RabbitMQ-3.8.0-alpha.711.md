@@ -514,6 +514,9 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* rabbitmq-mix.mk: Still set `$HOME` in addition to `$MIX_HOME` ([`6252d33`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6252d333177b33ac5311325cff82604328668a38))
+* rabbitmq-mix.mk: Set `$MIX_HOME` instead of `$HOME` ([`c45cd8f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c45cd8fd747e0185a9f8ec25bb22730a0328ad84))
+* packaging: Set `$XDG_*_HOME` variables on Make command lines ([`b206b3e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b206b3e4b66d8a19d839fb9db7c216a0d3c36b26))
 * rabbitmq-mix.mk: Ensure `$HOME` does not come from the command line ([`6821381`](https://github.com/rabbitmq/rabbitmq-server-release/commit/68213819aa4a6738cb1762b6597d211171f6ac9e))
 * packaging/generic-unix: Make tarball suffix configurable ([`678c1d4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/678c1d423e765c5438e637fc387c3a3dff34e0d9))
 * packaging: Set `$HOME` on Make command lines ([`7062ac9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7062ac95126aa0f40eedaffc13dad0d0d0a4e907))
@@ -3979,6 +3982,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* rabbitmq-mix.mk: Still set `$HOME` in addition to `$MIX_HOME` ([`6252d33`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6252d333177b33ac5311325cff82604328668a38))
+* rabbitmq-mix.mk: Set `$MIX_HOME` instead of `$HOME` ([`c45cd8f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c45cd8fd747e0185a9f8ec25bb22730a0328ad84))
+* packaging: Set `$XDG_*_HOME` variables on Make command lines ([`b206b3e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b206b3e4b66d8a19d839fb9db7c216a0d3c36b26))
 * rabbitmq-mix.mk: Ensure `$HOME` does not come from the command line ([`6821381`](https://github.com/rabbitmq/rabbitmq-server-release/commit/68213819aa4a6738cb1762b6597d211171f6ac9e))
 * packaging/generic-unix: Make tarball suffix configurable ([`678c1d4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/678c1d423e765c5438e637fc387c3a3dff34e0d9))
 * packaging: Set `$HOME` on Make command lines ([`7062ac9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7062ac95126aa0f40eedaffc13dad0d0d0a4e907))
