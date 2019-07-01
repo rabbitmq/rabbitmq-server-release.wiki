@@ -454,6 +454,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Add github templates ([`0e7fc36`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0e7fc364c35ae2d64d4215d8e822f98fcc9b0378))
 * Update rabbitmq-components.mk ([`d3852f6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d3852f6815caee25f722f7391fbf718e0bf851b3))
 * Update erlang.mk ([`6c266eb`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6c266eb489554e2477c81ab60ec28ead61395e58))
 * Update rabbitmq-components.mk ([`6e8cd22`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6e8cd223789d909f6dc3e11ba8316d428f0dcd8b))
@@ -3464,6 +3465,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add github templates ([`0e7fc36`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0e7fc364c35ae2d64d4215d8e822f98fcc9b0378))
 * Update rabbitmq-components.mk ([`d3852f6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d3852f6815caee25f722f7391fbf718e0bf851b3))
 * Update erlang.mk ([`6c266eb`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6c266eb489554e2477c81ab60ec28ead61395e58))
 * Update rabbitmq-components.mk ([`6e8cd22`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6e8cd223789d909f6dc3e11ba8316d428f0dcd8b))
