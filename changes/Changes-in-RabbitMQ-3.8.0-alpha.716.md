@@ -368,6 +368,8 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Check rval ([`77e3419`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/77e3419be4c63dab8f4005c9f28f6105078caeb8))
+* Revert "Remove forced event refresh" ([`0fcadfd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0fcadfddebbd69de204e0f1c94661c570bea28cf))
 * Update rabbitmq-components.mk ([`e6be854`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e6be85419f40ca71414f250af54afc17a450e58c))
 * Update erlang.mk ([`36f1604`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/36f16046cbd5e8af00e159d1021dc0f4d2f5570c))
 * Update rabbitmq-components.mk ([`a43ec69`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a43ec6945c8f2a02b00607cfc84003d3428be7fe))
@@ -2921,6 +2923,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Check rval ([`77e3419`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/77e3419be4c63dab8f4005c9f28f6105078caeb8))
+* Revert "Remove forced event refresh" ([`0fcadfd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0fcadfddebbd69de204e0f1c94661c570bea28cf))
 * Update rabbitmq-components.mk ([`e6be854`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e6be85419f40ca71414f250af54afc17a450e58c))
 * Update erlang.mk ([`36f1604`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/36f16046cbd5e8af00e159d1021dc0f4d2f5570c))
 * Update rabbitmq-components.mk ([`a43ec69`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a43ec6945c8f2a02b00607cfc84003d3428be7fe))
