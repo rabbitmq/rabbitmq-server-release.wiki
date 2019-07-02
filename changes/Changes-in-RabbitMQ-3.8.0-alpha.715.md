@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.4`:
 
+* rabbitmq-dist.mk: Don't assume the plugin lives in `$(DEPS_DIR)` ([`2ad2730`](https://github.com/rabbitmq/rabbitmq-common/commit/2ad27302dd6c6b89eb489d15301b3acd4addb08c))
 * rabbitmq-dist.mk: Exclude `ebin/dep_built` from the files to distribute in plugins ([`b7a77ad`](https://github.com/rabbitmq/rabbitmq-common/commit/b7a77ad0226d7b89a0f0d05a6e1abd0b5d583c25))
 * Update erlang.mk ([`64f2407`](https://github.com/rabbitmq/rabbitmq-common/commit/64f24073046e468e6650b6b54f6c1dd826a39cc5))
 * rabbitmq-components.mk: Force rebuild of all RabbitMQ components ([`35bd9a1`](https://github.com/rabbitmq/rabbitmq-common/commit/35bd9a1e464f58eac48a98b61115425d9bf9d60e))
@@ -380,6 +381,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Group policy parameters by queue type ([`7296618c`](https://github.com/rabbitmq/rabbitmq-management/commit/7296618cbd8f2e332a6475546c7f648723b32a4c))
 * Update rabbitmq-components.mk ([`2432b043`](https://github.com/rabbitmq/rabbitmq-management/commit/2432b04341d6ff1d7bf7885efdb78ab83081b40d))
 * Update erlang.mk ([`20a6058e`](https://github.com/rabbitmq/rabbitmq-management/commit/20a6058e68cf397680b6129560228ccdaecf1043))
 * Prefer assertMatch over pattern matching for better failure reporting ([`797464c1`](https://github.com/rabbitmq/rabbitmq-management/commit/797464c1480b6808a1532a8d90c729e250a06fbc))
@@ -618,6 +620,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-dist.mk: Don't assume the plugin lives in `$(DEPS_DIR)` ([`2ad2730`](https://github.com/rabbitmq/rabbitmq-common/commit/2ad27302dd6c6b89eb489d15301b3acd4addb08c))
 * rabbitmq-dist.mk: Exclude `ebin/dep_built` from the files to distribute in plugins ([`b7a77ad`](https://github.com/rabbitmq/rabbitmq-common/commit/b7a77ad0226d7b89a0f0d05a6e1abd0b5d583c25))
 * Update erlang.mk ([`64f2407`](https://github.com/rabbitmq/rabbitmq-common/commit/64f24073046e468e6650b6b54f6c1dd826a39cc5))
 * rabbitmq-components.mk: Force rebuild of all RabbitMQ components ([`35bd9a1`](https://github.com/rabbitmq/rabbitmq-common/commit/35bd9a1e464f58eac48a98b61115425d9bf9d60e))
@@ -3007,6 +3010,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Group policy parameters by queue type ([`7296618c`](https://github.com/rabbitmq/rabbitmq-management/commit/7296618cbd8f2e332a6475546c7f648723b32a4c))
 * Update rabbitmq-components.mk ([`2432b043`](https://github.com/rabbitmq/rabbitmq-management/commit/2432b04341d6ff1d7bf7885efdb78ab83081b40d))
 * Update erlang.mk ([`20a6058e`](https://github.com/rabbitmq/rabbitmq-management/commit/20a6058e68cf397680b6129560228ccdaecf1043))
 * Prefer assertMatch over pattern matching for better failure reporting ([`797464c1`](https://github.com/rabbitmq/rabbitmq-management/commit/797464c1480b6808a1532a8d90c729e250a06fbc))
