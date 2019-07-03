@@ -19,6 +19,12 @@ Commits since `v3.7.16-rc.3`:
 
 * Merge branch 'd21d3q-master' ([`77adb24`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/77adb241f6a50f2b28c86e6c335a3d3d07633092))
 
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.16-rc.3`:
+
+* Merge pull request #81 from rabbitmq/pt-166962656-stats-failure-38-lre ([`3346534`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3346534c5f03c34bc2534350b727ad8dcabf6a4d))
+
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
 Commits since `v3.7.16-rc.3`:
@@ -78,6 +84,12 @@ Commits since `v3.7.15`:
 Commits since `v3.7.15`:
 
 * Merge pull request #72 from rabbitmq/rabbitmq-trust-store-69 ([`16a3d00`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/16a3d00e215caa738f2d39524169e19217ace7cb))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #81 from rabbitmq/pt-166962656-stats-failure-38-lre ([`3346534`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3346534c5f03c34bc2534350b727ad8dcabf6a4d))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
