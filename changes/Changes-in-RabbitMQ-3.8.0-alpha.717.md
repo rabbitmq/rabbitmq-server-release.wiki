@@ -24,6 +24,8 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* channel_source_SUITE: Wait for server channel ([`43037ce03`](https://github.com/rabbitmq/rabbitmq-server/commit/43037ce03d38a32d144ac3abe3d114ab938e5a0f))
+* Remove deprecation of force_event_refresh message ([`7ed021162`](https://github.com/rabbitmq/rabbitmq-server/commit/7ed0211621bc100b7a6c04a17dbcb3edce1b1b69))
 * Update rabbitmq-components.mk ([`580896422`](https://github.com/rabbitmq/rabbitmq-server/commit/580896422de202857ab039e64c0cc7fcd5916c9c))
 * Update erlang.mk ([`c6cfb808f`](https://github.com/rabbitmq/rabbitmq-server/commit/c6cfb808fc23a3eacb2d973e60454be167488d18))
 * Set ra wal_max_size_bytes default if not set ([`4e0211db3`](https://github.com/rabbitmq/rabbitmq-server/commit/4e0211db31e04330960b19903b1b23c2507f52b5))
@@ -835,6 +837,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* channel_source_SUITE: Wait for server channel ([`43037ce03`](https://github.com/rabbitmq/rabbitmq-server/commit/43037ce03d38a32d144ac3abe3d114ab938e5a0f))
+* Remove deprecation of force_event_refresh message ([`7ed021162`](https://github.com/rabbitmq/rabbitmq-server/commit/7ed0211621bc100b7a6c04a17dbcb3edce1b1b69))
 * Update rabbitmq-components.mk ([`580896422`](https://github.com/rabbitmq/rabbitmq-server/commit/580896422de202857ab039e64c0cc7fcd5916c9c))
 * Update erlang.mk ([`c6cfb808f`](https://github.com/rabbitmq/rabbitmq-server/commit/c6cfb808fc23a3eacb2d973e60454be167488d18))
 * Set ra wal_max_size_bytes default if not set ([`4e0211db3`](https://github.com/rabbitmq/rabbitmq-server/commit/4e0211db31e04330960b19903b1b23c2507f52b5))
