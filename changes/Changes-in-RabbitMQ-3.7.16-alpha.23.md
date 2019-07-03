@@ -11,6 +11,8 @@ Commits since `v3.7.16-rc.3`:
 
 Commits since `v3.7.16-rc.3`:
 
+* fixup ([`21da95af9`](https://github.com/rabbitmq/rabbitmq-server/commit/21da95af9894159d9be44141cfaea4733bada7f5))
+* Merge pull request #2049 from rabbitmq/pt-166962656-stats-failure-38-lre ([`e4bac3a81`](https://github.com/rabbitmq/rabbitmq-server/commit/e4bac3a819e7f1b969388bb33a45dac258876296))
 * fix cleanup of exclusive queues in case of restart or partition ([`8cc35f639`](https://github.com/rabbitmq/rabbitmq-server/commit/8cc35f639aacb39f2372df67d336bdcf74ca0ef6))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
@@ -53,6 +55,8 @@ Commits since `v3.7.15`:
 
 Commits since `v3.7.15`:
 
+* fixup ([`21da95af9`](https://github.com/rabbitmq/rabbitmq-server/commit/21da95af9894159d9be44141cfaea4733bada7f5))
+* Merge pull request #2049 from rabbitmq/pt-166962656-stats-failure-38-lre ([`e4bac3a81`](https://github.com/rabbitmq/rabbitmq-server/commit/e4bac3a819e7f1b969388bb33a45dac258876296))
 * fix cleanup of exclusive queues in case of restart or partition ([`8cc35f639`](https://github.com/rabbitmq/rabbitmq-server/commit/8cc35f639aacb39f2372df67d336bdcf74ca0ef6))
 * Replace spaces by underscores when forging module name ([`5316f7659`](https://github.com/rabbitmq/rabbitmq-server/commit/5316f765907a7db8724a632f02872c6a92e6ede7))
 * Merge pull request #1982 from rabbitmq/rabbitmq_prelaunch_ipv6 ([`f3de582a9`](https://github.com/rabbitmq/rabbitmq-server/commit/f3de582a935d686ce9610c8a0103761dd2c57a1a))
