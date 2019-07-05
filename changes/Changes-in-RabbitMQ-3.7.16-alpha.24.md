@@ -11,6 +11,7 @@ Commits since `v3.7.16-rc.3`:
 
 Commits since `v3.7.16-rc.3`:
 
+* channel_source_SUITE: Wait for server channel ([`a1a904a3f`](https://github.com/rabbitmq/rabbitmq-server/commit/a1a904a3f435b1f26e6e08795d0da8cf79f7ac60))
 * fixup ([`21da95af9`](https://github.com/rabbitmq/rabbitmq-server/commit/21da95af9894159d9be44141cfaea4733bada7f5))
 * Merge pull request #2049 from rabbitmq/pt-166962656-stats-failure-38-lre ([`e4bac3a81`](https://github.com/rabbitmq/rabbitmq-server/commit/e4bac3a819e7f1b969388bb33a45dac258876296))
 * fix cleanup of exclusive queues in case of restart or partition ([`8cc35f639`](https://github.com/rabbitmq/rabbitmq-server/commit/8cc35f639aacb39f2372df67d336bdcf74ca0ef6))
@@ -55,6 +56,7 @@ Commits since `v3.7.15`:
 
 Commits since `v3.7.15`:
 
+* channel_source_SUITE: Wait for server channel ([`a1a904a3f`](https://github.com/rabbitmq/rabbitmq-server/commit/a1a904a3f435b1f26e6e08795d0da8cf79f7ac60))
 * fixup ([`21da95af9`](https://github.com/rabbitmq/rabbitmq-server/commit/21da95af9894159d9be44141cfaea4733bada7f5))
 * Merge pull request #2049 from rabbitmq/pt-166962656-stats-failure-38-lre ([`e4bac3a81`](https://github.com/rabbitmq/rabbitmq-server/commit/e4bac3a819e7f1b969388bb33a45dac258876296))
 * fix cleanup of exclusive queues in case of restart or partition ([`8cc35f639`](https://github.com/rabbitmq/rabbitmq-server/commit/8cc35f639aacb39f2372df67d336bdcf74ca0ef6))
