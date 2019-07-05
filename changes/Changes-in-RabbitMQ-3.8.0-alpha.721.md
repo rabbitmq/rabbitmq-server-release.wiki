@@ -111,6 +111,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Adapt to rabbit_authz_backend interface changes in rabbitmq/rabbitmq-auth-backend-oauth2#28. ([`9c2715c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9c2715c1a47908ff68b7b2e665c3aa93e6436f60))
 * Update rabbitmq-components.mk ([`2fd359a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2fd359ac24436e9b87a548a94bb898881ec2088f))
 * Update erlang.mk ([`3586f67`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3586f679709c66794962ff6b4af7dbcdc0d9252a))
 * Propagate protocol-specific context ([`78fb738`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/78fb738d138147cb0ae4ae43de4d143f4a9de947))
@@ -126,6 +127,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Adapt to rabbit_authz_backend interface changes ([`7e8ef4f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7e8ef4feaa79f025d5402a873f4f4dab85d539bd))
 * Update rabbitmq-components.mk ([`f82e3e5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f82e3e5c12ac152fc25b3d5b57995d2290f20dbb))
 * Update erlang.mk ([`50a95e4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/50a95e4194b63866333b1e93d63fbb27bc268dda))
 * examples/README edits ([`869d098`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/869d09894de33e1d399b6b82ef9f435885f7195c))
@@ -151,6 +153,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Adapt to rabbit_authz_backend interface changes in rabbitmq/rabbitmq-auth-backend-oauth2#28. ([`24aba14`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/24aba147ce47852720710f7478f736b1f198532f))
 * Update rabbitmq-components.mk ([`17a45f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/17a45f22a6be85437835c1edbb2aefa44be4b8d7))
 * Update erlang.mk ([`3dd3d01`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3dd3d01a05db5c6843ba30e9623335696ffe95bf))
 * Propagate protocol-specific context ([`2e02a33`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2e02a33128e6af142792fd4d48040857a6f8a02a))
@@ -231,6 +234,8 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Return false here as this module does not provide an update_state/2 ([`71bd110`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/71bd11096bab19549e0348aebb2733079685b813))
+* Add state_can_expire/0 to mock authn/authz backend ([`49aca71`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/49aca71a12e1fda96be57ecb75c5547d335ecb85))
 * Update rabbitmq-components.mk ([`0d1ac22`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d1ac228403c202d17fb0c5f54444ab41c5dd76e))
 * Update erlang.mk ([`11c74eb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/11c74ebdf55337d80ca514d58d3e23195169e9bb))
 * Java testsuite: Use a third RabbitMQ node for the cluster-wide client ID tracking test ([`6f07c53`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6f07c5342f27369970ad208c558a2e72af51ae5a))
@@ -1806,6 +1811,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Adapt to rabbit_authz_backend interface changes in rabbitmq/rabbitmq-auth-backend-oauth2#28. ([`9c2715c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9c2715c1a47908ff68b7b2e665c3aa93e6436f60))
 * Update rabbitmq-components.mk ([`2fd359a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2fd359ac24436e9b87a548a94bb898881ec2088f))
 * Update erlang.mk ([`3586f67`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3586f679709c66794962ff6b4af7dbcdc0d9252a))
 * Propagate protocol-specific context ([`78fb738`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/78fb738d138147cb0ae4ae43de4d143f4a9de947))
@@ -1873,6 +1879,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Adapt to rabbit_authz_backend interface changes ([`7e8ef4f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7e8ef4feaa79f025d5402a873f4f4dab85d539bd))
 * Update rabbitmq-components.mk ([`f82e3e5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f82e3e5c12ac152fc25b3d5b57995d2290f20dbb))
 * Update erlang.mk ([`50a95e4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/50a95e4194b63866333b1e93d63fbb27bc268dda))
 * examples/README edits ([`869d098`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/869d09894de33e1d399b6b82ef9f435885f7195c))
@@ -1977,6 +1984,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Adapt to rabbit_authz_backend interface changes in rabbitmq/rabbitmq-auth-backend-oauth2#28. ([`24aba14`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/24aba147ce47852720710f7478f736b1f198532f))
 * Update rabbitmq-components.mk ([`17a45f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/17a45f22a6be85437835c1edbb2aefa44be4b8d7))
 * Update erlang.mk ([`3dd3d01`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3dd3d01a05db5c6843ba30e9623335696ffe95bf))
 * Propagate protocol-specific context ([`2e02a33`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2e02a33128e6af142792fd4d48040857a6f8a02a))
@@ -2396,6 +2404,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Return false here as this module does not provide an update_state/2 ([`71bd110`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/71bd11096bab19549e0348aebb2733079685b813))
+* Add state_can_expire/0 to mock authn/authz backend ([`49aca71`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/49aca71a12e1fda96be57ecb75c5547d335ecb85))
 * Update rabbitmq-components.mk ([`0d1ac22`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d1ac228403c202d17fb0c5f54444ab41c5dd76e))
 * Update erlang.mk ([`11c74eb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/11c74ebdf55337d80ca514d58d3e23195169e9bb))
 * Java testsuite: Use a third RabbitMQ node for the cluster-wide client ID tracking test ([`6f07c53`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6f07c5342f27369970ad208c558a2e72af51ae5a))
