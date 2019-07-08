@@ -1,0 +1,129 @@
+# Changes since RabbitMQ 3.7.16
+
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.16`:
+
+* rabbitmq-run.mk: Set `$LEAVE_PLUGINS_DISABLED` to start broker without plugins ([`6e363c0`](https://github.com/rabbitmq/rabbitmq-common/commit/6e363c084808bf0f5b9d6affd247734d659ddad8))
+* rabbitmq-run.mk: Allow to set `$RABBITMQ_PLUGINS_DIR` when starting a broker ([`3186a99`](https://github.com/rabbitmq/rabbitmq-common/commit/3186a99680b9cb80f4c01c17ab4df4533d8fa0f9))
+* rabbitmq-run.mk: Log debug messages when using `make run-broker` ([`1db38ad`](https://github.com/rabbitmq/rabbitmq-common/commit/1db38adb398de5d02dd4794775632f48979d1b5e))
+* rabbitmq-run.mk: Configure `$RABBITMQ_FEATURE_FLAGS` ([`4c9066a`](https://github.com/rabbitmq/rabbitmq-common/commit/4c9066a8a3089adefec5f2be91c0963551b79030))
+* rabbit_misc: Consider 3.7.x and 3.8.x+ compatible ([`9871b99`](https://github.com/rabbitmq/rabbitmq-common/commit/9871b99492191585237e95e3ee5b11c626be241a))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.16`:
+
+* amqqueue: Backport the new amqqueue API from v3.8.x ([`4a0a77f8b`](https://github.com/rabbitmq/rabbitmq-server/commit/4a0a77f8b8739d5b54a9ede75ea6d0bed787aaf1))
+* rabbit_feature_flags: Make it compatible with Erlang 20.x ([`f56847a2b`](https://github.com/rabbitmq/rabbitmq-server/commit/f56847a2bcab762b53a286741b08eceafa2c43a1))
+* feature_flags_SUITE: Bump testcase timeout to 10 minutes ([`53da7ecb6`](https://github.com/rabbitmq/rabbitmq-server/commit/53da7ecb6c4b0fd38b695d303de6e76920983ac9))
+* rabbit_feature_flags: Export initialize_registry/1 for the testsuite ([`8cfafe81a`](https://github.com/rabbitmq/rabbitmq-server/commit/8cfafe81a613d29ef5a6eda318b92ca0db3ec273))
+* feature_flags_SUITE: Do not depend on the `quorum_queue` feature flag ([`e1c28807f`](https://github.com/rabbitmq/rabbitmq-server/commit/e1c28807f4812ceef43e05ae852c40541784786b))
+* rabbit_ff_registry: Use erlang:get/2 to hide the hard-coded `false` value ([`9f137851d`](https://github.com/rabbitmq/rabbitmq-server/commit/9f137851d56d147fe2b698cd6f00c9ba0cb043d7))
+* rabbit_ff_extra: Use stdout_formatter to display `info()` table ([`aaea8af20`](https://github.com/rabbitmq/rabbitmq-server/commit/aaea8af20a9b7ef7e82316661fc56bdde4ebb918))
+* Feature flags: Handle plugins' feature flags only present on some nodes ([`a22ddae01`](https://github.com/rabbitmq/rabbitmq-server/commit/a22ddae01ac1126195306769c771931ca988efaf))
+* rabbit_ff_extra: Honor the `UseColors` flag ([`24eae7f68`](https://github.com/rabbitmq/rabbitmq-server/commit/24eae7f68fd24ad81cb2022178a5c2bc564d237c))
+* Makefile: Add `feature_flags_SUITE` to the slow testsuites ([`9d80d2461`](https://github.com/rabbitmq/rabbitmq-server/commit/9d80d24617e43259548064caa684eafbbd874f7c))
+* unit_SUITE: Set the `feature_flags_file` app parameter ([`b0cab7bb2`](https://github.com/rabbitmq/rabbitmq-server/commit/b0cab7bb254180a714c7ec30b44f0541818a20e4))
+* rabbit_feature_flags: Require the `feature_flags_file` app parameter ([`4a40f30e3`](https://github.com/rabbitmq/rabbitmq-server/commit/4a40f30e352d9bd9277d89290a220efc6a5a12eb))
+* rabbit: Load plugins and init feature flags before we check cluster consistency ([`e9ddd0ef2`](https://github.com/rabbitmq/rabbitmq-server/commit/e9ddd0ef27a6529e12bd184b0cd1aeecf6f0fdf1))
+* rabbit_plugins: Use `rabbit_misc:strict_version_minor_equivalent()` to check compatibility ([`5ca01481b`](https://github.com/rabbitmq/rabbitmq-server/commit/5ca01481b74de655aa0d83ee57263adf3d9bf976))
+* New "Feature flags" subsystem to ease upgrades with breaking changes ([`fba523fa8`](https://github.com/rabbitmq/rabbitmq-server/commit/fba523fa8ca22fc04a20b98392ac94deceafb4b9))
+
+## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
+
+Commits since `v3.7.16-rc.3`:
+
+* Merge branch 'd21d3q-master' ([`77adb24`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/77adb241f6a50f2b28c86e6c335a3d3d07633092))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.16-rc.3`:
+
+* Merge pull request #81 from rabbitmq/pt-166962656-stats-failure-38-lre ([`3346534`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3346534c5f03c34bc2534350b727ad8dcabf6a4d))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.16`:
+
+* feature-flags.ejs: Center `Enable`button in the column ([`0c3d0b44`](https://github.com/rabbitmq/rabbitmq-management/commit/0c3d0b447f7012e31d10e254571fb7a8c0f6690d))
+* Add a new admin panel to list and enable feature flags ([`e0dc1139`](https://github.com/rabbitmq/rabbitmq-management/commit/e0dc11394758db9daf5b2e8a80afba2d3e4a287c))
+
+# Changes since RabbitMQ 3.7.16
+
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.16`:
+
+* rabbitmq-run.mk: Set `$LEAVE_PLUGINS_DISABLED` to start broker without plugins ([`6e363c0`](https://github.com/rabbitmq/rabbitmq-common/commit/6e363c084808bf0f5b9d6affd247734d659ddad8))
+* rabbitmq-run.mk: Allow to set `$RABBITMQ_PLUGINS_DIR` when starting a broker ([`3186a99`](https://github.com/rabbitmq/rabbitmq-common/commit/3186a99680b9cb80f4c01c17ab4df4533d8fa0f9))
+* rabbitmq-run.mk: Log debug messages when using `make run-broker` ([`1db38ad`](https://github.com/rabbitmq/rabbitmq-common/commit/1db38adb398de5d02dd4794775632f48979d1b5e))
+* rabbitmq-run.mk: Configure `$RABBITMQ_FEATURE_FLAGS` ([`4c9066a`](https://github.com/rabbitmq/rabbitmq-common/commit/4c9066a8a3089adefec5f2be91c0963551b79030))
+* rabbit_misc: Consider 3.7.x and 3.8.x+ compatible ([`9871b99`](https://github.com/rabbitmq/rabbitmq-common/commit/9871b99492191585237e95e3ee5b11c626be241a))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.16`:
+
+* amqqueue: Backport the new amqqueue API from v3.8.x ([`4a0a77f8b`](https://github.com/rabbitmq/rabbitmq-server/commit/4a0a77f8b8739d5b54a9ede75ea6d0bed787aaf1))
+* rabbit_feature_flags: Make it compatible with Erlang 20.x ([`f56847a2b`](https://github.com/rabbitmq/rabbitmq-server/commit/f56847a2bcab762b53a286741b08eceafa2c43a1))
+* feature_flags_SUITE: Bump testcase timeout to 10 minutes ([`53da7ecb6`](https://github.com/rabbitmq/rabbitmq-server/commit/53da7ecb6c4b0fd38b695d303de6e76920983ac9))
+* rabbit_feature_flags: Export initialize_registry/1 for the testsuite ([`8cfafe81a`](https://github.com/rabbitmq/rabbitmq-server/commit/8cfafe81a613d29ef5a6eda318b92ca0db3ec273))
+* feature_flags_SUITE: Do not depend on the `quorum_queue` feature flag ([`e1c28807f`](https://github.com/rabbitmq/rabbitmq-server/commit/e1c28807f4812ceef43e05ae852c40541784786b))
+* rabbit_ff_registry: Use erlang:get/2 to hide the hard-coded `false` value ([`9f137851d`](https://github.com/rabbitmq/rabbitmq-server/commit/9f137851d56d147fe2b698cd6f00c9ba0cb043d7))
+* rabbit_ff_extra: Use stdout_formatter to display `info()` table ([`aaea8af20`](https://github.com/rabbitmq/rabbitmq-server/commit/aaea8af20a9b7ef7e82316661fc56bdde4ebb918))
+* Feature flags: Handle plugins' feature flags only present on some nodes ([`a22ddae01`](https://github.com/rabbitmq/rabbitmq-server/commit/a22ddae01ac1126195306769c771931ca988efaf))
+* rabbit_ff_extra: Honor the `UseColors` flag ([`24eae7f68`](https://github.com/rabbitmq/rabbitmq-server/commit/24eae7f68fd24ad81cb2022178a5c2bc564d237c))
+* Makefile: Add `feature_flags_SUITE` to the slow testsuites ([`9d80d2461`](https://github.com/rabbitmq/rabbitmq-server/commit/9d80d24617e43259548064caa684eafbbd874f7c))
+* unit_SUITE: Set the `feature_flags_file` app parameter ([`b0cab7bb2`](https://github.com/rabbitmq/rabbitmq-server/commit/b0cab7bb254180a714c7ec30b44f0541818a20e4))
+* rabbit_feature_flags: Require the `feature_flags_file` app parameter ([`4a40f30e3`](https://github.com/rabbitmq/rabbitmq-server/commit/4a40f30e352d9bd9277d89290a220efc6a5a12eb))
+* rabbit: Load plugins and init feature flags before we check cluster consistency ([`e9ddd0ef2`](https://github.com/rabbitmq/rabbitmq-server/commit/e9ddd0ef27a6529e12bd184b0cd1aeecf6f0fdf1))
+* rabbit_plugins: Use `rabbit_misc:strict_version_minor_equivalent()` to check compatibility ([`5ca01481b`](https://github.com/rabbitmq/rabbitmq-server/commit/5ca01481b74de655aa0d83ee57263adf3d9bf976))
+* New "Feature flags" subsystem to ease upgrades with breaking changes ([`fba523fa8`](https://github.com/rabbitmq/rabbitmq-server/commit/fba523fa8ca22fc04a20b98392ac94deceafb4b9))
+
+## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
+
+Commits since `v3.7.15`:
+
+* Merge branch 'd21d3q-master' ([`77adb24`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/77adb241f6a50f2b28c86e6c335a3d3d07633092))
+* Update error message in the assertion ([`e17ad0a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e17ad0a210ad3fb219591e8b45a8fe2f032224dc))
+* Error message wording ([`3036c49`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3036c49f43076aa0efdfbfe8970024ccfec19a83))
+* Merge pull request #91 from mentels/do-not-error-on-deny-from-http-server ([`d2d1a45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d2d1a4520900718e3c9a4df9df6ca4221c90acfd))
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #61 from rabbitmq/rabbitmq-shovel-60 ([`6c0070c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6c0070cfbda30ccd9c36d6444fbe42dbe209241b))
+
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #72 from rabbitmq/rabbitmq-trust-store-69 ([`16a3d00`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/16a3d00e215caa738f2d39524169e19217ace7cb))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #81 from rabbitmq/pt-166962656-stats-failure-38-lre ([`3346534`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3346534c5f03c34bc2534350b727ad8dcabf6a4d))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.16`:
+
+* feature-flags.ejs: Center `Enable`button in the column ([`0c3d0b44`](https://github.com/rabbitmq/rabbitmq-management/commit/0c3d0b447f7012e31d10e254571fb7a8c0f6690d))
+* Add a new admin panel to list and enable feature flags ([`e0dc1139`](https://github.com/rabbitmq/rabbitmq-management/commit/e0dc11394758db9daf5b2e8a80afba2d3e4a287c))
+
+## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
+
+Commits since `v3.7.15`:
+
+* Add connection info module ([`853b633`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/853b63355948e6789d6fb47830f74dbe70b1fd5b))
+* Merge pull request #56 from rabbitmq/rabbitmq-web-mqtt-55 ([`ae53175`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ae53175908ac34518ceb0a63c7ff6a7921eae1c4))
+
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `v3.7.15`:
+
+* Merge pull request #114 from rabbitmq/rabbitmq-web-stomp-113 ([`62edc40`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/62edc40af03ee91b806f883d830e0765026eb716))
