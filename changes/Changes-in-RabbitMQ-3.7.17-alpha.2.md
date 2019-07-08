@@ -38,9 +38,9 @@ Commits since `v3.7.16-rc.3`:
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.7.16-rc.3`:
+Commits since `v3.7.16`:
 
-* Merge pull request #81 from rabbitmq/pt-166962656-stats-failure-38-lre ([`3346534`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3346534c5f03c34bc2534350b727ad8dcabf6a4d))
+* Merge pull request #82 from rabbitmq/rabbitmq-management-701 ([`201ade9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/201ade9d0f776d2ae948b364ec0e7143eec306b0))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
@@ -104,9 +104,9 @@ Commits since `v3.7.15`:
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.7.15`:
+Commits since `v3.7.16`:
 
-* Merge pull request #81 from rabbitmq/pt-166962656-stats-failure-38-lre ([`3346534`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3346534c5f03c34bc2534350b727ad8dcabf6a4d))
+* Merge pull request #82 from rabbitmq/rabbitmq-management-701 ([`201ade9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/201ade9d0f776d2ae948b364ec0e7143eec306b0))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
