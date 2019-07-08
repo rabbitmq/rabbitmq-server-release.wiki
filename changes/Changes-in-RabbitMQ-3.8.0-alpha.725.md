@@ -393,6 +393,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Format blank effective policy definitions as a JSON object ([`371d6ef`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/371d6ef9c13500356ed8581a332fb887830c1e25))
 * Check rval ([`77e3419`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/77e3419be4c63dab8f4005c9f28f6105078caeb8))
 * Revert "Remove forced event refresh" ([`0fcadfd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0fcadfddebbd69de204e0f1c94661c570bea28cf))
 * Update rabbitmq-components.mk ([`e6be854`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e6be85419f40ca71414f250af54afc17a450e58c))
@@ -2974,6 +2975,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Format blank effective policy definitions as a JSON object ([`371d6ef`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/371d6ef9c13500356ed8581a332fb887830c1e25))
 * Check rval ([`77e3419`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/77e3419be4c63dab8f4005c9f28f6105078caeb8))
 * Revert "Remove forced event refresh" ([`0fcadfd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0fcadfddebbd69de204e0f1c94661c570bea28cf))
 * Update rabbitmq-components.mk ([`e6be854`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e6be85419f40ca71414f250af54afc17a450e58c))
