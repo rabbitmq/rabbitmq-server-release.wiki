@@ -56,6 +56,12 @@ Commits since `v3.7.16`:
 * Update README.md (cherry picked from commit fdace7d6d661f44588f0afcc9f282e063cdd4eb0) ([`3a3901b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3a3901b8f8defb02811a1eccbe76b310a36891a3))
 * Update README.md ([`cad1ac3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cad1ac3b784731d7a4a624441ba79c46c0f39459))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.16`:
+
+* Add package changelog entries for 3.7.17-beta.1 ([`8483cc5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8483cc59ca9e58e087716cdaae5abf9b4a34b0df))
+
 # Changes since RabbitMQ 3.7.16
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -135,3 +141,9 @@ Commits since `v3.7.16`:
 
 * Update README.md (cherry picked from commit fdace7d6d661f44588f0afcc9f282e063cdd4eb0) ([`3a3901b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3a3901b8f8defb02811a1eccbe76b310a36891a3))
 * Update README.md ([`cad1ac3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cad1ac3b784731d7a4a624441ba79c46c0f39459))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.16`:
+
+* Add package changelog entries for 3.7.17-beta.1 ([`8483cc5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8483cc59ca9e58e087716cdaae5abf9b4a34b0df))
