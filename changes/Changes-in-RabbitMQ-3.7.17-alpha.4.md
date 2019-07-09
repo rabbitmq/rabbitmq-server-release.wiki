@@ -49,6 +49,13 @@ Commits since `v3.7.16`:
 * feature-flags.ejs: Center `Enable`button in the column ([`0c3d0b44`](https://github.com/rabbitmq/rabbitmq-management/commit/0c3d0b447f7012e31d10e254571fb7a8c0f6690d))
 * Add a new admin panel to list and enable feature flags ([`e0dc1139`](https://github.com/rabbitmq/rabbitmq-management/commit/e0dc11394758db9daf5b2e8a80afba2d3e4a287c))
 
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `v3.7.16`:
+
+* Update README.md (cherry picked from commit fdace7d6d661f44588f0afcc9f282e063cdd4eb0) ([`3a3901b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3a3901b8f8defb02811a1eccbe76b310a36891a3))
+* Update README.md ([`cad1ac3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cad1ac3b784731d7a4a624441ba79c46c0f39459))
+
 # Changes since RabbitMQ 3.7.16
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -124,6 +131,7 @@ Commits since `v3.7.15`:
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
-Commits since `v3.7.15`:
+Commits since `v3.7.16`:
 
-* Merge pull request #114 from rabbitmq/rabbitmq-web-stomp-113 ([`62edc40`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/62edc40af03ee91b806f883d830e0765026eb716))
+* Update README.md (cherry picked from commit fdace7d6d661f44588f0afcc9f282e063cdd4eb0) ([`3a3901b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3a3901b8f8defb02811a1eccbe76b310a36891a3))
+* Update README.md ([`cad1ac3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cad1ac3b784731d7a4a624441ba79c46c0f39459))
