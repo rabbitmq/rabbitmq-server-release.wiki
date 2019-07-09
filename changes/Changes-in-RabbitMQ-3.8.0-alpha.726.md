@@ -25,6 +25,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Future proof test_util:fake_pid/1 ([`d35182b70`](https://github.com/rabbitmq/rabbitmq-server/commit/d35182b709ed91b12b9b988ba28d1dcbf063370d))
 * Provide timeout to add_member command ([`8eaee86d9`](https://github.com/rabbitmq/rabbitmq-server/commit/8eaee86d9bef26d2ae4f2566d445293748cd2421))
 * channel_source_SUITE: Wait for server channel ([`43037ce03`](https://github.com/rabbitmq/rabbitmq-server/commit/43037ce03d38a32d144ac3abe3d114ab938e5a0f))
 * When permissions can expire, clear cache on periodic ticks ([`23f54d2bf`](https://github.com/rabbitmq/rabbitmq-server/commit/23f54d2bf1e05c07c66cd8e7bda7ec4749356b70))
@@ -56,7 +57,9 @@ Commits since `v3.8.0-beta.4`:
 * amqqueue*: Uniformize API ([`b7f3fd9a8`](https://github.com/rabbitmq/rabbitmq-server/commit/b7f3fd9a8edfcb5a8c818493440363ce0cc7c790))
 * include/amqqueue.hrl: Fix indentation ([`1f5f8bb08`](https://github.com/rabbitmq/rabbitmq-server/commit/1f5f8bb0863a3ddf14d2044bab5834ef8adba4b1))
 * Update log configuration tests for rabbitmq/rabbitmq-common#328 ([`e8949fe0a`](https://github.com/rabbitmq/rabbitmq-server/commit/e8949fe0afdca1049098533ca88039a46933cdaf))
+* Test new queue, connection and exchange count functions ([`e151ebfe2`](https://github.com/rabbitmq/rabbitmq-server/commit/e151ebfe2a50a5e9418e12a6712545aa7054cc40))
 * Head message timestamp: make the test more robust ([`aea77c7ef`](https://github.com/rabbitmq/rabbitmq-server/commit/aea77c7efdc2e318d6e7d2f822113a02449702bd))
+*  Queue, connection and exchange count functions ([`1e771b0df`](https://github.com/rabbitmq/rabbitmq-server/commit/1e771b0df2d2a93a7c246a7845656a110d3927c1))
 * Reference a public IPv4 that has a PTR record ([`f613fd037`](https://github.com/rabbitmq/rabbitmq-server/commit/f613fd0372e1a89b9991534f0bae3553f345de4c))
 * Be more tolerant in rabbit_channel:get_amqp_params/2 ([`7ce71c3f5`](https://github.com/rabbitmq/rabbitmq-server/commit/7ce71c3f5fd9d13949caa907343b0443762f67bf))
 * Handle rejected queues on confirm. ([`def400e81`](https://github.com/rabbitmq/rabbitmq-server/commit/def400e81db176b348e8ffc2574e47d8585e7fb1))
@@ -410,6 +413,7 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Wording ([`fdaa0630`](https://github.com/rabbitmq/rabbitmq-management/commit/fdaa06302d99fe62584ac10fab40cb0e5b994992))
 * Group policy parameters by queue type ([`7296618c`](https://github.com/rabbitmq/rabbitmq-management/commit/7296618cbd8f2e332a6475546c7f648723b32a4c))
 * Update rabbitmq-components.mk ([`2432b043`](https://github.com/rabbitmq/rabbitmq-management/commit/2432b04341d6ff1d7bf7885efdb78ab83081b40d))
 * Update erlang.mk ([`20a6058e`](https://github.com/rabbitmq/rabbitmq-management/commit/20a6058e68cf397680b6129560228ccdaecf1043))
@@ -420,6 +424,8 @@ Commits since `v3.8.0-beta.4`:
 * Test long definitions import ([`0bbbd508`](https://github.com/rabbitmq/rabbitmq-management/commit/0bbbd508a0321d18a19e6e7a8ac11fd79b73cca3))
 * Disable idle_timeout for definitions import. ([`1d61236b`](https://github.com/rabbitmq/rabbitmq-management/commit/1d61236bedee2301e8d106acf0c19c05877b885f))
 * Propagate validation error when importing definitions from a directory. ([`36e9dd8b`](https://github.com/rabbitmq/rabbitmq-management/commit/36e9dd8ba70d8ec46f09ba7549c86fa244768430))
+* Test disabling the stats on the HTTP API using the query string ([`20a70569`](https://github.com/rabbitmq/rabbitmq-management/commit/20a7056995f1dd656171ff74105768ee08000a78))
+* Management only UI and HTTP API ([`f957de6b`](https://github.com/rabbitmq/rabbitmq-management/commit/f957de6b7f5ef38e95331c54b40b53e7fe84177c))
 * Expose pending raft command metric ([`cf9d6a7a`](https://github.com/rabbitmq/rabbitmq-management/commit/cf9d6a7af9bdabb2765cba8a5cb097f47b2cce90))
 * Update rabbitmq-components.mk ([`e353a29a`](https://github.com/rabbitmq/rabbitmq-management/commit/e353a29a7679628413d0fece614e42e4fc665177))
 * Call rabbit_access_control:check_vhost_access with empty context ([`d15450d0`](https://github.com/rabbitmq/rabbitmq-management/commit/d15450d0c065dc70c70439566346b7e120163f0c))
@@ -863,6 +869,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Future proof test_util:fake_pid/1 ([`d35182b70`](https://github.com/rabbitmq/rabbitmq-server/commit/d35182b709ed91b12b9b988ba28d1dcbf063370d))
 * Provide timeout to add_member command ([`8eaee86d9`](https://github.com/rabbitmq/rabbitmq-server/commit/8eaee86d9bef26d2ae4f2566d445293748cd2421))
 * channel_source_SUITE: Wait for server channel ([`43037ce03`](https://github.com/rabbitmq/rabbitmq-server/commit/43037ce03d38a32d144ac3abe3d114ab938e5a0f))
 * When permissions can expire, clear cache on periodic ticks ([`23f54d2bf`](https://github.com/rabbitmq/rabbitmq-server/commit/23f54d2bf1e05c07c66cd8e7bda7ec4749356b70))
@@ -894,7 +901,9 @@ Commits since `v3.7.4`:
 * amqqueue*: Uniformize API ([`b7f3fd9a8`](https://github.com/rabbitmq/rabbitmq-server/commit/b7f3fd9a8edfcb5a8c818493440363ce0cc7c790))
 * include/amqqueue.hrl: Fix indentation ([`1f5f8bb08`](https://github.com/rabbitmq/rabbitmq-server/commit/1f5f8bb0863a3ddf14d2044bab5834ef8adba4b1))
 * Update log configuration tests for rabbitmq/rabbitmq-common#328 ([`e8949fe0a`](https://github.com/rabbitmq/rabbitmq-server/commit/e8949fe0afdca1049098533ca88039a46933cdaf))
+* Test new queue, connection and exchange count functions ([`e151ebfe2`](https://github.com/rabbitmq/rabbitmq-server/commit/e151ebfe2a50a5e9418e12a6712545aa7054cc40))
 * Head message timestamp: make the test more robust ([`aea77c7ef`](https://github.com/rabbitmq/rabbitmq-server/commit/aea77c7efdc2e318d6e7d2f822113a02449702bd))
+*  Queue, connection and exchange count functions ([`1e771b0df`](https://github.com/rabbitmq/rabbitmq-server/commit/1e771b0df2d2a93a7c246a7845656a110d3927c1))
 * Reference a public IPv4 that has a PTR record ([`f613fd037`](https://github.com/rabbitmq/rabbitmq-server/commit/f613fd0372e1a89b9991534f0bae3553f345de4c))
 * Be more tolerant in rabbit_channel:get_amqp_params/2 ([`7ce71c3f5`](https://github.com/rabbitmq/rabbitmq-server/commit/7ce71c3f5fd9d13949caa907343b0443762f67bf))
 * Handle rejected queues on confirm. ([`def400e81`](https://github.com/rabbitmq/rabbitmq-server/commit/def400e81db176b348e8ffc2574e47d8585e7fb1))
@@ -3068,6 +3077,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Wording ([`fdaa0630`](https://github.com/rabbitmq/rabbitmq-management/commit/fdaa06302d99fe62584ac10fab40cb0e5b994992))
 * Group policy parameters by queue type ([`7296618c`](https://github.com/rabbitmq/rabbitmq-management/commit/7296618cbd8f2e332a6475546c7f648723b32a4c))
 * Update rabbitmq-components.mk ([`2432b043`](https://github.com/rabbitmq/rabbitmq-management/commit/2432b04341d6ff1d7bf7885efdb78ab83081b40d))
 * Update erlang.mk ([`20a6058e`](https://github.com/rabbitmq/rabbitmq-management/commit/20a6058e68cf397680b6129560228ccdaecf1043))
@@ -3078,6 +3088,8 @@ Commits since `v3.7.4`:
 * Test long definitions import ([`0bbbd508`](https://github.com/rabbitmq/rabbitmq-management/commit/0bbbd508a0321d18a19e6e7a8ac11fd79b73cca3))
 * Disable idle_timeout for definitions import. ([`1d61236b`](https://github.com/rabbitmq/rabbitmq-management/commit/1d61236bedee2301e8d106acf0c19c05877b885f))
 * Propagate validation error when importing definitions from a directory. ([`36e9dd8b`](https://github.com/rabbitmq/rabbitmq-management/commit/36e9dd8ba70d8ec46f09ba7549c86fa244768430))
+* Test disabling the stats on the HTTP API using the query string ([`20a70569`](https://github.com/rabbitmq/rabbitmq-management/commit/20a7056995f1dd656171ff74105768ee08000a78))
+* Management only UI and HTTP API ([`f957de6b`](https://github.com/rabbitmq/rabbitmq-management/commit/f957de6b7f5ef38e95331c54b40b53e7fe84177c))
 * Expose pending raft command metric ([`cf9d6a7a`](https://github.com/rabbitmq/rabbitmq-management/commit/cf9d6a7af9bdabb2765cba8a5cb097f47b2cce90))
 * Update rabbitmq-components.mk ([`e353a29a`](https://github.com/rabbitmq/rabbitmq-management/commit/e353a29a7679628413d0fece614e42e4fc665177))
 * Call rabbit_access_control:check_vhost_access with empty context ([`d15450d0`](https://github.com/rabbitmq/rabbitmq-management/commit/d15450d0c065dc70c70439566346b7e120163f0c))
