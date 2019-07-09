@@ -632,6 +632,8 @@ Commits since `v3.8.0-beta.4`:
 
 Commits since `v3.8.0-beta.4`:
 
+* Add OAuth2 plugin ([`c450f77`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c450f77770561c1da043c773b4a58a5c846714f3))
+* Update rabbitmq-components.mk ([`9c2e710`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9c2e710807ecaa005faaffc36b1993681571e0bc))
 * Update rabbitmq-components.mk ([`0811449`](https://github.com/rabbitmq/rabbitmq-server-release/commit/08114497a2bb7ab3f1d388dabf0bce8174afb7d4))
 * Update erlang.mk ([`df036bf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/df036bf5e8b20d41ba2ece5bbce49a40b6df0f92))
 * rabbitmq-mix.mk: Still set `$HOME` in addition to `$MIX_HOME` ([`6252d33`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6252d333177b33ac5311325cff82604328668a38))
@@ -4220,6 +4222,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add OAuth2 plugin ([`c450f77`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c450f77770561c1da043c773b4a58a5c846714f3))
+* Update rabbitmq-components.mk ([`9c2e710`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9c2e710807ecaa005faaffc36b1993681571e0bc))
 * Update rabbitmq-components.mk ([`0811449`](https://github.com/rabbitmq/rabbitmq-server-release/commit/08114497a2bb7ab3f1d388dabf0bce8174afb7d4))
 * Update erlang.mk ([`df036bf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/df036bf5e8b20d41ba2ece5bbce49a40b6df0f92))
 * rabbitmq-mix.mk: Still set `$HOME` in addition to `$MIX_HOME` ([`6252d33`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6252d333177b33ac5311325cff82604328668a38))
