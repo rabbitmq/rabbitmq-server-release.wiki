@@ -2,25 +2,10 @@
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.8.0-beta.4`:
+Commits since `v3.8.0-beta.5`:
 
+* rabbitmq-tools.mk: Handle RabbitMQ components without tags ([`875263d`](https://github.com/rabbitmq/rabbitmq-common/commit/875263d2f5bc080934641e50cf56a2427884b8e3))
 * Add OAuth 2 plugin to rabbitmq-components.mk ([`5340120`](https://github.com/rabbitmq/rabbitmq-common/commit/53401204334aec7b76b4f150efe9b5014a4b1642))
-* rabbitmq-dist.mk: Don't assume the plugin lives in `$(DEPS_DIR)` ([`2ad2730`](https://github.com/rabbitmq/rabbitmq-common/commit/2ad27302dd6c6b89eb489d15301b3acd4addb08c))
-* rabbitmq-dist.mk: Exclude `ebin/dep_built` from the files to distribute in plugins ([`b7a77ad`](https://github.com/rabbitmq/rabbitmq-common/commit/b7a77ad0226d7b89a0f0d05a6e1abd0b5d583c25))
-* Update erlang.mk ([`64f2407`](https://github.com/rabbitmq/rabbitmq-common/commit/64f24073046e468e6650b6b54f6c1dd826a39cc5))
-* rabbitmq-components.mk: Force rebuild of all RabbitMQ components ([`35bd9a1`](https://github.com/rabbitmq/rabbitmq-common/commit/35bd9a1e464f58eac48a98b61115425d9bf9d60e))
-* rabbitmq-mix.mk: Moved to rabbitmq-server-release ([`5ab267b`](https://github.com/rabbitmq/rabbitmq-common/commit/5ab267bc18ab7e23b2cb56e895a3d56042b6ffe6))
-* rabbitmq-*test.mk: Fix latest regressions on our side w.r.t *-on-concourse ([`eb2ffde`](https://github.com/rabbitmq/rabbitmq-common/commit/eb2ffde1b7153c420153e7041d402992799045f3))
-* WIP: credential expiration support prototyping ([`a664722`](https://github.com/rabbitmq/rabbitmq-common/commit/a664722bcea5b13c98ab6448e468ceb0469dab90))
-* Make default worker pool size configurable ([`8b5c232`](https://github.com/rabbitmq/rabbitmq-common/commit/8b5c2326c84a669d45f9d6309d27368f6e5e2f54))
-* New Lager sink for Shovel ([`a6973f8`](https://github.com/rabbitmq/rabbitmq-common/commit/a6973f81b7edac813876e28bf6a4ab0e17b80692))
-* Update rabbitmq-components.mk ([`87f41e4`](https://github.com/rabbitmq/rabbitmq-common/commit/87f41e4c475e9b8177966d40adf58578cf3ff572))
-* Modify authz to propagate protocol-specific context ([`89ce877`](https://github.com/rabbitmq/rabbitmq-common/commit/89ce877bdfe63cd08273fd4676b39b9f04e343a5))
-* rabbitmq-components.mk: Take observer_cli from Hex.pm ([`51dfa3c`](https://github.com/rabbitmq/rabbitmq-common/commit/51dfa3c1fcadad65e7518fb8eebf3229adfdd41e))
-* observer_cli 1.5.0 ([`582f79a`](https://github.com/rabbitmq/rabbitmq-common/commit/582f79adc21995a1cb3e332bdde312b530d6a6c3))
-* Bump Recon 2.5.0 for Erlang 22 compat, depend on our fork of observer_cli that uses it ([`7b6e6ee`](https://github.com/rabbitmq/rabbitmq-common/commit/7b6e6ee8cfbab95e81dacc9d546a4111c51b63d0))
-* Depend on observer_cli 1.4.5 ([`ca0fe60`](https://github.com/rabbitmq/rabbitmq-common/commit/ca0fe60522dec02bebc45badda95f27e0276a3f2))
-* rabbitmq-components.mk: add observer_cli dependency ([`308cf40`](https://github.com/rabbitmq/rabbitmq-common/commit/308cf409d776b98d8ded1903159f64fbd11f81e3))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
@@ -176,6 +161,10 @@ Commits since `v3.8.0-beta.4`:
 * Update rabbitmq-components.mk ([`14802f3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/14802f3ca46dbe5bab777e833c03a67588eb28c2))
 * Update rabbitmq-components.mk ([`1d4aead`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1d4aeaddb313e2ed569b855e8259e7c6012a3363))
 * Update rabbitmq-components.mk ([`4b34fd1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4b34fd13c4b0f3c34bff5176d70dc649a78cc9b3))
+
+## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
+
+**New** since the last release!
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
@@ -345,6 +334,7 @@ Commits since `v3.8.0-beta.5`:
 
 Commits since `v3.8.0-beta.5`:
 
+* rabbitmqadmin: accept 102 Processing responses ([`72734eb8`](https://github.com/rabbitmq/rabbitmq-management/commit/72734eb8e84e179e735c6d426678f697e086862a))
 * Update rabbitmq-components.mk ([`de344b60`](https://github.com/rabbitmq/rabbitmq-management/commit/de344b6047063d6902b1f5e2febd6ae5c6e6bd7c))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
@@ -449,6 +439,7 @@ Commits since `v3.8.0-beta.5`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-tools.mk: Handle RabbitMQ components without tags ([`875263d`](https://github.com/rabbitmq/rabbitmq-common/commit/875263d2f5bc080934641e50cf56a2427884b8e3))
 * Add OAuth 2 plugin to rabbitmq-components.mk ([`5340120`](https://github.com/rabbitmq/rabbitmq-common/commit/53401204334aec7b76b4f150efe9b5014a4b1642))
 * rabbitmq-dist.mk: Don't assume the plugin lives in `$(DEPS_DIR)` ([`2ad2730`](https://github.com/rabbitmq/rabbitmq-common/commit/2ad27302dd6c6b89eb489d15301b3acd4addb08c))
 * rabbitmq-dist.mk: Exclude `ebin/dep_built` from the files to distribute in plugins ([`b7a77ad`](https://github.com/rabbitmq/rabbitmq-common/commit/b7a77ad0226d7b89a0f0d05a6e1abd0b5d583c25))
@@ -1910,6 +1901,10 @@ Commits since `v3.7.1`:
 * Travis CI: Update config from rabbitmq-common ([`283f833`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/283f8332ccef9f51e6d413e7d25eace89e086fd7))
 * Update rabbitmq-components.mk ([`2a1fac2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2a1fac2f05aa617d79d0152f30282737f45cb7bf))
 
+## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
+
+**New** since the last release!
+
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
 Commits since `v3.7.0`:
@@ -2893,6 +2888,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* rabbitmqadmin: accept 102 Processing responses ([`72734eb8`](https://github.com/rabbitmq/rabbitmq-management/commit/72734eb8e84e179e735c6d426678f697e086862a))
 * Update rabbitmq-components.mk ([`de344b60`](https://github.com/rabbitmq/rabbitmq-management/commit/de344b6047063d6902b1f5e2febd6ae5c6e6bd7c))
 * Wording ([`fdaa0630`](https://github.com/rabbitmq/rabbitmq-management/commit/fdaa06302d99fe62584ac10fab40cb0e5b994992))
 * Group policy parameters by queue type ([`7296618c`](https://github.com/rabbitmq/rabbitmq-management/commit/7296618cbd8f2e332a6475546c7f648723b32a4c))
