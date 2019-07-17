@@ -334,6 +334,10 @@ Commits since `v3.8.0-beta.5`:
 
 Commits since `v3.8.0-beta.5`:
 
+* Add event object argument on keypress event ([`09dd0fd2`](https://github.com/rabbitmq/rabbitmq-management/commit/09dd0fd2736bf48919ef363134086b516925f64e))
+* Enable JQuery migrate plugin ([`87945f88`](https://github.com/rabbitmq/rabbitmq-management/commit/87945f8827cfd3279db3e1b8ee9c2e1e0db7e322))
+* Upgrade jQuery to 3.4.1 ([`2755f44c`](https://github.com/rabbitmq/rabbitmq-management/commit/2755f44c8629dbf5fb55448768d6cdce04ee2c00))
+* Correct a typo in fn name ([`2b3778c7`](https://github.com/rabbitmq/rabbitmq-management/commit/2b3778c7e7e626539202a7a747297e966cc8a44f))
 * Update exports and tests for 4ec13f08873903efdd14e9ca549bef91ed318110 ([`41055d2b`](https://github.com/rabbitmq/rabbitmq-management/commit/41055d2bce5a2792cc20528c4183dd325f17be57))
 * Don't report defs import progress using 102 Processing ([`4ec13f08`](https://github.com/rabbitmq/rabbitmq-management/commit/4ec13f08873903efdd14e9ca549bef91ed318110))
 * rabbitmqadmin: accept 102 Processing responses ([`72734eb8`](https://github.com/rabbitmq/rabbitmq-management/commit/72734eb8e84e179e735c6d426678f697e086862a))
@@ -2890,6 +2894,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Add event object argument on keypress event ([`09dd0fd2`](https://github.com/rabbitmq/rabbitmq-management/commit/09dd0fd2736bf48919ef363134086b516925f64e))
+* Enable JQuery migrate plugin ([`87945f88`](https://github.com/rabbitmq/rabbitmq-management/commit/87945f8827cfd3279db3e1b8ee9c2e1e0db7e322))
+* Upgrade jQuery to 3.4.1 ([`2755f44c`](https://github.com/rabbitmq/rabbitmq-management/commit/2755f44c8629dbf5fb55448768d6cdce04ee2c00))
+* Correct a typo in fn name ([`2b3778c7`](https://github.com/rabbitmq/rabbitmq-management/commit/2b3778c7e7e626539202a7a747297e966cc8a44f))
 * Update exports and tests for 4ec13f08873903efdd14e9ca549bef91ed318110 ([`41055d2b`](https://github.com/rabbitmq/rabbitmq-management/commit/41055d2bce5a2792cc20528c4183dd325f17be57))
 * Don't report defs import progress using 102 Processing ([`4ec13f08`](https://github.com/rabbitmq/rabbitmq-management/commit/4ec13f08873903efdd14e9ca549bef91ed318110))
 * rabbitmqadmin: accept 102 Processing responses ([`72734eb8`](https://github.com/rabbitmq/rabbitmq-management/commit/72734eb8e84e179e735c6d426678f697e086862a))
