@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.16
+# Changes since RabbitMQ 3.7.17-beta.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -46,6 +46,7 @@ Commits since `v3.7.16`:
 
 Commits since `v3.7.17-beta.1`:
 
+* Merge pull request #719 from rabbitmq/rabbitmq-management-714 ([`cd1e6284`](https://github.com/rabbitmq/rabbitmq-management/commit/cd1e6284fde634adea422685b6149dfc13ff2391))
 * Merge pull request #718 from rabbitmq/rabbitmq-management-711-part-two ([`6363265b`](https://github.com/rabbitmq/rabbitmq-management/commit/6363265bfe4de921a76274de4bf24ffd6534b8ee))
 * Merge pull request #716 from rabbitmq/rabbitmq-management-715 ([`34e75260`](https://github.com/rabbitmq/rabbitmq-management/commit/34e752600617eeb2f30dba479bec8be51373167d))
 
@@ -62,12 +63,6 @@ Commits since `v3.7.17-beta.1`:
 
 * RabbitMQ 3.6.x has long been out of support ([`76a41aa`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/76a41aad76690896b1c25143f5a44aef2e4901d2))
 * README edits ([`2a1c7de`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2a1c7deac20d8dfc203962deee0d0a72025ae5d5))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.16`:
-
-* Add package changelog entries for 3.7.17-beta.1 ([`8483cc5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8483cc59ca9e58e087716cdaae5abf9b4a34b0df))
 
 # Changes since RabbitMQ 3.7.16
 
@@ -132,6 +127,7 @@ Commits since `v3.7.16`:
 
 Commits since `v3.7.16`:
 
+* Merge pull request #719 from rabbitmq/rabbitmq-management-714 ([`cd1e6284`](https://github.com/rabbitmq/rabbitmq-management/commit/cd1e6284fde634adea422685b6149dfc13ff2391))
 * Merge pull request #718 from rabbitmq/rabbitmq-management-711-part-two ([`6363265b`](https://github.com/rabbitmq/rabbitmq-management/commit/6363265bfe4de921a76274de4bf24ffd6534b8ee))
 * Merge pull request #716 from rabbitmq/rabbitmq-management-715 ([`34e75260`](https://github.com/rabbitmq/rabbitmq-management/commit/34e752600617eeb2f30dba479bec8be51373167d))
 * feature-flags.ejs: Center `Enable`button in the column ([`0c3d0b44`](https://github.com/rabbitmq/rabbitmq-management/commit/0c3d0b447f7012e31d10e254571fb7a8c0f6690d))
