@@ -334,6 +334,8 @@ Commits since `v3.8.0-beta.5`:
 
 Commits since `v3.8.0-beta.5`:
 
+* Update exports and tests for 4ec13f08873903efdd14e9ca549bef91ed318110 ([`41055d2b`](https://github.com/rabbitmq/rabbitmq-management/commit/41055d2bce5a2792cc20528c4183dd325f17be57))
+* Don't report defs import progress using 102 Processing ([`4ec13f08`](https://github.com/rabbitmq/rabbitmq-management/commit/4ec13f08873903efdd14e9ca549bef91ed318110))
 * rabbitmqadmin: accept 102 Processing responses ([`72734eb8`](https://github.com/rabbitmq/rabbitmq-management/commit/72734eb8e84e179e735c6d426678f697e086862a))
 * Update rabbitmq-components.mk ([`de344b60`](https://github.com/rabbitmq/rabbitmq-management/commit/de344b6047063d6902b1f5e2febd6ae5c6e6bd7c))
 
@@ -2888,6 +2890,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update exports and tests for 4ec13f08873903efdd14e9ca549bef91ed318110 ([`41055d2b`](https://github.com/rabbitmq/rabbitmq-management/commit/41055d2bce5a2792cc20528c4183dd325f17be57))
+* Don't report defs import progress using 102 Processing ([`4ec13f08`](https://github.com/rabbitmq/rabbitmq-management/commit/4ec13f08873903efdd14e9ca549bef91ed318110))
 * rabbitmqadmin: accept 102 Processing responses ([`72734eb8`](https://github.com/rabbitmq/rabbitmq-management/commit/72734eb8e84e179e735c6d426678f697e086862a))
 * Update rabbitmq-components.mk ([`de344b60`](https://github.com/rabbitmq/rabbitmq-management/commit/de344b6047063d6902b1f5e2febd6ae5c6e6bd7c))
 * Wording ([`fdaa0630`](https://github.com/rabbitmq/rabbitmq-management/commit/fdaa06302d99fe62584ac10fab40cb0e5b994992))
