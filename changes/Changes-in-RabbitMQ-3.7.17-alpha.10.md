@@ -64,6 +64,12 @@ Commits since `v3.7.17-beta.1`:
 * RabbitMQ 3.6.x has long been out of support ([`76a41aa`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/76a41aad76690896b1c25143f5a44aef2e4901d2))
 * README edits ([`2a1c7de`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2a1c7deac20d8dfc203962deee0d0a72025ae5d5))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.17-beta.1`:
+
+* Add package changelog entries for 3.7.17-rc.1 ([`366fbae`](https://github.com/rabbitmq/rabbitmq-server-release/commit/366fbae73a0bf71755540af26470238be6840d01))
+
 # Changes since RabbitMQ 3.7.16
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -153,4 +159,5 @@ Commits since `v3.7.16`:
 
 Commits since `v3.7.16`:
 
+* Add package changelog entries for 3.7.17-rc.1 ([`366fbae`](https://github.com/rabbitmq/rabbitmq-server-release/commit/366fbae73a0bf71755540af26470238be6840d01))
 * Add package changelog entries for 3.7.17-beta.1 ([`8483cc5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8483cc59ca9e58e087716cdaae5abf9b4a34b0df))
