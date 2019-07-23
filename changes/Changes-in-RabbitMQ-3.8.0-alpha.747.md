@@ -123,6 +123,7 @@ Commits since `v3.8.0-beta.5`:
 
 Commits since `v3.8.0-beta.5`:
 
+* amqqueue_SUITE: Format protocol version as e.g. "1_0" in test group names ([`bb944db`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bb944db9abeafd35fd6b57147fc4caf66edf2163))
 * Update rabbitmq-components.mk ([`9b9d041`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b9d041cfb541733772afa3e487db6ac5dfad72b))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
@@ -2434,6 +2435,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* amqqueue_SUITE: Format protocol version as e.g. "1_0" in test group names ([`bb944db`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bb944db9abeafd35fd6b57147fc4caf66edf2163))
 * Update rabbitmq-components.mk ([`9b9d041`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b9d041cfb541733772afa3e487db6ac5dfad72b))
 * Update rabbitmq-components.mk ([`a49a16e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a49a16e9a9976a8779cc2f138ef8b5a9a3a4d3b7))
 * Update erlang.mk ([`c317da4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c317da42127cb3be0352f25884415c206de65e8e))
