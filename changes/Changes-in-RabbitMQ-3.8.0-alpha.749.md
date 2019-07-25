@@ -117,6 +117,7 @@ Commits since `v3.8.0-beta.5`:
 
 Commits since `v3.8.0-beta.5`:
 
+* Improve error handling and reporting around connection termination ([`ad978e1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ad978e13e7480c3336daed2836f00bf22c318cc7))
 * Update rabbitmq-components.mk ([`b273611`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b273611348085d74faad0dcdf6a490ab8a2cd162))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
@@ -2351,6 +2352,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Improve error handling and reporting around connection termination ([`ad978e1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ad978e13e7480c3336daed2836f00bf22c318cc7))
 * Update rabbitmq-components.mk ([`b273611`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b273611348085d74faad0dcdf6a490ab8a2cd162))
 * Update rabbitmq-components.mk ([`21fc30f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/21fc30f8ab49b35132ffb860237b45f15911146d))
 * Update erlang.mk ([`035985e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/035985efdaa728aae29b37ae7fb71fa5caf38d32))
