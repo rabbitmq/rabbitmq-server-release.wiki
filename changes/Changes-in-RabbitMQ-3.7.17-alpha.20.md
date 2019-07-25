@@ -1,4 +1,10 @@
-# Changes since RabbitMQ 3.7.17-rc.3
+# Changes since RabbitMQ 3.7.17-rc.2
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `v3.7.17-rc.3`:
+
+* Merge pull request #65 from rabbitmq/rabbitmq-shovel-63 ([`98e2bd1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/98e2bd1b10ee63550264509b13bfbf340b97628a))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
@@ -25,6 +31,12 @@ Commits since `v3.7.17-rc.2`:
 
 * Merge pull request #38 from rabbitmq/rabbitmq-shovel-management-37 ([`33e0005`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/33e0005395e8bfe6cceafbb78618656ece001b51))
 * Merge pull request #36 from rabbitmq/rabbitmq-shovel-management-35-refresh-link-prefix ([`0284d47`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0284d47f6c9a4c5e2091bbf890dbfb390e3baeef))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.17-rc.2`:
+
+* Add package changelog entries for 3.7.17-rc.3 ([`69a7bdb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/69a7bdb240ca9aab6f62e56c3c468cdf0de2d1a4))
 
 # Changes since RabbitMQ 3.7.16
 
@@ -63,6 +75,12 @@ Commits since `v3.7.16`:
 Commits since `v3.7.16`:
 
 * (c) year ([`f16c0af`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f16c0afc3dc9553fae9e034e8433d67136f7dd09))
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `v3.7.16`:
+
+* Merge pull request #65 from rabbitmq/rabbitmq-shovel-63 ([`98e2bd1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/98e2bd1b10ee63550264509b13bfbf340b97628a))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
