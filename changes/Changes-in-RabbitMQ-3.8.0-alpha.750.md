@@ -167,6 +167,9 @@ Commits since `v3.8.0-beta.5`:
 
 Commits since `v3.8.0-beta.5`:
 
+* Link to Monitoring with Prometheus & Grafana guide to RabbitMQ-Overview ([`edb44fe`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/edb44fe2962e8a6a4837d2d8d623c503a6df5984))
+* Update Nodes panels descriptions on RabbitMQ-Overview ([`a3885b9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3885b9a59d32bc77c61ed608c8e95ab2bc99731))
+* Review RabbitMQ-Raft Dashboard with @michaelklishin ([`9a09e10`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a09e1029084220f6fa6c2c256945a42f598d45a))
 * Update metrics images to latest ([`600f4ad`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/600f4ad6ed3f76b17a1cb3c44b36224eb921b304))
 * Bump RabbitMQ & PerfTest images to latest ([`fe8414c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe8414c7441f2ebaa29bbb1787fd3b3c816921e4))
 * Build on top of latest published RabbitMQ alpha version ([`9ed3d6d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9ed3d6d13b8a4589bdeacfc050064279ded1c8f3))
@@ -3028,6 +3031,9 @@ Commits since `v3.7.4`:
 
 Commits since `166819045`:
 
+* Link to Monitoring with Prometheus & Grafana guide to RabbitMQ-Overview ([`edb44fe`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/edb44fe2962e8a6a4837d2d8d623c503a6df5984))
+* Update Nodes panels descriptions on RabbitMQ-Overview ([`a3885b9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3885b9a59d32bc77c61ed608c8e95ab2bc99731))
+* Review RabbitMQ-Raft Dashboard with @michaelklishin ([`9a09e10`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a09e1029084220f6fa6c2c256945a42f598d45a))
 * Update metrics images to latest ([`600f4ad`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/600f4ad6ed3f76b17a1cb3c44b36224eb921b304))
 * Bump RabbitMQ & PerfTest images to latest ([`fe8414c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe8414c7441f2ebaa29bbb1787fd3b3c816921e4))
 * Build on top of latest published RabbitMQ alpha version ([`9ed3d6d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9ed3d6d13b8a4589bdeacfc050064279ded1c8f3))
