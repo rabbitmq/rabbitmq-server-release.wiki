@@ -149,6 +149,8 @@ Commits since `v3.8.0-beta.5`:
 
 Commits since `v3.8.0-beta.5`:
 
+* Update tests ([`325787ff`](https://github.com/rabbitmq/rabbitmq-management/commit/325787ffe587582e75269a3acf4987f01ae2f0a3))
+* Parse routing keys with values of `null` and `undefined` to their respective atoms ([`f2066592`](https://github.com/rabbitmq/rabbitmq-management/commit/f2066592327363693b83fa91561cab0e6d4fe256))
 * Fix link to exchange details ([`3c89ba51`](https://github.com/rabbitmq/rabbitmq-management/commit/3c89ba51dcc0329bd383c86ca2df9a23aea3c60b))
 * Cosmetics ([`29d02318`](https://github.com/rabbitmq/rabbitmq-management/commit/29d02318fb922ee79e2f08fd1736de7774821b55))
 * Highlight leading and trailing ws individually ([`d3004ebb`](https://github.com/rabbitmq/rabbitmq-management/commit/d3004ebbea815914881a6babce7a6f7afd2bc39d))
@@ -2731,6 +2733,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update tests ([`325787ff`](https://github.com/rabbitmq/rabbitmq-management/commit/325787ffe587582e75269a3acf4987f01ae2f0a3))
+* Parse routing keys with values of `null` and `undefined` to their respective atoms ([`f2066592`](https://github.com/rabbitmq/rabbitmq-management/commit/f2066592327363693b83fa91561cab0e6d4fe256))
 * Fix link to exchange details ([`3c89ba51`](https://github.com/rabbitmq/rabbitmq-management/commit/3c89ba51dcc0329bd383c86ca2df9a23aea3c60b))
 * Cosmetics ([`29d02318`](https://github.com/rabbitmq/rabbitmq-management/commit/29d02318fb922ee79e2f08fd1736de7774821b55))
 * Highlight leading and trailing ws individually ([`d3004ebb`](https://github.com/rabbitmq/rabbitmq-management/commit/d3004ebbea815914881a6babce7a6f7afd2bc39d))
