@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.17-rc.2
+# Changes since RabbitMQ 3.7.17-rc.3
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
@@ -14,10 +14,9 @@ Commits since `v3.7.17-rc.2`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.7.17-rc.2`:
+Commits since `v3.7.17-rc.3`:
 
-* Fix link to exchange details ([`0b7d5cd5`](https://github.com/rabbitmq/rabbitmq-management/commit/0b7d5cd5a884f003b189fe895a3812003c907d7e))
-* Cosmetics ([`2673ded8`](https://github.com/rabbitmq/rabbitmq-management/commit/2673ded87b67d22bffe03185912608e2b5d72206))
+* Merge pull request #725 from rabbitmq/rabbitmq-management-723 ([`686b98b4`](https://github.com/rabbitmq/rabbitmq-management/commit/686b98b4f86b8b52c91280a472d5f04e59c08c48))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -31,12 +30,6 @@ Commits since `v3.7.17-rc.2`:
 
 * Merge pull request #38 from rabbitmq/rabbitmq-shovel-management-37 ([`33e0005`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/33e0005395e8bfe6cceafbb78618656ece001b51))
 * Merge pull request #36 from rabbitmq/rabbitmq-shovel-management-35-refresh-link-prefix ([`0284d47`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0284d47f6c9a4c5e2091bbf890dbfb390e3baeef))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.17-rc.2`:
-
-* Add package changelog entries for 3.7.17-rc.3 ([`69a7bdb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/69a7bdb240ca9aab6f62e56c3c468cdf0de2d1a4))
 
 # Changes since RabbitMQ 3.7.16
 
@@ -98,6 +91,7 @@ Commits since `v3.7.16`:
 
 Commits since `v3.7.16`:
 
+* Merge pull request #725 from rabbitmq/rabbitmq-management-723 ([`686b98b4`](https://github.com/rabbitmq/rabbitmq-management/commit/686b98b4f86b8b52c91280a472d5f04e59c08c48))
 * Fix link to exchange details ([`0b7d5cd5`](https://github.com/rabbitmq/rabbitmq-management/commit/0b7d5cd5a884f003b189fe895a3812003c907d7e))
 * Cosmetics ([`2673ded8`](https://github.com/rabbitmq/rabbitmq-management/commit/2673ded87b67d22bffe03185912608e2b5d72206))
 * Merge pull request #721 from rabbitmq/highlight-leading-and-trailing-whitespace-in-names ([`b435c496`](https://github.com/rabbitmq/rabbitmq-management/commit/b435c496a67e99764b5c8b055e7667bb0b5e3ca0))
