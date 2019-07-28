@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-beta.5`:
 
+* rabbitmq-run.mk: Compute MQTT and STOMP TCP ports for `run-broker` ([`a1db1f5`](https://github.com/rabbitmq/rabbitmq-common/commit/a1db1f52979e6df03435b9609978184bcad06789))
 * rabbitmq-tools.mk: Handle RabbitMQ components without tags ([`875263d`](https://github.com/rabbitmq/rabbitmq-common/commit/875263d2f5bc080934641e50cf56a2427884b8e3))
 * Add OAuth 2 plugin to rabbitmq-components.mk ([`5340120`](https://github.com/rabbitmq/rabbitmq-common/commit/53401204334aec7b76b4f150efe9b5014a4b1642))
 
@@ -276,6 +277,7 @@ Commits since `v3.8.0-beta.5`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-run.mk: Compute MQTT and STOMP TCP ports for `run-broker` ([`a1db1f5`](https://github.com/rabbitmq/rabbitmq-common/commit/a1db1f52979e6df03435b9609978184bcad06789))
 * rabbitmq-tools.mk: Handle RabbitMQ components without tags ([`875263d`](https://github.com/rabbitmq/rabbitmq-common/commit/875263d2f5bc080934641e50cf56a2427884b8e3))
 * Add OAuth 2 plugin to rabbitmq-components.mk ([`5340120`](https://github.com/rabbitmq/rabbitmq-common/commit/53401204334aec7b76b4f150efe9b5014a4b1642))
 * rabbitmq-dist.mk: Don't assume the plugin lives in `$(DEPS_DIR)` ([`2ad2730`](https://github.com/rabbitmq/rabbitmq-common/commit/2ad27302dd6c6b89eb489d15301b3acd4addb08c))
