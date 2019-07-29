@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.17-rc.3
+# Changes since RabbitMQ 3.7.17
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
@@ -31,7 +31,7 @@ Commits since `v3.7.17-rc.2`:
 * Merge pull request #38 from rabbitmq/rabbitmq-shovel-management-37 ([`33e0005`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/33e0005395e8bfe6cceafbb78618656ece001b51))
 * Merge pull request #36 from rabbitmq/rabbitmq-shovel-management-35-refresh-link-prefix ([`0284d47`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0284d47f6c9a4c5e2091bbf890dbfb390e3baeef))
 
-# Changes since RabbitMQ 3.7.16
+# Changes since RabbitMQ 3.7.17
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -130,12 +130,3 @@ Commits since `v3.7.16`:
 * README edits ([`2a1c7de`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2a1c7deac20d8dfc203962deee0d0a72025ae5d5))
 * Update README.md (cherry picked from commit fdace7d6d661f44588f0afcc9f282e063cdd4eb0) ([`3a3901b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3a3901b8f8defb02811a1eccbe76b310a36891a3))
 * Update README.md ([`cad1ac3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cad1ac3b784731d7a4a624441ba79c46c0f39459))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.16`:
-
-* Add package changelog entries for 3.7.17-rc.3 ([`69a7bdb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/69a7bdb240ca9aab6f62e56c3c468cdf0de2d1a4))
-* Add package changelog entries for 3.7.17-rc.2 ([`dc715e8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/dc715e83b7d92d51d37fd2f70a992f490347ae17))
-* Add package changelog entries for 3.7.17-rc.1 ([`366fbae`](https://github.com/rabbitmq/rabbitmq-server-release/commit/366fbae73a0bf71755540af26470238be6840d01))
-* Add package changelog entries for 3.7.17-beta.1 ([`8483cc5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8483cc59ca9e58e087716cdaae5abf9b4a34b0df))
