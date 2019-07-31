@@ -94,6 +94,14 @@ Commits since `v3.8.0-beta.5`:
 
 Commits since `v3.8.0-beta.5`:
 
+* Squash a couple of warnings ([`ac4cb79`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ac4cb791b6fe3b6bf016a289e6bd4ff4730e061a))
+* Avoid performing a Ra operation on an empty list of nodes ([`046d428`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/046d4288da24cbcecf53e10fa0b45a0b04f00688))
+* Use a tick timeout value connected to node's nettick ([`a37e1f9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a37e1f9a0ec001b4d3200fb210a491657ade4ff9))
+* Log connection errors as such ([`5a2f581`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5a2f581e5f34b683bde0eb3929662bc6393106aa))
+* Use more diverse return values from process_request for CONNECT ([`74c67f7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/74c67f7ae90596dcf6837ecc9cd4a6ef654678af))
+* This list is a list of compatible peers ([`9791033`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9791033aca498cec4dad71448d279adc81cdf026))
+* Return an empty list of client IDs if Raft cluster query times out ([`829f36b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/829f36bdac68793d3a51949031fb5d20ef9447fe))
+* Make sure client ID tracker can rejoin the cluster ([`edc6360`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/edc63603c3eeed114c6cd931917f6707b2d147c7))
 * Update rabbitmq-components.mk ([`97371e4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/97371e421d1f309ccef9fb148e5f6d2c5d424ad5))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
@@ -2098,6 +2106,14 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Squash a couple of warnings ([`ac4cb79`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ac4cb791b6fe3b6bf016a289e6bd4ff4730e061a))
+* Avoid performing a Ra operation on an empty list of nodes ([`046d428`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/046d4288da24cbcecf53e10fa0b45a0b04f00688))
+* Use a tick timeout value connected to node's nettick ([`a37e1f9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a37e1f9a0ec001b4d3200fb210a491657ade4ff9))
+* Log connection errors as such ([`5a2f581`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5a2f581e5f34b683bde0eb3929662bc6393106aa))
+* Use more diverse return values from process_request for CONNECT ([`74c67f7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/74c67f7ae90596dcf6837ecc9cd4a6ef654678af))
+* This list is a list of compatible peers ([`9791033`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9791033aca498cec4dad71448d279adc81cdf026))
+* Return an empty list of client IDs if Raft cluster query times out ([`829f36b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/829f36bdac68793d3a51949031fb5d20ef9447fe))
+* Make sure client ID tracker can rejoin the cluster ([`edc6360`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/edc63603c3eeed114c6cd931917f6707b2d147c7))
 * Update rabbitmq-components.mk ([`97371e4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/97371e421d1f309ccef9fb148e5f6d2c5d424ad5))
 * Return false here as this module does not provide an update_state/2 ([`71bd110`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/71bd11096bab19549e0348aebb2733079685b813))
 * Add state_can_expire/0 to mock authn/authz backend ([`49aca71`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/49aca71a12e1fda96be57ecb75c5547d335ecb85))
