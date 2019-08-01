@@ -94,6 +94,7 @@ Commits since `v3.8.0-beta.5`:
 
 Commits since `v3.8.0-beta.5`:
 
+* Do not reach out to all nodes when listing connections ([`00e90ca`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/00e90ca01e51e9fbe79a81cca310ea82bd88c106))
 * Squash a couple of warnings ([`ac4cb79`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ac4cb791b6fe3b6bf016a289e6bd4ff4730e061a))
 * Avoid performing a Ra operation on an empty list of nodes ([`046d428`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/046d4288da24cbcecf53e10fa0b45a0b04f00688))
 * Use a tick timeout value connected to node's nettick ([`a37e1f9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a37e1f9a0ec001b4d3200fb210a491657ade4ff9))
@@ -146,6 +147,7 @@ Commits since `v3.8.0-beta.5`:
 
 Commits since `v3.8.0-beta.5`:
 
+* Use protocol specific name for listener listing i.e. Prometheus ([`b750838`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b750838c5542e48aad0cbe35935ccfa5543fdd35))
 * Update rabbitmq-components.mk ([`67c379b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/67c379bd76e6456581cafeb2fe41e79186c07d8c))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
@@ -178,6 +180,7 @@ Commits since `v3.8.0-beta.5`:
 
 Commits since `v3.8.0-beta.5`:
 
+* Add prometheus protocol type to listener options - listed in status command ([`c96ae60`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c96ae60809992ca125d7ea834435fa8cd50ea256))
 * Link to Monitoring with Prometheus & Grafana guide to RabbitMQ-Overview ([`edb44fe`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/edb44fe2962e8a6a4837d2d8d623c503a6df5984))
 * Update Nodes panels descriptions on RabbitMQ-Overview ([`a3885b9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3885b9a59d32bc77c61ed608c8e95ab2bc99731))
 * Review RabbitMQ-Raft Dashboard with @michaelklishin ([`9a09e10`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a09e1029084220f6fa6c2c256945a42f598d45a))
@@ -2106,6 +2109,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Do not reach out to all nodes when listing connections ([`00e90ca`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/00e90ca01e51e9fbe79a81cca310ea82bd88c106))
 * Squash a couple of warnings ([`ac4cb79`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ac4cb791b6fe3b6bf016a289e6bd4ff4730e061a))
 * Avoid performing a Ra operation on an empty list of nodes ([`046d428`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/046d4288da24cbcecf53e10fa0b45a0b04f00688))
 * Use a tick timeout value connected to node's nettick ([`a37e1f9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a37e1f9a0ec001b4d3200fb210a491657ade4ff9))
@@ -2600,6 +2604,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use protocol specific name for listener listing i.e. Prometheus ([`b750838`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b750838c5542e48aad0cbe35935ccfa5543fdd35))
 * Update rabbitmq-components.mk ([`67c379b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/67c379bd76e6456581cafeb2fe41e79186c07d8c))
 * Update rabbitmq-components.mk ([`1ceefb7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1ceefb7c37d3ccadac7e9b677ac4343e397a67e1))
 * Update erlang.mk ([`57d7767`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/57d7767555dfbca2ddf9840eeaca151f7253af63))
@@ -3053,6 +3058,7 @@ Commits since `v3.7.4`:
 
 Commits since `166819045`:
 
+* Add prometheus protocol type to listener options - listed in status command ([`c96ae60`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c96ae60809992ca125d7ea834435fa8cd50ea256))
 * Link to Monitoring with Prometheus & Grafana guide to RabbitMQ-Overview ([`edb44fe`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/edb44fe2962e8a6a4837d2d8d623c503a6df5984))
 * Update Nodes panels descriptions on RabbitMQ-Overview ([`a3885b9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3885b9a59d32bc77c61ed608c8e95ab2bc99731))
 * Review RabbitMQ-Raft Dashboard with @michaelklishin ([`9a09e10`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a09e1029084220f6fa6c2c256945a42f598d45a))
