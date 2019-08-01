@@ -18,18 +18,11 @@ Commits since `v3.7.17-rc.3`:
 
 * Merge pull request #725 from rabbitmq/rabbitmq-management-723 ([`686b98b4`](https://github.com/rabbitmq/rabbitmq-management/commit/686b98b4f86b8b52c91280a472d5f04e59c08c48))
 
-## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
-Commits since `v3.7.17-rc.2`:
+Commits since `v3.7.17`:
 
-* Merge pull request #32 from rabbitmq/rabbitmq-shovel-management-35-refresh-link-prefix ([`4237289`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4237289b3871adcd5fcf15d73f3bd3d20e3fa2ba))
-
-## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
-
-Commits since `v3.7.17-rc.2`:
-
-* Merge pull request #38 from rabbitmq/rabbitmq-shovel-management-37 ([`33e0005`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/33e0005395e8bfe6cceafbb78618656ece001b51))
-* Merge pull request #36 from rabbitmq/rabbitmq-shovel-management-35-refresh-link-prefix ([`0284d47`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0284d47f6c9a4c5e2091bbf890dbfb390e3baeef))
+* Update rabbitmq-components.mk ([`5f1cc39`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5f1cc39c753380601ad7454468c69d9dc832ea44))
 
 # Changes since RabbitMQ 3.7.17
 
@@ -102,19 +95,6 @@ Commits since `v3.7.16`:
 * feature-flags.ejs: Center `Enable`button in the column ([`0c3d0b44`](https://github.com/rabbitmq/rabbitmq-management/commit/0c3d0b447f7012e31d10e254571fb7a8c0f6690d))
 * Add a new admin panel to list and enable feature flags ([`e0dc1139`](https://github.com/rabbitmq/rabbitmq-management/commit/e0dc11394758db9daf5b2e8a80afba2d3e4a287c))
 
-## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
-
-Commits since `v3.7.16`:
-
-* Merge pull request #32 from rabbitmq/rabbitmq-shovel-management-35-refresh-link-prefix ([`4237289`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4237289b3871adcd5fcf15d73f3bd3d20e3fa2ba))
-
-## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
-
-Commits since `v3.7.16`:
-
-* Merge pull request #38 from rabbitmq/rabbitmq-shovel-management-37 ([`33e0005`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/33e0005395e8bfe6cceafbb78618656ece001b51))
-* Merge pull request #36 from rabbitmq/rabbitmq-shovel-management-35-refresh-link-prefix ([`0284d47`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0284d47f6c9a4c5e2091bbf890dbfb390e3baeef))
-
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
 Commits since `v3.7.16`:
@@ -130,3 +110,9 @@ Commits since `v3.7.16`:
 * README edits ([`2a1c7de`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2a1c7deac20d8dfc203962deee0d0a72025ae5d5))
 * Update README.md (cherry picked from commit fdace7d6d661f44588f0afcc9f282e063cdd4eb0) ([`3a3901b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3a3901b8f8defb02811a1eccbe76b310a36891a3))
 * Update README.md ([`cad1ac3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cad1ac3b784731d7a4a624441ba79c46c0f39459))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.17`:
+
+* Update rabbitmq-components.mk ([`5f1cc39`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5f1cc39c753380601ad7454468c69d9dc832ea44))
