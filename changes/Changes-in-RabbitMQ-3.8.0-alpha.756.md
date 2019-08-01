@@ -282,6 +282,12 @@ Commits since `v3.8.0-beta.5`:
 
 * Update rabbitmq-components.mk ([`cefa28d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cefa28dac95d816b64620ddaaa21e1d0709e544c))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.0-beta.5`:
+
+* Update rabbitmq-components.mk ([`a462fb9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a462fb9d410d2b7d6a303d25b0339f18464a19af))
+
 # Changes since RabbitMQ 3.7.0
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -3945,6 +3951,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`a462fb9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a462fb9d410d2b7d6a303d25b0339f18464a19af))
 * Add package changelog entries for 3.8.0-beta.5 ([`5e68ba6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5e68ba6525c1c813df42d7da31492af8fcd57566))
 * Add OAuth2 plugin ([`c450f77`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c450f77770561c1da043c773b4a58a5c846714f3))
 * Update rabbitmq-components.mk ([`9c2e710`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9c2e710807ecaa005faaffc36b1993681571e0bc))
