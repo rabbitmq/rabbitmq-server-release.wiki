@@ -15,6 +15,7 @@ Commits since `v3.8.0-beta.5`:
 Commits since `v3.8.0-beta.5`:
 
 * Update erlang.mk ([`8c6a531cd`](https://github.com/rabbitmq/rabbitmq-server/commit/8c6a531cd6255198d78e860a726eed0bb5c12e0b))
+* Publish persistent stats for quorum queues ([`f85ad8857`](https://github.com/rabbitmq/rabbitmq-server/commit/f85ad885735a0913aaa3f85508549146f245ce14))
 * Update rabbitmq-components.mk ([`506fa9955`](https://github.com/rabbitmq/rabbitmq-server/commit/506fa99551519009d35274f93cdf35e8a7809b8f))
 * Update rabbitmq-components.mk ([`ebb6d1147`](https://github.com/rabbitmq/rabbitmq-server/commit/ebb6d11472878e71fd008c20bab1f305d990541b))
 
@@ -607,6 +608,7 @@ Commits since `v3.7.4`:
 Commits since `v3.7.4`:
 
 * Update erlang.mk ([`8c6a531cd`](https://github.com/rabbitmq/rabbitmq-server/commit/8c6a531cd6255198d78e860a726eed0bb5c12e0b))
+* Publish persistent stats for quorum queues ([`f85ad8857`](https://github.com/rabbitmq/rabbitmq-server/commit/f85ad885735a0913aaa3f85508549146f245ce14))
 * Update rabbitmq-components.mk ([`506fa9955`](https://github.com/rabbitmq/rabbitmq-server/commit/506fa99551519009d35274f93cdf35e8a7809b8f))
 * Update rabbitmq-components.mk ([`ebb6d1147`](https://github.com/rabbitmq/rabbitmq-server/commit/ebb6d11472878e71fd008c20bab1f305d990541b))
 * Future proof test_util:fake_pid/1 ([`d35182b70`](https://github.com/rabbitmq/rabbitmq-server/commit/d35182b709ed91b12b9b988ba28d1dcbf063370d))
