@@ -14,6 +14,7 @@ Commits since `v3.8.0-beta.5`:
 
 Commits since `v3.8.0-beta.5`:
 
+* Add get empty counter to quorum queues ([`f78d80f49`](https://github.com/rabbitmq/rabbitmq-server/commit/f78d80f49f93d99597e79ceac3e01050168b3010))
 * Update erlang.mk ([`8c6a531cd`](https://github.com/rabbitmq/rabbitmq-server/commit/8c6a531cd6255198d78e860a726eed0bb5c12e0b))
 * Publish persistent stats for quorum queues ([`f85ad8857`](https://github.com/rabbitmq/rabbitmq-server/commit/f85ad885735a0913aaa3f85508549146f245ce14))
 * Update rabbitmq-components.mk ([`506fa9955`](https://github.com/rabbitmq/rabbitmq-server/commit/506fa99551519009d35274f93cdf35e8a7809b8f))
@@ -607,6 +608,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Add get empty counter to quorum queues ([`f78d80f49`](https://github.com/rabbitmq/rabbitmq-server/commit/f78d80f49f93d99597e79ceac3e01050168b3010))
 * Update erlang.mk ([`8c6a531cd`](https://github.com/rabbitmq/rabbitmq-server/commit/8c6a531cd6255198d78e860a726eed0bb5c12e0b))
 * Publish persistent stats for quorum queues ([`f85ad8857`](https://github.com/rabbitmq/rabbitmq-server/commit/f85ad885735a0913aaa3f85508549146f245ce14))
 * Update rabbitmq-components.mk ([`506fa9955`](https://github.com/rabbitmq/rabbitmq-server/commit/506fa99551519009d35274f93cdf35e8a7809b8f))
