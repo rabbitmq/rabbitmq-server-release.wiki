@@ -244,18 +244,9 @@ Commits since `v3.8.0-beta.5`:
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
-Commits since `v3.8.0-beta.5`:
+Commits since `v3.8.0-beta.6`:
 
-* Update erlang.mk ([`eacd38b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eacd38b69c495d1bd976324021a75d41457397b9))
-* Update rabbitmq-components.mk ([`7d73668`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7d736685d517fc76d0268a57d86b1296030d2283))
-* Add prometheus protocol type to listener options - listed in status command ([`c96ae60`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c96ae60809992ca125d7ea834435fa8cd50ea256))
-* Link to Monitoring with Prometheus & Grafana guide to RabbitMQ-Overview ([`edb44fe`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/edb44fe2962e8a6a4837d2d8d623c503a6df5984))
-* Update Nodes panels descriptions on RabbitMQ-Overview ([`a3885b9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3885b9a59d32bc77c61ed608c8e95ab2bc99731))
-* Review RabbitMQ-Raft Dashboard with @michaelklishin ([`9a09e10`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a09e1029084220f6fa6c2c256945a42f598d45a))
-* Update metrics images to latest ([`600f4ad`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/600f4ad6ed3f76b17a1cb3c44b36224eb921b304))
-* Bump RabbitMQ & PerfTest images to latest ([`fe8414c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe8414c7441f2ebaa29bbb1787fd3b3c816921e4))
-* Build on top of latest published RabbitMQ alpha version ([`9ed3d6d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9ed3d6d13b8a4589bdeacfc050064279ded1c8f3))
-* Update rabbitmq-components.mk ([`78b1e24`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/78b1e24db1a2df976a0070a9f7f91302688479cf))
+* Remove duplicate filter ([`a8e0147`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8e014773771a41e0611f68e7b604c03c2c79daa))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -3228,6 +3219,7 @@ Commits since `v3.7.4`:
 
 Commits since `166819045`:
 
+* Remove duplicate filter ([`a8e0147`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8e014773771a41e0611f68e7b604c03c2c79daa))
 * Update erlang.mk ([`eacd38b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eacd38b69c495d1bd976324021a75d41457397b9))
 * Update rabbitmq-components.mk ([`7d73668`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7d736685d517fc76d0268a57d86b1296030d2283))
 * Add prometheus protocol type to listener options - listed in status command ([`c96ae60`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c96ae60809992ca125d7ea834435fa8cd50ea256))
