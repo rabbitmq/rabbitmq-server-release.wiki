@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.0-beta.5
+# Changes since RabbitMQ 3.8.0-beta.6
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -323,11 +323,9 @@ Commits since `v3.8.0-beta.5`:
 
 ## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
 
-Commits since `v3.8.0-beta.5`:
+Commits since `v3.8.0-beta.6`:
 
-* Update erlang.mk ([`2be5cc7`](https://github.com/rabbitmq/rabbitmq-aws/commit/2be5cc7b60ea586976cca762bb50fe17da86f070))
-* Update rabbitmq-components.mk ([`9fa6264`](https://github.com/rabbitmq/rabbitmq-aws/commit/9fa626460abe36f2f5865ff01960db7a9c1b9c78))
-* Update rabbitmq-components.mk ([`960c3ae`](https://github.com/rabbitmq/rabbitmq-aws/commit/960c3ae941b7cade3f7aca66bbd057ce2796ff6a))
+* Adding handling for empty objects ([`fe523e4`](https://github.com/rabbitmq/rabbitmq-aws/commit/fe523e463af396f3d7add8035bf868bd939947c6))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
@@ -368,14 +366,6 @@ Commits since `v3.8.0-beta.5`:
 * Update erlang.mk ([`40f9c35`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/40f9c35ea433f28538482e116920d0494ca2d29d))
 * Update rabbitmq-components.mk ([`52b0127`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52b0127c025598265794269e85f3debe5d4d327b))
 * Update rabbitmq-components.mk ([`cefa28d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cefa28dac95d816b64620ddaaa21e1d0709e544c))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.0-beta.5`:
-
-* Add package changelog entries for 3.8.0-beta.6 ([`05afd37`](https://github.com/rabbitmq/rabbitmq-server-release/commit/05afd370a7da3455f5b929bc748d2d6d277d8c64))
-* Update erlang.mk ([`c5b56b5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c5b56b5fff393d0ad9cc12d980444619a8caf8c1))
-* Update rabbitmq-components.mk ([`a462fb9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a462fb9d410d2b7d6a303d25b0339f18464a19af))
 
 # Changes since RabbitMQ 3.7.0
 
@@ -3738,6 +3728,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Adding handling for empty objects ([`fe523e4`](https://github.com/rabbitmq/rabbitmq-aws/commit/fe523e463af396f3d7add8035bf868bd939947c6))
 * Update erlang.mk ([`2be5cc7`](https://github.com/rabbitmq/rabbitmq-aws/commit/2be5cc7b60ea586976cca762bb50fe17da86f070))
 * Update rabbitmq-components.mk ([`9fa6264`](https://github.com/rabbitmq/rabbitmq-aws/commit/9fa626460abe36f2f5865ff01960db7a9c1b9c78))
 * Update rabbitmq-components.mk ([`960c3ae`](https://github.com/rabbitmq/rabbitmq-aws/commit/960c3ae941b7cade3f7aca66bbd057ce2796ff6a))
