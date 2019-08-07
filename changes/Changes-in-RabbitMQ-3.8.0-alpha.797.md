@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.0-beta.6
+# Changes since RabbitMQ 3.8.0-beta.5
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -12,23 +12,15 @@ Commits since `v3.8.0-beta.5`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.0-beta.5`:
+Commits since `v3.8.0-beta.6`:
 
-* Revert "Bump bundle cuttlefish to Kyorai/cuttlefish@fff866a3a22dc2a8f3d23aa13933b90542485728" ([`f6ca77aa2`](https://github.com/rabbitmq/rabbitmq-server/commit/f6ca77aa207d9b688bb605263717fc16eaca6efb))
-* Bump bundle cuttlefish to Kyorai/cuttlefish@fff866a3a22dc2a8f3d23aa13933b90542485728 ([`ebfb4ea9b`](https://github.com/rabbitmq/rabbitmq-server/commit/ebfb4ea9b09409a9e31008b3494a17062ed5211d))
-* Add get empty counter to quorum queues ([`f78d80f49`](https://github.com/rabbitmq/rabbitmq-server/commit/f78d80f49f93d99597e79ceac3e01050168b3010))
-* Update erlang.mk ([`8c6a531cd`](https://github.com/rabbitmq/rabbitmq-server/commit/8c6a531cd6255198d78e860a726eed0bb5c12e0b))
-* Publish persistent stats for quorum queues ([`f85ad8857`](https://github.com/rabbitmq/rabbitmq-server/commit/f85ad885735a0913aaa3f85508549146f245ce14))
-* Update rabbitmq-components.mk ([`506fa9955`](https://github.com/rabbitmq/rabbitmq-server/commit/506fa99551519009d35274f93cdf35e8a7809b8f))
-* Update rabbitmq-components.mk ([`ebb6d1147`](https://github.com/rabbitmq/rabbitmq-server/commit/ebb6d11472878e71fd008c20bab1f305d990541b))
+* Publish messages_persistent ([`d6071b2cf`](https://github.com/rabbitmq/rabbitmq-server/commit/d6071b2cf77d41eec1c8d38f6f86b9e030c770e1))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
-Commits since `v3.8.0-beta.5`:
+Commits since `v3.8.0-beta.6`:
 
-* Update erlang.mk ([`d6308b7`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/d6308b7f89a5850c63ecf0e7b3694af0b0c8d0e4))
-* Update rabbitmq-components.mk ([`78aa846`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/78aa846111e9854142d08dbf45a8c16b7062bd23))
-* Update rabbitmq-components.mk ([`d2f9fd6`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/d2f9fd6b3418fda3e2d3be7a6a9ab045b0aa5a8c))
+* Makefile: Remove all useless bits ([`2a58ccc`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/2a58ccc73567908b77dec40f26434627c3d7a591))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
@@ -367,6 +359,14 @@ Commits since `v3.8.0-beta.5`:
 * Update rabbitmq-components.mk ([`52b0127`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52b0127c025598265794269e85f3debe5d4d327b))
 * Update rabbitmq-components.mk ([`cefa28d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cefa28dac95d816b64620ddaaa21e1d0709e544c))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.0-beta.5`:
+
+* Add package changelog entries for 3.8.0-beta.6 ([`05afd37`](https://github.com/rabbitmq/rabbitmq-server-release/commit/05afd370a7da3455f5b929bc748d2d6d277d8c64))
+* Update erlang.mk ([`c5b56b5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c5b56b5fff393d0ad9cc12d980444619a8caf8c1))
+* Update rabbitmq-components.mk ([`a462fb9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a462fb9d410d2b7d6a303d25b0339f18464a19af))
+
 # Changes since RabbitMQ 3.7.0
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -592,6 +592,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Publish messages_persistent ([`d6071b2cf`](https://github.com/rabbitmq/rabbitmq-server/commit/d6071b2cf77d41eec1c8d38f6f86b9e030c770e1))
 * Revert "Bump bundle cuttlefish to Kyorai/cuttlefish@fff866a3a22dc2a8f3d23aa13933b90542485728" ([`f6ca77aa2`](https://github.com/rabbitmq/rabbitmq-server/commit/f6ca77aa207d9b688bb605263717fc16eaca6efb))
 * Bump bundle cuttlefish to Kyorai/cuttlefish@fff866a3a22dc2a8f3d23aa13933b90542485728 ([`ebfb4ea9b`](https://github.com/rabbitmq/rabbitmq-server/commit/ebfb4ea9b09409a9e31008b3494a17062ed5211d))
 * Add get empty counter to quorum queues ([`f78d80f49`](https://github.com/rabbitmq/rabbitmq-server/commit/f78d80f49f93d99597e79ceac3e01050168b3010))
@@ -1397,6 +1398,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Makefile: Remove all useless bits ([`2a58ccc`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/2a58ccc73567908b77dec40f26434627c3d7a591))
 * Update erlang.mk ([`d6308b7`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/d6308b7f89a5850c63ecf0e7b3694af0b0c8d0e4))
 * Update rabbitmq-components.mk ([`78aa846`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/78aa846111e9854142d08dbf45a8c16b7062bd23))
 * Update rabbitmq-components.mk ([`d2f9fd6`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/d2f9fd6b3418fda3e2d3be7a6a9ab045b0aa5a8c))
