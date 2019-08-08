@@ -10,6 +10,9 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Bundle Cuttlefish 2.3.0 escript produced on Erlang/OTP 20.3 ([`26fea7e78`](https://github.com/rabbitmq/rabbitmq-server/commit/26fea7e78de89c7ea6facbe8b208507fd5c55622))
+* Log Cuttlefish command at debug level ([`a39338c8b`](https://github.com/rabbitmq/rabbitmq-server/commit/a39338c8b3200fbcc341fc93dd2978326de1859b))
+* Change queue type default ([`60fd06efb`](https://github.com/rabbitmq/rabbitmq-server/commit/60fd06efbf43d4be69bbaf9cfd97b0bc871cf0b6))
 * Update rabbitmq-components.mk ([`b83b20e9e`](https://github.com/rabbitmq/rabbitmq-server/commit/b83b20e9e78fdc2c81a39b257deede4193a59775))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
@@ -240,6 +243,9 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Bundle Cuttlefish 2.3.0 escript produced on Erlang/OTP 20.3 ([`26fea7e78`](https://github.com/rabbitmq/rabbitmq-server/commit/26fea7e78de89c7ea6facbe8b208507fd5c55622))
+* Log Cuttlefish command at debug level ([`a39338c8b`](https://github.com/rabbitmq/rabbitmq-server/commit/a39338c8b3200fbcc341fc93dd2978326de1859b))
+* Change queue type default ([`60fd06efb`](https://github.com/rabbitmq/rabbitmq-server/commit/60fd06efbf43d4be69bbaf9cfd97b0bc871cf0b6))
 * Update rabbitmq-components.mk ([`b83b20e9e`](https://github.com/rabbitmq/rabbitmq-server/commit/b83b20e9e78fdc2c81a39b257deede4193a59775))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
