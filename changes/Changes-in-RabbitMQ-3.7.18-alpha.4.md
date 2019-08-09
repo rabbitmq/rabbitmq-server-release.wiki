@@ -4,6 +4,8 @@
 
 Commits since `v3.7.17`:
 
+* rabbitmq-tools.mk: Fix tags counting in `commits-since-release` ([`9d66a57`](https://github.com/rabbitmq/rabbitmq-common/commit/9d66a575edf48a41df62c460da49cd67063112ca))
+* rabbitmq-tools.mk: Handle RabbitMQ components without tags ([`52adce6`](https://github.com/rabbitmq/rabbitmq-common/commit/52adce6ab87ddb5d32bfca9275731dfa24599ee8))
 * Bump observer_cli to 1.5.2 ([`fd78925`](https://github.com/rabbitmq/rabbitmq-common/commit/fd789259c6ffad957291c1e4c34515f627755f83))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
@@ -237,6 +239,8 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* rabbitmq-tools.mk: Fix tags counting in `commits-since-release` ([`9d66a57`](https://github.com/rabbitmq/rabbitmq-common/commit/9d66a575edf48a41df62c460da49cd67063112ca))
+* rabbitmq-tools.mk: Handle RabbitMQ components without tags ([`52adce6`](https://github.com/rabbitmq/rabbitmq-common/commit/52adce6ab87ddb5d32bfca9275731dfa24599ee8))
 * Bump observer_cli to 1.5.2 ([`fd78925`](https://github.com/rabbitmq/rabbitmq-common/commit/fd789259c6ffad957291c1e4c34515f627755f83))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
