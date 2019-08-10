@@ -231,6 +231,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Update rabbitmq-components.mk ([`794bf25`](https://github.com/rabbitmq/rabbitmq-server-release/commit/794bf25abb5fba74c6de00475c3caa1562a109c8))
 * Update rabbitmq-components.mk ([`5f1cc39`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5f1cc39c753380601ad7454468c69d9dc832ea44))
 
 # Changes since RabbitMQ 3.7.17
@@ -466,4 +467,5 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Update rabbitmq-components.mk ([`794bf25`](https://github.com/rabbitmq/rabbitmq-server-release/commit/794bf25abb5fba74c6de00475c3caa1562a109c8))
 * Update rabbitmq-components.mk ([`5f1cc39`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5f1cc39c753380601ad7454468c69d9dc832ea44))
