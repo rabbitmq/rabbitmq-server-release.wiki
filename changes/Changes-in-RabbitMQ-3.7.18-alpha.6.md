@@ -13,6 +13,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* tcp_listener_sup: Switch to ranch:child_spec/5 ([`175dbfb69`](https://github.com/rabbitmq/rabbitmq-server/commit/175dbfb69e9734748ef21098328b0f20de93fcca))
 * Log file management suite: adapt to Lager 3.8 ([`6a9eb18ca`](https://github.com/rabbitmq/rabbitmq-server/commit/6a9eb18ca1f1f3d5166e923f54f4ed349a1b95a2))
 * Update rabbitmq-components.mk ([`a51590366`](https://github.com/rabbitmq/rabbitmq-server/commit/a515903662566e0fc158918bc1c42fc1a0a8384a))
 * Bundle Cuttlefish 2.3.0 escript produced on Erlang/OTP 20.3 ([`26fea7e78`](https://github.com/rabbitmq/rabbitmq-server/commit/26fea7e78de89c7ea6facbe8b208507fd5c55622))
@@ -287,6 +288,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* tcp_listener_sup: Switch to ranch:child_spec/5 ([`175dbfb69`](https://github.com/rabbitmq/rabbitmq-server/commit/175dbfb69e9734748ef21098328b0f20de93fcca))
 * Log file management suite: adapt to Lager 3.8 ([`6a9eb18ca`](https://github.com/rabbitmq/rabbitmq-server/commit/6a9eb18ca1f1f3d5166e923f54f4ed349a1b95a2))
 * Update rabbitmq-components.mk ([`a51590366`](https://github.com/rabbitmq/rabbitmq-server/commit/a515903662566e0fc158918bc1c42fc1a0a8384a))
 * Bundle Cuttlefish 2.3.0 escript produced on Erlang/OTP 20.3 ([`26fea7e78`](https://github.com/rabbitmq/rabbitmq-server/commit/26fea7e78de89c7ea6facbe8b208507fd5c55622))
