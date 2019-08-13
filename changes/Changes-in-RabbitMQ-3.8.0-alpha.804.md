@@ -165,6 +165,7 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.8.0-beta.6`:
 
+* Set cluster name via config ([`d031cca`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d031cca17e679700319878fcc1f48c78323d3102))
 * Update rabbitmq-components.mk ([`0992815`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0992815eae5020b6a5a77a5fd19eacdb1a917a8b))
 * Update RabbitMQ version to latest alpha ([`507f293`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/507f29334ff97929b5267b7688ceddbbf2466893))
 * Fix test failure message description ([`9b23a5c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b23a5c0cc1fb05225d38df2ce04bac5999cc875))
@@ -3144,6 +3145,7 @@ Commits since `v3.7.4`:
 
 Commits since `166819045`:
 
+* Set cluster name via config ([`d031cca`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d031cca17e679700319878fcc1f48c78323d3102))
 * Update rabbitmq-components.mk ([`0992815`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0992815eae5020b6a5a77a5fd19eacdb1a917a8b))
 * Update RabbitMQ version to latest alpha ([`507f293`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/507f29334ff97929b5267b7688ceddbbf2466893))
 * Fix test failure message description ([`9b23a5c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b23a5c0cc1fb05225d38df2ce04bac5999cc875))
