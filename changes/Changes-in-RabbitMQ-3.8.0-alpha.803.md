@@ -11,6 +11,9 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.8.0-beta.6`:
 
+* Mention cluster_name in rabbitmq.conf.example ([`107bd08a1`](https://github.com/rabbitmq/rabbitmq-server/commit/107bd08a1222d47bcf81891d832cb1fd039cb25b))
+* Only send force_event_refresh events to classic queues ([`f47a339b8`](https://github.com/rabbitmq/rabbitmq-server/commit/f47a339b8e528eaaa8b84e5be146a92ee687b99f))
+* Make it possible to pre-configure cluster name via config ([`1aba6fa06`](https://github.com/rabbitmq/rabbitmq-server/commit/1aba6fa06b040ea888c37be123d003bcd3af15f0))
 * Log file management suite: adapt to Lager 3.8 ([`d6e7c3841`](https://github.com/rabbitmq/rabbitmq-server/commit/d6e7c3841c5f01933e9182da1701bd2ac74eb1ff))
 * Update rabbitmq-components.mk ([`c5c56535f`](https://github.com/rabbitmq/rabbitmq-server/commit/c5c56535f5a53a2d2d68d09269463f4f6044fbca))
 * Bundle Cuttlefish 2.3.0 escript produced on Erlang/OTP 21.3 ([`cd1957a21`](https://github.com/rabbitmq/rabbitmq-server/commit/cd1957a210565110448fd228f3fc1e2880c2843e))
@@ -486,6 +489,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Mention cluster_name in rabbitmq.conf.example ([`107bd08a1`](https://github.com/rabbitmq/rabbitmq-server/commit/107bd08a1222d47bcf81891d832cb1fd039cb25b))
+* Only send force_event_refresh events to classic queues ([`f47a339b8`](https://github.com/rabbitmq/rabbitmq-server/commit/f47a339b8e528eaaa8b84e5be146a92ee687b99f))
+* Make it possible to pre-configure cluster name via config ([`1aba6fa06`](https://github.com/rabbitmq/rabbitmq-server/commit/1aba6fa06b040ea888c37be123d003bcd3af15f0))
 * Log file management suite: adapt to Lager 3.8 ([`d6e7c3841`](https://github.com/rabbitmq/rabbitmq-server/commit/d6e7c3841c5f01933e9182da1701bd2ac74eb1ff))
 * Update rabbitmq-components.mk ([`c5c56535f`](https://github.com/rabbitmq/rabbitmq-server/commit/c5c56535f5a53a2d2d68d09269463f4f6044fbca))
 * Bundle Cuttlefish 2.3.0 escript produced on Erlang/OTP 21.3 ([`cd1957a21`](https://github.com/rabbitmq/rabbitmq-server/commit/cd1957a210565110448fd228f3fc1e2880c2843e))
