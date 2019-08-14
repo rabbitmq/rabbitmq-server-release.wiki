@@ -206,6 +206,7 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.8.0-beta.6`:
 
+* Bump jQuery to 3.4.1 ([`9f0c7a5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9f0c7a56520d1e303fb0b3f001d3ff37af3c8c7b))
 * Update rabbitmq-components.mk ([`26752fe`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/26752fe6232fb0c9651ecdea54cec352e8652e64))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
@@ -218,6 +219,7 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.8.0-beta.6`:
 
+* Bump jQuery to 3.4.1 ([`a482b27`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a482b27be37e24e073ed586b04d844be4126ad47))
 * Update rabbitmq-components.mk ([`1e11f8e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1e11f8ecfdae008050e586ef34f38475007e8bc5))
 
 ## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
@@ -3501,6 +3503,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Bump jQuery to 3.4.1 ([`9f0c7a5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9f0c7a56520d1e303fb0b3f001d3ff37af3c8c7b))
 * Update rabbitmq-components.mk ([`26752fe`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/26752fe6232fb0c9651ecdea54cec352e8652e64))
 * Update erlang.mk ([`6d9ab9d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6d9ab9d1fe600d07e978b51d76637a90656d37f2))
 * Update rabbitmq-components.mk ([`fcff5b0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fcff5b07152822d4210a584ad2d5c1aba4c2a6a3))
@@ -3631,6 +3634,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Bump jQuery to 3.4.1 ([`a482b27`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a482b27be37e24e073ed586b04d844be4126ad47))
 * Update rabbitmq-components.mk ([`1e11f8e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1e11f8ecfdae008050e586ef34f38475007e8bc5))
 * Update erlang.mk ([`f9a37de`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f9a37de27704720be9541453d918582032f48c68))
 * Update rabbitmq-components.mk ([`f8329c4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f8329c4fc68026ac43c15df147d606fd3610eea3))
