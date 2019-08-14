@@ -42,6 +42,7 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.8.0-beta.6`:
 
+* Makefile: Don't set `$(ELIXIR_LIB_DIR)` here ([`5ba85b7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5ba85b7d1b0180ea0421cc300187dc5bb2d7aa77))
 * Update rabbitmq-components.mk ([`35a7cad`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/35a7cad3ac01c6e022e058b6927acf47f3ed01ad))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
@@ -132,6 +133,7 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.8.0-beta.6`:
 
+* Makefile: Don't set `$(ELIXIR_LIB_DIR)` here ([`186496d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/186496d896ed8e5e6cfc9181609ad7879ca2c9dc))
 * Update rabbitmq-components.mk ([`3f96a43`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3f96a43fe583c70de57849055ee9054e0bda7875))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
@@ -1446,6 +1448,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Makefile: Don't set `$(ELIXIR_LIB_DIR)` here ([`5ba85b7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5ba85b7d1b0180ea0421cc300187dc5bb2d7aa77))
 * Update rabbitmq-components.mk ([`35a7cad`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/35a7cad3ac01c6e022e058b6927acf47f3ed01ad))
 * Update erlang.mk ([`6841075`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/68410750833711f02f6306b9940ce6cc8cf1da5b))
 * Update rabbitmq-components.mk ([`c38568d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c38568d1ad884c8b3fefa173000743081a64481c))
@@ -2519,6 +2522,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Makefile: Don't set `$(ELIXIR_LIB_DIR)` here ([`186496d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/186496d896ed8e5e6cfc9181609ad7879ca2c9dc))
 * Update rabbitmq-components.mk ([`3f96a43`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3f96a43fe583c70de57849055ee9054e0bda7875))
 * Update erlang.mk ([`e7389b3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e7389b381036a2da8e60b0a0ea02768c63d58e2b))
 * Update rabbitmq-components.mk ([`e82a158`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e82a158a1908a3a583f49cb4915e54a413e5b54a))
