@@ -4,6 +4,9 @@
 
 Commits since `v3.8.0-beta.6`:
 
+* rabbitmq-{build,run,tools}.mk: Pass several variables to sub-makes ([`dc9ad23`](https://github.com/rabbitmq/rabbitmq-common/commit/dc9ad23b70734408ff39c15275043ed138fba9c1))
+* rabbitmq-run.mk: No need to find erl_call(1) ([`8b21e1f`](https://github.com/rabbitmq/rabbitmq-common/commit/8b21e1f4094fc99a6d176581fc1598ca22595a46))
+* rabbitmq-run.mk: Use GNU Make functions to prepare $(DIST_ERL_LIBS) ([`43a21ce`](https://github.com/rabbitmq/rabbitmq-common/commit/43a21cec4f0e23a57a1687bfbdd91ba65855f50c))
 * Bump Lager to 3.8.0 ([`560c36a`](https://github.com/rabbitmq/rabbitmq-common/commit/560c36aca246689fc75f613854ede61453b5f8a8))
 * rabbitmq-tools.mk: Fix tags counting in `commits-since-release` ([`6d73a56`](https://github.com/rabbitmq/rabbitmq-common/commit/6d73a561f4c7d4495fb47771072d89642ad0bcda))
 
@@ -11,6 +14,7 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.8.0-beta.6`:
 
+* Remove short name formatting ([`9fd5d5661`](https://github.com/rabbitmq/rabbitmq-server/commit/9fd5d5661245c22c098ca4961e6066c8d9ef8cec))
 * Mention cluster_name in rabbitmq.conf.example ([`107bd08a1`](https://github.com/rabbitmq/rabbitmq-server/commit/107bd08a1222d47bcf81891d832cb1fd039cb25b))
 * Only send force_event_refresh events to classic queues ([`f47a339b8`](https://github.com/rabbitmq/rabbitmq-server/commit/f47a339b8e528eaaa8b84e5be146a92ee687b99f))
 * Make it possible to pre-configure cluster name via config ([`1aba6fa06`](https://github.com/rabbitmq/rabbitmq-server/commit/1aba6fa06b040ea888c37be123d003bcd3af15f0))
@@ -103,6 +107,7 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.8.0-beta.6`:
 
+* Makefile: Don't set `$(ELIXIR_LIB_DIR)` here ([`e1ffb9a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e1ffb9a283f65cbdd329a8c7634c74a404dec20b))
 * Update rabbitmq-components.mk ([`c383d44`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c383d4493975d817eace5da0c375fc78f76779cf))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
@@ -167,6 +172,12 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.8.0-beta.6`:
 
+* Use different names for *_process_reductions_total metrics ([`81d247d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/81d247d738d58e7a01d6121dd2f7ad1758b7a94a))
+* Fix test that fails when the metric is empty ([`c57c227`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c57c227fdd60492e5f3bc18694b49519ef435eba))
+* Reorder elements in metric names & improve naming ([`8cad066`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8cad066574929c6c9373790ce75b9c8ee0d0119b))
+* Use past-tense in metrics that capture what happened ([`166940e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/166940e9b673d194425935f3b6a6d4661ff5ca44))
+* Increase Prometheus scrape to 15s & match across all metrics ([`8dbc56b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8dbc56bd0c17feb9f9a289304e9a998d2d819853))
+* Review metric naming with @brian-brazil ([`5218608`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/521860893bf92118993ae008222bd84fe30d88e4))
 * Set cluster name via config ([`d031cca`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d031cca17e679700319878fcc1f48c78323d3102))
 * Update rabbitmq-components.mk ([`0992815`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0992815eae5020b6a5a77a5fd19eacdb1a917a8b))
 * Update RabbitMQ version to latest alpha ([`507f293`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/507f29334ff97929b5267b7688ceddbbf2466893))
@@ -273,6 +284,9 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-{build,run,tools}.mk: Pass several variables to sub-makes ([`dc9ad23`](https://github.com/rabbitmq/rabbitmq-common/commit/dc9ad23b70734408ff39c15275043ed138fba9c1))
+* rabbitmq-run.mk: No need to find erl_call(1) ([`8b21e1f`](https://github.com/rabbitmq/rabbitmq-common/commit/8b21e1f4094fc99a6d176581fc1598ca22595a46))
+* rabbitmq-run.mk: Use GNU Make functions to prepare $(DIST_ERL_LIBS) ([`43a21ce`](https://github.com/rabbitmq/rabbitmq-common/commit/43a21cec4f0e23a57a1687bfbdd91ba65855f50c))
 * Bump Lager to 3.8.0 ([`560c36a`](https://github.com/rabbitmq/rabbitmq-common/commit/560c36aca246689fc75f613854ede61453b5f8a8))
 * rabbitmq-tools.mk: Fix tags counting in `commits-since-release` ([`6d73a56`](https://github.com/rabbitmq/rabbitmq-common/commit/6d73a561f4c7d4495fb47771072d89642ad0bcda))
 * Update erlang.mk ([`14b7314`](https://github.com/rabbitmq/rabbitmq-common/commit/14b7314e577982962c67e222d3d2b69861fc7b01))
@@ -494,6 +508,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Remove short name formatting ([`9fd5d5661`](https://github.com/rabbitmq/rabbitmq-server/commit/9fd5d5661245c22c098ca4961e6066c8d9ef8cec))
 * Mention cluster_name in rabbitmq.conf.example ([`107bd08a1`](https://github.com/rabbitmq/rabbitmq-server/commit/107bd08a1222d47bcf81891d832cb1fd039cb25b))
 * Only send force_event_refresh events to classic queues ([`f47a339b8`](https://github.com/rabbitmq/rabbitmq-server/commit/f47a339b8e528eaaa8b84e5be146a92ee687b99f))
 * Make it possible to pre-configure cluster name via config ([`1aba6fa06`](https://github.com/rabbitmq/rabbitmq-server/commit/1aba6fa06b040ea888c37be123d003bcd3af15f0))
@@ -2152,6 +2167,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Makefile: Don't set `$(ELIXIR_LIB_DIR)` here ([`e1ffb9a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e1ffb9a283f65cbdd329a8c7634c74a404dec20b))
 * Update rabbitmq-components.mk ([`c383d44`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c383d4493975d817eace5da0c375fc78f76779cf))
 * Update erlang.mk ([`44b923f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/44b923f4ee894e22ad8efb12c864f3375506c3d8))
 * Update rabbitmq-components.mk ([`83aef8e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/83aef8ede597bf983df138d8f229688fd769c2b5))
@@ -3151,6 +3167,12 @@ Commits since `v3.7.4`:
 
 Commits since `166819045`:
 
+* Use different names for *_process_reductions_total metrics ([`81d247d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/81d247d738d58e7a01d6121dd2f7ad1758b7a94a))
+* Fix test that fails when the metric is empty ([`c57c227`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c57c227fdd60492e5f3bc18694b49519ef435eba))
+* Reorder elements in metric names & improve naming ([`8cad066`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8cad066574929c6c9373790ce75b9c8ee0d0119b))
+* Use past-tense in metrics that capture what happened ([`166940e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/166940e9b673d194425935f3b6a6d4661ff5ca44))
+* Increase Prometheus scrape to 15s & match across all metrics ([`8dbc56b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8dbc56bd0c17feb9f9a289304e9a998d2d819853))
+* Review metric naming with @brian-brazil ([`5218608`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/521860893bf92118993ae008222bd84fe30d88e4))
 * Set cluster name via config ([`d031cca`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d031cca17e679700319878fcc1f48c78323d3102))
 * Update rabbitmq-components.mk ([`0992815`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0992815eae5020b6a5a77a5fd19eacdb1a917a8b))
 * Update RabbitMQ version to latest alpha ([`507f293`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/507f29334ff97929b5267b7688ceddbbf2466893))
