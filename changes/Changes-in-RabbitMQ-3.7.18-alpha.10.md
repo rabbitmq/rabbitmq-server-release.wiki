@@ -4,6 +4,12 @@
 
 Commits since `v3.7.17`:
 
+* rabbitmq-{build,run,tools}.mk: Pass several variables to sub-makes ([`e90c8b6`](https://github.com/rabbitmq/rabbitmq-common/commit/e90c8b6529ede5d141c91bcd1d9f00995fd08e80))
+* rabbitmq-run.mk: No need to find erl_call(1) ([`c692f50`](https://github.com/rabbitmq/rabbitmq-common/commit/c692f50fc316f4ffb90384a79785bf440abee540))
+* rabbitmq-run.mk: Use GNU Make functions to prepare $(DIST_ERL_LIBS) ([`cc6e605`](https://github.com/rabbitmq/rabbitmq-common/commit/cc6e605ea879d3b7a8411ee5c4ea46d580e2fdff))
+* rabbitmq-run.mk: Compute MQTT and STOMP TCP ports for `run-broker` ([`298f314`](https://github.com/rabbitmq/rabbitmq-common/commit/298f314d593660e38be6c303e001ea6f3de66d83))
+* Allow RABBITMQ_CONFIG_FILE make variable to be overwritten ([`55abeef`](https://github.com/rabbitmq/rabbitmq-common/commit/55abeefaadfb429b6d10e8e05d908431329a600f))
+* Replace use of erl_call with rabbitmqctl ([`bd86223`](https://github.com/rabbitmq/rabbitmq-common/commit/bd86223360b398385fdee7d5f923e9bddb14024f))
 * Bump Lager to 3.8.0 ([`eda9bfc`](https://github.com/rabbitmq/rabbitmq-common/commit/eda9bfc995b39b8fd13ee059e33a1e408580f02e))
 * rabbitmq-tools.mk: Fix tags counting in `commits-since-release` ([`9d66a57`](https://github.com/rabbitmq/rabbitmq-common/commit/9d66a575edf48a41df62c460da49cd67063112ca))
 * rabbitmq-tools.mk: Handle RabbitMQ components without tags ([`52adce6`](https://github.com/rabbitmq/rabbitmq-common/commit/52adce6ab87ddb5d32bfca9275731dfa24599ee8))
@@ -13,6 +19,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Remove short name formatting ([`6054e6116`](https://github.com/rabbitmq/rabbitmq-server/commit/6054e611628e65544a0f58a71ee528bf95324a8e))
 * tcp_listener_sup: Switch to ranch:child_spec/5 ([`175dbfb69`](https://github.com/rabbitmq/rabbitmq-server/commit/175dbfb69e9734748ef21098328b0f20de93fcca))
 * Log file management suite: adapt to Lager 3.8 ([`6a9eb18ca`](https://github.com/rabbitmq/rabbitmq-server/commit/6a9eb18ca1f1f3d5166e923f54f4ed349a1b95a2))
 * Update rabbitmq-components.mk ([`a51590366`](https://github.com/rabbitmq/rabbitmq-server/commit/a515903662566e0fc158918bc1c42fc1a0a8384a))
@@ -207,6 +214,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Bump jQuery to 3.4.1 ([`8113963`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/81139631330a44d2966fdad69f927d6eccb6d178))
 * Update rabbitmq-components.mk ([`8104812`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/81048128c8e03a385f6dc2b4bb58698e8e51da65))
 * Update rabbitmq-components.mk ([`059717c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/059717ca034f148671918d66b6b4e231aa8571cb))
 
@@ -221,6 +229,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Bump jQuery to 3.4.1 ([`60466f4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/60466f47b3f039cd093c79df16faafbe5c9d5ee2))
 * Update rabbitmq-components.mk ([`dfa564b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dfa564b92ab0641de5bc25787b7a2739a2c6238a))
 * Update rabbitmq-components.mk ([`412ad67`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/412ad67db94c6097dc6a7f711a70bad1fbc6e88c))
 
@@ -279,6 +288,12 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* rabbitmq-{build,run,tools}.mk: Pass several variables to sub-makes ([`e90c8b6`](https://github.com/rabbitmq/rabbitmq-common/commit/e90c8b6529ede5d141c91bcd1d9f00995fd08e80))
+* rabbitmq-run.mk: No need to find erl_call(1) ([`c692f50`](https://github.com/rabbitmq/rabbitmq-common/commit/c692f50fc316f4ffb90384a79785bf440abee540))
+* rabbitmq-run.mk: Use GNU Make functions to prepare $(DIST_ERL_LIBS) ([`cc6e605`](https://github.com/rabbitmq/rabbitmq-common/commit/cc6e605ea879d3b7a8411ee5c4ea46d580e2fdff))
+* rabbitmq-run.mk: Compute MQTT and STOMP TCP ports for `run-broker` ([`298f314`](https://github.com/rabbitmq/rabbitmq-common/commit/298f314d593660e38be6c303e001ea6f3de66d83))
+* Allow RABBITMQ_CONFIG_FILE make variable to be overwritten ([`55abeef`](https://github.com/rabbitmq/rabbitmq-common/commit/55abeefaadfb429b6d10e8e05d908431329a600f))
+* Replace use of erl_call with rabbitmqctl ([`bd86223`](https://github.com/rabbitmq/rabbitmq-common/commit/bd86223360b398385fdee7d5f923e9bddb14024f))
 * Bump Lager to 3.8.0 ([`eda9bfc`](https://github.com/rabbitmq/rabbitmq-common/commit/eda9bfc995b39b8fd13ee059e33a1e408580f02e))
 * rabbitmq-tools.mk: Fix tags counting in `commits-since-release` ([`9d66a57`](https://github.com/rabbitmq/rabbitmq-common/commit/9d66a575edf48a41df62c460da49cd67063112ca))
 * rabbitmq-tools.mk: Handle RabbitMQ components without tags ([`52adce6`](https://github.com/rabbitmq/rabbitmq-common/commit/52adce6ab87ddb5d32bfca9275731dfa24599ee8))
@@ -288,6 +303,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Remove short name formatting ([`6054e6116`](https://github.com/rabbitmq/rabbitmq-server/commit/6054e611628e65544a0f58a71ee528bf95324a8e))
 * tcp_listener_sup: Switch to ranch:child_spec/5 ([`175dbfb69`](https://github.com/rabbitmq/rabbitmq-server/commit/175dbfb69e9734748ef21098328b0f20de93fcca))
 * Log file management suite: adapt to Lager 3.8 ([`6a9eb18ca`](https://github.com/rabbitmq/rabbitmq-server/commit/6a9eb18ca1f1f3d5166e923f54f4ed349a1b95a2))
 * Update rabbitmq-components.mk ([`a51590366`](https://github.com/rabbitmq/rabbitmq-server/commit/a515903662566e0fc158918bc1c42fc1a0a8384a))
@@ -482,6 +498,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Bump jQuery to 3.4.1 ([`8113963`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/81139631330a44d2966fdad69f927d6eccb6d178))
 * Update rabbitmq-components.mk ([`8104812`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/81048128c8e03a385f6dc2b4bb58698e8e51da65))
 * Update rabbitmq-components.mk ([`059717c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/059717ca034f148671918d66b6b4e231aa8571cb))
 
@@ -496,6 +513,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Bump jQuery to 3.4.1 ([`60466f4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/60466f47b3f039cd093c79df16faafbe5c9d5ee2))
 * Update rabbitmq-components.mk ([`dfa564b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dfa564b92ab0641de5bc25787b7a2739a2c6238a))
 * Update rabbitmq-components.mk ([`412ad67`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/412ad67db94c6097dc6a7f711a70bad1fbc6e88c))
 
