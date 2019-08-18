@@ -4,6 +4,9 @@
 
 Commits since `v3.7.17`:
 
+* Merge pull request #334 from rabbitmq/optimise-erlang-timers ([`1e7ae5e`](https://github.com/rabbitmq/rabbitmq-common/commit/1e7ae5ea3d6b6d6f367741089cf5104c08442fe2))
+* Merge branch 'codeadict-gen_server2_stop' ([`46c5be5`](https://github.com/rabbitmq/rabbitmq-common/commit/46c5be56b0a72dd2ce0ad604795fac6295d8e7a8))
+* Merge pull request #332 from rabbitmq/rabbitmq-erlang-client-123-crypted-password-in-state ([`85b6ede`](https://github.com/rabbitmq/rabbitmq-common/commit/85b6edefe878144e3be4c2b68a8c483e0883e3d6))
 * rabbitmq-{build,run,tools}.mk: Pass several variables to sub-makes ([`e90c8b6`](https://github.com/rabbitmq/rabbitmq-common/commit/e90c8b6529ede5d141c91bcd1d9f00995fd08e80))
 * rabbitmq-run.mk: No need to find erl_call(1) ([`c692f50`](https://github.com/rabbitmq/rabbitmq-common/commit/c692f50fc316f4ffb90384a79785bf440abee540))
 * rabbitmq-run.mk: Use GNU Make functions to prepare $(DIST_ERL_LIBS) ([`cc6e605`](https://github.com/rabbitmq/rabbitmq-common/commit/cc6e605ea879d3b7a8411ee5c4ea46d580e2fdff))
@@ -19,6 +22,8 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* channel_source suite: remove an assertion that relies on unobfuscated password ([`bc1a1249a`](https://github.com/rabbitmq/rabbitmq-server/commit/bc1a1249a708be2aa3fb2061ed4a8771b5f25ccc))
+* Merge pull request #2082 from rabbitmq/optimise-erlang-timers ([`2a891a0fc`](https://github.com/rabbitmq/rabbitmq-server/commit/2a891a0fc5ed942fc38aa7101636ed1e73a8cc67))
 * Remove short name formatting ([`6054e6116`](https://github.com/rabbitmq/rabbitmq-server/commit/6054e611628e65544a0f58a71ee528bf95324a8e))
 * tcp_listener_sup: Switch to ranch:child_spec/5 ([`175dbfb69`](https://github.com/rabbitmq/rabbitmq-server/commit/175dbfb69e9734748ef21098328b0f20de93fcca))
 * Log file management suite: adapt to Lager 3.8 ([`6a9eb18ca`](https://github.com/rabbitmq/rabbitmq-server/commit/6a9eb18ca1f1f3d5166e923f54f4ed349a1b95a2))
@@ -96,6 +101,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #94 from rabbitmq/rabbitmq-erlang-client-123-crypted-password-in-state ([`de6de5a`](https://github.com/rabbitmq/rabbitmq-federation/commit/de6de5a54da5dc20df86e1584548ce317c9472af))
 * Update rabbitmq-components.mk ([`7846598`](https://github.com/rabbitmq/rabbitmq-federation/commit/7846598b3b9c8bbee360acbac7de981eb4136160))
 * Update rabbitmq-components.mk ([`586c540`](https://github.com/rabbitmq/rabbitmq-federation/commit/586c540e7de528b68464e3a3444d3f4250f1945c))
 
@@ -290,6 +296,9 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #334 from rabbitmq/optimise-erlang-timers ([`1e7ae5e`](https://github.com/rabbitmq/rabbitmq-common/commit/1e7ae5ea3d6b6d6f367741089cf5104c08442fe2))
+* Merge branch 'codeadict-gen_server2_stop' ([`46c5be5`](https://github.com/rabbitmq/rabbitmq-common/commit/46c5be56b0a72dd2ce0ad604795fac6295d8e7a8))
+* Merge pull request #332 from rabbitmq/rabbitmq-erlang-client-123-crypted-password-in-state ([`85b6ede`](https://github.com/rabbitmq/rabbitmq-common/commit/85b6edefe878144e3be4c2b68a8c483e0883e3d6))
 * rabbitmq-{build,run,tools}.mk: Pass several variables to sub-makes ([`e90c8b6`](https://github.com/rabbitmq/rabbitmq-common/commit/e90c8b6529ede5d141c91bcd1d9f00995fd08e80))
 * rabbitmq-run.mk: No need to find erl_call(1) ([`c692f50`](https://github.com/rabbitmq/rabbitmq-common/commit/c692f50fc316f4ffb90384a79785bf440abee540))
 * rabbitmq-run.mk: Use GNU Make functions to prepare $(DIST_ERL_LIBS) ([`cc6e605`](https://github.com/rabbitmq/rabbitmq-common/commit/cc6e605ea879d3b7a8411ee5c4ea46d580e2fdff))
@@ -305,6 +314,8 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* channel_source suite: remove an assertion that relies on unobfuscated password ([`bc1a1249a`](https://github.com/rabbitmq/rabbitmq-server/commit/bc1a1249a708be2aa3fb2061ed4a8771b5f25ccc))
+* Merge pull request #2082 from rabbitmq/optimise-erlang-timers ([`2a891a0fc`](https://github.com/rabbitmq/rabbitmq-server/commit/2a891a0fc5ed942fc38aa7101636ed1e73a8cc67))
 * Remove short name formatting ([`6054e6116`](https://github.com/rabbitmq/rabbitmq-server/commit/6054e611628e65544a0f58a71ee528bf95324a8e))
 * tcp_listener_sup: Switch to ranch:child_spec/5 ([`175dbfb69`](https://github.com/rabbitmq/rabbitmq-server/commit/175dbfb69e9734748ef21098328b0f20de93fcca))
 * Log file management suite: adapt to Lager 3.8 ([`6a9eb18ca`](https://github.com/rabbitmq/rabbitmq-server/commit/6a9eb18ca1f1f3d5166e923f54f4ed349a1b95a2))
@@ -382,6 +393,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #94 from rabbitmq/rabbitmq-erlang-client-123-crypted-password-in-state ([`de6de5a`](https://github.com/rabbitmq/rabbitmq-federation/commit/de6de5a54da5dc20df86e1584548ce317c9472af))
 * Update rabbitmq-components.mk ([`7846598`](https://github.com/rabbitmq/rabbitmq-federation/commit/7846598b3b9c8bbee360acbac7de981eb4136160))
 * Update rabbitmq-components.mk ([`586c540`](https://github.com/rabbitmq/rabbitmq-federation/commit/586c540e7de528b68464e3a3444d3f4250f1945c))
 
