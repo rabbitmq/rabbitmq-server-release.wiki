@@ -39,6 +39,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #41 from rabbitmq/optimise-erlang-timers ([`675a68b`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/675a68b36c838c28871cb3c372099f4751eb1020))
 * Update rabbitmq-components.mk ([`bf56c82`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/bf56c82d7ebc680942f71ca219bca675f460645f))
 * Update rabbitmq-components.mk ([`0c81e51`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/0c81e514f827afd80e99c399ae062452573b7eed))
 
@@ -172,6 +173,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #731 from rabbitmq/optimise-erlang-timers ([`de93673b`](https://github.com/rabbitmq/rabbitmq-management/commit/de93673bbd29e59227a3b7c6a03e17034457ab36))
 * Update rabbitmq-components.mk ([`84761a1e`](https://github.com/rabbitmq/rabbitmq-management/commit/84761a1e8f81d4ee32954026bf41beb118337580))
 * Update rabbitmq-components.mk ([`b3cfe986`](https://github.com/rabbitmq/rabbitmq-management/commit/b3cfe9864882ec7194a2e2c59f7cdc26c0a192b3))
 
@@ -323,6 +325,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #41 from rabbitmq/optimise-erlang-timers ([`675a68b`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/675a68b36c838c28871cb3c372099f4751eb1020))
 * Update rabbitmq-components.mk ([`bf56c82`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/bf56c82d7ebc680942f71ca219bca675f460645f))
 * Update rabbitmq-components.mk ([`0c81e51`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/0c81e514f827afd80e99c399ae062452573b7eed))
 
@@ -456,6 +459,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #731 from rabbitmq/optimise-erlang-timers ([`de93673b`](https://github.com/rabbitmq/rabbitmq-management/commit/de93673bbd29e59227a3b7c6a03e17034457ab36))
 * Update rabbitmq-components.mk ([`84761a1e`](https://github.com/rabbitmq/rabbitmq-management/commit/84761a1e8f81d4ee32954026bf41beb118337580))
 * Update rabbitmq-components.mk ([`b3cfe986`](https://github.com/rabbitmq/rabbitmq-management/commit/b3cfe9864882ec7194a2e2c59f7cdc26c0a192b3))
 
