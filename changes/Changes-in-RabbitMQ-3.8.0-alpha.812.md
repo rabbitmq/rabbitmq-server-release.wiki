@@ -14,6 +14,9 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.8.0-beta.6`:
 
+* channel_source_SUITE: Wait for channel termination ([`84c59b76f`](https://github.com/rabbitmq/rabbitmq-server/commit/84c59b76fd50998635a23c44c9c78872520c512c))
+* cluster_rename_SUITE: Bump timetrap from 8 to 15 minutes ([`265ddce21`](https://github.com/rabbitmq/rabbitmq-server/commit/265ddce2158a9ef3110751182ba32710fffcad1c))
+* rabbit_amqqueue: Return empty list in consumers/1 when the queue is gone ([`7fea12521`](https://github.com/rabbitmq/rabbitmq-server/commit/7fea125217ced6aec7b48d06c6f267cee7b58973))
 * Remove short name formatting ([`9fd5d5661`](https://github.com/rabbitmq/rabbitmq-server/commit/9fd5d5661245c22c098ca4961e6066c8d9ef8cec))
 * Mention cluster_name in rabbitmq.conf.example ([`107bd08a1`](https://github.com/rabbitmq/rabbitmq-server/commit/107bd08a1222d47bcf81891d832cb1fd039cb25b))
 * Only send force_event_refresh events to classic queues ([`f47a339b8`](https://github.com/rabbitmq/rabbitmq-server/commit/f47a339b8e528eaaa8b84e5be146a92ee687b99f))
@@ -36,6 +39,7 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.8.0-beta.6`:
 
+* Replace timer:send_after/3 by erlang:send_after/3 ([`a91784e`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/a91784ebe9f2032b713eaf0750896632ba4c8ec6))
 * Update rabbitmq-components.mk ([`54f1e72`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/54f1e72fda21ffc520e0d02dc1ba8c2fa4a36d23))
 * Fix type specification ([`18f641e`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/18f641e8f78a4c107bbc54db50826cda6486c9e0))
 * Add working properties ([`8094dca`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/8094dca95162c81174c4a210416382e6f91593ed))
@@ -163,6 +167,7 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.8.0-beta.6`:
 
+* Replace timer:send_after/3 by erlang:send_after/3 ([`22c4172d`](https://github.com/rabbitmq/rabbitmq-management/commit/22c4172d848abfd23aa7a5cbf9dd4f9418d219d9))
 * Bump Lager to 3.8.0 ([`ce651507`](https://github.com/rabbitmq/rabbitmq-management/commit/ce65150727aea0dc18fd180600d9a41e7526f7ac))
 * Ensure that a request without auth header does not return a basic auth prompt ([`d4d26d5b`](https://github.com/rabbitmq/rabbitmq-management/commit/d4d26d5bb5939e22b697fc113e626f3c3cf40971))
 * Naming ([`cc8b0bef`](https://github.com/rabbitmq/rabbitmq-management/commit/cc8b0bef03103bc3f0f2b97a327e0f4c400c4312))
@@ -508,6 +513,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* channel_source_SUITE: Wait for channel termination ([`84c59b76f`](https://github.com/rabbitmq/rabbitmq-server/commit/84c59b76fd50998635a23c44c9c78872520c512c))
+* cluster_rename_SUITE: Bump timetrap from 8 to 15 minutes ([`265ddce21`](https://github.com/rabbitmq/rabbitmq-server/commit/265ddce2158a9ef3110751182ba32710fffcad1c))
+* rabbit_amqqueue: Return empty list in consumers/1 when the queue is gone ([`7fea12521`](https://github.com/rabbitmq/rabbitmq-server/commit/7fea125217ced6aec7b48d06c6f267cee7b58973))
 * Remove short name formatting ([`9fd5d5661`](https://github.com/rabbitmq/rabbitmq-server/commit/9fd5d5661245c22c098ca4961e6066c8d9ef8cec))
 * Mention cluster_name in rabbitmq.conf.example ([`107bd08a1`](https://github.com/rabbitmq/rabbitmq-server/commit/107bd08a1222d47bcf81891d832cb1fd039cb25b))
 * Only send force_event_refresh events to classic queues ([`f47a339b8`](https://github.com/rabbitmq/rabbitmq-server/commit/f47a339b8e528eaaa8b84e5be146a92ee687b99f))
@@ -1380,6 +1388,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Replace timer:send_after/3 by erlang:send_after/3 ([`a91784e`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/a91784ebe9f2032b713eaf0750896632ba4c8ec6))
 * Update rabbitmq-components.mk ([`54f1e72`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/54f1e72fda21ffc520e0d02dc1ba8c2fa4a36d23))
 * Fix type specification ([`18f641e`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/18f641e8f78a4c107bbc54db50826cda6486c9e0))
 * Add working properties ([`8094dca`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/8094dca95162c81174c4a210416382e6f91593ed))
@@ -2843,6 +2852,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Replace timer:send_after/3 by erlang:send_after/3 ([`22c4172d`](https://github.com/rabbitmq/rabbitmq-management/commit/22c4172d848abfd23aa7a5cbf9dd4f9418d219d9))
 * Bump Lager to 3.8.0 ([`ce651507`](https://github.com/rabbitmq/rabbitmq-management/commit/ce65150727aea0dc18fd180600d9a41e7526f7ac))
 * Ensure that a request without auth header does not return a basic auth prompt ([`d4d26d5b`](https://github.com/rabbitmq/rabbitmq-management/commit/d4d26d5bb5939e22b697fc113e626f3c3cf40971))
 * Naming ([`cc8b0bef`](https://github.com/rabbitmq/rabbitmq-management/commit/cc8b0bef03103bc3f0f2b97a327e0f4c400c4312))
