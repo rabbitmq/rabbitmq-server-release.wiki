@@ -52,6 +52,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #92 from rabbitmq/handle-refused-access ([`2c09aad`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2c09aad0a85f38be74ef6123b181fccba8ece7b7))
 * Update rabbitmq-components.mk ([`8f801b9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8f801b95ce6ebcefde48d1a271ebf34c79d6e641))
 * Update rabbitmq-components.mk ([`c43efc9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c43efc961e623ae25a085688f595671c78d7954e))
 
@@ -344,6 +345,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #92 from rabbitmq/handle-refused-access ([`2c09aad`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2c09aad0a85f38be74ef6123b181fccba8ece7b7))
 * Update rabbitmq-components.mk ([`8f801b9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8f801b95ce6ebcefde48d1a271ebf34c79d6e641))
 * Update rabbitmq-components.mk ([`c43efc9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c43efc961e623ae25a085688f595671c78d7954e))
 
