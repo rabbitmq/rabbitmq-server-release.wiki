@@ -4,16 +4,23 @@
 
 Commits since `v3.8.0-beta.6`:
 
+* Switch to eunit macros for assertions ([`7113a38`](https://github.com/rabbitmq/rabbitmq-common/commit/7113a38d3c88395846a4131e2a54c6ad8c7c3a85))
+* Add stop{1,3} functions to gen_server2 ([`0266a02`](https://github.com/rabbitmq/rabbitmq-common/commit/0266a02a0cb96fe96b4d20eb1f96b43ab4864312))
+* Replace timer:send_after/3 by erlang:send_after/3 ([`2dfd79c`](https://github.com/rabbitmq/rabbitmq-common/commit/2dfd79c42ea3ef1209ac2251a4f6cc43261e4e74))
 * rabbitmq-{build,run,tools}.mk: Pass several variables to sub-makes ([`dc9ad23`](https://github.com/rabbitmq/rabbitmq-common/commit/dc9ad23b70734408ff39c15275043ed138fba9c1))
 * rabbitmq-run.mk: No need to find erl_call(1) ([`8b21e1f`](https://github.com/rabbitmq/rabbitmq-common/commit/8b21e1f4094fc99a6d176581fc1598ca22595a46))
 * rabbitmq-run.mk: Use GNU Make functions to prepare $(DIST_ERL_LIBS) ([`43a21ce`](https://github.com/rabbitmq/rabbitmq-common/commit/43a21cec4f0e23a57a1687bfbdd91ba65855f50c))
+* Use credentials obfuscation application ([`ba37a45`](https://github.com/rabbitmq/rabbitmq-common/commit/ba37a450d97878f3a3181275aad46bea1f764e0b))
 * Bump Lager to 3.8.0 ([`560c36a`](https://github.com/rabbitmq/rabbitmq-common/commit/560c36aca246689fc75f613854ede61453b5f8a8))
 * rabbitmq-tools.mk: Fix tags counting in `commits-since-release` ([`6d73a56`](https://github.com/rabbitmq/rabbitmq-common/commit/6d73a561f4c7d4495fb47771072d89642ad0bcda))
+* Add credentials obfuscation module ([`702b1a4`](https://github.com/rabbitmq/rabbitmq-common/commit/702b1a4c31c2a8731676c38e59d4c1262ef2bfd7))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.0-beta.6`:
 
+* channel_source suite: remove an assertion that relies on unobfuscated password ([`397fd4f5d`](https://github.com/rabbitmq/rabbitmq-server/commit/397fd4f5df2658563ff5e210403142932093ffc5))
+* Replace timer:send_after/3 by erlang:send_after/3 ([`3c3600160`](https://github.com/rabbitmq/rabbitmq-server/commit/3c3600160d27a770dd1b3e269a5f30800ee4ef99))
 * channel_source_SUITE: Wait for channel termination ([`84c59b76f`](https://github.com/rabbitmq/rabbitmq-server/commit/84c59b76fd50998635a23c44c9c78872520c512c))
 * cluster_rename_SUITE: Bump timetrap from 8 to 15 minutes ([`265ddce21`](https://github.com/rabbitmq/rabbitmq-server/commit/265ddce2158a9ef3110751182ba32710fffcad1c))
 * rabbit_amqqueue: Return empty list in consumers/1 when the queue is gone ([`7fea12521`](https://github.com/rabbitmq/rabbitmq-server/commit/7fea125217ced6aec7b48d06c6f267cee7b58973))
@@ -50,6 +57,7 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.8.0-beta.6`:
 
+* Gracefully handle refused access in session process ([`a38773e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a38773e564e4603bf374a0c5adaf19a9ad17905d))
 * Makefile: Don't set `$(ELIXIR_LIB_DIR)` here ([`5ba85b7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5ba85b7d1b0180ea0421cc300187dc5bb2d7aa77))
 * Update rabbitmq-components.mk ([`35a7cad`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/35a7cad3ac01c6e022e058b6927acf47f3ed01ad))
 
@@ -99,6 +107,8 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.8.0-beta.6`:
 
+* Obfuscate credentials for federated queues and exchanges. ([`04478bb`](https://github.com/rabbitmq/rabbitmq-federation/commit/04478bbf12c4948d91739b60c4b03e7e670147ad))
+* Start obfuscating credentials for federated queue ([`497492d`](https://github.com/rabbitmq/rabbitmq-federation/commit/497492d7257d05e4c4e90e377863284f8d3b8383))
 * Update rabbitmq-components.mk ([`185dbec`](https://github.com/rabbitmq/rabbitmq-federation/commit/185dbec0b288fdbf16e9ab3a15f0b4d63bc0c1a8))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
@@ -289,13 +299,18 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.7.4`:
 
+* Switch to eunit macros for assertions ([`7113a38`](https://github.com/rabbitmq/rabbitmq-common/commit/7113a38d3c88395846a4131e2a54c6ad8c7c3a85))
+* Add stop{1,3} functions to gen_server2 ([`0266a02`](https://github.com/rabbitmq/rabbitmq-common/commit/0266a02a0cb96fe96b4d20eb1f96b43ab4864312))
+* Replace timer:send_after/3 by erlang:send_after/3 ([`2dfd79c`](https://github.com/rabbitmq/rabbitmq-common/commit/2dfd79c42ea3ef1209ac2251a4f6cc43261e4e74))
 * rabbitmq-{build,run,tools}.mk: Pass several variables to sub-makes ([`dc9ad23`](https://github.com/rabbitmq/rabbitmq-common/commit/dc9ad23b70734408ff39c15275043ed138fba9c1))
 * rabbitmq-run.mk: No need to find erl_call(1) ([`8b21e1f`](https://github.com/rabbitmq/rabbitmq-common/commit/8b21e1f4094fc99a6d176581fc1598ca22595a46))
 * rabbitmq-run.mk: Use GNU Make functions to prepare $(DIST_ERL_LIBS) ([`43a21ce`](https://github.com/rabbitmq/rabbitmq-common/commit/43a21cec4f0e23a57a1687bfbdd91ba65855f50c))
+* Use credentials obfuscation application ([`ba37a45`](https://github.com/rabbitmq/rabbitmq-common/commit/ba37a450d97878f3a3181275aad46bea1f764e0b))
 * Bump Lager to 3.8.0 ([`560c36a`](https://github.com/rabbitmq/rabbitmq-common/commit/560c36aca246689fc75f613854ede61453b5f8a8))
 * rabbitmq-tools.mk: Fix tags counting in `commits-since-release` ([`6d73a56`](https://github.com/rabbitmq/rabbitmq-common/commit/6d73a561f4c7d4495fb47771072d89642ad0bcda))
 * Update erlang.mk ([`14b7314`](https://github.com/rabbitmq/rabbitmq-common/commit/14b7314e577982962c67e222d3d2b69861fc7b01))
 * Bump observer_cli and sysmon_handler deps ([`800271e`](https://github.com/rabbitmq/rabbitmq-common/commit/800271eac1a369e25b799e58aecbb72db197efab))
+* Add credentials obfuscation module ([`702b1a4`](https://github.com/rabbitmq/rabbitmq-common/commit/702b1a4c31c2a8731676c38e59d4c1262ef2bfd7))
 * rabbitmq-run.mk: Compute MQTT and STOMP TCP ports for `run-broker` ([`a1db1f5`](https://github.com/rabbitmq/rabbitmq-common/commit/a1db1f52979e6df03435b9609978184bcad06789))
 * rabbitmq-tools.mk: Handle RabbitMQ components without tags ([`875263d`](https://github.com/rabbitmq/rabbitmq-common/commit/875263d2f5bc080934641e50cf56a2427884b8e3))
 * Add OAuth 2 plugin to rabbitmq-components.mk ([`5340120`](https://github.com/rabbitmq/rabbitmq-common/commit/53401204334aec7b76b4f150efe9b5014a4b1642))
@@ -513,6 +528,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* channel_source suite: remove an assertion that relies on unobfuscated password ([`397fd4f5d`](https://github.com/rabbitmq/rabbitmq-server/commit/397fd4f5df2658563ff5e210403142932093ffc5))
+* Replace timer:send_after/3 by erlang:send_after/3 ([`3c3600160`](https://github.com/rabbitmq/rabbitmq-server/commit/3c3600160d27a770dd1b3e269a5f30800ee4ef99))
 * channel_source_SUITE: Wait for channel termination ([`84c59b76f`](https://github.com/rabbitmq/rabbitmq-server/commit/84c59b76fd50998635a23c44c9c78872520c512c))
 * cluster_rename_SUITE: Bump timetrap from 8 to 15 minutes ([`265ddce21`](https://github.com/rabbitmq/rabbitmq-server/commit/265ddce2158a9ef3110751182ba32710fffcad1c))
 * rabbit_amqqueue: Return empty list in consumers/1 when the queue is gone ([`7fea12521`](https://github.com/rabbitmq/rabbitmq-server/commit/7fea125217ced6aec7b48d06c6f267cee7b58973))
@@ -1472,6 +1489,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Gracefully handle refused access in session process ([`a38773e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a38773e564e4603bf374a0c5adaf19a9ad17905d))
 * Makefile: Don't set `$(ELIXIR_LIB_DIR)` here ([`5ba85b7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5ba85b7d1b0180ea0421cc300187dc5bb2d7aa77))
 * Update rabbitmq-components.mk ([`35a7cad`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/35a7cad3ac01c6e022e058b6927acf47f3ed01ad))
 * Update erlang.mk ([`6841075`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/68410750833711f02f6306b9940ce6cc8cf1da5b))
@@ -2038,6 +2056,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Obfuscate credentials for federated queues and exchanges. ([`04478bb`](https://github.com/rabbitmq/rabbitmq-federation/commit/04478bbf12c4948d91739b60c4b03e7e670147ad))
+* Start obfuscating credentials for federated queue ([`497492d`](https://github.com/rabbitmq/rabbitmq-federation/commit/497492d7257d05e4c4e90e377863284f8d3b8383))
 * Update rabbitmq-components.mk ([`185dbec`](https://github.com/rabbitmq/rabbitmq-federation/commit/185dbec0b288fdbf16e9ab3a15f0b4d63bc0c1a8))
 * Update erlang.mk ([`14becd2`](https://github.com/rabbitmq/rabbitmq-federation/commit/14becd2995fa01b5f585d1bb96f0130124b2c33b))
 * Update rabbitmq-components.mk ([`92178e5`](https://github.com/rabbitmq/rabbitmq-federation/commit/92178e59aef463c19a5e7c1c9378b1eb3610229f))
