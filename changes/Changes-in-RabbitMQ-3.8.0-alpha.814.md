@@ -4,6 +4,9 @@
 
 Commits since `v3.8.0-beta.6`:
 
+* Depend on credentials_obfuscation 1.1.0 ([`838203a`](https://github.com/rabbitmq/rabbitmq-common/commit/838203ac79a3eb15547bf507b434b9038d968cbb))
+* A typo ([`c035313`](https://github.com/rabbitmq/rabbitmq-common/commit/c03531361049d37f21d56201984b33cc79afa9e5))
+* Use credentials_obfuscation from Hex ([`b2e19bc`](https://github.com/rabbitmq/rabbitmq-common/commit/b2e19bc1b8f16707189518817ef6054911c7e6e2))
 * Switch to eunit macros for assertions ([`7113a38`](https://github.com/rabbitmq/rabbitmq-common/commit/7113a38d3c88395846a4131e2a54c6ad8c7c3a85))
 * Add stop{1,3} functions to gen_server2 ([`0266a02`](https://github.com/rabbitmq/rabbitmq-common/commit/0266a02a0cb96fe96b4d20eb1f96b43ab4864312))
 * Replace timer:send_after/3 by erlang:send_after/3 ([`2dfd79c`](https://github.com/rabbitmq/rabbitmq-common/commit/2dfd79c42ea3ef1209ac2251a4f6cc43261e4e74))
@@ -299,6 +302,9 @@ Commits since `v3.8.0-beta.6`:
 
 Commits since `v3.7.4`:
 
+* Depend on credentials_obfuscation 1.1.0 ([`838203a`](https://github.com/rabbitmq/rabbitmq-common/commit/838203ac79a3eb15547bf507b434b9038d968cbb))
+* A typo ([`c035313`](https://github.com/rabbitmq/rabbitmq-common/commit/c03531361049d37f21d56201984b33cc79afa9e5))
+* Use credentials_obfuscation from Hex ([`b2e19bc`](https://github.com/rabbitmq/rabbitmq-common/commit/b2e19bc1b8f16707189518817ef6054911c7e6e2))
 * Switch to eunit macros for assertions ([`7113a38`](https://github.com/rabbitmq/rabbitmq-common/commit/7113a38d3c88395846a4131e2a54c6ad8c7c3a85))
 * Add stop{1,3} functions to gen_server2 ([`0266a02`](https://github.com/rabbitmq/rabbitmq-common/commit/0266a02a0cb96fe96b4d20eb1f96b43ab4864312))
 * Replace timer:send_after/3 by erlang:send_after/3 ([`2dfd79c`](https://github.com/rabbitmq/rabbitmq-common/commit/2dfd79c42ea3ef1209ac2251a4f6cc43261e4e74))
