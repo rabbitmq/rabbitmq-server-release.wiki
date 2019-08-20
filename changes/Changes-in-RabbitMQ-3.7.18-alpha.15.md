@@ -4,6 +4,9 @@
 
 Commits since `v3.7.17`:
 
+* Depend on credentials_obfuscation 1.1.0 ([`dc568cb`](https://github.com/rabbitmq/rabbitmq-common/commit/dc568cba3f57e4845df0ed14a325cef19aff86f2))
+* A typo ([`7dc1823`](https://github.com/rabbitmq/rabbitmq-common/commit/7dc18230944e35a950746812a41ef4cfb5e402f9))
+* Use credentials_obfuscation from Hex ([`566a31a`](https://github.com/rabbitmq/rabbitmq-common/commit/566a31a7c5e3814a33313e3e78d88e0ffafd1b77))
 * Merge pull request #334 from rabbitmq/optimise-erlang-timers ([`1e7ae5e`](https://github.com/rabbitmq/rabbitmq-common/commit/1e7ae5ea3d6b6d6f367741089cf5104c08442fe2))
 * Merge branch 'codeadict-gen_server2_stop' ([`46c5be5`](https://github.com/rabbitmq/rabbitmq-common/commit/46c5be56b0a72dd2ce0ad604795fac6295d8e7a8))
 * Merge pull request #332 from rabbitmq/rabbitmq-erlang-client-123-crypted-password-in-state ([`85b6ede`](https://github.com/rabbitmq/rabbitmq-common/commit/85b6edefe878144e3be4c2b68a8c483e0883e3d6))
@@ -297,6 +300,9 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Depend on credentials_obfuscation 1.1.0 ([`dc568cb`](https://github.com/rabbitmq/rabbitmq-common/commit/dc568cba3f57e4845df0ed14a325cef19aff86f2))
+* A typo ([`7dc1823`](https://github.com/rabbitmq/rabbitmq-common/commit/7dc18230944e35a950746812a41ef4cfb5e402f9))
+* Use credentials_obfuscation from Hex ([`566a31a`](https://github.com/rabbitmq/rabbitmq-common/commit/566a31a7c5e3814a33313e3e78d88e0ffafd1b77))
 * Merge pull request #334 from rabbitmq/optimise-erlang-timers ([`1e7ae5e`](https://github.com/rabbitmq/rabbitmq-common/commit/1e7ae5ea3d6b6d6f367741089cf5104c08442fe2))
 * Merge branch 'codeadict-gen_server2_stop' ([`46c5be5`](https://github.com/rabbitmq/rabbitmq-common/commit/46c5be56b0a72dd2ce0ad604795fac6295d8e7a8))
 * Merge pull request #332 from rabbitmq/rabbitmq-erlang-client-123-crypted-password-in-state ([`85b6ede`](https://github.com/rabbitmq/rabbitmq-common/commit/85b6edefe878144e3be4c2b68a8c483e0883e3d6))
