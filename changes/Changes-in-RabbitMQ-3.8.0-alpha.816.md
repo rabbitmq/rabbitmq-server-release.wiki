@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.0-beta.7
+# Changes since RabbitMQ 3.8.0-beta.6
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -84,9 +84,10 @@ Commits since `v3.8.0-beta.6`:
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
-Commits since `v3.8.0-beta.6`:
+Commits since `v3.8.0-beta.7`:
 
-* Update rabbitmq-components.mk ([`d7eb0d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d7eb0d7d3a6c376837ea348539bfb0f1bde4805c))
+* Add management config settings to the symmetric key demo ([`254990e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/254990ee21bd02a22c31eaba38858978edfd8c60))
+* Support Keycloak token format in post-processing ([`d89a4b1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d89a4b13456263f39ad88bec648474bb4ef8fa2f))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
@@ -289,6 +290,13 @@ Commits since `v3.8.0-beta.6`:
 Commits since `v3.8.0-beta.6`:
 
 * Update rabbitmq-components.mk ([`24ce0b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/24ce0b91826b9258bf4da20b684e4077345b4531))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.0-beta.6`:
+
+* Add package changelog entries for 3.8.0-beta.7 ([`0ee7929`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0ee792904906c10ad943fe07386cad79f7eefa96))
+* Update rabbitmq-components.mk ([`4a50ec6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4a50ec60701ac0a3e7b551a1a011c5106fc8920b))
 
 # Changes since RabbitMQ 3.7.0
 
