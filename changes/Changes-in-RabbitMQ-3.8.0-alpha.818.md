@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.0-beta.6
+# Changes since RabbitMQ 3.8.0-beta.7
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -189,20 +189,9 @@ Commits since `v3.8.0-beta.6`:
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
-Commits since `v3.8.0-beta.6`:
+Commits since `v3.8.0-beta.7`:
 
-* Use different names for *_process_reductions_total metrics ([`81d247d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/81d247d738d58e7a01d6121dd2f7ad1758b7a94a))
-* Fix test that fails when the metric is empty ([`c57c227`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c57c227fdd60492e5f3bc18694b49519ef435eba))
-* Reorder elements in metric names & improve naming ([`8cad066`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8cad066574929c6c9373790ce75b9c8ee0d0119b))
-* Use past-tense in metrics that capture what happened ([`166940e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/166940e9b673d194425935f3b6a6d4661ff5ca44))
-* Increase Prometheus scrape to 15s & match across all metrics ([`8dbc56b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8dbc56bd0c17feb9f9a289304e9a998d2d819853))
-* Review metric naming with @brian-brazil ([`5218608`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/521860893bf92118993ae008222bd84fe30d88e4))
-* Set cluster name via config ([`d031cca`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d031cca17e679700319878fcc1f48c78323d3102))
-* Update rabbitmq-components.mk ([`0992815`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0992815eae5020b6a5a77a5fd19eacdb1a917a8b))
-* Update RabbitMQ version to latest alpha ([`507f293`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/507f29334ff97929b5267b7688ceddbbf2466893))
-* Fix test failure message description ([`9b23a5c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b23a5c0cc1fb05225d38df2ce04bac5999cc875))
-* Remove duplicate filter ([`a8e0147`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8e014773771a41e0611f68e7b604c03c2c79daa))
-* Label all metrics with Erlang and RMQ version ([`ec6f00d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ec6f00dd44a87962eab6c52f01e12668377b24d5))
+* Remove redundant prometheus.yml config ([`fed945c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fed945c4b4c602517e44d6ec3705eb8742cfeba2))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -218,9 +207,11 @@ Commits since `v3.8.0-beta.6`:
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
-Commits since `v3.8.0-beta.6`:
+Commits since `v3.8.0-beta.7`:
 
-* Update rabbitmq-components.mk ([`c19f0cf`](https://github.com/rabbitmq/rabbitmq-top/commit/c19f0cf04127ae66ebada82f9552310e0938db0c))
+* Update README.md ([`929a7a5`](https://github.com/rabbitmq/rabbitmq-top/commit/929a7a5814f2af5965f67d7fa673baea6d18faff))
+* Mention `rabbitmq-diagnostics observer` as a CLI alternative ([`a56bd49`](https://github.com/rabbitmq/rabbitmq-top/commit/a56bd49841629934616d3ad2155804875af466a2))
+* Update README.md ([`6f96e71`](https://github.com/rabbitmq/rabbitmq-top/commit/6f96e71d9b958a18bcc1d530b968f8871a7c1c60))
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
@@ -290,13 +281,6 @@ Commits since `v3.8.0-beta.6`:
 Commits since `v3.8.0-beta.6`:
 
 * Update rabbitmq-components.mk ([`24ce0b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/24ce0b91826b9258bf4da20b684e4077345b4531))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.0-beta.6`:
-
-* Add package changelog entries for 3.8.0-beta.7 ([`0ee7929`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0ee792904906c10ad943fe07386cad79f7eefa96))
-* Update rabbitmq-components.mk ([`4a50ec6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4a50ec60701ac0a3e7b551a1a011c5106fc8920b))
 
 # Changes since RabbitMQ 3.7.0
 
@@ -3205,6 +3189,7 @@ Commits since `v3.7.4`:
 
 Commits since `166819045`:
 
+* Remove redundant prometheus.yml config ([`fed945c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fed945c4b4c602517e44d6ec3705eb8742cfeba2))
 * Use different names for *_process_reductions_total metrics ([`81d247d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/81d247d738d58e7a01d6121dd2f7ad1758b7a94a))
 * Fix test that fails when the metric is empty ([`c57c227`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c57c227fdd60492e5f3bc18694b49519ef435eba))
 * Reorder elements in metric names & improve naming ([`8cad066`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8cad066574929c6c9373790ce75b9c8ee0d0119b))
@@ -3358,6 +3343,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update README.md ([`929a7a5`](https://github.com/rabbitmq/rabbitmq-top/commit/929a7a5814f2af5965f67d7fa673baea6d18faff))
+* Mention `rabbitmq-diagnostics observer` as a CLI alternative ([`a56bd49`](https://github.com/rabbitmq/rabbitmq-top/commit/a56bd49841629934616d3ad2155804875af466a2))
+* Update README.md ([`6f96e71`](https://github.com/rabbitmq/rabbitmq-top/commit/6f96e71d9b958a18bcc1d530b968f8871a7c1c60))
 * Update rabbitmq-components.mk ([`c19f0cf`](https://github.com/rabbitmq/rabbitmq-top/commit/c19f0cf04127ae66ebada82f9552310e0938db0c))
 * Update erlang.mk ([`014c190`](https://github.com/rabbitmq/rabbitmq-top/commit/014c190f240106d51d4092be3b10f91ca84f8fd6))
 * Update rabbitmq-components.mk ([`d5c467c`](https://github.com/rabbitmq/rabbitmq-top/commit/d5c467c4407da5fc84a502f5d02e27f0e95e69a7))
