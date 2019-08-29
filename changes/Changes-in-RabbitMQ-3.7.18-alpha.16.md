@@ -23,18 +23,11 @@ Commits since `v3.7.17`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.17`:
+Commits since `v3.7.18-beta.1`:
 
-* channel_source suite: remove an assertion that relies on unobfuscated password ([`bc1a1249a`](https://github.com/rabbitmq/rabbitmq-server/commit/bc1a1249a708be2aa3fb2061ed4a8771b5f25ccc))
-* Merge pull request #2082 from rabbitmq/optimise-erlang-timers ([`2a891a0fc`](https://github.com/rabbitmq/rabbitmq-server/commit/2a891a0fc5ed942fc38aa7101636ed1e73a8cc67))
-* Remove short name formatting ([`6054e6116`](https://github.com/rabbitmq/rabbitmq-server/commit/6054e611628e65544a0f58a71ee528bf95324a8e))
-* tcp_listener_sup: Switch to ranch:child_spec/5 ([`175dbfb69`](https://github.com/rabbitmq/rabbitmq-server/commit/175dbfb69e9734748ef21098328b0f20de93fcca))
-* Log file management suite: adapt to Lager 3.8 ([`6a9eb18ca`](https://github.com/rabbitmq/rabbitmq-server/commit/6a9eb18ca1f1f3d5166e923f54f4ed349a1b95a2))
-* Update rabbitmq-components.mk ([`a51590366`](https://github.com/rabbitmq/rabbitmq-server/commit/a515903662566e0fc158918bc1c42fc1a0a8384a))
-* Bundle Cuttlefish 2.3.0 escript produced on Erlang/OTP 20.3 ([`26fea7e78`](https://github.com/rabbitmq/rabbitmq-server/commit/26fea7e78de89c7ea6facbe8b208507fd5c55622))
-* Log Cuttlefish command at debug level ([`a39338c8b`](https://github.com/rabbitmq/rabbitmq-server/commit/a39338c8b3200fbcc341fc93dd2978326de1859b))
-* Change queue type default ([`60fd06efb`](https://github.com/rabbitmq/rabbitmq-server/commit/60fd06efbf43d4be69bbaf9cfd97b0bc871cf0b6))
-* Update rabbitmq-components.mk ([`b83b20e9e`](https://github.com/rabbitmq/rabbitmq-server/commit/b83b20e9e78fdc2c81a39b257deede4193a59775))
+* Merge pull request #2089 from rabbitmq/use-werl-on-windows-for-interactive-shell ([`ef3f59e7a`](https://github.com/rabbitmq/rabbitmq-server/commit/ef3f59e7adb4950247e17b9f7df6f0a1325d5bbd))
+* Merge pull request #2088 from rabbitmq/fix-rabbitmq-env.bat-filter_paths-quoting ([`111f9c28c`](https://github.com/rabbitmq/rabbitmq-server/commit/111f9c28cab05c28f6345d01f842f31327ee01bc))
+* Merge pull request #2087 from rabbitmq/lrb-ensure-env-var-set-win32 ([`8385bab7c`](https://github.com/rabbitmq/rabbitmq-server/commit/8385bab7c71d1befa7abc0371e9736ab2ce70148))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -268,10 +261,9 @@ Commits since `v3.7.17`:
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.7.17`:
+Commits since `v3.7.18-beta.1`:
 
-* Update rabbitmq-components.mk ([`7a768db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7a768dbc5281d49220cc581a338d3e7a204a7d5c))
-* Update rabbitmq-components.mk ([`65e8c56`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/65e8c562312d380b9aa454c8f971c7e4ea32ff5b))
+* Merge pull request #48 from Gsantomaggio/change_ip_to_name ([`ddcefca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ddcefcae85e708c1cb41e447aff5787ad7e8a366))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
@@ -314,6 +306,9 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #2089 from rabbitmq/use-werl-on-windows-for-interactive-shell ([`ef3f59e7a`](https://github.com/rabbitmq/rabbitmq-server/commit/ef3f59e7adb4950247e17b9f7df6f0a1325d5bbd))
+* Merge pull request #2088 from rabbitmq/fix-rabbitmq-env.bat-filter_paths-quoting ([`111f9c28c`](https://github.com/rabbitmq/rabbitmq-server/commit/111f9c28cab05c28f6345d01f842f31327ee01bc))
+* Merge pull request #2087 from rabbitmq/lrb-ensure-env-var-set-win32 ([`8385bab7c`](https://github.com/rabbitmq/rabbitmq-server/commit/8385bab7c71d1befa7abc0371e9736ab2ce70148))
 * channel_source suite: remove an assertion that relies on unobfuscated password ([`bc1a1249a`](https://github.com/rabbitmq/rabbitmq-server/commit/bc1a1249a708be2aa3fb2061ed4a8771b5f25ccc))
 * Merge pull request #2082 from rabbitmq/optimise-erlang-timers ([`2a891a0fc`](https://github.com/rabbitmq/rabbitmq-server/commit/2a891a0fc5ed942fc38aa7101636ed1e73a8cc67))
 * Remove short name formatting ([`6054e6116`](https://github.com/rabbitmq/rabbitmq-server/commit/6054e611628e65544a0f58a71ee528bf95324a8e))
@@ -559,6 +554,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #48 from Gsantomaggio/change_ip_to_name ([`ddcefca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ddcefcae85e708c1cb41e447aff5787ad7e8a366))
 * Update rabbitmq-components.mk ([`7a768db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7a768dbc5281d49220cc581a338d3e7a204a7d5c))
 * Update rabbitmq-components.mk ([`65e8c56`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/65e8c562312d380b9aa454c8f971c7e4ea32ff5b))
 
