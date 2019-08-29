@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.0-beta.7
+# Changes since RabbitMQ 3.8.0-beta.6
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -179,13 +179,10 @@ Commits since `v3.8.0-beta.6`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.8.0-beta.6`:
+Commits since `v3.8.0-beta.7`:
 
-* Replace timer:send_after/3 by erlang:send_after/3 ([`22c4172d`](https://github.com/rabbitmq/rabbitmq-management/commit/22c4172d848abfd23aa7a5cbf9dd4f9418d219d9))
-* Bump Lager to 3.8.0 ([`ce651507`](https://github.com/rabbitmq/rabbitmq-management/commit/ce65150727aea0dc18fd180600d9a41e7526f7ac))
-* Ensure that a request without auth header does not return a basic auth prompt ([`d4d26d5b`](https://github.com/rabbitmq/rabbitmq-management/commit/d4d26d5bb5939e22b697fc113e626f3c3cf40971))
-* Naming ([`cc8b0bef`](https://github.com/rabbitmq/rabbitmq-management/commit/cc8b0bef03103bc3f0f2b97a327e0f4c400c4312))
-* Validate flags to disable features on runtime ([`cb1ae97b`](https://github.com/rabbitmq/rabbitmq-management/commit/cb1ae97bf9f1763f63184950e196efd8a807d84a))
+* Revert change to text on "Add user" page, add an informative popup if a user is modified ([`43b06008`](https://github.com/rabbitmq/rabbitmq-management/commit/43b0600882e4ca0821d9266d18d3db849ab45824))
+* Clarify that action can update an entity ([`81729f48`](https://github.com/rabbitmq/rabbitmq-management/commit/81729f48b60bcbfa5dffe28ebd5f2cde4241d833))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
@@ -266,9 +263,9 @@ Commits since `v3.8.0-beta.6`:
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.8.0-beta.6`:
+Commits since `v3.8.0-beta.7`:
 
-* Update rabbitmq-components.mk ([`d75ba83`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d75ba83d2cb9135d8b18f0b56d935a9113ecbc50))
+* Change from POD IP to POD Name ([`689e592`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/689e592ab32d714341f939cb292edc0dc99fae12))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
@@ -281,6 +278,13 @@ Commits since `v3.8.0-beta.6`:
 Commits since `v3.8.0-beta.6`:
 
 * Update rabbitmq-components.mk ([`24ce0b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/24ce0b91826b9258bf4da20b684e4077345b4531))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.0-beta.6`:
+
+* Add package changelog entries for 3.8.0-beta.7 ([`0ee7929`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0ee792904906c10ad943fe07386cad79f7eefa96))
+* Update rabbitmq-components.mk ([`4a50ec6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4a50ec60701ac0a3e7b551a1a011c5106fc8920b))
 
 # Changes since RabbitMQ 3.7.0
 
@@ -2864,6 +2868,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Revert change to text on "Add user" page, add an informative popup if a user is modified ([`43b06008`](https://github.com/rabbitmq/rabbitmq-management/commit/43b0600882e4ca0821d9266d18d3db849ab45824))
+* Clarify that action can update an entity ([`81729f48`](https://github.com/rabbitmq/rabbitmq-management/commit/81729f48b60bcbfa5dffe28ebd5f2cde4241d833))
 * Replace timer:send_after/3 by erlang:send_after/3 ([`22c4172d`](https://github.com/rabbitmq/rabbitmq-management/commit/22c4172d848abfd23aa7a5cbf9dd4f9418d219d9))
 * Bump Lager to 3.8.0 ([`ce651507`](https://github.com/rabbitmq/rabbitmq-management/commit/ce65150727aea0dc18fd180600d9a41e7526f7ac))
 * Ensure that a request without auth header does not return a basic auth prompt ([`d4d26d5b`](https://github.com/rabbitmq/rabbitmq-management/commit/d4d26d5bb5939e22b697fc113e626f3c3cf40971))
@@ -3915,6 +3921,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Change from POD IP to POD Name ([`689e592`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/689e592ab32d714341f939cb292edc0dc99fae12))
 * Update rabbitmq-components.mk ([`d75ba83`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d75ba83d2cb9135d8b18f0b56d935a9113ecbc50))
 * Update erlang.mk ([`153e9ee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/153e9ee1394991620add916eb831e770a533e34f))
 * Update rabbitmq-components.mk ([`2517a5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2517a5de3d5adaa8d9860231a18637b805fd3a24))
