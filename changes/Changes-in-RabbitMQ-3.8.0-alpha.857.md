@@ -12,6 +12,7 @@ Commits since `v3.8.0-beta.7`:
 
 Commits since `v3.8.0-beta.7`:
 
+* rabbit_disk_monitor: Fix format string to correctly log an integer ([`cd114c44d`](https://github.com/rabbitmq/rabbitmq-server/commit/cd114c44d8f0d2fdc72bb74bb0ff4fe1a1e8ddd1))
 * scripts/*.bat: Exit with CLI's exit status, not 1 ([`6c3cda7e0`](https://github.com/rabbitmq/rabbitmq-server/commit/6c3cda7e0dbe2b7e79301e8c3245b038d5dce0c8))
 * Remove use of ra.hrl ([`544d38c70`](https://github.com/rabbitmq/rabbitmq-server/commit/544d38c706ceb78619b080be2127dba2b9820211))
 * Make virtual host record versioned ([`dbe1b0226`](https://github.com/rabbitmq/rabbitmq-server/commit/dbe1b022685cf404fc90710803360c7db42a435e))
@@ -507,6 +508,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_disk_monitor: Fix format string to correctly log an integer ([`cd114c44d`](https://github.com/rabbitmq/rabbitmq-server/commit/cd114c44d8f0d2fdc72bb74bb0ff4fe1a1e8ddd1))
 * scripts/*.bat: Exit with CLI's exit status, not 1 ([`6c3cda7e0`](https://github.com/rabbitmq/rabbitmq-server/commit/6c3cda7e0dbe2b7e79301e8c3245b038d5dce0c8))
 * Remove use of ra.hrl ([`544d38c70`](https://github.com/rabbitmq/rabbitmq-server/commit/544d38c706ceb78619b080be2127dba2b9820211))
 * Make virtual host record versioned ([`dbe1b0226`](https://github.com/rabbitmq/rabbitmq-server/commit/dbe1b022685cf404fc90710803360c7db42a435e))
