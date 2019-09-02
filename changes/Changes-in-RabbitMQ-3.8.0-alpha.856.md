@@ -1,5 +1,27 @@
 # Changes since RabbitMQ 3.8.0-beta.7
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.8.0-beta.7`:
+
+* rabbit_types:vhost/0 now delegates to vhost:name/0 ([`d8477c7`](https://github.com/rabbitmq/rabbitmq-common/commit/d8477c729d7a91648fbbb1570192858b3ef99eff))
+* The vhost record moved to a versioned record in rabbitmq-server ([`7dae7b1`](https://github.com/rabbitmq/rabbitmq-common/commit/7dae7b11230a25df4c0c54b358f3d8b364173339))
+* Update erlang.mk ([`1cca46b`](https://github.com/rabbitmq/rabbitmq-common/commit/1cca46b8269f000c6cc2410508856fc10c2d43c1))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.8.0-beta.7`:
+
+* scripts/*.bat: Exit with CLI's exit status, not 1 ([`6c3cda7e0`](https://github.com/rabbitmq/rabbitmq-server/commit/6c3cda7e0dbe2b7e79301e8c3245b038d5dce0c8))
+* Remove use of ra.hrl ([`544d38c70`](https://github.com/rabbitmq/rabbitmq-server/commit/544d38c706ceb78619b080be2127dba2b9820211))
+* Make virtual host record versioned ([`dbe1b0226`](https://github.com/rabbitmq/rabbitmq-server/commit/dbe1b022685cf404fc90710803360c7db42a435e))
+* feature_flags_SUITE: Stop nodes if feature flags are unavailable ([`501334a29`](https://github.com/rabbitmq/rabbitmq-server/commit/501334a29225336080100df83f34623214337b4f))
+* Update erlang.mk ([`9b5d14e16`](https://github.com/rabbitmq/rabbitmq-server/commit/9b5d14e16a96c19d494ef980cc5409cf3f79d46f))
+* scripts/rabbitmq-server.bat: Use `werl.exe` when user wants a shell ([`25f127565`](https://github.com/rabbitmq/rabbitmq-server/commit/25f1275653ee7282a2bd580218e9f956b5d291e0))
+* rabbitmq-env.bat: Quote the expansion of %1 in `filter_path` ([`774bfff54`](https://github.com/rabbitmq/rabbitmq-server/commit/774bfff5492ce708816eb4b87ae9f80f86a96396))
+* Refer to rabbitmqctl.bat using .bat extension on win32 ([`5a56c19aa`](https://github.com/rabbitmq/rabbitmq-server/commit/5a56c19aaef7c3746ba34a94c8d4423f8f0a4144))
+* Set RABBITMQ_FEATURE_FLAGS_FILE_source=environment correctly on win32 ([`57b190e80`](https://github.com/rabbitmq/rabbitmq-server/commit/57b190e80759507bb65e097df879077900114f8c))
+
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
 Commits since `v3.8.0-beta.7`:
@@ -61,11 +83,25 @@ Commits since `v3.8.0-beta.7`:
 
 * Update erlang.mk ([`62bb83f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/62bb83f5bd5a6dbec5cdf0ed9a64e061cafdb2e2))
 
+## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
+
+Commits since `v3.8.0-beta.7`:
+
+* Update erlang.mk ([`8e30cdd`](https://github.com/rabbitmq/rabbitmq-federation/commit/8e30cdd7a00b1222d40e7384fa576a08c68e7f1a))
+
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
 Commits since `v3.8.0-beta.7`:
 
 * Update erlang.mk ([`88cd942`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/88cd9429ab56b9e36ceacc6700c68f69a686b336))
+
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `v3.8.0-beta.7`:
+
+* remove unused header ([`53518eb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/53518eb8fab1fafcd1ac31a19f440c3e48c031b6))
+* Use `rabbit_vhost:list_names/0' ([`6211f30`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6211f307be6edb80ab7c4b1635de6f590eaa77ef))
+* Update erlang.mk ([`f6a6702`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6a67020f9e5a3a359220137d8f14e32650b2599))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
@@ -83,6 +119,7 @@ Commits since `v3.8.0-beta.7`:
 
 Commits since `v3.8.0-beta.7`:
 
+* Use rabbit_vhost:list_names/0 ([`af4c900`](https://github.com/rabbitmq/rabbitmq-sharding/commit/af4c900470722ca170e767673deafe6f1fe3be97))
 * Update erlang.mk ([`c964f1c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c964f1c0dac4d63c7a8e5dec5545b6f2e79ec065))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
@@ -119,6 +156,10 @@ Commits since `v3.8.0-beta.7`:
 
 Commits since `v3.8.0-beta.7`:
 
+* Virtual host tags are comma-separated ([`2d3b4650`](https://github.com/rabbitmq/rabbitmq-management/commit/2d3b46508cbb17415819e476cae64cc0207718f3))
+* Update HTTP API documentation with vhost metadata changes ([`5acf2133`](https://github.com/rabbitmq/rabbitmq-management/commit/5acf21335a0e21129aa842c2ae2665485640715c))
+* Update HTTP API response samples in documentation page ([`a392f810`](https://github.com/rabbitmq/rabbitmq-management/commit/a392f8106a9f5d2df327587b1d1980f1e874104e))
+* Handle vhost description and tags fields ([`eebe2695`](https://github.com/rabbitmq/rabbitmq-management/commit/eebe269597babea231c04d85e5b62781fc4b4b0e))
 * Update erlang.mk ([`8b9dcb04`](https://github.com/rabbitmq/rabbitmq-management/commit/8b9dcb04a6a7e9a9929ea9a3c7dba6cc0c6ea261))
 * Revert change to text on "Add user" page, add an informative popup if a user is modified ([`43b06008`](https://github.com/rabbitmq/rabbitmq-management/commit/43b0600882e4ca0821d9266d18d3db849ab45824))
 * Clarify that action can update an entity ([`81729f48`](https://github.com/rabbitmq/rabbitmq-management/commit/81729f48b60bcbfa5dffe28ebd5f2cde4241d833))
@@ -140,6 +181,7 @@ Commits since `v3.8.0-beta.7`:
 
 Commits since `v3.8.0-beta.7`:
 
+* Use rabbit_mgmt_util:list_login_vhosts_names/2 ([`c5bb6cd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c5bb6cd47975d180cb5f6618d666a2e1e5d2d03e))
 * Update erlang.mk ([`591e244`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/591e24452695d3cb2bab387b0f0a42a56cb59d4f))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
@@ -187,6 +229,12 @@ Commits since `v3.8.0-beta.7`:
 
 * Update erlang.mk ([`1708624`](https://github.com/rabbitmq/rabbitmq-aws/commit/170862404233b74e303755c2d55c84eb4b3e6126))
 
+## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
+
+Commits since `v3.8.0-beta.7`:
+
+* Update erlang.mk ([`7d4c71f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7d4c71f2a60cdd170bd3c4b81b6ad826aad99605))
+
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
 Commits since `v3.8.0-beta.7`:
@@ -224,6 +272,9 @@ Commits since `v3.8.0-beta.7`:
 
 Commits since `v3.7.4`:
 
+* rabbit_types:vhost/0 now delegates to vhost:name/0 ([`d8477c7`](https://github.com/rabbitmq/rabbitmq-common/commit/d8477c729d7a91648fbbb1570192858b3ef99eff))
+* The vhost record moved to a versioned record in rabbitmq-server ([`7dae7b1`](https://github.com/rabbitmq/rabbitmq-common/commit/7dae7b11230a25df4c0c54b358f3d8b364173339))
+* Update erlang.mk ([`1cca46b`](https://github.com/rabbitmq/rabbitmq-common/commit/1cca46b8269f000c6cc2410508856fc10c2d43c1))
 * Depend on credentials_obfuscation 1.1.0 ([`838203a`](https://github.com/rabbitmq/rabbitmq-common/commit/838203ac79a3eb15547bf507b434b9038d968cbb))
 * A typo ([`c035313`](https://github.com/rabbitmq/rabbitmq-common/commit/c03531361049d37f21d56201984b33cc79afa9e5))
 * Use credentials_obfuscation from Hex ([`b2e19bc`](https://github.com/rabbitmq/rabbitmq-common/commit/b2e19bc1b8f16707189518817ef6054911c7e6e2))
@@ -456,6 +507,15 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* scripts/*.bat: Exit with CLI's exit status, not 1 ([`6c3cda7e0`](https://github.com/rabbitmq/rabbitmq-server/commit/6c3cda7e0dbe2b7e79301e8c3245b038d5dce0c8))
+* Remove use of ra.hrl ([`544d38c70`](https://github.com/rabbitmq/rabbitmq-server/commit/544d38c706ceb78619b080be2127dba2b9820211))
+* Make virtual host record versioned ([`dbe1b0226`](https://github.com/rabbitmq/rabbitmq-server/commit/dbe1b022685cf404fc90710803360c7db42a435e))
+* feature_flags_SUITE: Stop nodes if feature flags are unavailable ([`501334a29`](https://github.com/rabbitmq/rabbitmq-server/commit/501334a29225336080100df83f34623214337b4f))
+* Update erlang.mk ([`9b5d14e16`](https://github.com/rabbitmq/rabbitmq-server/commit/9b5d14e16a96c19d494ef980cc5409cf3f79d46f))
+* scripts/rabbitmq-server.bat: Use `werl.exe` when user wants a shell ([`25f127565`](https://github.com/rabbitmq/rabbitmq-server/commit/25f1275653ee7282a2bd580218e9f956b5d291e0))
+* rabbitmq-env.bat: Quote the expansion of %1 in `filter_path` ([`774bfff54`](https://github.com/rabbitmq/rabbitmq-server/commit/774bfff5492ce708816eb4b87ae9f80f86a96396))
+* Refer to rabbitmqctl.bat using .bat extension on win32 ([`5a56c19aa`](https://github.com/rabbitmq/rabbitmq-server/commit/5a56c19aaef7c3746ba34a94c8d4423f8f0a4144))
+* Set RABBITMQ_FEATURE_FLAGS_FILE_source=environment correctly on win32 ([`57b190e80`](https://github.com/rabbitmq/rabbitmq-server/commit/57b190e80759507bb65e097df879077900114f8c))
 * channel_source suite: remove an assertion that relies on unobfuscated password ([`397fd4f5d`](https://github.com/rabbitmq/rabbitmq-server/commit/397fd4f5df2658563ff5e210403142932093ffc5))
 * Replace timer:send_after/3 by erlang:send_after/3 ([`3c3600160`](https://github.com/rabbitmq/rabbitmq-server/commit/3c3600160d27a770dd1b3e269a5f30800ee4ef99))
 * channel_source_SUITE: Wait for channel termination ([`84c59b76f`](https://github.com/rabbitmq/rabbitmq-server/commit/84c59b76fd50998635a23c44c9c78872520c512c))
@@ -1993,6 +2053,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update erlang.mk ([`8e30cdd`](https://github.com/rabbitmq/rabbitmq-federation/commit/8e30cdd7a00b1222d40e7384fa576a08c68e7f1a))
 * Obfuscate credentials for federated queues and exchanges. ([`04478bb`](https://github.com/rabbitmq/rabbitmq-federation/commit/04478bbf12c4948d91739b60c4b03e7e670147ad))
 * Start obfuscating credentials for federated queue ([`497492d`](https://github.com/rabbitmq/rabbitmq-federation/commit/497492d7257d05e4c4e90e377863284f8d3b8383))
 * Update rabbitmq-components.mk ([`185dbec`](https://github.com/rabbitmq/rabbitmq-federation/commit/185dbec0b288fdbf16e9ab3a15f0b4d63bc0c1a8))
@@ -2134,6 +2195,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* remove unused header ([`53518eb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/53518eb8fab1fafcd1ac31a19f440c3e48c031b6))
+* Use `rabbit_vhost:list_names/0' ([`6211f30`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6211f307be6edb80ab7c4b1635de6f590eaa77ef))
+* Update erlang.mk ([`f6a6702`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6a67020f9e5a3a359220137d8f14e32650b2599))
 * Makefile: Don't set `$(ELIXIR_LIB_DIR)` here ([`e1ffb9a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e1ffb9a283f65cbdd329a8c7634c74a404dec20b))
 * Update rabbitmq-components.mk ([`c383d44`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c383d4493975d817eace5da0c375fc78f76779cf))
 * Update erlang.mk ([`44b923f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/44b923f4ee894e22ad8efb12c864f3375506c3d8))
@@ -2366,6 +2430,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use rabbit_vhost:list_names/0 ([`af4c900`](https://github.com/rabbitmq/rabbitmq-sharding/commit/af4c900470722ca170e767673deafe6f1fe3be97))
 * Update erlang.mk ([`c964f1c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c964f1c0dac4d63c7a8e5dec5545b6f2e79ec065))
 * Update rabbitmq-components.mk ([`53d5a41`](https://github.com/rabbitmq/rabbitmq-sharding/commit/53d5a419aeeedcb0a273ffecc0fa574bbe9018ea))
 * Update erlang.mk ([`55b2880`](https://github.com/rabbitmq/rabbitmq-sharding/commit/55b28802303de0115015c4348c990bef8ac2c6f6))
@@ -2818,6 +2883,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Virtual host tags are comma-separated ([`2d3b4650`](https://github.com/rabbitmq/rabbitmq-management/commit/2d3b46508cbb17415819e476cae64cc0207718f3))
+* Update HTTP API documentation with vhost metadata changes ([`5acf2133`](https://github.com/rabbitmq/rabbitmq-management/commit/5acf21335a0e21129aa842c2ae2665485640715c))
+* Update HTTP API response samples in documentation page ([`a392f810`](https://github.com/rabbitmq/rabbitmq-management/commit/a392f8106a9f5d2df327587b1d1980f1e874104e))
+* Handle vhost description and tags fields ([`eebe2695`](https://github.com/rabbitmq/rabbitmq-management/commit/eebe269597babea231c04d85e5b62781fc4b4b0e))
 * Update erlang.mk ([`8b9dcb04`](https://github.com/rabbitmq/rabbitmq-management/commit/8b9dcb04a6a7e9a9929ea9a3c7dba6cc0c6ea261))
 * Revert change to text on "Add user" page, add an informative popup if a user is modified ([`43b06008`](https://github.com/rabbitmq/rabbitmq-management/commit/43b0600882e4ca0821d9266d18d3db849ab45824))
 * Clarify that action can update an entity ([`81729f48`](https://github.com/rabbitmq/rabbitmq-management/commit/81729f48b60bcbfa5dffe28ebd5f2cde4241d833))
@@ -3239,6 +3308,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use rabbit_mgmt_util:list_login_vhosts_names/2 ([`c5bb6cd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c5bb6cd47975d180cb5f6618d666a2e1e5d2d03e))
 * Update erlang.mk ([`591e244`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/591e24452695d3cb2bab387b0f0a42a56cb59d4f))
 * Update rabbitmq-components.mk ([`b13e360`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b13e3602ddc3d853a0c91afa973b91fb62b8df96))
 * Update erlang.mk ([`b4aa47a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b4aa47a9f41fa9d856ab5ed7979e99c479ec4620))
@@ -3758,6 +3828,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`7d4c71f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7d4c71f2a60cdd170bd3c4b81b6ad826aad99605))
 * Update rabbitmq-components.mk ([`7c872f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7c872f19a088df44fd0423f0dcb46ab8be203f6f))
 * Update erlang.mk ([`0585973`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0585973cec9ed7a694391870e38dd164a4c741e6))
 * Update rabbitmq-components.mk ([`60c118f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/60c118f56c07c7c7db1dafbb6ad9138f8d956e14))
