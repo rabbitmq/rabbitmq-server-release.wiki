@@ -169,8 +169,23 @@ Commits since `v3.8.0-beta.7`:
 
 Commits since `v3.8.0-beta.7`:
 
+* Use standard naming for metrics expected from the client library ([`8d7b167`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8d7b1679b82f2cfd6ec73c2c06915791426807b2))
+* Rename process-related metrics to stay closer to conventions ([`17c685b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17c685b73e974fcd251775af4eaf16a65ba7deaf))
+* Finish updating Erlang-Distribution dashboard to use new info metric ([`ddad95a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ddad95afe049253c03e74c01bfea8bfdb3d75ab2))
+* Bump Grafana Docker image to latest stable ([`8e38e63`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8e38e637a90a04708f678d6a31bc49225709bb97))
+* Start updating Erlang-Distribution dashboard to use new info metric ([`f160c0c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f160c0c701b0654186778e5682172181fc2c5581))
+* Finish updating RabbitMQ-Raft dashboard to use the new info metric ([`fbb3011`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fbb3011bd67605cc23a20a374af371d13fce2400))
+* Start updating RabbitMQ-Raft dashboard to use new info metric ([`d3c844f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d3c844fc37aebbffdd36731d34adcccd2f7308ea))
+* Clarify connections & channels help ([`53f6d2d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/53f6d2d8a9784bc7dace92a08307ad41b09ad1df))
 * Update erlang.mk ([`7c9e8e4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7c9e8e4dc758af55e861f487e0ce902f7a8af325))
+* Finish updating RabbitMQ-Overview dashboard to use the new info metric ([`fed4681`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fed468136fc9919b1914c83e26af54df8559c7b2))
+* Bump Prometheus & Grafana Docker images to latest stable ([`49c1388`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/49c1388c10ced4a46da4dcf427c6eb667ba50256))
+* Continue updating RabbitMQ-Overview dashboard to use the new info metric ([`5370cab`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5370cabe2c4ddc2530903d8795b8212740b6de9e))
 * Remove redundant prometheus.yml config ([`fed945c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fed945c4b4c602517e44d6ec3705eb8742cfeba2))
+* Start using the new rabbitmq_identity_info metric to filter by cluster ([`493c43a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/493c43a54e7d1752cd843eb6c23d8ede6a8ec993))
+* Use a higher config_port when testing ([`a168946`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a168946093b5b3b29a8513b8f7d6d5bcb47d956a))
+* Match build_info & identity metric type to the exported value ([`17c2e29`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17c2e29c0f592413df12cf4d940fd6e20ed96d1c))
+* Replace global labels with build_info & identity_info metrics ([`a7c73e0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a7c73e093ca350f6fd2673500ea2dac49912f9d6))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -3217,8 +3232,23 @@ Commits since `v3.7.4`:
 
 Commits since `166819045`:
 
+* Use standard naming for metrics expected from the client library ([`8d7b167`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8d7b1679b82f2cfd6ec73c2c06915791426807b2))
+* Rename process-related metrics to stay closer to conventions ([`17c685b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17c685b73e974fcd251775af4eaf16a65ba7deaf))
+* Finish updating Erlang-Distribution dashboard to use new info metric ([`ddad95a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ddad95afe049253c03e74c01bfea8bfdb3d75ab2))
+* Bump Grafana Docker image to latest stable ([`8e38e63`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8e38e637a90a04708f678d6a31bc49225709bb97))
+* Start updating Erlang-Distribution dashboard to use new info metric ([`f160c0c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f160c0c701b0654186778e5682172181fc2c5581))
+* Finish updating RabbitMQ-Raft dashboard to use the new info metric ([`fbb3011`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fbb3011bd67605cc23a20a374af371d13fce2400))
+* Start updating RabbitMQ-Raft dashboard to use new info metric ([`d3c844f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d3c844fc37aebbffdd36731d34adcccd2f7308ea))
+* Clarify connections & channels help ([`53f6d2d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/53f6d2d8a9784bc7dace92a08307ad41b09ad1df))
 * Update erlang.mk ([`7c9e8e4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7c9e8e4dc758af55e861f487e0ce902f7a8af325))
+* Finish updating RabbitMQ-Overview dashboard to use the new info metric ([`fed4681`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fed468136fc9919b1914c83e26af54df8559c7b2))
+* Bump Prometheus & Grafana Docker images to latest stable ([`49c1388`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/49c1388c10ced4a46da4dcf427c6eb667ba50256))
+* Continue updating RabbitMQ-Overview dashboard to use the new info metric ([`5370cab`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5370cabe2c4ddc2530903d8795b8212740b6de9e))
 * Remove redundant prometheus.yml config ([`fed945c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fed945c4b4c602517e44d6ec3705eb8742cfeba2))
+* Start using the new rabbitmq_identity_info metric to filter by cluster ([`493c43a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/493c43a54e7d1752cd843eb6c23d8ede6a8ec993))
+* Use a higher config_port when testing ([`a168946`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a168946093b5b3b29a8513b8f7d6d5bcb47d956a))
+* Match build_info & identity metric type to the exported value ([`17c2e29`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17c2e29c0f592413df12cf4d940fd6e20ed96d1c))
+* Replace global labels with build_info & identity_info metrics ([`a7c73e0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a7c73e093ca350f6fd2673500ea2dac49912f9d6))
 * Use different names for *_process_reductions_total metrics ([`81d247d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/81d247d738d58e7a01d6121dd2f7ad1758b7a94a))
 * Fix test that fails when the metric is empty ([`c57c227`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c57c227fdd60492e5f3bc18694b49519ef435eba))
 * Reorder elements in metric names & improve naming ([`8cad066`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8cad066574929c6c9373790ce75b9c8ee0d0119b))
