@@ -33,6 +33,7 @@ Commits since `v3.8.0-beta.7`:
 
 Commits since `v3.8.0-beta.7`:
 
+* Add GitHub issue and PR templates ([`7789b49`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/7789b499961c1e99ebdfa64ff257c00a1127e652))
 * Update erlang.mk ([`ce06b0a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/ce06b0aaf0e8aefcf6cfa745c7fdc0ca56b0260e))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
@@ -1411,6 +1412,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add GitHub issue and PR templates ([`7789b49`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/7789b499961c1e99ebdfa64ff257c00a1127e652))
 * Update erlang.mk ([`ce06b0a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/ce06b0aaf0e8aefcf6cfa745c7fdc0ca56b0260e))
 * Replace timer:send_after/3 by erlang:send_after/3 ([`a91784e`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/a91784ebe9f2032b713eaf0750896632ba4c8ec6))
 * Update rabbitmq-components.mk ([`54f1e72`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/54f1e72fda21ffc520e0d02dc1ba8c2fa4a36d23))
