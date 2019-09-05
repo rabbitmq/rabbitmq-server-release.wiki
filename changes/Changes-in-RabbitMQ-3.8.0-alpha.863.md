@@ -17,6 +17,11 @@ Commits since `v3.8.0-beta.7`:
 
 Commits since `v3.8.0-beta.7`:
 
+* unit_inbroker_non_parallel_SUITE: Adapt `log_file_fails_to_initialise_during_startup` to Windows ([`2d67486a9`](https://github.com/rabbitmq/rabbitmq-server/commit/2d67486a9f5a8bf4db519b4b292a4224b0fe9108))
+* Modify html docs to not use smart quotes ([`0daefd7e5`](https://github.com/rabbitmq/rabbitmq-server/commit/0daefd7e5ee1596011206f3a4195b0c360fe8447))
+* unit_inbroker_non_parallel_SUITE: Support `disk_monitor_enable` testcase on Windows ([`651de5447`](https://github.com/rabbitmq/rabbitmq-server/commit/651de5447f244cd4554fa0fea834ca2b51988ff5))
+* unit_inbroker_non_parallel_SUITE: Mark log files as writable before deleting them ([`c7a610027`](https://github.com/rabbitmq/rabbitmq-server/commit/c7a6100279f7fe609aa2ff488dfb177a91909930))
+* unit_SUITE: Use `;` as the plugins path separator on Windows ([`da63b71f5`](https://github.com/rabbitmq/rabbitmq-server/commit/da63b71f5069a5d9201e46087c8a1464b36442a3))
 * Update rabbitmq-components.mk ([`43860a1a3`](https://github.com/rabbitmq/rabbitmq-server/commit/43860a1a3c8d31f2104cc0d4fd4a67c4b0a82087))
 * rabbit_disk_monitor: Tell Win32 API to not enforce path limits to dir's argument ([`e1719f48b`](https://github.com/rabbitmq/rabbitmq-server/commit/e1719f48b651dbb942c30d9a179ba476d71775c5))
 * rabbit_disk_monitor: Fix format string to correctly log an integer ([`cd114c44d`](https://github.com/rabbitmq/rabbitmq-server/commit/cd114c44d8f0d2fdc72bb74bb0ff4fe1a1e8ddd1))
@@ -581,6 +586,11 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* unit_inbroker_non_parallel_SUITE: Adapt `log_file_fails_to_initialise_during_startup` to Windows ([`2d67486a9`](https://github.com/rabbitmq/rabbitmq-server/commit/2d67486a9f5a8bf4db519b4b292a4224b0fe9108))
+* Modify html docs to not use smart quotes ([`0daefd7e5`](https://github.com/rabbitmq/rabbitmq-server/commit/0daefd7e5ee1596011206f3a4195b0c360fe8447))
+* unit_inbroker_non_parallel_SUITE: Support `disk_monitor_enable` testcase on Windows ([`651de5447`](https://github.com/rabbitmq/rabbitmq-server/commit/651de5447f244cd4554fa0fea834ca2b51988ff5))
+* unit_inbroker_non_parallel_SUITE: Mark log files as writable before deleting them ([`c7a610027`](https://github.com/rabbitmq/rabbitmq-server/commit/c7a6100279f7fe609aa2ff488dfb177a91909930))
+* unit_SUITE: Use `;` as the plugins path separator on Windows ([`da63b71f5`](https://github.com/rabbitmq/rabbitmq-server/commit/da63b71f5069a5d9201e46087c8a1464b36442a3))
 * Update rabbitmq-components.mk ([`43860a1a3`](https://github.com/rabbitmq/rabbitmq-server/commit/43860a1a3c8d31f2104cc0d4fd4a67c4b0a82087))
 * rabbit_disk_monitor: Tell Win32 API to not enforce path limits to dir's argument ([`e1719f48b`](https://github.com/rabbitmq/rabbitmq-server/commit/e1719f48b651dbb942c30d9a179ba476d71775c5))
 * rabbit_disk_monitor: Fix format string to correctly log an integer ([`cd114c44d`](https://github.com/rabbitmq/rabbitmq-server/commit/cd114c44d8f0d2fdc72bb74bb0ff4fe1a1e8ddd1))
