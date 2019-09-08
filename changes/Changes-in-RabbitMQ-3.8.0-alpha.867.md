@@ -17,6 +17,7 @@ Commits since `v3.8.0-beta.7`:
 
 Commits since `v3.8.0-beta.7`:
 
+* force to flush segments when recovering a message with last non-CleanShutdown. ([`04801bd7f`](https://github.com/rabbitmq/rabbitmq-server/commit/04801bd7f43cf735de0f853827c79bba15c69c34))
 * unit_inbroker_non_parallel_SUITE: Adapt `log_file_fails_to_initialise_during_startup` to Windows ([`2d67486a9`](https://github.com/rabbitmq/rabbitmq-server/commit/2d67486a9f5a8bf4db519b4b292a4224b0fe9108))
 * Modify html docs to not use smart quotes ([`0daefd7e5`](https://github.com/rabbitmq/rabbitmq-server/commit/0daefd7e5ee1596011206f3a4195b0c360fe8447))
 * unit_inbroker_non_parallel_SUITE: Support `disk_monitor_enable` testcase on Windows ([`651de5447`](https://github.com/rabbitmq/rabbitmq-server/commit/651de5447f244cd4554fa0fea834ca2b51988ff5))
@@ -126,6 +127,18 @@ Commits since `v3.8.0-beta.7`:
 
 Commits since `v3.8.0-beta.7`:
 
+* Rename sparkplug_b to sparkplug ([`9669cf2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9669cf2844fec7d8a251a14d75b2373bfc261374))
+* Disable Sparkplug support by default ([`e98eeb4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e98eeb4a64dab4a26df4ab5682a129b284aa6e06))
+* Use AMQP topic name in translation test ([`47caf6b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/47caf6bc0327bb34b6b2bf7dfc9c863256f84d14))
+* Correctly set topic permissions for sparkplug B prefix, and use correct topics in test ([`37685b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/37685b6fbb2f9ebf14721738ae3de44b07f08562))
+* Use new translation funs in library ([`2df1eec`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2df1eecf2c22cb0450f6ab0aa70a5e691cb3a81c))
+* Topic translation CT tests pass ([`109dcd2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/109dcd20be54af914ecb419ac81111a726f47367))
+* Add CT tests for topic translation funs, failing currently ([`e5f9e7d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e5f9e7dd15c6dc868e269131cf189eec7af28fd0))
+* Use string: functions rather than regexes ([`23ce971`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/23ce97179ac7875fbc90207209aabf1698611051))
+* Start working on MQTT/AMQP translation funs that take sparkplug into account ([`8abfffc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8abfffc1936b39ba02a28a217b138c7b9ee31f7f))
+* Add failing test involving MQTT/Sparkplug B and AMQP interop ([`2310b97`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2310b973fd77dcd0a7ce1d7cb29f9362a2f12716))
+* Fix test for mqtt.sparkplug_b ([`4bfaff9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4bfaff9fdc49214962aa37f873218ffa0cae7548))
+* Add failing test for mqtt.sparkplug_b schema element ([`ce3d3db`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ce3d3db4569cccbd6ca04e0f52662783ecf17f4f))
 * Update rabbitmq-components.mk ([`edc5007`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/edc5007293c33c74d9e42ef2c7a08e9babe0a084))
 * remove unused header ([`53518eb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/53518eb8fab1fafcd1ac31a19f440c3e48c031b6))
 * Use `rabbit_vhost:list_names/0' ([`6211f30`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6211f307be6edb80ab7c4b1635de6f590eaa77ef))
@@ -205,6 +218,10 @@ Commits since `v3.8.0-beta.7`:
 
 Commits since `v3.8.0-beta.7`:
 
+* Finish adding descriptions to all RabbitMQ-Overview panels ([`aea1179`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aea1179aeae2012d35cbb201897924230e4efdac))
+* Review incoming messages nodes panels with @michaelklishin ([`2036d42`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2036d4273849a8e966111d0bbd7963b09bd34983))
+* Review nodes panels description with @michaelklishin ([`6f1e66d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6f1e66df2eb4d293838022854dda1eed30e939b5))
+* Start adding missing descriptions to RabbitMQ-Overview panels ([`9e95cf0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e95cf0dc1cce214d7ff9fed0d2b6d4aa49c7cc4))
 * Update Grafana dashboards to account for metric name changes ([`3bfc76a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3bfc76a286ee1e7b6746ceaadec12fe501cc421f))
 * Fix build & identity info metrics ([`1a86807`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1a868076c0bd0107a4ee033c2062661c20ef71d7))
 * Clarify the type of sockets we report metrics for ([`e797b7b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e797b7b04f6d2271295ec7976128f94ba5aa6334))
@@ -587,6 +604,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* force to flush segments when recovering a message with last non-CleanShutdown. ([`04801bd7f`](https://github.com/rabbitmq/rabbitmq-server/commit/04801bd7f43cf735de0f853827c79bba15c69c34))
 * unit_inbroker_non_parallel_SUITE: Adapt `log_file_fails_to_initialise_during_startup` to Windows ([`2d67486a9`](https://github.com/rabbitmq/rabbitmq-server/commit/2d67486a9f5a8bf4db519b4b292a4224b0fe9108))
 * Modify html docs to not use smart quotes ([`0daefd7e5`](https://github.com/rabbitmq/rabbitmq-server/commit/0daefd7e5ee1596011206f3a4195b0c360fe8447))
 * unit_inbroker_non_parallel_SUITE: Support `disk_monitor_enable` testcase on Windows ([`651de5447`](https://github.com/rabbitmq/rabbitmq-server/commit/651de5447f244cd4554fa0fea834ca2b51988ff5))
@@ -2296,6 +2314,18 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Rename sparkplug_b to sparkplug ([`9669cf2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9669cf2844fec7d8a251a14d75b2373bfc261374))
+* Disable Sparkplug support by default ([`e98eeb4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e98eeb4a64dab4a26df4ab5682a129b284aa6e06))
+* Use AMQP topic name in translation test ([`47caf6b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/47caf6bc0327bb34b6b2bf7dfc9c863256f84d14))
+* Correctly set topic permissions for sparkplug B prefix, and use correct topics in test ([`37685b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/37685b6fbb2f9ebf14721738ae3de44b07f08562))
+* Use new translation funs in library ([`2df1eec`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2df1eecf2c22cb0450f6ab0aa70a5e691cb3a81c))
+* Topic translation CT tests pass ([`109dcd2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/109dcd20be54af914ecb419ac81111a726f47367))
+* Add CT tests for topic translation funs, failing currently ([`e5f9e7d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e5f9e7dd15c6dc868e269131cf189eec7af28fd0))
+* Use string: functions rather than regexes ([`23ce971`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/23ce97179ac7875fbc90207209aabf1698611051))
+* Start working on MQTT/AMQP translation funs that take sparkplug into account ([`8abfffc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8abfffc1936b39ba02a28a217b138c7b9ee31f7f))
+* Add failing test involving MQTT/Sparkplug B and AMQP interop ([`2310b97`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2310b973fd77dcd0a7ce1d7cb29f9362a2f12716))
+* Fix test for mqtt.sparkplug_b ([`4bfaff9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4bfaff9fdc49214962aa37f873218ffa0cae7548))
+* Add failing test for mqtt.sparkplug_b schema element ([`ce3d3db`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ce3d3db4569cccbd6ca04e0f52662783ecf17f4f))
 * Update rabbitmq-components.mk ([`edc5007`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/edc5007293c33c74d9e42ef2c7a08e9babe0a084))
 * remove unused header ([`53518eb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/53518eb8fab1fafcd1ac31a19f440c3e48c031b6))
 * Use `rabbit_vhost:list_names/0' ([`6211f30`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6211f307be6edb80ab7c4b1635de6f590eaa77ef))
@@ -3326,6 +3356,10 @@ Commits since `v3.7.4`:
 
 Commits since `166819045`:
 
+* Finish adding descriptions to all RabbitMQ-Overview panels ([`aea1179`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aea1179aeae2012d35cbb201897924230e4efdac))
+* Review incoming messages nodes panels with @michaelklishin ([`2036d42`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2036d4273849a8e966111d0bbd7963b09bd34983))
+* Review nodes panels description with @michaelklishin ([`6f1e66d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6f1e66df2eb4d293838022854dda1eed30e939b5))
+* Start adding missing descriptions to RabbitMQ-Overview panels ([`9e95cf0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e95cf0dc1cce214d7ff9fed0d2b6d4aa49c7cc4))
 * Update Grafana dashboards to account for metric name changes ([`3bfc76a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3bfc76a286ee1e7b6746ceaadec12fe501cc421f))
 * Fix build & identity info metrics ([`1a86807`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1a868076c0bd0107a4ee033c2062661c20ef71d7))
 * Clarify the type of sockets we report metrics for ([`e797b7b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e797b7b04f6d2271295ec7976128f94ba5aa6334))
