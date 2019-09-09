@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.0-beta.7
+# Changes since RabbitMQ 3.8.0-rc.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -350,13 +350,6 @@ Commits since `v3.8.0-beta.7`:
 
 * Update rabbitmq-components.mk ([`6d18320`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6d18320dbe85805099112c71b0555964f38fc659))
 * Update erlang.mk ([`4054f9c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4054f9cc124cc16c676f5763b71226c3c223f0cc))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.0-beta.7`:
-
-* Update rabbitmq-components.mk ([`ac48182`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ac481826a9a6f55d362ac6f2dd61eb5e252e752d))
-* Update erlang.mk ([`b5e9671`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b5e9671596a01e9fc2b21a05580a97ac32f388d3))
 
 # Changes since RabbitMQ 3.7.0
 
@@ -4364,6 +4357,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add package changelog entries for 3.8.0-rc.1 ([`1da5df2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1da5df29575723f45b3389a71e6d66b8b7cb6c49))
 * Update rabbitmq-components.mk ([`ac48182`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ac481826a9a6f55d362ac6f2dd61eb5e252e752d))
 * Update erlang.mk ([`b5e9671`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b5e9671596a01e9fc2b21a05580a97ac32f388d3))
 * Add package changelog entries for 3.8.0-beta.7 ([`0ee7929`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0ee792904906c10ad943fe07386cad79f7eefa96))
