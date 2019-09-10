@@ -249,6 +249,7 @@ Commits since `v3.7.18-beta.1`:
 
 Commits since `v3.7.18-beta.1`:
 
+* Update README.md ([`0ade1fb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0ade1fbd762211f73bccd5cb3d1838ace735369b))
 * Update rabbitmq-components.mk ([`b692cbd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b692cbd38ad5bea821ab4760824d35944df8ff09))
 * Update erlang.mk ([`9b4fc20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9b4fc20fcfcd45823a25df4419789b5cdf8c6137))
 
@@ -256,6 +257,7 @@ Commits since `v3.7.18-beta.1`:
 
 Commits since `v3.7.18-beta.1`:
 
+* Update README.md ([`45db460`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/45db460c1ad72cd6a5eaef1c264cdb28cc31fb67))
 * Update rabbitmq-components.mk ([`261b1c9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/261b1c9603c97daad37e7d1d582126a6c074b829))
 * Update erlang.mk ([`fe254bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fe254bccca35b64bd91c4e1b979f604a9be169af))
 * Merge pull request #48 from Gsantomaggio/change_ip_to_name ([`ddcefca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ddcefcae85e708c1cb41e447aff5787ad7e8a366))
@@ -264,6 +266,7 @@ Commits since `v3.7.18-beta.1`:
 
 Commits since `v3.7.18-beta.1`:
 
+* Update README.md ([`7b8d63c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7b8d63cd1194bd1c2828fb4b8d61645812a81fe9))
 * Update rabbitmq-components.mk ([`27fbfaa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/27fbfaa9a152dea52422da36daddfe5c4419d462))
 * Update erlang.mk ([`1e1b159`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1e1b159cea2b78a700e9f3c62bfc22e8fa2a853f))
 
@@ -271,6 +274,7 @@ Commits since `v3.7.18-beta.1`:
 
 Commits since `v3.7.18-beta.1`:
 
+* Update README.md ([`744cec4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/744cec458f72cd489fafa2215465b22fb0d6d846))
 * Update rabbitmq-components.mk ([`a29f5f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a29f5f91009fcd5063a66ea8e83a761af4c78ca2))
 * Update erlang.mk ([`720ed45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/720ed455a4f4395225bcbb0ee84729aea0fdc467))
 
@@ -626,6 +630,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Update README.md ([`0ade1fb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0ade1fbd762211f73bccd5cb3d1838ace735369b))
 * Update rabbitmq-components.mk ([`b692cbd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b692cbd38ad5bea821ab4760824d35944df8ff09))
 * Update erlang.mk ([`9b4fc20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9b4fc20fcfcd45823a25df4419789b5cdf8c6137))
 * Update rabbitmq-components.mk ([`77c1b42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/77c1b42d947dcc74ca9570952d5827879f560a75))
@@ -635,6 +640,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Update README.md ([`45db460`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/45db460c1ad72cd6a5eaef1c264cdb28cc31fb67))
 * Update rabbitmq-components.mk ([`261b1c9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/261b1c9603c97daad37e7d1d582126a6c074b829))
 * Update erlang.mk ([`fe254bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fe254bccca35b64bd91c4e1b979f604a9be169af))
 * Merge pull request #48 from Gsantomaggio/change_ip_to_name ([`ddcefca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ddcefcae85e708c1cb41e447aff5787ad7e8a366))
@@ -645,6 +651,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Update README.md ([`7b8d63c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7b8d63cd1194bd1c2828fb4b8d61645812a81fe9))
 * Update rabbitmq-components.mk ([`27fbfaa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/27fbfaa9a152dea52422da36daddfe5c4419d462))
 * Update erlang.mk ([`1e1b159`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1e1b159cea2b78a700e9f3c62bfc22e8fa2a853f))
 * Update rabbitmq-components.mk ([`d2877a0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d2877a0f736b11f941b880e0a817638dc12cadf5))
@@ -654,6 +661,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Update README.md ([`744cec4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/744cec458f72cd489fafa2215465b22fb0d6d846))
 * Update rabbitmq-components.mk ([`a29f5f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a29f5f91009fcd5063a66ea8e83a761af4c78ca2))
 * Update erlang.mk ([`720ed45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/720ed455a4f4395225bcbb0ee84729aea0fdc467))
 * Update rabbitmq-components.mk ([`f3ce8dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f3ce8dc80fed8c0666e464b491353d053abe0bd3))
