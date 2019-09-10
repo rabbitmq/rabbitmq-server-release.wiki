@@ -324,32 +324,27 @@ Commits since `v3.8.0-beta.7`:
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
-Commits since `v3.8.0-beta.7`:
+Commits since `v3.8.0-rc.1`:
 
-* Update rabbitmq-components.mk ([`34865ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/34865acfbc2fccb2e1d1296e5b2b0829cb140331))
-* Update erlang.mk ([`72a40c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/72a40c26d32a976dc0193ca281f38b62a76ed315))
+* Update README.md ([`6285e7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6285e7ac0706513b46cfddbc1bd3ebe6322ea5a4))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.8.0-beta.7`:
+Commits since `v3.8.0-rc.1`:
 
-* Update rabbitmq-components.mk ([`22ef437`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/22ef43774468cd611df62388491eb23b46f281cb))
-* Update erlang.mk ([`dd2cafd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dd2cafdf41ccf2acefb1a6d8d035cac81730c8f2))
-* Change from POD IP to POD Name ([`689e592`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/689e592ab32d714341f939cb292edc0dc99fae12))
+* Update README.md ([`c5fed74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c5fed74d5b8d4d0c3a473570c063c735d9d6232d))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
-Commits since `v3.8.0-beta.7`:
+Commits since `v3.8.0-rc.1`:
 
-* Update rabbitmq-components.mk ([`0418032`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/04180322a2f193e17e2310b3ca0a275199fde9be))
-* Update erlang.mk ([`09df196`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/09df19670cfffae88c735e1f59b8a72e570ec9bb))
+* Update README.md ([`d64a7d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d64a7d710583140e3340189771d335099ed8f905))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
-Commits since `v3.8.0-beta.7`:
+Commits since `v3.8.0-rc.1`:
 
-* Update rabbitmq-components.mk ([`6d18320`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6d18320dbe85805099112c71b0555964f38fc659))
-* Update erlang.mk ([`4054f9c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4054f9cc124cc16c676f5763b71226c3c223f0cc))
+* Update README.md ([`739aac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/739aac7aa970bb0738d5dd29f96c7ba1ba139e99))
 
 # Changes since RabbitMQ 3.7.0
 
@@ -4057,6 +4052,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update README.md ([`6285e7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6285e7ac0706513b46cfddbc1bd3ebe6322ea5a4))
 * Update rabbitmq-components.mk ([`34865ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/34865acfbc2fccb2e1d1296e5b2b0829cb140331))
 * Update erlang.mk ([`72a40c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/72a40c26d32a976dc0193ca281f38b62a76ed315))
 * Update rabbitmq-components.mk ([`2ba9190`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2ba91908a14a42952f8d86dfe6320a466d4a7697))
@@ -4126,6 +4122,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Update README.md ([`c5fed74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c5fed74d5b8d4d0c3a473570c063c735d9d6232d))
 * Update rabbitmq-components.mk ([`22ef437`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/22ef43774468cd611df62388491eb23b46f281cb))
 * Update erlang.mk ([`dd2cafd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dd2cafdf41ccf2acefb1a6d8d035cac81730c8f2))
 * Change from POD IP to POD Name ([`689e592`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/689e592ab32d714341f939cb292edc0dc99fae12))
@@ -4211,6 +4208,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update README.md ([`d64a7d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d64a7d710583140e3340189771d335099ed8f905))
 * Update rabbitmq-components.mk ([`0418032`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/04180322a2f193e17e2310b3ca0a275199fde9be))
 * Update erlang.mk ([`09df196`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/09df19670cfffae88c735e1f59b8a72e570ec9bb))
 * Update rabbitmq-components.mk ([`f1964cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f1964cf55691fc9c4993217701d2509e1b7fa573))
@@ -4284,6 +4282,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update README.md ([`739aac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/739aac7aa970bb0738d5dd29f96c7ba1ba139e99))
 * Update rabbitmq-components.mk ([`6d18320`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6d18320dbe85805099112c71b0555964f38fc659))
 * Update erlang.mk ([`4054f9c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4054f9cc124cc16c676f5763b71226c3c223f0cc))
 * Update rabbitmq-components.mk ([`24ce0b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/24ce0b91826b9258bf4da20b684e4077345b4531))
