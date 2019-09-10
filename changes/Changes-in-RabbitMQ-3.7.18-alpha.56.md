@@ -13,6 +13,8 @@ Commits since `v3.7.18-beta.1`:
 
 Commits since `v3.7.18-beta.1`:
 
+* Merge pull request #2096 from tomyouyou/master ([`c4b9cbf46`](https://github.com/rabbitmq/rabbitmq-server/commit/c4b9cbf46c221345a353916f01673fbc9b4c88b8))
+* Merge pull request #2097 from rabbitmq/rabbitmq-website-502 ([`13bcf9d66`](https://github.com/rabbitmq/rabbitmq-server/commit/13bcf9d66da804a33bf2c935fde30f303b4177ea))
 * Merge pull request #2095 from rabbitmq/disk-monitor-and-long-paths-on-windows ([`42f4d649c`](https://github.com/rabbitmq/rabbitmq-server/commit/42f4d649c5c81effbd9a7ad9159666d5fa974e94))
 * Merge pull request #2092 from tomyouyou/master ([`a3c8bc8cd`](https://github.com/rabbitmq/rabbitmq-server/commit/a3c8bc8cd6457bcac0fc14ee482a25fa92ccdb0f))
 * rabbit_disk_monitor: Fix format string to correctly log an integer ([`20f87b160`](https://github.com/rabbitmq/rabbitmq-server/commit/20f87b160340096cd6fc1098e84b12e7377e2576))
@@ -104,6 +106,7 @@ Commits since `v3.7.18-beta.1`:
 
 Commits since `v3.7.18-beta.1`:
 
+* Merge pull request #207 from rabbitmq/rabbitmq-mqtt-206 ([`6d4da97`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6d4da9733beb89070793ba3a24145c2a49a7f8ca))
 * Update rabbitmq-components.mk ([`5269d40`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5269d4021f03a07a043873a21e87da8943286f0f))
 * Update erlang.mk ([`6eedec7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6eedec7afadf54ef5b6e1a2db7a7f51a68c71395))
 
@@ -308,6 +311,8 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #2096 from tomyouyou/master ([`c4b9cbf46`](https://github.com/rabbitmq/rabbitmq-server/commit/c4b9cbf46c221345a353916f01673fbc9b4c88b8))
+* Merge pull request #2097 from rabbitmq/rabbitmq-website-502 ([`13bcf9d66`](https://github.com/rabbitmq/rabbitmq-server/commit/13bcf9d66da804a33bf2c935fde30f303b4177ea))
 * Merge pull request #2095 from rabbitmq/disk-monitor-and-long-paths-on-windows ([`42f4d649c`](https://github.com/rabbitmq/rabbitmq-server/commit/42f4d649c5c81effbd9a7ad9159666d5fa974e94))
 * Merge pull request #2092 from tomyouyou/master ([`a3c8bc8cd`](https://github.com/rabbitmq/rabbitmq-server/commit/a3c8bc8cd6457bcac0fc14ee482a25fa92ccdb0f))
 * rabbit_disk_monitor: Fix format string to correctly log an integer ([`20f87b160`](https://github.com/rabbitmq/rabbitmq-server/commit/20f87b160340096cd6fc1098e84b12e7377e2576))
@@ -434,6 +439,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #207 from rabbitmq/rabbitmq-mqtt-206 ([`6d4da97`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6d4da9733beb89070793ba3a24145c2a49a7f8ca))
 * Update rabbitmq-components.mk ([`5269d40`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5269d4021f03a07a043873a21e87da8943286f0f))
 * Update erlang.mk ([`6eedec7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6eedec7afadf54ef5b6e1a2db7a7f51a68c71395))
 * Update rabbitmq-components.mk ([`5fb68e2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5fb68e2175cc421d2716d2b2387401d715e80ab9))
