@@ -13,6 +13,7 @@ Commits since `v3.7.18-beta.1`:
 
 Commits since `v3.7.18-beta.1`:
 
+* test/feature_flags_SUITE_data/my_plugin: Convert symlinks to Makefiles ([`74dbdafef`](https://github.com/rabbitmq/rabbitmq-server/commit/74dbdafef7fc63992af7c227dedbdc6b286ab301))
 * Merge pull request #2100 from tomyouyou/master ([`afeeffc14`](https://github.com/rabbitmq/rabbitmq-server/commit/afeeffc146f958a9e041ea71cae6d433def3fd03))
 * Merge pull request #2096 from tomyouyou/master ([`c4b9cbf46`](https://github.com/rabbitmq/rabbitmq-server/commit/c4b9cbf46c221345a353916f01673fbc9b4c88b8))
 * Merge pull request #2097 from rabbitmq/rabbitmq-website-502 ([`13bcf9d66`](https://github.com/rabbitmq/rabbitmq-server/commit/13bcf9d66da804a33bf2c935fde30f303b4177ea))
@@ -322,6 +323,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* test/feature_flags_SUITE_data/my_plugin: Convert symlinks to Makefiles ([`74dbdafef`](https://github.com/rabbitmq/rabbitmq-server/commit/74dbdafef7fc63992af7c227dedbdc6b286ab301))
 * Merge pull request #2100 from tomyouyou/master ([`afeeffc14`](https://github.com/rabbitmq/rabbitmq-server/commit/afeeffc146f958a9e041ea71cae6d433def3fd03))
 * Merge pull request #2096 from tomyouyou/master ([`c4b9cbf46`](https://github.com/rabbitmq/rabbitmq-server/commit/c4b9cbf46c221345a353916f01673fbc9b4c88b8))
 * Merge pull request #2097 from rabbitmq/rabbitmq-website-502 ([`13bcf9d66`](https://github.com/rabbitmq/rabbitmq-server/commit/13bcf9d66da804a33bf2c935fde30f303b4177ea))
