@@ -171,6 +171,10 @@ Commits since `v3.7.18-beta.1`:
 
 Commits since `v3.7.18-beta.1`:
 
+* README updates ([`7bee4cc1`](https://github.com/rabbitmq/rabbitmq-management/commit/7bee4cc1fc6f99b9e9fc3d45fa3caf2ec9c59c9e))
+* (c) year ([`9e0180aa`](https://github.com/rabbitmq/rabbitmq-management/commit/9e0180aa8d19e67ad4647d65a9856ba9816b0512))
+* Patch persistent XSS in vhost on the limits page ([`31331340`](https://github.com/rabbitmq/rabbitmq-management/commit/313313404897614b69e33126e2cb564f86920750))
+* Merge pull request #734 from rabbitmq/rabbitmq-management-720 ([`bd796c87`](https://github.com/rabbitmq/rabbitmq-management/commit/bd796c871a1cf3b1f654ff92a282c35a16aaa0b5))
 * Update rabbitmq-components.mk ([`5d929d79`](https://github.com/rabbitmq/rabbitmq-management/commit/5d929d7973ebc93103a50c1d8f876d24abe262c2))
 * Update erlang.mk ([`951c1aee`](https://github.com/rabbitmq/rabbitmq-management/commit/951c1aee6789d6a8a300ee2f6d1116a85d6d438e))
 * Merge pull request #732 from rabbitmq/lrb-clarify-user-admin ([`8cc8a339`](https://github.com/rabbitmq/rabbitmq-management/commit/8cc8a339dfa583e83a521f8c158107f8739999bb))
@@ -179,6 +183,8 @@ Commits since `v3.7.18-beta.1`:
 
 Commits since `v3.7.18-beta.1`:
 
+* README updates ([`1ae889a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1ae889a41b411a9c2c832d669c52c1c367cc1292))
+* Patch 2x persistent XSS in HA policy and queue parameters ([`d4d4cb2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d4d4cb2d3ecd7b6c8a51e50c3565c9a431c086b3))
 * Update rabbitmq-components.mk ([`7e8953e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7e8953ee73132996524b573deb474257d2430b8d))
 * Update erlang.mk ([`dca4213`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dca4213d2ba094fe82e721336026cb262d9f292c))
 
@@ -527,6 +533,10 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* README updates ([`7bee4cc1`](https://github.com/rabbitmq/rabbitmq-management/commit/7bee4cc1fc6f99b9e9fc3d45fa3caf2ec9c59c9e))
+* (c) year ([`9e0180aa`](https://github.com/rabbitmq/rabbitmq-management/commit/9e0180aa8d19e67ad4647d65a9856ba9816b0512))
+* Patch persistent XSS in vhost on the limits page ([`31331340`](https://github.com/rabbitmq/rabbitmq-management/commit/313313404897614b69e33126e2cb564f86920750))
+* Merge pull request #734 from rabbitmq/rabbitmq-management-720 ([`bd796c87`](https://github.com/rabbitmq/rabbitmq-management/commit/bd796c871a1cf3b1f654ff92a282c35a16aaa0b5))
 * Update rabbitmq-components.mk ([`5d929d79`](https://github.com/rabbitmq/rabbitmq-management/commit/5d929d7973ebc93103a50c1d8f876d24abe262c2))
 * Update erlang.mk ([`951c1aee`](https://github.com/rabbitmq/rabbitmq-management/commit/951c1aee6789d6a8a300ee2f6d1116a85d6d438e))
 * Merge pull request #732 from rabbitmq/lrb-clarify-user-admin ([`8cc8a339`](https://github.com/rabbitmq/rabbitmq-management/commit/8cc8a339dfa583e83a521f8c158107f8739999bb))
@@ -538,6 +548,8 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* README updates ([`1ae889a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1ae889a41b411a9c2c832d669c52c1c367cc1292))
+* Patch 2x persistent XSS in HA policy and queue parameters ([`d4d4cb2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d4d4cb2d3ecd7b6c8a51e50c3565c9a431c086b3))
 * Update rabbitmq-components.mk ([`7e8953e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7e8953ee73132996524b573deb474257d2430b8d))
 * Update erlang.mk ([`dca4213`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dca4213d2ba094fe82e721336026cb262d9f292c))
 * Update rabbitmq-components.mk ([`523f04e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/523f04e7362fcaffbf9f90cf077214dcac73f742))
