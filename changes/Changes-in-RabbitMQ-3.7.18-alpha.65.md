@@ -4,6 +4,7 @@
 
 Commits since `v3.7.18-beta.1`:
 
+* rabbitmq-run.mk: Fix generated rabbitmq-server configuration ([`6945aa2`](https://github.com/rabbitmq/rabbitmq-common/commit/6945aa257047f4c20a7fae2b3dadb4ce9f2b3210))
 * Update erlang.mk ([`2e1adc1`](https://github.com/rabbitmq/rabbitmq-common/commit/2e1adc1d396aba28680058f4ea0f326927c6e4b2))
 * rabbitmq-dist.mk: Don't assume the plugin lives in `$(DEPS_DIR)` ([`1023e35`](https://github.com/rabbitmq/rabbitmq-common/commit/1023e3500ce11f609a6183eb1e1cb85d0b346e77))
 * rabbitmq-dist.mk: Exclude `ebin/dep_built` from the files to distribute in plugins ([`44d8a71`](https://github.com/rabbitmq/rabbitmq-common/commit/44d8a71c745517bf42d74ab6edca5c79d7bf9515))
@@ -298,6 +299,7 @@ Commits since `v3.7.18-beta.1`:
 
 Commits since `v3.7.17`:
 
+* rabbitmq-run.mk: Fix generated rabbitmq-server configuration ([`6945aa2`](https://github.com/rabbitmq/rabbitmq-common/commit/6945aa257047f4c20a7fae2b3dadb4ce9f2b3210))
 * Update erlang.mk ([`2e1adc1`](https://github.com/rabbitmq/rabbitmq-common/commit/2e1adc1d396aba28680058f4ea0f326927c6e4b2))
 * rabbitmq-dist.mk: Don't assume the plugin lives in `$(DEPS_DIR)` ([`1023e35`](https://github.com/rabbitmq/rabbitmq-common/commit/1023e3500ce11f609a6183eb1e1cb85d0b346e77))
 * rabbitmq-dist.mk: Exclude `ebin/dep_built` from the files to distribute in plugins ([`44d8a71`](https://github.com/rabbitmq/rabbitmq-common/commit/44d8a71c745517bf42d74ab6edca5c79d7bf9515))
