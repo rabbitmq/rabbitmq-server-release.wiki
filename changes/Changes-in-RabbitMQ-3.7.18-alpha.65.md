@@ -290,6 +290,7 @@ Commits since `v3.7.18-beta.1`:
 
 Commits since `v3.7.18-beta.1`:
 
+* Add package changelog entries for 3.7.18-rc.1 ([`94ac804`](https://github.com/rabbitmq/rabbitmq-server-release/commit/94ac804381cb21f0248f2c48b6bb9368afc38979))
 * Update rabbitmq-components.mk ([`a539d0e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a539d0e6a619915a70dc6953a19d7a70fdb5774b))
 * Update erlang.mk ([`2abb095`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2abb0955f008ccda526cc01e3853450f2b30490f))
 
@@ -687,6 +688,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Add package changelog entries for 3.7.18-rc.1 ([`94ac804`](https://github.com/rabbitmq/rabbitmq-server-release/commit/94ac804381cb21f0248f2c48b6bb9368afc38979))
 * Update rabbitmq-components.mk ([`a539d0e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a539d0e6a619915a70dc6953a19d7a70fdb5774b))
 * Update erlang.mk ([`2abb095`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2abb0955f008ccda526cc01e3853450f2b30490f))
 * Add package changelog entries for 3.7.18-beta.1 ([`3c477ea`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3c477ea81c933f4dbbbaeb3d61633df93b86f51c))
