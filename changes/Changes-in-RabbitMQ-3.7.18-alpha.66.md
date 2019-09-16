@@ -12,21 +12,9 @@ Commits since `v3.7.18-beta.1`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.18-beta.1`:
+Commits since `v3.7.18-rc.1`:
 
-* test/feature_flags_SUITE_data/my_plugin: Convert symlinks to Makefiles ([`74dbdafef`](https://github.com/rabbitmq/rabbitmq-server/commit/74dbdafef7fc63992af7c227dedbdc6b286ab301))
-* Merge pull request #2100 from tomyouyou/master ([`afeeffc14`](https://github.com/rabbitmq/rabbitmq-server/commit/afeeffc146f958a9e041ea71cae6d433def3fd03))
-* Merge pull request #2096 from tomyouyou/master ([`c4b9cbf46`](https://github.com/rabbitmq/rabbitmq-server/commit/c4b9cbf46c221345a353916f01673fbc9b4c88b8))
-* Merge pull request #2097 from rabbitmq/rabbitmq-website-502 ([`13bcf9d66`](https://github.com/rabbitmq/rabbitmq-server/commit/13bcf9d66da804a33bf2c935fde30f303b4177ea))
-* Merge pull request #2095 from rabbitmq/disk-monitor-and-long-paths-on-windows ([`42f4d649c`](https://github.com/rabbitmq/rabbitmq-server/commit/42f4d649c5c81effbd9a7ad9159666d5fa974e94))
-* Merge pull request #2092 from tomyouyou/master ([`a3c8bc8cd`](https://github.com/rabbitmq/rabbitmq-server/commit/a3c8bc8cd6457bcac0fc14ee482a25fa92ccdb0f))
-* rabbit_disk_monitor: Fix format string to correctly log an integer ([`20f87b160`](https://github.com/rabbitmq/rabbitmq-server/commit/20f87b160340096cd6fc1098e84b12e7377e2576))
-* Update rabbitmq-components.mk ([`a1dee0545`](https://github.com/rabbitmq/rabbitmq-server/commit/a1dee05454a777d3c55961ec8d6507f1e5170aff))
-* scripts/*.bat: Exit with CLI's exit status, not 1 ([`0a36b788f`](https://github.com/rabbitmq/rabbitmq-server/commit/0a36b788fcdf2d1f8bdc4b43c8255ede9601e00d))
-* Update erlang.mk ([`a5644f173`](https://github.com/rabbitmq/rabbitmq-server/commit/a5644f1738f50e0167991f71380c2242c930eb5e))
-* Merge pull request #2089 from rabbitmq/use-werl-on-windows-for-interactive-shell ([`ef3f59e7a`](https://github.com/rabbitmq/rabbitmq-server/commit/ef3f59e7adb4950247e17b9f7df6f0a1325d5bbd))
-* Merge pull request #2088 from rabbitmq/fix-rabbitmq-env.bat-filter_paths-quoting ([`111f9c28c`](https://github.com/rabbitmq/rabbitmq-server/commit/111f9c28cab05c28f6345d01f842f31327ee01bc))
-* Merge pull request #2087 from rabbitmq/lrb-ensure-env-var-set-win32 ([`8385bab7c`](https://github.com/rabbitmq/rabbitmq-server/commit/8385bab7c71d1befa7abc0371e9736ab2ce70148))
+* feature_flags_SUITE: Increase a timer:sleep/1 to help with timing issues ([`e4aa84f43`](https://github.com/rabbitmq/rabbitmq-server/commit/e4aa84f430b827e4d2c8d18b590689cf905ad94d))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -171,15 +159,9 @@ Commits since `v3.7.18-beta.1`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.7.18-beta.1`:
+Commits since `v3.7.18-rc.1`:
 
-* README updates ([`7bee4cc1`](https://github.com/rabbitmq/rabbitmq-management/commit/7bee4cc1fc6f99b9e9fc3d45fa3caf2ec9c59c9e))
-* (c) year ([`9e0180aa`](https://github.com/rabbitmq/rabbitmq-management/commit/9e0180aa8d19e67ad4647d65a9856ba9816b0512))
-* Patch persistent XSS in vhost on the limits page ([`31331340`](https://github.com/rabbitmq/rabbitmq-management/commit/313313404897614b69e33126e2cb564f86920750))
-* Merge pull request #734 from rabbitmq/rabbitmq-management-720 ([`bd796c87`](https://github.com/rabbitmq/rabbitmq-management/commit/bd796c871a1cf3b1f654ff92a282c35a16aaa0b5))
-* Update rabbitmq-components.mk ([`5d929d79`](https://github.com/rabbitmq/rabbitmq-management/commit/5d929d7973ebc93103a50c1d8f876d24abe262c2))
-* Update erlang.mk ([`951c1aee`](https://github.com/rabbitmq/rabbitmq-management/commit/951c1aee6789d6a8a300ee2f6d1116a85d6d438e))
-* Merge pull request #732 from rabbitmq/lrb-clarify-user-admin ([`8cc8a339`](https://github.com/rabbitmq/rabbitmq-management/commit/8cc8a339dfa583e83a521f8c158107f8739999bb))
+* Merge pull request #736 from rabbitmq/rabbitmq-management-735 ([`85249035`](https://github.com/rabbitmq/rabbitmq-management/commit/8524903535724fe8f93a4c19d241821efba2b273))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -263,12 +245,10 @@ Commits since `v3.7.18-beta.1`:
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.7.18-beta.1`:
+Commits since `v3.7.18-rc.1`:
 
-* Update README.md ([`45db460`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/45db460c1ad72cd6a5eaef1c264cdb28cc31fb67))
-* Update rabbitmq-components.mk ([`261b1c9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/261b1c9603c97daad37e7d1d582126a6c074b829))
-* Update erlang.mk ([`fe254bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fe254bccca35b64bd91c4e1b979f604a9be169af))
-* Merge pull request #48 from Gsantomaggio/change_ip_to_name ([`ddcefca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ddcefcae85e708c1cb41e447aff5787ad7e8a366))
+* Merge pull request #49 from st3v/master ([`b14f194`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b14f1945e4d68d63d94772944a22eb1fd987bd3b))
+* Add RBAC configuration to example (cherry picked from commit e0222510e5f69b98c21b92fa14db7ee57887daf6) ([`36c2c46`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/36c2c4633eeffa67b88a62d1590ce76977fc2d24))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
@@ -326,6 +306,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* feature_flags_SUITE: Increase a timer:sleep/1 to help with timing issues ([`e4aa84f43`](https://github.com/rabbitmq/rabbitmq-server/commit/e4aa84f430b827e4d2c8d18b590689cf905ad94d))
 * test/feature_flags_SUITE_data/my_plugin: Convert symlinks to Makefiles ([`74dbdafef`](https://github.com/rabbitmq/rabbitmq-server/commit/74dbdafef7fc63992af7c227dedbdc6b286ab301))
 * Merge pull request #2100 from tomyouyou/master ([`afeeffc14`](https://github.com/rabbitmq/rabbitmq-server/commit/afeeffc146f958a9e041ea71cae6d433def3fd03))
 * Merge pull request #2096 from tomyouyou/master ([`c4b9cbf46`](https://github.com/rabbitmq/rabbitmq-server/commit/c4b9cbf46c221345a353916f01673fbc9b4c88b8))
@@ -538,6 +519,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #736 from rabbitmq/rabbitmq-management-735 ([`85249035`](https://github.com/rabbitmq/rabbitmq-management/commit/8524903535724fe8f93a4c19d241821efba2b273))
 * README updates ([`7bee4cc1`](https://github.com/rabbitmq/rabbitmq-management/commit/7bee4cc1fc6f99b9e9fc3d45fa3caf2ec9c59c9e))
 * (c) year ([`9e0180aa`](https://github.com/rabbitmq/rabbitmq-management/commit/9e0180aa8d19e67ad4647d65a9856ba9816b0512))
 * Patch persistent XSS in vhost on the limits page ([`31331340`](https://github.com/rabbitmq/rabbitmq-management/commit/313313404897614b69e33126e2cb564f86920750))
@@ -657,6 +639,8 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #49 from st3v/master ([`b14f194`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b14f1945e4d68d63d94772944a22eb1fd987bd3b))
+* Add RBAC configuration to example (cherry picked from commit e0222510e5f69b98c21b92fa14db7ee57887daf6) ([`36c2c46`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/36c2c4633eeffa67b88a62d1590ce76977fc2d24))
 * Update README.md ([`45db460`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/45db460c1ad72cd6a5eaef1c264cdb28cc31fb67))
 * Update rabbitmq-components.mk ([`261b1c9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/261b1c9603c97daad37e7d1d582126a6c074b829))
 * Update erlang.mk ([`fe254bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fe254bccca35b64bd91c4e1b979f604a9be169af))
