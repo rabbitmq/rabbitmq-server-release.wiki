@@ -229,6 +229,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Merge pull request #49 from st3v/master ([`e1bb76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e1bb76be86826a3f8756bd2c9486f65cfc2d33b9))
 * Update rabbitmq-components.mk ([`02ef249`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/02ef249905a36c684563e569cb7c615a234f6a38))
 * Update README.md ([`c5fed74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c5fed74d5b8d4d0c3a473570c063c735d9d6232d))
 
@@ -4071,6 +4072,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Merge pull request #49 from st3v/master ([`e1bb76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e1bb76be86826a3f8756bd2c9486f65cfc2d33b9))
 * Update rabbitmq-components.mk ([`02ef249`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/02ef249905a36c684563e569cb7c615a234f6a38))
 * Update README.md ([`c5fed74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c5fed74d5b8d4d0c3a473570c063c735d9d6232d))
 * Update rabbitmq-components.mk ([`22ef437`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/22ef43774468cd611df62388491eb23b46f281cb))
