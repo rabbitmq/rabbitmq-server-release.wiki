@@ -11,6 +11,16 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* sync_detection_SUITE: Wait for sync for 90 seconds ([`e433d5e07`](https://github.com/rabbitmq/rabbitmq-server/commit/e433d5e0736e1efb5922e75a55016c995d6aa339))
+* Return number of queues per type ([`d5213d4ba`](https://github.com/rabbitmq/rabbitmq-server/commit/d5213d4ba630da0dd85426d803dd53c5221d686b))
+* feature_flags_SUITE: Use ";" as plugin path separator on Windows ([`e60ac4fbe`](https://github.com/rabbitmq/rabbitmq-server/commit/e60ac4fbe820827ed9e61facabbf3cc710ffb279))
+* feature_flags_SUITE: Bump timetrap from 10 to 15 minutes ([`c04c730bd`](https://github.com/rabbitmq/rabbitmq-server/commit/c04c730bdcf1c21802c8f91223527443a30db15f))
+* dead_lettering_SUITE: Bump timetrap from 3 to 8 minutes ([`9e3731965`](https://github.com/rabbitmq/rabbitmq-server/commit/9e3731965b8a279e83fda4b095f0e63bd0be3f88))
+* consumer_timeout_SUITE: Bump timetrap from 3 to 7 minutes ([`5441ac582`](https://github.com/rabbitmq/rabbitmq-server/commit/5441ac582cca11eee2e03642a1025e7100d18267))
+* clustering_management_SUITE: Bump testcase timetrap to 15 minutes ([`16d168257`](https://github.com/rabbitmq/rabbitmq-server/commit/16d1682570cc54b0e17b34ddb67d7682e8a52a6b))
+* clustering_management_SUITE: Just wait for PID file content to change ([`97bdf00f8`](https://github.com/rabbitmq/rabbitmq-server/commit/97bdf00f8e542fd2dabd3cd58764bb5f3a9de662))
+* clustering_management_SUITE: Account for the fact that the PID file is removed ([`1ea159047`](https://github.com/rabbitmq/rabbitmq-server/commit/1ea159047ee2250c251c8d9a7c7868692fce48c9))
+* feature_flags_SUITE: Increase a timer:sleep/1 to help with timing issues ([`0f66eadeb`](https://github.com/rabbitmq/rabbitmq-server/commit/0f66eadeb6632c704fa2d5a9082c6dca6819e549))
 * Test rebalance ([`432fb82ae`](https://github.com/rabbitmq/rabbitmq-server/commit/432fb82ae9de41846fa53ffcb0ca9c41bc16056f))
 * Refactor rebalance of mirrored and quorum queues ([`b00e82dc2`](https://github.com/rabbitmq/rabbitmq-server/commit/b00e82dc2cdd1043fefb3590d6bdd839fde0a523))
 * Rebalance mirrored queues ([`c80d8de23`](https://github.com/rabbitmq/rabbitmq-server/commit/c80d8de2309afdf92f03fb3d3b6db86ad34c9aeb))
@@ -142,6 +152,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Two more management.ssl.* options ([`ee59c228`](https://github.com/rabbitmq/rabbitmq-management/commit/ee59c2280d1c3aa39f649703839793b309361f52))
 * Update rabbitmq-components.mk ([`865b996a`](https://github.com/rabbitmq/rabbitmq-management/commit/865b996af75513568b8a1fbad67592e387021973))
 * README updates ([`77deb99c`](https://github.com/rabbitmq/rabbitmq-management/commit/77deb99c83ccd13118f7c7a94c45b1e37f90b32f))
 * (c) year ([`7f82f51d`](https://github.com/rabbitmq/rabbitmq-management/commit/7f82f51d5dcb263343dab52cb0baeda59f07e1c0))
@@ -227,6 +238,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Refer to actual service name in example pods ([`28fc974`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/28fc974aeae8ad561cdaccf9779a4cf9125a2365))
+* Remove trailing spaces from example ([`bad5e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bad5e95620b779f287fe7d6c0337395af48c57b6))
 * Update rabbitmq-components.mk ([`eb9c17e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/eb9c17eb04fa3168c39c441f5e3ee59fef33a287))
 * Update README.md ([`c5fed74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c5fed74d5b8d4d0c3a473570c063c735d9d6232d))
 
@@ -498,6 +511,16 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* sync_detection_SUITE: Wait for sync for 90 seconds ([`e433d5e07`](https://github.com/rabbitmq/rabbitmq-server/commit/e433d5e0736e1efb5922e75a55016c995d6aa339))
+* Return number of queues per type ([`d5213d4ba`](https://github.com/rabbitmq/rabbitmq-server/commit/d5213d4ba630da0dd85426d803dd53c5221d686b))
+* feature_flags_SUITE: Use ";" as plugin path separator on Windows ([`e60ac4fbe`](https://github.com/rabbitmq/rabbitmq-server/commit/e60ac4fbe820827ed9e61facabbf3cc710ffb279))
+* feature_flags_SUITE: Bump timetrap from 10 to 15 minutes ([`c04c730bd`](https://github.com/rabbitmq/rabbitmq-server/commit/c04c730bdcf1c21802c8f91223527443a30db15f))
+* dead_lettering_SUITE: Bump timetrap from 3 to 8 minutes ([`9e3731965`](https://github.com/rabbitmq/rabbitmq-server/commit/9e3731965b8a279e83fda4b095f0e63bd0be3f88))
+* consumer_timeout_SUITE: Bump timetrap from 3 to 7 minutes ([`5441ac582`](https://github.com/rabbitmq/rabbitmq-server/commit/5441ac582cca11eee2e03642a1025e7100d18267))
+* clustering_management_SUITE: Bump testcase timetrap to 15 minutes ([`16d168257`](https://github.com/rabbitmq/rabbitmq-server/commit/16d1682570cc54b0e17b34ddb67d7682e8a52a6b))
+* clustering_management_SUITE: Just wait for PID file content to change ([`97bdf00f8`](https://github.com/rabbitmq/rabbitmq-server/commit/97bdf00f8e542fd2dabd3cd58764bb5f3a9de662))
+* clustering_management_SUITE: Account for the fact that the PID file is removed ([`1ea159047`](https://github.com/rabbitmq/rabbitmq-server/commit/1ea159047ee2250c251c8d9a7c7868692fce48c9))
+* feature_flags_SUITE: Increase a timer:sleep/1 to help with timing issues ([`0f66eadeb`](https://github.com/rabbitmq/rabbitmq-server/commit/0f66eadeb6632c704fa2d5a9082c6dca6819e549))
 * Test rebalance ([`432fb82ae`](https://github.com/rabbitmq/rabbitmq-server/commit/432fb82ae9de41846fa53ffcb0ca9c41bc16056f))
 * Refactor rebalance of mirrored and quorum queues ([`b00e82dc2`](https://github.com/rabbitmq/rabbitmq-server/commit/b00e82dc2cdd1043fefb3590d6bdd839fde0a523))
 * Rebalance mirrored queues ([`c80d8de23`](https://github.com/rabbitmq/rabbitmq-server/commit/c80d8de2309afdf92f03fb3d3b6db86ad34c9aeb))
@@ -2942,6 +2965,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Two more management.ssl.* options ([`ee59c228`](https://github.com/rabbitmq/rabbitmq-management/commit/ee59c2280d1c3aa39f649703839793b309361f52))
 * Update rabbitmq-components.mk ([`865b996a`](https://github.com/rabbitmq/rabbitmq-management/commit/865b996af75513568b8a1fbad67592e387021973))
 * README updates ([`77deb99c`](https://github.com/rabbitmq/rabbitmq-management/commit/77deb99c83ccd13118f7c7a94c45b1e37f90b32f))
 * (c) year ([`7f82f51d`](https://github.com/rabbitmq/rabbitmq-management/commit/7f82f51d5dcb263343dab52cb0baeda59f07e1c0))
@@ -4072,6 +4096,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Refer to actual service name in example pods ([`28fc974`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/28fc974aeae8ad561cdaccf9779a4cf9125a2365))
+* Remove trailing spaces from example ([`bad5e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bad5e95620b779f287fe7d6c0337395af48c57b6))
 * Update rabbitmq-components.mk ([`eb9c17e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/eb9c17eb04fa3168c39c441f5e3ee59fef33a287))
 * Update README.md ([`c5fed74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c5fed74d5b8d4d0c3a473570c063c735d9d6232d))
 * Update rabbitmq-components.mk ([`22ef437`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/22ef43774468cd611df62388491eb23b46f281cb))
