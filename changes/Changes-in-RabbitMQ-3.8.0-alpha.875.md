@@ -11,6 +11,15 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* sync_detection_SUITE: Wait for sync for 90 seconds ([`15c66bb8d`](https://github.com/rabbitmq/rabbitmq-server/commit/15c66bb8db5dff6a031abd872e94482af6e4328f))
+* feature_flags_SUITE: Use ";" as plugin path separator on Windows ([`851a745ff`](https://github.com/rabbitmq/rabbitmq-server/commit/851a745ffe2fec2d493a077297614175894fd931))
+* feature_flags_SUITE: Bump timetrap from 10 to 15 minutes ([`c69a54319`](https://github.com/rabbitmq/rabbitmq-server/commit/c69a543190592e088763a82899c39b281f130eef))
+* dead_lettering_SUITE: Bump timetrap from 3 to 8 minutes ([`1af22ad7f`](https://github.com/rabbitmq/rabbitmq-server/commit/1af22ad7f074fa5a9a2e843f1b3a31e8dc49920d))
+* consumer_timeout_SUITE: Bump timetrap from 3 to 7 minutes ([`b80ae69df`](https://github.com/rabbitmq/rabbitmq-server/commit/b80ae69df728ede6fb863e2332827135c7dc9dd2))
+* clustering_management_SUITE: Bump testcase timetrap to 15 minutes ([`fb493b5f6`](https://github.com/rabbitmq/rabbitmq-server/commit/fb493b5f6a0c2e6e8d123131a015901e39e07f21))
+* clustering_management_SUITE: Just wait for PID file content to change ([`f9878193e`](https://github.com/rabbitmq/rabbitmq-server/commit/f9878193efb37fd4c132b0191c903dda6a23c6b3))
+* clustering_management_SUITE: Account for the fact that the PID file is removed ([`9b68cf160`](https://github.com/rabbitmq/rabbitmq-server/commit/9b68cf160ca2796279a2d0d80137b01541832b3c))
+* feature_flags_SUITE: Increase a timer:sleep/1 to help with timing issues ([`a8fa80097`](https://github.com/rabbitmq/rabbitmq-server/commit/a8fa80097b95b1c129eabe9a52f1aee1ca988ef6))
 * test/feature_flags_SUITE_data/my_plugin: Convert symlinks to Makefiles ([`5ebbadcec`](https://github.com/rabbitmq/rabbitmq-server/commit/5ebbadcec846b51235f7dd4c5e356d024b1b154c))
 * Update rabbitmq-components.mk ([`5b6874a83`](https://github.com/rabbitmq/rabbitmq-server/commit/5b6874a835a90f0fbc838e4e9286fba3ccff6efa))
 
@@ -502,6 +511,15 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* sync_detection_SUITE: Wait for sync for 90 seconds ([`15c66bb8d`](https://github.com/rabbitmq/rabbitmq-server/commit/15c66bb8db5dff6a031abd872e94482af6e4328f))
+* feature_flags_SUITE: Use ";" as plugin path separator on Windows ([`851a745ff`](https://github.com/rabbitmq/rabbitmq-server/commit/851a745ffe2fec2d493a077297614175894fd931))
+* feature_flags_SUITE: Bump timetrap from 10 to 15 minutes ([`c69a54319`](https://github.com/rabbitmq/rabbitmq-server/commit/c69a543190592e088763a82899c39b281f130eef))
+* dead_lettering_SUITE: Bump timetrap from 3 to 8 minutes ([`1af22ad7f`](https://github.com/rabbitmq/rabbitmq-server/commit/1af22ad7f074fa5a9a2e843f1b3a31e8dc49920d))
+* consumer_timeout_SUITE: Bump timetrap from 3 to 7 minutes ([`b80ae69df`](https://github.com/rabbitmq/rabbitmq-server/commit/b80ae69df728ede6fb863e2332827135c7dc9dd2))
+* clustering_management_SUITE: Bump testcase timetrap to 15 minutes ([`fb493b5f6`](https://github.com/rabbitmq/rabbitmq-server/commit/fb493b5f6a0c2e6e8d123131a015901e39e07f21))
+* clustering_management_SUITE: Just wait for PID file content to change ([`f9878193e`](https://github.com/rabbitmq/rabbitmq-server/commit/f9878193efb37fd4c132b0191c903dda6a23c6b3))
+* clustering_management_SUITE: Account for the fact that the PID file is removed ([`9b68cf160`](https://github.com/rabbitmq/rabbitmq-server/commit/9b68cf160ca2796279a2d0d80137b01541832b3c))
+* feature_flags_SUITE: Increase a timer:sleep/1 to help with timing issues ([`a8fa80097`](https://github.com/rabbitmq/rabbitmq-server/commit/a8fa80097b95b1c129eabe9a52f1aee1ca988ef6))
 * test/feature_flags_SUITE_data/my_plugin: Convert symlinks to Makefiles ([`5ebbadcec`](https://github.com/rabbitmq/rabbitmq-server/commit/5ebbadcec846b51235f7dd4c5e356d024b1b154c))
 * Update rabbitmq-components.mk ([`5b6874a83`](https://github.com/rabbitmq/rabbitmq-server/commit/5b6874a835a90f0fbc838e4e9286fba3ccff6efa))
 * force to flush segments when recovering a message with last non-CleanShutdown. ([`04801bd7f`](https://github.com/rabbitmq/rabbitmq-server/commit/04801bd7f43cf735de0f853827c79bba15c69c34))
