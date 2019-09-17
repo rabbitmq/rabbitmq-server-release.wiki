@@ -270,6 +270,13 @@ Commits since `v3.7.18-beta.1`:
 * Update rabbitmq-components.mk ([`a29f5f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a29f5f91009fcd5063a66ea8e83a761af4c78ca2))
 * Update erlang.mk ([`720ed45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/720ed455a4f4395225bcbb0ee84729aea0fdc467))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.18`:
+
+* Correct a merge conflict artifact ([`70fbf47`](https://github.com/rabbitmq/rabbitmq-server-release/commit/70fbf470c421514a51b49726c8d4b2948a1fb8db))
+* Debian: support Erlang 22.x ([`27e08e4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/27e08e45f2b14b7c397d566e70bda73c4afc9df4))
+
 # Changes since RabbitMQ 3.7.18
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -667,3 +674,10 @@ Commits since `v3.7.17`:
 * Update erlang.mk ([`720ed45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/720ed455a4f4395225bcbb0ee84729aea0fdc467))
 * Update rabbitmq-components.mk ([`f3ce8dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f3ce8dc80fed8c0666e464b491353d053abe0bd3))
 * Update rabbitmq-components.mk ([`8b542b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8b542b87c5b80c9fd6626be8f9cbd9244bcf2ffc))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.18`:
+
+* Correct a merge conflict artifact ([`70fbf47`](https://github.com/rabbitmq/rabbitmq-server-release/commit/70fbf470c421514a51b49726c8d4b2948a1fb8db))
+* Debian: support Erlang 22.x ([`27e08e4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/27e08e45f2b14b7c397d566e70bda73c4afc9df4))
