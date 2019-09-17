@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.18-beta.1
+# Changes since RabbitMQ 3.7.18-rc.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -14,6 +14,9 @@ Commits since `v3.7.18-beta.1`:
 
 Commits since `v3.7.18-rc.1`:
 
+* feature_flags_SUITE: Use ";" as plugin path separator on Windows ([`ff44adbaf`](https://github.com/rabbitmq/rabbitmq-server/commit/ff44adbaf01276f2abea7d59da22ea518b6a1abe))
+* feature_flags_SUITE: Bump timetrap from 10 to 15 minutes ([`399646429`](https://github.com/rabbitmq/rabbitmq-server/commit/399646429ee505abfc78025bf50b0941ff39ea31))
+* sync_detection_SUITE: Wait for sync for 90 seconds ([`fee8da5e0`](https://github.com/rabbitmq/rabbitmq-server/commit/fee8da5e0f393ca62c7bc8a73e6ba5b8e519ea71))
 * feature_flags_SUITE: Increase a timer:sleep/1 to help with timing issues ([`e4aa84f43`](https://github.com/rabbitmq/rabbitmq-server/commit/e4aa84f430b827e4d2c8d18b590689cf905ad94d))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
@@ -161,6 +164,7 @@ Commits since `v3.7.18-beta.1`:
 
 Commits since `v3.7.18-rc.1`:
 
+* Merge pull request #738 from rabbitmq/rabbitmq-management-737 ([`61838138`](https://github.com/rabbitmq/rabbitmq-management/commit/61838138a66c1edd707995ce698702198e672945))
 * Merge pull request #736 from rabbitmq/rabbitmq-management-735 ([`85249035`](https://github.com/rabbitmq/rabbitmq-management/commit/8524903535724fe8f93a4c19d241821efba2b273))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
@@ -266,14 +270,6 @@ Commits since `v3.7.18-beta.1`:
 * Update rabbitmq-components.mk ([`a29f5f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a29f5f91009fcd5063a66ea8e83a761af4c78ca2))
 * Update erlang.mk ([`720ed45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/720ed455a4f4395225bcbb0ee84729aea0fdc467))
 
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.18-beta.1`:
-
-* Add package changelog entries for 3.7.18-rc.1 ([`94ac804`](https://github.com/rabbitmq/rabbitmq-server-release/commit/94ac804381cb21f0248f2c48b6bb9368afc38979))
-* Update rabbitmq-components.mk ([`a539d0e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a539d0e6a619915a70dc6953a19d7a70fdb5774b))
-* Update erlang.mk ([`2abb095`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2abb0955f008ccda526cc01e3853450f2b30490f))
-
 # Changes since RabbitMQ 3.7.17
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -306,6 +302,9 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* feature_flags_SUITE: Use ";" as plugin path separator on Windows ([`ff44adbaf`](https://github.com/rabbitmq/rabbitmq-server/commit/ff44adbaf01276f2abea7d59da22ea518b6a1abe))
+* feature_flags_SUITE: Bump timetrap from 10 to 15 minutes ([`399646429`](https://github.com/rabbitmq/rabbitmq-server/commit/399646429ee505abfc78025bf50b0941ff39ea31))
+* sync_detection_SUITE: Wait for sync for 90 seconds ([`fee8da5e0`](https://github.com/rabbitmq/rabbitmq-server/commit/fee8da5e0f393ca62c7bc8a73e6ba5b8e519ea71))
 * feature_flags_SUITE: Increase a timer:sleep/1 to help with timing issues ([`e4aa84f43`](https://github.com/rabbitmq/rabbitmq-server/commit/e4aa84f430b827e4d2c8d18b590689cf905ad94d))
 * test/feature_flags_SUITE_data/my_plugin: Convert symlinks to Makefiles ([`74dbdafef`](https://github.com/rabbitmq/rabbitmq-server/commit/74dbdafef7fc63992af7c227dedbdc6b286ab301))
 * Merge pull request #2100 from tomyouyou/master ([`afeeffc14`](https://github.com/rabbitmq/rabbitmq-server/commit/afeeffc146f958a9e041ea71cae6d433def3fd03))
@@ -519,6 +518,7 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.17`:
 
+* Merge pull request #738 from rabbitmq/rabbitmq-management-737 ([`61838138`](https://github.com/rabbitmq/rabbitmq-management/commit/61838138a66c1edd707995ce698702198e672945))
 * Merge pull request #736 from rabbitmq/rabbitmq-management-735 ([`85249035`](https://github.com/rabbitmq/rabbitmq-management/commit/8524903535724fe8f93a4c19d241821efba2b273))
 * README updates ([`7bee4cc1`](https://github.com/rabbitmq/rabbitmq-management/commit/7bee4cc1fc6f99b9e9fc3d45fa3caf2ec9c59c9e))
 * (c) year ([`9e0180aa`](https://github.com/rabbitmq/rabbitmq-management/commit/9e0180aa8d19e67ad4647d65a9856ba9816b0512))
