@@ -153,6 +153,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Merge pull request #738 from rabbitmq/rabbitmq-management-737 ([`7e6116de`](https://github.com/rabbitmq/rabbitmq-management/commit/7e6116dee2e0291443af41573f59ee04f0e1defb))
 * Merge pull request #736 from rabbitmq/rabbitmq-management-735 ([`f8fd09f9`](https://github.com/rabbitmq/rabbitmq-management/commit/f8fd09f921b49cca0c1960a431f8679b13406663))
 * Update rabbitmq-components.mk ([`c5867597`](https://github.com/rabbitmq/rabbitmq-management/commit/c5867597d59d3f3144ea23602d917d11e77e1941))
 * README updates ([`0c01460e`](https://github.com/rabbitmq/rabbitmq-management/commit/0c01460e52a60f888a56161423c58d0de4677b37))
@@ -2961,6 +2962,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Merge pull request #738 from rabbitmq/rabbitmq-management-737 ([`7e6116de`](https://github.com/rabbitmq/rabbitmq-management/commit/7e6116dee2e0291443af41573f59ee04f0e1defb))
 * Merge pull request #736 from rabbitmq/rabbitmq-management-735 ([`f8fd09f9`](https://github.com/rabbitmq/rabbitmq-management/commit/f8fd09f921b49cca0c1960a431f8679b13406663))
 * Update rabbitmq-components.mk ([`c5867597`](https://github.com/rabbitmq/rabbitmq-management/commit/c5867597d59d3f3144ea23602d917d11e77e1941))
 * README updates ([`0c01460e`](https://github.com/rabbitmq/rabbitmq-management/commit/0c01460e52a60f888a56161423c58d0de4677b37))
