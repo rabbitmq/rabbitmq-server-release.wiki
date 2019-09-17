@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.18-rc.1
+# Changes since RabbitMQ 3.7.18
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -270,7 +270,7 @@ Commits since `v3.7.18-beta.1`:
 * Update rabbitmq-components.mk ([`a29f5f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a29f5f91009fcd5063a66ea8e83a761af4c78ca2))
 * Update erlang.mk ([`720ed45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/720ed455a4f4395225bcbb0ee84729aea0fdc467))
 
-# Changes since RabbitMQ 3.7.17
+# Changes since RabbitMQ 3.7.18
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -667,14 +667,3 @@ Commits since `v3.7.17`:
 * Update erlang.mk ([`720ed45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/720ed455a4f4395225bcbb0ee84729aea0fdc467))
 * Update rabbitmq-components.mk ([`f3ce8dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f3ce8dc80fed8c0666e464b491353d053abe0bd3))
 * Update rabbitmq-components.mk ([`8b542b8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8b542b87c5b80c9fd6626be8f9cbd9244bcf2ffc))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.17`:
-
-* Add package changelog entries for 3.7.18-rc.1 ([`94ac804`](https://github.com/rabbitmq/rabbitmq-server-release/commit/94ac804381cb21f0248f2c48b6bb9368afc38979))
-* Update rabbitmq-components.mk ([`a539d0e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a539d0e6a619915a70dc6953a19d7a70fdb5774b))
-* Update erlang.mk ([`2abb095`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2abb0955f008ccda526cc01e3853450f2b30490f))
-* Add package changelog entries for 3.7.18-beta.1 ([`3c477ea`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3c477ea81c933f4dbbbaeb3d61633df93b86f51c))
-* Update rabbitmq-components.mk ([`794bf25`](https://github.com/rabbitmq/rabbitmq-server-release/commit/794bf25abb5fba74c6de00475c3caa1562a109c8))
-* Update rabbitmq-components.mk ([`5f1cc39`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5f1cc39c753380601ad7454468c69d9dc832ea44))
