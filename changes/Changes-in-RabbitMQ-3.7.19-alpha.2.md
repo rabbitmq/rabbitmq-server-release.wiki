@@ -12,12 +12,9 @@ Commits since `v3.7.18-beta.1`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.18-rc.1`:
+Commits since `v3.7.18`:
 
-* feature_flags_SUITE: Use ";" as plugin path separator on Windows ([`ff44adbaf`](https://github.com/rabbitmq/rabbitmq-server/commit/ff44adbaf01276f2abea7d59da22ea518b6a1abe))
-* feature_flags_SUITE: Bump timetrap from 10 to 15 minutes ([`399646429`](https://github.com/rabbitmq/rabbitmq-server/commit/399646429ee505abfc78025bf50b0941ff39ea31))
-* sync_detection_SUITE: Wait for sync for 90 seconds ([`fee8da5e0`](https://github.com/rabbitmq/rabbitmq-server/commit/fee8da5e0f393ca62c7bc8a73e6ba5b8e519ea71))
-* feature_flags_SUITE: Increase a timer:sleep/1 to help with timing issues ([`e4aa84f43`](https://github.com/rabbitmq/rabbitmq-server/commit/e4aa84f430b827e4d2c8d18b590689cf905ad94d))
+* Merge pull request #2113 from Whitespirit0/patch-1 ([`0522fe4b1`](https://github.com/rabbitmq/rabbitmq-server/commit/0522fe4b1245ef57d57f691be7898c590f64a589))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -309,35 +306,9 @@ Commits since `v3.7.17`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.17`:
+Commits since `v3.7.18`:
 
-* feature_flags_SUITE: Use ";" as plugin path separator on Windows ([`ff44adbaf`](https://github.com/rabbitmq/rabbitmq-server/commit/ff44adbaf01276f2abea7d59da22ea518b6a1abe))
-* feature_flags_SUITE: Bump timetrap from 10 to 15 minutes ([`399646429`](https://github.com/rabbitmq/rabbitmq-server/commit/399646429ee505abfc78025bf50b0941ff39ea31))
-* sync_detection_SUITE: Wait for sync for 90 seconds ([`fee8da5e0`](https://github.com/rabbitmq/rabbitmq-server/commit/fee8da5e0f393ca62c7bc8a73e6ba5b8e519ea71))
-* feature_flags_SUITE: Increase a timer:sleep/1 to help with timing issues ([`e4aa84f43`](https://github.com/rabbitmq/rabbitmq-server/commit/e4aa84f430b827e4d2c8d18b590689cf905ad94d))
-* test/feature_flags_SUITE_data/my_plugin: Convert symlinks to Makefiles ([`74dbdafef`](https://github.com/rabbitmq/rabbitmq-server/commit/74dbdafef7fc63992af7c227dedbdc6b286ab301))
-* Merge pull request #2100 from tomyouyou/master ([`afeeffc14`](https://github.com/rabbitmq/rabbitmq-server/commit/afeeffc146f958a9e041ea71cae6d433def3fd03))
-* Merge pull request #2096 from tomyouyou/master ([`c4b9cbf46`](https://github.com/rabbitmq/rabbitmq-server/commit/c4b9cbf46c221345a353916f01673fbc9b4c88b8))
-* Merge pull request #2097 from rabbitmq/rabbitmq-website-502 ([`13bcf9d66`](https://github.com/rabbitmq/rabbitmq-server/commit/13bcf9d66da804a33bf2c935fde30f303b4177ea))
-* Merge pull request #2095 from rabbitmq/disk-monitor-and-long-paths-on-windows ([`42f4d649c`](https://github.com/rabbitmq/rabbitmq-server/commit/42f4d649c5c81effbd9a7ad9159666d5fa974e94))
-* Merge pull request #2092 from tomyouyou/master ([`a3c8bc8cd`](https://github.com/rabbitmq/rabbitmq-server/commit/a3c8bc8cd6457bcac0fc14ee482a25fa92ccdb0f))
-* rabbit_disk_monitor: Fix format string to correctly log an integer ([`20f87b160`](https://github.com/rabbitmq/rabbitmq-server/commit/20f87b160340096cd6fc1098e84b12e7377e2576))
-* Update rabbitmq-components.mk ([`a1dee0545`](https://github.com/rabbitmq/rabbitmq-server/commit/a1dee05454a777d3c55961ec8d6507f1e5170aff))
-* scripts/*.bat: Exit with CLI's exit status, not 1 ([`0a36b788f`](https://github.com/rabbitmq/rabbitmq-server/commit/0a36b788fcdf2d1f8bdc4b43c8255ede9601e00d))
-* Update erlang.mk ([`a5644f173`](https://github.com/rabbitmq/rabbitmq-server/commit/a5644f1738f50e0167991f71380c2242c930eb5e))
-* Merge pull request #2089 from rabbitmq/use-werl-on-windows-for-interactive-shell ([`ef3f59e7a`](https://github.com/rabbitmq/rabbitmq-server/commit/ef3f59e7adb4950247e17b9f7df6f0a1325d5bbd))
-* Merge pull request #2088 from rabbitmq/fix-rabbitmq-env.bat-filter_paths-quoting ([`111f9c28c`](https://github.com/rabbitmq/rabbitmq-server/commit/111f9c28cab05c28f6345d01f842f31327ee01bc))
-* Merge pull request #2087 from rabbitmq/lrb-ensure-env-var-set-win32 ([`8385bab7c`](https://github.com/rabbitmq/rabbitmq-server/commit/8385bab7c71d1befa7abc0371e9736ab2ce70148))
-* channel_source suite: remove an assertion that relies on unobfuscated password ([`bc1a1249a`](https://github.com/rabbitmq/rabbitmq-server/commit/bc1a1249a708be2aa3fb2061ed4a8771b5f25ccc))
-* Merge pull request #2082 from rabbitmq/optimise-erlang-timers ([`2a891a0fc`](https://github.com/rabbitmq/rabbitmq-server/commit/2a891a0fc5ed942fc38aa7101636ed1e73a8cc67))
-* Remove short name formatting ([`6054e6116`](https://github.com/rabbitmq/rabbitmq-server/commit/6054e611628e65544a0f58a71ee528bf95324a8e))
-* tcp_listener_sup: Switch to ranch:child_spec/5 ([`175dbfb69`](https://github.com/rabbitmq/rabbitmq-server/commit/175dbfb69e9734748ef21098328b0f20de93fcca))
-* Log file management suite: adapt to Lager 3.8 ([`6a9eb18ca`](https://github.com/rabbitmq/rabbitmq-server/commit/6a9eb18ca1f1f3d5166e923f54f4ed349a1b95a2))
-* Update rabbitmq-components.mk ([`a51590366`](https://github.com/rabbitmq/rabbitmq-server/commit/a515903662566e0fc158918bc1c42fc1a0a8384a))
-* Bundle Cuttlefish 2.3.0 escript produced on Erlang/OTP 20.3 ([`26fea7e78`](https://github.com/rabbitmq/rabbitmq-server/commit/26fea7e78de89c7ea6facbe8b208507fd5c55622))
-* Log Cuttlefish command at debug level ([`a39338c8b`](https://github.com/rabbitmq/rabbitmq-server/commit/a39338c8b3200fbcc341fc93dd2978326de1859b))
-* Change queue type default ([`60fd06efb`](https://github.com/rabbitmq/rabbitmq-server/commit/60fd06efbf43d4be69bbaf9cfd97b0bc871cf0b6))
-* Update rabbitmq-components.mk ([`b83b20e9e`](https://github.com/rabbitmq/rabbitmq-server/commit/b83b20e9e78fdc2c81a39b257deede4193a59775))
+* Merge pull request #2113 from Whitespirit0/patch-1 ([`0522fe4b1`](https://github.com/rabbitmq/rabbitmq-server/commit/0522fe4b1245ef57d57f691be7898c590f64a589))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
