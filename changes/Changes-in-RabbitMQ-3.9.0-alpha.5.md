@@ -11,6 +11,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Replace additional.config file by advanced.config ([`78943a0a0`](https://github.com/rabbitmq/rabbitmq-server/commit/78943a0a0e9befee33620c70e35081a03e74fcba))
+* Wording ([`a1c0638d9`](https://github.com/rabbitmq/rabbitmq-server/commit/a1c0638d9e578a38fc52a1c4ab2b60b6498106d4))
+* Added more helpful message in case the config file failed to generate ([`f00a2240a`](https://github.com/rabbitmq/rabbitmq-server/commit/f00a2240a25d80d65040f52556650c9a6f7fdee4))
+* Fix queue type split ([`28e14a055`](https://github.com/rabbitmq/rabbitmq-server/commit/28e14a0559677f026ba058df294b9fa03afc4902))
 * sync_detection_SUITE: Wait for sync for 90 seconds ([`e433d5e07`](https://github.com/rabbitmq/rabbitmq-server/commit/e433d5e0736e1efb5922e75a55016c995d6aa339))
 * Return number of queues per type ([`d5213d4ba`](https://github.com/rabbitmq/rabbitmq-server/commit/d5213d4ba630da0dd85426d803dd53c5221d686b))
 * feature_flags_SUITE: Use ";" as plugin path separator on Windows ([`e60ac4fbe`](https://github.com/rabbitmq/rabbitmq-server/commit/e60ac4fbe820827ed9e61facabbf3cc710ffb279))
@@ -98,6 +102,14 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Fix willIsRetained test ([`b3ff689`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b3ff689ff87fa1c3d86fb76f022806aa92f22fe9))
+* Fixed the lastWillNotSentOnRestrictedTopic test ([`73ea572`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/73ea572ceda450e67fa195f9ce78e21aaad9e128))
+* Increase debug level ([`95a9c51`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/95a9c5190de611c5751bcbc0decbdbd127352f9c))
+* Java integration suite: reduce use of shared mutable state ([`b5ed065`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b5ed0654af3e8119408a03dd1ead5033757eeaa9))
+* An attempt to avoid Paho Java state exceptions ([`339d6ea`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/339d6eae19d895854d46c9f41c80ab3a5a464c25))
+* Ignore IDEA project files ([`96033a8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/96033a84141afbc8384194227c3a34a8b41220fa))
+* New Paho version does not handle null passwords ([`703411a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/703411a2404e8f1655e080b7240430b83a520af6))
+* Bump RabbitMQ and Paho clients used in tests ([`1eac13e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1eac13edcf8e9d55e343dfa5b322b58ad0001984))
 * Update rabbitmq-components.mk ([`cf11d0b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf11d0b279e5517d4178f8ae3a6b1f9744b0db5b))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
@@ -513,6 +525,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Replace additional.config file by advanced.config ([`78943a0a0`](https://github.com/rabbitmq/rabbitmq-server/commit/78943a0a0e9befee33620c70e35081a03e74fcba))
+* Wording ([`a1c0638d9`](https://github.com/rabbitmq/rabbitmq-server/commit/a1c0638d9e578a38fc52a1c4ab2b60b6498106d4))
+* Added more helpful message in case the config file failed to generate ([`f00a2240a`](https://github.com/rabbitmq/rabbitmq-server/commit/f00a2240a25d80d65040f52556650c9a6f7fdee4))
+* Fix queue type split ([`28e14a055`](https://github.com/rabbitmq/rabbitmq-server/commit/28e14a0559677f026ba058df294b9fa03afc4902))
 * sync_detection_SUITE: Wait for sync for 90 seconds ([`e433d5e07`](https://github.com/rabbitmq/rabbitmq-server/commit/e433d5e0736e1efb5922e75a55016c995d6aa339))
 * Return number of queues per type ([`d5213d4ba`](https://github.com/rabbitmq/rabbitmq-server/commit/d5213d4ba630da0dd85426d803dd53c5221d686b))
 * feature_flags_SUITE: Use ";" as plugin path separator on Windows ([`e60ac4fbe`](https://github.com/rabbitmq/rabbitmq-server/commit/e60ac4fbe820827ed9e61facabbf3cc710ffb279))
@@ -2249,6 +2265,14 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Fix willIsRetained test ([`b3ff689`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b3ff689ff87fa1c3d86fb76f022806aa92f22fe9))
+* Fixed the lastWillNotSentOnRestrictedTopic test ([`73ea572`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/73ea572ceda450e67fa195f9ce78e21aaad9e128))
+* Increase debug level ([`95a9c51`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/95a9c5190de611c5751bcbc0decbdbd127352f9c))
+* Java integration suite: reduce use of shared mutable state ([`b5ed065`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b5ed0654af3e8119408a03dd1ead5033757eeaa9))
+* An attempt to avoid Paho Java state exceptions ([`339d6ea`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/339d6eae19d895854d46c9f41c80ab3a5a464c25))
+* Ignore IDEA project files ([`96033a8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/96033a84141afbc8384194227c3a34a8b41220fa))
+* New Paho version does not handle null passwords ([`703411a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/703411a2404e8f1655e080b7240430b83a520af6))
+* Bump RabbitMQ and Paho clients used in tests ([`1eac13e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1eac13edcf8e9d55e343dfa5b322b58ad0001984))
 * Update rabbitmq-components.mk ([`cf11d0b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf11d0b279e5517d4178f8ae3a6b1f9744b0db5b))
 * Rename sparkplug_b to sparkplug ([`9669cf2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9669cf2844fec7d8a251a14d75b2373bfc261374))
 * Disable Sparkplug support by default ([`e98eeb4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e98eeb4a64dab4a26df4ab5682a129b284aa6e06))
