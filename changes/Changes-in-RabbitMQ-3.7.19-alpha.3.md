@@ -97,6 +97,19 @@ Commits since `v3.7.18-beta.1`:
 
 Commits since `v3.7.18`:
 
+* Remove two unnecessary class variables ([`198d580`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/198d580d2b37fe4299ecbfc1f484138ed015994e))
+* Ensure each test has a meaningful client id ([`fedf7f3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fedf7f34c4d5079636a23c7148b7a1fe550ea7fd))
+* Remove another snowflake topic ([`32d7764`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/32d7764b45a8f0bf9bbf7f1f1774c7e2666761ce))
+* Remove another snowflake topic ([`7c40bfe`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7c40bfee01ebf79e689658c702289378fe18f591))
+* Remove "mid" topic and replace with test-topic ([`c657792`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c6577922eef28db15427e0abe67cb390a606831c))
+* Use per-testcase instance of TestMqttConnectOptions ([`91476b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/91476b63d0b2f5f3ebebade02b345767539fb7c5))
+* Formatting ([`afad9c1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/afad9c14670fb8e91a33192a5ea70fff4a8e133e))
+* Fix willIsRetained test ([`d1056dc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d1056dc602844f893fbd2cce90e153eaf3b95dde))
+* Increase debug level ([`3f42ade`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3f42ade21e643e4f361841f01d152f2315aff2e8))
+* Java integration suite: reduce use of shared mutable state Per discussion with @acogoluegnes. (cherry picked from commit b5ed0654af3e8119408a03dd1ead5033757eeaa9) ([`237ee51`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/237ee51eb3b266d9698e7d2dea727327cf84ded8))
+* An attempt to avoid Paho Java state exceptions ([`6ad304e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6ad304eeb039d9427edcbc49c92e9974630a68d6))
+* New Paho version does not handle null passwords ([`2f07f98`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2f07f98efa543c807aaf9b22d00b4b9b6442ff05))
+* Bump RabbitMQ and Paho clients used in tests ([`70f3154`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/70f31543d0fc831597ea6b2e0b0b3006d5362181))
 * Revert "Bump RabbitMQ and Paho clients used in tests" ([`58cb88f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/58cb88f88f0e0ce451c55e2309af58325168ca4c))
 * Revert "New Paho version does not handle null passwords" ([`eef94d0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/eef94d0b3c92afea8b68f33dde87c2e625b8b4c9))
 * Ignore IDEA project files ([`7cd8095`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7cd80958a8930d97dcd5133200b2befeff1a56a5))
@@ -416,6 +429,19 @@ Commits since `v3.7.17`:
 
 Commits since `v3.7.18`:
 
+* Remove two unnecessary class variables ([`198d580`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/198d580d2b37fe4299ecbfc1f484138ed015994e))
+* Ensure each test has a meaningful client id ([`fedf7f3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fedf7f34c4d5079636a23c7148b7a1fe550ea7fd))
+* Remove another snowflake topic ([`32d7764`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/32d7764b45a8f0bf9bbf7f1f1774c7e2666761ce))
+* Remove another snowflake topic ([`7c40bfe`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7c40bfee01ebf79e689658c702289378fe18f591))
+* Remove "mid" topic and replace with test-topic ([`c657792`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c6577922eef28db15427e0abe67cb390a606831c))
+* Use per-testcase instance of TestMqttConnectOptions ([`91476b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/91476b63d0b2f5f3ebebade02b345767539fb7c5))
+* Formatting ([`afad9c1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/afad9c14670fb8e91a33192a5ea70fff4a8e133e))
+* Fix willIsRetained test ([`d1056dc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d1056dc602844f893fbd2cce90e153eaf3b95dde))
+* Increase debug level ([`3f42ade`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3f42ade21e643e4f361841f01d152f2315aff2e8))
+* Java integration suite: reduce use of shared mutable state Per discussion with @acogoluegnes. (cherry picked from commit b5ed0654af3e8119408a03dd1ead5033757eeaa9) ([`237ee51`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/237ee51eb3b266d9698e7d2dea727327cf84ded8))
+* An attempt to avoid Paho Java state exceptions ([`6ad304e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6ad304eeb039d9427edcbc49c92e9974630a68d6))
+* New Paho version does not handle null passwords ([`2f07f98`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2f07f98efa543c807aaf9b22d00b4b9b6442ff05))
+* Bump RabbitMQ and Paho clients used in tests ([`70f3154`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/70f31543d0fc831597ea6b2e0b0b3006d5362181))
 * Revert "Bump RabbitMQ and Paho clients used in tests" ([`58cb88f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/58cb88f88f0e0ce451c55e2309af58325168ca4c))
 * Revert "New Paho version does not handle null passwords" ([`eef94d0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/eef94d0b3c92afea8b68f33dde87c2e625b8b4c9))
 * Ignore IDEA project files ([`7cd8095`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7cd80958a8930d97dcd5133200b2befeff1a56a5))
