@@ -102,6 +102,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Remove two unnecessary class variables ([`84a0622`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84a06228f692a58726b788e21158170b06d007f9))
+* Ensure each test has a meaningful client id ([`b3339c5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b3339c5e6e54cea0b53ae2bd2d006131134f2fed))
+* Remove another snowflake topic ([`429218c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/429218c3d6fe8b7c62586d2fb2484121f8ee1982))
+* Remove another snowflake topic ([`415537b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/415537b7b1cb43da5a9ba5a527d72b64908a0e01))
+* Remove "mid" topic and replace with test-topic ([`8512e03`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8512e03ccbb144d9789505a2d8f464e2576d5c86))
+* Use per-testcase instance of TestMqttConnectOptions ([`a46a71c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a46a71c83d5d945f1030aec55bf6f5774c6d0ba4))
+* Formatting ([`3a05220`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3a0522046b74aa10ed75bf8871f12793d8714692))
 * Fix willIsRetained test ([`b3ff689`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b3ff689ff87fa1c3d86fb76f022806aa92f22fe9))
 * Fixed the lastWillNotSentOnRestrictedTopic test ([`73ea572`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/73ea572ceda450e67fa195f9ce78e21aaad9e128))
 * Increase debug level ([`95a9c51`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/95a9c5190de611c5751bcbc0decbdbd127352f9c))
@@ -2265,6 +2272,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Remove two unnecessary class variables ([`84a0622`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84a06228f692a58726b788e21158170b06d007f9))
+* Ensure each test has a meaningful client id ([`b3339c5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b3339c5e6e54cea0b53ae2bd2d006131134f2fed))
+* Remove another snowflake topic ([`429218c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/429218c3d6fe8b7c62586d2fb2484121f8ee1982))
+* Remove another snowflake topic ([`415537b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/415537b7b1cb43da5a9ba5a527d72b64908a0e01))
+* Remove "mid" topic and replace with test-topic ([`8512e03`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8512e03ccbb144d9789505a2d8f464e2576d5c86))
+* Use per-testcase instance of TestMqttConnectOptions ([`a46a71c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a46a71c83d5d945f1030aec55bf6f5774c6d0ba4))
+* Formatting ([`3a05220`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3a0522046b74aa10ed75bf8871f12793d8714692))
 * Fix willIsRetained test ([`b3ff689`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b3ff689ff87fa1c3d86fb76f022806aa92f22fe9))
 * Fixed the lastWillNotSentOnRestrictedTopic test ([`73ea572`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/73ea572ceda450e67fa195f9ce78e21aaad9e128))
 * Increase debug level ([`95a9c51`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/95a9c5190de611c5751bcbc0decbdbd127352f9c))
