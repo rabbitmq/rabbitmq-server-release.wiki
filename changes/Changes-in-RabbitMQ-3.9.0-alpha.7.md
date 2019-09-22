@@ -11,6 +11,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add scripts for newly introduced rabbitmq-upgrade ([`edf98f350`](https://github.com/rabbitmq/rabbitmq-server/commit/edf98f35087da9f67cea8629cce1a1130299acaf))
+* Queue master balancing: log the "no-op" case at info level ([`e38f86b0f`](https://github.com/rabbitmq/rabbitmq-server/commit/e38f86b0fc723d32ee38fc42ea7af04a1a32f478))
 * Replace additional.config file by advanced.config ([`78943a0a0`](https://github.com/rabbitmq/rabbitmq-server/commit/78943a0a0e9befee33620c70e35081a03e74fcba))
 * Wording ([`a1c0638d9`](https://github.com/rabbitmq/rabbitmq-server/commit/a1c0638d9e578a38fc52a1c4ab2b60b6498106d4))
 * Added more helpful message in case the config file failed to generate ([`f00a2240a`](https://github.com/rabbitmq/rabbitmq-server/commit/f00a2240a25d80d65040f52556650c9a6f7fdee4))
@@ -532,6 +534,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Add scripts for newly introduced rabbitmq-upgrade ([`edf98f350`](https://github.com/rabbitmq/rabbitmq-server/commit/edf98f35087da9f67cea8629cce1a1130299acaf))
+* Queue master balancing: log the "no-op" case at info level ([`e38f86b0f`](https://github.com/rabbitmq/rabbitmq-server/commit/e38f86b0fc723d32ee38fc42ea7af04a1a32f478))
 * Replace additional.config file by advanced.config ([`78943a0a0`](https://github.com/rabbitmq/rabbitmq-server/commit/78943a0a0e9befee33620c70e35081a03e74fcba))
 * Wording ([`a1c0638d9`](https://github.com/rabbitmq/rabbitmq-server/commit/a1c0638d9e578a38fc52a1c4ab2b60b6498106d4))
 * Added more helpful message in case the config file failed to generate ([`f00a2240a`](https://github.com/rabbitmq/rabbitmq-server/commit/f00a2240a25d80d65040f52556650c9a6f7fdee4))
