@@ -101,6 +101,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Merge pull request #209 from rabbitmq/lrb-java-test-refactor ([`8a7b01b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8a7b01b349d62364099c5f73243dd7e84951f77a))
 * Merge pull request #208 from rabbitmq/lrb-fix-java-tests ([`877cc75`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/877cc75883306b592f47c139b3fd61d9b49ec4b5))
 * Java integration suite: reduce use of shared mutable state ([`d8b1ccb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d8b1ccb66d59b7afb7aaee483a6387d68274c4e9))
 * An attempt to avoid Paho Java state exceptions ([`e683fbb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e683fbbc3770f1c7280510068f4705f9cba3be42))
@@ -2255,6 +2256,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Merge pull request #209 from rabbitmq/lrb-java-test-refactor ([`8a7b01b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8a7b01b349d62364099c5f73243dd7e84951f77a))
 * Merge pull request #208 from rabbitmq/lrb-fix-java-tests ([`877cc75`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/877cc75883306b592f47c139b3fd61d9b49ec4b5))
 * Java integration suite: reduce use of shared mutable state ([`d8b1ccb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d8b1ccb66d59b7afb7aaee483a6387d68274c4e9))
 * An attempt to avoid Paho Java state exceptions ([`e683fbb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e683fbbc3770f1c7280510068f4705f9cba3be42))
