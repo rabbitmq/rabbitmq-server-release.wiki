@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.0-rc.1
+# Changes since RabbitMQ 3.8.0-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -266,13 +266,6 @@ Commits since `v3.8.0-rc.1`:
 
 * Update rabbitmq-components.mk ([`570c91c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/570c91cbd975e498e6e8f879835c755f39470f91))
 * Update README.md ([`739aac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/739aac7aa970bb0738d5dd29f96c7ba1ba139e99))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.0-rc.1`:
-
-* Debian: support Erlang 22.x ([`97050ad`](https://github.com/rabbitmq/rabbitmq-server-release/commit/97050ade9fe22938970825382000a665b60b4022))
-* Update rabbitmq-components.mk ([`124f24c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/124f24c635b0ee4a6b8e0d27853235426d112fb2))
 
 # Changes since RabbitMQ 3.7.0
 
@@ -4351,6 +4344,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add package changelog entries for 3.8.0-rc.2 ([`e90446f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e90446f8ee99412b10f4e3a1484c4599b90c049b))
 * Debian: support Erlang 22.x ([`97050ad`](https://github.com/rabbitmq/rabbitmq-server-release/commit/97050ade9fe22938970825382000a665b60b4022))
 * Update rabbitmq-components.mk ([`124f24c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/124f24c635b0ee4a6b8e0d27853235426d112fb2))
 * Add package changelog entries for 3.8.0-rc.1 ([`1da5df2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1da5df29575723f45b3389a71e6d66b8b7cb6c49))
