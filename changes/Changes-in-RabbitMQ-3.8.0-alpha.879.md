@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.0-rc.2
+# Changes since RabbitMQ 3.8.0-rc.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -99,16 +99,9 @@ Commits since `v3.8.0-rc.1`:
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.8.0-rc.1`:
+Commits since `v3.8.0-rc.2`:
 
-* Merge pull request #209 from rabbitmq/lrb-java-test-refactor ([`8a7b01b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8a7b01b349d62364099c5f73243dd7e84951f77a))
-* Merge pull request #208 from rabbitmq/lrb-fix-java-tests ([`877cc75`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/877cc75883306b592f47c139b3fd61d9b49ec4b5))
-* Java integration suite: reduce use of shared mutable state ([`d8b1ccb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d8b1ccb66d59b7afb7aaee483a6387d68274c4e9))
-* An attempt to avoid Paho Java state exceptions ([`e683fbb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e683fbbc3770f1c7280510068f4705f9cba3be42))
-* Ignore IDEA project files ([`d04e293`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d04e2930cbd0a8f6f0e6d92c177ca5fee9390ccd))
-* New Paho version does not handle null passwords ([`c175e68`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c175e686a9778c8b8acf4833992207abb0f411e9))
-* Bump RabbitMQ and Paho clients used in tests ([`c6a6e4a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c6a6e4addb414efec8bf4df34e03d04f5cfe2a10))
-* Update rabbitmq-components.mk ([`36fbc1d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/36fbc1d646b7353ab6c30061937de1294784fd74))
+* Merge pull request #210 from rabbitmq/rabbitmq-mqtt-java-test-suite-dependency-upgrades ([`42dfba8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/42dfba8bb9c9d78d4f2e97c66d4754169d812180))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
@@ -266,6 +259,14 @@ Commits since `v3.8.0-rc.1`:
 
 * Update rabbitmq-components.mk ([`570c91c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/570c91cbd975e498e6e8f879835c755f39470f91))
 * Update README.md ([`739aac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/739aac7aa970bb0738d5dd29f96c7ba1ba139e99))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.0-rc.1`:
+
+* Add package changelog entries for 3.8.0-rc.2 ([`e90446f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e90446f8ee99412b10f4e3a1484c4599b90c049b))
+* Debian: support Erlang 22.x ([`97050ad`](https://github.com/rabbitmq/rabbitmq-server-release/commit/97050ade9fe22938970825382000a665b60b4022))
+* Update rabbitmq-components.mk ([`124f24c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/124f24c635b0ee4a6b8e0d27853235426d112fb2))
 
 # Changes since RabbitMQ 3.7.0
 
@@ -2249,6 +2250,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Merge pull request #210 from rabbitmq/rabbitmq-mqtt-java-test-suite-dependency-upgrades ([`42dfba8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/42dfba8bb9c9d78d4f2e97c66d4754169d812180))
 * Merge pull request #209 from rabbitmq/lrb-java-test-refactor ([`8a7b01b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8a7b01b349d62364099c5f73243dd7e84951f77a))
 * Merge pull request #208 from rabbitmq/lrb-fix-java-tests ([`877cc75`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/877cc75883306b592f47c139b3fd61d9b49ec4b5))
 * Java integration suite: reduce use of shared mutable state ([`d8b1ccb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d8b1ccb66d59b7afb7aaee483a6387d68274c4e9))
