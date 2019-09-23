@@ -283,6 +283,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Install a new CLI, `rabbitmq-upgrade` ([`292d883`](https://github.com/rabbitmq/rabbitmq-server-release/commit/292d8836a949c73a2c9ab7a78369a77954f11b58))
 * Debian: support Erlang 22.x ([`83ea447`](https://github.com/rabbitmq/rabbitmq-server-release/commit/83ea4478ad9270b89450fb3e4affb81883c79397))
 * Update rabbitmq-components.mk ([`0b593fa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0b593fa297cdbf343a2957941500302cf0ea8f0d))
 
@@ -4380,6 +4381,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Install a new CLI, `rabbitmq-upgrade` ([`292d883`](https://github.com/rabbitmq/rabbitmq-server-release/commit/292d8836a949c73a2c9ab7a78369a77954f11b58))
 * Debian: support Erlang 22.x ([`83ea447`](https://github.com/rabbitmq/rabbitmq-server-release/commit/83ea4478ad9270b89450fb3e4affb81883c79397))
 * Update rabbitmq-components.mk ([`0b593fa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0b593fa297cdbf343a2957941500302cf0ea8f0d))
 * Add package changelog entries for 3.8.0-rc.1 ([`1da5df2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1da5df29575723f45b3389a71e6d66b8b7cb6c49))
