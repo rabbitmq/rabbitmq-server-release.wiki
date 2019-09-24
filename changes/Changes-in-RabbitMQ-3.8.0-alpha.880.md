@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.0-rc.1
+# Changes since RabbitMQ 3.8.0-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -9,21 +9,11 @@ Commits since `v3.8.0-rc.1`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.0-rc.1`:
+Commits since `v3.8.0-rc.2`:
 
-* Merge pull request #2113 from Whitespirit0/patch-1 ([`340859890`](https://github.com/rabbitmq/rabbitmq-server/commit/3408598904eb271f6800003da5db318454c9ef21))
-* Merge branch 'vanseverk-issues/2085-Friendlier-behavior-when-configuration-setting-is-unknown-clearer-error-message' ([`fa1228996`](https://github.com/rabbitmq/rabbitmq-server/commit/fa1228996c12ac0269c7e09483b034a9a50c7d6b))
-* sync_detection_SUITE: Wait for sync for 90 seconds ([`15c66bb8d`](https://github.com/rabbitmq/rabbitmq-server/commit/15c66bb8db5dff6a031abd872e94482af6e4328f))
-* feature_flags_SUITE: Use ";" as plugin path separator on Windows ([`851a745ff`](https://github.com/rabbitmq/rabbitmq-server/commit/851a745ffe2fec2d493a077297614175894fd931))
-* feature_flags_SUITE: Bump timetrap from 10 to 15 minutes ([`c69a54319`](https://github.com/rabbitmq/rabbitmq-server/commit/c69a543190592e088763a82899c39b281f130eef))
-* dead_lettering_SUITE: Bump timetrap from 3 to 8 minutes ([`1af22ad7f`](https://github.com/rabbitmq/rabbitmq-server/commit/1af22ad7f074fa5a9a2e843f1b3a31e8dc49920d))
-* consumer_timeout_SUITE: Bump timetrap from 3 to 7 minutes ([`b80ae69df`](https://github.com/rabbitmq/rabbitmq-server/commit/b80ae69df728ede6fb863e2332827135c7dc9dd2))
-* clustering_management_SUITE: Bump testcase timetrap to 15 minutes ([`fb493b5f6`](https://github.com/rabbitmq/rabbitmq-server/commit/fb493b5f6a0c2e6e8d123131a015901e39e07f21))
-* clustering_management_SUITE: Just wait for PID file content to change ([`f9878193e`](https://github.com/rabbitmq/rabbitmq-server/commit/f9878193efb37fd4c132b0191c903dda6a23c6b3))
-* clustering_management_SUITE: Account for the fact that the PID file is removed ([`9b68cf160`](https://github.com/rabbitmq/rabbitmq-server/commit/9b68cf160ca2796279a2d0d80137b01541832b3c))
-* feature_flags_SUITE: Increase a timer:sleep/1 to help with timing issues ([`a8fa80097`](https://github.com/rabbitmq/rabbitmq-server/commit/a8fa80097b95b1c129eabe9a52f1aee1ca988ef6))
-* test/feature_flags_SUITE_data/my_plugin: Convert symlinks to Makefiles ([`5ebbadcec`](https://github.com/rabbitmq/rabbitmq-server/commit/5ebbadcec846b51235f7dd4c5e356d024b1b154c))
-* Update rabbitmq-components.mk ([`5b6874a83`](https://github.com/rabbitmq/rabbitmq-server/commit/5b6874a835a90f0fbc838e4e9286fba3ccff6efa))
+* Merge pull request #2114 from rabbitmq/consume-events-command ([`07b63e67d`](https://github.com/rabbitmq/rabbitmq-server/commit/07b63e67d74ebf8b0e788f9370df699c180bf911))
+* Merge pull request #2117 from jeckersb/binary_refs_race ([`cd31073b7`](https://github.com/rabbitmq/rabbitmq-server/commit/cd31073b7dfed6816517663a30548108b7a47f31))
+* Merge pull request #2116 from rabbitmq/rabbitmq-server-2084 ([`7ca602a92`](https://github.com/rabbitmq/rabbitmq-server/commit/7ca602a923274785687e23927df26fad663ee8b9))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -259,14 +249,6 @@ Commits since `v3.8.0-rc.1`:
 
 * Update rabbitmq-components.mk ([`570c91c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/570c91cbd975e498e6e8f879835c755f39470f91))
 * Update README.md ([`739aac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/739aac7aa970bb0738d5dd29f96c7ba1ba139e99))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.0-rc.1`:
-
-* Add package changelog entries for 3.8.0-rc.2 ([`e90446f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e90446f8ee99412b10f4e3a1484c4599b90c049b))
-* Debian: support Erlang 22.x ([`97050ad`](https://github.com/rabbitmq/rabbitmq-server-release/commit/97050ade9fe22938970825382000a665b60b4022))
-* Update rabbitmq-components.mk ([`124f24c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/124f24c635b0ee4a6b8e0d27853235426d112fb2))
 
 # Changes since RabbitMQ 3.7.0
 
@@ -516,6 +498,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Merge pull request #2114 from rabbitmq/consume-events-command ([`07b63e67d`](https://github.com/rabbitmq/rabbitmq-server/commit/07b63e67d74ebf8b0e788f9370df699c180bf911))
+* Merge pull request #2117 from jeckersb/binary_refs_race ([`cd31073b7`](https://github.com/rabbitmq/rabbitmq-server/commit/cd31073b7dfed6816517663a30548108b7a47f31))
+* Merge pull request #2116 from rabbitmq/rabbitmq-server-2084 ([`7ca602a92`](https://github.com/rabbitmq/rabbitmq-server/commit/7ca602a923274785687e23927df26fad663ee8b9))
 * Merge pull request #2113 from Whitespirit0/patch-1 ([`340859890`](https://github.com/rabbitmq/rabbitmq-server/commit/3408598904eb271f6800003da5db318454c9ef21))
 * Merge branch 'vanseverk-issues/2085-Friendlier-behavior-when-configuration-setting-is-unknown-clearer-error-message' ([`fa1228996`](https://github.com/rabbitmq/rabbitmq-server/commit/fa1228996c12ac0269c7e09483b034a9a50c7d6b))
 * sync_detection_SUITE: Wait for sync for 90 seconds ([`15c66bb8d`](https://github.com/rabbitmq/rabbitmq-server/commit/15c66bb8db5dff6a031abd872e94482af6e4328f))
