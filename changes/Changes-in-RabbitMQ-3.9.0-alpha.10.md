@@ -11,8 +11,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Set ERL_MAX_ variables in rabbitmq-env.bat so they will be available in rabbitmq-server.bat and rabbitmq-service.bat ([`bc6d0bcd2`](https://github.com/rabbitmq/rabbitmq-server/commit/bc6d0bcd2ea1e208b6942884b7248cc975ee6442))
+* rabbit_diagnostics: handle race in binary_refs ([`dd36f26d4`](https://github.com/rabbitmq/rabbitmq-server/commit/dd36f26d434389d22ff718d55a7ddc80acae9811))
+* Allow setting ERL_MAX_PORTS in rabbitmq-env-conf.bat ([`fed776432`](https://github.com/rabbitmq/rabbitmq-server/commit/fed776432c1ff58fa79cb029ce1e1692a5ba8244))
 * Add scripts for newly introduced rabbitmq-upgrade ([`edf98f350`](https://github.com/rabbitmq/rabbitmq-server/commit/edf98f35087da9f67cea8629cce1a1130299acaf))
 * Queue master balancing: log the "no-op" case at info level ([`e38f86b0f`](https://github.com/rabbitmq/rabbitmq-server/commit/e38f86b0fc723d32ee38fc42ea7af04a1a32f478))
+* Event handler for consume events command ([`6116a11cb`](https://github.com/rabbitmq/rabbitmq-server/commit/6116a11cb25575a734f16074070418e805045c1d))
 * Replace additional.config file by advanced.config ([`78943a0a0`](https://github.com/rabbitmq/rabbitmq-server/commit/78943a0a0e9befee33620c70e35081a03e74fcba))
 * Wording ([`a1c0638d9`](https://github.com/rabbitmq/rabbitmq-server/commit/a1c0638d9e578a38fc52a1c4ab2b60b6498106d4))
 * Added more helpful message in case the config file failed to generate ([`f00a2240a`](https://github.com/rabbitmq/rabbitmq-server/commit/f00a2240a25d80d65040f52556650c9a6f7fdee4))
@@ -104,6 +108,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Modernize Java test suite ([`0d11d2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d11d2dcd29553a114db93be2b4aa5e914269448))
 * Remove two unnecessary class variables ([`84a0622`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84a06228f692a58726b788e21158170b06d007f9))
 * Ensure each test has a meaningful client id ([`b3339c5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b3339c5e6e54cea0b53ae2bd2d006131134f2fed))
 * Remove another snowflake topic ([`429218c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/429218c3d6fe8b7c62586d2fb2484121f8ee1982))
@@ -185,6 +190,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Make the datasource configurable for all dashboards ([`aee5b38`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aee5b38b05880d7a79e59e294d2ab9df5fd9647c))
 * Update rabbitmq-components.mk ([`7b18360`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7b18360815cd3333ef778d582530b695a9d54dd7))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
@@ -283,6 +289,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Remove rabbitmq.config.example from packages ([`49f7ea6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/49f7ea60c764a9f4976b952a34b6412e97c26999))
 * Install a new CLI, `rabbitmq-upgrade` ([`292d883`](https://github.com/rabbitmq/rabbitmq-server-release/commit/292d8836a949c73a2c9ab7a78369a77954f11b58))
 * Debian: support Erlang 22.x ([`83ea447`](https://github.com/rabbitmq/rabbitmq-server-release/commit/83ea4478ad9270b89450fb3e4affb81883c79397))
 * Update rabbitmq-components.mk ([`0b593fa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0b593fa297cdbf343a2957941500302cf0ea8f0d))
@@ -535,8 +542,12 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Set ERL_MAX_ variables in rabbitmq-env.bat so they will be available in rabbitmq-server.bat and rabbitmq-service.bat ([`bc6d0bcd2`](https://github.com/rabbitmq/rabbitmq-server/commit/bc6d0bcd2ea1e208b6942884b7248cc975ee6442))
+* rabbit_diagnostics: handle race in binary_refs ([`dd36f26d4`](https://github.com/rabbitmq/rabbitmq-server/commit/dd36f26d434389d22ff718d55a7ddc80acae9811))
+* Allow setting ERL_MAX_PORTS in rabbitmq-env-conf.bat ([`fed776432`](https://github.com/rabbitmq/rabbitmq-server/commit/fed776432c1ff58fa79cb029ce1e1692a5ba8244))
 * Add scripts for newly introduced rabbitmq-upgrade ([`edf98f350`](https://github.com/rabbitmq/rabbitmq-server/commit/edf98f35087da9f67cea8629cce1a1130299acaf))
 * Queue master balancing: log the "no-op" case at info level ([`e38f86b0f`](https://github.com/rabbitmq/rabbitmq-server/commit/e38f86b0fc723d32ee38fc42ea7af04a1a32f478))
+* Event handler for consume events command ([`6116a11cb`](https://github.com/rabbitmq/rabbitmq-server/commit/6116a11cb25575a734f16074070418e805045c1d))
 * Replace additional.config file by advanced.config ([`78943a0a0`](https://github.com/rabbitmq/rabbitmq-server/commit/78943a0a0e9befee33620c70e35081a03e74fcba))
 * Wording ([`a1c0638d9`](https://github.com/rabbitmq/rabbitmq-server/commit/a1c0638d9e578a38fc52a1c4ab2b60b6498106d4))
 * Added more helpful message in case the config file failed to generate ([`f00a2240a`](https://github.com/rabbitmq/rabbitmq-server/commit/f00a2240a25d80d65040f52556650c9a6f7fdee4))
@@ -2277,6 +2288,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Modernize Java test suite ([`0d11d2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d11d2dcd29553a114db93be2b4aa5e914269448))
 * Remove two unnecessary class variables ([`84a0622`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84a06228f692a58726b788e21158170b06d007f9))
 * Ensure each test has a meaningful client id ([`b3339c5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b3339c5e6e54cea0b53ae2bd2d006131134f2fed))
 * Remove another snowflake topic ([`429218c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/429218c3d6fe8b7c62586d2fb2484121f8ee1982))
@@ -3350,6 +3362,7 @@ Commits since `v3.7.4`:
 
 Commits since `166819045`:
 
+* Make the datasource configurable for all dashboards ([`aee5b38`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aee5b38b05880d7a79e59e294d2ab9df5fd9647c))
 * Update rabbitmq-components.mk ([`7b18360`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7b18360815cd3333ef778d582530b695a9d54dd7))
 * Finish adding descriptions to all RabbitMQ-Overview panels ([`aea1179`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aea1179aeae2012d35cbb201897924230e4efdac))
 * Review incoming messages nodes panels with @michaelklishin ([`2036d42`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2036d4273849a8e966111d0bbd7963b09bd34983))
@@ -4381,6 +4394,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Remove rabbitmq.config.example from packages ([`49f7ea6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/49f7ea60c764a9f4976b952a34b6412e97c26999))
 * Install a new CLI, `rabbitmq-upgrade` ([`292d883`](https://github.com/rabbitmq/rabbitmq-server-release/commit/292d8836a949c73a2c9ab7a78369a77954f11b58))
 * Debian: support Erlang 22.x ([`83ea447`](https://github.com/rabbitmq/rabbitmq-server-release/commit/83ea4478ad9270b89450fb3e4affb81883c79397))
 * Update rabbitmq-components.mk ([`0b593fa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0b593fa297cdbf343a2957941500302cf0ea8f0d))
