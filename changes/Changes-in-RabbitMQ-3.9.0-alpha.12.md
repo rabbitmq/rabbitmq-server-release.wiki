@@ -11,6 +11,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Wording ([`4ddcf70e5`](https://github.com/rabbitmq/rabbitmq-server/commit/4ddcf70e5c4fe50b8f0e3dea37dfc5d4d8b2f1da))
+* docs/rabbitmq.config.example is Tuesday's gone ([`d958a8f9d`](https://github.com/rabbitmq/rabbitmq-server/commit/d958a8f9de523efd76bb11a5d8fc54ff00d49fbf))
 * Set ERL_MAX_ variables in rabbitmq-env.bat so they will be available in rabbitmq-server.bat and rabbitmq-service.bat ([`bc6d0bcd2`](https://github.com/rabbitmq/rabbitmq-server/commit/bc6d0bcd2ea1e208b6942884b7248cc975ee6442))
 * rabbit_diagnostics: handle race in binary_refs ([`dd36f26d4`](https://github.com/rabbitmq/rabbitmq-server/commit/dd36f26d434389d22ff718d55a7ddc80acae9811))
 * Allow setting ERL_MAX_PORTS in rabbitmq-env-conf.bat ([`fed776432`](https://github.com/rabbitmq/rabbitmq-server/commit/fed776432c1ff58fa79cb029ce1e1692a5ba8244))
@@ -190,6 +192,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update README.md ([`cfd4b33`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cfd4b336f52090b7daaf06da7fab908234e35b6a))
 * Make the datasource configurable for all dashboards ([`aee5b38`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aee5b38b05880d7a79e59e294d2ab9df5fd9647c))
 * Update rabbitmq-components.mk ([`7b18360`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7b18360815cd3333ef778d582530b695a9d54dd7))
 
@@ -542,6 +545,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Wording ([`4ddcf70e5`](https://github.com/rabbitmq/rabbitmq-server/commit/4ddcf70e5c4fe50b8f0e3dea37dfc5d4d8b2f1da))
+* docs/rabbitmq.config.example is Tuesday's gone ([`d958a8f9d`](https://github.com/rabbitmq/rabbitmq-server/commit/d958a8f9de523efd76bb11a5d8fc54ff00d49fbf))
 * Set ERL_MAX_ variables in rabbitmq-env.bat so they will be available in rabbitmq-server.bat and rabbitmq-service.bat ([`bc6d0bcd2`](https://github.com/rabbitmq/rabbitmq-server/commit/bc6d0bcd2ea1e208b6942884b7248cc975ee6442))
 * rabbit_diagnostics: handle race in binary_refs ([`dd36f26d4`](https://github.com/rabbitmq/rabbitmq-server/commit/dd36f26d434389d22ff718d55a7ddc80acae9811))
 * Allow setting ERL_MAX_PORTS in rabbitmq-env-conf.bat ([`fed776432`](https://github.com/rabbitmq/rabbitmq-server/commit/fed776432c1ff58fa79cb029ce1e1692a5ba8244))
@@ -3362,6 +3367,7 @@ Commits since `v3.7.4`:
 
 Commits since `166819045`:
 
+* Update README.md ([`cfd4b33`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cfd4b336f52090b7daaf06da7fab908234e35b6a))
 * Make the datasource configurable for all dashboards ([`aee5b38`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aee5b38b05880d7a79e59e294d2ab9df5fd9647c))
 * Update rabbitmq-components.mk ([`7b18360`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7b18360815cd3333ef778d582530b695a9d54dd7))
 * Finish adding descriptions to all RabbitMQ-Overview panels ([`aea1179`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aea1179aeae2012d35cbb201897924230e4efdac))
