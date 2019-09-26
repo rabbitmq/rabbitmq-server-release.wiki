@@ -47,6 +47,12 @@ Commits since `v3.7.18`:
 
 * amqp10_SUITE: Don't ack in `no_ack` mode ([`858ca0e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/858ca0e51f21e494af11f9d496bdceedff43af9d))
 
+## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
+
+Commits since `v3.7.18`:
+
+* Merge pull request #137 from rabbitmq/rabbitmq-stomp-136 ([`000226a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/000226a067e9397a7dedcc871c15572f37bf8562))
+
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
 Commits since `v3.7.18`:
@@ -105,6 +111,12 @@ Commits since `v3.7.18`:
 Commits since `v3.7.18`:
 
 * amqp10_SUITE: Don't ack in `no_ack` mode ([`858ca0e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/858ca0e51f21e494af11f9d496bdceedff43af9d))
+
+## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
+
+Commits since `v3.7.18`:
+
+* Merge pull request #137 from rabbitmq/rabbitmq-stomp-136 ([`000226a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/000226a067e9397a7dedcc871c15572f37bf8562))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
