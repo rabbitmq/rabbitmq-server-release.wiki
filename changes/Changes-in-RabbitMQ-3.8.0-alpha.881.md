@@ -11,6 +11,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.2`:
 
+* docs/rabbitmq.config.example is Tuesday's gone ([`4d94c6ebb`](https://github.com/rabbitmq/rabbitmq-server/commit/4d94c6ebb1f516283848be5c7827ec7d571aeea6))
 * Merge pull request #2114 from rabbitmq/consume-events-command ([`07b63e67d`](https://github.com/rabbitmq/rabbitmq-server/commit/07b63e67d74ebf8b0e788f9370df699c180bf911))
 * Merge pull request #2117 from jeckersb/binary_refs_race ([`cd31073b7`](https://github.com/rabbitmq/rabbitmq-server/commit/cd31073b7dfed6816517663a30548108b7a47f31))
 * Merge pull request #2116 from rabbitmq/rabbitmq-server-2084 ([`7ca602a92`](https://github.com/rabbitmq/rabbitmq-server/commit/7ca602a923274785687e23927df26fad663ee8b9))
@@ -249,6 +250,12 @@ Commits since `v3.8.0-rc.1`:
 
 * Update rabbitmq-components.mk ([`570c91c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/570c91cbd975e498e6e8f879835c755f39470f91))
 * Update README.md ([`739aac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/739aac7aa970bb0738d5dd29f96c7ba1ba139e99))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.0-rc.2`:
+
+* Remove rabbitmq.config.example from packages ([`646c602`](https://github.com/rabbitmq/rabbitmq-server-release/commit/646c6022f4d81e6ef9c41cf13873a8248a3fb4e5))
 
 # Changes since RabbitMQ 3.7.0
 
@@ -498,6 +505,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* docs/rabbitmq.config.example is Tuesday's gone ([`4d94c6ebb`](https://github.com/rabbitmq/rabbitmq-server/commit/4d94c6ebb1f516283848be5c7827ec7d571aeea6))
 * Merge pull request #2114 from rabbitmq/consume-events-command ([`07b63e67d`](https://github.com/rabbitmq/rabbitmq-server/commit/07b63e67d74ebf8b0e788f9370df699c180bf911))
 * Merge pull request #2117 from jeckersb/binary_refs_race ([`cd31073b7`](https://github.com/rabbitmq/rabbitmq-server/commit/cd31073b7dfed6816517663a30548108b7a47f31))
 * Merge pull request #2116 from rabbitmq/rabbitmq-server-2084 ([`7ca602a92`](https://github.com/rabbitmq/rabbitmq-server/commit/7ca602a923274785687e23927df26fad663ee8b9))
@@ -4331,6 +4339,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Remove rabbitmq.config.example from packages ([`646c602`](https://github.com/rabbitmq/rabbitmq-server-release/commit/646c6022f4d81e6ef9c41cf13873a8248a3fb4e5))
 * Add package changelog entries for 3.8.0-rc.2 ([`e90446f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e90446f8ee99412b10f4e3a1484c4599b90c049b))
 * Debian: support Erlang 22.x ([`97050ad`](https://github.com/rabbitmq/rabbitmq-server-release/commit/97050ade9fe22938970825382000a665b60b4022))
 * Update rabbitmq-components.mk ([`124f24c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/124f24c635b0ee4a6b8e0d27853235426d112fb2))
