@@ -11,6 +11,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.2`:
 
+* A typo ([`7844cd79d`](https://github.com/rabbitmq/rabbitmq-server/commit/7844cd79dccec1614bbc77d6815d0ef8a93b8d13))
+* Wording ([`ed2bd8682`](https://github.com/rabbitmq/rabbitmq-server/commit/ed2bd8682f4c084624852147475278ee22579c12))
 * docs/rabbitmq.config.example is Tuesday's gone ([`4d94c6ebb`](https://github.com/rabbitmq/rabbitmq-server/commit/4d94c6ebb1f516283848be5c7827ec7d571aeea6))
 * Merge pull request #2114 from rabbitmq/consume-events-command ([`07b63e67d`](https://github.com/rabbitmq/rabbitmq-server/commit/07b63e67d74ebf8b0e788f9370df699c180bf911))
 * Merge pull request #2117 from jeckersb/binary_refs_race ([`cd31073b7`](https://github.com/rabbitmq/rabbitmq-server/commit/cd31073b7dfed6816517663a30548108b7a47f31))
@@ -505,6 +507,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* A typo ([`7844cd79d`](https://github.com/rabbitmq/rabbitmq-server/commit/7844cd79dccec1614bbc77d6815d0ef8a93b8d13))
+* Wording ([`ed2bd8682`](https://github.com/rabbitmq/rabbitmq-server/commit/ed2bd8682f4c084624852147475278ee22579c12))
 * docs/rabbitmq.config.example is Tuesday's gone ([`4d94c6ebb`](https://github.com/rabbitmq/rabbitmq-server/commit/4d94c6ebb1f516283848be5c7827ec7d571aeea6))
 * Merge pull request #2114 from rabbitmq/consume-events-command ([`07b63e67d`](https://github.com/rabbitmq/rabbitmq-server/commit/07b63e67d74ebf8b0e788f9370df699c180bf911))
 * Merge pull request #2117 from jeckersb/binary_refs_race ([`cd31073b7`](https://github.com/rabbitmq/rabbitmq-server/commit/cd31073b7dfed6816517663a30548108b7a47f31))
