@@ -11,6 +11,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* More startup banner tweaks suggested by @gerhard ([`b7238282d`](https://github.com/rabbitmq/rabbitmq-server/commit/b7238282d2cdd7107aac897cfe754e23ddb62fdf))
+* New man pages for rabbitmq-upgrade and rabbitmq-queues ([`ed78c2c64`](https://github.com/rabbitmq/rabbitmq-server/commit/ed78c2c64bca831165ad07073be9c549bcc23f24))
+* Rearrange startup banner items ([`f4fa53e2e`](https://github.com/rabbitmq/rabbitmq-server/commit/f4fa53e2ec11ec27b1db519fd2231319670c440e))
+* Startup banner improvements ([`ea79b7956`](https://github.com/rabbitmq/rabbitmq-server/commit/ea79b7956d02833a79a7b4fe9dccb8ff3f3c9180))
+* Fix regression where queue exchange rates were too high ([`4123bfad4`](https://github.com/rabbitmq/rabbitmq-server/commit/4123bfad42ba632a86909192641188fe36fc1904))
+* A typo ([`697e0061a`](https://github.com/rabbitmq/rabbitmq-server/commit/697e0061adb6f10ed254a8c0702d4dad105a1fc1))
 * Wording ([`4ddcf70e5`](https://github.com/rabbitmq/rabbitmq-server/commit/4ddcf70e5c4fe50b8f0e3dea37dfc5d4d8b2f1da))
 * docs/rabbitmq.config.example is Tuesday's gone ([`d958a8f9d`](https://github.com/rabbitmq/rabbitmq-server/commit/d958a8f9de523efd76bb11a5d8fc54ff00d49fbf))
 * Set ERL_MAX_ variables in rabbitmq-env.bat so they will be available in rabbitmq-server.bat and rabbitmq-service.bat ([`bc6d0bcd2`](https://github.com/rabbitmq/rabbitmq-server/commit/bc6d0bcd2ea1e208b6942884b7248cc975ee6442))
@@ -92,6 +98,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Ensure added/removed first binding event ([`8423753`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8423753190c8bd3b1e7de90e2bd9e921b19cf429))
 * Update rabbitmq-components.mk ([`21ac7a4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/21ac7a4d1c1cb92d258f1299fa251816617464e5))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
@@ -150,6 +157,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* amqp10_SUITE: Don't ack in `no_ack` mode ([`05c79bd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/05c79bdc108891ceab6e8357e74baff5d46187b0))
 * Update rabbitmq-components.mk ([`ea99e6c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ea99e6c23232edb77800ff005327f7e1a95c5f00))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
@@ -174,6 +182,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Format queue type field ([`9083a80`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9083a80d568f418648807684ef4ada58df259cbe))
 * Update rabbitmq-components.mk ([`fc87bdb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fc87bdb0a020b76e098cec74e09093262af3602c))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
@@ -192,6 +201,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update README.md ([`1722549`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17225497cb077807b4180687b11fc33b6cb763cc))
+* Expose endpoint path configuration, references #8 ([`621c9d5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/621c9d52d514aa4485d29e3589393ab9772c64b9))
+* New style configuration schema for listeners ([`775e5df`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/775e5df4d2898ab09771f7639d1ce1f893986c29))
 * Update README.md ([`cfd4b33`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cfd4b336f52090b7daaf06da7fab908234e35b6a))
 * Make the datasource configurable for all dashboards ([`aee5b38`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aee5b38b05880d7a79e59e294d2ab9df5fd9647c))
 * Update rabbitmq-components.mk ([`7b18360`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7b18360815cd3333ef778d582530b695a9d54dd7))
@@ -545,6 +557,12 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* More startup banner tweaks suggested by @gerhard ([`b7238282d`](https://github.com/rabbitmq/rabbitmq-server/commit/b7238282d2cdd7107aac897cfe754e23ddb62fdf))
+* New man pages for rabbitmq-upgrade and rabbitmq-queues ([`ed78c2c64`](https://github.com/rabbitmq/rabbitmq-server/commit/ed78c2c64bca831165ad07073be9c549bcc23f24))
+* Rearrange startup banner items ([`f4fa53e2e`](https://github.com/rabbitmq/rabbitmq-server/commit/f4fa53e2ec11ec27b1db519fd2231319670c440e))
+* Startup banner improvements ([`ea79b7956`](https://github.com/rabbitmq/rabbitmq-server/commit/ea79b7956d02833a79a7b4fe9dccb8ff3f3c9180))
+* Fix regression where queue exchange rates were too high ([`4123bfad4`](https://github.com/rabbitmq/rabbitmq-server/commit/4123bfad42ba632a86909192641188fe36fc1904))
+* A typo ([`697e0061a`](https://github.com/rabbitmq/rabbitmq-server/commit/697e0061adb6f10ed254a8c0702d4dad105a1fc1))
 * Wording ([`4ddcf70e5`](https://github.com/rabbitmq/rabbitmq-server/commit/4ddcf70e5c4fe50b8f0e3dea37dfc5d4d8b2f1da))
 * docs/rabbitmq.config.example is Tuesday's gone ([`d958a8f9d`](https://github.com/rabbitmq/rabbitmq-server/commit/d958a8f9de523efd76bb11a5d8fc54ff00d49fbf))
 * Set ERL_MAX_ variables in rabbitmq-env.bat so they will be available in rabbitmq-server.bat and rabbitmq-service.bat ([`bc6d0bcd2`](https://github.com/rabbitmq/rabbitmq-server/commit/bc6d0bcd2ea1e208b6942884b7248cc975ee6442))
@@ -2079,6 +2097,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Ensure added/removed first binding event ([`8423753`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8423753190c8bd3b1e7de90e2bd9e921b19cf429))
 * Update rabbitmq-components.mk ([`21ac7a4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/21ac7a4d1c1cb92d258f1299fa251816617464e5))
 * Update rabbitmq-components.mk ([`99ed1d2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/99ed1d22f7e50599d7c99472ef62a236ec57cef8))
 * Update erlang.mk ([`62bb83f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/62bb83f5bd5a6dbec5cdf0ed9a64e061cafdb2e2))
@@ -2619,6 +2638,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* amqp10_SUITE: Don't ack in `no_ack` mode ([`05c79bd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/05c79bdc108891ceab6e8357e74baff5d46187b0))
 * Update rabbitmq-components.mk ([`ea99e6c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ea99e6c23232edb77800ff005327f7e1a95c5f00))
 * Update rabbitmq-components.mk ([`4cc257e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4cc257e4b0b19ff4aba6752be5589692a267dd36))
 * Update erlang.mk ([`21162aa`](https://github.com/rabbitmq/rabbitmq-shovel/commit/21162aa29202b16991876def9e3b5b517f8bff24))
@@ -2927,6 +2947,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Format queue type field ([`9083a80`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9083a80d568f418648807684ef4ada58df259cbe))
 * Update rabbitmq-components.mk ([`fc87bdb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fc87bdb0a020b76e098cec74e09093262af3602c))
 * Update rabbitmq-components.mk ([`3cb06a7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3cb06a7fb4b6dde93f4f1544e136cc65eaf5f0d7))
 * Update erlang.mk ([`1aca9cc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1aca9cc8274b02e2f8b31b75f36345412f66958a))
@@ -3367,6 +3388,9 @@ Commits since `v3.7.4`:
 
 Commits since `166819045`:
 
+* Update README.md ([`1722549`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17225497cb077807b4180687b11fc33b6cb763cc))
+* Expose endpoint path configuration, references #8 ([`621c9d5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/621c9d52d514aa4485d29e3589393ab9772c64b9))
+* New style configuration schema for listeners ([`775e5df`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/775e5df4d2898ab09771f7639d1ce1f893986c29))
 * Update README.md ([`cfd4b33`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cfd4b336f52090b7daaf06da7fab908234e35b6a))
 * Make the datasource configurable for all dashboards ([`aee5b38`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aee5b38b05880d7a79e59e294d2ab9df5fd9647c))
 * Update rabbitmq-components.mk ([`7b18360`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7b18360815cd3333ef778d582530b695a9d54dd7))
