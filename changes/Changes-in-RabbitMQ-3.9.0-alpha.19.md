@@ -11,6 +11,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbitmq-queues(8): formatting ([`9aa4f3f64`](https://github.com/rabbitmq/rabbitmq-server/commit/9aa4f3f641ec1ae65001c8037916150dd701b0b1))
+* rabbitmq-queues(8): use list formatting suggested by @dumbbell ([`7c7ee8e17`](https://github.com/rabbitmq/rabbitmq-server/commit/7c7ee8e17039bcc91d6c246c0b975925d8481059))
+* More rabbitmq-queues(8) man page edits ([`cf65ab8d2`](https://github.com/rabbitmq/rabbitmq-server/commit/cf65ab8d2624d1963951a90c3030883f55a2b49d))
 * Cross-linking for newly added man pages ([`423d794a5`](https://github.com/rabbitmq/rabbitmq-server/commit/423d794a589452ce577563a4d677becca5164620))
 * quorum-queues(8): list arguments, add examples, wording ([`c7619e889`](https://github.com/rabbitmq/rabbitmq-server/commit/c7619e889e5091c67af44cadb7cc0df5894dea77))
 * rabbitmq-queues(8): document rebalance command args ([`26f02610b`](https://github.com/rabbitmq/rabbitmq-server/commit/26f02610b905c65dbd15cdc16cdc2324265a144b))
@@ -561,6 +564,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-queues(8): formatting ([`9aa4f3f64`](https://github.com/rabbitmq/rabbitmq-server/commit/9aa4f3f641ec1ae65001c8037916150dd701b0b1))
+* rabbitmq-queues(8): use list formatting suggested by @dumbbell ([`7c7ee8e17`](https://github.com/rabbitmq/rabbitmq-server/commit/7c7ee8e17039bcc91d6c246c0b975925d8481059))
+* More rabbitmq-queues(8) man page edits ([`cf65ab8d2`](https://github.com/rabbitmq/rabbitmq-server/commit/cf65ab8d2624d1963951a90c3030883f55a2b49d))
 * Cross-linking for newly added man pages ([`423d794a5`](https://github.com/rabbitmq/rabbitmq-server/commit/423d794a589452ce577563a4d677becca5164620))
 * quorum-queues(8): list arguments, add examples, wording ([`c7619e889`](https://github.com/rabbitmq/rabbitmq-server/commit/c7619e889e5091c67af44cadb7cc0df5894dea77))
 * rabbitmq-queues(8): document rebalance command args ([`26f02610b`](https://github.com/rabbitmq/rabbitmq-server/commit/26f02610b905c65dbd15cdc16cdc2324265a144b))
