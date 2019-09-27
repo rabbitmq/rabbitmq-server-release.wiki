@@ -11,6 +11,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.2`:
 
+* rabbitmq-queues(8): formatting ([`a41d189c7`](https://github.com/rabbitmq/rabbitmq-server/commit/a41d189c71700f09790b76257a08880e221255b9))
+* rabbitmq-queues(8): use list formatting suggested by @dumbbell ([`d00f7583c`](https://github.com/rabbitmq/rabbitmq-server/commit/d00f7583cad85e0567ab9ff12cd435dead4c6081))
+* More rabbitmq-queues(8) man page edits ([`b54f730d5`](https://github.com/rabbitmq/rabbitmq-server/commit/b54f730d5f6fc35b52d494745680161600f16953))
 * Cross-linking for newly added man pages ([`0ce929b3b`](https://github.com/rabbitmq/rabbitmq-server/commit/0ce929b3b4cee5e9405aafdf2462f073422dbf2c))
 * quorum-queues(8): list arguments, add examples, wording ([`862e4048d`](https://github.com/rabbitmq/rabbitmq-server/commit/862e4048d6f476b15f569a7c6261f04121fc9d68))
 * rabbitmq-queues(8): document rebalance command args ([`60764b248`](https://github.com/rabbitmq/rabbitmq-server/commit/60764b2480d2f1d863723bb5293614c03ee6d9f4))
@@ -517,6 +520,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-queues(8): formatting ([`a41d189c7`](https://github.com/rabbitmq/rabbitmq-server/commit/a41d189c71700f09790b76257a08880e221255b9))
+* rabbitmq-queues(8): use list formatting suggested by @dumbbell ([`d00f7583c`](https://github.com/rabbitmq/rabbitmq-server/commit/d00f7583cad85e0567ab9ff12cd435dead4c6081))
+* More rabbitmq-queues(8) man page edits ([`b54f730d5`](https://github.com/rabbitmq/rabbitmq-server/commit/b54f730d5f6fc35b52d494745680161600f16953))
 * Cross-linking for newly added man pages ([`0ce929b3b`](https://github.com/rabbitmq/rabbitmq-server/commit/0ce929b3b4cee5e9405aafdf2462f073422dbf2c))
 * quorum-queues(8): list arguments, add examples, wording ([`862e4048d`](https://github.com/rabbitmq/rabbitmq-server/commit/862e4048d6f476b15f569a7c6261f04121fc9d68))
 * rabbitmq-queues(8): document rebalance command args ([`60764b248`](https://github.com/rabbitmq/rabbitmq-server/commit/60764b2480d2f1d863723bb5293614c03ee6d9f4))
