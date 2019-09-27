@@ -11,6 +11,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Cross-linking for newly added man pages ([`423d794a5`](https://github.com/rabbitmq/rabbitmq-server/commit/423d794a589452ce577563a4d677becca5164620))
+* quorum-queues(8): list arguments, add examples, wording ([`c7619e889`](https://github.com/rabbitmq/rabbitmq-server/commit/c7619e889e5091c67af44cadb7cc0df5894dea77))
+* rabbitmq-queues(8): document rebalance command args ([`26f02610b`](https://github.com/rabbitmq/rabbitmq-server/commit/26f02610b905c65dbd15cdc16cdc2324265a144b))
 * More startup banner tweaks suggested by @gerhard ([`b7238282d`](https://github.com/rabbitmq/rabbitmq-server/commit/b7238282d2cdd7107aac897cfe754e23ddb62fdf))
 * New man pages for rabbitmq-upgrade and rabbitmq-queues ([`ed78c2c64`](https://github.com/rabbitmq/rabbitmq-server/commit/ed78c2c64bca831165ad07073be9c549bcc23f24))
 * Rearrange startup banner items ([`f4fa53e2e`](https://github.com/rabbitmq/rabbitmq-server/commit/f4fa53e2ec11ec27b1db519fd2231319670c440e))
@@ -164,6 +167,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Remove use of dict: module ([`fb4b565`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fb4b56597fc92dc10c8684a4839c5f3b3a9652d5))
 * Update rabbitmq-components.mk ([`1bb0e4e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1bb0e4e0601a8b5556913ad5f6a33603dbb43ea7))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
@@ -557,6 +561,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Cross-linking for newly added man pages ([`423d794a5`](https://github.com/rabbitmq/rabbitmq-server/commit/423d794a589452ce577563a4d677becca5164620))
+* quorum-queues(8): list arguments, add examples, wording ([`c7619e889`](https://github.com/rabbitmq/rabbitmq-server/commit/c7619e889e5091c67af44cadb7cc0df5894dea77))
+* rabbitmq-queues(8): document rebalance command args ([`26f02610b`](https://github.com/rabbitmq/rabbitmq-server/commit/26f02610b905c65dbd15cdc16cdc2324265a144b))
 * More startup banner tweaks suggested by @gerhard ([`b7238282d`](https://github.com/rabbitmq/rabbitmq-server/commit/b7238282d2cdd7107aac897cfe754e23ddb62fdf))
 * New man pages for rabbitmq-upgrade and rabbitmq-queues ([`ed78c2c64`](https://github.com/rabbitmq/rabbitmq-server/commit/ed78c2c64bca831165ad07073be9c549bcc23f24))
 * Rearrange startup banner items ([`f4fa53e2e`](https://github.com/rabbitmq/rabbitmq-server/commit/f4fa53e2ec11ec27b1db519fd2231319670c440e))
@@ -2730,6 +2737,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Remove use of dict: module ([`fb4b565`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fb4b56597fc92dc10c8684a4839c5f3b3a9652d5))
 * Update rabbitmq-components.mk ([`1bb0e4e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1bb0e4e0601a8b5556913ad5f6a33603dbb43ea7))
 * Update rabbitmq-components.mk ([`971048c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/971048c2b01f14985ab947d9aeb610fd192fd589))
 * Update erlang.mk ([`9c6e9b6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9c6e9b6e170ad97d4602f01e00514eeabdbcf4b9))
