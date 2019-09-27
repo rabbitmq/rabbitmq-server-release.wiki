@@ -11,6 +11,14 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.2`:
 
+* Cross-linking for newly added man pages ([`0ce929b3b`](https://github.com/rabbitmq/rabbitmq-server/commit/0ce929b3b4cee5e9405aafdf2462f073422dbf2c))
+* quorum-queues(8): list arguments, add examples, wording ([`862e4048d`](https://github.com/rabbitmq/rabbitmq-server/commit/862e4048d6f476b15f569a7c6261f04121fc9d68))
+* rabbitmq-queues(8): document rebalance command args ([`60764b248`](https://github.com/rabbitmq/rabbitmq-server/commit/60764b2480d2f1d863723bb5293614c03ee6d9f4))
+* Merge pull request #2121 from rabbitmq/cli-docs-update ([`e74f6f20b`](https://github.com/rabbitmq/rabbitmq-server/commit/e74f6f20b1f30b35411438c5bb249c336e45885a))
+* More startup banner tweaks suggested by @gerhard ([`813d6b421`](https://github.com/rabbitmq/rabbitmq-server/commit/813d6b4217f8126e0fe405f76f925860586bca31))
+* Merge pull request #2119 from rabbitmq/queue-rate-fix ([`963b45a4f`](https://github.com/rabbitmq/rabbitmq-server/commit/963b45a4f9d0eaeadc297d7ce9cf2dd84cdcbd5b))
+* Rearrange startup banner items ([`77b988205`](https://github.com/rabbitmq/rabbitmq-server/commit/77b98820518e858e9f1fe6231dcb5bb68f6d5a14))
+* Startup banner improvements ([`077d4bec4`](https://github.com/rabbitmq/rabbitmq-server/commit/077d4bec4a258f8da8ee4a86c147923f5ee765ae))
 * A typo ([`7844cd79d`](https://github.com/rabbitmq/rabbitmq-server/commit/7844cd79dccec1614bbc77d6815d0ef8a93b8d13))
 * Wording ([`ed2bd8682`](https://github.com/rabbitmq/rabbitmq-server/commit/ed2bd8682f4c084624852147475278ee22579c12))
 * docs/rabbitmq.config.example is Tuesday's gone ([`4d94c6ebb`](https://github.com/rabbitmq/rabbitmq-server/commit/4d94c6ebb1f516283848be5c7827ec7d571aeea6))
@@ -74,9 +82,9 @@ Commits since `v3.8.0-rc.1`:
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
-Commits since `v3.8.0-rc.1`:
+Commits since `v3.8.0-rc.2`:
 
-* Update rabbitmq-components.mk ([`b48237d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b48237d427df1186e931f9d0bbaff9ec1ddfd4b5))
+* Merge pull request #42 from rabbitmq/rabbitmq-event-exchange-41 ([`7c50cac`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7c50cacd024c48e0ebd49ebcd2bb742222df8817))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
@@ -116,15 +124,15 @@ Commits since `v3.8.0-rc.1`:
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
-Commits since `v3.8.0-rc.1`:
+Commits since `v3.8.0-rc.2`:
 
-* Update rabbitmq-components.mk ([`fc7877a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fc7877a3c78670c9afc8dfe2d881287002795cf1))
+* amqp10_SUITE: Don't ack in `no_ack` mode ([`1fc1f28`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1fc1f28fe6a98ee71397c2e07be067b07c2ecd3f))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
-Commits since `v3.8.0-rc.1`:
+Commits since `v3.8.0-rc.2`:
 
-* Update rabbitmq-components.mk ([`8aaca5a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8aaca5a89c74a0d61f9e265c86ad918f465e78cc))
+* Merge pull request #137 from rabbitmq/rabbitmq-stomp-136 ([`a1b5a7d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a1b5a7dcf9e073544162ec2b9e064d2a29537dbe))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
@@ -140,9 +148,9 @@ Commits since `v3.8.0-rc.1`:
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.8.0-rc.1`:
+Commits since `v3.8.0-rc.2`:
 
-* Update rabbitmq-components.mk ([`a4efb85`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a4efb85422b66e75200fecba6fe10d1aa794f13c))
+* Merge pull request #83 from rabbitmq/format-queue-type ([`dbb51fb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dbb51fb92825755b37ed9c76b08856d4134b773e))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
@@ -158,9 +166,11 @@ Commits since `v3.8.0-rc.1`:
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
-Commits since `v3.8.0-rc.1`:
+Commits since `v3.8.0-rc.2`:
 
-* Update rabbitmq-components.mk ([`4bc4481`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4bc44815685cbe3cda73d792c5c06f09c72b7b93))
+* Update README.md ([`1fecd62`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1fecd622a065a2ec7450fe0a4ca467ff79ca5ddc))
+* Expose endpoint path configuration, references #8 ([`b4afa2e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b4afa2ef62e5cfdd44e5d7cb25ffe50c204cd0ea))
+* Merge branch 'rabbitmq-prometheus-8' ([`cc7eafe`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cc7eafe42438cd58461f312c9aaabed1ef94a9f1))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -507,6 +517,14 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Cross-linking for newly added man pages ([`0ce929b3b`](https://github.com/rabbitmq/rabbitmq-server/commit/0ce929b3b4cee5e9405aafdf2462f073422dbf2c))
+* quorum-queues(8): list arguments, add examples, wording ([`862e4048d`](https://github.com/rabbitmq/rabbitmq-server/commit/862e4048d6f476b15f569a7c6261f04121fc9d68))
+* rabbitmq-queues(8): document rebalance command args ([`60764b248`](https://github.com/rabbitmq/rabbitmq-server/commit/60764b2480d2f1d863723bb5293614c03ee6d9f4))
+* Merge pull request #2121 from rabbitmq/cli-docs-update ([`e74f6f20b`](https://github.com/rabbitmq/rabbitmq-server/commit/e74f6f20b1f30b35411438c5bb249c336e45885a))
+* More startup banner tweaks suggested by @gerhard ([`813d6b421`](https://github.com/rabbitmq/rabbitmq-server/commit/813d6b4217f8126e0fe405f76f925860586bca31))
+* Merge pull request #2119 from rabbitmq/queue-rate-fix ([`963b45a4f`](https://github.com/rabbitmq/rabbitmq-server/commit/963b45a4f9d0eaeadc297d7ce9cf2dd84cdcbd5b))
+* Rearrange startup banner items ([`77b988205`](https://github.com/rabbitmq/rabbitmq-server/commit/77b98820518e858e9f1fe6231dcb5bb68f6d5a14))
+* Startup banner improvements ([`077d4bec4`](https://github.com/rabbitmq/rabbitmq-server/commit/077d4bec4a258f8da8ee4a86c147923f5ee765ae))
 * A typo ([`7844cd79d`](https://github.com/rabbitmq/rabbitmq-server/commit/7844cd79dccec1614bbc77d6815d0ef8a93b8d13))
 * Wording ([`ed2bd8682`](https://github.com/rabbitmq/rabbitmq-server/commit/ed2bd8682f4c084624852147475278ee22579c12))
 * docs/rabbitmq.config.example is Tuesday's gone ([`4d94c6ebb`](https://github.com/rabbitmq/rabbitmq-server/commit/4d94c6ebb1f516283848be5c7827ec7d571aeea6))
@@ -2033,6 +2051,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Merge pull request #42 from rabbitmq/rabbitmq-event-exchange-41 ([`7c50cac`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7c50cacd024c48e0ebd49ebcd2bb742222df8817))
 * Update rabbitmq-components.mk ([`b48237d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b48237d427df1186e931f9d0bbaff9ec1ddfd4b5))
 * Update rabbitmq-components.mk ([`99ed1d2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/99ed1d22f7e50599d7c99472ef62a236ec57cef8))
 * Update erlang.mk ([`62bb83f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/62bb83f5bd5a6dbec5cdf0ed9a64e061cafdb2e2))
@@ -2565,6 +2584,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* amqp10_SUITE: Don't ack in `no_ack` mode ([`1fc1f28`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1fc1f28fe6a98ee71397c2e07be067b07c2ecd3f))
 * Update rabbitmq-components.mk ([`fc7877a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fc7877a3c78670c9afc8dfe2d881287002795cf1))
 * Update rabbitmq-components.mk ([`4cc257e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4cc257e4b0b19ff4aba6752be5589692a267dd36))
 * Update erlang.mk ([`21162aa`](https://github.com/rabbitmq/rabbitmq-shovel/commit/21162aa29202b16991876def9e3b5b517f8bff24))
@@ -2656,6 +2676,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Merge pull request #137 from rabbitmq/rabbitmq-stomp-136 ([`a1b5a7d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a1b5a7dcf9e073544162ec2b9e064d2a29537dbe))
 * Update rabbitmq-components.mk ([`8aaca5a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8aaca5a89c74a0d61f9e265c86ad918f465e78cc))
 * Update rabbitmq-components.mk ([`971048c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/971048c2b01f14985ab947d9aeb610fd192fd589))
 * Update erlang.mk ([`9c6e9b6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9c6e9b6e170ad97d4602f01e00514eeabdbcf4b9))
@@ -2873,6 +2894,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Merge pull request #83 from rabbitmq/format-queue-type ([`dbb51fb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dbb51fb92825755b37ed9c76b08856d4134b773e))
 * Update rabbitmq-components.mk ([`a4efb85`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a4efb85422b66e75200fecba6fe10d1aa794f13c))
 * Update rabbitmq-components.mk ([`3cb06a7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3cb06a7fb4b6dde93f4f1544e136cc65eaf5f0d7))
 * Update erlang.mk ([`1aca9cc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1aca9cc8274b02e2f8b31b75f36345412f66958a))
@@ -3313,6 +3335,9 @@ Commits since `v3.7.4`:
 
 Commits since `166819045`:
 
+* Update README.md ([`1fecd62`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1fecd622a065a2ec7450fe0a4ca467ff79ca5ddc))
+* Expose endpoint path configuration, references #8 ([`b4afa2e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b4afa2ef62e5cfdd44e5d7cb25ffe50c204cd0ea))
+* Merge branch 'rabbitmq-prometheus-8' ([`cc7eafe`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cc7eafe42438cd58461f312c9aaabed1ef94a9f1))
 * Update rabbitmq-components.mk ([`4bc4481`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4bc44815685cbe3cda73d792c5c06f09c72b7b93))
 * Finish adding descriptions to all RabbitMQ-Overview panels ([`aea1179`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aea1179aeae2012d35cbb201897924230e4efdac))
 * Review incoming messages nodes panels with @michaelklishin ([`2036d42`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2036d4273849a8e966111d0bbd7963b09bd34983))
