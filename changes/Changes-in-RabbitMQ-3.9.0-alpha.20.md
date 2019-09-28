@@ -11,6 +11,17 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* man pages: bump revision dates ([`3355754be`](https://github.com/rabbitmq/rabbitmq-server/commit/3355754beed3559ff09c27eb1e8ee915d568f4e0))
+* More rabbitmqctl(8) edits ([`64a7b21f5`](https://github.com/rabbitmq/rabbitmq-server/commit/64a7b21f5da369870646e850658f43243355dca8))
+* rabbitmqctl(8): eliminate all man(1) warnings ([`bcdf0cb06`](https://github.com/rabbitmq/rabbitmq-server/commit/bcdf0cb066fcf3936469456fab874909c8d3cb18))
+* rabbitmqctl(8): drop some misplaced .Oc macros ([`7a0c7a84d`](https://github.com/rabbitmq/rabbitmq-server/commit/7a0c7a84d32cda5db3a3861cc4408032c2bbd313))
+* rabbitmqctl(8): correct a number of formatting issues ([`c0ec95cd4`](https://github.com/rabbitmq/rabbitmq-server/commit/c0ec95cd410b0d9d6e661d09dd827567428a9cc1))
+* rabbitmqctl(8): add a few missing .Bls ([`77657d54c`](https://github.com/rabbitmq/rabbitmq-server/commit/77657d54c68b0a8f15be4d2787d006c6d62dd2ea))
+* rabbitmqctl(8): remove some extraneous .Els ([`8d58b3cbb`](https://github.com/rabbitmq/rabbitmq-server/commit/8d58b3cbb2ef96666e7ac83d3d5aee7a287986ec))
+* rabbitmq-diagnostics(8): correct fomatting of optional args ([`611357590`](https://github.com/rabbitmq/rabbitmq-server/commit/61135759035f1f399d762ecdf4cb9e303d0f7767))
+* Docs: man formatting ([`d2255d302`](https://github.com/rabbitmq/rabbitmq-server/commit/d2255d3028f5468b895d3530694472b7d53e5872))
+* Remove extra .El macros ([`e3f92dfdc`](https://github.com/rabbitmq/rabbitmq-server/commit/e3f92dfdc2bb7d95b1403b823bfe46e5fc89099e))
+* Docs: add missing diagnostics and ctl commands ([`5baec1451`](https://github.com/rabbitmq/rabbitmq-server/commit/5baec1451d90f9499c6638540ba2d61d7f2cddaa))
 * rabbitmq-queues(8): formatting ([`9aa4f3f64`](https://github.com/rabbitmq/rabbitmq-server/commit/9aa4f3f641ec1ae65001c8037916150dd701b0b1))
 * rabbitmq-queues(8): use list formatting suggested by @dumbbell ([`7c7ee8e17`](https://github.com/rabbitmq/rabbitmq-server/commit/7c7ee8e17039bcc91d6c246c0b975925d8481059))
 * More rabbitmq-queues(8) man page edits ([`cf65ab8d2`](https://github.com/rabbitmq/rabbitmq-server/commit/cf65ab8d2624d1963951a90c3030883f55a2b49d))
@@ -564,6 +575,17 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* man pages: bump revision dates ([`3355754be`](https://github.com/rabbitmq/rabbitmq-server/commit/3355754beed3559ff09c27eb1e8ee915d568f4e0))
+* More rabbitmqctl(8) edits ([`64a7b21f5`](https://github.com/rabbitmq/rabbitmq-server/commit/64a7b21f5da369870646e850658f43243355dca8))
+* rabbitmqctl(8): eliminate all man(1) warnings ([`bcdf0cb06`](https://github.com/rabbitmq/rabbitmq-server/commit/bcdf0cb066fcf3936469456fab874909c8d3cb18))
+* rabbitmqctl(8): drop some misplaced .Oc macros ([`7a0c7a84d`](https://github.com/rabbitmq/rabbitmq-server/commit/7a0c7a84d32cda5db3a3861cc4408032c2bbd313))
+* rabbitmqctl(8): correct a number of formatting issues ([`c0ec95cd4`](https://github.com/rabbitmq/rabbitmq-server/commit/c0ec95cd410b0d9d6e661d09dd827567428a9cc1))
+* rabbitmqctl(8): add a few missing .Bls ([`77657d54c`](https://github.com/rabbitmq/rabbitmq-server/commit/77657d54c68b0a8f15be4d2787d006c6d62dd2ea))
+* rabbitmqctl(8): remove some extraneous .Els ([`8d58b3cbb`](https://github.com/rabbitmq/rabbitmq-server/commit/8d58b3cbb2ef96666e7ac83d3d5aee7a287986ec))
+* rabbitmq-diagnostics(8): correct fomatting of optional args ([`611357590`](https://github.com/rabbitmq/rabbitmq-server/commit/61135759035f1f399d762ecdf4cb9e303d0f7767))
+* Docs: man formatting ([`d2255d302`](https://github.com/rabbitmq/rabbitmq-server/commit/d2255d3028f5468b895d3530694472b7d53e5872))
+* Remove extra .El macros ([`e3f92dfdc`](https://github.com/rabbitmq/rabbitmq-server/commit/e3f92dfdc2bb7d95b1403b823bfe46e5fc89099e))
+* Docs: add missing diagnostics and ctl commands ([`5baec1451`](https://github.com/rabbitmq/rabbitmq-server/commit/5baec1451d90f9499c6638540ba2d61d7f2cddaa))
 * rabbitmq-queues(8): formatting ([`9aa4f3f64`](https://github.com/rabbitmq/rabbitmq-server/commit/9aa4f3f641ec1ae65001c8037916150dd701b0b1))
 * rabbitmq-queues(8): use list formatting suggested by @dumbbell ([`7c7ee8e17`](https://github.com/rabbitmq/rabbitmq-server/commit/7c7ee8e17039bcc91d6c246c0b975925d8481059))
 * More rabbitmq-queues(8) man page edits ([`cf65ab8d2`](https://github.com/rabbitmq/rabbitmq-server/commit/cf65ab8d2624d1963951a90c3030883f55a2b49d))
