@@ -299,6 +299,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* More annotations for the example manifest ([`08a7f3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08a7f3c9dc125176b10fb60eedfe18bbe46fafd3))
 * Refer to actual service name in example pods ([`28fc974`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/28fc974aeae8ad561cdaccf9779a4cf9125a2365))
 * Remove trailing spaces from example ([`bad5e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bad5e95620b779f287fe7d6c0337395af48c57b6))
 * Update rabbitmq-components.mk ([`eb9c17e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/eb9c17eb04fa3168c39c441f5e3ee59fef33a287))
@@ -4221,6 +4222,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* More annotations for the example manifest ([`08a7f3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08a7f3c9dc125176b10fb60eedfe18bbe46fafd3))
 * Refer to actual service name in example pods ([`28fc974`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/28fc974aeae8ad561cdaccf9779a4cf9125a2365))
 * Remove trailing spaces from example ([`bad5e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bad5e95620b779f287fe7d6c0337395af48c57b6))
 * Update rabbitmq-components.mk ([`eb9c17e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/eb9c17eb04fa3168c39c441f5e3ee59fef33a287))
