@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.0-rc.3
+# Changes since RabbitMQ 3.8.0-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -9,25 +9,10 @@ Commits since `v3.8.0-rc.1`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.0-rc.2`:
+Commits since `v3.8.0-rc.3`:
 
-* rabbitmq-queues(8): formatting ([`a41d189c7`](https://github.com/rabbitmq/rabbitmq-server/commit/a41d189c71700f09790b76257a08880e221255b9))
-* rabbitmq-queues(8): use list formatting suggested by @dumbbell ([`d00f7583c`](https://github.com/rabbitmq/rabbitmq-server/commit/d00f7583cad85e0567ab9ff12cd435dead4c6081))
-* More rabbitmq-queues(8) man page edits ([`b54f730d5`](https://github.com/rabbitmq/rabbitmq-server/commit/b54f730d5f6fc35b52d494745680161600f16953))
-* Cross-linking for newly added man pages ([`0ce929b3b`](https://github.com/rabbitmq/rabbitmq-server/commit/0ce929b3b4cee5e9405aafdf2462f073422dbf2c))
-* quorum-queues(8): list arguments, add examples, wording ([`862e4048d`](https://github.com/rabbitmq/rabbitmq-server/commit/862e4048d6f476b15f569a7c6261f04121fc9d68))
-* rabbitmq-queues(8): document rebalance command args ([`60764b248`](https://github.com/rabbitmq/rabbitmq-server/commit/60764b2480d2f1d863723bb5293614c03ee6d9f4))
-* Merge pull request #2121 from rabbitmq/cli-docs-update ([`e74f6f20b`](https://github.com/rabbitmq/rabbitmq-server/commit/e74f6f20b1f30b35411438c5bb249c336e45885a))
-* More startup banner tweaks suggested by @gerhard ([`813d6b421`](https://github.com/rabbitmq/rabbitmq-server/commit/813d6b4217f8126e0fe405f76f925860586bca31))
-* Merge pull request #2119 from rabbitmq/queue-rate-fix ([`963b45a4f`](https://github.com/rabbitmq/rabbitmq-server/commit/963b45a4f9d0eaeadc297d7ce9cf2dd84cdcbd5b))
-* Rearrange startup banner items ([`77b988205`](https://github.com/rabbitmq/rabbitmq-server/commit/77b98820518e858e9f1fe6231dcb5bb68f6d5a14))
-* Startup banner improvements ([`077d4bec4`](https://github.com/rabbitmq/rabbitmq-server/commit/077d4bec4a258f8da8ee4a86c147923f5ee765ae))
-* A typo ([`7844cd79d`](https://github.com/rabbitmq/rabbitmq-server/commit/7844cd79dccec1614bbc77d6815d0ef8a93b8d13))
-* Wording ([`ed2bd8682`](https://github.com/rabbitmq/rabbitmq-server/commit/ed2bd8682f4c084624852147475278ee22579c12))
-* docs/rabbitmq.config.example is Tuesday's gone ([`4d94c6ebb`](https://github.com/rabbitmq/rabbitmq-server/commit/4d94c6ebb1f516283848be5c7827ec7d571aeea6))
-* Merge pull request #2114 from rabbitmq/consume-events-command ([`07b63e67d`](https://github.com/rabbitmq/rabbitmq-server/commit/07b63e67d74ebf8b0e788f9370df699c180bf911))
-* Merge pull request #2117 from jeckersb/binary_refs_race ([`cd31073b7`](https://github.com/rabbitmq/rabbitmq-server/commit/cd31073b7dfed6816517663a30548108b7a47f31))
-* Merge pull request #2116 from rabbitmq/rabbitmq-server-2084 ([`7ca602a92`](https://github.com/rabbitmq/rabbitmq-server/commit/7ca602a923274785687e23927df26fad663ee8b9))
+* man pages: bump revision dates ([`6ae56bf3c`](https://github.com/rabbitmq/rabbitmq-server/commit/6ae56bf3cf0c2f857cad78a9e1640913b36a946e))
+* Merge pull request #2123 from rabbitmq/ctl-diagnostics-docs-update ([`f2440a204`](https://github.com/rabbitmq/rabbitmq-server/commit/f2440a204079c559ec836b7ff0cf0fb7ddfbcf56))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -265,6 +250,13 @@ Commits since `v3.8.0-rc.1`:
 
 * Update rabbitmq-components.mk ([`570c91c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/570c91cbd975e498e6e8f879835c755f39470f91))
 * Update README.md ([`739aac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/739aac7aa970bb0738d5dd29f96c7ba1ba139e99))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.0-rc.2`:
+
+* Add package changelog entries for 3.8.0-rc.3 ([`6b1a7f6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6b1a7f60c364cd9ff5917982e8e421d2330eb146))
+* Remove rabbitmq.config.example from packages ([`646c602`](https://github.com/rabbitmq/rabbitmq-server-release/commit/646c6022f4d81e6ef9c41cf13873a8248a3fb4e5))
 
 # Changes since RabbitMQ 3.7.0
 
@@ -514,6 +506,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* man pages: bump revision dates ([`6ae56bf3c`](https://github.com/rabbitmq/rabbitmq-server/commit/6ae56bf3cf0c2f857cad78a9e1640913b36a946e))
+* Merge pull request #2123 from rabbitmq/ctl-diagnostics-docs-update ([`f2440a204`](https://github.com/rabbitmq/rabbitmq-server/commit/f2440a204079c559ec836b7ff0cf0fb7ddfbcf56))
 * rabbitmq-queues(8): formatting ([`a41d189c7`](https://github.com/rabbitmq/rabbitmq-server/commit/a41d189c71700f09790b76257a08880e221255b9))
 * rabbitmq-queues(8): use list formatting suggested by @dumbbell ([`d00f7583c`](https://github.com/rabbitmq/rabbitmq-server/commit/d00f7583cad85e0567ab9ff12cd435dead4c6081))
 * More rabbitmq-queues(8) man page edits ([`b54f730d5`](https://github.com/rabbitmq/rabbitmq-server/commit/b54f730d5f6fc35b52d494745680161600f16953))
