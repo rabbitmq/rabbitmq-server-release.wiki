@@ -11,6 +11,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* A follow-up to  7e2021c588784c2c190f3318b94344cb048d3e68 ([`6cbd36bd7`](https://github.com/rabbitmq/rabbitmq-server/commit/6cbd36bd79dd72817ec1ebe4a01c0d8a4bc7d69e))
+* Clearer log message when peer discovery yields an empty list ([`7e2021c58`](https://github.com/rabbitmq/rabbitmq-server/commit/7e2021c588784c2c190f3318b94344cb048d3e68))
 * man pages: bump revision dates ([`3355754be`](https://github.com/rabbitmq/rabbitmq-server/commit/3355754beed3559ff09c27eb1e8ee915d568f4e0))
 * More rabbitmqctl(8) edits ([`64a7b21f5`](https://github.com/rabbitmq/rabbitmq-server/commit/64a7b21f5da369870646e850658f43243355dca8))
 * rabbitmqctl(8): eliminate all man(1) warnings ([`bcdf0cb06`](https://github.com/rabbitmq/rabbitmq-server/commit/bcdf0cb066fcf3936469456fab874909c8d3cb18))
@@ -576,6 +578,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* A follow-up to  7e2021c588784c2c190f3318b94344cb048d3e68 ([`6cbd36bd7`](https://github.com/rabbitmq/rabbitmq-server/commit/6cbd36bd79dd72817ec1ebe4a01c0d8a4bc7d69e))
+* Clearer log message when peer discovery yields an empty list ([`7e2021c58`](https://github.com/rabbitmq/rabbitmq-server/commit/7e2021c588784c2c190f3318b94344cb048d3e68))
 * man pages: bump revision dates ([`3355754be`](https://github.com/rabbitmq/rabbitmq-server/commit/3355754beed3559ff09c27eb1e8ee915d568f4e0))
 * More rabbitmqctl(8) edits ([`64a7b21f5`](https://github.com/rabbitmq/rabbitmq-server/commit/64a7b21f5da369870646e850658f43243355dca8))
 * rabbitmqctl(8): eliminate all man(1) warnings ([`bcdf0cb06`](https://github.com/rabbitmq/rabbitmq-server/commit/bcdf0cb066fcf3936469456fab874909c8d3cb18))
