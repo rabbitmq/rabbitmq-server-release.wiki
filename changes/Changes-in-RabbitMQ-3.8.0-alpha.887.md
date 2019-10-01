@@ -11,6 +11,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.3`:
 
+* Merge pull request #2126 from rabbitmq/ac-polish-manpages ([`90ce3e76f`](https://github.com/rabbitmq/rabbitmq-server/commit/90ce3e76fa4c78853862c74a8db100511da887ac))
 * A follow-up to  7e2021c588784c2c190f3318b94344cb048d3e68 ([`a642743bd`](https://github.com/rabbitmq/rabbitmq-server/commit/a642743bd3e5824fc70f0ad99339ff4a1b5d012e))
 * Clearer log message when peer discovery yields an empty list ([`c45e713d4`](https://github.com/rabbitmq/rabbitmq-server/commit/c45e713d45692c998dd322f9acb34b7ece1a4339))
 * man pages: bump revision dates ([`6ae56bf3c`](https://github.com/rabbitmq/rabbitmq-server/commit/6ae56bf3cf0c2f857cad78a9e1640913b36a946e))
@@ -501,6 +502,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Merge pull request #2126 from rabbitmq/ac-polish-manpages ([`90ce3e76f`](https://github.com/rabbitmq/rabbitmq-server/commit/90ce3e76fa4c78853862c74a8db100511da887ac))
 * A follow-up to  7e2021c588784c2c190f3318b94344cb048d3e68 ([`a642743bd`](https://github.com/rabbitmq/rabbitmq-server/commit/a642743bd3e5824fc70f0ad99339ff4a1b5d012e))
 * Clearer log message when peer discovery yields an empty list ([`c45e713d4`](https://github.com/rabbitmq/rabbitmq-server/commit/c45e713d45692c998dd322f9acb34b7ece1a4339))
 * man pages: bump revision dates ([`6ae56bf3c`](https://github.com/rabbitmq/rabbitmq-server/commit/6ae56bf3cf0c2f857cad78a9e1640913b36a946e))
