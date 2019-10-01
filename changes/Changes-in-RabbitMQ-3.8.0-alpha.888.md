@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.0-rc.3
+# Changes since RabbitMQ 3.8.0-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -11,6 +11,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.3`:
 
+* Merge pull request #2127 from luos/fix_healthcheck_partition_result ([`967ffac80`](https://github.com/rabbitmq/rabbitmq-server/commit/967ffac80a454b24be03b00e623469cf2380ee89))
+* Fix typo ([`739d6e175`](https://github.com/rabbitmq/rabbitmq-server/commit/739d6e17569db5a01daab4933b8545a83aec44ab))
 * Merge pull request #2126 from rabbitmq/ac-polish-manpages ([`90ce3e76f`](https://github.com/rabbitmq/rabbitmq-server/commit/90ce3e76fa4c78853862c74a8db100511da887ac))
 * A follow-up to  7e2021c588784c2c190f3318b94344cb048d3e68 ([`a642743bd`](https://github.com/rabbitmq/rabbitmq-server/commit/a642743bd3e5824fc70f0ad99339ff4a1b5d012e))
 * Clearer log message when peer discovery yields an empty list ([`c45e713d4`](https://github.com/rabbitmq/rabbitmq-server/commit/c45e713d45692c998dd322f9acb34b7ece1a4339))
@@ -253,6 +255,13 @@ Commits since `v3.8.0-rc.1`:
 
 * Update rabbitmq-components.mk ([`570c91c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/570c91cbd975e498e6e8f879835c755f39470f91))
 * Update README.md ([`739aac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/739aac7aa970bb0738d5dd29f96c7ba1ba139e99))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.0-rc.2`:
+
+* Add package changelog entries for 3.8.0-rc.3 ([`6b1a7f6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6b1a7f60c364cd9ff5917982e8e421d2330eb146))
+* Remove rabbitmq.config.example from packages ([`646c602`](https://github.com/rabbitmq/rabbitmq-server-release/commit/646c6022f4d81e6ef9c41cf13873a8248a3fb4e5))
 
 # Changes since RabbitMQ 3.7.0
 
@@ -502,6 +511,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Merge pull request #2127 from luos/fix_healthcheck_partition_result ([`967ffac80`](https://github.com/rabbitmq/rabbitmq-server/commit/967ffac80a454b24be03b00e623469cf2380ee89))
+* Fix typo ([`739d6e175`](https://github.com/rabbitmq/rabbitmq-server/commit/739d6e17569db5a01daab4933b8545a83aec44ab))
 * Merge pull request #2126 from rabbitmq/ac-polish-manpages ([`90ce3e76f`](https://github.com/rabbitmq/rabbitmq-server/commit/90ce3e76fa4c78853862c74a8db100511da887ac))
 * A follow-up to  7e2021c588784c2c190f3318b94344cb048d3e68 ([`a642743bd`](https://github.com/rabbitmq/rabbitmq-server/commit/a642743bd3e5824fc70f0ad99339ff4a1b5d012e))
 * Clearer log message when peer discovery yields an empty list ([`c45e713d4`](https://github.com/rabbitmq/rabbitmq-server/commit/c45e713d45692c998dd322f9acb34b7ece1a4339))
