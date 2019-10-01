@@ -11,6 +11,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* fix health check returning ok in case of partition ([`071ff4cc3`](https://github.com/rabbitmq/rabbitmq-server/commit/071ff4cc377129b031852e44a64b6e74fa8e4d02))
+* Fix typo ([`afe99c9f3`](https://github.com/rabbitmq/rabbitmq-server/commit/afe99c9f342a32584d973ebbeaf0245fe9d23ab4))
+* Put parameter management description in the right place ([`d72b4dc82`](https://github.com/rabbitmq/rabbitmq-server/commit/d72b4dc8263021d962026871aea3c3bb2bb0e875))
+* Minor fixes and polishing in rabbitmq-diagnostics manpage ([`30a9b7af6`](https://github.com/rabbitmq/rabbitmq-server/commit/30a9b7af69d794e93fd0045fca9fda1984eb2b91))
 * A follow-up to  7e2021c588784c2c190f3318b94344cb048d3e68 ([`6cbd36bd7`](https://github.com/rabbitmq/rabbitmq-server/commit/6cbd36bd79dd72817ec1ebe4a01c0d8a4bc7d69e))
 * Clearer log message when peer discovery yields an empty list ([`7e2021c58`](https://github.com/rabbitmq/rabbitmq-server/commit/7e2021c588784c2c190f3318b94344cb048d3e68))
 * man pages: bump revision dates ([`3355754be`](https://github.com/rabbitmq/rabbitmq-server/commit/3355754beed3559ff09c27eb1e8ee915d568f4e0))
@@ -578,6 +582,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* fix health check returning ok in case of partition ([`071ff4cc3`](https://github.com/rabbitmq/rabbitmq-server/commit/071ff4cc377129b031852e44a64b6e74fa8e4d02))
+* Fix typo ([`afe99c9f3`](https://github.com/rabbitmq/rabbitmq-server/commit/afe99c9f342a32584d973ebbeaf0245fe9d23ab4))
+* Put parameter management description in the right place ([`d72b4dc82`](https://github.com/rabbitmq/rabbitmq-server/commit/d72b4dc8263021d962026871aea3c3bb2bb0e875))
+* Minor fixes and polishing in rabbitmq-diagnostics manpage ([`30a9b7af6`](https://github.com/rabbitmq/rabbitmq-server/commit/30a9b7af69d794e93fd0045fca9fda1984eb2b91))
 * A follow-up to  7e2021c588784c2c190f3318b94344cb048d3e68 ([`6cbd36bd7`](https://github.com/rabbitmq/rabbitmq-server/commit/6cbd36bd79dd72817ec1ebe4a01c0d8a4bc7d69e))
 * Clearer log message when peer discovery yields an empty list ([`7e2021c58`](https://github.com/rabbitmq/rabbitmq-server/commit/7e2021c588784c2c190f3318b94344cb048d3e68))
 * man pages: bump revision dates ([`3355754be`](https://github.com/rabbitmq/rabbitmq-server/commit/3355754beed3559ff09c27eb1e8ee915d568f4e0))
