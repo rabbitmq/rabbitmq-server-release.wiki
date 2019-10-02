@@ -213,6 +213,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* is_classic should return true if x-queue-type not present ([`898c1215`](https://github.com/rabbitmq/rabbitmq-management/commit/898c1215d78e3ef2fc3b3ac0ca6325be91a95d10))
 * Ensure all data is read for multipart data ([`3780bff2`](https://github.com/rabbitmq/rabbitmq-management/commit/3780bff2f41c89e1c9d7366300eb8a33f8b3b217))
 * Add test that fails for rabbitmq-management#739 ([`fa5730f1`](https://github.com/rabbitmq/rabbitmq-management/commit/fa5730f1a846e26d69c5573bd76cddf676cc60dd))
 * Small update to password/password_hash docs ([`77698d0b`](https://github.com/rabbitmq/rabbitmq-management/commit/77698d0b1e10b149e0645c636dbab563750f87d7))
@@ -3099,6 +3100,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* is_classic should return true if x-queue-type not present ([`898c1215`](https://github.com/rabbitmq/rabbitmq-management/commit/898c1215d78e3ef2fc3b3ac0ca6325be91a95d10))
 * Ensure all data is read for multipart data ([`3780bff2`](https://github.com/rabbitmq/rabbitmq-management/commit/3780bff2f41c89e1c9d7366300eb8a33f8b3b217))
 * Add test that fails for rabbitmq-management#739 ([`fa5730f1`](https://github.com/rabbitmq/rabbitmq-management/commit/fa5730f1a846e26d69c5573bd76cddf676cc60dd))
 * Small update to password/password_hash docs ([`77698d0b`](https://github.com/rabbitmq/rabbitmq-management/commit/77698d0b1e10b149e0645c636dbab563750f87d7))
