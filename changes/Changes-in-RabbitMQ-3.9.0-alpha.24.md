@@ -213,6 +213,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Ensure all data is read for multipart data ([`3780bff2`](https://github.com/rabbitmq/rabbitmq-management/commit/3780bff2f41c89e1c9d7366300eb8a33f8b3b217))
+* Add test that fails for rabbitmq-management#739 ([`fa5730f1`](https://github.com/rabbitmq/rabbitmq-management/commit/fa5730f1a846e26d69c5573bd76cddf676cc60dd))
 * Small update to password/password_hash docs ([`77698d0b`](https://github.com/rabbitmq/rabbitmq-management/commit/77698d0b1e10b149e0645c636dbab563750f87d7))
 * Two more management.ssl.* options ([`ee59c228`](https://github.com/rabbitmq/rabbitmq-management/commit/ee59c2280d1c3aa39f649703839793b309361f52))
 * Update rabbitmq-components.mk ([`865b996a`](https://github.com/rabbitmq/rabbitmq-management/commit/865b996af75513568b8a1fbad67592e387021973))
@@ -3097,6 +3099,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Ensure all data is read for multipart data ([`3780bff2`](https://github.com/rabbitmq/rabbitmq-management/commit/3780bff2f41c89e1c9d7366300eb8a33f8b3b217))
+* Add test that fails for rabbitmq-management#739 ([`fa5730f1`](https://github.com/rabbitmq/rabbitmq-management/commit/fa5730f1a846e26d69c5573bd76cddf676cc60dd))
 * Small update to password/password_hash docs ([`77698d0b`](https://github.com/rabbitmq/rabbitmq-management/commit/77698d0b1e10b149e0645c636dbab563750f87d7))
 * Two more management.ssl.* options ([`ee59c228`](https://github.com/rabbitmq/rabbitmq-management/commit/ee59c2280d1c3aa39f649703839793b309361f52))
 * Update rabbitmq-components.mk ([`865b996a`](https://github.com/rabbitmq/rabbitmq-management/commit/865b996af75513568b8a1fbad67592e387021973))
