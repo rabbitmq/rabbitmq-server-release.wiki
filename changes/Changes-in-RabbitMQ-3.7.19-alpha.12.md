@@ -4,6 +4,9 @@
 
 Commits since `v3.7.18`:
 
+* Minor README updates ([`c83e056a2`](https://github.com/rabbitmq/rabbitmq-server/commit/c83e056a22a536a4003a573dc1be01a54be76098))
+* Sync with master/v3.8.x ([`3e8bc506c`](https://github.com/rabbitmq/rabbitmq-server/commit/3e8bc506c070d54fc4fcafaff868ebb1472f37ef))
+* README-for-packages: update for 3.7.x ([`ed0f0f6c3`](https://github.com/rabbitmq/rabbitmq-server/commit/ed0f0f6c3f4a47c3a06f201b417a95c09b32da19))
 * Merge pull request #2127 from luos/fix_healthcheck_partition_result ([`108d2ac29`](https://github.com/rabbitmq/rabbitmq-server/commit/108d2ac290ac48d94e8c942eeacff26843dbaf48))
 * Wording ([`9c74f5a9d`](https://github.com/rabbitmq/rabbitmq-server/commit/9c74f5a9d7d032f240ea9626b2b31216c2b8780e))
 * Wording ([`d519a06a0`](https://github.com/rabbitmq/rabbitmq-server/commit/d519a06a02cd8fc57e9a4f8478b2a73565bbd081))
@@ -76,6 +79,9 @@ Commits since `v3.7.18`:
 
 Commits since `v3.7.18`:
 
+* Minor README updates ([`c83e056a2`](https://github.com/rabbitmq/rabbitmq-server/commit/c83e056a22a536a4003a573dc1be01a54be76098))
+* Sync with master/v3.8.x ([`3e8bc506c`](https://github.com/rabbitmq/rabbitmq-server/commit/3e8bc506c070d54fc4fcafaff868ebb1472f37ef))
+* README-for-packages: update for 3.7.x ([`ed0f0f6c3`](https://github.com/rabbitmq/rabbitmq-server/commit/ed0f0f6c3f4a47c3a06f201b417a95c09b32da19))
 * Merge pull request #2127 from luos/fix_healthcheck_partition_result ([`108d2ac29`](https://github.com/rabbitmq/rabbitmq-server/commit/108d2ac290ac48d94e8c942eeacff26843dbaf48))
 * Wording ([`9c74f5a9d`](https://github.com/rabbitmq/rabbitmq-server/commit/9c74f5a9d7d032f240ea9626b2b31216c2b8780e))
 * Wording ([`d519a06a0`](https://github.com/rabbitmq/rabbitmq-server/commit/d519a06a02cd8fc57e9a4f8478b2a73565bbd081))
