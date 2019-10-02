@@ -11,6 +11,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Minor README updates ([`bcc93dff5`](https://github.com/rabbitmq/rabbitmq-server/commit/bcc93dff559c11bac7df97ed402bd762582ddc49))
+* README-for-packages: more doc links ([`fabf8acb5`](https://github.com/rabbitmq/rabbitmq-server/commit/fabf8acb5ffed618648c3201c422a30e26359131))
+* README-for-packages: updates for 3.8 ([`f5e108beb`](https://github.com/rabbitmq/rabbitmq-server/commit/f5e108beb33d7f0b2215aec9457d944f3da1f4e1))
 * fix health check returning ok in case of partition ([`071ff4cc3`](https://github.com/rabbitmq/rabbitmq-server/commit/071ff4cc377129b031852e44a64b6e74fa8e4d02))
 * Fix typo ([`afe99c9f3`](https://github.com/rabbitmq/rabbitmq-server/commit/afe99c9f342a32584d973ebbeaf0245fe9d23ab4))
 * Put parameter management description in the right place ([`d72b4dc82`](https://github.com/rabbitmq/rabbitmq-server/commit/d72b4dc8263021d962026871aea3c3bb2bb0e875))
@@ -228,6 +231,11 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update OTP, RabbitMQ & PerfTest images to latest versions ([`0fb9105`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0fb9105c2dc9044a60d440ffeed8a0924785b61e))
+* Add make targets for import-friendly Grafana dashboards ([`a8814be`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8814bea69cbadbcb7a8fea441b7860f7329b6be))
+* Extract __inputs from Grafana dashboards ([`52c8bea`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52c8bea6d9111c1e0615cd4dfe8861b2d5ba9bda))
+* Add option to disable stats in management to overview example ([`079c419`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/079c4199f98ef53f82d0035554befce21aa473e6))
+* Bump OTP to latest stable & RabbitMQ to latest 3.8 dev ([`2cc3ab5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2cc3ab5904632e0f5fb2298178f5c1c5d5eed45c))
 * Update README.md ([`1722549`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17225497cb077807b4180687b11fc33b6cb763cc))
 * Expose endpoint path configuration, references #8 ([`621c9d5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/621c9d52d514aa4485d29e3589393ab9772c64b9))
 * New style configuration schema for listeners ([`775e5df`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/775e5df4d2898ab09771f7639d1ce1f893986c29))
@@ -585,6 +593,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Minor README updates ([`bcc93dff5`](https://github.com/rabbitmq/rabbitmq-server/commit/bcc93dff559c11bac7df97ed402bd762582ddc49))
+* README-for-packages: more doc links ([`fabf8acb5`](https://github.com/rabbitmq/rabbitmq-server/commit/fabf8acb5ffed618648c3201c422a30e26359131))
+* README-for-packages: updates for 3.8 ([`f5e108beb`](https://github.com/rabbitmq/rabbitmq-server/commit/f5e108beb33d7f0b2215aec9457d944f3da1f4e1))
 * fix health check returning ok in case of partition ([`071ff4cc3`](https://github.com/rabbitmq/rabbitmq-server/commit/071ff4cc377129b031852e44a64b6e74fa8e4d02))
 * Fix typo ([`afe99c9f3`](https://github.com/rabbitmq/rabbitmq-server/commit/afe99c9f342a32584d973ebbeaf0245fe9d23ab4))
 * Put parameter management description in the right place ([`d72b4dc82`](https://github.com/rabbitmq/rabbitmq-server/commit/d72b4dc8263021d962026871aea3c3bb2bb0e875))
@@ -3443,6 +3454,11 @@ Commits since `v3.7.4`:
 
 Commits since `166819045`:
 
+* Update OTP, RabbitMQ & PerfTest images to latest versions ([`0fb9105`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0fb9105c2dc9044a60d440ffeed8a0924785b61e))
+* Add make targets for import-friendly Grafana dashboards ([`a8814be`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8814bea69cbadbcb7a8fea441b7860f7329b6be))
+* Extract __inputs from Grafana dashboards ([`52c8bea`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52c8bea6d9111c1e0615cd4dfe8861b2d5ba9bda))
+* Add option to disable stats in management to overview example ([`079c419`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/079c4199f98ef53f82d0035554befce21aa473e6))
+* Bump OTP to latest stable & RabbitMQ to latest 3.8 dev ([`2cc3ab5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2cc3ab5904632e0f5fb2298178f5c1c5d5eed45c))
 * Update README.md ([`1722549`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17225497cb077807b4180687b11fc33b6cb763cc))
 * Expose endpoint path configuration, references #8 ([`621c9d5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/621c9d52d514aa4485d29e3589393ab9772c64b9))
 * New style configuration schema for listeners ([`775e5df`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/775e5df4d2898ab09771f7639d1ce1f893986c29))
