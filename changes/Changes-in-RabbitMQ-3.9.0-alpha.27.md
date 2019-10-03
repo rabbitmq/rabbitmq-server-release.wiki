@@ -231,6 +231,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update tags for all Grafana dashboards ([`a910c48`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a910c48d931739b9d9b883ca24d17380b625fa6a))
+* Add RabbitMQ-Perftest Grafana dashboard & wire all PerfTest instances ([`50de426`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/50de426881711474bc25ebd9d15513e9a3e6ef95))
+* Extract __requires from Grafana dashboards, template all datasources ([`dbf536d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dbf536df620b696508c4656168594c57295ee6cc))
 * Update OTP, RabbitMQ & PerfTest images to latest versions ([`0fb9105`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0fb9105c2dc9044a60d440ffeed8a0924785b61e))
 * Add make targets for import-friendly Grafana dashboards ([`a8814be`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8814bea69cbadbcb7a8fea441b7860f7329b6be))
 * Extract __inputs from Grafana dashboards ([`52c8bea`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52c8bea6d9111c1e0615cd4dfe8861b2d5ba9bda))
@@ -3454,6 +3457,9 @@ Commits since `v3.7.4`:
 
 Commits since `166819045`:
 
+* Update tags for all Grafana dashboards ([`a910c48`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a910c48d931739b9d9b883ca24d17380b625fa6a))
+* Add RabbitMQ-Perftest Grafana dashboard & wire all PerfTest instances ([`50de426`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/50de426881711474bc25ebd9d15513e9a3e6ef95))
+* Extract __requires from Grafana dashboards, template all datasources ([`dbf536d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dbf536df620b696508c4656168594c57295ee6cc))
 * Update OTP, RabbitMQ & PerfTest images to latest versions ([`0fb9105`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0fb9105c2dc9044a60d440ffeed8a0924785b61e))
 * Add make targets for import-friendly Grafana dashboards ([`a8814be`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8814bea69cbadbcb7a8fea441b7860f7329b6be))
 * Extract __inputs from Grafana dashboards ([`52c8bea`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52c8bea6d9111c1e0615cd4dfe8861b2d5ba9bda))
