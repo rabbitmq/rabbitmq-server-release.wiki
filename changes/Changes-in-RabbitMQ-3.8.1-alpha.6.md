@@ -10,6 +10,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #2131 from rabbitmq/rabbitmq-server-2130 ([`c2d99fe23`](https://github.com/rabbitmq/rabbitmq-server/commit/c2d99fe23b5da6265a55b497340c2d366e19945a))
 * Update rabbitmq-components.mk ([`09baf6ae0`](https://github.com/rabbitmq/rabbitmq-server/commit/09baf6ae0af40d71ea626ba363fb9ae5be1df966))
 * Minor README updates ([`a028faf45`](https://github.com/rabbitmq/rabbitmq-server/commit/a028faf452cf3ae123a9d646d083f8b8197b9d9a))
 * README-for-packages: update for 3.8 ([`e2d107066`](https://github.com/rabbitmq/rabbitmq-server/commit/e2d107066a8d88bd17a4acb885d2f0df582a5cc6))
@@ -256,6 +257,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #2131 from rabbitmq/rabbitmq-server-2130 ([`c2d99fe23`](https://github.com/rabbitmq/rabbitmq-server/commit/c2d99fe23b5da6265a55b497340c2d366e19945a))
 * Update rabbitmq-components.mk ([`09baf6ae0`](https://github.com/rabbitmq/rabbitmq-server/commit/09baf6ae0af40d71ea626ba363fb9ae5be1df966))
 * Minor README updates ([`a028faf45`](https://github.com/rabbitmq/rabbitmq-server/commit/a028faf452cf3ae123a9d646d083f8b8197b9d9a))
 * README-for-packages: update for 3.8 ([`e2d107066`](https://github.com/rabbitmq/rabbitmq-server/commit/e2d107066a8d88bd17a4acb885d2f0df582a5cc6))
