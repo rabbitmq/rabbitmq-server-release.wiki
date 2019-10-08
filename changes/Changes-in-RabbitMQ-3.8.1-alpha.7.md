@@ -4,12 +4,16 @@
 
 Commits since `v3.8.0`:
 
+* Make license line in startup banner more specific ([`8180841`](https://github.com/rabbitmq/rabbitmq-common/commit/818084199b91e44e02a24d11eec7cc30af2be19e))
 * update ra dependency to 1.0.1 ([`25063f6`](https://github.com/rabbitmq/rabbitmq-common/commit/25063f6eecb78f4a4314344346b781dd9fa7d7f0))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.0`:
 
+* Add scripts for newly introduced rabbitmq-upgrade ([`122a9e0bf`](https://github.com/rabbitmq/rabbitmq-server/commit/122a9e0bffe9a131837e20f7400aff925c076a9e))
+* Queue master balancing: log the "no-op" case at info level ([`efc747d2d`](https://github.com/rabbitmq/rabbitmq-server/commit/efc747d2dedc7876c5569e20ba63ddff556579d7))
+* Merge pull request #2106 from rabbitmq/rebalance-all-queues ([`2457648db`](https://github.com/rabbitmq/rabbitmq-server/commit/2457648dbdbe2cdf2f228309e7f41e884012b47c))
 * Merge pull request #2131 from rabbitmq/rabbitmq-server-2130 ([`c2d99fe23`](https://github.com/rabbitmq/rabbitmq-server/commit/c2d99fe23b5da6265a55b497340c2d366e19945a))
 * Update rabbitmq-components.mk ([`09baf6ae0`](https://github.com/rabbitmq/rabbitmq-server/commit/09baf6ae0af40d71ea626ba363fb9ae5be1df966))
 * Minor README updates ([`a028faf45`](https://github.com/rabbitmq/rabbitmq-server/commit/a028faf452cf3ae123a9d646d083f8b8197b9d9a))
@@ -251,12 +255,16 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Make license line in startup banner more specific ([`8180841`](https://github.com/rabbitmq/rabbitmq-common/commit/818084199b91e44e02a24d11eec7cc30af2be19e))
 * update ra dependency to 1.0.1 ([`25063f6`](https://github.com/rabbitmq/rabbitmq-common/commit/25063f6eecb78f4a4314344346b781dd9fa7d7f0))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.0`:
 
+* Add scripts for newly introduced rabbitmq-upgrade ([`122a9e0bf`](https://github.com/rabbitmq/rabbitmq-server/commit/122a9e0bffe9a131837e20f7400aff925c076a9e))
+* Queue master balancing: log the "no-op" case at info level ([`efc747d2d`](https://github.com/rabbitmq/rabbitmq-server/commit/efc747d2dedc7876c5569e20ba63ddff556579d7))
+* Merge pull request #2106 from rabbitmq/rebalance-all-queues ([`2457648db`](https://github.com/rabbitmq/rabbitmq-server/commit/2457648dbdbe2cdf2f228309e7f41e884012b47c))
 * Merge pull request #2131 from rabbitmq/rabbitmq-server-2130 ([`c2d99fe23`](https://github.com/rabbitmq/rabbitmq-server/commit/c2d99fe23b5da6265a55b497340c2d366e19945a))
 * Update rabbitmq-components.mk ([`09baf6ae0`](https://github.com/rabbitmq/rabbitmq-server/commit/09baf6ae0af40d71ea626ba363fb9ae5be1df966))
 * Minor README updates ([`a028faf45`](https://github.com/rabbitmq/rabbitmq-server/commit/a028faf452cf3ae123a9d646d083f8b8197b9d9a))
