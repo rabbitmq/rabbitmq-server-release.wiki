@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Make license line in startup banner more specific ([`7cf0233`](https://github.com/rabbitmq/rabbitmq-common/commit/7cf02338b0936ce04da33fb6509d278c9f86e88c))
 * rabbitmq-run.mk: Fix generated rabbitmq-server configuration ([`f9c4102`](https://github.com/rabbitmq/rabbitmq-common/commit/f9c4102218a4f10a39e1ca2ab9cb01dc35cb2881))
 * Change Ra dep back to git master ([`1a5dcfa`](https://github.com/rabbitmq/rabbitmq-common/commit/1a5dcfaf288ce3d8194a0ac90c6a72a5bdd588dc))
 
@@ -11,6 +12,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Format host atoms as strings ([`ef580fb60`](https://github.com/rabbitmq/rabbitmq-server/commit/ef580fb609740f0a4783c88370209f7e8707eb04))
+* Error handling improvements in rabbit_epmd_monitor:check_epmd/1 ([`bde2a47f1`](https://github.com/rabbitmq/rabbitmq-server/commit/bde2a47f150fefd4d8acac8b117358c6418cf7bf))
 * Minor README updates ([`bcc93dff5`](https://github.com/rabbitmq/rabbitmq-server/commit/bcc93dff559c11bac7df97ed402bd762582ddc49))
 * README-for-packages: more doc links ([`fabf8acb5`](https://github.com/rabbitmq/rabbitmq-server/commit/fabf8acb5ffed618648c3201c422a30e26359131))
 * README-for-packages: updates for 3.8 ([`f5e108beb`](https://github.com/rabbitmq/rabbitmq-server/commit/f5e108beb33d7f0b2215aec9457d944f3da1f4e1))
@@ -229,22 +232,15 @@ Commits since `v3.8.0-rc.1`:
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
-Commits since `v3.8.0-rc.1`:
+Commits since `168734745`:
 
-* Update tags for all Grafana dashboards ([`a910c48`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a910c48d931739b9d9b883ca24d17380b625fa6a))
-* Add RabbitMQ-Perftest Grafana dashboard & wire all PerfTest instances ([`50de426`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/50de426881711474bc25ebd9d15513e9a3e6ef95))
-* Extract __requires from Grafana dashboards, template all datasources ([`dbf536d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dbf536df620b696508c4656168594c57295ee6cc))
-* Update OTP, RabbitMQ & PerfTest images to latest versions ([`0fb9105`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0fb9105c2dc9044a60d440ffeed8a0924785b61e))
-* Add make targets for import-friendly Grafana dashboards ([`a8814be`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8814bea69cbadbcb7a8fea441b7860f7329b6be))
-* Extract __inputs from Grafana dashboards ([`52c8bea`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52c8bea6d9111c1e0615cd4dfe8861b2d5ba9bda))
-* Add option to disable stats in management to overview example ([`079c419`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/079c4199f98ef53f82d0035554befce21aa473e6))
-* Bump OTP to latest stable & RabbitMQ to latest 3.8 dev ([`2cc3ab5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2cc3ab5904632e0f5fb2298178f5c1c5d5eed45c))
-* Update README.md ([`1722549`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17225497cb077807b4180687b11fc33b6cb763cc))
-* Expose endpoint path configuration, references #8 ([`621c9d5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/621c9d52d514aa4485d29e3589393ab9772c64b9))
-* New style configuration schema for listeners ([`775e5df`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/775e5df4d2898ab09771f7639d1ce1f893986c29))
-* Update README.md ([`cfd4b33`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cfd4b336f52090b7daaf06da7fab908234e35b6a))
-* Make the datasource configurable for all dashboards ([`aee5b38`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aee5b38b05880d7a79e59e294d2ab9df5fd9647c))
-* Update rabbitmq-components.mk ([`7b18360`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7b18360815cd3333ef778d582530b695a9d54dd7))
+* Fix a couple more inconsistencies in Erlang-Distributions-Compare ([`fe8088c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe8088ccbadc70a48f7720a21531d595cf39adc7))
+* Fix Erlang-Distributions-Compare network panels title ([`24874ff`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/24874ff24496872dd66a610a276c40efa0875f2b))
+* Fix Erlang-Distributions-Compare title, reset time_options ([`1711ee5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1711ee557e182a994733e94091d7b9f4ea6692a4))
+* Compare different Erlang Distributions ([`cea2500`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cea25009194a2e9e532e41ddc7c93a8c008b20c2))
+* Add screenshots that have been used for RabbitMQ-PerfTest ([`669ba57`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/669ba57be0be445ecc6c81d10228dfbe4c5eb330))
+* Add hidden file to quickly activate shell autocompletion ([`622b291`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/622b2913e3e366711a5f7fa0cef21b15c2c5b0ec))
+* Remove shared __requires & update-dashboards make target ([`0647969`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/06479699e3d1cac7c8034ae55bfa2296c33db3b5))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -354,6 +350,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Make license line in startup banner more specific ([`7cf0233`](https://github.com/rabbitmq/rabbitmq-common/commit/7cf02338b0936ce04da33fb6509d278c9f86e88c))
 * rabbitmq-run.mk: Fix generated rabbitmq-server configuration ([`f9c4102`](https://github.com/rabbitmq/rabbitmq-common/commit/f9c4102218a4f10a39e1ca2ab9cb01dc35cb2881))
 * Change Ra dep back to git master ([`1a5dcfa`](https://github.com/rabbitmq/rabbitmq-common/commit/1a5dcfaf288ce3d8194a0ac90c6a72a5bdd588dc))
 * update ra dep ([`9c17544`](https://github.com/rabbitmq/rabbitmq-common/commit/9c17544d52e444dec542060bacdfa5e503de5ece))
@@ -596,6 +593,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Format host atoms as strings ([`ef580fb60`](https://github.com/rabbitmq/rabbitmq-server/commit/ef580fb609740f0a4783c88370209f7e8707eb04))
+* Error handling improvements in rabbit_epmd_monitor:check_epmd/1 ([`bde2a47f1`](https://github.com/rabbitmq/rabbitmq-server/commit/bde2a47f150fefd4d8acac8b117358c6418cf7bf))
 * Minor README updates ([`bcc93dff5`](https://github.com/rabbitmq/rabbitmq-server/commit/bcc93dff559c11bac7df97ed402bd762582ddc49))
 * README-for-packages: more doc links ([`fabf8acb5`](https://github.com/rabbitmq/rabbitmq-server/commit/fabf8acb5ffed618648c3201c422a30e26359131))
 * README-for-packages: updates for 3.8 ([`f5e108beb`](https://github.com/rabbitmq/rabbitmq-server/commit/f5e108beb33d7f0b2215aec9457d944f3da1f4e1))
@@ -3455,80 +3454,15 @@ Commits since `v3.7.4`:
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
-Commits since `166819045`:
+Commits since `168734745`:
 
-* Update tags for all Grafana dashboards ([`a910c48`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a910c48d931739b9d9b883ca24d17380b625fa6a))
-* Add RabbitMQ-Perftest Grafana dashboard & wire all PerfTest instances ([`50de426`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/50de426881711474bc25ebd9d15513e9a3e6ef95))
-* Extract __requires from Grafana dashboards, template all datasources ([`dbf536d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dbf536df620b696508c4656168594c57295ee6cc))
-* Update OTP, RabbitMQ & PerfTest images to latest versions ([`0fb9105`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0fb9105c2dc9044a60d440ffeed8a0924785b61e))
-* Add make targets for import-friendly Grafana dashboards ([`a8814be`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8814bea69cbadbcb7a8fea441b7860f7329b6be))
-* Extract __inputs from Grafana dashboards ([`52c8bea`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52c8bea6d9111c1e0615cd4dfe8861b2d5ba9bda))
-* Add option to disable stats in management to overview example ([`079c419`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/079c4199f98ef53f82d0035554befce21aa473e6))
-* Bump OTP to latest stable & RabbitMQ to latest 3.8 dev ([`2cc3ab5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2cc3ab5904632e0f5fb2298178f5c1c5d5eed45c))
-* Update README.md ([`1722549`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17225497cb077807b4180687b11fc33b6cb763cc))
-* Expose endpoint path configuration, references #8 ([`621c9d5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/621c9d52d514aa4485d29e3589393ab9772c64b9))
-* New style configuration schema for listeners ([`775e5df`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/775e5df4d2898ab09771f7639d1ce1f893986c29))
-* Update README.md ([`cfd4b33`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cfd4b336f52090b7daaf06da7fab908234e35b6a))
-* Make the datasource configurable for all dashboards ([`aee5b38`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aee5b38b05880d7a79e59e294d2ab9df5fd9647c))
-* Update rabbitmq-components.mk ([`7b18360`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7b18360815cd3333ef778d582530b695a9d54dd7))
-* Finish adding descriptions to all RabbitMQ-Overview panels ([`aea1179`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aea1179aeae2012d35cbb201897924230e4efdac))
-* Review incoming messages nodes panels with @michaelklishin ([`2036d42`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2036d4273849a8e966111d0bbd7963b09bd34983))
-* Review nodes panels description with @michaelklishin ([`6f1e66d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6f1e66df2eb4d293838022854dda1eed30e939b5))
-* Start adding missing descriptions to RabbitMQ-Overview panels ([`9e95cf0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e95cf0dc1cce214d7ff9fed0d2b6d4aa49c7cc4))
-* Update Grafana dashboards to account for metric name changes ([`3bfc76a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3bfc76a286ee1e7b6746ceaadec12fe501cc421f))
-* Fix build & identity info metrics ([`1a86807`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1a868076c0bd0107a4ee033c2062661c20ef71d7))
-* Clarify the type of sockets we report metrics for ([`e797b7b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e797b7b04f6d2271295ec7976128f94ba5aa6334))
-* Bump RabbitMQ & PerfTest Docker image versions ([`5f84aba`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5f84aba53352bfceb2fe79d20401d47c0ddd725b))
-* Use the correct metric types & capture perspective when naming ([`230589f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/230589fbfb6b4d72284b81c2e25fd8a4c9dd6daa))
-* Update rabbitmq-components.mk ([`16e5612`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/16e5612d7435f14d753e5044c554d8140896dc99))
-* Revert erlang_uptime_seconds to gauge, not counter ([`72d522b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/72d522bc6800a1b12a530e921ce4b203b245c7ba))
-* Convert all time metrics to seconds ([`f892fe0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f892fe07767d750add865c6829b862ff7827ffa2))
-* Use standard naming for metrics expected from the client library ([`8d7b167`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8d7b1679b82f2cfd6ec73c2c06915791426807b2))
-* Rename process-related metrics to stay closer to conventions ([`17c685b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17c685b73e974fcd251775af4eaf16a65ba7deaf))
-* Finish updating Erlang-Distribution dashboard to use new info metric ([`ddad95a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ddad95afe049253c03e74c01bfea8bfdb3d75ab2))
-* Bump Grafana Docker image to latest stable ([`8e38e63`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8e38e637a90a04708f678d6a31bc49225709bb97))
-* Start updating Erlang-Distribution dashboard to use new info metric ([`f160c0c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f160c0c701b0654186778e5682172181fc2c5581))
-* Finish updating RabbitMQ-Raft dashboard to use the new info metric ([`fbb3011`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fbb3011bd67605cc23a20a374af371d13fce2400))
-* Start updating RabbitMQ-Raft dashboard to use new info metric ([`d3c844f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d3c844fc37aebbffdd36731d34adcccd2f7308ea))
-* Clarify connections & channels help ([`53f6d2d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/53f6d2d8a9784bc7dace92a08307ad41b09ad1df))
-* Update erlang.mk ([`7c9e8e4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7c9e8e4dc758af55e861f487e0ce902f7a8af325))
-* Finish updating RabbitMQ-Overview dashboard to use the new info metric ([`fed4681`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fed468136fc9919b1914c83e26af54df8559c7b2))
-* Bump Prometheus & Grafana Docker images to latest stable ([`49c1388`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/49c1388c10ced4a46da4dcf427c6eb667ba50256))
-* Continue updating RabbitMQ-Overview dashboard to use the new info metric ([`5370cab`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5370cabe2c4ddc2530903d8795b8212740b6de9e))
-* Remove redundant prometheus.yml config ([`fed945c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fed945c4b4c602517e44d6ec3705eb8742cfeba2))
-* Start using the new rabbitmq_identity_info metric to filter by cluster ([`493c43a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/493c43a54e7d1752cd843eb6c23d8ede6a8ec993))
-* Use a higher config_port when testing ([`a168946`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a168946093b5b3b29a8513b8f7d6d5bcb47d956a))
-* Match build_info & identity metric type to the exported value ([`17c2e29`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17c2e29c0f592413df12cf4d940fd6e20ed96d1c))
-* Replace global labels with build_info & identity_info metrics ([`a7c73e0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a7c73e093ca350f6fd2673500ea2dac49912f9d6))
-* Use different names for *_process_reductions_total metrics ([`81d247d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/81d247d738d58e7a01d6121dd2f7ad1758b7a94a))
-* Fix test that fails when the metric is empty ([`c57c227`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c57c227fdd60492e5f3bc18694b49519ef435eba))
-* Reorder elements in metric names & improve naming ([`8cad066`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8cad066574929c6c9373790ce75b9c8ee0d0119b))
-* Use past-tense in metrics that capture what happened ([`166940e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/166940e9b673d194425935f3b6a6d4661ff5ca44))
-* Increase Prometheus scrape to 15s & match across all metrics ([`8dbc56b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8dbc56bd0c17feb9f9a289304e9a998d2d819853))
-* Review metric naming with @brian-brazil ([`5218608`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/521860893bf92118993ae008222bd84fe30d88e4))
-* Set cluster name via config ([`d031cca`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d031cca17e679700319878fcc1f48c78323d3102))
-* Update rabbitmq-components.mk ([`0992815`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0992815eae5020b6a5a77a5fd19eacdb1a917a8b))
-* Update RabbitMQ version to latest alpha ([`507f293`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/507f29334ff97929b5267b7688ceddbbf2466893))
-* Fix test failure message description ([`9b23a5c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b23a5c0cc1fb05225d38df2ce04bac5999cc875))
-* Remove duplicate filter ([`a8e0147`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8e014773771a41e0611f68e7b604c03c2c79daa))
-* Label all metrics with Erlang and RMQ version ([`ec6f00d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ec6f00dd44a87962eab6c52f01e12668377b24d5))
-* Update erlang.mk ([`eacd38b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eacd38b69c495d1bd976324021a75d41457397b9))
-* Update rabbitmq-components.mk ([`7d73668`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7d736685d517fc76d0268a57d86b1296030d2283))
-* Add prometheus protocol type to listener options - listed in status command ([`c96ae60`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c96ae60809992ca125d7ea834435fa8cd50ea256))
-* Link to Monitoring with Prometheus & Grafana guide to RabbitMQ-Overview ([`edb44fe`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/edb44fe2962e8a6a4837d2d8d623c503a6df5984))
-* Update Nodes panels descriptions on RabbitMQ-Overview ([`a3885b9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3885b9a59d32bc77c61ed608c8e95ab2bc99731))
-* Review RabbitMQ-Raft Dashboard with @michaelklishin ([`9a09e10`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a09e1029084220f6fa6c2c256945a42f598d45a))
-* Update metrics images to latest ([`600f4ad`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/600f4ad6ed3f76b17a1cb3c44b36224eb921b304))
-* Bump RabbitMQ & PerfTest images to latest ([`fe8414c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe8414c7441f2ebaa29bbb1787fd3b3c816921e4))
-* Build on top of latest published RabbitMQ alpha version ([`9ed3d6d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9ed3d6d13b8a4589bdeacfc050064279ded1c8f3))
-* Update rabbitmq-components.mk ([`78b1e24`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/78b1e24db1a2df976a0070a9f7f91302688479cf))
-* erlang.mk: Remove the `protobuffs` plugin ([`2335de9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2335de9c288b628b7c584c2ec74995986cc51a24))
-* Update rabbitmq-components.mk ([`63a8132`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/63a8132a5c6b93e82c85e8fe1f06e1b57309a52e))
-* Update erlang.mk ([`d749a4d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d749a4d0d3dc310cc37ae1168fb8e4a30523ff3b))
-* Add greedy-consumer to simulate unhealthy unack'ed messages ([`560d923`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/560d923834d7c24d209a97b480d2b382411dfae7))
-* Do not abbreviate values for fds & sockets ([`dd214d1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd214d15026f63ab62459aac84a65f39da3c63f8))
-* Do not allow entry commit latency to display below 0 on RabbitMQ Raft ([`74d9e92`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/74d9e92643ef379566a578e14add0cb7b6f61825))
-* Fix messages redelivered critical threshold on RabbitMQ Overview ([`45d7e41`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/45d7e413a6528fcd6c6ef4a3273da613405e8d54))
+* Fix a couple more inconsistencies in Erlang-Distributions-Compare ([`fe8088c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe8088ccbadc70a48f7720a21531d595cf39adc7))
+* Fix Erlang-Distributions-Compare network panels title ([`24874ff`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/24874ff24496872dd66a610a276c40efa0875f2b))
+* Fix Erlang-Distributions-Compare title, reset time_options ([`1711ee5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1711ee557e182a994733e94091d7b9f4ea6692a4))
+* Compare different Erlang Distributions ([`cea2500`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cea25009194a2e9e532e41ddc7c93a8c008b20c2))
+* Add screenshots that have been used for RabbitMQ-PerfTest ([`669ba57`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/669ba57be0be445ecc6c81d10228dfbe4c5eb330))
+* Add hidden file to quickly activate shell autocompletion ([`622b291`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/622b2913e3e366711a5f7fa0cef21b15c2c5b0ec))
+* Remove shared __requires & update-dashboards make target ([`0647969`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/06479699e3d1cac7c8034ae55bfa2296c33db3b5))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
