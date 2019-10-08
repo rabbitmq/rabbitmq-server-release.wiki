@@ -11,6 +11,9 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Fix queue type split ([`80e820d0e`](https://github.com/rabbitmq/rabbitmq-server/commit/80e820d0e466f028a290eab96d6d7bdef3be4d6e))
+* Return number of queues per type ([`f8bc8e9e3`](https://github.com/rabbitmq/rabbitmq-server/commit/f8bc8e9e3c544eb909f731447dd3d15d99c98ddc))
+* README-for-packages: more doc links ([`c296afe0f`](https://github.com/rabbitmq/rabbitmq-server/commit/c296afe0f1e834df0e713958161d39bdeb7491cc))
 * Add scripts for newly introduced rabbitmq-upgrade ([`122a9e0bf`](https://github.com/rabbitmq/rabbitmq-server/commit/122a9e0bffe9a131837e20f7400aff925c076a9e))
 * Queue master balancing: log the "no-op" case at info level ([`efc747d2d`](https://github.com/rabbitmq/rabbitmq-server/commit/efc747d2dedc7876c5569e20ba63ddff556579d7))
 * Merge pull request #2106 from rabbitmq/rebalance-all-queues ([`2457648db`](https://github.com/rabbitmq/rabbitmq-server/commit/2457648dbdbe2cdf2f228309e7f41e884012b47c))
@@ -262,6 +265,9 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Fix queue type split ([`80e820d0e`](https://github.com/rabbitmq/rabbitmq-server/commit/80e820d0e466f028a290eab96d6d7bdef3be4d6e))
+* Return number of queues per type ([`f8bc8e9e3`](https://github.com/rabbitmq/rabbitmq-server/commit/f8bc8e9e3c544eb909f731447dd3d15d99c98ddc))
+* README-for-packages: more doc links ([`c296afe0f`](https://github.com/rabbitmq/rabbitmq-server/commit/c296afe0f1e834df0e713958161d39bdeb7491cc))
 * Add scripts for newly introduced rabbitmq-upgrade ([`122a9e0bf`](https://github.com/rabbitmq/rabbitmq-server/commit/122a9e0bffe9a131837e20f7400aff925c076a9e))
 * Queue master balancing: log the "no-op" case at info level ([`efc747d2d`](https://github.com/rabbitmq/rabbitmq-server/commit/efc747d2dedc7876c5569e20ba63ddff556579d7))
 * Merge pull request #2106 from rabbitmq/rebalance-all-queues ([`2457648db`](https://github.com/rabbitmq/rabbitmq-server/commit/2457648dbdbe2cdf2f228309e7f41e884012b47c))
