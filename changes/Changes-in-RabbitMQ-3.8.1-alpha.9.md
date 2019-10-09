@@ -11,6 +11,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #2133 from rabbitmq/check-certificates ([`0cf93313d`](https://github.com/rabbitmq/rabbitmq-server/commit/0cf93313da3d41802177a0b5ffef5bf7e58d36ef))
 * Fix queue type split ([`80e820d0e`](https://github.com/rabbitmq/rabbitmq-server/commit/80e820d0e466f028a290eab96d6d7bdef3be4d6e))
 * Return number of queues per type ([`f8bc8e9e3`](https://github.com/rabbitmq/rabbitmq-server/commit/f8bc8e9e3c544eb909f731447dd3d15d99c98ddc))
 * README-for-packages: more doc links ([`c296afe0f`](https://github.com/rabbitmq/rabbitmq-server/commit/c296afe0f1e834df0e713958161d39bdeb7491cc))
@@ -128,6 +129,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #139 from rabbitmq/rabbitmq-stomp-138-x-queue-type-support ([`5a9aad1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5a9aad14859843e10a52ebaa6910a55017ecd6a5))
 * Update rabbitmq-components.mk ([`31ea0ba`](https://github.com/rabbitmq/rabbitmq-stomp/commit/31ea0ba84f9cdd0007d9e6dca98d1870d4a1d01c))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
@@ -265,6 +267,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #2133 from rabbitmq/check-certificates ([`0cf93313d`](https://github.com/rabbitmq/rabbitmq-server/commit/0cf93313da3d41802177a0b5ffef5bf7e58d36ef))
 * Fix queue type split ([`80e820d0e`](https://github.com/rabbitmq/rabbitmq-server/commit/80e820d0e466f028a290eab96d6d7bdef3be4d6e))
 * Return number of queues per type ([`f8bc8e9e3`](https://github.com/rabbitmq/rabbitmq-server/commit/f8bc8e9e3c544eb909f731447dd3d15d99c98ddc))
 * README-for-packages: more doc links ([`c296afe0f`](https://github.com/rabbitmq/rabbitmq-server/commit/c296afe0f1e834df0e713958161d39bdeb7491cc))
@@ -434,6 +437,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #139 from rabbitmq/rabbitmq-stomp-138-x-queue-type-support ([`5a9aad1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5a9aad14859843e10a52ebaa6910a55017ecd6a5))
 * Update rabbitmq-components.mk ([`31ea0ba`](https://github.com/rabbitmq/rabbitmq-stomp/commit/31ea0ba84f9cdd0007d9e6dca98d1870d4a1d01c))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
