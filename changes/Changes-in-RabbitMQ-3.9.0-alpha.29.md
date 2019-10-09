@@ -12,6 +12,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Clarify that the certificate commands are node-local ([`66185de33`](https://github.com/rabbitmq/rabbitmq-server/commit/66185de33eff9e4a14d8cb94c861eaeb9daca57d))
+* Doc: man pages for certificate commands ([`4390ec792`](https://github.com/rabbitmq/rabbitmq-server/commit/4390ec792102c34eff0fb3e86560d245562c8f39))
 * Format host atoms as strings ([`ef580fb60`](https://github.com/rabbitmq/rabbitmq-server/commit/ef580fb609740f0a4783c88370209f7e8707eb04))
 * Error handling improvements in rabbit_epmd_monitor:check_epmd/1 ([`bde2a47f1`](https://github.com/rabbitmq/rabbitmq-server/commit/bde2a47f150fefd4d8acac8b117358c6418cf7bf))
 * Minor README updates ([`bcc93dff5`](https://github.com/rabbitmq/rabbitmq-server/commit/bcc93dff559c11bac7df97ed402bd762582ddc49))
@@ -593,6 +595,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Clarify that the certificate commands are node-local ([`66185de33`](https://github.com/rabbitmq/rabbitmq-server/commit/66185de33eff9e4a14d8cb94c861eaeb9daca57d))
+* Doc: man pages for certificate commands ([`4390ec792`](https://github.com/rabbitmq/rabbitmq-server/commit/4390ec792102c34eff0fb3e86560d245562c8f39))
 * Format host atoms as strings ([`ef580fb60`](https://github.com/rabbitmq/rabbitmq-server/commit/ef580fb609740f0a4783c88370209f7e8707eb04))
 * Error handling improvements in rabbit_epmd_monitor:check_epmd/1 ([`bde2a47f1`](https://github.com/rabbitmq/rabbitmq-server/commit/bde2a47f150fefd4d8acac8b117358c6418cf7bf))
 * Minor README updates ([`bcc93dff5`](https://github.com/rabbitmq/rabbitmq-server/commit/bcc93dff559c11bac7df97ed402bd762582ddc49))
