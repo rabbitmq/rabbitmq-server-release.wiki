@@ -12,8 +12,14 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_feature_flags: define on_load/1 in non-test environments ([`2cbbcdbb4`](https://github.com/rabbitmq/rabbitmq-server/commit/2cbbcdbb48b5b8b87bb19bc0e08669987dc9f5d0))
+* More #2133-related wording changes ([`cd8233efa`](https://github.com/rabbitmq/rabbitmq-server/commit/cd8233efa5303968e564ea6cc0a11c07ec3f518c))
+* Improve on #2133 wording a bit ([`2c3143546`](https://github.com/rabbitmq/rabbitmq-server/commit/2c31435468f165b894fd03f38223e32b0ebba77e))
+* rabbit_feature_flags:on_load/1: EUnit test env compatibility ([`b165835f5`](https://github.com/rabbitmq/rabbitmq-server/commit/b165835f53635ba9d390ae359ef3247206e4e9af))
 * Clarify that the certificate commands are node-local ([`66185de33`](https://github.com/rabbitmq/rabbitmq-server/commit/66185de33eff9e4a14d8cb94c861eaeb9daca57d))
 * Doc: man pages for certificate commands ([`4390ec792`](https://github.com/rabbitmq/rabbitmq-server/commit/4390ec792102c34eff0fb3e86560d245562c8f39))
+* rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`fbdef3c51`](https://github.com/rabbitmq/rabbitmq-server/commit/fbdef3c51acbc8d221e734f9f29683ba38a01250))
+* rabbit_feature_flags: Improve comments around 3.7.x pre-feature-flags nodes ([`0332d2e30`](https://github.com/rabbitmq/rabbitmq-server/commit/0332d2e30bc2498ed81c4d65b399b183e2cfa96c))
 * Format host atoms as strings ([`ef580fb60`](https://github.com/rabbitmq/rabbitmq-server/commit/ef580fb609740f0a4783c88370209f7e8707eb04))
 * Error handling improvements in rabbit_epmd_monitor:check_epmd/1 ([`bde2a47f1`](https://github.com/rabbitmq/rabbitmq-server/commit/bde2a47f150fefd4d8acac8b117358c6418cf7bf))
 * Minor README updates ([`bcc93dff5`](https://github.com/rabbitmq/rabbitmq-server/commit/bcc93dff559c11bac7df97ed402bd762582ddc49))
@@ -597,8 +603,14 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_feature_flags: define on_load/1 in non-test environments ([`2cbbcdbb4`](https://github.com/rabbitmq/rabbitmq-server/commit/2cbbcdbb48b5b8b87bb19bc0e08669987dc9f5d0))
+* More #2133-related wording changes ([`cd8233efa`](https://github.com/rabbitmq/rabbitmq-server/commit/cd8233efa5303968e564ea6cc0a11c07ec3f518c))
+* Improve on #2133 wording a bit ([`2c3143546`](https://github.com/rabbitmq/rabbitmq-server/commit/2c31435468f165b894fd03f38223e32b0ebba77e))
+* rabbit_feature_flags:on_load/1: EUnit test env compatibility ([`b165835f5`](https://github.com/rabbitmq/rabbitmq-server/commit/b165835f53635ba9d390ae359ef3247206e4e9af))
 * Clarify that the certificate commands are node-local ([`66185de33`](https://github.com/rabbitmq/rabbitmq-server/commit/66185de33eff9e4a14d8cb94c861eaeb9daca57d))
 * Doc: man pages for certificate commands ([`4390ec792`](https://github.com/rabbitmq/rabbitmq-server/commit/4390ec792102c34eff0fb3e86560d245562c8f39))
+* rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`fbdef3c51`](https://github.com/rabbitmq/rabbitmq-server/commit/fbdef3c51acbc8d221e734f9f29683ba38a01250))
+* rabbit_feature_flags: Improve comments around 3.7.x pre-feature-flags nodes ([`0332d2e30`](https://github.com/rabbitmq/rabbitmq-server/commit/0332d2e30bc2498ed81c4d65b399b183e2cfa96c))
 * Format host atoms as strings ([`ef580fb60`](https://github.com/rabbitmq/rabbitmq-server/commit/ef580fb609740f0a4783c88370209f7e8707eb04))
 * Error handling improvements in rabbit_epmd_monitor:check_epmd/1 ([`bde2a47f1`](https://github.com/rabbitmq/rabbitmq-server/commit/bde2a47f150fefd4d8acac8b117358c6418cf7bf))
 * Minor README updates ([`bcc93dff5`](https://github.com/rabbitmq/rabbitmq-server/commit/bcc93dff559c11bac7df97ed402bd762582ddc49))
