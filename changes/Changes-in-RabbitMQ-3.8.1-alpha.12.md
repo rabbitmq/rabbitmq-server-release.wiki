@@ -151,6 +151,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* python_SUITE: Skip quorum queue test if they are unavailable ([`a32306a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a32306a2a631d4cada444d132145ff1e25fca648))
 * Update rabbitmq-components.mk ([`f26ebf6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f26ebf67cf6b1c0374e08513d4a9ed699b346306))
 * Merge pull request #139 from rabbitmq/rabbitmq-stomp-138-x-queue-type-support ([`5a9aad1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5a9aad14859843e10a52ebaa6910a55017ecd6a5))
 * Update rabbitmq-components.mk ([`31ea0ba`](https://github.com/rabbitmq/rabbitmq-stomp/commit/31ea0ba84f9cdd0007d9e6dca98d1870d4a1d01c))
@@ -450,6 +451,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* python_SUITE: Skip quorum queue test if they are unavailable ([`a32306a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a32306a2a631d4cada444d132145ff1e25fca648))
 * Update rabbitmq-components.mk ([`f26ebf6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f26ebf67cf6b1c0374e08513d4a9ed699b346306))
 * Merge pull request #139 from rabbitmq/rabbitmq-stomp-138-x-queue-type-support ([`5a9aad1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5a9aad14859843e10a52ebaa6910a55017ecd6a5))
 * Update rabbitmq-components.mk ([`31ea0ba`](https://github.com/rabbitmq/rabbitmq-stomp/commit/31ea0ba84f9cdd0007d9e6dca98d1870d4a1d01c))
