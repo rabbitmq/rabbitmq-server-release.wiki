@@ -201,6 +201,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* python_SUITE: Skip quorum queue test if they are unavailable ([`4ca1f52`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4ca1f523e4c18172ebf003e3dd3dcd9b1512468c))
 * Wait for a bit longer ([`74f4bf5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/74f4bf51a80d6450d0839131a8ebf17451aa6bb0))
 * Support x-queue-type argument ([`1161e27`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1161e2734eff18976788d5c4cc09df275b65af3c))
 * Remove use of dict: module ([`fb4b565`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fb4b56597fc92dc10c8684a4839c5f3b3a9652d5))
@@ -2812,6 +2813,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* python_SUITE: Skip quorum queue test if they are unavailable ([`4ca1f52`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4ca1f523e4c18172ebf003e3dd3dcd9b1512468c))
 * Wait for a bit longer ([`74f4bf5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/74f4bf51a80d6450d0839131a8ebf17451aa6bb0))
 * Support x-queue-type argument ([`1161e27`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1161e2734eff18976788d5c4cc09df275b65af3c))
 * Remove use of dict: module ([`fb4b565`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fb4b56597fc92dc10c8684a4839c5f3b3a9652d5))
