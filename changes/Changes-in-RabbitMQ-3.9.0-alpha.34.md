@@ -12,6 +12,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`152219052`](https://github.com/rabbitmq/rabbitmq-server/commit/152219052fd47a85c8bb4ab6e706915a31f72364))
 * rabbit_feature_flags: define on_load/1 in non-test environments ([`2cbbcdbb4`](https://github.com/rabbitmq/rabbitmq-server/commit/2cbbcdbb48b5b8b87bb19bc0e08669987dc9f5d0))
 * More #2133-related wording changes ([`cd8233efa`](https://github.com/rabbitmq/rabbitmq-server/commit/cd8233efa5303968e564ea6cc0a11c07ec3f518c))
 * Improve on #2133 wording a bit ([`2c3143546`](https://github.com/rabbitmq/rabbitmq-server/commit/2c31435468f165b894fd03f38223e32b0ebba77e))
@@ -604,6 +605,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`152219052`](https://github.com/rabbitmq/rabbitmq-server/commit/152219052fd47a85c8bb4ab6e706915a31f72364))
 * rabbit_feature_flags: define on_load/1 in non-test environments ([`2cbbcdbb4`](https://github.com/rabbitmq/rabbitmq-server/commit/2cbbcdbb48b5b8b87bb19bc0e08669987dc9f5d0))
 * More #2133-related wording changes ([`cd8233efa`](https://github.com/rabbitmq/rabbitmq-server/commit/cd8233efa5303968e564ea6cc0a11c07ec3f518c))
 * Improve on #2133 wording a bit ([`2c3143546`](https://github.com/rabbitmq/rabbitmq-server/commit/2c31435468f165b894fd03f38223e32b0ebba77e))
