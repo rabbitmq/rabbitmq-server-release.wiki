@@ -327,6 +327,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Use RabbitMQ 3.8 image on this branch ([`61fae54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/61fae548f4e6d8ba0367be902b2f844784bbd451))
+* beta.kubernetes.io/os is deprecated in favor of kubernetes.io/os ([`3c633a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3c633a74a61fe780a0756015138c298957bd4b55))
+* Bind rabbitmq statefulset to linux nodes to avoid Windows scheduling on kubernetes cluster includes linux nodes and windows nodes ([`bc647dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bc647dc6a2767a9ac3328a3f2c0f1c2fbda9fd63))
 * More annotations for the example manifest ([`08a7f3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08a7f3c9dc125176b10fb60eedfe18bbe46fafd3))
 * Refer to actual service name in example pods ([`28fc974`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/28fc974aeae8ad561cdaccf9779a4cf9125a2365))
 * Remove trailing spaces from example ([`bad5e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bad5e95620b779f287fe7d6c0337395af48c57b6))
@@ -4220,6 +4223,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Use RabbitMQ 3.8 image on this branch ([`61fae54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/61fae548f4e6d8ba0367be902b2f844784bbd451))
+* beta.kubernetes.io/os is deprecated in favor of kubernetes.io/os ([`3c633a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3c633a74a61fe780a0756015138c298957bd4b55))
+* Bind rabbitmq statefulset to linux nodes to avoid Windows scheduling on kubernetes cluster includes linux nodes and windows nodes ([`bc647dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bc647dc6a2767a9ac3328a3f2c0f1c2fbda9fd63))
 * More annotations for the example manifest ([`08a7f3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08a7f3c9dc125176b10fb60eedfe18bbe46fafd3))
 * Refer to actual service name in example pods ([`28fc974`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/28fc974aeae8ad561cdaccf9779a4cf9125a2365))
 * Remove trailing spaces from example ([`bad5e95`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bad5e95620b779f287fe7d6c0337395af48c57b6))
