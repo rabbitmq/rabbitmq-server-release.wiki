@@ -272,10 +272,10 @@ Commits since `v3.8.0`:
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.8.0`:
+Commits since `v3.8.1-beta.1`:
 
-* Update rabbitmq-components.mk ([`8ac68f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8ac68f961ed3dff1ffa7abacb813d5e19e77e081))
-* Update rabbitmq-components.mk ([`671dcdb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/671dcdb2fd443413293498a70c4f14275075f6f7))
+* Use RabbitMQ 3.8 image on this branch ([`986b4ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/986b4ffdc206794d95f69ca308f4d43366d698c8))
+* Merge branch 'wawa0210-master' ([`8b179cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8b179cb8aa19c98ecca62c7a365a30299ea1c263))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
@@ -575,6 +575,8 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Use RabbitMQ 3.8 image on this branch ([`986b4ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/986b4ffdc206794d95f69ca308f4d43366d698c8))
+* Merge branch 'wawa0210-master' ([`8b179cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8b179cb8aa19c98ecca62c7a365a30299ea1c263))
 * Update rabbitmq-components.mk ([`8ac68f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8ac68f961ed3dff1ffa7abacb813d5e19e77e081))
 * Update rabbitmq-components.mk ([`671dcdb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/671dcdb2fd443413293498a70c4f14275075f6f7))
 
