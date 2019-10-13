@@ -12,6 +12,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`a7f3dce5b`](https://github.com/rabbitmq/rabbitmq-server/commit/a7f3dce5b366d88b8f09470b2a897298c00aeeeb))
 * quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`152219052`](https://github.com/rabbitmq/rabbitmq-server/commit/152219052fd47a85c8bb4ab6e706915a31f72364))
 * rabbit_feature_flags: define on_load/1 in non-test environments ([`2cbbcdbb4`](https://github.com/rabbitmq/rabbitmq-server/commit/2cbbcdbb48b5b8b87bb19bc0e08669987dc9f5d0))
 * More #2133-related wording changes ([`cd8233efa`](https://github.com/rabbitmq/rabbitmq-server/commit/cd8233efa5303968e564ea6cc0a11c07ec3f518c))
@@ -608,6 +609,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`a7f3dce5b`](https://github.com/rabbitmq/rabbitmq-server/commit/a7f3dce5b366d88b8f09470b2a897298c00aeeeb))
 * quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`152219052`](https://github.com/rabbitmq/rabbitmq-server/commit/152219052fd47a85c8bb4ab6e706915a31f72364))
 * rabbit_feature_flags: define on_load/1 in non-test environments ([`2cbbcdbb4`](https://github.com/rabbitmq/rabbitmq-server/commit/2cbbcdbb48b5b8b87bb19bc0e08669987dc9f5d0))
 * More #2133-related wording changes ([`cd8233efa`](https://github.com/rabbitmq/rabbitmq-server/commit/cd8233efa5303968e564ea6cc0a11c07ec3f518c))
