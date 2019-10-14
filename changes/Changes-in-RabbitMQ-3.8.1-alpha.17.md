@@ -10,30 +10,10 @@ Commits since `v3.8.0`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.0`:
+Commits since `v3.8.1-beta.1`:
 
-* Update rabbitmq-components.mk ([`27a31c3cb`](https://github.com/rabbitmq/rabbitmq-server/commit/27a31c3cb0629cc6c786002ce7a4277186de808d))
-* rabbit_feature_flags: define on_load/1 in non-test environments References #2133. (cherry picked from commit 2cbbcdbb48b5b8b87bb19bc0e08669987dc9f5d0) ([`f1451b984`](https://github.com/rabbitmq/rabbitmq-server/commit/f1451b9847ab82b45fdaa1c5273f4092098a7485))
-* Revert "Revert "Merge branch 'prevent-rabbit_feature_flags-load-on-old-node'"" ([`b0e701b07`](https://github.com/rabbitmq/rabbitmq-server/commit/b0e701b07462ade72f1c6f0d12bf5ffb795661e2))
-* Revert "Merge branch 'prevent-rabbit_feature_flags-load-on-old-node'" ([`24f7493c2`](https://github.com/rabbitmq/rabbitmq-server/commit/24f7493c274efdcaf7ebcca95ae0fc29fb358667))
-* Revert "rabbit_feature_flags:on_load/1: EUnit test env compatibility" ([`0c5547717`](https://github.com/rabbitmq/rabbitmq-server/commit/0c554771709e8bf2b2ce8f6fa7f9faa0337ce4fc))
-* Revert "Improve on #2133 wording a bit" ([`95a2f31c3`](https://github.com/rabbitmq/rabbitmq-server/commit/95a2f31c389903e2f246504fd0134ed918b13224))
-* Revert "More #2133-related wording changes" ([`b1a0759f9`](https://github.com/rabbitmq/rabbitmq-server/commit/b1a0759f933b7269040ba78eabe42bd610705aa3))
-* More #2133-related wording changes ([`dd57fae0a`](https://github.com/rabbitmq/rabbitmq-server/commit/dd57fae0a3116e0bf2b44cbcc16d9e445035b07f))
-* Improve on #2133 wording a bit ([`041963cf6`](https://github.com/rabbitmq/rabbitmq-server/commit/041963cf6412ee082ec017e3b5ecec5be4a39f8d))
-* rabbit_feature_flags:on_load/1: EUnit test env compatibility ([`df49d1aa3`](https://github.com/rabbitmq/rabbitmq-server/commit/df49d1aa3033146d6dc71fdbc4777ae826fa3c31))
-* Merge branch 'prevent-rabbit_feature_flags-load-on-old-node' ([`5e05aa313`](https://github.com/rabbitmq/rabbitmq-server/commit/5e05aa31372f79b4184143de87bb78e3d406f9f8))
-* Merge pull request #2133 from rabbitmq/check-certificates ([`0cf93313d`](https://github.com/rabbitmq/rabbitmq-server/commit/0cf93313da3d41802177a0b5ffef5bf7e58d36ef))
-* Fix queue type split ([`80e820d0e`](https://github.com/rabbitmq/rabbitmq-server/commit/80e820d0e466f028a290eab96d6d7bdef3be4d6e))
-* Return number of queues per type ([`f8bc8e9e3`](https://github.com/rabbitmq/rabbitmq-server/commit/f8bc8e9e3c544eb909f731447dd3d15d99c98ddc))
-* README-for-packages: more doc links ([`c296afe0f`](https://github.com/rabbitmq/rabbitmq-server/commit/c296afe0f1e834df0e713958161d39bdeb7491cc))
-* Add scripts for newly introduced rabbitmq-upgrade ([`122a9e0bf`](https://github.com/rabbitmq/rabbitmq-server/commit/122a9e0bffe9a131837e20f7400aff925c076a9e))
-* Queue master balancing: log the "no-op" case at info level ([`efc747d2d`](https://github.com/rabbitmq/rabbitmq-server/commit/efc747d2dedc7876c5569e20ba63ddff556579d7))
-* Merge pull request #2106 from rabbitmq/rebalance-all-queues ([`2457648db`](https://github.com/rabbitmq/rabbitmq-server/commit/2457648dbdbe2cdf2f228309e7f41e884012b47c))
-* Merge pull request #2131 from rabbitmq/rabbitmq-server-2130 ([`c2d99fe23`](https://github.com/rabbitmq/rabbitmq-server/commit/c2d99fe23b5da6265a55b497340c2d366e19945a))
-* Update rabbitmq-components.mk ([`09baf6ae0`](https://github.com/rabbitmq/rabbitmq-server/commit/09baf6ae0af40d71ea626ba363fb9ae5be1df966))
-* Minor README updates ([`a028faf45`](https://github.com/rabbitmq/rabbitmq-server/commit/a028faf452cf3ae123a9d646d083f8b8197b9d9a))
-* README-for-packages: update for 3.8 ([`e2d107066`](https://github.com/rabbitmq/rabbitmq-server/commit/e2d107066a8d88bd17a4acb885d2f0df582a5cc6))
+* rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`384c170aa`](https://github.com/rabbitmq/rabbitmq-server/commit/384c170aa0af869b1e127527a62b8b77544ae32e))
+* quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`cfc033d86`](https://github.com/rabbitmq/rabbitmq-server/commit/cfc033d860bb15bdcb2971a554285dbdb1a5f34b))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
@@ -65,10 +45,9 @@ Commits since `v3.8.0`:
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
-Commits since `v3.8.0`:
+Commits since `v3.8.1-beta.1`:
 
-* Update rabbitmq-components.mk ([`aec6047`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/aec6047632309e00072a1d2fd535351e13b28b20))
-* Update rabbitmq-components.mk ([`5d4a6d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5d4a6d2df707bc8f1ac019dc7159c61646617b57))
+* Merge pull request #114 from rabbitmq/lrb-warn-settings ([`71c6ff5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/71c6ff50fc4fd3ec2d4b57d442a1ce8a897e2086))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
@@ -313,6 +292,8 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`384c170aa`](https://github.com/rabbitmq/rabbitmq-server/commit/384c170aa0af869b1e127527a62b8b77544ae32e))
+* quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`cfc033d86`](https://github.com/rabbitmq/rabbitmq-server/commit/cfc033d860bb15bdcb2971a554285dbdb1a5f34b))
 * Update rabbitmq-components.mk ([`27a31c3cb`](https://github.com/rabbitmq/rabbitmq-server/commit/27a31c3cb0629cc6c786002ce7a4277186de808d))
 * rabbit_feature_flags: define on_load/1 in non-test environments References #2133. (cherry picked from commit 2cbbcdbb48b5b8b87bb19bc0e08669987dc9f5d0) ([`f1451b984`](https://github.com/rabbitmq/rabbitmq-server/commit/f1451b9847ab82b45fdaa1c5273f4092098a7485))
 * Revert "Revert "Merge branch 'prevent-rabbit_feature_flags-load-on-old-node'"" ([`b0e701b07`](https://github.com/rabbitmq/rabbitmq-server/commit/b0e701b07462ade72f1c6f0d12bf5ffb795661e2))
@@ -368,6 +349,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #114 from rabbitmq/lrb-warn-settings ([`71c6ff5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/71c6ff50fc4fd3ec2d4b57d442a1ce8a897e2086))
 * Update rabbitmq-components.mk ([`aec6047`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/aec6047632309e00072a1d2fd535351e13b28b20))
 * Update rabbitmq-components.mk ([`5d4a6d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5d4a6d2df707bc8f1ac019dc7159c61646617b57))
 
