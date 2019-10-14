@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.20-beta.1
+# Changes since RabbitMQ 3.7.19
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
@@ -6,11 +6,23 @@ Commits since `v3.7.20-beta.1`:
 
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`6e78c8ba7`](https://github.com/rabbitmq/rabbitmq-server/commit/6e78c8ba729675e9d6c61c2b5107f993bd2e355c))
 
+## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
+
+Commits since `v3.7.20-beta.1`:
+
+* Merge pull request #114 from rabbitmq/lrb-warn-settings ([`6a95600`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6a9560000e676ced23933c4bf4474ef5b9845698))
+
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
 Commits since `v3.7.20-beta.1`:
 
 * Merge branch 'wawa0210-master' ([`8946eea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8946eea6957dfdb9f797eed22e0b6f840b76e433))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.19`:
+
+* Add package changelog entries for 3.7.20-beta.1 ([`fbc5f18`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fbc5f183c54ac2dee923e2c1f6f3411d06bca768))
 
 # Changes since RabbitMQ 3.7.19
 
@@ -31,6 +43,12 @@ Commits since `v3.7.19`:
 * Merge branch 'prevent-rabbit_feature_flags-load-on-old-node' ([`16cedfc3c`](https://github.com/rabbitmq/rabbitmq-server/commit/16cedfc3cc06ed94bf9a30f4e4905a6cdbecabf8))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`0a7efdfad`](https://github.com/rabbitmq/rabbitmq-server/commit/0a7efdfadb5989aa4f552f669b3ccfd82caea9d1))
 * Merge pull request #2131 from rabbitmq/rabbitmq-server-2130 ([`0be002e7d`](https://github.com/rabbitmq/rabbitmq-server/commit/0be002e7de40b67009d5d8d0631a636d6458c47e))
+
+## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
+
+Commits since `v3.7.19`:
+
+* Merge pull request #114 from rabbitmq/lrb-warn-settings ([`6a95600`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6a9560000e676ced23933c4bf4474ef5b9845698))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
