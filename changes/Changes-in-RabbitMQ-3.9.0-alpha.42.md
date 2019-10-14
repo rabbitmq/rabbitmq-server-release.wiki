@@ -247,6 +247,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Add screenshots used for RabbitMQ-Overview on grafana.com ([`395f7f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/395f7f08c655638cfade97330466a67eb2c08e05))
+* Add descriptions to Grafana dashboards ([`df9974a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/df9974a84889317506456e2e96a3aaae46b9cf77))
 * Add screenshots used for Erlang-Distributions-Compare on grafana.com ([`8c59155`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8c5915589a54671e7110f7df1d7d23d4ec4736ec))
 * Rename vm to host, fix CPU expressions ([`1a72f1b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1a72f1bcf2a695db8d0af8d6e66199e9ee0912b1))
 * Finish Erlang-Distributions-Compare GRafana dashboard ([`1d294ad`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1d294ad87f7fd06f902ecc82735e01965f048972))
@@ -3490,6 +3492,8 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Add screenshots used for RabbitMQ-Overview on grafana.com ([`395f7f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/395f7f08c655638cfade97330466a67eb2c08e05))
+* Add descriptions to Grafana dashboards ([`df9974a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/df9974a84889317506456e2e96a3aaae46b9cf77))
 * Add screenshots used for Erlang-Distributions-Compare on grafana.com ([`8c59155`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8c5915589a54671e7110f7df1d7d23d4ec4736ec))
 * Rename vm to host, fix CPU expressions ([`1a72f1b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1a72f1bcf2a695db8d0af8d6e66199e9ee0912b1))
 * Finish Erlang-Distributions-Compare GRafana dashboard ([`1d294ad`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1d294ad87f7fd06f902ecc82735e01965f048972))
