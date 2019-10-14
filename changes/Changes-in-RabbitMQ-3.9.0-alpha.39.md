@@ -247,6 +247,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Finish Erlang-Distributions-Compare GRafana dashboard ([`1d294ad`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1d294ad87f7fd06f902ecc82735e01965f048972))
 * Make Erlang-Distribution-Compare dashboard 15"-friendly ([`547879f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/547879ff685fe314ff40b248670f784a85c6b173))
 * Set all datasources to null, simplify dashboard tags ([`956db42`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/956db42d44fe81a724c21addbd21c5898ef2cef6))
 * Fix a couple more inconsistencies in Erlang-Distributions-Compare ([`fe8088c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe8088ccbadc70a48f7720a21531d595cf39adc7))
@@ -3487,6 +3488,7 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Finish Erlang-Distributions-Compare GRafana dashboard ([`1d294ad`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1d294ad87f7fd06f902ecc82735e01965f048972))
 * Make Erlang-Distribution-Compare dashboard 15"-friendly ([`547879f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/547879ff685fe314ff40b248670f784a85c6b173))
 * Set all datasources to null, simplify dashboard tags ([`956db42`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/956db42d44fe81a724c21addbd21c5898ef2cef6))
 * Fix a couple more inconsistencies in Erlang-Distributions-Compare ([`fe8088c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe8088ccbadc70a48f7720a21531d595cf39adc7))
