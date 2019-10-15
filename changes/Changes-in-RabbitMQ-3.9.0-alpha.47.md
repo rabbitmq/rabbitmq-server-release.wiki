@@ -341,6 +341,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* automount service account API token ([`99346d6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99346d616310f0c0e67d9a5c6e2d530cc2827073))
 * Use RabbitMQ 3.8 image on this branch ([`61fae54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/61fae548f4e6d8ba0367be902b2f844784bbd451))
 * beta.kubernetes.io/os is deprecated in favor of kubernetes.io/os ([`3c633a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3c633a74a61fe780a0756015138c298957bd4b55))
 * Bind rabbitmq statefulset to linux nodes to avoid Windows scheduling on kubernetes cluster includes linux nodes and windows nodes ([`bc647dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bc647dc6a2767a9ac3328a3f2c0f1c2fbda9fd63))
@@ -4251,6 +4252,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* automount service account API token ([`99346d6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99346d616310f0c0e67d9a5c6e2d530cc2827073))
 * Use RabbitMQ 3.8 image on this branch ([`61fae54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/61fae548f4e6d8ba0367be902b2f844784bbd451))
 * beta.kubernetes.io/os is deprecated in favor of kubernetes.io/os ([`3c633a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3c633a74a61fe780a0756015138c298957bd4b55))
 * Bind rabbitmq statefulset to linux nodes to avoid Windows scheduling on kubernetes cluster includes linux nodes and windows nodes ([`bc647dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bc647dc6a2767a9ac3328a3f2c0f1c2fbda9fd63))
