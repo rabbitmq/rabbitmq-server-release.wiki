@@ -12,6 +12,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Ignore queue master location ([`a629eefa9`](https://github.com/rabbitmq/rabbitmq-server/commit/a629eefa9b514ebb30b2fece56d9d4d81fded6bc))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`a7f3dce5b`](https://github.com/rabbitmq/rabbitmq-server/commit/a7f3dce5b366d88b8f09470b2a897298c00aeeeb))
 * quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`152219052`](https://github.com/rabbitmq/rabbitmq-server/commit/152219052fd47a85c8bb4ab6e706915a31f72364))
 * rabbit_feature_flags: define on_load/1 in non-test environments ([`2cbbcdbb4`](https://github.com/rabbitmq/rabbitmq-server/commit/2cbbcdbb48b5b8b87bb19bc0e08669987dc9f5d0))
@@ -193,6 +194,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Ignore queue master locator ([`c95e4fb`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c95e4fbb09da67840aef5caee9a0d7a1241862a8))
 * Update rabbitmq-components.mk ([`d35b984`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d35b98409cbacad35f514b84de6cbfb8959c72f5))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
@@ -620,6 +622,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Ignore queue master location ([`a629eefa9`](https://github.com/rabbitmq/rabbitmq-server/commit/a629eefa9b514ebb30b2fece56d9d4d81fded6bc))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`a7f3dce5b`](https://github.com/rabbitmq/rabbitmq-server/commit/a7f3dce5b366d88b8f09470b2a897298c00aeeeb))
 * quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`152219052`](https://github.com/rabbitmq/rabbitmq-server/commit/152219052fd47a85c8bb4ab6e706915a31f72364))
 * rabbit_feature_flags: define on_load/1 in non-test environments ([`2cbbcdbb4`](https://github.com/rabbitmq/rabbitmq-server/commit/2cbbcdbb48b5b8b87bb19bc0e08669987dc9f5d0))
@@ -2685,6 +2688,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Ignore queue master locator ([`c95e4fb`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c95e4fbb09da67840aef5caee9a0d7a1241862a8))
 * Update rabbitmq-components.mk ([`d35b984`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d35b98409cbacad35f514b84de6cbfb8959c72f5))
 * Update rabbitmq-components.mk ([`33f3e35`](https://github.com/rabbitmq/rabbitmq-sharding/commit/33f3e35d4a53dac705a2a5411e5f56f9fc5830af))
 * Use rabbit_vhost:list_names/0 ([`af4c900`](https://github.com/rabbitmq/rabbitmq-sharding/commit/af4c900470722ca170e767673deafe6f1fe3be97))
