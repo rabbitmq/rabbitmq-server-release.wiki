@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.0
+# Changes since RabbitMQ 3.8.1-beta.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -12,6 +12,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.1-beta.1`:
 
+* Merge pull request #2139 from rabbitmq/ignore-queue-master-locator ([`62e5daab7`](https://github.com/rabbitmq/rabbitmq-server/commit/62e5daab71690c3d8fa681b626b64a367aadf440))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`384c170aa`](https://github.com/rabbitmq/rabbitmq-server/commit/384c170aa0af869b1e127527a62b8b77544ae32e))
 * quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`cfc033d86`](https://github.com/rabbitmq/rabbitmq-server/commit/cfc033d860bb15bdcb2971a554285dbdb1a5f34b))
 
@@ -114,10 +115,9 @@ Commits since `v3.8.0`:
 
 ## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
 
-Commits since `v3.8.0`:
+Commits since `v3.8.1-beta.1`:
 
-* Update rabbitmq-components.mk ([`7dca5c8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7dca5c8df0b4d2bb4c69390b522cfbccef164a1c))
-* Update rabbitmq-components.mk ([`5b3bb8e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5b3bb8e3709e3506f5cffd73d78e02ffdcc750dc))
+* Merge pull request #35 from rabbitmq/ignore-queue-master-locator ([`7b1fcc7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7b1fcc79420d323aa6fce595212be355bc0bbe36))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
@@ -270,14 +270,6 @@ Commits since `v3.8.0`:
 * Update rabbitmq-components.mk ([`4bc3ec2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4bc3ec2b92d0c08aa1a3fde5c0e0bdf823c75a05))
 * Update rabbitmq-components.mk ([`4e097b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4e097b973ecbd625ebee441f1765a6c222767676))
 
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.0`:
-
-* Add package changelog entries for 3.8.1-beta.1 ([`631ef0d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/631ef0d5e056731a766bab7cc4f9c7002ffc7af5))
-* Update rabbitmq-components.mk ([`6e3c043`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6e3c043f55b8cd612fdad3ea19d2990d0c1b8156))
-* Update rabbitmq-components.mk ([`a27ad81`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a27ad8135683ba69f80edb6be511ab04e14f82c3))
-
 # Changes since RabbitMQ 3.8.0
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -292,6 +284,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #2139 from rabbitmq/ignore-queue-master-locator ([`62e5daab7`](https://github.com/rabbitmq/rabbitmq-server/commit/62e5daab71690c3d8fa681b626b64a367aadf440))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`384c170aa`](https://github.com/rabbitmq/rabbitmq-server/commit/384c170aa0af869b1e127527a62b8b77544ae32e))
 * quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`cfc033d86`](https://github.com/rabbitmq/rabbitmq-server/commit/cfc033d860bb15bdcb2971a554285dbdb1a5f34b))
 * Update rabbitmq-components.mk ([`27a31c3cb`](https://github.com/rabbitmq/rabbitmq-server/commit/27a31c3cb0629cc6c786002ce7a4277186de808d))
@@ -420,6 +413,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #35 from rabbitmq/ignore-queue-master-locator ([`7b1fcc7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7b1fcc79420d323aa6fce595212be355bc0bbe36))
 * Update rabbitmq-components.mk ([`7dca5c8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7dca5c8df0b4d2bb4c69390b522cfbccef164a1c))
 * Update rabbitmq-components.mk ([`5b3bb8e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5b3bb8e3709e3506f5cffd73d78e02ffdcc750dc))
 
