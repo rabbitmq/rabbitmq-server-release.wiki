@@ -253,6 +253,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.1-beta.1`:
 
+* Merge pull request #54 from barryib/automount-sa-api-token ([`9d3a8eb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9d3a8ebb91e63d5ef99cefd2e4a4183b284283ac))
 * Use RabbitMQ 3.8 image on this branch ([`986b4ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/986b4ffdc206794d95f69ca308f4d43366d698c8))
 * Merge branch 'wawa0210-master' ([`8b179cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8b179cb8aa19c98ecca62c7a365a30299ea1c263))
 
@@ -551,6 +552,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #54 from barryib/automount-sa-api-token ([`9d3a8eb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9d3a8ebb91e63d5ef99cefd2e4a4183b284283ac))
 * Use RabbitMQ 3.8 image on this branch ([`986b4ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/986b4ffdc206794d95f69ca308f4d43366d698c8))
 * Merge branch 'wawa0210-master' ([`8b179cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8b179cb8aa19c98ecca62c7a365a30299ea1c263))
 * Update rabbitmq-components.mk ([`8ac68f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8ac68f961ed3dff1ffa7abacb813d5e19e77e081))
