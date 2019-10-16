@@ -252,6 +252,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Accept content type parameters such as text/plain;version=0.0.4 ([`d639c80`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d639c807d4b7767bfe28e78d9e89b4560160b829))
 * Allow multi RabbitMQ cluster selection when comparing Erlang Distribution ([`ecf5c70`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ecf5c70f0a1c2c4cf5138d4c184e68dd1163bc35))
 * Add screenshots used for RabbitMQ-Overview on grafana.com ([`395f7f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/395f7f08c655638cfade97330466a67eb2c08e05))
 * Add descriptions to Grafana dashboards ([`df9974a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/df9974a84889317506456e2e96a3aaae46b9cf77))
@@ -3504,6 +3505,7 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Accept content type parameters such as text/plain;version=0.0.4 ([`d639c80`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d639c807d4b7767bfe28e78d9e89b4560160b829))
 * Allow multi RabbitMQ cluster selection when comparing Erlang Distribution ([`ecf5c70`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ecf5c70f0a1c2c4cf5138d4c184e68dd1163bc35))
 * Add screenshots used for RabbitMQ-Overview on grafana.com ([`395f7f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/395f7f08c655638cfade97330466a67eb2c08e05))
 * Add descriptions to Grafana dashboards ([`df9974a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/df9974a84889317506456e2e96a3aaae46b9cf77))
