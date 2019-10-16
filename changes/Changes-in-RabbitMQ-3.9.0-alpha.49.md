@@ -194,6 +194,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Mention queue master locator problem fixed in 3.8.1 ([`877b715`](https://github.com/rabbitmq/rabbitmq-sharding/commit/877b71522cf9144ca329ddf3b5a574944f138445))
 * Ignore queue master locator ([`c95e4fb`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c95e4fbb09da67840aef5caee9a0d7a1241862a8))
 * Update rabbitmq-components.mk ([`d35b984`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d35b98409cbacad35f514b84de6cbfb8959c72f5))
 
@@ -2690,6 +2691,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Mention queue master locator problem fixed in 3.8.1 ([`877b715`](https://github.com/rabbitmq/rabbitmq-sharding/commit/877b71522cf9144ca329ddf3b5a574944f138445))
 * Ignore queue master locator ([`c95e4fb`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c95e4fbb09da67840aef5caee9a0d7a1241862a8))
 * Update rabbitmq-components.mk ([`d35b984`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d35b98409cbacad35f514b84de6cbfb8959c72f5))
 * Update rabbitmq-components.mk ([`33f3e35`](https://github.com/rabbitmq/rabbitmq-sharding/commit/33f3e35d4a53dac705a2a5411e5f56f9fc5830af))
