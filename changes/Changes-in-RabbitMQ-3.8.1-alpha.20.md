@@ -167,10 +167,9 @@ Commits since `v3.8.0`:
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
-Commits since `v3.8.0`:
+Commits since `v3.8.1-beta.1`:
 
-* Update rabbitmq-components.mk ([`ab712fb`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ab712fb06b005b72c65622beedfe698befa48bac))
-* Update rabbitmq-components.mk ([`1605b4e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1605b4ed97792183c4218bf351c61e2d4d19ee09))
+* Accept content type parameters such as text/plain;version=0.0.4 ([`e7ca115`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e7ca11599e6ec7aa3e41000e12645577e3c43781))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
@@ -468,6 +467,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Accept content type parameters such as text/plain;version=0.0.4 ([`e7ca115`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e7ca11599e6ec7aa3e41000e12645577e3c43781))
 * Update rabbitmq-components.mk ([`ab712fb`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ab712fb06b005b72c65622beedfe698befa48bac))
 * Update rabbitmq-components.mk ([`1605b4e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1605b4ed97792183c4218bf351c61e2d4d19ee09))
 
