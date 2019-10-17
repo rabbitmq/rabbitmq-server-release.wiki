@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.19
+# Changes since RabbitMQ 3.7.20-rc.1
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
@@ -18,12 +18,6 @@ Commits since `v3.7.20-beta.1`:
 
 * Merge pull request #54 from barryib/automount-sa-api-token ([`9b90ab1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b90ab135db858f43901eb3886285bfcfea5a916))
 * Merge branch 'wawa0210-master' ([`8946eea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8946eea6957dfdb9f797eed22e0b6f840b76e433))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.19`:
-
-* Add package changelog entries for 3.7.20-beta.1 ([`fbc5f18`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fbc5f183c54ac2dee923e2c1f6f3411d06bca768))
 
 # Changes since RabbitMQ 3.7.19
 
@@ -62,4 +56,5 @@ Commits since `v3.7.19`:
 
 Commits since `v3.7.19`:
 
+* Add package changelog entries for 3.7.20-rc.1 ([`b56cb7b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b56cb7bcec822bc0efb64811bbca4070e9b306a5))
 * Add package changelog entries for 3.7.20-beta.1 ([`fbc5f18`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fbc5f183c54ac2dee923e2c1f6f3411d06bca768))
