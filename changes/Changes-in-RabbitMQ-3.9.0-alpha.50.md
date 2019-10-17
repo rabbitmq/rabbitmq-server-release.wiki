@@ -12,9 +12,11 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Revert "Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics" ([`57ff7b309`](https://github.com/rabbitmq/rabbitmq-server/commit/57ff7b30929e094de17a72b000e18f7e6cf00baa))
 * Ignore queue master location ([`a629eefa9`](https://github.com/rabbitmq/rabbitmq-server/commit/a629eefa9b514ebb30b2fece56d9d4d81fded6bc))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`a7f3dce5b`](https://github.com/rabbitmq/rabbitmq-server/commit/a7f3dce5b366d88b8f09470b2a897298c00aeeeb))
 * quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`152219052`](https://github.com/rabbitmq/rabbitmq-server/commit/152219052fd47a85c8bb4ab6e706915a31f72364))
+* Update core metrics with down state ([`3c655b221`](https://github.com/rabbitmq/rabbitmq-server/commit/3c655b221a486ad04b730af0edc7093327cee2ca))
 * rabbit_feature_flags: define on_load/1 in non-test environments ([`2cbbcdbb4`](https://github.com/rabbitmq/rabbitmq-server/commit/2cbbcdbb48b5b8b87bb19bc0e08669987dc9f5d0))
 * More #2133-related wording changes ([`cd8233efa`](https://github.com/rabbitmq/rabbitmq-server/commit/cd8233efa5303968e564ea6cc0a11c07ec3f518c))
 * Improve on #2133 wording a bit ([`2c3143546`](https://github.com/rabbitmq/rabbitmq-server/commit/2c31435468f165b894fd03f38223e32b0ebba77e))
@@ -253,6 +255,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Limit memory & disk units to 2 decimals on RabbitMQ Overview ([`81d0f76`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/81d0f76dbd68a95de93d157ccd8c9c4d5ef76765))
 * Accept content type parameters such as text/plain;version=0.0.4 ([`d639c80`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d639c807d4b7767bfe28e78d9e89b4560160b829))
 * Allow multi RabbitMQ cluster selection when comparing Erlang Distribution ([`ecf5c70`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ecf5c70f0a1c2c4cf5138d4c184e68dd1163bc35))
 * Add screenshots used for RabbitMQ-Overview on grafana.com ([`395f7f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/395f7f08c655638cfade97330466a67eb2c08e05))
@@ -625,9 +628,11 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Revert "Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics" ([`57ff7b309`](https://github.com/rabbitmq/rabbitmq-server/commit/57ff7b30929e094de17a72b000e18f7e6cf00baa))
 * Ignore queue master location ([`a629eefa9`](https://github.com/rabbitmq/rabbitmq-server/commit/a629eefa9b514ebb30b2fece56d9d4d81fded6bc))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`a7f3dce5b`](https://github.com/rabbitmq/rabbitmq-server/commit/a7f3dce5b366d88b8f09470b2a897298c00aeeeb))
 * quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`152219052`](https://github.com/rabbitmq/rabbitmq-server/commit/152219052fd47a85c8bb4ab6e706915a31f72364))
+* Update core metrics with down state ([`3c655b221`](https://github.com/rabbitmq/rabbitmq-server/commit/3c655b221a486ad04b730af0edc7093327cee2ca))
 * rabbit_feature_flags: define on_load/1 in non-test environments ([`2cbbcdbb4`](https://github.com/rabbitmq/rabbitmq-server/commit/2cbbcdbb48b5b8b87bb19bc0e08669987dc9f5d0))
 * More #2133-related wording changes ([`cd8233efa`](https://github.com/rabbitmq/rabbitmq-server/commit/cd8233efa5303968e564ea6cc0a11c07ec3f518c))
 * Improve on #2133 wording a bit ([`2c3143546`](https://github.com/rabbitmq/rabbitmq-server/commit/2c31435468f165b894fd03f38223e32b0ebba77e))
@@ -3507,6 +3512,7 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Limit memory & disk units to 2 decimals on RabbitMQ Overview ([`81d0f76`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/81d0f76dbd68a95de93d157ccd8c9c4d5ef76765))
 * Accept content type parameters such as text/plain;version=0.0.4 ([`d639c80`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d639c807d4b7767bfe28e78d9e89b4560160b829))
 * Allow multi RabbitMQ cluster selection when comparing Erlang Distribution ([`ecf5c70`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ecf5c70f0a1c2c4cf5138d4c184e68dd1163bc35))
 * Add screenshots used for RabbitMQ-Overview on grafana.com ([`395f7f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/395f7f08c655638cfade97330466a67eb2c08e05))
