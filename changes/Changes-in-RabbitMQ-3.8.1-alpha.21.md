@@ -12,6 +12,8 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.1-beta.1`:
 
+* Revert "Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics" ([`b2a6c28a6`](https://github.com/rabbitmq/rabbitmq-server/commit/b2a6c28a6f1c843ad2866f172c5f41aca4df1c90))
+* Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics ([`68647e36b`](https://github.com/rabbitmq/rabbitmq-server/commit/68647e36be44b9134a987f06006d2b595a4f490e))
 * Merge pull request #2139 from rabbitmq/ignore-queue-master-locator ([`62e5daab7`](https://github.com/rabbitmq/rabbitmq-server/commit/62e5daab71690c3d8fa681b626b64a367aadf440))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`384c170aa`](https://github.com/rabbitmq/rabbitmq-server/commit/384c170aa0af869b1e127527a62b8b77544ae32e))
 * quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`cfc033d86`](https://github.com/rabbitmq/rabbitmq-server/commit/cfc033d860bb15bdcb2971a554285dbdb1a5f34b))
@@ -290,6 +292,8 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Revert "Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics" ([`b2a6c28a6`](https://github.com/rabbitmq/rabbitmq-server/commit/b2a6c28a6f1c843ad2866f172c5f41aca4df1c90))
+* Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics ([`68647e36b`](https://github.com/rabbitmq/rabbitmq-server/commit/68647e36be44b9134a987f06006d2b595a4f490e))
 * Merge pull request #2139 from rabbitmq/ignore-queue-master-locator ([`62e5daab7`](https://github.com/rabbitmq/rabbitmq-server/commit/62e5daab71690c3d8fa681b626b64a367aadf440))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`384c170aa`](https://github.com/rabbitmq/rabbitmq-server/commit/384c170aa0af869b1e127527a62b8b77544ae32e))
 * quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`cfc033d86`](https://github.com/rabbitmq/rabbitmq-server/commit/cfc033d860bb15bdcb2971a554285dbdb1a5f34b))
