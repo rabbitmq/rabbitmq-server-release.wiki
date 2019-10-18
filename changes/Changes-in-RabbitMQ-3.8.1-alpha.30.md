@@ -161,12 +161,9 @@ Commits since `v3.8.0`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.8.0`:
+Commits since `v3.8.1-beta.1`:
 
-* Update rabbitmq-components.mk ([`1ef3d6b9`](https://github.com/rabbitmq/rabbitmq-management/commit/1ef3d6b993988dc28ff800fafe9e8233ae852587))
-* Update rabbitmq-components.mk ([`9d382de2`](https://github.com/rabbitmq/rabbitmq-management/commit/9d382de25f2e9b3ae3b9a746c41c2f4e2a95da0b))
-* Merge pull request #742 from rabbitmq/rabbitmq-management-741 ([`9c248bed`](https://github.com/rabbitmq/rabbitmq-management/commit/9c248bed252b20f1522b3b35cac645d6856e4a20))
-* Merge pull request #740 from rabbitmq/rabbitmq-management-739 ([`c2ed846a`](https://github.com/rabbitmq/rabbitmq-management/commit/c2ed846a76799e2288aa5b0e1e9542fea7670895))
+* Travis CI: test on Ubuntu Bionic ([`8406fd19`](https://github.com/rabbitmq/rabbitmq-management/commit/8406fd190cbcabd7bce38587c22d59d46b223fc7))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
@@ -468,6 +465,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Travis CI: test on Ubuntu Bionic ([`8406fd19`](https://github.com/rabbitmq/rabbitmq-management/commit/8406fd190cbcabd7bce38587c22d59d46b223fc7))
 * Update rabbitmq-components.mk ([`1ef3d6b9`](https://github.com/rabbitmq/rabbitmq-management/commit/1ef3d6b993988dc28ff800fafe9e8233ae852587))
 * Update rabbitmq-components.mk ([`9d382de2`](https://github.com/rabbitmq/rabbitmq-management/commit/9d382de25f2e9b3ae3b9a746c41c2f4e2a95da0b))
 * Merge pull request #742 from rabbitmq/rabbitmq-management-741 ([`9c248bed`](https://github.com/rabbitmq/rabbitmq-management/commit/9c248bed252b20f1522b3b35cac645d6856e4a20))
