@@ -196,10 +196,9 @@ Commits since `v3.8.0`:
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
-Commits since `v3.8.0`:
+Commits since `v3.8.1-beta.1`:
 
-* Update rabbitmq-components.mk ([`22ba83f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/22ba83f83387058485fb911f612e58dadfbe29b0))
-* Update rabbitmq-components.mk ([`b3cc0cc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b3cc0cc2d7fc86ce76b96abac96a959e9a276549))
+* Merge pull request #32 from rabbitmq/rabbitmq-tracing-31 ([`f8311c5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f8311c578eaf46da4e3c55c5320963c2271baa6d))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
@@ -506,6 +505,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #32 from rabbitmq/rabbitmq-tracing-31 ([`f8311c5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f8311c578eaf46da4e3c55c5320963c2271baa6d))
 * Update rabbitmq-components.mk ([`22ba83f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/22ba83f83387058485fb911f612e58dadfbe29b0))
 * Update rabbitmq-components.mk ([`b3cc0cc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b3cc0cc2d7fc86ce76b96abac96a959e9a276549))
 
