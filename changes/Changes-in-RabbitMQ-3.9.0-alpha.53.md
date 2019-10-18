@@ -12,6 +12,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Handle infinity timeout when awaiting boot finish ([`b182de2aa`](https://github.com/rabbitmq/rabbitmq-server/commit/b182de2aabd65231753e9636a6ed3ba532633496))
 * Revert "Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics" ([`57ff7b309`](https://github.com/rabbitmq/rabbitmq-server/commit/57ff7b30929e094de17a72b000e18f7e6cf00baa))
 * Ignore queue master location ([`a629eefa9`](https://github.com/rabbitmq/rabbitmq-server/commit/a629eefa9b514ebb30b2fece56d9d4d81fded6bc))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`a7f3dce5b`](https://github.com/rabbitmq/rabbitmq-server/commit/a7f3dce5b366d88b8f09470b2a897298c00aeeeb))
@@ -240,6 +241,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: test on Ubuntu Bionic ([`b9dfd133`](https://github.com/rabbitmq/rabbitmq-management/commit/b9dfd1339b4745a4151445a82b6fc45e36812fa2))
 * is_classic should return true if x-queue-type not present ([`898c1215`](https://github.com/rabbitmq/rabbitmq-management/commit/898c1215d78e3ef2fc3b3ac0ca6325be91a95d10))
 * Ensure all data is read for multipart data ([`3780bff2`](https://github.com/rabbitmq/rabbitmq-management/commit/3780bff2f41c89e1c9d7366300eb8a33f8b3b217))
 * Add test that fails for rabbitmq-management#739 ([`fa5730f1`](https://github.com/rabbitmq/rabbitmq-management/commit/fa5730f1a846e26d69c5573bd76cddf676cc60dd))
@@ -297,6 +299,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Catch error when getting trace file info ([`8509fbd`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8509fbdf60287d887acb5c9b2ce214b993022506))
 * Update rabbitmq-components.mk ([`e0b99f2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e0b99f29656ba729ba1067f9c4daf8d7a0a327d8))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
@@ -333,12 +336,15 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Use distribution name of "bionic" here ([`bebe089`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bebe08949969c2faff4573ebd3c50574cf1802b2))
+* Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`83815b0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/83815b08c93fc022091c780b527e4185fd0195da))
 * Update rabbitmq-components.mk ([`ae7ad9d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ae7ad9d47e9171edaf02c0561c386052f7bdf45d))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`eb5cf4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/eb5cf4a9e563d38d6303520c6c0e20c4197096f8))
 * Update rabbitmq-components.mk ([`b7605af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b7605af1907acc28e810f20525f256e73162084b))
 * Update README.md ([`6285e7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6285e7ac0706513b46cfddbc1bd3ebe6322ea5a4))
 
@@ -346,6 +352,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: test on Ubuntu Bionic ([`fc8aeae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fc8aeaec82c8cba3532a90a28c5e99f48ad71672))
 * automount service account API token ([`99346d6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99346d616310f0c0e67d9a5c6e2d530cc2827073))
 * Use RabbitMQ 3.8 image on this branch ([`61fae54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/61fae548f4e6d8ba0367be902b2f844784bbd451))
 * beta.kubernetes.io/os is deprecated in favor of kubernetes.io/os ([`3c633a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3c633a74a61fe780a0756015138c298957bd4b55))
@@ -360,6 +367,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Use distribution name of "bionic" here ([`966d58a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/966d58a838c661137e780a23d1556016f92ba2bc))
+* Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`fa978c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fa978c3d69a35cac1176c91c5f05f1f8a7be7762))
 * Update rabbitmq-components.mk ([`fc175c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fc175c0a377a7757227d42a87718857fc6156af6))
 * Update README.md ([`d64a7d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d64a7d710583140e3340189771d335099ed8f905))
 
@@ -367,6 +376,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Use distribution name of "bionic" here ([`9870d44`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9870d443eeab82544f9d6fef75be4accca2ad70d))
+* Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`46512f7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/46512f75e994b81b800ac2f30ebd9c3fcd1b5f1d))
 * Update rabbitmq-components.mk ([`0147293`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/01472931b064ddaf9092f8904fcc5026a51a2044))
 * Update README.md ([`739aac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/739aac7aa970bb0738d5dd29f96c7ba1ba139e99))
 
@@ -628,6 +639,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Handle infinity timeout when awaiting boot finish ([`b182de2aa`](https://github.com/rabbitmq/rabbitmq-server/commit/b182de2aabd65231753e9636a6ed3ba532633496))
 * Revert "Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics" ([`57ff7b309`](https://github.com/rabbitmq/rabbitmq-server/commit/57ff7b30929e094de17a72b000e18f7e6cf00baa))
 * Ignore queue master location ([`a629eefa9`](https://github.com/rabbitmq/rabbitmq-server/commit/a629eefa9b514ebb30b2fece56d9d4d81fded6bc))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`a7f3dce5b`](https://github.com/rabbitmq/rabbitmq-server/commit/a7f3dce5b366d88b8f09470b2a897298c00aeeeb))
@@ -3169,6 +3181,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Travis CI: test on Ubuntu Bionic ([`b9dfd133`](https://github.com/rabbitmq/rabbitmq-management/commit/b9dfd1339b4745a4151445a82b6fc45e36812fa2))
 * is_classic should return true if x-queue-type not present ([`898c1215`](https://github.com/rabbitmq/rabbitmq-management/commit/898c1215d78e3ef2fc3b3ac0ca6325be91a95d10))
 * Ensure all data is read for multipart data ([`3780bff2`](https://github.com/rabbitmq/rabbitmq-management/commit/3780bff2f41c89e1c9d7366300eb8a33f8b3b217))
 * Add test that fails for rabbitmq-management#739 ([`fa5730f1`](https://github.com/rabbitmq/rabbitmq-management/commit/fa5730f1a846e26d69c5573bd76cddf676cc60dd))
@@ -3727,6 +3740,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Catch error when getting trace file info ([`8509fbd`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8509fbdf60287d887acb5c9b2ce214b993022506))
 * Update rabbitmq-components.mk ([`e0b99f2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e0b99f29656ba729ba1067f9c4daf8d7a0a327d8))
 * Update rabbitmq-components.mk ([`aa861c6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/aa861c63194cd15b521c26b3a92854e095bd5259))
 * Update erlang.mk ([`4efccc5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4efccc5f5e92f000241568f509dbf1e891c21e75))
@@ -4131,6 +4145,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use distribution name of "bionic" here ([`bebe089`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bebe08949969c2faff4573ebd3c50574cf1802b2))
+* Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`83815b0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/83815b08c93fc022091c780b527e4185fd0195da))
 * Update rabbitmq-components.mk ([`ae7ad9d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ae7ad9d47e9171edaf02c0561c386052f7bdf45d))
 * Update rabbitmq-components.mk ([`c4a797c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c4a797c7d2019d4e24d5d607d367c7c5131bf1bd))
 * Update erlang.mk ([`7d4c71f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7d4c71f2a60cdd170bd3c4b81b6ad826aad99605))
@@ -4191,6 +4207,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`eb5cf4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/eb5cf4a9e563d38d6303520c6c0e20c4197096f8))
 * Update rabbitmq-components.mk ([`b7605af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b7605af1907acc28e810f20525f256e73162084b))
 * Update README.md ([`6285e7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6285e7ac0706513b46cfddbc1bd3ebe6322ea5a4))
 * Update rabbitmq-components.mk ([`34865ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/34865acfbc2fccb2e1d1296e5b2b0829cb140331))
@@ -4262,6 +4279,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: test on Ubuntu Bionic ([`fc8aeae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fc8aeaec82c8cba3532a90a28c5e99f48ad71672))
 * automount service account API token ([`99346d6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99346d616310f0c0e67d9a5c6e2d530cc2827073))
 * Use RabbitMQ 3.8 image on this branch ([`61fae54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/61fae548f4e6d8ba0367be902b2f844784bbd451))
 * beta.kubernetes.io/os is deprecated in favor of kubernetes.io/os ([`3c633a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3c633a74a61fe780a0756015138c298957bd4b55))
@@ -4356,6 +4374,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use distribution name of "bionic" here ([`966d58a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/966d58a838c661137e780a23d1556016f92ba2bc))
+* Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`fa978c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fa978c3d69a35cac1176c91c5f05f1f8a7be7762))
 * Update rabbitmq-components.mk ([`fc175c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fc175c0a377a7757227d42a87718857fc6156af6))
 * Update README.md ([`d64a7d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d64a7d710583140e3340189771d335099ed8f905))
 * Update rabbitmq-components.mk ([`0418032`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/04180322a2f193e17e2310b3ca0a275199fde9be))
@@ -4431,6 +4451,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use distribution name of "bionic" here ([`9870d44`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9870d443eeab82544f9d6fef75be4accca2ad70d))
+* Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`46512f7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/46512f75e994b81b800ac2f30ebd9c3fcd1b5f1d))
 * Update rabbitmq-components.mk ([`0147293`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/01472931b064ddaf9092f8904fcc5026a51a2044))
 * Update README.md ([`739aac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/739aac7aa970bb0738d5dd29f96c7ba1ba139e99))
 * Update rabbitmq-components.mk ([`6d18320`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6d18320dbe85805099112c71b0555964f38fc659))
