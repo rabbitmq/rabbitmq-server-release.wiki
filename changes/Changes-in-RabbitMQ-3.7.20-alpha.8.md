@@ -2,9 +2,9 @@
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.20-beta.1`:
+Commits since `v3.7.20-rc.1`:
 
-* rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`6e78c8ba7`](https://github.com/rabbitmq/rabbitmq-server/commit/6e78c8ba729675e9d6c61c2b5107f993bd2e355c))
+* Merge pull request #2144 from rabbitmq/await_boot_finish_avoid_infinity_division ([`2e632e1cd`](https://github.com/rabbitmq/rabbitmq-server/commit/2e632e1cdc7cd713080288435e022293b3d96584))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
@@ -31,6 +31,7 @@ Commits since `v3.7.20-beta.1`:
 
 Commits since `v3.7.19`:
 
+* Merge pull request #2144 from rabbitmq/await_boot_finish_avoid_infinity_division ([`2e632e1cd`](https://github.com/rabbitmq/rabbitmq-server/commit/2e632e1cdc7cd713080288435e022293b3d96584))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`6e78c8ba7`](https://github.com/rabbitmq/rabbitmq-server/commit/6e78c8ba729675e9d6c61c2b5107f993bd2e355c))
 * rabbit_feature_flags: define on_load/1 in non-test environments ([`831d9e9cb`](https://github.com/rabbitmq/rabbitmq-server/commit/831d9e9cbbcb90055166dd79e330c316b7c5cfd7))
 * Revert "Revert "Merge branch 'prevent-rabbit_feature_flags-load-on-old-node'"" ([`336dfd505`](https://github.com/rabbitmq/rabbitmq-server/commit/336dfd505f78f17ad5b6e272236a6d0ac1b87c94))
