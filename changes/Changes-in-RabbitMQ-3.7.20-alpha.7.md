@@ -12,6 +12,12 @@ Commits since `v3.7.20-beta.1`:
 
 * Merge pull request #114 from rabbitmq/lrb-warn-settings ([`6a95600`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6a9560000e676ced23933c4bf4474ef5b9845698))
 
+## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
+
+Commits since `v3.7.20-rc.1`:
+
+* Merge pull request #32 from rabbitmq/rabbitmq-tracing-31 ([`e577282`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e5772822957c2c636b63ba484afdfd8d64063335))
+
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
 Commits since `v3.7.20-beta.1`:
@@ -44,6 +50,12 @@ Commits since `v3.7.19`:
 Commits since `v3.7.19`:
 
 * Merge pull request #114 from rabbitmq/lrb-warn-settings ([`6a95600`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6a9560000e676ced23933c4bf4474ef5b9845698))
+
+## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
+
+Commits since `v3.7.19`:
+
+* Merge pull request #32 from rabbitmq/rabbitmq-tracing-31 ([`e577282`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e5772822957c2c636b63ba484afdfd8d64063335))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
