@@ -257,6 +257,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Bump Erlang/OTP & RabbitMQ versions to latest ([`d79216f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d79216fba084f69310e3a647496625023808959f))
 * Bump Prometheus & Grafana versions to latest stable ([`ed40a26`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ed40a260de1a0c23be9506cb8408c42ca08fc7a4))
 * Rename RabbitMQ-Raft to RabbitMQ-Quorum-Queues-Raft ([`272a8c0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/272a8c0d0e633a69abe5a8687a1458d51529d742))
 * Display RabbitMQ & Erlang/OTP version on RabbitMQ-Overview dashboard ([`b5de702`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b5de702965b9d0869fdc217f5924e5f39815b03c))
@@ -3529,6 +3530,7 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Bump Erlang/OTP & RabbitMQ versions to latest ([`d79216f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d79216fba084f69310e3a647496625023808959f))
 * Bump Prometheus & Grafana versions to latest stable ([`ed40a26`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ed40a260de1a0c23be9506cb8408c42ca08fc7a4))
 * Rename RabbitMQ-Raft to RabbitMQ-Quorum-Queues-Raft ([`272a8c0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/272a8c0d0e633a69abe5a8687a1458d51529d742))
 * Display RabbitMQ & Erlang/OTP version on RabbitMQ-Overview dashboard ([`b5de702`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b5de702965b9d0869fdc217f5924e5f39815b03c))
