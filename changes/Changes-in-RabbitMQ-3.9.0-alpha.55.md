@@ -257,6 +257,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Bump Prometheus & Grafana versions to latest stable ([`ed40a26`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ed40a260de1a0c23be9506cb8408c42ca08fc7a4))
+* Rename RabbitMQ-Raft to RabbitMQ-Quorum-Queues-Raft ([`272a8c0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/272a8c0d0e633a69abe5a8687a1458d51529d742))
+* Display RabbitMQ & Erlang/OTP version on RabbitMQ-Overview dashboard ([`b5de702`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b5de702965b9d0869fdc217f5924e5f39815b03c))
+* Do not limit max CPU utilisation to 100% ([`6401a93`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6401a93b2f925e413f046fc705affb9b08e8fc72))
 * Limit memory & disk units to 2 decimals on RabbitMQ Overview ([`81d0f76`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/81d0f76dbd68a95de93d157ccd8c9c4d5ef76765))
 * Accept content type parameters such as text/plain;version=0.0.4 ([`d639c80`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d639c807d4b7767bfe28e78d9e89b4560160b829))
 * Allow multi RabbitMQ cluster selection when comparing Erlang Distribution ([`ecf5c70`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ecf5c70f0a1c2c4cf5138d4c184e68dd1163bc35))
@@ -3525,6 +3529,10 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Bump Prometheus & Grafana versions to latest stable ([`ed40a26`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ed40a260de1a0c23be9506cb8408c42ca08fc7a4))
+* Rename RabbitMQ-Raft to RabbitMQ-Quorum-Queues-Raft ([`272a8c0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/272a8c0d0e633a69abe5a8687a1458d51529d742))
+* Display RabbitMQ & Erlang/OTP version on RabbitMQ-Overview dashboard ([`b5de702`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b5de702965b9d0869fdc217f5924e5f39815b03c))
+* Do not limit max CPU utilisation to 100% ([`6401a93`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6401a93b2f925e413f046fc705affb9b08e8fc72))
 * Limit memory & disk units to 2 decimals on RabbitMQ Overview ([`81d0f76`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/81d0f76dbd68a95de93d157ccd8c9c4d5ef76765))
 * Accept content type parameters such as text/plain;version=0.0.4 ([`d639c80`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d639c807d4b7767bfe28e78d9e89b4560160b829))
 * Allow multi RabbitMQ cluster selection when comparing Erlang Distribution ([`ecf5c70`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ecf5c70f0a1c2c4cf5138d4c184e68dd1163bc35))
