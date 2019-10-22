@@ -13,6 +13,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Typos ([`1df9805b4`](https://github.com/rabbitmq/rabbitmq-server/commit/1df9805b4ad1d6ce50c812485d85baa6c946cdf0))
+* Wording ([`4eff13c96`](https://github.com/rabbitmq/rabbitmq-server/commit/4eff13c961ba033c686b84fe8c914fef0376a446))
 * Make test more resilient to timing changes ([`64f970566`](https://github.com/rabbitmq/rabbitmq-server/commit/64f9705667a2712841a066722299b3bfa7eaa7a9))
 * Handle infinity timeout when awaiting boot finish ([`b182de2aa`](https://github.com/rabbitmq/rabbitmq-server/commit/b182de2aabd65231753e9636a6ed3ba532633496))
 * Update core metrics with down state ([`c37f81ef3`](https://github.com/rabbitmq/rabbitmq-server/commit/c37f81ef351c65e056e8c14a95e209a55dc75ed2))
@@ -168,6 +170,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* (c) year ([`b55d6ef`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b55d6ef583859564fa1cb952fa7693df53404325))
 * Modernize Java test suite ([`0d11d2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d11d2dcd29553a114db93be2b4aa5e914269448))
 * Remove two unnecessary class variables ([`84a0622`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84a06228f692a58726b788e21158170b06d007f9))
 * Ensure each test has a meaningful client id ([`b3339c5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b3339c5e6e54cea0b53ae2bd2d006131134f2fed))
@@ -651,6 +654,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Typos ([`1df9805b4`](https://github.com/rabbitmq/rabbitmq-server/commit/1df9805b4ad1d6ce50c812485d85baa6c946cdf0))
+* Wording ([`4eff13c96`](https://github.com/rabbitmq/rabbitmq-server/commit/4eff13c961ba033c686b84fe8c914fef0376a446))
 * Make test more resilient to timing changes ([`64f970566`](https://github.com/rabbitmq/rabbitmq-server/commit/64f9705667a2712841a066722299b3bfa7eaa7a9))
 * Handle infinity timeout when awaiting boot finish ([`b182de2aa`](https://github.com/rabbitmq/rabbitmq-server/commit/b182de2aabd65231753e9636a6ed3ba532633496))
 * Update core metrics with down state ([`c37f81ef3`](https://github.com/rabbitmq/rabbitmq-server/commit/c37f81ef351c65e056e8c14a95e209a55dc75ed2))
@@ -2455,6 +2460,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* (c) year ([`b55d6ef`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b55d6ef583859564fa1cb952fa7693df53404325))
 * Modernize Java test suite ([`0d11d2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d11d2dcd29553a114db93be2b4aa5e914269448))
 * Remove two unnecessary class variables ([`84a0622`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84a06228f692a58726b788e21158170b06d007f9))
 * Ensure each test has a meaningful client id ([`b3339c5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b3339c5e6e54cea0b53ae2bd2d006131134f2fed))
