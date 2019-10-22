@@ -239,6 +239,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.1-beta.1`:
 
+* Make it possible for config entries to not have an env variable ([`a772596`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a7725967c53c75a5c154fcd26e91fb4f798cc543))
 * Use distribution name of "bionic" here ([`3ec68d9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3ec68d98de708f42a12f6e5ff262dfbf8077a081))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`8f5ca7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8f5ca7c67555941bb007bf05943fe846af905d0b))
 
@@ -274,6 +275,7 @@ Commits since `v3.8.1-beta.1`:
 
 Commits since `v3.8.1-beta.1`:
 
+* RPM: New targets to build RHEL8 packages ([`789939d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/789939d5c50eaf000b0a90372bcc0f774f906733))
 * Install a new CLI, `rabbitmq-upgrade` ([`122d5f2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/122d5f2896f65ba803ca0d79660caa6bb43ab59c))
 
 # Changes since RabbitMQ 3.8.0
@@ -556,6 +558,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Make it possible for config entries to not have an env variable ([`a772596`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a7725967c53c75a5c154fcd26e91fb4f798cc543))
 * Use distribution name of "bionic" here ([`3ec68d9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3ec68d98de708f42a12f6e5ff262dfbf8077a081))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`8f5ca7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8f5ca7c67555941bb007bf05943fe846af905d0b))
 * Update rabbitmq-components.mk ([`c458ead`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c458ead6c1dcfe25a38245ff577ee8a984df3f1c))
@@ -601,6 +604,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* RPM: New targets to build RHEL8 packages ([`789939d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/789939d5c50eaf000b0a90372bcc0f774f906733))
 * Install a new CLI, `rabbitmq-upgrade` ([`122d5f2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/122d5f2896f65ba803ca0d79660caa6bb43ab59c))
 * Add package changelog entries for 3.8.1-beta.1 ([`631ef0d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/631ef0d5e056731a766bab7cc4f9c7002ffc7af5))
 * Update rabbitmq-components.mk ([`6e3c043`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6e3c043f55b8cd612fdad3ea19d2990d0c1b8156))
