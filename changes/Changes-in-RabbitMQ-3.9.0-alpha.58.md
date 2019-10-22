@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* add forgotten ldap type ([`50fa79e`](https://github.com/rabbitmq/rabbitmq-common/commit/50fa79e8998e8ae4d51ca22d0577bf2e52aea335))
 * Make license line in startup banner more specific ([`7cf0233`](https://github.com/rabbitmq/rabbitmq-common/commit/7cf02338b0936ce04da33fb6509d278c9f86e88c))
 * rabbitmq-run.mk: Fix generated rabbitmq-server configuration ([`f9c4102`](https://github.com/rabbitmq/rabbitmq-common/commit/f9c4102218a4f10a39e1ca2ab9cb01dc35cb2881))
 * Change Ra dep back to git master ([`1a5dcfa`](https://github.com/rabbitmq/rabbitmq-common/commit/1a5dcfaf288ce3d8194a0ac90c6a72a5bdd588dc))
@@ -12,10 +13,14 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Make test more resilient to timing changes ([`64f970566`](https://github.com/rabbitmq/rabbitmq-server/commit/64f9705667a2712841a066722299b3bfa7eaa7a9))
 * Handle infinity timeout when awaiting boot finish ([`b182de2aa`](https://github.com/rabbitmq/rabbitmq-server/commit/b182de2aabd65231753e9636a6ed3ba532633496))
+* Update core metrics with down state ([`c37f81ef3`](https://github.com/rabbitmq/rabbitmq-server/commit/c37f81ef351c65e056e8c14a95e209a55dc75ed2))
+* rabbit_fifo: Optimise peak memory use ([`d48cff405`](https://github.com/rabbitmq/rabbitmq-server/commit/d48cff40509e6cd19bb75aad82a88a2a0b95453e))
 * Revert "Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics" ([`57ff7b309`](https://github.com/rabbitmq/rabbitmq-server/commit/57ff7b30929e094de17a72b000e18f7e6cf00baa))
 * Ignore queue master location ([`a629eefa9`](https://github.com/rabbitmq/rabbitmq-server/commit/a629eefa9b514ebb30b2fece56d9d4d81fded6bc))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`a7f3dce5b`](https://github.com/rabbitmq/rabbitmq-server/commit/a7f3dce5b366d88b8f09470b2a897298c00aeeeb))
+* Optimise QQ memory use ([`851244f0f`](https://github.com/rabbitmq/rabbitmq-server/commit/851244f0fb6d4e264b660da340447914f459265a))
 * quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`152219052`](https://github.com/rabbitmq/rabbitmq-server/commit/152219052fd47a85c8bb4ab6e706915a31f72364))
 * Update core metrics with down state ([`3c655b221`](https://github.com/rabbitmq/rabbitmq-server/commit/3c655b221a486ad04b730af0edc7093327cee2ca))
 * rabbit_feature_flags: define on_load/1 in non-test environments ([`2cbbcdbb4`](https://github.com/rabbitmq/rabbitmq-server/commit/2cbbcdbb48b5b8b87bb19bc0e08669987dc9f5d0))
@@ -402,6 +407,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* add forgotten ldap type ([`50fa79e`](https://github.com/rabbitmq/rabbitmq-common/commit/50fa79e8998e8ae4d51ca22d0577bf2e52aea335))
 * Make license line in startup banner more specific ([`7cf0233`](https://github.com/rabbitmq/rabbitmq-common/commit/7cf02338b0936ce04da33fb6509d278c9f86e88c))
 * rabbitmq-run.mk: Fix generated rabbitmq-server configuration ([`f9c4102`](https://github.com/rabbitmq/rabbitmq-common/commit/f9c4102218a4f10a39e1ca2ab9cb01dc35cb2881))
 * Change Ra dep back to git master ([`1a5dcfa`](https://github.com/rabbitmq/rabbitmq-common/commit/1a5dcfaf288ce3d8194a0ac90c6a72a5bdd588dc))
@@ -645,10 +651,14 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Make test more resilient to timing changes ([`64f970566`](https://github.com/rabbitmq/rabbitmq-server/commit/64f9705667a2712841a066722299b3bfa7eaa7a9))
 * Handle infinity timeout when awaiting boot finish ([`b182de2aa`](https://github.com/rabbitmq/rabbitmq-server/commit/b182de2aabd65231753e9636a6ed3ba532633496))
+* Update core metrics with down state ([`c37f81ef3`](https://github.com/rabbitmq/rabbitmq-server/commit/c37f81ef351c65e056e8c14a95e209a55dc75ed2))
+* rabbit_fifo: Optimise peak memory use ([`d48cff405`](https://github.com/rabbitmq/rabbitmq-server/commit/d48cff40509e6cd19bb75aad82a88a2a0b95453e))
 * Revert "Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics" ([`57ff7b309`](https://github.com/rabbitmq/rabbitmq-server/commit/57ff7b30929e094de17a72b000e18f7e6cf00baa))
 * Ignore queue master location ([`a629eefa9`](https://github.com/rabbitmq/rabbitmq-server/commit/a629eefa9b514ebb30b2fece56d9d4d81fded6bc))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`a7f3dce5b`](https://github.com/rabbitmq/rabbitmq-server/commit/a7f3dce5b366d88b8f09470b2a897298c00aeeeb))
+* Optimise QQ memory use ([`851244f0f`](https://github.com/rabbitmq/rabbitmq-server/commit/851244f0fb6d4e264b660da340447914f459265a))
 * quorum_queue_SUITE: Use rabbit_ct_broker_helpers:stop_node/2 ([`152219052`](https://github.com/rabbitmq/rabbitmq-server/commit/152219052fd47a85c8bb4ab6e706915a31f72364))
 * Update core metrics with down state ([`3c655b221`](https://github.com/rabbitmq/rabbitmq-server/commit/3c655b221a486ad04b730af0edc7093327cee2ca))
 * rabbit_feature_flags: define on_load/1 in non-test environments ([`2cbbcdbb4`](https://github.com/rabbitmq/rabbitmq-server/commit/2cbbcdbb48b5b8b87bb19bc0e08669987dc9f5d0))
