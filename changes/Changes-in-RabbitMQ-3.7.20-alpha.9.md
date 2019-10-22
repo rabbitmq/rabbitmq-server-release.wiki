@@ -1,4 +1,10 @@
-# Changes since RabbitMQ 3.7.20-rc.1
+# Changes since RabbitMQ 3.7.20-beta.1
+
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.20-rc.1`:
+
+* Merge pull request #338 from Haster2004/little-fix add forgotten ldap type (cherry picked from commit f983eb2292e8d0141219f14543ac17b63fa469f2) ([`fe67d98`](https://github.com/rabbitmq/rabbitmq-common/commit/fe67d981c2c393b053c9df6b7f6523c8f484e4d0))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
@@ -25,7 +31,19 @@ Commits since `v3.7.20-beta.1`:
 * Merge pull request #54 from barryib/automount-sa-api-token ([`9b90ab1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b90ab135db858f43901eb3886285bfcfea5a916))
 * Merge branch 'wawa0210-master' ([`8946eea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8946eea6957dfdb9f797eed22e0b6f840b76e433))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.20-beta.1`:
+
+* Add package changelog entries for 3.7.20-rc.1 ([`b56cb7b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b56cb7bcec822bc0efb64811bbca4070e9b306a5))
+
 # Changes since RabbitMQ 3.7.19
+
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.19`:
+
+* Merge pull request #338 from Haster2004/little-fix add forgotten ldap type (cherry picked from commit f983eb2292e8d0141219f14543ac17b63fa469f2) ([`fe67d98`](https://github.com/rabbitmq/rabbitmq-common/commit/fe67d981c2c393b053c9df6b7f6523c8f484e4d0))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
