@@ -2,16 +2,19 @@
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.8.0`:
+Commits since `v3.8.1-beta.1`:
 
-* Update Ra to 1.0.2 ([`9bdfdb3`](https://github.com/rabbitmq/rabbitmq-common/commit/9bdfdb3215cf88e315f98d0d7dd6cd896cde4358))
-* Make license line in startup banner more specific ([`8180841`](https://github.com/rabbitmq/rabbitmq-common/commit/818084199b91e44e02a24d11eec7cc30af2be19e))
-* update ra dependency to 1.0.1 ([`25063f6`](https://github.com/rabbitmq/rabbitmq-common/commit/25063f6eecb78f4a4314344346b781dd9fa7d7f0))
+* Merge pull request #338 from Haster2004/little-fix ([`a720398`](https://github.com/rabbitmq/rabbitmq-common/commit/a720398d94642e3ba338fee3fc7a2f8d69ad3434))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.1-beta.1`:
 
+* Typos ([`230f60626`](https://github.com/rabbitmq/rabbitmq-server/commit/230f606262a09b1a36da41803e578336e0dcb4b6))
+* Wording ([`a2f828e10`](https://github.com/rabbitmq/rabbitmq-server/commit/a2f828e105cd4b880d6fa843638f9d58d52f1288))
+* Merge pull request #2145 from rabbitmq/head-timestamp-test ([`cadbc76af`](https://github.com/rabbitmq/rabbitmq-server/commit/cadbc76af7337a1d8b3143f4f091fa692936c37b))
+* Merge pull request #2138 from rabbitmq/optimise-qq-memory-use ([`797f173f5`](https://github.com/rabbitmq/rabbitmq-server/commit/797f173f5fb779bc5b2130fb842f491f5a286ed3))
+* Merge pull request #2143 from rabbitmq/mark-down-queue-core-metrics ([`a96770dfc`](https://github.com/rabbitmq/rabbitmq-server/commit/a96770dfcef97ca17be42613bf8f74776a79014f))
 * Merge pull request #2144 from rabbitmq/await_boot_finish_avoid_infinity_division ([`287b446f4`](https://github.com/rabbitmq/rabbitmq-server/commit/287b446f44a4af6dbb10846ab265f37b0ca3946e))
 * Revert "Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics" ([`b2a6c28a6`](https://github.com/rabbitmq/rabbitmq-server/commit/b2a6c28a6f1c843ad2866f172c5f41aca4df1c90))
 * Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics ([`68647e36b`](https://github.com/rabbitmq/rabbitmq-server/commit/68647e36be44b9134a987f06006d2b595a4f490e))
@@ -97,10 +100,9 @@ Commits since `v3.8.0`:
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.8.0`:
+Commits since `v3.8.1-beta.1`:
 
-* Update rabbitmq-components.mk ([`e54a4e9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e54a4e9e48bc9325274a883be1a699d01e819ed9))
-* Update rabbitmq-components.mk ([`bf6f175`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bf6f1759702cd83555f9b10bd788be93e4a2a142))
+* (c) year ([`5002121`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/50021216c49a0598e34ce33ece2e17bd1295aca5))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
@@ -280,6 +282,7 @@ Commits since `v3.8.1-beta.1`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #338 from Haster2004/little-fix ([`a720398`](https://github.com/rabbitmq/rabbitmq-common/commit/a720398d94642e3ba338fee3fc7a2f8d69ad3434))
 * Update Ra to 1.0.2 ([`9bdfdb3`](https://github.com/rabbitmq/rabbitmq-common/commit/9bdfdb3215cf88e315f98d0d7dd6cd896cde4358))
 * Make license line in startup banner more specific ([`8180841`](https://github.com/rabbitmq/rabbitmq-common/commit/818084199b91e44e02a24d11eec7cc30af2be19e))
 * update ra dependency to 1.0.1 ([`25063f6`](https://github.com/rabbitmq/rabbitmq-common/commit/25063f6eecb78f4a4314344346b781dd9fa7d7f0))
@@ -288,6 +291,11 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Typos ([`230f60626`](https://github.com/rabbitmq/rabbitmq-server/commit/230f606262a09b1a36da41803e578336e0dcb4b6))
+* Wording ([`a2f828e10`](https://github.com/rabbitmq/rabbitmq-server/commit/a2f828e105cd4b880d6fa843638f9d58d52f1288))
+* Merge pull request #2145 from rabbitmq/head-timestamp-test ([`cadbc76af`](https://github.com/rabbitmq/rabbitmq-server/commit/cadbc76af7337a1d8b3143f4f091fa692936c37b))
+* Merge pull request #2138 from rabbitmq/optimise-qq-memory-use ([`797f173f5`](https://github.com/rabbitmq/rabbitmq-server/commit/797f173f5fb779bc5b2130fb842f491f5a286ed3))
+* Merge pull request #2143 from rabbitmq/mark-down-queue-core-metrics ([`a96770dfc`](https://github.com/rabbitmq/rabbitmq-server/commit/a96770dfcef97ca17be42613bf8f74776a79014f))
 * Merge pull request #2144 from rabbitmq/await_boot_finish_avoid_infinity_division ([`287b446f4`](https://github.com/rabbitmq/rabbitmq-server/commit/287b446f44a4af6dbb10846ab265f37b0ca3946e))
 * Revert "Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics" ([`b2a6c28a6`](https://github.com/rabbitmq/rabbitmq-server/commit/b2a6c28a6f1c843ad2866f172c5f41aca4df1c90))
 * Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics ([`68647e36b`](https://github.com/rabbitmq/rabbitmq-server/commit/68647e36be44b9134a987f06006d2b595a4f490e))
@@ -399,6 +407,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* (c) year ([`5002121`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/50021216c49a0598e34ce33ece2e17bd1295aca5))
 * Update rabbitmq-components.mk ([`e54a4e9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e54a4e9e48bc9325274a883be1a699d01e819ed9))
 * Update rabbitmq-components.mk ([`bf6f175`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bf6f1759702cd83555f9b10bd788be93e4a2a142))
 
