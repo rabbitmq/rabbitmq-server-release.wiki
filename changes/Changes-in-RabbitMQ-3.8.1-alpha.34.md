@@ -239,6 +239,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.1-beta.1`:
 
+* Merge pull request #11 from rabbitmq/rabbitmq-peer-discovery-k8s-55 ([`744a312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/744a31297182679ba991c4352a290bc104961c55))
 * Make it possible for config entries to not have an env variable ([`a772596`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a7725967c53c75a5c154fcd26e91fb4f798cc543))
 * Use distribution name of "bionic" here ([`3ec68d9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3ec68d98de708f42a12f6e5ff262dfbf8077a081))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`8f5ca7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8f5ca7c67555941bb007bf05943fe846af905d0b))
@@ -262,6 +263,7 @@ Commits since `v3.8.1-beta.1`:
 
 Commits since `v3.8.1-beta.1`:
 
+* Merge pull request #35 from rabbitmq/rabbitmq-peer-discovery-consul-34 ([`eb5f691`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/eb5f691f9afca9dfefe340378dd8c080f63a8283))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`ab0a8e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ab0a8e63b39f952f054fef2a4cc260955854b088))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
@@ -558,6 +560,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #11 from rabbitmq/rabbitmq-peer-discovery-k8s-55 ([`744a312`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/744a31297182679ba991c4352a290bc104961c55))
 * Make it possible for config entries to not have an env variable ([`a772596`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a7725967c53c75a5c154fcd26e91fb4f798cc543))
 * Use distribution name of "bionic" here ([`3ec68d9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3ec68d98de708f42a12f6e5ff262dfbf8077a081))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`8f5ca7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8f5ca7c67555941bb007bf05943fe846af905d0b))
@@ -587,6 +590,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #35 from rabbitmq/rabbitmq-peer-discovery-consul-34 ([`eb5f691`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/eb5f691f9afca9dfefe340378dd8c080f63a8283))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`ab0a8e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ab0a8e63b39f952f054fef2a4cc260955854b088))
 * Update rabbitmq-components.mk ([`ca125a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ca125a7483f988e27fed5c045de355fb2f9184f5))
 * Update rabbitmq-components.mk ([`39b6cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/39b6cf3949a12442e7d1ecc2b9acd6c8195e82b4))
