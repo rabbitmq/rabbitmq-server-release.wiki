@@ -350,6 +350,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Make it possible for config entries to not have an env variable ([`6cd232c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6cd232c9f0db8bd79c7c217bf89995a4933253cd))
 * Use distribution name of "bionic" here ([`bebe089`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bebe08949969c2faff4573ebd3c50574cf1802b2))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`83815b0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/83815b08c93fc022091c780b527e4185fd0195da))
 * Update rabbitmq-components.mk ([`ae7ad9d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ae7ad9d47e9171edaf02c0561c386052f7bdf45d))
@@ -399,6 +400,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* RPM: New targets to build RHEL8 packages ([`9148053`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9148053c80b91e186e42cbfd03830467ecc195d2))
 * Remove rabbitmq.config.example from packages ([`49f7ea6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/49f7ea60c764a9f4976b952a34b6412e97c26999))
 * Install a new CLI, `rabbitmq-upgrade` ([`292d883`](https://github.com/rabbitmq/rabbitmq-server-release/commit/292d8836a949c73a2c9ab7a78369a77954f11b58))
 * Debian: support Erlang 22.x ([`83ea447`](https://github.com/rabbitmq/rabbitmq-server-release/commit/83ea4478ad9270b89450fb3e4affb81883c79397))
@@ -4173,6 +4175,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Make it possible for config entries to not have an env variable ([`6cd232c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6cd232c9f0db8bd79c7c217bf89995a4933253cd))
 * Use distribution name of "bionic" here ([`bebe089`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bebe08949969c2faff4573ebd3c50574cf1802b2))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`83815b0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/83815b08c93fc022091c780b527e4185fd0195da))
 * Update rabbitmq-components.mk ([`ae7ad9d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ae7ad9d47e9171edaf02c0561c386052f7bdf45d))
@@ -4556,6 +4559,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* RPM: New targets to build RHEL8 packages ([`9148053`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9148053c80b91e186e42cbfd03830467ecc195d2))
 * Remove rabbitmq.config.example from packages ([`49f7ea6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/49f7ea60c764a9f4976b952a34b6412e97c26999))
 * Install a new CLI, `rabbitmq-upgrade` ([`292d883`](https://github.com/rabbitmq/rabbitmq-server-release/commit/292d8836a949c73a2c9ab7a78369a77954f11b58))
 * Debian: support Erlang 22.x ([`83ea447`](https://github.com/rabbitmq/rabbitmq-server-release/commit/83ea4478ad9270b89450fb3e4affb81883c79397))
