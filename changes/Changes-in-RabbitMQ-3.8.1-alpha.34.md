@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.1-beta.1
+# Changes since RabbitMQ 3.8.1-beta.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -272,13 +272,6 @@ Commits since `v3.8.1-beta.1`:
 
 * Use distribution name of "bionic" here ([`6c5d086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6c5d0865630ca485b9be00b9b6bcb8ba03909137))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`98c1d02`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/98c1d025b3d3ea8138f95e0f9e4d7165d3f6ddfc))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.1-beta.1`:
-
-* RPM: New targets to build RHEL8 packages ([`789939d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/789939d5c50eaf000b0a90372bcc0f774f906733))
-* Install a new CLI, `rabbitmq-upgrade` ([`122d5f2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/122d5f2896f65ba803ca0d79660caa6bb43ab59c))
 
 # Changes since RabbitMQ 3.8.0
 
@@ -608,6 +601,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Add package changelog entries for 3.8.1-beta.2 ([`07a2e78`](https://github.com/rabbitmq/rabbitmq-server-release/commit/07a2e78fee25b67b9129e886da0728d661882485))
 * RPM: New targets to build RHEL8 packages ([`789939d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/789939d5c50eaf000b0a90372bcc0f774f906733))
 * Install a new CLI, `rabbitmq-upgrade` ([`122d5f2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/122d5f2896f65ba803ca0d79660caa6bb43ab59c))
 * Add package changelog entries for 3.8.1-beta.1 ([`631ef0d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/631ef0d5e056731a766bab7cc4f9c7002ffc7af5))
