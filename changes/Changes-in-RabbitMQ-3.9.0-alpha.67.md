@@ -360,6 +360,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Ensure rabbit_peer_discovery_httpc:maybe_configure_inet6 is called ([`fe66271`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fe66271ab77a6bebae4c34b31fc01aade9b84f9d))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`eb5cf4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/eb5cf4a9e563d38d6303520c6c0e20c4197096f8))
 * Update rabbitmq-components.mk ([`b7605af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b7605af1907acc28e810f20525f256e73162084b))
 * Update README.md ([`6285e7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6285e7ac0706513b46cfddbc1bd3ebe6322ea5a4))
@@ -384,6 +385,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Ensure rabbit_peer_discovery_httpc:maybe_configure_inet6 is called ([`db3f3dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/db3f3dc0dbbff3d7780f3db35cbd544c8d602deb))
 * Squash a compilation warning ([`d4c1157`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d4c1157598829362b3863ad9ead230c9364e6092))
 * Compile ([`e6f0370`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e6f03702754baca3a6c3a9727024b62c4d13912a))
 * Remove a debug log message ([`623e235`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/623e235e853be28282142358dac4cc4c531604b7))
@@ -397,6 +399,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Ensure rabbit_peer_discovery_httpc:maybe_configure_inet6 is called ([`765c9ab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/765c9ab8998b644b369cd711f3b215f3eec257e7))
 * Use distribution name of "bionic" here ([`9870d44`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9870d443eeab82544f9d6fef75be4accca2ad70d))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`46512f7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/46512f75e994b81b800ac2f30ebd9c3fcd1b5f1d))
 * Update rabbitmq-components.mk ([`0147293`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/01472931b064ddaf9092f8904fcc5026a51a2044))
@@ -4245,6 +4248,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Ensure rabbit_peer_discovery_httpc:maybe_configure_inet6 is called ([`fe66271`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fe66271ab77a6bebae4c34b31fc01aade9b84f9d))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`eb5cf4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/eb5cf4a9e563d38d6303520c6c0e20c4197096f8))
 * Update rabbitmq-components.mk ([`b7605af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b7605af1907acc28e810f20525f256e73162084b))
 * Update README.md ([`6285e7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6285e7ac0706513b46cfddbc1bd3ebe6322ea5a4))
@@ -4413,6 +4417,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Ensure rabbit_peer_discovery_httpc:maybe_configure_inet6 is called ([`db3f3dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/db3f3dc0dbbff3d7780f3db35cbd544c8d602deb))
 * Squash a compilation warning ([`d4c1157`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d4c1157598829362b3863ad9ead230c9364e6092))
 * Compile ([`e6f0370`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e6f03702754baca3a6c3a9727024b62c4d13912a))
 * Remove a debug log message ([`623e235`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/623e235e853be28282142358dac4cc4c531604b7))
@@ -4494,6 +4499,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Ensure rabbit_peer_discovery_httpc:maybe_configure_inet6 is called ([`765c9ab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/765c9ab8998b644b369cd711f3b215f3eec257e7))
 * Use distribution name of "bionic" here ([`9870d44`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9870d443eeab82544f9d6fef75be4accca2ad70d))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`46512f7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/46512f75e994b81b800ac2f30ebd9c3fcd1b5f1d))
 * Update rabbitmq-components.mk ([`0147293`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/01472931b064ddaf9092f8904fcc5026a51a2044))
