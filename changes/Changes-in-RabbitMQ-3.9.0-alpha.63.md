@@ -368,6 +368,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add ipv6 call in the k8s module ([`567841b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/567841bf2c9077162b516a1eec69b18a3dd03683))
 * Travis CI: test on Ubuntu Bionic ([`fc8aeae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fc8aeaec82c8cba3532a90a28c5e99f48ad71672))
 * automount service account API token ([`99346d6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99346d616310f0c0e67d9a5c6e2d530cc2827073))
 * Use RabbitMQ 3.8 image on this branch ([`61fae54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/61fae548f4e6d8ba0367be902b2f844784bbd451))
@@ -4316,6 +4317,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Add ipv6 call in the k8s module ([`567841b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/567841bf2c9077162b516a1eec69b18a3dd03683))
 * Travis CI: test on Ubuntu Bionic ([`fc8aeae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fc8aeaec82c8cba3532a90a28c5e99f48ad71672))
 * automount service account API token ([`99346d6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99346d616310f0c0e67d9a5c6e2d530cc2827073))
 * Use RabbitMQ 3.8 image on this branch ([`61fae54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/61fae548f4e6d8ba0367be902b2f844784bbd451))
