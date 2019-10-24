@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.20-beta.1
+# Changes since RabbitMQ 3.7.20-rc.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -10,6 +10,9 @@ Commits since `v3.7.20-rc.1`:
 
 Commits since `v3.7.20-rc.1`:
 
+* Typos ([`39b57573d`](https://github.com/rabbitmq/rabbitmq-server/commit/39b57573df9ab26d98724235b1be12a9773e6c11))
+* Wording ([`dd1918c90`](https://github.com/rabbitmq/rabbitmq-server/commit/dd1918c906a1baa37b4e33e94d39be8cf44aa5a5))
+* Merge pull request #2145 from rabbitmq/head-timestamp-test ([`46f335eff`](https://github.com/rabbitmq/rabbitmq-server/commit/46f335eff2f3a32d2b4555981b51d34f95f79a70))
 * Merge pull request #2144 from rabbitmq/await_boot_finish_avoid_infinity_division ([`2e632e1cd`](https://github.com/rabbitmq/rabbitmq-server/commit/2e632e1cdc7cd713080288435e022293b3d96584))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
@@ -18,11 +21,24 @@ Commits since `v3.7.20-beta.1`:
 
 * Merge pull request #114 from rabbitmq/lrb-warn-settings ([`6a95600`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6a9560000e676ced23933c4bf4474ef5b9845698))
 
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `v3.7.20-rc.1`:
+
+* (c) year ([`f73d402`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f73d4021eaddca5c3a0e7be33ffcb1331b078889))
+
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
 Commits since `v3.7.20-rc.1`:
 
 * Merge pull request #32 from rabbitmq/rabbitmq-tracing-31 ([`e577282`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e5772822957c2c636b63ba484afdfd8d64063335))
+
+## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
+
+Commits since `v3.7.20-rc.1`:
+
+* Merge pull request #11 from rabbitmq/rabbitmq-peer-discovery-k8s-55 ([`9a5913c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9a5913c2577d2693b99d7a84b67ae08aaf3cd511))
+* Make it possible for config entries to not have an env variable ([`badb7a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/badb7a9a8c785e6eff89ece8dd68b286f9c0278c))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
@@ -31,11 +47,17 @@ Commits since `v3.7.20-beta.1`:
 * Merge pull request #54 from barryib/automount-sa-api-token ([`9b90ab1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b90ab135db858f43901eb3886285bfcfea5a916))
 * Merge branch 'wawa0210-master' ([`8946eea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8946eea6957dfdb9f797eed22e0b6f840b76e433))
 
+## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
+
+Commits since `v3.7.20-rc.1`:
+
+* Merge pull request #35 from rabbitmq/rabbitmq-peer-discovery-consul-34 ([`88cae10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/88cae10df6422f07c84a33216a47e868873c743c))
+
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
-Commits since `v3.7.20-beta.1`:
+Commits since `v3.7.20-rc.1`:
 
-* Add package changelog entries for 3.7.20-rc.1 ([`b56cb7b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b56cb7bcec822bc0efb64811bbca4070e9b306a5))
+* RPM: New targets to build RHEL8 packages ([`632bd1f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/632bd1f784318a7684ee4d8f6bc5f6bd404e7817))
 
 # Changes since RabbitMQ 3.7.19
 
@@ -49,6 +71,9 @@ Commits since `v3.7.19`:
 
 Commits since `v3.7.19`:
 
+* Typos ([`39b57573d`](https://github.com/rabbitmq/rabbitmq-server/commit/39b57573df9ab26d98724235b1be12a9773e6c11))
+* Wording ([`dd1918c90`](https://github.com/rabbitmq/rabbitmq-server/commit/dd1918c906a1baa37b4e33e94d39be8cf44aa5a5))
+* Merge pull request #2145 from rabbitmq/head-timestamp-test ([`46f335eff`](https://github.com/rabbitmq/rabbitmq-server/commit/46f335eff2f3a32d2b4555981b51d34f95f79a70))
 * Merge pull request #2144 from rabbitmq/await_boot_finish_avoid_infinity_division ([`2e632e1cd`](https://github.com/rabbitmq/rabbitmq-server/commit/2e632e1cdc7cd713080288435e022293b3d96584))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`6e78c8ba7`](https://github.com/rabbitmq/rabbitmq-server/commit/6e78c8ba729675e9d6c61c2b5107f993bd2e355c))
 * rabbit_feature_flags: define on_load/1 in non-test environments ([`831d9e9cb`](https://github.com/rabbitmq/rabbitmq-server/commit/831d9e9cbbcb90055166dd79e330c316b7c5cfd7))
@@ -70,11 +95,24 @@ Commits since `v3.7.19`:
 
 * Merge pull request #114 from rabbitmq/lrb-warn-settings ([`6a95600`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6a9560000e676ced23933c4bf4474ef5b9845698))
 
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `v3.7.19`:
+
+* (c) year ([`f73d402`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f73d4021eaddca5c3a0e7be33ffcb1331b078889))
+
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
 Commits since `v3.7.19`:
 
 * Merge pull request #32 from rabbitmq/rabbitmq-tracing-31 ([`e577282`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e5772822957c2c636b63ba484afdfd8d64063335))
+
+## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
+
+Commits since `v3.7.19`:
+
+* Merge pull request #11 from rabbitmq/rabbitmq-peer-discovery-k8s-55 ([`9a5913c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9a5913c2577d2693b99d7a84b67ae08aaf3cd511))
+* Make it possible for config entries to not have an env variable ([`badb7a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/badb7a9a8c785e6eff89ece8dd68b286f9c0278c))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
@@ -83,9 +121,16 @@ Commits since `v3.7.19`:
 * Merge pull request #54 from barryib/automount-sa-api-token ([`9b90ab1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b90ab135db858f43901eb3886285bfcfea5a916))
 * Merge branch 'wawa0210-master' ([`8946eea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8946eea6957dfdb9f797eed22e0b6f840b76e433))
 
+## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
+
+Commits since `v3.7.19`:
+
+* Merge pull request #35 from rabbitmq/rabbitmq-peer-discovery-consul-34 ([`88cae10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/88cae10df6422f07c84a33216a47e868873c743c))
+
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
 Commits since `v3.7.19`:
 
+* RPM: New targets to build RHEL8 packages ([`632bd1f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/632bd1f784318a7684ee4d8f6bc5f6bd404e7817))
 * Add package changelog entries for 3.7.20-rc.1 ([`b56cb7b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b56cb7bcec822bc0efb64811bbca4070e9b306a5))
 * Add package changelog entries for 3.7.20-beta.1 ([`fbc5f18`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fbc5f183c54ac2dee923e2c1f6f3411d06bca768))
