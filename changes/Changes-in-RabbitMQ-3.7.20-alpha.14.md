@@ -42,10 +42,9 @@ Commits since `v3.7.20-rc.1`:
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.7.20-beta.1`:
+Commits since `v3.7.20-rc.1`:
 
-* Merge pull request #54 from barryib/automount-sa-api-token ([`9b90ab1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b90ab135db858f43901eb3886285bfcfea5a916))
-* Merge branch 'wawa0210-master' ([`8946eea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8946eea6957dfdb9f797eed22e0b6f840b76e433))
+* Merge pull request #56 from Gsantomaggio/master ([`2da5a78`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2da5a78716361c0d37a09fc7b6b1f11c4f0ee5ef))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
@@ -118,6 +117,7 @@ Commits since `v3.7.19`:
 
 Commits since `v3.7.19`:
 
+* Merge pull request #56 from Gsantomaggio/master ([`2da5a78`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2da5a78716361c0d37a09fc7b6b1f11c4f0ee5ef))
 * Merge pull request #54 from barryib/automount-sa-api-token ([`9b90ab1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b90ab135db858f43901eb3886285bfcfea5a916))
 * Merge branch 'wawa0210-master' ([`8946eea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8946eea6957dfdb9f797eed22e0b6f840b76e433))
 
