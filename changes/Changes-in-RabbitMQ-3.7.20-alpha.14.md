@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.20-rc.1
+# Changes since RabbitMQ 3.7.20-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -51,12 +51,6 @@ Commits since `v3.7.20-rc.1`:
 Commits since `v3.7.20-rc.1`:
 
 * Merge pull request #35 from rabbitmq/rabbitmq-peer-discovery-consul-34 ([`88cae10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/88cae10df6422f07c84a33216a47e868873c743c))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.20-rc.1`:
-
-* RPM: New targets to build RHEL8 packages ([`632bd1f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/632bd1f784318a7684ee4d8f6bc5f6bd404e7817))
 
 # Changes since RabbitMQ 3.7.19
 
@@ -131,6 +125,7 @@ Commits since `v3.7.19`:
 
 Commits since `v3.7.19`:
 
+* Add package changelog entries for 3.7.20-rc.2 ([`ef4ee54`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ef4ee54e097d0f870105b66f0bb5c12f8b5ff249))
 * RPM: New targets to build RHEL8 packages ([`632bd1f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/632bd1f784318a7684ee4d8f6bc5f6bd404e7817))
 * Add package changelog entries for 3.7.20-rc.1 ([`b56cb7b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b56cb7bcec822bc0efb64811bbca4070e9b306a5))
 * Add package changelog entries for 3.7.20-beta.1 ([`fbc5f18`](https://github.com/rabbitmq/rabbitmq-server-release/commit/fbc5f183c54ac2dee923e2c1f6f3411d06bca768))
