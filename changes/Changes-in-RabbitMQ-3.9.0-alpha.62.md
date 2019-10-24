@@ -350,6 +350,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* If inet6 is defined in inetrc, use it in httpc ([`c9d8d75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c9d8d7518102b8878194ac1f6c62f1d89cd65c96))
 * Make it possible for config entries to not have an env variable ([`6cd232c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6cd232c9f0db8bd79c7c217bf89995a4933253cd))
 * Use distribution name of "bionic" here ([`bebe089`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bebe08949969c2faff4573ebd3c50574cf1802b2))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`83815b0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/83815b08c93fc022091c780b527e4185fd0195da))
@@ -382,6 +383,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Squash a compilation warning ([`d4c1157`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d4c1157598829362b3863ad9ead230c9364e6092))
+* Compile ([`e6f0370`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e6f03702754baca3a6c3a9727024b62c4d13912a))
+* Remove a debug log message ([`623e235`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/623e235e853be28282142358dac4cc4c531604b7))
+* Allow service metadata to be defined ([`34c2fdf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/34c2fdfaa6b2b19d19face8e93cc8372c6422ec6))
 * Use distribution name of "bionic" here ([`966d58a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/966d58a838c661137e780a23d1556016f92ba2bc))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`fa978c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fa978c3d69a35cac1176c91c5f05f1f8a7be7762))
 * Update rabbitmq-components.mk ([`fc175c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fc175c0a377a7757227d42a87718857fc6156af6))
@@ -4175,6 +4180,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* If inet6 is defined in inetrc, use it in httpc ([`c9d8d75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c9d8d7518102b8878194ac1f6c62f1d89cd65c96))
 * Make it possible for config entries to not have an env variable ([`6cd232c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6cd232c9f0db8bd79c7c217bf89995a4933253cd))
 * Use distribution name of "bionic" here ([`bebe089`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bebe08949969c2faff4573ebd3c50574cf1802b2))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`83815b0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/83815b08c93fc022091c780b527e4185fd0195da))
@@ -4405,6 +4411,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Squash a compilation warning ([`d4c1157`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d4c1157598829362b3863ad9ead230c9364e6092))
+* Compile ([`e6f0370`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e6f03702754baca3a6c3a9727024b62c4d13912a))
+* Remove a debug log message ([`623e235`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/623e235e853be28282142358dac4cc4c531604b7))
+* Allow service metadata to be defined ([`34c2fdf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/34c2fdfaa6b2b19d19face8e93cc8372c6422ec6))
 * Use distribution name of "bionic" here ([`966d58a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/966d58a838c661137e780a23d1556016f92ba2bc))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`fa978c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fa978c3d69a35cac1176c91c5f05f1f8a7be7762))
 * Update rabbitmq-components.mk ([`fc175c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fc175c0a377a7757227d42a87718857fc6156af6))
