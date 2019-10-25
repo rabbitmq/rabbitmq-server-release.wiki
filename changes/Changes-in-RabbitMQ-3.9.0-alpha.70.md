@@ -5,6 +5,9 @@
 Commits since `v3.8.0-rc.1`:
 
 * add forgotten ldap type ([`50fa79e`](https://github.com/rabbitmq/rabbitmq-common/commit/50fa79e8998e8ae4d51ca22d0577bf2e52aea335))
+* Naming ([`16c489f`](https://github.com/rabbitmq/rabbitmq-common/commit/16c489fbda02bec367ec8c7f8ef5fdaafb3be2f2))
+* Reserve the 3 fixed ra file handles ([`58e137a`](https://github.com/rabbitmq/rabbitmq-common/commit/58e137ac6c6570fefc80f9c27128771e1a9b13ee))
+* Reserve file handles for quorum queues ([`4b98571`](https://github.com/rabbitmq/rabbitmq-common/commit/4b98571f89a593f9ed22a7309c5309c0374514c5))
 * Make license line in startup banner more specific ([`7cf0233`](https://github.com/rabbitmq/rabbitmq-common/commit/7cf02338b0936ce04da33fb6509d278c9f86e88c))
 * rabbitmq-run.mk: Fix generated rabbitmq-server configuration ([`f9c4102`](https://github.com/rabbitmq/rabbitmq-common/commit/f9c4102218a4f10a39e1ca2ab9cb01dc35cb2881))
 * Change Ra dep back to git master ([`1a5dcfa`](https://github.com/rabbitmq/rabbitmq-common/commit/1a5dcfaf288ce3d8194a0ac90c6a72a5bdd588dc))
@@ -20,6 +23,13 @@ Commits since `v3.8.0-rc.1`:
 * Update core metrics with down state ([`c37f81ef3`](https://github.com/rabbitmq/rabbitmq-server/commit/c37f81ef351c65e056e8c14a95e209a55dc75ed2))
 * rabbit_fifo: Optimise peak memory use ([`d48cff405`](https://github.com/rabbitmq/rabbitmq-server/commit/d48cff40509e6cd19bb75aad82a88a2a0b95453e))
 * Revert "Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics" ([`57ff7b309`](https://github.com/rabbitmq/rabbitmq-server/commit/57ff7b30929e094de17a72b000e18f7e6cf00baa))
+* rabbit_fifo_int_SUITE: stub out FHC reservation calls ([`8a5ceea67`](https://github.com/rabbitmq/rabbitmq-server/commit/8a5ceea67f73af319516a7890828fa2c813d3163))
+* More test updates ([`2b47fa8f1`](https://github.com/rabbitmq/rabbitmq-server/commit/2b47fa8f107ed8a97f1e86508551414c22048545))
+* Update tests for rabbit_fifo:state_enter/2 ([`a8f96b417`](https://github.com/rabbitmq/rabbitmq-server/commit/a8f96b41721189cb7e17aa75d9a448ca28574219))
+* Naming ([`1a83adbd2`](https://github.com/rabbitmq/rabbitmq-server/commit/1a83adbd230f2a4f00cf1c6e8e3d73cdb4470e07))
+* rabbit_fifo:state_enter/2: restore catch-all clause ([`556439ab6`](https://github.com/rabbitmq/rabbitmq-server/commit/556439ab6c5429d7e2eca15e4521c85ebdf0fb0b))
+* Reserve file handles in quorum queues ([`50a20c42f`](https://github.com/rabbitmq/rabbitmq-server/commit/50a20c42f36a3c30cd14a8ae81802d8d26ab5979))
+* Test reserve file handles on the cache ([`c8bf2e19e`](https://github.com/rabbitmq/rabbitmq-server/commit/c8bf2e19e6fd58b35aeb467edcf4b42dbc995d9e))
 * Ignore queue master location ([`a629eefa9`](https://github.com/rabbitmq/rabbitmq-server/commit/a629eefa9b514ebb30b2fece56d9d4d81fded6bc))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`a7f3dce5b`](https://github.com/rabbitmq/rabbitmq-server/commit/a7f3dce5b366d88b8f09470b2a897298c00aeeeb))
 * Optimise QQ memory use ([`851244f0f`](https://github.com/rabbitmq/rabbitmq-server/commit/851244f0fb6d4e264b660da340447914f459265a))
@@ -293,6 +303,7 @@ Commits since `168734745`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Sanitize node and virtual host names ([`7cfcb35`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7cfcb359cb5eed429aaf0b0e42e281a3d57ff19f))
 * Update rabbitmq-components.mk ([`06287d2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/06287d2ca4c5438b2c240fe7df96c67f7f358867))
 * README updates ([`04df78e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/04df78ee3bbfeaaa4d1a19566abde3fcd0d151fc))
 * Patch 2x persistent XSS in HA policy and queue parameters ([`3fcb423`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3fcb423f92630441acf1eeada6ac5c1607f0f3a5))
@@ -301,6 +312,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Sanitize node and virtual host names ([`08b7e5c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/08b7e5c71ee4cfd932da250866151f5e882fabb8))
 * Update rabbitmq-components.mk ([`8e15590`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8e155905f4182c3228a82e5723bfae7fb4e82987))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
@@ -422,6 +434,9 @@ Commits since `v3.8.0-rc.1`:
 Commits since `v3.7.4`:
 
 * add forgotten ldap type ([`50fa79e`](https://github.com/rabbitmq/rabbitmq-common/commit/50fa79e8998e8ae4d51ca22d0577bf2e52aea335))
+* Naming ([`16c489f`](https://github.com/rabbitmq/rabbitmq-common/commit/16c489fbda02bec367ec8c7f8ef5fdaafb3be2f2))
+* Reserve the 3 fixed ra file handles ([`58e137a`](https://github.com/rabbitmq/rabbitmq-common/commit/58e137ac6c6570fefc80f9c27128771e1a9b13ee))
+* Reserve file handles for quorum queues ([`4b98571`](https://github.com/rabbitmq/rabbitmq-common/commit/4b98571f89a593f9ed22a7309c5309c0374514c5))
 * Make license line in startup banner more specific ([`7cf0233`](https://github.com/rabbitmq/rabbitmq-common/commit/7cf02338b0936ce04da33fb6509d278c9f86e88c))
 * rabbitmq-run.mk: Fix generated rabbitmq-server configuration ([`f9c4102`](https://github.com/rabbitmq/rabbitmq-common/commit/f9c4102218a4f10a39e1ca2ab9cb01dc35cb2881))
 * Change Ra dep back to git master ([`1a5dcfa`](https://github.com/rabbitmq/rabbitmq-common/commit/1a5dcfaf288ce3d8194a0ac90c6a72a5bdd588dc))
@@ -672,6 +687,13 @@ Commits since `v3.7.4`:
 * Update core metrics with down state ([`c37f81ef3`](https://github.com/rabbitmq/rabbitmq-server/commit/c37f81ef351c65e056e8c14a95e209a55dc75ed2))
 * rabbit_fifo: Optimise peak memory use ([`d48cff405`](https://github.com/rabbitmq/rabbitmq-server/commit/d48cff40509e6cd19bb75aad82a88a2a0b95453e))
 * Revert "Merge pull request #2136 from rabbitmq/mark-down-queue-core-metrics" ([`57ff7b309`](https://github.com/rabbitmq/rabbitmq-server/commit/57ff7b30929e094de17a72b000e18f7e6cf00baa))
+* rabbit_fifo_int_SUITE: stub out FHC reservation calls ([`8a5ceea67`](https://github.com/rabbitmq/rabbitmq-server/commit/8a5ceea67f73af319516a7890828fa2c813d3163))
+* More test updates ([`2b47fa8f1`](https://github.com/rabbitmq/rabbitmq-server/commit/2b47fa8f107ed8a97f1e86508551414c22048545))
+* Update tests for rabbit_fifo:state_enter/2 ([`a8f96b417`](https://github.com/rabbitmq/rabbitmq-server/commit/a8f96b41721189cb7e17aa75d9a448ca28574219))
+* Naming ([`1a83adbd2`](https://github.com/rabbitmq/rabbitmq-server/commit/1a83adbd230f2a4f00cf1c6e8e3d73cdb4470e07))
+* rabbit_fifo:state_enter/2: restore catch-all clause ([`556439ab6`](https://github.com/rabbitmq/rabbitmq-server/commit/556439ab6c5429d7e2eca15e4521c85ebdf0fb0b))
+* Reserve file handles in quorum queues ([`50a20c42f`](https://github.com/rabbitmq/rabbitmq-server/commit/50a20c42f36a3c30cd14a8ae81802d8d26ab5979))
+* Test reserve file handles on the cache ([`c8bf2e19e`](https://github.com/rabbitmq/rabbitmq-server/commit/c8bf2e19e6fd58b35aeb467edcf4b42dbc995d9e))
 * Ignore queue master location ([`a629eefa9`](https://github.com/rabbitmq/rabbitmq-server/commit/a629eefa9b514ebb30b2fece56d9d4d81fded6bc))
 * rabbit_feature_flags: Prevent load of the module on pre-feature-flags nodes ([`a7f3dce5b`](https://github.com/rabbitmq/rabbitmq-server/commit/a7f3dce5b366d88b8f09470b2a897298c00aeeeb))
 * Optimise QQ memory use ([`851244f0f`](https://github.com/rabbitmq/rabbitmq-server/commit/851244f0fb6d4e264b660da340447914f459265a))
@@ -3586,6 +3608,7 @@ Commits since `168734745`:
 
 Commits since `v3.7.0`:
 
+* Sanitize node and virtual host names ([`7cfcb35`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7cfcb359cb5eed429aaf0b0e42e281a3d57ff19f))
 * Update rabbitmq-components.mk ([`06287d2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/06287d2ca4c5438b2c240fe7df96c67f7f358867))
 * README updates ([`04df78e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/04df78ee3bbfeaaa4d1a19566abde3fcd0d151fc))
 * Patch 2x persistent XSS in HA policy and queue parameters ([`3fcb423`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3fcb423f92630441acf1eeada6ac5c1607f0f3a5))
@@ -3647,6 +3670,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Sanitize node and virtual host names ([`08b7e5c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/08b7e5c71ee4cfd932da250866151f5e882fabb8))
 * Update rabbitmq-components.mk ([`8e15590`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8e155905f4182c3228a82e5723bfae7fb4e82987))
 * Update rabbitmq-components.mk ([`2659e1e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2659e1ecbc62feca2c23fbb79968ada0b501f351))
 * Use rabbit_mgmt_util:list_login_vhosts_names/2 ([`c5bb6cd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c5bb6cd47975d180cb5f6618d666a2e1e5d2d03e))
