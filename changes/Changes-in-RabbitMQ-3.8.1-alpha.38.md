@@ -150,12 +150,14 @@ Commits since `v3.8.1-beta.2`:
 
 Commits since `v3.8.1-beta.2`:
 
+* Sanitize node and virtual host names ([`52bf0ff`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/52bf0ffbb8695060b1ae909266b9b62717e7ba2d))
 * Update rabbitmq-components.mk ([`4fda5a1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4fda5a12402e077e4bdd12756f75c359485e3a1d))
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
 Commits since `v3.8.1-beta.2`:
 
+* Sanitize node and virtual host names ([`c22992b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c22992b289dddadba866ac2b7fc697bc66847e4f))
 * Update rabbitmq-components.mk ([`ed47cd0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ed47cd04f593f24b7e1474d3ca029f9eee1d5114))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
@@ -482,6 +484,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Sanitize node and virtual host names ([`52bf0ff`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/52bf0ffbb8695060b1ae909266b9b62717e7ba2d))
 * Update rabbitmq-components.mk ([`4fda5a1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4fda5a12402e077e4bdd12756f75c359485e3a1d))
 * Update rabbitmq-components.mk ([`5f5657a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5f5657ae1f456fe89a8e5598bda9e417f31b521e))
 * Update rabbitmq-components.mk ([`2c71095`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2c7109542e50ad60149a8a477cb4eef913665b47))
@@ -490,6 +493,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Sanitize node and virtual host names ([`c22992b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c22992b289dddadba866ac2b7fc697bc66847e4f))
 * Update rabbitmq-components.mk ([`ed47cd0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ed47cd04f593f24b7e1474d3ca029f9eee1d5114))
 * Update rabbitmq-components.mk ([`fd1fdb7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fd1fdb7f361896d6cccc984586335dbf168fd18e))
 * Update rabbitmq-components.mk ([`0e7fc6f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0e7fc6fbae9fd4e787711ac5b8ca57d19c758554))
