@@ -27,6 +27,18 @@ Commits since `v3.7.20-rc.1`:
 
 * (c) year ([`f73d402`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f73d4021eaddca5c3a0e7be33ffcb1331b078889))
 
+## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
+
+Commits since `v3.7.20-rc.2`:
+
+* Sanitize node and virtual host names ([`7dfd6f9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7dfd6f98688e54cfbdc0370537df705cfb65177e))
+
+## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
+
+Commits since `v3.7.20-rc.2`:
+
+* Sanitize node and virtual host names ([`4ed231a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/4ed231a13054f9bab228462c82dfa977429436c8))
+
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
 Commits since `v3.7.20-rc.1`:
@@ -40,6 +52,12 @@ Commits since `v3.7.20-rc.1`:
 * Merge pull request #11 from rabbitmq/rabbitmq-peer-discovery-k8s-55 ([`9a5913c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9a5913c2577d2693b99d7a84b67ae08aaf3cd511))
 * Make it possible for config entries to not have an env variable ([`badb7a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/badb7a9a8c785e6eff89ece8dd68b286f9c0278c))
 
+## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
+
+Commits since `v3.7.20-rc.2`:
+
+* Merge pull request #32 from rabbitmq/rabbitmq-peer-discovery-common-11-followup ([`45c208a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/45c208a21f734db2ecc5cc253060e7ed03b0e63c))
+
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
 Commits since `v3.7.20-rc.1`:
@@ -48,9 +66,15 @@ Commits since `v3.7.20-rc.1`:
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
-Commits since `v3.7.20-rc.1`:
+Commits since `v3.7.20-rc.2`:
 
-* Merge pull request #35 from rabbitmq/rabbitmq-peer-discovery-consul-34 ([`88cae10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/88cae10df6422f07c84a33216a47e868873c743c))
+* Merge pull request #36 from rabbitmq/rabbitmq-peer-discovery-common-11-followup ([`b0fd6a0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b0fd6a01b288cb29abfc3263d6836ff7f34fd45e))
+
+## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
+
+Commits since `v3.7.20-rc.2`:
+
+* Merge pull request #19 from rabbitmq/rabbitmq-peer-discovery-common-11-followup ([`cdb9ccc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cdb9ccc888a4a25cb2e4265e6b55214f01a828cc))
 
 # Changes since RabbitMQ 3.7.19
 
@@ -94,6 +118,18 @@ Commits since `v3.7.19`:
 
 * (c) year ([`f73d402`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f73d4021eaddca5c3a0e7be33ffcb1331b078889))
 
+## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
+
+Commits since `v3.7.19`:
+
+* Sanitize node and virtual host names ([`7dfd6f9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7dfd6f98688e54cfbdc0370537df705cfb65177e))
+
+## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
+
+Commits since `v3.7.19`:
+
+* Sanitize node and virtual host names ([`4ed231a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/4ed231a13054f9bab228462c82dfa977429436c8))
+
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
 Commits since `v3.7.19`:
@@ -107,6 +143,12 @@ Commits since `v3.7.19`:
 * Merge pull request #11 from rabbitmq/rabbitmq-peer-discovery-k8s-55 ([`9a5913c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9a5913c2577d2693b99d7a84b67ae08aaf3cd511))
 * Make it possible for config entries to not have an env variable ([`badb7a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/badb7a9a8c785e6eff89ece8dd68b286f9c0278c))
 
+## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
+
+Commits since `v3.7.19`:
+
+* Merge pull request #32 from rabbitmq/rabbitmq-peer-discovery-common-11-followup ([`45c208a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/45c208a21f734db2ecc5cc253060e7ed03b0e63c))
+
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
 Commits since `v3.7.19`:
@@ -119,7 +161,14 @@ Commits since `v3.7.19`:
 
 Commits since `v3.7.19`:
 
+* Merge pull request #36 from rabbitmq/rabbitmq-peer-discovery-common-11-followup ([`b0fd6a0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b0fd6a01b288cb29abfc3263d6836ff7f34fd45e))
 * Merge pull request #35 from rabbitmq/rabbitmq-peer-discovery-consul-34 ([`88cae10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/88cae10df6422f07c84a33216a47e868873c743c))
+
+## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
+
+Commits since `v3.7.19`:
+
+* Merge pull request #19 from rabbitmq/rabbitmq-peer-discovery-common-11-followup ([`cdb9ccc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cdb9ccc888a4a25cb2e4265e6b55214f01a828cc))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
