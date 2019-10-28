@@ -16,6 +16,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Make a bunch of Ra settings configurable rabbitmq.conf ([`352ffc9a2`](https://github.com/rabbitmq/rabbitmq-server/commit/352ffc9a24918c43a259ea9c68d775b81ad4b6d5))
+* Correctly pass Ra leader here ([`7138c748b`](https://github.com/rabbitmq/rabbitmq-server/commit/7138c748b317a23cf103687cf03d57aed8feb400))
+* Make rabbit_amqueue:is_unresponsive/2 QQ aware ([`8687c1bb5`](https://github.com/rabbitmq/rabbitmq-server/commit/8687c1bb5b36bce4a2ce781bc4aae2d7f10dfe9e))
 * Typos ([`1df9805b4`](https://github.com/rabbitmq/rabbitmq-server/commit/1df9805b4ad1d6ce50c812485d85baa6c946cdf0))
 * Wording ([`4eff13c96`](https://github.com/rabbitmq/rabbitmq-server/commit/4eff13c961ba033c686b84fe8c914fef0376a446))
 * Make test more resilient to timing changes ([`64f970566`](https://github.com/rabbitmq/rabbitmq-server/commit/64f9705667a2712841a066722299b3bfa7eaa7a9))
@@ -275,6 +278,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Add Erlang-Memory-Allocators Grafana dashboard WIP ([`e3bc01a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3bc01a03fa9bd05307a38d1a6be099cdbbb71eb))
 * Add RabbitMQ-Overview screenshots published to grafana.com ([`e8d4eda`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e8d4eda4da3ed1586380168182745bc3000f77bc))
 * Bump Erlang/OTP & RabbitMQ versions to latest ([`d79216f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d79216fba084f69310e3a647496625023808959f))
 * Bump Prometheus & Grafana versions to latest stable ([`ed40a26`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ed40a260de1a0c23be9506cb8408c42ca08fc7a4))
@@ -680,6 +684,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Make a bunch of Ra settings configurable rabbitmq.conf ([`352ffc9a2`](https://github.com/rabbitmq/rabbitmq-server/commit/352ffc9a24918c43a259ea9c68d775b81ad4b6d5))
+* Correctly pass Ra leader here ([`7138c748b`](https://github.com/rabbitmq/rabbitmq-server/commit/7138c748b317a23cf103687cf03d57aed8feb400))
+* Make rabbit_amqueue:is_unresponsive/2 QQ aware ([`8687c1bb5`](https://github.com/rabbitmq/rabbitmq-server/commit/8687c1bb5b36bce4a2ce781bc4aae2d7f10dfe9e))
 * Typos ([`1df9805b4`](https://github.com/rabbitmq/rabbitmq-server/commit/1df9805b4ad1d6ce50c812485d85baa6c946cdf0))
 * Wording ([`4eff13c96`](https://github.com/rabbitmq/rabbitmq-server/commit/4eff13c961ba033c686b84fe8c914fef0376a446))
 * Make test more resilient to timing changes ([`64f970566`](https://github.com/rabbitmq/rabbitmq-server/commit/64f9705667a2712841a066722299b3bfa7eaa7a9))
@@ -3580,6 +3587,7 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Add Erlang-Memory-Allocators Grafana dashboard WIP ([`e3bc01a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3bc01a03fa9bd05307a38d1a6be099cdbbb71eb))
 * Add RabbitMQ-Overview screenshots published to grafana.com ([`e8d4eda`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e8d4eda4da3ed1586380168182745bc3000f77bc))
 * Bump Erlang/OTP & RabbitMQ versions to latest ([`d79216f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d79216fba084f69310e3a647496625023808959f))
 * Bump Prometheus & Grafana versions to latest stable ([`ed40a26`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ed40a260de1a0c23be9506cb8408c42ca08fc7a4))
