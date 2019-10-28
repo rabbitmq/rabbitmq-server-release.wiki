@@ -11,6 +11,8 @@ Commits since `v3.8.1-beta.2`:
 
 Commits since `v3.8.1-beta.2`:
 
+* Merge pull request #2149 from rabbitmq/rabbitmq-server-2140 ([`d427e1d6b`](https://github.com/rabbitmq/rabbitmq-server/commit/d427e1d6bf6cf59e1c99fdd4838f79ed179d0441))
+* Merge pull request #2148 from rabbitmq/rabbitmq-cli-386 ([`42987b9b0`](https://github.com/rabbitmq/rabbitmq-server/commit/42987b9b019acfe597d134a239dea06ff8738b2a))
 * Merge pull request #2141 from rabbitmq/reserve-qq-file-handles ([`42ec6f4da`](https://github.com/rabbitmq/rabbitmq-server/commit/42ec6f4da8ef066a0ced8cd6aa7266b5d9c4916b))
 * Update rabbitmq-components.mk ([`903a61336`](https://github.com/rabbitmq/rabbitmq-server/commit/903a6133609c2af74022c556c52349d4c195d554))
 
@@ -259,6 +261,8 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #2149 from rabbitmq/rabbitmq-server-2140 ([`d427e1d6b`](https://github.com/rabbitmq/rabbitmq-server/commit/d427e1d6bf6cf59e1c99fdd4838f79ed179d0441))
+* Merge pull request #2148 from rabbitmq/rabbitmq-cli-386 ([`42987b9b0`](https://github.com/rabbitmq/rabbitmq-server/commit/42987b9b019acfe597d134a239dea06ff8738b2a))
 * Merge pull request #2141 from rabbitmq/reserve-qq-file-handles ([`42ec6f4da`](https://github.com/rabbitmq/rabbitmq-server/commit/42ec6f4da8ef066a0ced8cd6aa7266b5d9c4916b))
 * Update rabbitmq-components.mk ([`903a61336`](https://github.com/rabbitmq/rabbitmq-server/commit/903a6133609c2af74022c556c52349d4c195d554))
 * Typos ([`230f60626`](https://github.com/rabbitmq/rabbitmq-server/commit/230f606262a09b1a36da41803e578336e0dcb4b6))
