@@ -184,6 +184,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_mqtt_collector: Pass several node IDs to ra:query_leader() ([`95fd154`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/95fd15409ace7523b7153c6a340a0b910354d414))
 * (c) year ([`b55d6ef`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b55d6ef583859564fa1cb952fa7693df53404325))
 * Modernize Java test suite ([`0d11d2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d11d2dcd29553a114db93be2b4aa5e914269448))
 * Remove two unnecessary class variables ([`84a0622`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84a06228f692a58726b788e21158170b06d007f9))
@@ -234,6 +235,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Fix test by adding hide_server_info to schema ([`8a49a6e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8a49a6e5ce05cc35e596d20f02154650160fba8b))
+* Add support for hide_server_info ([`9a84f88`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9a84f88b8a76e3df91557c57f5a7e1ad95e5c5c0))
 * python_SUITE: Skip quorum queue test if they are unavailable ([`4ca1f52`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4ca1f523e4c18172ebf003e3dd3dcd9b1512468c))
 * Wait for a bit longer ([`74f4bf5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/74f4bf51a80d6450d0839131a8ebf17451aa6bb0))
 * Support x-queue-type argument ([`1161e27`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1161e2734eff18976788d5c4cc09df275b65af3c))
@@ -2502,6 +2505,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* rabbit_mqtt_collector: Pass several node IDs to ra:query_leader() ([`95fd154`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/95fd15409ace7523b7153c6a340a0b910354d414))
 * (c) year ([`b55d6ef`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b55d6ef583859564fa1cb952fa7693df53404325))
 * Modernize Java test suite ([`0d11d2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d11d2dcd29553a114db93be2b4aa5e914269448))
 * Remove two unnecessary class variables ([`84a0622`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84a06228f692a58726b788e21158170b06d007f9))
@@ -2923,6 +2927,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fix test by adding hide_server_info to schema ([`8a49a6e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8a49a6e5ce05cc35e596d20f02154650160fba8b))
+* Add support for hide_server_info ([`9a84f88`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9a84f88b8a76e3df91557c57f5a7e1ad95e5c5c0))
 * python_SUITE: Skip quorum queue test if they are unavailable ([`4ca1f52`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4ca1f523e4c18172ebf003e3dd3dcd9b1512468c))
 * Wait for a bit longer ([`74f4bf5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/74f4bf51a80d6450d0839131a8ebf17451aa6bb0))
 * Support x-queue-type argument ([`1161e27`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1161e2734eff18976788d5c4cc09df275b65af3c))
