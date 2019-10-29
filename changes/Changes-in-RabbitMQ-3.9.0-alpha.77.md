@@ -282,6 +282,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Make intervals consitent with other dashboards ([`3881fc2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3881fc2aae5e23f3b1af455cbdedafcd3ebecef1))
 * Compare rabbitmq-exporter to rabbitmq-prometheus ([`6851f8e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6851f8e8fca6679cb8c4994616f78a50b84653e9))
 * Finish Erlang-Memory-Allocators dashboard v1 ([`4076599`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/407659903ecbcc25891cd4ccb4b069967ad784cb))
 * Add Erlang-Memory-Allocators Grafana dashboard WIP ([`e3bc01a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3bc01a03fa9bd05307a38d1a6be099cdbbb71eb))
@@ -3597,6 +3598,7 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Make intervals consitent with other dashboards ([`3881fc2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3881fc2aae5e23f3b1af455cbdedafcd3ebecef1))
 * Compare rabbitmq-exporter to rabbitmq-prometheus ([`6851f8e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6851f8e8fca6679cb8c4994616f78a50b84653e9))
 * Finish Erlang-Memory-Allocators dashboard v1 ([`4076599`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/407659903ecbcc25891cd4ccb4b069967ad784cb))
 * Add Erlang-Memory-Allocators Grafana dashboard WIP ([`e3bc01a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3bc01a03fa9bd05307a38d1a6be099cdbbb71eb))
