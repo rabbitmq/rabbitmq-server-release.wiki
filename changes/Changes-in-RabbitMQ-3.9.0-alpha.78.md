@@ -16,6 +16,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_fifo: remove assertion ([`d82f00288`](https://github.com/rabbitmq/rabbitmq-server/commit/d82f002883fd9401f20a39cd3efaefd6e2587aa0))
 * Make sure raft.segment_max_entries is a power of 2 in examples ([`170e14f13`](https://github.com/rabbitmq/rabbitmq-server/commit/170e14f1343a234f33bf82adb28c58dc97db0f0a))
 * Make a bunch of Ra settings configurable rabbitmq.conf ([`352ffc9a2`](https://github.com/rabbitmq/rabbitmq-server/commit/352ffc9a24918c43a259ea9c68d775b81ad4b6d5))
 * Correctly pass Ra leader here ([`7138c748b`](https://github.com/rabbitmq/rabbitmq-server/commit/7138c748b317a23cf103687cf03d57aed8feb400))
@@ -691,6 +692,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_fifo: remove assertion ([`d82f00288`](https://github.com/rabbitmq/rabbitmq-server/commit/d82f002883fd9401f20a39cd3efaefd6e2587aa0))
 * Make sure raft.segment_max_entries is a power of 2 in examples ([`170e14f13`](https://github.com/rabbitmq/rabbitmq-server/commit/170e14f1343a234f33bf82adb28c58dc97db0f0a))
 * Make a bunch of Ra settings configurable rabbitmq.conf ([`352ffc9a2`](https://github.com/rabbitmq/rabbitmq-server/commit/352ffc9a24918c43a259ea9c68d775b81ad4b6d5))
 * Correctly pass Ra leader here ([`7138c748b`](https://github.com/rabbitmq/rabbitmq-server/commit/7138c748b317a23cf103687cf03d57aed8feb400))
