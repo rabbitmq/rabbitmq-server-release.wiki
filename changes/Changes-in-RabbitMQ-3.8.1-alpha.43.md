@@ -87,6 +87,7 @@ Commits since `v3.8.1-beta.2`:
 
 Commits since `v3.8.1-beta.2`:
 
+* rabbit_mqtt_collector: Pass several node IDs to ra:query_leader() ([`0a932ca`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0a932ca0bbe0edd2cd8ef4143a2f7a235cdcb718))
 * Update rabbitmq-components.mk ([`e036310`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e036310d0a3c8de5eb4efb046a650783897460a3))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
@@ -395,6 +396,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* rabbit_mqtt_collector: Pass several node IDs to ra:query_leader() ([`0a932ca`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0a932ca0bbe0edd2cd8ef4143a2f7a235cdcb718))
 * Update rabbitmq-components.mk ([`e036310`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e036310d0a3c8de5eb4efb046a650783897460a3))
 * (c) year ([`5002121`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/50021216c49a0598e34ce33ece2e17bd1295aca5))
 * Update rabbitmq-components.mk ([`e54a4e9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e54a4e9e48bc9325274a883be1a699d01e819ed9))
