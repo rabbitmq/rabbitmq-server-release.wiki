@@ -148,6 +148,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Revert "Update rabbitmq-components.mk" ([`7911762`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7911762ebf145d9d88f37fd6f275f97b56187b98))
+* Update rabbitmq-components.mk ([`95eba4b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/95eba4b6d1ce531835fbeb66a454df2961650624))
 * Update rabbitmq-components.mk ([`293a60b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/293a60b88202e760086cb99ebea179412750562f))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
