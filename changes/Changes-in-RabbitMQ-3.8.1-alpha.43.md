@@ -245,6 +245,7 @@ Commits since `v3.8.1-beta.2`:
 
 Commits since `v3.8.1-beta.2`:
 
+* Update rabbitmq-components.mk ([`269d370`](https://github.com/rabbitmq/rabbitmq-server-release/commit/269d37019905db6e7d3f4741d6b0fe4351b591dd))
 * Update rabbitmq-components.mk ([`a29fa22`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a29fa22dbe9ed8c08e1cf77d6533c571fcb1f111))
 
 # Changes since RabbitMQ 3.8.0
@@ -626,6 +627,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Update rabbitmq-components.mk ([`269d370`](https://github.com/rabbitmq/rabbitmq-server-release/commit/269d37019905db6e7d3f4741d6b0fe4351b591dd))
 * Update rabbitmq-components.mk ([`a29fa22`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a29fa22dbe9ed8c08e1cf77d6533c571fcb1f111))
 * Add package changelog entries for 3.8.1-beta.2 ([`07a2e78`](https://github.com/rabbitmq/rabbitmq-server-release/commit/07a2e78fee25b67b9129e886da0728d661882485))
 * RPM: New targets to build RHEL8 packages ([`789939d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/789939d5c50eaf000b0a90372bcc0f774f906733))
