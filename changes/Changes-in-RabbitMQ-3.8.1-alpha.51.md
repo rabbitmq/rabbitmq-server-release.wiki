@@ -10,15 +10,9 @@ Commits since `v3.8.1-beta.2`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.1-beta.2`:
+Commits since `v3.8.1-rc.1`:
 
-* Update rabbitmq-components.mk ([`7e9c97882`](https://github.com/rabbitmq/rabbitmq-server/commit/7e9c978828f42c2f42f5fc7362493bfe5eea3f8d))
-* Merge pull request #2153 from rabbitmq/remove-rabbit-fifo-assertion ([`7cfaf8bbd`](https://github.com/rabbitmq/rabbitmq-server/commit/7cfaf8bbd10c56b02ba1335531d1baf9e5d7a856))
-* Make sure raft.segment_max_entries is a power of 2 in examples ([`3035a0436`](https://github.com/rabbitmq/rabbitmq-server/commit/3035a04363cdebd2c5451aa9ada9b98b3ead1061))
-* Merge pull request #2149 from rabbitmq/rabbitmq-server-2140 ([`d427e1d6b`](https://github.com/rabbitmq/rabbitmq-server/commit/d427e1d6bf6cf59e1c99fdd4838f79ed179d0441))
-* Merge pull request #2148 from rabbitmq/rabbitmq-cli-386 ([`42987b9b0`](https://github.com/rabbitmq/rabbitmq-server/commit/42987b9b019acfe597d134a239dea06ff8738b2a))
-* Merge pull request #2141 from rabbitmq/reserve-qq-file-handles ([`42ec6f4da`](https://github.com/rabbitmq/rabbitmq-server/commit/42ec6f4da8ef066a0ced8cd6aa7266b5d9c4916b))
-* Update rabbitmq-components.mk ([`903a61336`](https://github.com/rabbitmq/rabbitmq-server/commit/903a6133609c2af74022c556c52349d4c195d554))
+* Merge pull request #2155 from rabbitmq/format-reason-in-rabbit_reader ([`ed70791a5`](https://github.com/rabbitmq/rabbitmq-server/commit/ed70791a5e1c8ef14e7e53ad59503d68d9a45f90))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -339,6 +333,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #2155 from rabbitmq/format-reason-in-rabbit_reader ([`ed70791a5`](https://github.com/rabbitmq/rabbitmq-server/commit/ed70791a5e1c8ef14e7e53ad59503d68d9a45f90))
 * Update rabbitmq-components.mk ([`7e9c97882`](https://github.com/rabbitmq/rabbitmq-server/commit/7e9c978828f42c2f42f5fc7362493bfe5eea3f8d))
 * Merge pull request #2153 from rabbitmq/remove-rabbit-fifo-assertion ([`7cfaf8bbd`](https://github.com/rabbitmq/rabbitmq-server/commit/7cfaf8bbd10c56b02ba1335531d1baf9e5d7a856))
 * Make sure raft.segment_max_entries is a power of 2 in examples ([`3035a0436`](https://github.com/rabbitmq/rabbitmq-server/commit/3035a04363cdebd2c5451aa9ada9b98b3ead1061))
