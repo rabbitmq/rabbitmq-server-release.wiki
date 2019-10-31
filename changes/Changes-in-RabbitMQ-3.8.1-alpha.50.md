@@ -250,11 +250,10 @@ Commits since `v3.8.1-beta.2`:
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
-Commits since `v3.8.1-beta.2`:
+Commits since `v3.8.1-rc.1`:
 
+* Refactor to use ranch:start_listener/5 ([`70f18e5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/70f18e50d178e488fb67bf2401bc6ce954eabaa7))
 * Merge pull request #58 from rabbitmq/lrb-add-github-templates ([`ed74ed6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ed74ed69cc5f206083c69a26b0a57314d3430b17))
-* Update rabbitmq-components.mk ([`0864ddb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0864ddb48282fecccee40a8794843013d3161ae4))
-* Update rabbitmq-components.mk ([`d15163a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d15163a2a44ecac39fb23755dee57a1a711fb0f3))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
@@ -265,10 +264,9 @@ Commits since `v3.8.1-beta.2`:
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
-Commits since `v3.8.1-beta.2`:
+Commits since `v3.8.1-rc.1`:
 
-* Update rabbitmq-components.mk ([`ebf6e5f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ebf6e5fdca8665c35e9885a7714c4f62f578669a))
-* Update rabbitmq-components.mk ([`8e5c5d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8e5c5d7fc3e202259152789f0aec725f2c197780))
+* Refactor to use ranch:start_listener/5 ([`68b235d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/68b235d949116fa0bbabd82ac2abe9d958c73045))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
@@ -678,6 +676,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Refactor to use ranch:start_listener/5 ([`70f18e5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/70f18e50d178e488fb67bf2401bc6ce954eabaa7))
 * Merge pull request #58 from rabbitmq/lrb-add-github-templates ([`ed74ed6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ed74ed69cc5f206083c69a26b0a57314d3430b17))
 * Update rabbitmq-components.mk ([`0864ddb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0864ddb48282fecccee40a8794843013d3161ae4))
 * Update rabbitmq-components.mk ([`d15163a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d15163a2a44ecac39fb23755dee57a1a711fb0f3))
@@ -697,6 +696,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Refactor to use ranch:start_listener/5 ([`68b235d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/68b235d949116fa0bbabd82ac2abe9d958c73045))
 * Update rabbitmq-components.mk ([`ebf6e5f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ebf6e5fdca8665c35e9885a7714c4f62f578669a))
 * Update rabbitmq-components.mk ([`8e5c5d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8e5c5d7fc3e202259152789f0aec725f2c197780))
 * Update rabbitmq-components.mk ([`3efd163`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3efd1631ace58be2a4fba0a178301d5787594811))
