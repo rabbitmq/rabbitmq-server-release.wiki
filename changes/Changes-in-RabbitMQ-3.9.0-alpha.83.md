@@ -139,6 +139,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Ensure results match expected rabbit_authz_backend behaviour ([`2df15aa`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2df15aabde677573ea721503cffe8b71ffe45647))
 * Add a Dockerfile for running integration tests ([`ab45b20`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ab45b20664181cd02e054280a9fed78d5b7358f7))
 * Add a Dockerfile for running integration tests ([`590bcf4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/590bcf425a08237edb84140b3a785444e8549327))
 * Add warning messages when configuration values do not make sense ([`b3dfc29`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b3dfc29734867de606572aa6dc0d2f5dff351152))
@@ -2039,6 +2040,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Ensure results match expected rabbit_authz_backend behaviour ([`2df15aa`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2df15aabde677573ea721503cffe8b71ffe45647))
 * Add a Dockerfile for running integration tests ([`ab45b20`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ab45b20664181cd02e054280a9fed78d5b7358f7))
 * Add a Dockerfile for running integration tests ([`590bcf4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/590bcf425a08237edb84140b3a785444e8549327))
 * Add warning messages when configuration values do not make sense ([`b3dfc29`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b3dfc29734867de606572aa6dc0d2f5dff351152))
