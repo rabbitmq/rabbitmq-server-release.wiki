@@ -18,6 +18,18 @@ Commits since `v3.7.20`:
 
 * Merge pull request #141 from rabbitmq/rabbitmq-stomp-140 ([`5e65c85`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5e65c85ad2d33a054bb8dac8ed38d4a9b1e8fd64))
 
+## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
+
+Commits since `v3.7.20`:
+
+* Refactor to use ranch:start_listener/5 ([`ff4d11e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ff4d11e38406b1813e5c3bea4d07bf33d9fff5a8))
+
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `v3.7.20`:
+
+* Refactor to use ranch:start_listener/5 ([`ed5baab`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ed5baab673e5c087801b6496defae447e9839c14))
+
 # Changes since RabbitMQ 3.7.20
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
@@ -37,3 +49,15 @@ Commits since `v3.7.20`:
 Commits since `v3.7.20`:
 
 * Merge pull request #141 from rabbitmq/rabbitmq-stomp-140 ([`5e65c85`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5e65c85ad2d33a054bb8dac8ed38d4a9b1e8fd64))
+
+## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
+
+Commits since `v3.7.20`:
+
+* Refactor to use ranch:start_listener/5 ([`ff4d11e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ff4d11e38406b1813e5c3bea4d07bf33d9fff5a8))
+
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `v3.7.20`:
+
+* Refactor to use ranch:start_listener/5 ([`ed5baab`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ed5baab673e5c087801b6496defae447e9839c14))
