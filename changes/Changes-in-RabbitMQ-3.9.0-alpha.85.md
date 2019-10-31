@@ -349,6 +349,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Refactor to use ranch:start_listener/5 ([`a74e7ff`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a74e7ff81e4837cdcead8eca1a3d28b43810a6be))
 * Add GitHub issue and PR templates ([`37c09f6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/37c09f65ae6b3e210679a119158d91c4c82f81f8))
 * Update rabbitmq-components.mk ([`bfb9640`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bfb964072575d5d901e6189f2892b774acf353a2))
 
@@ -362,6 +363,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Refactor to use ranch:start_listener/5 ([`526a034`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/526a03479c181cb136ecdbf1fe6c530aaf82b37e))
 * Update rabbitmq-components.mk ([`03c84fb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/03c84fb1c076814981c9210d40f685b562ecc8dd))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
@@ -3900,6 +3902,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Refactor to use ranch:start_listener/5 ([`a74e7ff`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a74e7ff81e4837cdcead8eca1a3d28b43810a6be))
 * Add GitHub issue and PR templates ([`37c09f6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/37c09f65ae6b3e210679a119158d91c4c82f81f8))
 * Update rabbitmq-components.mk ([`bfb9640`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bfb964072575d5d901e6189f2892b774acf353a2))
 * Update rabbitmq-components.mk ([`e9a140c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e9a140ced30f7ef0c6fad475e84719ebfe096bdf))
@@ -4044,6 +4047,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Refactor to use ranch:start_listener/5 ([`526a034`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/526a03479c181cb136ecdbf1fe6c530aaf82b37e))
 * Update rabbitmq-components.mk ([`03c84fb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/03c84fb1c076814981c9210d40f685b562ecc8dd))
 * Update rabbitmq-components.mk ([`b3b865e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b3b865e8a37f0b70053b6a2799eab101efb3e72b))
 * Update erlang.mk ([`bd31700`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bd3170082f2aea1a8d6915d469f682ae9416712f))
