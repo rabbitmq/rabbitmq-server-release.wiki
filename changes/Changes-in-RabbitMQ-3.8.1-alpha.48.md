@@ -56,10 +56,9 @@ Commits since `v3.8.1-beta.2`:
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
-Commits since `v3.8.1-beta.2`:
+Commits since `v3.8.1-rc.1`:
 
-* Update rabbitmq-components.mk ([`1f70115`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1f701152fd6f53475fd8fae1f1db523f8e86a3e6))
-* Update rabbitmq-components.mk ([`4bf6d49`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4bf6d494276636afc4196ebd332a45006fa9dfe5))
+* Merge pull request #117 from rabbitmq/rabbitmq-auth-backend-ldap-116 ([`c8168df`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c8168df443100963ffd8277a7392080a74f1f648))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
@@ -429,6 +428,7 @@ Commits since `v3.8.0`:
 
 Commits since `v3.8.0`:
 
+* Merge pull request #117 from rabbitmq/rabbitmq-auth-backend-ldap-116 ([`c8168df`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c8168df443100963ffd8277a7392080a74f1f648))
 * Update rabbitmq-components.mk ([`1f70115`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1f701152fd6f53475fd8fae1f1db523f8e86a3e6))
 * Update rabbitmq-components.mk ([`4bf6d49`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4bf6d494276636afc4196ebd332a45006fa9dfe5))
 * Merge pull request #114 from rabbitmq/lrb-warn-settings ([`71c6ff5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/71c6ff50fc4fd3ec2d4b57d442a1ce8a897e2086))
