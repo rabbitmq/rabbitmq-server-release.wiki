@@ -348,6 +348,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add GitHub issue and PR templates ([`37c09f6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/37c09f65ae6b3e210679a119158d91c4c82f81f8))
 * Update rabbitmq-components.mk ([`bfb9640`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bfb964072575d5d901e6189f2892b774acf353a2))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
@@ -3897,6 +3898,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add GitHub issue and PR templates ([`37c09f6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/37c09f65ae6b3e210679a119158d91c4c82f81f8))
 * Update rabbitmq-components.mk ([`bfb9640`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bfb964072575d5d901e6189f2892b774acf353a2))
 * Update rabbitmq-components.mk ([`e9a140c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e9a140ced30f7ef0c6fad475e84719ebfe096bdf))
 * Update erlang.mk ([`53a134a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/53a134a63d32265d8f01939179bbc316b6cd35d9))
