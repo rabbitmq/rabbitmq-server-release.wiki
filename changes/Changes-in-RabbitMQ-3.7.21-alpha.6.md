@@ -1,5 +1,11 @@
 # Changes since RabbitMQ 3.7.20
 
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.20`:
+
+* Merge pull request #2155 from rabbitmq/format-reason-in-rabbit_reader ([`d75eb86da`](https://github.com/rabbitmq/rabbitmq-server/commit/d75eb86dae6fbdc79b5413eb577bf36d9f3a6c87))
+
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
 Commits since `v3.7.20`:
@@ -31,6 +37,12 @@ Commits since `v3.7.20`:
 * Refactor to use ranch:start_listener/5 ([`ed5baab`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ed5baab673e5c087801b6496defae447e9839c14))
 
 # Changes since RabbitMQ 3.7.20
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.20`:
+
+* Merge pull request #2155 from rabbitmq/format-reason-in-rabbit_reader ([`d75eb86da`](https://github.com/rabbitmq/rabbitmq-server/commit/d75eb86dae6fbdc79b5413eb577bf36d9f3a6c87))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
