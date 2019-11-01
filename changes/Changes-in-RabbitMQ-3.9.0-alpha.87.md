@@ -16,6 +16,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Warn about HiPE deprecation ([`151ad8dd0`](https://github.com/rabbitmq/rabbitmq-server/commit/151ad8dd013766554ecae8ef143dc63f44f8d3ab))
 * rabbit_reader: Format `Explanation` before passing it ([`4b644692a`](https://github.com/rabbitmq/rabbitmq-server/commit/4b644692a41732dff21970ed1cfe640a848e61b7))
 * rabbit_fifo: remove assertion ([`d82f00288`](https://github.com/rabbitmq/rabbitmq-server/commit/d82f002883fd9401f20a39cd3efaefd6e2587aa0))
 * Make sure raft.segment_max_entries is a power of 2 in examples ([`170e14f13`](https://github.com/rabbitmq/rabbitmq-server/commit/170e14f1343a234f33bf82adb28c58dc97db0f0a))
@@ -701,6 +702,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Warn about HiPE deprecation ([`151ad8dd0`](https://github.com/rabbitmq/rabbitmq-server/commit/151ad8dd013766554ecae8ef143dc63f44f8d3ab))
 * rabbit_reader: Format `Explanation` before passing it ([`4b644692a`](https://github.com/rabbitmq/rabbitmq-server/commit/4b644692a41732dff21970ed1cfe640a848e61b7))
 * rabbit_fifo: remove assertion ([`d82f00288`](https://github.com/rabbitmq/rabbitmq-server/commit/d82f002883fd9401f20a39cd3efaefd6e2587aa0))
 * Make sure raft.segment_max_entries is a power of 2 in examples ([`170e14f13`](https://github.com/rabbitmq/rabbitmq-server/commit/170e14f1343a234f33bf82adb28c58dc97db0f0a))
