@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.1-rc.1
+# Changes since RabbitMQ 3.8.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -315,7 +315,7 @@ Commits since `v3.8.1-beta.2`:
 * Merge pull request #19 from rabbitmq/rabbitmq-peer-discovery-common-11-followup ([`8e3de71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8e3de71762d965b8c9c75fbeb702f228fbe29f8d))
 * Update rabbitmq-components.mk ([`1c8c525`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1c8c525a26a73070a1b4fcd7c8a4a8d849badfa1))
 
-# Changes since RabbitMQ 3.8.0
+# Changes since RabbitMQ 3.8.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -776,17 +776,3 @@ Commits since `v3.8.0`:
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`98c1d02`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/98c1d025b3d3ea8138f95e0f9e4d7165d3f6ddfc))
 * Update rabbitmq-components.mk ([`4bc3ec2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4bc3ec2b92d0c08aa1a3fde5c0e0bdf823c75a05))
 * Update rabbitmq-components.mk ([`4e097b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4e097b973ecbd625ebee441f1765a6c222767676))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.0`:
-
-* Add package changelog entries for 3.8.1-rc.1 ([`826ae8a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/826ae8a38daafad04a781729e3ded13906041d86))
-* Update rabbitmq-components.mk ([`269d370`](https://github.com/rabbitmq/rabbitmq-server-release/commit/269d37019905db6e7d3f4741d6b0fe4351b591dd))
-* Update rabbitmq-components.mk ([`a29fa22`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a29fa22dbe9ed8c08e1cf77d6533c571fcb1f111))
-* Add package changelog entries for 3.8.1-beta.2 ([`07a2e78`](https://github.com/rabbitmq/rabbitmq-server-release/commit/07a2e78fee25b67b9129e886da0728d661882485))
-* RPM: New targets to build RHEL8 packages ([`789939d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/789939d5c50eaf000b0a90372bcc0f774f906733))
-* Install a new CLI, `rabbitmq-upgrade` ([`122d5f2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/122d5f2896f65ba803ca0d79660caa6bb43ab59c))
-* Add package changelog entries for 3.8.1-beta.1 ([`631ef0d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/631ef0d5e056731a766bab7cc4f9c7002ffc7af5))
-* Update rabbitmq-components.mk ([`6e3c043`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6e3c043f55b8cd612fdad3ea19d2990d0c1b8156))
-* Update rabbitmq-components.mk ([`a27ad81`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a27ad8135683ba69f80edb6be511ab04e14f82c3))
