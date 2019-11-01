@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.20
+# Changes since RabbitMQ 3.7.21
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
@@ -36,7 +36,7 @@ Commits since `v3.7.20`:
 
 * Refactor to use ranch:start_listener/5 ([`ed5baab`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ed5baab673e5c087801b6496defae447e9839c14))
 
-# Changes since RabbitMQ 3.7.20
+# Changes since RabbitMQ 3.7.21
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
