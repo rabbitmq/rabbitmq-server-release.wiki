@@ -18,11 +18,23 @@ Commits since `v3.7.20`:
 
 * Expose rabbitmq_event_exchange.vhost to new style config ([`bde8836`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bde8836294b398c053f46791537700be874ac834))
 
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `v3.7.21`:
+
+* Merge pull request #215 from rabbitmq/rabbitmq-mqtt-214 Downgrade QoS 2 to QoS 1 when sending Last Will (cherry picked from commit 77f92781d7067f5662f0327e0b29b285960c69ab) ([`a92e3dd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a92e3dd4d8aa18b7a80a7099eef738374f0873a7))
+
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
 Commits since `v3.7.20`:
 
 * Merge pull request #141 from rabbitmq/rabbitmq-stomp-140 ([`5e65c85`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5e65c85ad2d33a054bb8dac8ed38d4a9b1e8fd64))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.21`:
+
+* Merge pull request #84 from rabbitmq/exometer-slide-remove-orddict ([`f029950`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f029950132e2647437943f2c30adc1fe59ae01d0))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
@@ -62,11 +74,23 @@ Commits since `v3.7.20`:
 
 * Expose rabbitmq_event_exchange.vhost to new style config ([`bde8836`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bde8836294b398c053f46791537700be874ac834))
 
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `v3.7.21`:
+
+* Merge pull request #215 from rabbitmq/rabbitmq-mqtt-214 Downgrade QoS 2 to QoS 1 when sending Last Will (cherry picked from commit 77f92781d7067f5662f0327e0b29b285960c69ab) ([`a92e3dd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a92e3dd4d8aa18b7a80a7099eef738374f0873a7))
+
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
 Commits since `v3.7.20`:
 
 * Merge pull request #141 from rabbitmq/rabbitmq-stomp-140 ([`5e65c85`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5e65c85ad2d33a054bb8dac8ed38d4a9b1e8fd64))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.21`:
+
+* Merge pull request #84 from rabbitmq/exometer-slide-remove-orddict ([`f029950`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f029950132e2647437943f2c30adc1fe59ae01d0))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
