@@ -190,6 +190,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update .travis.yml ([`dbfa598`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dbfa59820364ddd01e672592c388172fb736b9e7))
+* Use a topic name that has R and W permissions ([`cf0c529`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf0c52968763880e653f868853d3b455491d21e5))
+* Downgrade QoS 2 to QoS 1 when sending Last Will ([`b2f2e2f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b2f2e2f1e300a8e3d23b116625fa2e5c64652b66))
 * rabbit_mqtt_collector: Pass several node IDs to ra:query_leader() ([`95fd154`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/95fd15409ace7523b7153c6a340a0b910354d414))
 * (c) year ([`b55d6ef`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b55d6ef583859564fa1cb952fa7693df53404325))
 * Modernize Java test suite ([`0d11d2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d11d2dcd29553a114db93be2b4aa5e914269448))
@@ -265,6 +268,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Replace use of orddict with map ([`4528d36`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4528d36c8586517d68f906000038e25228a0f846))
 * Format queue type field ([`9083a80`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9083a80d568f418648807684ef4ada58df259cbe))
 * Update rabbitmq-components.mk ([`fc87bdb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fc87bdb0a020b76e098cec74e09093262af3602c))
 
@@ -2523,6 +2527,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Update .travis.yml ([`dbfa598`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dbfa59820364ddd01e672592c388172fb736b9e7))
+* Use a topic name that has R and W permissions ([`cf0c529`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf0c52968763880e653f868853d3b455491d21e5))
+* Downgrade QoS 2 to QoS 1 when sending Last Will ([`b2f2e2f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b2f2e2f1e300a8e3d23b116625fa2e5c64652b66))
 * rabbit_mqtt_collector: Pass several node IDs to ra:query_leader() ([`95fd154`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/95fd15409ace7523b7153c6a340a0b910354d414))
 * (c) year ([`b55d6ef`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b55d6ef583859564fa1cb952fa7693df53404325))
 * Modernize Java test suite ([`0d11d2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d11d2dcd29553a114db93be2b4aa5e914269448))
@@ -3168,6 +3175,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Replace use of orddict with map ([`4528d36`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4528d36c8586517d68f906000038e25228a0f846))
 * Format queue type field ([`9083a80`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9083a80d568f418648807684ef4ada58df259cbe))
 * Update rabbitmq-components.mk ([`fc87bdb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fc87bdb0a020b76e098cec74e09093262af3602c))
 * Update rabbitmq-components.mk ([`3cb06a7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3cb06a7fb4b6dde93f4f1544e136cc65eaf5f0d7))
