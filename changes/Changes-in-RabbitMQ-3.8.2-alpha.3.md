@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.1-rc.1
+# Changes since RabbitMQ 3.8.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -98,11 +98,9 @@ Commits since `v3.8.1-beta.2`:
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.8.1-beta.2`:
+Commits since `v3.8.1`:
 
-* Update rabbitmq-components.mk ([`0d40fe8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d40fe8d603d36ee377f0d46921f4d0c1cff1ed3))
-* rabbit_mqtt_collector: Pass several node IDs to ra:query_leader() ([`0a932ca`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0a932ca0bbe0edd2cd8ef4143a2f7a235cdcb718))
-* Update rabbitmq-components.mk ([`e036310`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e036310d0a3c8de5eb4efb046a650783897460a3))
+* Merge pull request #215 from rabbitmq/rabbitmq-mqtt-214 ([`7f99edc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7f99edc04ed142b2a07fd120144497648a56bffe))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
@@ -156,10 +154,9 @@ Commits since `v3.8.1-beta.2`:
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.8.1-beta.2`:
+Commits since `v3.8.1`:
 
-* Update rabbitmq-components.mk ([`f908da1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f908da14c3c590a5b89ad1242c1b26157a36c197))
-* Update rabbitmq-components.mk ([`eb648cb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/eb648cb38d411bb13864b10750c2db63d4de0cdb))
+* Merge pull request #84 from rabbitmq/exometer-slide-remove-orddict ([`fc2924a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fc2924a0c74b98fbcd52ab6166c0a4ef8d04a629))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
@@ -315,13 +312,7 @@ Commits since `v3.8.1-beta.2`:
 * Merge pull request #19 from rabbitmq/rabbitmq-peer-discovery-common-11-followup ([`8e3de71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8e3de71762d965b8c9c75fbeb702f228fbe29f8d))
 * Update rabbitmq-components.mk ([`1c8c525`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1c8c525a26a73070a1b4fcd7c8a4a8d849badfa1))
 
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.1-rc.1`:
-
-* Add package changelog entries for 3.8.1 ([`dec44a7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/dec44a77aa42c20022aace66a8beb8f20a9ec5c2))
-
-# Changes since RabbitMQ 3.8.0
+# Changes since RabbitMQ 3.8.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -450,14 +441,9 @@ Commits since `v3.8.0`:
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.8.0`:
+Commits since `v3.8.1`:
 
-* Update rabbitmq-components.mk ([`0d40fe8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d40fe8d603d36ee377f0d46921f4d0c1cff1ed3))
-* rabbit_mqtt_collector: Pass several node IDs to ra:query_leader() ([`0a932ca`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0a932ca0bbe0edd2cd8ef4143a2f7a235cdcb718))
-* Update rabbitmq-components.mk ([`e036310`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e036310d0a3c8de5eb4efb046a650783897460a3))
-* (c) year ([`5002121`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/50021216c49a0598e34ce33ece2e17bd1295aca5))
-* Update rabbitmq-components.mk ([`e54a4e9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e54a4e9e48bc9325274a883be1a699d01e819ed9))
-* Update rabbitmq-components.mk ([`bf6f175`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bf6f1759702cd83555f9b10bd788be93e4a2a142))
+* Merge pull request #215 from rabbitmq/rabbitmq-mqtt-214 ([`7f99edc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7f99edc04ed142b2a07fd120144497648a56bffe))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
@@ -528,12 +514,9 @@ Commits since `v3.8.0`:
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.8.0`:
+Commits since `v3.8.1`:
 
-* Update rabbitmq-components.mk ([`f908da1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f908da14c3c590a5b89ad1242c1b26157a36c197))
-* Update rabbitmq-components.mk ([`eb648cb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/eb648cb38d411bb13864b10750c2db63d4de0cdb))
-* Update rabbitmq-components.mk ([`348a7c3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/348a7c3cb4241081a531fd53a044be113f7c0d9a))
-* Update rabbitmq-components.mk ([`0dfb580`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0dfb5801f6e9b2db5705e362bee71b33052bfa97))
+* Merge pull request #84 from rabbitmq/exometer-slide-remove-orddict ([`fc2924a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fc2924a0c74b98fbcd52ab6166c0a4ef8d04a629))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
@@ -742,18 +725,3 @@ Commits since `v3.8.0`:
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`98c1d02`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/98c1d025b3d3ea8138f95e0f9e4d7165d3f6ddfc))
 * Update rabbitmq-components.mk ([`4bc3ec2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4bc3ec2b92d0c08aa1a3fde5c0e0bdf823c75a05))
 * Update rabbitmq-components.mk ([`4e097b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4e097b973ecbd625ebee441f1765a6c222767676))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.0`:
-
-* Add package changelog entries for 3.8.1 ([`dec44a7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/dec44a77aa42c20022aace66a8beb8f20a9ec5c2))
-* Add package changelog entries for 3.8.1-rc.1 ([`826ae8a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/826ae8a38daafad04a781729e3ded13906041d86))
-* Update rabbitmq-components.mk ([`269d370`](https://github.com/rabbitmq/rabbitmq-server-release/commit/269d37019905db6e7d3f4741d6b0fe4351b591dd))
-* Update rabbitmq-components.mk ([`a29fa22`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a29fa22dbe9ed8c08e1cf77d6533c571fcb1f111))
-* Add package changelog entries for 3.8.1-beta.2 ([`07a2e78`](https://github.com/rabbitmq/rabbitmq-server-release/commit/07a2e78fee25b67b9129e886da0728d661882485))
-* RPM: New targets to build RHEL8 packages ([`789939d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/789939d5c50eaf000b0a90372bcc0f774f906733))
-* Install a new CLI, `rabbitmq-upgrade` ([`122d5f2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/122d5f2896f65ba803ca0d79660caa6bb43ab59c))
-* Add package changelog entries for 3.8.1-beta.1 ([`631ef0d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/631ef0d5e056731a766bab7cc4f9c7002ffc7af5))
-* Update rabbitmq-components.mk ([`6e3c043`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6e3c043f55b8cd612fdad3ea19d2990d0c1b8156))
-* Update rabbitmq-components.mk ([`a27ad81`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a27ad8135683ba69f80edb6be511ab04e14f82c3))
