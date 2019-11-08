@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.21
+# Changes since RabbitMQ 3.7.22-rc.1
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
@@ -43,3 +43,9 @@ Commits since `v3.7.21`:
 Commits since `v3.7.21`:
 
 * Merge pull request #84 from rabbitmq/exometer-slide-remove-orddict ([`f029950`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f029950132e2647437943f2c30adc1fe59ae01d0))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.21`:
+
+* Add package changelog entries for 3.7.22-rc.1 ([`ba577ce`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ba577ce84ba735beb54b20676e9e078629cf7724))
