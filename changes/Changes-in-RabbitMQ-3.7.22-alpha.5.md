@@ -1,0 +1,45 @@
+# Changes since RabbitMQ 3.7.21
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.21`:
+
+* Merge pull request #2159 from rabbitmq/rabbitmq-server-2158 ([`184e2e99d`](https://github.com/rabbitmq/rabbitmq-server/commit/184e2e99d798a082d4222e4b78b3c93e23d9834d))
+
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `v3.7.21`:
+
+* Remove an accidentally committed conflict marker ([`d602b74`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d602b74ac6bc6babe6368dd2770a642825f6729e))
+* Merge pull request #217 from velimir/cache-topic-access ([`bb3bd56`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bb3bd56bd0a5a5cf7e67d2446e70d33727e1a439))
+* Merge pull request #216 from velimir/convert-cache ([`d3ee921`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d3ee921888ced5545023bc8ac07fcfdf03a8383b))
+* Merge pull request #215 from rabbitmq/rabbitmq-mqtt-214 Downgrade QoS 2 to QoS 1 when sending Last Will (cherry picked from commit 77f92781d7067f5662f0327e0b29b285960c69ab) ([`a92e3dd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a92e3dd4d8aa18b7a80a7099eef738374f0873a7))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.21`:
+
+* Merge pull request #84 from rabbitmq/exometer-slide-remove-orddict ([`f029950`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f029950132e2647437943f2c30adc1fe59ae01d0))
+
+# Changes since RabbitMQ 3.7.21
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.21`:
+
+* Merge pull request #2159 from rabbitmq/rabbitmq-server-2158 ([`184e2e99d`](https://github.com/rabbitmq/rabbitmq-server/commit/184e2e99d798a082d4222e4b78b3c93e23d9834d))
+
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `v3.7.21`:
+
+* Remove an accidentally committed conflict marker ([`d602b74`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d602b74ac6bc6babe6368dd2770a642825f6729e))
+* Merge pull request #217 from velimir/cache-topic-access ([`bb3bd56`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bb3bd56bd0a5a5cf7e67d2446e70d33727e1a439))
+* Merge pull request #216 from velimir/convert-cache ([`d3ee921`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d3ee921888ced5545023bc8ac07fcfdf03a8383b))
+* Merge pull request #215 from rabbitmq/rabbitmq-mqtt-214 Downgrade QoS 2 to QoS 1 when sending Last Will (cherry picked from commit 77f92781d7067f5662f0327e0b29b285960c69ab) ([`a92e3dd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a92e3dd4d8aa18b7a80a7099eef738374f0873a7))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.21`:
+
+* Merge pull request #84 from rabbitmq/exometer-slide-remove-orddict ([`f029950`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f029950132e2647437943f2c30adc1fe59ae01d0))
