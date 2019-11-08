@@ -16,6 +16,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Take infinity timeout into account ([`863bc0567`](https://github.com/rabbitmq/rabbitmq-server/commit/863bc05679ab3a48758d612d5a0b2e2985b08ab2))
 * Warn about HiPE deprecation ([`151ad8dd0`](https://github.com/rabbitmq/rabbitmq-server/commit/151ad8dd013766554ecae8ef143dc63f44f8d3ab))
 * rabbit_reader: Format `Explanation` before passing it ([`4b644692a`](https://github.com/rabbitmq/rabbitmq-server/commit/4b644692a41732dff21970ed1cfe640a848e61b7))
 * rabbit_fifo: remove assertion ([`d82f00288`](https://github.com/rabbitmq/rabbitmq-server/commit/d82f002883fd9401f20a39cd3efaefd6e2587aa0))
@@ -190,6 +191,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* limit topic permission cache size ([`1252abf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1252abfd834615228cf4f0b842ff4446de577533))
+* cache topic permission access ([`a348fc8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a348fc8ca8f5e44f8829fd0325d1228965d8c217))
+* cache topic translation results ([`d850c68`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d850c6845bc69606446b5fb8c9420aad85eaff66))
 * Update .travis.yml ([`dbfa598`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dbfa59820364ddd01e672592c388172fb736b9e7))
 * Use a topic name that has R and W permissions ([`cf0c529`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf0c52968763880e653f868853d3b455491d21e5))
 * Downgrade QoS 2 to QoS 1 when sending Last Will ([`b2f2e2f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b2f2e2f1e300a8e3d23b116625fa2e5c64652b66))
@@ -706,6 +710,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Take infinity timeout into account ([`863bc0567`](https://github.com/rabbitmq/rabbitmq-server/commit/863bc05679ab3a48758d612d5a0b2e2985b08ab2))
 * Warn about HiPE deprecation ([`151ad8dd0`](https://github.com/rabbitmq/rabbitmq-server/commit/151ad8dd013766554ecae8ef143dc63f44f8d3ab))
 * rabbit_reader: Format `Explanation` before passing it ([`4b644692a`](https://github.com/rabbitmq/rabbitmq-server/commit/4b644692a41732dff21970ed1cfe640a848e61b7))
 * rabbit_fifo: remove assertion ([`d82f00288`](https://github.com/rabbitmq/rabbitmq-server/commit/d82f002883fd9401f20a39cd3efaefd6e2587aa0))
@@ -2527,6 +2532,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* limit topic permission cache size ([`1252abf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1252abfd834615228cf4f0b842ff4446de577533))
+* cache topic permission access ([`a348fc8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a348fc8ca8f5e44f8829fd0325d1228965d8c217))
+* cache topic translation results ([`d850c68`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d850c6845bc69606446b5fb8c9420aad85eaff66))
 * Update .travis.yml ([`dbfa598`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dbfa59820364ddd01e672592c388172fb736b9e7))
 * Use a topic name that has R and W permissions ([`cf0c529`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf0c52968763880e653f868853d3b455491d21e5))
 * Downgrade QoS 2 to QoS 1 when sending Last Will ([`b2f2e2f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b2f2e2f1e300a8e3d23b116625fa2e5c64652b66))
