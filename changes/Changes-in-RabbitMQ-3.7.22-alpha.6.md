@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.22-rc.1
+# Changes since RabbitMQ 3.7.21
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
@@ -15,11 +15,23 @@ Commits since `v3.7.21`:
 * Merge pull request #216 from velimir/convert-cache ([`d3ee921`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d3ee921888ced5545023bc8ac07fcfdf03a8383b))
 * Merge pull request #215 from rabbitmq/rabbitmq-mqtt-214 Downgrade QoS 2 to QoS 1 when sending Last Will (cherry picked from commit 77f92781d7067f5662f0327e0b29b285960c69ab) ([`a92e3dd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a92e3dd4d8aa18b7a80a7099eef738374f0873a7))
 
+## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
+
+Commits since `v3.7.22-rc.1`:
+
+* Use protocol specific name for listener listing i.e. Prometheus ([`13743f4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/13743f4fa010bec3cff448e0d4eff48ed1329604))
+
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
 Commits since `v3.7.21`:
 
 * Merge pull request #84 from rabbitmq/exometer-slide-remove-orddict ([`f029950`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f029950132e2647437943f2c30adc1fe59ae01d0))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.21`:
+
+* Add package changelog entries for 3.7.22-rc.1 ([`ba577ce`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ba577ce84ba735beb54b20676e9e078629cf7724))
 
 # Changes since RabbitMQ 3.7.21
 
@@ -37,6 +49,12 @@ Commits since `v3.7.21`:
 * Merge pull request #217 from velimir/cache-topic-access ([`bb3bd56`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bb3bd56bd0a5a5cf7e67d2446e70d33727e1a439))
 * Merge pull request #216 from velimir/convert-cache ([`d3ee921`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d3ee921888ced5545023bc8ac07fcfdf03a8383b))
 * Merge pull request #215 from rabbitmq/rabbitmq-mqtt-214 Downgrade QoS 2 to QoS 1 when sending Last Will (cherry picked from commit 77f92781d7067f5662f0327e0b29b285960c69ab) ([`a92e3dd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a92e3dd4d8aa18b7a80a7099eef738374f0873a7))
+
+## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
+
+Commits since `v3.7.21`:
+
+* Use protocol specific name for listener listing i.e. Prometheus ([`13743f4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/13743f4fa010bec3cff448e0d4eff48ed1329604))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
