@@ -296,6 +296,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Ignore test/config_schema_SUITE_data/schema/ ([`7744fc9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7744fc9f2b57d540b2c789faf3be861a3fad47f8))
+* Update README.md ([`b75abd9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b75abd99afd5361e7359a17e0ac7ecea21f2e7cf))
 * Add make target for import-friendly rabbitmq-exporter_vs_rabbitmq-prometheus dashboard ([`e6f707c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e6f707c6dcddb70ca5079de0e9c1fc80b51c6fc5))
 * Bump to latest RabbitMQ 3.9.x alpha, OTP & PerfTest stable ([`5ee1ea2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5ee1ea250c338d9a6b6154f40b7cd7ee1a8c84fa))
 * Make intervals consitent with other dashboards ([`3881fc2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3881fc2aae5e23f3b1af455cbdedafcd3ebecef1))
@@ -3629,6 +3631,8 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Ignore test/config_schema_SUITE_data/schema/ ([`7744fc9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7744fc9f2b57d540b2c789faf3be861a3fad47f8))
+* Update README.md ([`b75abd9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b75abd99afd5361e7359a17e0ac7ecea21f2e7cf))
 * Add make target for import-friendly rabbitmq-exporter_vs_rabbitmq-prometheus dashboard ([`e6f707c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e6f707c6dcddb70ca5079de0e9c1fc80b51c6fc5))
 * Bump to latest RabbitMQ 3.9.x alpha, OTP & PerfTest stable ([`5ee1ea2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5ee1ea250c338d9a6b6154f40b7cd7ee1a8c84fa))
 * Make intervals consitent with other dashboards ([`3881fc2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3881fc2aae5e23f3b1af455cbdedafcd3ebecef1))
