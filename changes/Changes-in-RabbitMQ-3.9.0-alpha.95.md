@@ -280,6 +280,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Remove direct login route ([`5b4fbfc6`](https://github.com/rabbitmq/rabbitmq-management/commit/5b4fbfc66ebc5ef53da0192cd09805b832ed26f4))
 * Travis CI: test on Ubuntu Bionic ([`b9dfd133`](https://github.com/rabbitmq/rabbitmq-management/commit/b9dfd1339b4745a4151445a82b6fc45e36812fa2))
 * is_classic should return true if x-queue-type not present ([`898c1215`](https://github.com/rabbitmq/rabbitmq-management/commit/898c1215d78e3ef2fc3b3ac0ca6325be91a95d10))
 * Ensure all data is read for multipart data ([`3780bff2`](https://github.com/rabbitmq/rabbitmq-management/commit/3780bff2f41c89e1c9d7366300eb8a33f8b3b217))
@@ -3287,6 +3288,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Remove direct login route ([`5b4fbfc6`](https://github.com/rabbitmq/rabbitmq-management/commit/5b4fbfc66ebc5ef53da0192cd09805b832ed26f4))
 * Travis CI: test on Ubuntu Bionic ([`b9dfd133`](https://github.com/rabbitmq/rabbitmq-management/commit/b9dfd1339b4745a4151445a82b6fc45e36812fa2))
 * is_classic should return true if x-queue-type not present ([`898c1215`](https://github.com/rabbitmq/rabbitmq-management/commit/898c1215d78e3ef2fc3b3ac0ca6325be91a95d10))
 * Ensure all data is read for multipart data ([`3780bff2`](https://github.com/rabbitmq/rabbitmq-management/commit/3780bff2f41c89e1c9d7366300eb8a33f8b3b217))
