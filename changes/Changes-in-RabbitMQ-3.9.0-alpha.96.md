@@ -280,6 +280,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Memory breakdown: clarify ([`90ec4003`](https://github.com/rabbitmq/rabbitmq-management/commit/90ec4003619c50d5e241330096b6360c86a70b8e))
+* Use decent language to refer to follower mirrored queue replicas ([`d37bb873`](https://github.com/rabbitmq/rabbitmq-management/commit/d37bb873fa6228aea295dfaf7099b02669e23735))
 * Remove direct login route ([`5b4fbfc6`](https://github.com/rabbitmq/rabbitmq-management/commit/5b4fbfc66ebc5ef53da0192cd09805b832ed26f4))
 * Travis CI: test on Ubuntu Bionic ([`b9dfd133`](https://github.com/rabbitmq/rabbitmq-management/commit/b9dfd1339b4745a4151445a82b6fc45e36812fa2))
 * is_classic should return true if x-queue-type not present ([`898c1215`](https://github.com/rabbitmq/rabbitmq-management/commit/898c1215d78e3ef2fc3b3ac0ca6325be91a95d10))
@@ -3288,6 +3290,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Memory breakdown: clarify ([`90ec4003`](https://github.com/rabbitmq/rabbitmq-management/commit/90ec4003619c50d5e241330096b6360c86a70b8e))
+* Use decent language to refer to follower mirrored queue replicas ([`d37bb873`](https://github.com/rabbitmq/rabbitmq-management/commit/d37bb873fa6228aea295dfaf7099b02669e23735))
 * Remove direct login route ([`5b4fbfc6`](https://github.com/rabbitmq/rabbitmq-management/commit/5b4fbfc66ebc5ef53da0192cd09805b832ed26f4))
 * Travis CI: test on Ubuntu Bionic ([`b9dfd133`](https://github.com/rabbitmq/rabbitmq-management/commit/b9dfd1339b4745a4151445a82b6fc45e36812fa2))
 * is_classic should return true if x-queue-type not present ([`898c1215`](https://github.com/rabbitmq/rabbitmq-management/commit/898c1215d78e3ef2fc3b3ac0ca6325be91a95d10))
