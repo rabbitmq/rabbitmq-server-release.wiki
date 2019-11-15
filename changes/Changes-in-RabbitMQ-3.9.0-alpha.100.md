@@ -279,6 +279,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Be extra defensive when inferring how many file descriptors are used ([`b431031`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b43103171b13a3fe21fcdb193df5ad764e8086a0))
 * Replace use of orddict with map ([`4528d36`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4528d36c8586517d68f906000038e25228a0f846))
 * Format queue type field ([`9083a80`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9083a80d568f418648807684ef4ada58df259cbe))
 * Update rabbitmq-components.mk ([`fc87bdb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fc87bdb0a020b76e098cec74e09093262af3602c))
@@ -306,6 +307,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Document all metrics exposed via the prometheus endpoint ([`be2dc50`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/be2dc505bee7dbbe567cb32125c0ba7051138cda))
 * Ignore test/config_schema_SUITE_data/schema/ ([`7744fc9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7744fc9f2b57d540b2c789faf3be861a3fad47f8))
 * Update README.md ([`b75abd9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b75abd99afd5361e7359a17e0ac7ecea21f2e7cf))
 * Add make target for import-friendly rabbitmq-exporter_vs_rabbitmq-prometheus dashboard ([`e6f707c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e6f707c6dcddb70ca5079de0e9c1fc80b51c6fc5))
@@ -3202,6 +3204,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Be extra defensive when inferring how many file descriptors are used ([`b431031`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b43103171b13a3fe21fcdb193df5ad764e8086a0))
 * Replace use of orddict with map ([`4528d36`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4528d36c8586517d68f906000038e25228a0f846))
 * Format queue type field ([`9083a80`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9083a80d568f418648807684ef4ada58df259cbe))
 * Update rabbitmq-components.mk ([`fc87bdb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fc87bdb0a020b76e098cec74e09093262af3602c))
@@ -3651,6 +3654,7 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Document all metrics exposed via the prometheus endpoint ([`be2dc50`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/be2dc505bee7dbbe567cb32125c0ba7051138cda))
 * Ignore test/config_schema_SUITE_data/schema/ ([`7744fc9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7744fc9f2b57d540b2c789faf3be861a3fad47f8))
 * Update README.md ([`b75abd9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b75abd99afd5361e7359a17e0ac7ecea21f2e7cf))
 * Add make target for import-friendly rabbitmq-exporter_vs_rabbitmq-prometheus dashboard ([`e6f707c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e6f707c6dcddb70ca5079de0e9c1fc80b51c6fc5))
