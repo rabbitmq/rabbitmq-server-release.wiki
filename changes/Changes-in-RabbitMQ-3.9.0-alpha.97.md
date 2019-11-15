@@ -16,10 +16,14 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Set virtual host metadata defaults on upgrade ([`e879d6985`](https://github.com/rabbitmq/rabbitmq-server/commit/e879d6985a355a34a3ba3b43f1be9f2ca148a73e))
 * Take infinity timeout into account ([`863bc0567`](https://github.com/rabbitmq/rabbitmq-server/commit/863bc05679ab3a48758d612d5a0b2e2985b08ab2))
 * Warn about HiPE deprecation ([`151ad8dd0`](https://github.com/rabbitmq/rabbitmq-server/commit/151ad8dd013766554ecae8ef143dc63f44f8d3ab))
 * rabbit_reader: Format `Explanation` before passing it ([`4b644692a`](https://github.com/rabbitmq/rabbitmq-server/commit/4b644692a41732dff21970ed1cfe640a848e61b7))
+* Formatting ([`1b683c81a`](https://github.com/rabbitmq/rabbitmq-server/commit/1b683c81a3bf26eeea238e38ca6b54ce4856858e))
+* Handle errors and timeouts in local queries ([`0c780e35a`](https://github.com/rabbitmq/rabbitmq-server/commit/0c780e35a94814ac89e439eb9b842179a81101d0))
 * rabbit_fifo: remove assertion ([`d82f00288`](https://github.com/rabbitmq/rabbitmq-server/commit/d82f002883fd9401f20a39cd3efaefd6e2587aa0))
+* Handle timeouts in info calls so we still report all other stats ([`7d455d278`](https://github.com/rabbitmq/rabbitmq-server/commit/7d455d2784413020d32bfa2ae40e596de2236f99))
 * Make sure raft.segment_max_entries is a power of 2 in examples ([`170e14f13`](https://github.com/rabbitmq/rabbitmq-server/commit/170e14f1343a234f33bf82adb28c58dc97db0f0a))
 * Make a bunch of Ra settings configurable rabbitmq.conf ([`352ffc9a2`](https://github.com/rabbitmq/rabbitmq-server/commit/352ffc9a24918c43a259ea9c68d775b81ad4b6d5))
 * Correctly pass Ra leader here ([`7138c748b`](https://github.com/rabbitmq/rabbitmq-server/commit/7138c748b317a23cf103687cf03d57aed8feb400))
@@ -715,10 +719,14 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Set virtual host metadata defaults on upgrade ([`e879d6985`](https://github.com/rabbitmq/rabbitmq-server/commit/e879d6985a355a34a3ba3b43f1be9f2ca148a73e))
 * Take infinity timeout into account ([`863bc0567`](https://github.com/rabbitmq/rabbitmq-server/commit/863bc05679ab3a48758d612d5a0b2e2985b08ab2))
 * Warn about HiPE deprecation ([`151ad8dd0`](https://github.com/rabbitmq/rabbitmq-server/commit/151ad8dd013766554ecae8ef143dc63f44f8d3ab))
 * rabbit_reader: Format `Explanation` before passing it ([`4b644692a`](https://github.com/rabbitmq/rabbitmq-server/commit/4b644692a41732dff21970ed1cfe640a848e61b7))
+* Formatting ([`1b683c81a`](https://github.com/rabbitmq/rabbitmq-server/commit/1b683c81a3bf26eeea238e38ca6b54ce4856858e))
+* Handle errors and timeouts in local queries ([`0c780e35a`](https://github.com/rabbitmq/rabbitmq-server/commit/0c780e35a94814ac89e439eb9b842179a81101d0))
 * rabbit_fifo: remove assertion ([`d82f00288`](https://github.com/rabbitmq/rabbitmq-server/commit/d82f002883fd9401f20a39cd3efaefd6e2587aa0))
+* Handle timeouts in info calls so we still report all other stats ([`7d455d278`](https://github.com/rabbitmq/rabbitmq-server/commit/7d455d2784413020d32bfa2ae40e596de2236f99))
 * Make sure raft.segment_max_entries is a power of 2 in examples ([`170e14f13`](https://github.com/rabbitmq/rabbitmq-server/commit/170e14f1343a234f33bf82adb28c58dc97db0f0a))
 * Make a bunch of Ra settings configurable rabbitmq.conf ([`352ffc9a2`](https://github.com/rabbitmq/rabbitmq-server/commit/352ffc9a24918c43a259ea9c68d775b81ad4b6d5))
 * Correctly pass Ra leader here ([`7138c748b`](https://github.com/rabbitmq/rabbitmq-server/commit/7138c748b317a23cf103687cf03d57aed8feb400))
