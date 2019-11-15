@@ -16,6 +16,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add validator ([`556ecb0c3`](https://github.com/rabbitmq/rabbitmq-server/commit/556ecb0c35c65b12b98734196aa7d549d941dd4c))
+* Add schema test ([`660dd29fc`](https://github.com/rabbitmq/rabbitmq-server/commit/660dd29fc05e9188d51156b5e6560ce5dd360e52))
+* Add consumer_timeout to config schema ([`690062880`](https://github.com/rabbitmq/rabbitmq-server/commit/690062880407112e5c373c52f55e502d406cff82))
 * Set virtual host metadata defaults on upgrade ([`e879d6985`](https://github.com/rabbitmq/rabbitmq-server/commit/e879d6985a355a34a3ba3b43f1be9f2ca148a73e))
 * Take infinity timeout into account ([`863bc0567`](https://github.com/rabbitmq/rabbitmq-server/commit/863bc05679ab3a48758d612d5a0b2e2985b08ab2))
 * Warn about HiPE deprecation ([`151ad8dd0`](https://github.com/rabbitmq/rabbitmq-server/commit/151ad8dd013766554ecae8ef143dc63f44f8d3ab))
@@ -719,6 +722,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Add validator ([`556ecb0c3`](https://github.com/rabbitmq/rabbitmq-server/commit/556ecb0c35c65b12b98734196aa7d549d941dd4c))
+* Add schema test ([`660dd29fc`](https://github.com/rabbitmq/rabbitmq-server/commit/660dd29fc05e9188d51156b5e6560ce5dd360e52))
+* Add consumer_timeout to config schema ([`690062880`](https://github.com/rabbitmq/rabbitmq-server/commit/690062880407112e5c373c52f55e502d406cff82))
 * Set virtual host metadata defaults on upgrade ([`e879d6985`](https://github.com/rabbitmq/rabbitmq-server/commit/e879d6985a355a34a3ba3b43f1be9f2ca148a73e))
 * Take infinity timeout into account ([`863bc0567`](https://github.com/rabbitmq/rabbitmq-server/commit/863bc05679ab3a48758d612d5a0b2e2985b08ab2))
 * Warn about HiPE deprecation ([`151ad8dd0`](https://github.com/rabbitmq/rabbitmq-server/commit/151ad8dd013766554ecae8ef143dc63f44f8d3ab))
