@@ -1,5 +1,19 @@
 # Changes since RabbitMQ 3.8.2-rc.1
 
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.8.2-rc.1`:
+
+* Merge pull request #2163 from rabbitmq/consumer-timeout-schema ([`1ff203957`](https://github.com/rabbitmq/rabbitmq-server/commit/1ff203957e618c3a5b1f1645accc473455d190d8))
+* Merge pull request #2162 from rabbitmq/rabbitmq-server-2161-empty-metadata-on-upgrade ([`2e4b07b6b`](https://github.com/rabbitmq/rabbitmq-server/commit/2e4b07b6b5bb3b6e9f60c53b9acfee0588ee3129))
+* Merge pull request #2154 from rabbitmq/improve-error-handling-qq ([`92f90d239`](https://github.com/rabbitmq/rabbitmq-server/commit/92f90d239d9aa3299392a9d0aaa500a5ba3d5d50))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.8.2-rc.1`:
+
+* Merge pull request #87 from rabbitmq/rabbitmq-management-agent-86 ([`c3053f9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c3053f9b8df311c653956c702c9d4e33a11954bd))
+
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.8.2-rc.1`:
@@ -20,6 +34,9 @@ Commits since `v3.8.2-rc.1`:
 
 Commits since `v3.8.1`:
 
+* Merge pull request #2163 from rabbitmq/consumer-timeout-schema ([`1ff203957`](https://github.com/rabbitmq/rabbitmq-server/commit/1ff203957e618c3a5b1f1645accc473455d190d8))
+* Merge pull request #2162 from rabbitmq/rabbitmq-server-2161-empty-metadata-on-upgrade ([`2e4b07b6b`](https://github.com/rabbitmq/rabbitmq-server/commit/2e4b07b6b5bb3b6e9f60c53b9acfee0588ee3129))
+* Merge pull request #2154 from rabbitmq/improve-error-handling-qq ([`92f90d239`](https://github.com/rabbitmq/rabbitmq-server/commit/92f90d239d9aa3299392a9d0aaa500a5ba3d5d50))
 * Merge pull request #2159 from rabbitmq/rabbitmq-server-2158 ([`101d9a25d`](https://github.com/rabbitmq/rabbitmq-server/commit/101d9a25d811e344630ef1b5d2b3b39531e0b0eb))
 * Warn about HiPE deprecation ([`a78518702`](https://github.com/rabbitmq/rabbitmq-server/commit/a7851870291a8839e8ec97d98b1b735571ad1129))
 
@@ -35,6 +52,7 @@ Commits since `v3.8.1`:
 
 Commits since `v3.8.1`:
 
+* Merge pull request #87 from rabbitmq/rabbitmq-management-agent-86 ([`c3053f9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c3053f9b8df311c653956c702c9d4e33a11954bd))
 * Merge pull request #84 from rabbitmq/exometer-slide-remove-orddict ([`fc2924a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fc2924a0c74b98fbcd52ab6166c0a4ef8d04a629))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
