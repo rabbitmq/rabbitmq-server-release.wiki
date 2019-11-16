@@ -6,6 +6,12 @@ Commits since `v3.7.22-rc.1`:
 
 * Use protocol specific name for listener listing i.e. Prometheus ([`13743f4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/13743f4fa010bec3cff448e0d4eff48ed1329604))
 
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.22-rc.1`:
+
+* Merge pull request #87 from rabbitmq/rabbitmq-management-agent-86 ([`1316a6f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1316a6fd13aaaced538f7e681aebd7e001fef344))
+
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.7.22-rc.1`:
@@ -41,6 +47,7 @@ Commits since `v3.7.21`:
 
 Commits since `v3.7.21`:
 
+* Merge pull request #87 from rabbitmq/rabbitmq-management-agent-86 ([`1316a6f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1316a6fd13aaaced538f7e681aebd7e001fef344))
 * Merge pull request #84 from rabbitmq/exometer-slide-remove-orddict ([`f029950`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f029950132e2647437943f2c30adc1fe59ae01d0))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
