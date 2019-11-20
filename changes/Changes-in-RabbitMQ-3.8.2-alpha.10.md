@@ -1,9 +1,21 @@
 # Changes since RabbitMQ 3.8.2-rc.1
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.8.2-rc.1`:
+
+* Merge pull request #340 from rabbitmq/lrb-epmd-starter-tweak ([`955b7a2`](https://github.com/rabbitmq/rabbitmq-common/commit/955b7a249e0ffb35ad7402082f4e45684ba9f424))
+* Extract parse_bool/1 and parse_int/1 from rabbit_mgmt_util ([`9350ed4`](https://github.com/rabbitmq/rabbitmq-common/commit/9350ed42913cea4b125a4bcd0999d9bce3c62ccc))
+* Merge pull request #339 from rabbitmq/rabbitmq-management-749 ([`409cd77`](https://github.com/rabbitmq/rabbitmq-common/commit/409cd77b922db21b47dd5b30955bde43b35228a4))
+* Merge pull request #342 from rabbitmq/rabbitmq-common-341 ([`045bded`](https://github.com/rabbitmq/rabbitmq-common/commit/045bded150af94d6a153d681e7c3258e7c74d8cc))
+
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.2-rc.1`:
 
+* Fix a rabbit_mgmt_util extraction leftover ([`27b2aaa74`](https://github.com/rabbitmq/rabbitmq-server/commit/27b2aaa74656a02b5cbd05a255ff1574290463b8))
+* Merge pull request #2160 from rabbitmq/rabbitmq-management-749 ([`5226eaf98`](https://github.com/rabbitmq/rabbitmq-server/commit/5226eaf98ac8081054f7b3a3fb8a351366ab98db))
+* Merge pull request #2146 from rabbitmq/qq-local-delivery ([`0458986a1`](https://github.com/rabbitmq/rabbitmq-server/commit/0458986a1b50166f4bb4cc0706ca056bedf4b147))
 * Merge pull request #2163 from rabbitmq/consumer-timeout-schema ([`1ff203957`](https://github.com/rabbitmq/rabbitmq-server/commit/1ff203957e618c3a5b1f1645accc473455d190d8))
 * Merge pull request #2162 from rabbitmq/rabbitmq-server-2161-empty-metadata-on-upgrade ([`2e4b07b6b`](https://github.com/rabbitmq/rabbitmq-server/commit/2e4b07b6b5bb3b6e9f60c53b9acfee0588ee3129))
 * Merge pull request #2154 from rabbitmq/improve-error-handling-qq ([`92f90d239`](https://github.com/rabbitmq/rabbitmq-server/commit/92f90d239d9aa3299392a9d0aaa500a5ba3d5d50))
@@ -12,12 +24,15 @@ Commits since `v3.8.2-rc.1`:
 
 Commits since `v3.8.2-rc.1`:
 
+* Merge pull request #89 from rabbitmq/rabbitmq-management-749 ([`4aabc2c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4aabc2cb05c6ac57e0fd5b0c2b5a63b1173fb36c))
 * Merge pull request #87 from rabbitmq/rabbitmq-management-agent-86 ([`c3053f9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c3053f9b8df311c653956c702c9d4e33a11954bd))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.8.2-rc.1`:
 
+* Forward more functions moved to rabbit_misc ([`6ea7e2ce`](https://github.com/rabbitmq/rabbitmq-management/commit/6ea7e2ceaa321232c940e2d231c25dd3cb4cedf0))
+* Merge pull request #750 from rabbitmq/rabbitmq-management-749 ([`660f6061`](https://github.com/rabbitmq/rabbitmq-management/commit/660f606147e14474d6e08e78f854a52fc0768827))
 * Memory breakdown: clarify ([`9e36b5e7`](https://github.com/rabbitmq/rabbitmq-management/commit/9e36b5e7699714ef95a42f4ba853aaa6856c7b67))
 * Use decent language to refer to follower mirrored queue replicas ([`e6db410d`](https://github.com/rabbitmq/rabbitmq-management/commit/e6db410dd16aa002cfefd3cada5f05b4c3504a74))
 
@@ -30,10 +45,22 @@ Commits since `v3.8.2-rc.1`:
 
 # Changes since RabbitMQ 3.8.1
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.8.1`:
+
+* Merge pull request #340 from rabbitmq/lrb-epmd-starter-tweak ([`955b7a2`](https://github.com/rabbitmq/rabbitmq-common/commit/955b7a249e0ffb35ad7402082f4e45684ba9f424))
+* Extract parse_bool/1 and parse_int/1 from rabbit_mgmt_util ([`9350ed4`](https://github.com/rabbitmq/rabbitmq-common/commit/9350ed42913cea4b125a4bcd0999d9bce3c62ccc))
+* Merge pull request #339 from rabbitmq/rabbitmq-management-749 ([`409cd77`](https://github.com/rabbitmq/rabbitmq-common/commit/409cd77b922db21b47dd5b30955bde43b35228a4))
+* Merge pull request #342 from rabbitmq/rabbitmq-common-341 ([`045bded`](https://github.com/rabbitmq/rabbitmq-common/commit/045bded150af94d6a153d681e7c3258e7c74d8cc))
+
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.1`:
 
+* Fix a rabbit_mgmt_util extraction leftover ([`27b2aaa74`](https://github.com/rabbitmq/rabbitmq-server/commit/27b2aaa74656a02b5cbd05a255ff1574290463b8))
+* Merge pull request #2160 from rabbitmq/rabbitmq-management-749 ([`5226eaf98`](https://github.com/rabbitmq/rabbitmq-server/commit/5226eaf98ac8081054f7b3a3fb8a351366ab98db))
+* Merge pull request #2146 from rabbitmq/qq-local-delivery ([`0458986a1`](https://github.com/rabbitmq/rabbitmq-server/commit/0458986a1b50166f4bb4cc0706ca056bedf4b147))
 * Merge pull request #2163 from rabbitmq/consumer-timeout-schema ([`1ff203957`](https://github.com/rabbitmq/rabbitmq-server/commit/1ff203957e618c3a5b1f1645accc473455d190d8))
 * Merge pull request #2162 from rabbitmq/rabbitmq-server-2161-empty-metadata-on-upgrade ([`2e4b07b6b`](https://github.com/rabbitmq/rabbitmq-server/commit/2e4b07b6b5bb3b6e9f60c53b9acfee0588ee3129))
 * Merge pull request #2154 from rabbitmq/improve-error-handling-qq ([`92f90d239`](https://github.com/rabbitmq/rabbitmq-server/commit/92f90d239d9aa3299392a9d0aaa500a5ba3d5d50))
@@ -52,6 +79,7 @@ Commits since `v3.8.1`:
 
 Commits since `v3.8.1`:
 
+* Merge pull request #89 from rabbitmq/rabbitmq-management-749 ([`4aabc2c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4aabc2cb05c6ac57e0fd5b0c2b5a63b1173fb36c))
 * Merge pull request #87 from rabbitmq/rabbitmq-management-agent-86 ([`c3053f9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c3053f9b8df311c653956c702c9d4e33a11954bd))
 * Merge pull request #84 from rabbitmq/exometer-slide-remove-orddict ([`fc2924a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fc2924a0c74b98fbcd52ab6166c0a4ef8d04a629))
 
@@ -59,6 +87,8 @@ Commits since `v3.8.1`:
 
 Commits since `v3.8.1`:
 
+* Forward more functions moved to rabbit_misc ([`6ea7e2ce`](https://github.com/rabbitmq/rabbitmq-management/commit/6ea7e2ceaa321232c940e2d231c25dd3cb4cedf0))
+* Merge pull request #750 from rabbitmq/rabbitmq-management-749 ([`660f6061`](https://github.com/rabbitmq/rabbitmq-management/commit/660f606147e14474d6e08e78f854a52fc0768827))
 * Memory breakdown: clarify ([`9e36b5e7`](https://github.com/rabbitmq/rabbitmq-management/commit/9e36b5e7699714ef95a42f4ba853aaa6856c7b67))
 * Use decent language to refer to follower mirrored queue replicas ([`e6db410d`](https://github.com/rabbitmq/rabbitmq-management/commit/e6db410dd16aa002cfefd3cada5f05b4c3504a74))
 
