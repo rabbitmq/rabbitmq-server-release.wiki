@@ -4,6 +4,10 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Extract parse_bool/1 and parse_int/1 from rabbit_mgmt_util ([`18a8bec`](https://github.com/rabbitmq/rabbitmq-common/commit/18a8bece50c2e3ba5063bec2a75d9cbdecc02bf5))
+* Special-case x-queue-type classic/undefined ([`0c8724b`](https://github.com/rabbitmq/rabbitmq-common/commit/0c8724b7b932bfc5c49becd3fd7e238e7a1a6c73))
+* epmd-starter improvements ([`105bb0d`](https://github.com/rabbitmq/rabbitmq-common/commit/105bb0db55ad522451dc1121f548d148f4cbdac1))
+* Move some helpers from rabbitmq-management ([`b70724a`](https://github.com/rabbitmq/rabbitmq-common/commit/b70724a3d9e84d9260b7e17dd3f7e58e8659850d))
 * add forgotten ldap type ([`50fa79e`](https://github.com/rabbitmq/rabbitmq-common/commit/50fa79e8998e8ae4d51ca22d0577bf2e52aea335))
 * Naming ([`16c489f`](https://github.com/rabbitmq/rabbitmq-common/commit/16c489fbda02bec367ec8c7f8ef5fdaafb3be2f2))
 * Reserve the 3 fixed ra file handles ([`58e137a`](https://github.com/rabbitmq/rabbitmq-common/commit/58e137ac6c6570fefc80f9c27128771e1a9b13ee))
@@ -16,10 +20,27 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Fix a rabbit_mgmt_util extraction leftover ([`0991bbf81`](https://github.com/rabbitmq/rabbitmq-server/commit/0991bbf81cbdb04e0ea91d019a82c70d96e90213))
+* rabbit_definitions:import_parsed/{1,2}: support proplists ([`8f085a3ec`](https://github.com/rabbitmq/rabbitmq-server/commit/8f085a3ec546137ca7c5d2adc43cfb12f86af294))
+* Refactoring for CLI-driven definition import ([`5d9ea1c5c`](https://github.com/rabbitmq/rabbitmq-server/commit/5d9ea1c5ca3d809cbb4134bfde38d2678ac29315))
+* rabbit_fifo_SUITE: assert less strictly ([`54c802949`](https://github.com/rabbitmq/rabbitmq-server/commit/54c80294917b00c07a4cd7f5da2ba18ee57fa894))
+* Log spam ([`ccbd0969d`](https://github.com/rabbitmq/rabbitmq-server/commit/ccbd0969d112b2bf6eba68bfc0025c21e1b0fb89))
+* Definition import: refactor for future ctl command ([`53ab5c17d`](https://github.com/rabbitmq/rabbitmq-server/commit/53ab5c17ddd11a5718fc0d229070674f8722679b))
+* Reformat one test case ([`1648c5a9c`](https://github.com/rabbitmq/rabbitmq-server/commit/1648c5a9c9f38cf002d91366281c97394b549730))
+* Definition export: alias rabbit_version as rabbitmq_version ([`35b3a0bb5`](https://github.com/rabbitmq/rabbitmq-server/commit/35b3a0bb55e4dbb227fb517c6df67902c9d08f90))
 * Add validator ([`556ecb0c3`](https://github.com/rabbitmq/rabbitmq-server/commit/556ecb0c35c65b12b98734196aa7d549d941dd4c))
 * Add schema test ([`660dd29fc`](https://github.com/rabbitmq/rabbitmq-server/commit/660dd29fc05e9188d51156b5e6560ce5dd360e52))
 * Add consumer_timeout to config schema ([`690062880`](https://github.com/rabbitmq/rabbitmq-server/commit/690062880407112e5c373c52f55e502d406cff82))
+* Export general and topic permissions ([`f33e26d14`](https://github.com/rabbitmq/rabbitmq-server/commit/f33e26d14eb6c50067a056eb7bb97b0d835f022e))
+* Export explicitly defined bindings ([`fbc45c84d`](https://github.com/rabbitmq/rabbitmq-server/commit/fbc45c84d2d2f7477e8813f4592a854274ece211))
+* Export runtime parameters and policies ([`343f48678`](https://github.com/rabbitmq/rabbitmq-server/commit/343f486783382f9a3337963bd3523f41b4c2af9e))
+* Definition export WIP ([`b1c43ee74`](https://github.com/rabbitmq/rabbitmq-server/commit/b1c43ee74b9481a758d1558ba2ffc6ca66d87f15))
 * Set virtual host metadata defaults on upgrade ([`e879d6985`](https://github.com/rabbitmq/rabbitmq-server/commit/e879d6985a355a34a3ba3b43f1be9f2ca148a73e))
+* Normalize policy definitions before merging them ([`751ece536`](https://github.com/rabbitmq/rabbitmq-server/commit/751ece536d661635d12371bcb078e652ea47ea17))
+* A typo ([`8db047864`](https://github.com/rabbitmq/rabbitmq-server/commit/8db047864f31aef7120cae162bf0c40c0b5f95d4))
+* Joint definition import ([`e046a5c27`](https://github.com/rabbitmq/rabbitmq-server/commit/e046a5c2701c64104adf43d8a4c48acae8ad5953))
+* Support pluginless definition import in config schema ([`723e032d2`](https://github.com/rabbitmq/rabbitmq-server/commit/723e032d25cc2e2d5ef16cd53279b386b3035760))
+* Extract rabbit_definitions from rabbitmq-management ([`2aa2f7810`](https://github.com/rabbitmq/rabbitmq-server/commit/2aa2f78104aa129b49595c2dd07b4e7e6a7b53cc))
 * Take infinity timeout into account ([`863bc0567`](https://github.com/rabbitmq/rabbitmq-server/commit/863bc05679ab3a48758d612d5a0b2e2985b08ab2))
 * Warn about HiPE deprecation ([`151ad8dd0`](https://github.com/rabbitmq/rabbitmq-server/commit/151ad8dd013766554ecae8ef143dc63f44f8d3ab))
 * rabbit_reader: Format `Explanation` before passing it ([`4b644692a`](https://github.com/rabbitmq/rabbitmq-server/commit/4b644692a41732dff21970ed1cfe640a848e61b7))
@@ -31,6 +52,8 @@ Commits since `v3.8.0-rc.1`:
 * Make a bunch of Ra settings configurable rabbitmq.conf ([`352ffc9a2`](https://github.com/rabbitmq/rabbitmq-server/commit/352ffc9a24918c43a259ea9c68d775b81ad4b6d5))
 * Correctly pass Ra leader here ([`7138c748b`](https://github.com/rabbitmq/rabbitmq-server/commit/7138c748b317a23cf103687cf03d57aed8feb400))
 * Make rabbit_amqueue:is_unresponsive/2 QQ aware ([`8687c1bb5`](https://github.com/rabbitmq/rabbitmq-server/commit/8687c1bb5b36bce4a2ce781bc4aae2d7f10dfe9e))
+* Also use local option for log effects ([`d161bd694`](https://github.com/rabbitmq/rabbitmq-server/commit/d161bd694a9cd3d451843fd5a773b03ed17bbff2))
+* Send QQ deliveries as local ([`1883667ab`](https://github.com/rabbitmq/rabbitmq-server/commit/1883667ab4bc574fdf0f65259268ed1738e82759))
 * Typos ([`1df9805b4`](https://github.com/rabbitmq/rabbitmq-server/commit/1df9805b4ad1d6ce50c812485d85baa6c946cdf0))
 * Wording ([`4eff13c96`](https://github.com/rabbitmq/rabbitmq-server/commit/4eff13c961ba033c686b84fe8c914fef0376a446))
 * Make test more resilient to timing changes ([`64f970566`](https://github.com/rabbitmq/rabbitmq-server/commit/64f9705667a2712841a066722299b3bfa7eaa7a9))
@@ -279,6 +302,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Forward functions extracted into rabbit_misc ([`12feba0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/12feba06dd5579f1f4d42d57922efbc40c564c9c))
 * Be extra defensive when inferring how many file descriptors are used ([`b431031`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b43103171b13a3fe21fcdb193df5ad764e8086a0))
 * Replace use of orddict with map ([`4528d36`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4528d36c8586517d68f906000038e25228a0f846))
 * Format queue type field ([`9083a80`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9083a80d568f418648807684ef4ada58df259cbe))
@@ -288,8 +312,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Forward more functions moved to rabbit_misc ([`f8623337`](https://github.com/rabbitmq/rabbitmq-management/commit/f8623337a845d1e245b775efdf1f88faf9b52e84))
+* Definition import: refactor for future ctl command ([`94931ec4`](https://github.com/rabbitmq/rabbitmq-management/commit/94931ec42f2a1e8290c6739a469f24f80cbe021f))
+* Inline ([`9a16f6c3`](https://github.com/rabbitmq/rabbitmq-management/commit/9a16f6c3a914acd1f541bf82eb76f6437b19ae4b))
 * Memory breakdown: clarify ([`90ec4003`](https://github.com/rabbitmq/rabbitmq-management/commit/90ec4003619c50d5e241330096b6360c86a70b8e))
 * Use decent language to refer to follower mirrored queue replicas ([`d37bb873`](https://github.com/rabbitmq/rabbitmq-management/commit/d37bb873fa6228aea295dfaf7099b02669e23735))
+* Move definition import machinery to core ([`6d6db2e9`](https://github.com/rabbitmq/rabbitmq-management/commit/6d6db2e97708ab62ea0d2384db5abc09bf713004))
 * Remove direct login route ([`5b4fbfc6`](https://github.com/rabbitmq/rabbitmq-management/commit/5b4fbfc66ebc5ef53da0192cd09805b832ed26f4))
 * Travis CI: test on Ubuntu Bionic ([`b9dfd133`](https://github.com/rabbitmq/rabbitmq-management/commit/b9dfd1339b4745a4151445a82b6fc45e36812fa2))
 * is_classic should return true if x-queue-type not present ([`898c1215`](https://github.com/rabbitmq/rabbitmq-management/commit/898c1215d78e3ef2fc3b3ac0ca6325be91a95d10))
@@ -477,6 +505,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Extract parse_bool/1 and parse_int/1 from rabbit_mgmt_util ([`18a8bec`](https://github.com/rabbitmq/rabbitmq-common/commit/18a8bece50c2e3ba5063bec2a75d9cbdecc02bf5))
+* Special-case x-queue-type classic/undefined ([`0c8724b`](https://github.com/rabbitmq/rabbitmq-common/commit/0c8724b7b932bfc5c49becd3fd7e238e7a1a6c73))
+* epmd-starter improvements ([`105bb0d`](https://github.com/rabbitmq/rabbitmq-common/commit/105bb0db55ad522451dc1121f548d148f4cbdac1))
+* Move some helpers from rabbitmq-management ([`b70724a`](https://github.com/rabbitmq/rabbitmq-common/commit/b70724a3d9e84d9260b7e17dd3f7e58e8659850d))
 * add forgotten ldap type ([`50fa79e`](https://github.com/rabbitmq/rabbitmq-common/commit/50fa79e8998e8ae4d51ca22d0577bf2e52aea335))
 * Naming ([`16c489f`](https://github.com/rabbitmq/rabbitmq-common/commit/16c489fbda02bec367ec8c7f8ef5fdaafb3be2f2))
 * Reserve the 3 fixed ra file handles ([`58e137a`](https://github.com/rabbitmq/rabbitmq-common/commit/58e137ac6c6570fefc80f9c27128771e1a9b13ee))
@@ -724,10 +756,27 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Fix a rabbit_mgmt_util extraction leftover ([`0991bbf81`](https://github.com/rabbitmq/rabbitmq-server/commit/0991bbf81cbdb04e0ea91d019a82c70d96e90213))
+* rabbit_definitions:import_parsed/{1,2}: support proplists ([`8f085a3ec`](https://github.com/rabbitmq/rabbitmq-server/commit/8f085a3ec546137ca7c5d2adc43cfb12f86af294))
+* Refactoring for CLI-driven definition import ([`5d9ea1c5c`](https://github.com/rabbitmq/rabbitmq-server/commit/5d9ea1c5ca3d809cbb4134bfde38d2678ac29315))
+* rabbit_fifo_SUITE: assert less strictly ([`54c802949`](https://github.com/rabbitmq/rabbitmq-server/commit/54c80294917b00c07a4cd7f5da2ba18ee57fa894))
+* Log spam ([`ccbd0969d`](https://github.com/rabbitmq/rabbitmq-server/commit/ccbd0969d112b2bf6eba68bfc0025c21e1b0fb89))
+* Definition import: refactor for future ctl command ([`53ab5c17d`](https://github.com/rabbitmq/rabbitmq-server/commit/53ab5c17ddd11a5718fc0d229070674f8722679b))
+* Reformat one test case ([`1648c5a9c`](https://github.com/rabbitmq/rabbitmq-server/commit/1648c5a9c9f38cf002d91366281c97394b549730))
+* Definition export: alias rabbit_version as rabbitmq_version ([`35b3a0bb5`](https://github.com/rabbitmq/rabbitmq-server/commit/35b3a0bb55e4dbb227fb517c6df67902c9d08f90))
 * Add validator ([`556ecb0c3`](https://github.com/rabbitmq/rabbitmq-server/commit/556ecb0c35c65b12b98734196aa7d549d941dd4c))
 * Add schema test ([`660dd29fc`](https://github.com/rabbitmq/rabbitmq-server/commit/660dd29fc05e9188d51156b5e6560ce5dd360e52))
 * Add consumer_timeout to config schema ([`690062880`](https://github.com/rabbitmq/rabbitmq-server/commit/690062880407112e5c373c52f55e502d406cff82))
+* Export general and topic permissions ([`f33e26d14`](https://github.com/rabbitmq/rabbitmq-server/commit/f33e26d14eb6c50067a056eb7bb97b0d835f022e))
+* Export explicitly defined bindings ([`fbc45c84d`](https://github.com/rabbitmq/rabbitmq-server/commit/fbc45c84d2d2f7477e8813f4592a854274ece211))
+* Export runtime parameters and policies ([`343f48678`](https://github.com/rabbitmq/rabbitmq-server/commit/343f486783382f9a3337963bd3523f41b4c2af9e))
+* Definition export WIP ([`b1c43ee74`](https://github.com/rabbitmq/rabbitmq-server/commit/b1c43ee74b9481a758d1558ba2ffc6ca66d87f15))
 * Set virtual host metadata defaults on upgrade ([`e879d6985`](https://github.com/rabbitmq/rabbitmq-server/commit/e879d6985a355a34a3ba3b43f1be9f2ca148a73e))
+* Normalize policy definitions before merging them ([`751ece536`](https://github.com/rabbitmq/rabbitmq-server/commit/751ece536d661635d12371bcb078e652ea47ea17))
+* A typo ([`8db047864`](https://github.com/rabbitmq/rabbitmq-server/commit/8db047864f31aef7120cae162bf0c40c0b5f95d4))
+* Joint definition import ([`e046a5c27`](https://github.com/rabbitmq/rabbitmq-server/commit/e046a5c2701c64104adf43d8a4c48acae8ad5953))
+* Support pluginless definition import in config schema ([`723e032d2`](https://github.com/rabbitmq/rabbitmq-server/commit/723e032d25cc2e2d5ef16cd53279b386b3035760))
+* Extract rabbit_definitions from rabbitmq-management ([`2aa2f7810`](https://github.com/rabbitmq/rabbitmq-server/commit/2aa2f78104aa129b49595c2dd07b4e7e6a7b53cc))
 * Take infinity timeout into account ([`863bc0567`](https://github.com/rabbitmq/rabbitmq-server/commit/863bc05679ab3a48758d612d5a0b2e2985b08ab2))
 * Warn about HiPE deprecation ([`151ad8dd0`](https://github.com/rabbitmq/rabbitmq-server/commit/151ad8dd013766554ecae8ef143dc63f44f8d3ab))
 * rabbit_reader: Format `Explanation` before passing it ([`4b644692a`](https://github.com/rabbitmq/rabbitmq-server/commit/4b644692a41732dff21970ed1cfe640a848e61b7))
@@ -739,6 +788,8 @@ Commits since `v3.7.4`:
 * Make a bunch of Ra settings configurable rabbitmq.conf ([`352ffc9a2`](https://github.com/rabbitmq/rabbitmq-server/commit/352ffc9a24918c43a259ea9c68d775b81ad4b6d5))
 * Correctly pass Ra leader here ([`7138c748b`](https://github.com/rabbitmq/rabbitmq-server/commit/7138c748b317a23cf103687cf03d57aed8feb400))
 * Make rabbit_amqueue:is_unresponsive/2 QQ aware ([`8687c1bb5`](https://github.com/rabbitmq/rabbitmq-server/commit/8687c1bb5b36bce4a2ce781bc4aae2d7f10dfe9e))
+* Also use local option for log effects ([`d161bd694`](https://github.com/rabbitmq/rabbitmq-server/commit/d161bd694a9cd3d451843fd5a773b03ed17bbff2))
+* Send QQ deliveries as local ([`1883667ab`](https://github.com/rabbitmq/rabbitmq-server/commit/1883667ab4bc574fdf0f65259268ed1738e82759))
 * Typos ([`1df9805b4`](https://github.com/rabbitmq/rabbitmq-server/commit/1df9805b4ad1d6ce50c812485d85baa6c946cdf0))
 * Wording ([`4eff13c96`](https://github.com/rabbitmq/rabbitmq-server/commit/4eff13c961ba033c686b84fe8c914fef0376a446))
 * Make test more resilient to timing changes ([`64f970566`](https://github.com/rabbitmq/rabbitmq-server/commit/64f9705667a2712841a066722299b3bfa7eaa7a9))
@@ -3204,6 +3255,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Forward functions extracted into rabbit_misc ([`12feba0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/12feba06dd5579f1f4d42d57922efbc40c564c9c))
 * Be extra defensive when inferring how many file descriptors are used ([`b431031`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b43103171b13a3fe21fcdb193df5ad764e8086a0))
 * Replace use of orddict with map ([`4528d36`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4528d36c8586517d68f906000038e25228a0f846))
 * Format queue type field ([`9083a80`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9083a80d568f418648807684ef4ada58df259cbe))
@@ -3307,8 +3359,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Forward more functions moved to rabbit_misc ([`f8623337`](https://github.com/rabbitmq/rabbitmq-management/commit/f8623337a845d1e245b775efdf1f88faf9b52e84))
+* Definition import: refactor for future ctl command ([`94931ec4`](https://github.com/rabbitmq/rabbitmq-management/commit/94931ec42f2a1e8290c6739a469f24f80cbe021f))
+* Inline ([`9a16f6c3`](https://github.com/rabbitmq/rabbitmq-management/commit/9a16f6c3a914acd1f541bf82eb76f6437b19ae4b))
 * Memory breakdown: clarify ([`90ec4003`](https://github.com/rabbitmq/rabbitmq-management/commit/90ec4003619c50d5e241330096b6360c86a70b8e))
 * Use decent language to refer to follower mirrored queue replicas ([`d37bb873`](https://github.com/rabbitmq/rabbitmq-management/commit/d37bb873fa6228aea295dfaf7099b02669e23735))
+* Move definition import machinery to core ([`6d6db2e9`](https://github.com/rabbitmq/rabbitmq-management/commit/6d6db2e97708ab62ea0d2384db5abc09bf713004))
 * Remove direct login route ([`5b4fbfc6`](https://github.com/rabbitmq/rabbitmq-management/commit/5b4fbfc66ebc5ef53da0192cd09805b832ed26f4))
 * Travis CI: test on Ubuntu Bionic ([`b9dfd133`](https://github.com/rabbitmq/rabbitmq-management/commit/b9dfd1339b4745a4151445a82b6fc45e36812fa2))
 * is_classic should return true if x-queue-type not present ([`898c1215`](https://github.com/rabbitmq/rabbitmq-management/commit/898c1215d78e3ef2fc3b3ac0ca6325be91a95d10))
