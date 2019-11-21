@@ -20,6 +20,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* dynamic_ha_SUITE: Ensure conditions for `rebalance_exactly` are met ([`c96aeeb26`](https://github.com/rabbitmq/rabbitmq-server/commit/c96aeeb262b4e47da61a79bb320674862379046c))
 * Fix a rabbit_mgmt_util extraction leftover ([`0991bbf81`](https://github.com/rabbitmq/rabbitmq-server/commit/0991bbf81cbdb04e0ea91d019a82c70d96e90213))
 * rabbit_definitions:import_parsed/{1,2}: support proplists ([`8f085a3ec`](https://github.com/rabbitmq/rabbitmq-server/commit/8f085a3ec546137ca7c5d2adc43cfb12f86af294))
 * Refactoring for CLI-driven definition import ([`5d9ea1c5c`](https://github.com/rabbitmq/rabbitmq-server/commit/5d9ea1c5ca3d809cbb4134bfde38d2678ac29315))
@@ -172,6 +173,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* system_SUITE: Bump timetrap from 1 to 2 minutes ([`8e976f3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8e976f387c24125888eccd89298f97955fce6104))
 * Ensure results match expected rabbit_authz_backend behaviour ([`2df15aa`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2df15aabde677573ea721503cffe8b71ffe45647))
 * Add a Dockerfile for running integration tests ([`ab45b20`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ab45b20664181cd02e054280a9fed78d5b7358f7))
 * Add a Dockerfile for running integration tests ([`590bcf4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/590bcf425a08237edb84140b3a785444e8549327))
@@ -756,6 +758,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* dynamic_ha_SUITE: Ensure conditions for `rebalance_exactly` are met ([`c96aeeb26`](https://github.com/rabbitmq/rabbitmq-server/commit/c96aeeb262b4e47da61a79bb320674862379046c))
 * Fix a rabbit_mgmt_util extraction leftover ([`0991bbf81`](https://github.com/rabbitmq/rabbitmq-server/commit/0991bbf81cbdb04e0ea91d019a82c70d96e90213))
 * rabbit_definitions:import_parsed/{1,2}: support proplists ([`8f085a3ec`](https://github.com/rabbitmq/rabbitmq-server/commit/8f085a3ec546137ca7c5d2adc43cfb12f86af294))
 * Refactoring for CLI-driven definition import ([`5d9ea1c5c`](https://github.com/rabbitmq/rabbitmq-server/commit/5d9ea1c5ca3d809cbb4134bfde38d2678ac29315))
@@ -2127,6 +2130,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* system_SUITE: Bump timetrap from 1 to 2 minutes ([`8e976f3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8e976f387c24125888eccd89298f97955fce6104))
 * Ensure results match expected rabbit_authz_backend behaviour ([`2df15aa`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2df15aabde677573ea721503cffe8b71ffe45647))
 * Add a Dockerfile for running integration tests ([`ab45b20`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ab45b20664181cd02e054280a9fed78d5b7358f7))
 * Add a Dockerfile for running integration tests ([`590bcf4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/590bcf425a08237edb84140b3a785444e8549327))
