@@ -32,6 +32,12 @@ Commits since `v3.7.22-rc.1`:
 * Memory breakdown: clarify ([`ffc42a4b`](https://github.com/rabbitmq/rabbitmq-management/commit/ffc42a4b697763c9c38b594b1f7870fe6a9e368f))
 * Use decent language to refer to follower mirrored queue replicas ([`aeabe629`](https://github.com/rabbitmq/rabbitmq-management/commit/aeabe629dbbe72be8ac211b205594122ec1151cb))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.22-rc.1`:
+
+* Add package changelog entries for 3.7.22-rc.2 ([`49f2828`](https://github.com/rabbitmq/rabbitmq-server-release/commit/49f2828cd752dae3f623b31331692fc1ff095a6e))
+
 # Changes since RabbitMQ 3.7.21
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -81,4 +87,5 @@ Commits since `v3.7.21`:
 
 Commits since `v3.7.21`:
 
+* Add package changelog entries for 3.7.22-rc.2 ([`49f2828`](https://github.com/rabbitmq/rabbitmq-server-release/commit/49f2828cd752dae3f623b31331692fc1ff095a6e))
 * Add package changelog entries for 3.7.22-rc.1 ([`ba577ce`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ba577ce84ba735beb54b20676e9e078629cf7724))
