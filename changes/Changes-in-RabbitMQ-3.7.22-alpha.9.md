@@ -1,5 +1,17 @@
 # Changes since RabbitMQ 3.7.22-rc.1
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.22-rc.1`:
+
+* Merge pull request #340 from rabbitmq/lrb-epmd-starter-tweak ([`b622f65`](https://github.com/rabbitmq/rabbitmq-common/commit/b622f65ed97a3bd3563d4912f39b4a18c06fe264))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.22-rc.1`:
+
+* Normalize policy definitions before merging them ([`f03f5aa9a`](https://github.com/rabbitmq/rabbitmq-server/commit/f03f5aa9a308edea679396ecf23fd34f7780486b))
+
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
 Commits since `v3.7.22-rc.1`:
@@ -22,10 +34,17 @@ Commits since `v3.7.22-rc.1`:
 
 # Changes since RabbitMQ 3.7.21
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.21`:
+
+* Merge pull request #340 from rabbitmq/lrb-epmd-starter-tweak ([`b622f65`](https://github.com/rabbitmq/rabbitmq-common/commit/b622f65ed97a3bd3563d4912f39b4a18c06fe264))
+
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.21`:
 
+* Normalize policy definitions before merging them ([`f03f5aa9a`](https://github.com/rabbitmq/rabbitmq-server/commit/f03f5aa9a308edea679396ecf23fd34f7780486b))
 * Merge pull request #2159 from rabbitmq/rabbitmq-server-2158 ([`184e2e99d`](https://github.com/rabbitmq/rabbitmq-server/commit/184e2e99d798a082d4222e4b78b3c93e23d9834d))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
