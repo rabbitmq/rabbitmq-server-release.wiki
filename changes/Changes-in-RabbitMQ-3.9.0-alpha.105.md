@@ -30,6 +30,7 @@ Commits since `v3.8.0-rc.1`:
 * Reject basic.get operations on quorum queues with single active consumer enabled ([`cb4989f31`](https://github.com/rabbitmq/rabbitmq-server/commit/cb4989f31d56a072d7b12cf11f08431701e5a4e2))
 * avoid synchronous call to a connection process from a channel process ([`b24efa5ee`](https://github.com/rabbitmq/rabbitmq-server/commit/b24efa5ee27d88ec5b547f4b2d297651320b9734))
 * Fix a rabbit_mgmt_util extraction leftover ([`0991bbf81`](https://github.com/rabbitmq/rabbitmq-server/commit/0991bbf81cbdb04e0ea91d019a82c70d96e90213))
+* Add format/1 for classic queues and totals/type_specific info for all types ([`3fb366bbb`](https://github.com/rabbitmq/rabbitmq-server/commit/3fb366bbbb8fe446995261cf2f4bf2b2753ffe3a))
 * rabbit_definitions:import_parsed/{1,2}: support proplists ([`8f085a3ec`](https://github.com/rabbitmq/rabbitmq-server/commit/8f085a3ec546137ca7c5d2adc43cfb12f86af294))
 * Refactoring for CLI-driven definition import ([`5d9ea1c5c`](https://github.com/rabbitmq/rabbitmq-server/commit/5d9ea1c5ca3d809cbb4134bfde38d2678ac29315))
 * rabbit_fifo_SUITE: assert less strictly ([`54c802949`](https://github.com/rabbitmq/rabbitmq-server/commit/54c80294917b00c07a4cd7f5da2ba18ee57fa894))
@@ -314,6 +315,7 @@ Commits since `v3.8.0-rc.1`:
 Commits since `v3.8.0-rc.1`:
 
 * Forward functions extracted into rabbit_misc ([`12feba0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/12feba06dd5579f1f4d42d57922efbc40c564c9c))
+* Format queue info proplist ([`33e4ebe`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/33e4ebe96d6498f625bae901d751780e5a09356b))
 * Be extra defensive when inferring how many file descriptors are used ([`b431031`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b43103171b13a3fe21fcdb193df5ad764e8086a0))
 * Replace use of orddict with map ([`4528d36`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4528d36c8586517d68f906000038e25228a0f846))
 * Format queue type field ([`9083a80`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9083a80d568f418648807684ef4ada58df259cbe))
@@ -328,6 +330,8 @@ Commits since `v3.8.0-rc.1`:
 * Adapt a test for rabbitmq/rabbitmq-server#2171 ([`cb2bb830`](https://github.com/rabbitmq/rabbitmq-management/commit/cb2bb830233eef33d919d891e58b22b0b1f5fac7))
 * pass authorisation context instead of channel source ([`be3926e9`](https://github.com/rabbitmq/rabbitmq-management/commit/be3926e9f2c54bac23ee87e071889d862465e53d))
 * Forward more functions moved to rabbit_misc ([`f8623337`](https://github.com/rabbitmq/rabbitmq-management/commit/f8623337a845d1e245b775efdf1f88faf9b52e84))
+* Option to list queue totals when statistics are disabled ([`11d619d5`](https://github.com/rabbitmq/rabbitmq-management/commit/11d619d5ae158113cf43057b19e2568589087b1f))
+* Reintroduce replicas information ([`f4eec43a`](https://github.com/rabbitmq/rabbitmq-management/commit/f4eec43a20e1c7fb2e44aea6ce56194f9465b8bd))
 * Definition import: refactor for future ctl command ([`94931ec4`](https://github.com/rabbitmq/rabbitmq-management/commit/94931ec42f2a1e8290c6739a469f24f80cbe021f))
 * Inline ([`9a16f6c3`](https://github.com/rabbitmq/rabbitmq-management/commit/9a16f6c3a914acd1f541bf82eb76f6437b19ae4b))
 * Memory breakdown: clarify ([`90ec4003`](https://github.com/rabbitmq/rabbitmq-management/commit/90ec4003619c50d5e241330096b6360c86a70b8e))
@@ -793,6 +797,7 @@ Commits since `v3.7.4`:
 * Reject basic.get operations on quorum queues with single active consumer enabled ([`cb4989f31`](https://github.com/rabbitmq/rabbitmq-server/commit/cb4989f31d56a072d7b12cf11f08431701e5a4e2))
 * avoid synchronous call to a connection process from a channel process ([`b24efa5ee`](https://github.com/rabbitmq/rabbitmq-server/commit/b24efa5ee27d88ec5b547f4b2d297651320b9734))
 * Fix a rabbit_mgmt_util extraction leftover ([`0991bbf81`](https://github.com/rabbitmq/rabbitmq-server/commit/0991bbf81cbdb04e0ea91d019a82c70d96e90213))
+* Add format/1 for classic queues and totals/type_specific info for all types ([`3fb366bbb`](https://github.com/rabbitmq/rabbitmq-server/commit/3fb366bbbb8fe446995261cf2f4bf2b2753ffe3a))
 * rabbit_definitions:import_parsed/{1,2}: support proplists ([`8f085a3ec`](https://github.com/rabbitmq/rabbitmq-server/commit/8f085a3ec546137ca7c5d2adc43cfb12f86af294))
 * Refactoring for CLI-driven definition import ([`5d9ea1c5c`](https://github.com/rabbitmq/rabbitmq-server/commit/5d9ea1c5ca3d809cbb4134bfde38d2678ac29315))
 * rabbit_fifo_SUITE: assert less strictly ([`54c802949`](https://github.com/rabbitmq/rabbitmq-server/commit/54c80294917b00c07a4cd7f5da2ba18ee57fa894))
@@ -3294,6 +3299,7 @@ Commits since `v3.7.0`:
 Commits since `v3.7.0`:
 
 * Forward functions extracted into rabbit_misc ([`12feba0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/12feba06dd5579f1f4d42d57922efbc40c564c9c))
+* Format queue info proplist ([`33e4ebe`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/33e4ebe96d6498f625bae901d751780e5a09356b))
 * Be extra defensive when inferring how many file descriptors are used ([`b431031`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b43103171b13a3fe21fcdb193df5ad764e8086a0))
 * Replace use of orddict with map ([`4528d36`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4528d36c8586517d68f906000038e25228a0f846))
 * Format queue type field ([`9083a80`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9083a80d568f418648807684ef4ada58df259cbe))
@@ -3402,6 +3408,8 @@ Commits since `v3.7.4`:
 * Adapt a test for rabbitmq/rabbitmq-server#2171 ([`cb2bb830`](https://github.com/rabbitmq/rabbitmq-management/commit/cb2bb830233eef33d919d891e58b22b0b1f5fac7))
 * pass authorisation context instead of channel source ([`be3926e9`](https://github.com/rabbitmq/rabbitmq-management/commit/be3926e9f2c54bac23ee87e071889d862465e53d))
 * Forward more functions moved to rabbit_misc ([`f8623337`](https://github.com/rabbitmq/rabbitmq-management/commit/f8623337a845d1e245b775efdf1f88faf9b52e84))
+* Option to list queue totals when statistics are disabled ([`11d619d5`](https://github.com/rabbitmq/rabbitmq-management/commit/11d619d5ae158113cf43057b19e2568589087b1f))
+* Reintroduce replicas information ([`f4eec43a`](https://github.com/rabbitmq/rabbitmq-management/commit/f4eec43a20e1c7fb2e44aea6ce56194f9465b8bd))
 * Definition import: refactor for future ctl command ([`94931ec4`](https://github.com/rabbitmq/rabbitmq-management/commit/94931ec42f2a1e8290c6739a469f24f80cbe021f))
 * Inline ([`9a16f6c3`](https://github.com/rabbitmq/rabbitmq-management/commit/9a16f6c3a914acd1f541bf82eb76f6437b19ae4b))
 * Memory breakdown: clarify ([`90ec4003`](https://github.com/rabbitmq/rabbitmq-management/commit/90ec4003619c50d5e241330096b6360c86a70b8e))
