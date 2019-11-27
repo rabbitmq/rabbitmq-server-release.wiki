@@ -1,5 +1,16 @@
 # Changes since RabbitMQ 3.7.22-rc.2
 
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.22`:
+
+* rabbit_channel: Restore start_link/11 for backward compatibility ([`5d3700584`](https://github.com/rabbitmq/rabbitmq-server/commit/5d37005847387475a4ddd2a366a515887c65379b))
+* Adapt authn/authz context propagation test to 3.7.x ([`16c02bf76`](https://github.com/rabbitmq/rabbitmq-server/commit/16c02bf7644d887eb489a688c8485b1487ea400e))
+* Add test for authn/authz context propagation ([`fcc458d0d`](https://github.com/rabbitmq/rabbitmq-server/commit/fcc458d0daaf7e9da9510dc6a4295299142b4b41))
+* Remove log statement ([`bf9ac909f`](https://github.com/rabbitmq/rabbitmq-server/commit/bf9ac909fda2379d6676c7f3156d7595079f6cf3))
+* Drop channel source, correct optional variable extraction ([`2344cd19d`](https://github.com/rabbitmq/rabbitmq-server/commit/2344cd19d92b9b580ccfe11537fa584abe5670ea))
+* avoid synchronous call to a connection process from a channel process ([`54986c20a`](https://github.com/rabbitmq/rabbitmq-server/commit/54986c20a6325027bf2e00994146eefcfb22aa6d))
+
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.7.22`:
@@ -17,10 +28,14 @@ Commits since `v3.7.22-rc.2`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.21`:
+Commits since `v3.7.22`:
 
-* Normalize policy definitions before merging them ([`f03f5aa9a`](https://github.com/rabbitmq/rabbitmq-server/commit/f03f5aa9a308edea679396ecf23fd34f7780486b))
-* Merge pull request #2159 from rabbitmq/rabbitmq-server-2158 ([`184e2e99d`](https://github.com/rabbitmq/rabbitmq-server/commit/184e2e99d798a082d4222e4b78b3c93e23d9834d))
+* rabbit_channel: Restore start_link/11 for backward compatibility ([`5d3700584`](https://github.com/rabbitmq/rabbitmq-server/commit/5d37005847387475a4ddd2a366a515887c65379b))
+* Adapt authn/authz context propagation test to 3.7.x ([`16c02bf76`](https://github.com/rabbitmq/rabbitmq-server/commit/16c02bf7644d887eb489a688c8485b1487ea400e))
+* Add test for authn/authz context propagation ([`fcc458d0d`](https://github.com/rabbitmq/rabbitmq-server/commit/fcc458d0daaf7e9da9510dc6a4295299142b4b41))
+* Remove log statement ([`bf9ac909f`](https://github.com/rabbitmq/rabbitmq-server/commit/bf9ac909fda2379d6676c7f3156d7595079f6cf3))
+* Drop channel source, correct optional variable extraction ([`2344cd19d`](https://github.com/rabbitmq/rabbitmq-server/commit/2344cd19d92b9b580ccfe11537fa584abe5670ea))
+* avoid synchronous call to a connection process from a channel process ([`54986c20a`](https://github.com/rabbitmq/rabbitmq-server/commit/54986c20a6325027bf2e00994146eefcfb22aa6d))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
