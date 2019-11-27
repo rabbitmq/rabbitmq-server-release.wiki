@@ -20,7 +20,15 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_channel: Restore start_link/11 for backward compatibility ([`ce443315f`](https://github.com/rabbitmq/rabbitmq-server/commit/ce443315f9cf52b6b1de71e25037b0e0869698e0))
+* Add test for authn/authz context propagation ([`d56e7038c`](https://github.com/rabbitmq/rabbitmq-server/commit/d56e7038c86843e760048b5ae61b521490282b06))
+* Remove log statement ([`57ce02dc1`](https://github.com/rabbitmq/rabbitmq-server/commit/57ce02dc138b1ffa0f6964f53ea5b22c6613137d))
+* Continuation to #2169 by @velimir ([`99f29e555`](https://github.com/rabbitmq/rabbitmq-server/commit/99f29e555c50f5839cba49315aec0afbdbef6342))
+* Add one more definition import test case ([`f13540a82`](https://github.com/rabbitmq/rabbitmq-server/commit/f13540a82072620eeb6bf7e5dfb510a4e7480bcb))
+* Skip importing queues and exchanges with invalid names ([`85b8a6928`](https://github.com/rabbitmq/rabbitmq-server/commit/85b8a6928fdb9f7b600715ce6f7448424e9c93c7))
 * dynamic_ha_SUITE: Ensure conditions for `rebalance_exactly` are met ([`c96aeeb26`](https://github.com/rabbitmq/rabbitmq-server/commit/c96aeeb262b4e47da61a79bb320674862379046c))
+* Reject basic.get operations on quorum queues with single active consumer enabled ([`cb4989f31`](https://github.com/rabbitmq/rabbitmq-server/commit/cb4989f31d56a072d7b12cf11f08431701e5a4e2))
+* avoid synchronous call to a connection process from a channel process ([`b24efa5ee`](https://github.com/rabbitmq/rabbitmq-server/commit/b24efa5ee27d88ec5b547f4b2d297651320b9734))
 * Fix a rabbit_mgmt_util extraction leftover ([`0991bbf81`](https://github.com/rabbitmq/rabbitmq-server/commit/0991bbf81cbdb04e0ea91d019a82c70d96e90213))
 * rabbit_definitions:import_parsed/{1,2}: support proplists ([`8f085a3ec`](https://github.com/rabbitmq/rabbitmq-server/commit/8f085a3ec546137ca7c5d2adc43cfb12f86af294))
 * Refactoring for CLI-driven definition import ([`5d9ea1c5c`](https://github.com/rabbitmq/rabbitmq-server/commit/5d9ea1c5ca3d809cbb4134bfde38d2678ac29315))
@@ -223,6 +231,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Make it possible to override client ID in some tests ([`f398ede`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f398ede3c11a26c3b2f2f1189089c033260603b5))
 * limit topic permission cache size ([`1252abf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1252abfd834615228cf4f0b842ff4446de577533))
 * cache topic permission access ([`a348fc8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a348fc8ca8f5e44f8829fd0325d1228965d8c217))
 * cache topic translation results ([`d850c68`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d850c6845bc69606446b5fb8c9420aad85eaff66))
@@ -314,6 +323,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* A follow-up to 7b44510fc03139df0917686cce8c28da12846032, rabbitmq/rabbitmq-server#2171 ([`a73268d7`](https://github.com/rabbitmq/rabbitmq-management/commit/a73268d70c24821f1bf06df72d22390a2c850a02))
+* Adapt another test for rabbitmq/rabbitmq-server#2171 ([`7b44510f`](https://github.com/rabbitmq/rabbitmq-management/commit/7b44510fc03139df0917686cce8c28da12846032))
+* Adapt a test for rabbitmq/rabbitmq-server#2171 ([`cb2bb830`](https://github.com/rabbitmq/rabbitmq-management/commit/cb2bb830233eef33d919d891e58b22b0b1f5fac7))
+* pass authorisation context instead of channel source ([`be3926e9`](https://github.com/rabbitmq/rabbitmq-management/commit/be3926e9f2c54bac23ee87e071889d862465e53d))
 * Forward more functions moved to rabbit_misc ([`f8623337`](https://github.com/rabbitmq/rabbitmq-management/commit/f8623337a845d1e245b775efdf1f88faf9b52e84))
 * Definition import: refactor for future ctl command ([`94931ec4`](https://github.com/rabbitmq/rabbitmq-management/commit/94931ec42f2a1e8290c6739a469f24f80cbe021f))
 * Inline ([`9a16f6c3`](https://github.com/rabbitmq/rabbitmq-management/commit/9a16f6c3a914acd1f541bf82eb76f6437b19ae4b))
@@ -337,6 +350,17 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Update Prometheus & Grafana to latest stable ([`e0fe2ff`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e0fe2ff2d9e25d3f7b888f2c130f4c89407f43f4))
+* Bump RabbitMQ to latest dev version + master ([`3140490`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/31404908e308adc8f20b1433176663d53a5a4719))
+* Use pgpkeys.uk instead of pgpkeys.eu ([`44c2cb3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44c2cb30996a8f62c4648588ff4b1d16ee9830c4))
+* If one of the OpenSSL GPG keys does not load, do not fail ([`e866d77`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e866d7723613a2fdd4b13b8e54319da93c8f005c))
+* Update OTP to v22.1.8 ([`56e798f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/56e798f32f5e64f4fa5ed5103c9833e8df806c0d))
+* Update OpenSSL to latest 1.1.1 release ([`1e847f1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1e847f18bbfd48f1170d3b2c03a0326b0733888a))
+* Use a more compact h target view ([`6fb63bb`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6fb63bb2c0eb05da6b75ab2d7e7694177da59ca4))
+* Update metrics doc with new queue metrics, improve formatting ([`71683cf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/71683cfa288a42f807390bdeda9c91b1f91bb8a3))
+* A typo ([`3c44fb6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3c44fb6d73143c734e91149c2338515f01554f71))
+* Update this test to use a consumer in a separate process ([`66e6307`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/66e6307fc942d8fd57ba5adaa723edb12e27e47a))
+* Fix queue_metrics references ([`ae627c2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ae627c2c70668a203f334f2ea52f21b73df2ea14))
 * Document all metrics exposed via the prometheus endpoint ([`be2dc50`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/be2dc505bee7dbbe567cb32125c0ba7051138cda))
 * Ignore test/config_schema_SUITE_data/schema/ ([`7744fc9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7744fc9f2b57d540b2c789faf3be861a3fad47f8))
 * Update README.md ([`b75abd9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b75abd99afd5361e7359a17e0ac7ecea21f2e7cf))
@@ -455,6 +479,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* fixed statefulSet deployment to be compatible to new k8s definition ([`6fde2d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6fde2d21edf120a3de54404a17b64ab9e8714843))
 * Add ipv6 call in the k8s module ([`567841b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/567841bf2c9077162b516a1eec69b18a3dd03683))
 * Travis CI: test on Ubuntu Bionic ([`fc8aeae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fc8aeaec82c8cba3532a90a28c5e99f48ad71672))
 * automount service account API token ([`99346d6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99346d616310f0c0e67d9a5c6e2d530cc2827073))
@@ -758,7 +783,15 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_channel: Restore start_link/11 for backward compatibility ([`ce443315f`](https://github.com/rabbitmq/rabbitmq-server/commit/ce443315f9cf52b6b1de71e25037b0e0869698e0))
+* Add test for authn/authz context propagation ([`d56e7038c`](https://github.com/rabbitmq/rabbitmq-server/commit/d56e7038c86843e760048b5ae61b521490282b06))
+* Remove log statement ([`57ce02dc1`](https://github.com/rabbitmq/rabbitmq-server/commit/57ce02dc138b1ffa0f6964f53ea5b22c6613137d))
+* Continuation to #2169 by @velimir ([`99f29e555`](https://github.com/rabbitmq/rabbitmq-server/commit/99f29e555c50f5839cba49315aec0afbdbef6342))
+* Add one more definition import test case ([`f13540a82`](https://github.com/rabbitmq/rabbitmq-server/commit/f13540a82072620eeb6bf7e5dfb510a4e7480bcb))
+* Skip importing queues and exchanges with invalid names ([`85b8a6928`](https://github.com/rabbitmq/rabbitmq-server/commit/85b8a6928fdb9f7b600715ce6f7448424e9c93c7))
 * dynamic_ha_SUITE: Ensure conditions for `rebalance_exactly` are met ([`c96aeeb26`](https://github.com/rabbitmq/rabbitmq-server/commit/c96aeeb262b4e47da61a79bb320674862379046c))
+* Reject basic.get operations on quorum queues with single active consumer enabled ([`cb4989f31`](https://github.com/rabbitmq/rabbitmq-server/commit/cb4989f31d56a072d7b12cf11f08431701e5a4e2))
+* avoid synchronous call to a connection process from a channel process ([`b24efa5ee`](https://github.com/rabbitmq/rabbitmq-server/commit/b24efa5ee27d88ec5b547f4b2d297651320b9734))
 * Fix a rabbit_mgmt_util extraction leftover ([`0991bbf81`](https://github.com/rabbitmq/rabbitmq-server/commit/0991bbf81cbdb04e0ea91d019a82c70d96e90213))
 * rabbit_definitions:import_parsed/{1,2}: support proplists ([`8f085a3ec`](https://github.com/rabbitmq/rabbitmq-server/commit/8f085a3ec546137ca7c5d2adc43cfb12f86af294))
 * Refactoring for CLI-driven definition import ([`5d9ea1c5c`](https://github.com/rabbitmq/rabbitmq-server/commit/5d9ea1c5ca3d809cbb4134bfde38d2678ac29315))
@@ -2608,6 +2641,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Make it possible to override client ID in some tests ([`f398ede`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f398ede3c11a26c3b2f2f1189089c033260603b5))
 * limit topic permission cache size ([`1252abf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1252abfd834615228cf4f0b842ff4446de577533))
 * cache topic permission access ([`a348fc8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a348fc8ca8f5e44f8829fd0325d1228965d8c217))
 * cache topic translation results ([`d850c68`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d850c6845bc69606446b5fb8c9420aad85eaff66))
@@ -3363,6 +3397,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* A follow-up to 7b44510fc03139df0917686cce8c28da12846032, rabbitmq/rabbitmq-server#2171 ([`a73268d7`](https://github.com/rabbitmq/rabbitmq-management/commit/a73268d70c24821f1bf06df72d22390a2c850a02))
+* Adapt another test for rabbitmq/rabbitmq-server#2171 ([`7b44510f`](https://github.com/rabbitmq/rabbitmq-management/commit/7b44510fc03139df0917686cce8c28da12846032))
+* Adapt a test for rabbitmq/rabbitmq-server#2171 ([`cb2bb830`](https://github.com/rabbitmq/rabbitmq-management/commit/cb2bb830233eef33d919d891e58b22b0b1f5fac7))
+* pass authorisation context instead of channel source ([`be3926e9`](https://github.com/rabbitmq/rabbitmq-management/commit/be3926e9f2c54bac23ee87e071889d862465e53d))
 * Forward more functions moved to rabbit_misc ([`f8623337`](https://github.com/rabbitmq/rabbitmq-management/commit/f8623337a845d1e245b775efdf1f88faf9b52e84))
 * Definition import: refactor for future ctl command ([`94931ec4`](https://github.com/rabbitmq/rabbitmq-management/commit/94931ec42f2a1e8290c6739a469f24f80cbe021f))
 * Inline ([`9a16f6c3`](https://github.com/rabbitmq/rabbitmq-management/commit/9a16f6c3a914acd1f541bf82eb76f6437b19ae4b))
@@ -3714,6 +3752,17 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Update Prometheus & Grafana to latest stable ([`e0fe2ff`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e0fe2ff2d9e25d3f7b888f2c130f4c89407f43f4))
+* Bump RabbitMQ to latest dev version + master ([`3140490`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/31404908e308adc8f20b1433176663d53a5a4719))
+* Use pgpkeys.uk instead of pgpkeys.eu ([`44c2cb3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44c2cb30996a8f62c4648588ff4b1d16ee9830c4))
+* If one of the OpenSSL GPG keys does not load, do not fail ([`e866d77`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e866d7723613a2fdd4b13b8e54319da93c8f005c))
+* Update OTP to v22.1.8 ([`56e798f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/56e798f32f5e64f4fa5ed5103c9833e8df806c0d))
+* Update OpenSSL to latest 1.1.1 release ([`1e847f1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1e847f18bbfd48f1170d3b2c03a0326b0733888a))
+* Use a more compact h target view ([`6fb63bb`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6fb63bb2c0eb05da6b75ab2d7e7694177da59ca4))
+* Update metrics doc with new queue metrics, improve formatting ([`71683cf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/71683cfa288a42f807390bdeda9c91b1f91bb8a3))
+* A typo ([`3c44fb6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3c44fb6d73143c734e91149c2338515f01554f71))
+* Update this test to use a consumer in a separate process ([`66e6307`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/66e6307fc942d8fd57ba5adaa723edb12e27e47a))
+* Fix queue_metrics references ([`ae627c2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ae627c2c70668a203f334f2ea52f21b73df2ea14))
 * Document all metrics exposed via the prometheus endpoint ([`be2dc50`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/be2dc505bee7dbbe567cb32125c0ba7051138cda))
 * Ignore test/config_schema_SUITE_data/schema/ ([`7744fc9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7744fc9f2b57d540b2c789faf3be861a3fad47f8))
 * Update README.md ([`b75abd9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b75abd99afd5361e7359a17e0ac7ecea21f2e7cf))
@@ -4491,6 +4540,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* fixed statefulSet deployment to be compatible to new k8s definition ([`6fde2d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6fde2d21edf120a3de54404a17b64ab9e8714843))
 * Add ipv6 call in the k8s module ([`567841b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/567841bf2c9077162b516a1eec69b18a3dd03683))
 * Travis CI: test on Ubuntu Bionic ([`fc8aeae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fc8aeaec82c8cba3532a90a28c5e99f48ad71672))
 * automount service account API token ([`99346d6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99346d616310f0c0e67d9a5c6e2d530cc2827073))
