@@ -249,6 +249,8 @@ Commits since `v3.8.2-rc.1`:
 
 Commits since `v3.8.2-rc.1`:
 
+* List formatting ([`c86ec3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c86ec3a95ad45f09e0914ddd1ceb1cc543530fb1))
+* Merge pull request #60 from rabbitmq/convert-examples-to-minikube ([`25767cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/25767cf568fec63a2978ec04f85bd45b84b8f379))
 * Update rabbitmq-components.mk ([`734b9b7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/734b9b778e656542b1392b1d406a35b065e02b20))
 * Sync the stateful set example with master ([`544a606`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/544a606554ca5636d33a566da2de7cf992b2fc4d))
 * Merge pull request #59 from linehrr/master fixed statefulSet deployment to be compatible to new k8s definition (cherry picked from commit c725987c9ec98b81289692ecb596682881be42c9) ([`237a668`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/237a66820918429030f0f511e618325ba7d27b53))
@@ -528,6 +530,8 @@ Commits since `v3.8.1`:
 
 Commits since `v3.8.1`:
 
+* List formatting ([`c86ec3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c86ec3a95ad45f09e0914ddd1ceb1cc543530fb1))
+* Merge pull request #60 from rabbitmq/convert-examples-to-minikube ([`25767cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/25767cf568fec63a2978ec04f85bd45b84b8f379))
 * Update rabbitmq-components.mk ([`734b9b7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/734b9b778e656542b1392b1d406a35b065e02b20))
 * Sync the stateful set example with master ([`544a606`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/544a606554ca5636d33a566da2de7cf992b2fc4d))
 * Merge pull request #59 from linehrr/master fixed statefulSet deployment to be compatible to new k8s definition (cherry picked from commit c725987c9ec98b81289692ecb596682881be42c9) ([`237a668`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/237a66820918429030f0f511e618325ba7d27b53))
