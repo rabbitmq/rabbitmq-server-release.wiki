@@ -14,6 +14,7 @@ Commits since `v3.8.2-rc.1`:
 
 Commits since `v3.8.2-rc.1`:
 
+* feature_flags_SUITE: Just set the extra plugin path ([`12f4774b9`](https://github.com/rabbitmq/rabbitmq-server/commit/12f4774b9c9afd2bf2c9950aee4f0a3e8ebe3b73))
 * Merge pull request #2165 from rabbitmq/mgmt-less-improvements ([`467f14d73`](https://github.com/rabbitmq/rabbitmq-server/commit/467f14d736ca72b11db006d290aca707db1d46b1))
 * Update rabbitmq-components.mk ([`cca5d9b75`](https://github.com/rabbitmq/rabbitmq-server/commit/cca5d9b75f213e22aafff145a0c876541f4b1bca))
 * rabbit_channel: Restore start_link/11 for backward compatibility ([`22492826d`](https://github.com/rabbitmq/rabbitmq-server/commit/22492826d4f12d082f53d74dc54bc5b200cb9e23))
@@ -289,6 +290,7 @@ Commits since `v3.8.1`:
 
 Commits since `v3.8.1`:
 
+* feature_flags_SUITE: Just set the extra plugin path ([`12f4774b9`](https://github.com/rabbitmq/rabbitmq-server/commit/12f4774b9c9afd2bf2c9950aee4f0a3e8ebe3b73))
 * Merge pull request #2165 from rabbitmq/mgmt-less-improvements ([`467f14d73`](https://github.com/rabbitmq/rabbitmq-server/commit/467f14d736ca72b11db006d290aca707db1d46b1))
 * Update rabbitmq-components.mk ([`cca5d9b75`](https://github.com/rabbitmq/rabbitmq-server/commit/cca5d9b75f213e22aafff145a0c876541f4b1bca))
 * rabbit_channel: Restore start_link/11 for backward compatibility ([`22492826d`](https://github.com/rabbitmq/rabbitmq-server/commit/22492826d4f12d082f53d74dc54bc5b200cb9e23))
