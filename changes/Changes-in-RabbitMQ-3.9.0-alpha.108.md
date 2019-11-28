@@ -20,6 +20,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* feature_flags_SUITE: Just set the extra plugin path ([`b772a9cea`](https://github.com/rabbitmq/rabbitmq-server/commit/b772a9ceaff671d05df3f66b532dafd8e5156183))
 * rabbit_channel: Restore start_link/11 for backward compatibility ([`ce443315f`](https://github.com/rabbitmq/rabbitmq-server/commit/ce443315f9cf52b6b1de71e25037b0e0869698e0))
 * Add test for authn/authz context propagation ([`d56e7038c`](https://github.com/rabbitmq/rabbitmq-server/commit/d56e7038c86843e760048b5ae61b521490282b06))
 * Remove log statement ([`57ce02dc1`](https://github.com/rabbitmq/rabbitmq-server/commit/57ce02dc138b1ffa0f6964f53ea5b22c6613137d))
@@ -803,6 +804,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* feature_flags_SUITE: Just set the extra plugin path ([`b772a9cea`](https://github.com/rabbitmq/rabbitmq-server/commit/b772a9ceaff671d05df3f66b532dafd8e5156183))
 * rabbit_channel: Restore start_link/11 for backward compatibility ([`ce443315f`](https://github.com/rabbitmq/rabbitmq-server/commit/ce443315f9cf52b6b1de71e25037b0e0869698e0))
 * Add test for authn/authz context propagation ([`d56e7038c`](https://github.com/rabbitmq/rabbitmq-server/commit/d56e7038c86843e760048b5ae61b521490282b06))
 * Remove log statement ([`57ce02dc1`](https://github.com/rabbitmq/rabbitmq-server/commit/57ce02dc138b1ffa0f6964f53ea5b22c6613137d))
