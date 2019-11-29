@@ -487,6 +487,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Make default minikube example make target wait for cluster formation ([`4b488c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4b488c0c7f9bb249ec6528d502f7522f856148f7))
 * List formatting ([`ba8d6e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ba8d6e9de91860f0a3e4056e4842bbb13f6d961e))
 * RabbitMQ 3.6 is out of support, don't mention it ([`4172b48`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4172b481eb265b407088b0c12ed16a029f875182))
 * Wording ([`9c0d6f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9c0d6f2ebdf55c87dee79a25a3c2ddbf55f92a8f))
@@ -4572,6 +4573,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Make default minikube example make target wait for cluster formation ([`4b488c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4b488c0c7f9bb249ec6528d502f7522f856148f7))
 * List formatting ([`ba8d6e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ba8d6e9de91860f0a3e4056e4842bbb13f6d961e))
 * RabbitMQ 3.6 is out of support, don't mention it ([`4172b48`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4172b481eb265b407088b0c12ed16a029f875182))
 * Wording ([`9c0d6f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9c0d6f2ebdf55c87dee79a25a3c2ddbf55f92a8f))
