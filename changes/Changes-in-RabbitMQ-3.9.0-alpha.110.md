@@ -20,6 +20,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* feature_flags_SUITE: Cleanup other plugins in `my_plugin/plugins` ([`bc392db8a`](https://github.com/rabbitmq/rabbitmq-server/commit/bc392db8a02c347038ef41951f9b0882593ae5d4))
+* feature_flags_SUITE: Use `ff_from_testsuite` wherever possible ([`fc81a1399`](https://github.com/rabbitmq/rabbitmq-server/commit/fc81a1399f4ea708f49255be224cb218589a341a))
+* feature_flags_SUITE: Check feature flag support state ([`a53285ef7`](https://github.com/rabbitmq/rabbitmq-server/commit/a53285ef79b452e60d84ef16ee7ebd474a40bc2e))
 * feature_flags_SUITE: Just set the extra plugin path ([`b772a9cea`](https://github.com/rabbitmq/rabbitmq-server/commit/b772a9ceaff671d05df3f66b532dafd8e5156183))
 * rabbit_channel: Restore start_link/11 for backward compatibility ([`ce443315f`](https://github.com/rabbitmq/rabbitmq-server/commit/ce443315f9cf52b6b1de71e25037b0e0869698e0))
 * Add test for authn/authz context propagation ([`d56e7038c`](https://github.com/rabbitmq/rabbitmq-server/commit/d56e7038c86843e760048b5ae61b521490282b06))
@@ -804,6 +807,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* feature_flags_SUITE: Cleanup other plugins in `my_plugin/plugins` ([`bc392db8a`](https://github.com/rabbitmq/rabbitmq-server/commit/bc392db8a02c347038ef41951f9b0882593ae5d4))
+* feature_flags_SUITE: Use `ff_from_testsuite` wherever possible ([`fc81a1399`](https://github.com/rabbitmq/rabbitmq-server/commit/fc81a1399f4ea708f49255be224cb218589a341a))
+* feature_flags_SUITE: Check feature flag support state ([`a53285ef7`](https://github.com/rabbitmq/rabbitmq-server/commit/a53285ef79b452e60d84ef16ee7ebd474a40bc2e))
 * feature_flags_SUITE: Just set the extra plugin path ([`b772a9cea`](https://github.com/rabbitmq/rabbitmq-server/commit/b772a9ceaff671d05df3f66b532dafd8e5156183))
 * rabbit_channel: Restore start_link/11 for backward compatibility ([`ce443315f`](https://github.com/rabbitmq/rabbitmq-server/commit/ce443315f9cf52b6b1de71e25037b0e0869698e0))
 * Add test for authn/authz context propagation ([`d56e7038c`](https://github.com/rabbitmq/rabbitmq-server/commit/d56e7038c86843e760048b5ae61b521490282b06))
