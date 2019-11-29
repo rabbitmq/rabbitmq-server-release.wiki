@@ -14,6 +14,9 @@ Commits since `v3.8.2-rc.1`:
 
 Commits since `v3.8.2-rc.1`:
 
+* feature_flags_SUITE: Cleanup other plugins in `my_plugin/plugins` ([`cf0cf5289`](https://github.com/rabbitmq/rabbitmq-server/commit/cf0cf5289ab28a7ce23ddc191a14b00a999445b0))
+* feature_flags_SUITE: Use `ff_from_testsuite` wherever possible ([`c27c25b45`](https://github.com/rabbitmq/rabbitmq-server/commit/c27c25b45cc3adbd166b7c65ba24ef9f1d0e7806))
+* feature_flags_SUITE: Check feature flag support state ([`232a958d7`](https://github.com/rabbitmq/rabbitmq-server/commit/232a958d7c227b422f79443f7774be751dcb6add))
 * feature_flags_SUITE: Just set the extra plugin path ([`12f4774b9`](https://github.com/rabbitmq/rabbitmq-server/commit/12f4774b9c9afd2bf2c9950aee4f0a3e8ebe3b73))
 * Merge pull request #2165 from rabbitmq/mgmt-less-improvements ([`467f14d73`](https://github.com/rabbitmq/rabbitmq-server/commit/467f14d736ca72b11db006d290aca707db1d46b1))
 * Update rabbitmq-components.mk ([`cca5d9b75`](https://github.com/rabbitmq/rabbitmq-server/commit/cca5d9b75f213e22aafff145a0c876541f4b1bca))
@@ -290,6 +293,9 @@ Commits since `v3.8.1`:
 
 Commits since `v3.8.1`:
 
+* feature_flags_SUITE: Cleanup other plugins in `my_plugin/plugins` ([`cf0cf5289`](https://github.com/rabbitmq/rabbitmq-server/commit/cf0cf5289ab28a7ce23ddc191a14b00a999445b0))
+* feature_flags_SUITE: Use `ff_from_testsuite` wherever possible ([`c27c25b45`](https://github.com/rabbitmq/rabbitmq-server/commit/c27c25b45cc3adbd166b7c65ba24ef9f1d0e7806))
+* feature_flags_SUITE: Check feature flag support state ([`232a958d7`](https://github.com/rabbitmq/rabbitmq-server/commit/232a958d7c227b422f79443f7774be751dcb6add))
 * feature_flags_SUITE: Just set the extra plugin path ([`12f4774b9`](https://github.com/rabbitmq/rabbitmq-server/commit/12f4774b9c9afd2bf2c9950aee4f0a3e8ebe3b73))
 * Merge pull request #2165 from rabbitmq/mgmt-less-improvements ([`467f14d73`](https://github.com/rabbitmq/rabbitmq-server/commit/467f14d736ca72b11db006d290aca707db1d46b1))
 * Update rabbitmq-components.mk ([`cca5d9b75`](https://github.com/rabbitmq/rabbitmq-server/commit/cca5d9b75f213e22aafff145a0c876541f4b1bca))
