@@ -14,6 +14,7 @@ Commits since `v3.8.2-rc.1`:
 
 Commits since `v3.8.2-rc.1`:
 
+* Merge pull request #2176 from rabbitmq/duplicated-consumers-metric ([`9565fca54`](https://github.com/rabbitmq/rabbitmq-server/commit/9565fca54fae851f660813988a17dd476190f966))
 * feature_flags_SUITE: Cleanup other plugins in `my_plugin/plugins` ([`cf0cf5289`](https://github.com/rabbitmq/rabbitmq-server/commit/cf0cf5289ab28a7ce23ddc191a14b00a999445b0))
 * feature_flags_SUITE: Use `ff_from_testsuite` wherever possible ([`c27c25b45`](https://github.com/rabbitmq/rabbitmq-server/commit/c27c25b45cc3adbd166b7c65ba24ef9f1d0e7806))
 * feature_flags_SUITE: Check feature flag support state ([`232a958d7`](https://github.com/rabbitmq/rabbitmq-server/commit/232a958d7c227b422f79443f7774be751dcb6add))
@@ -253,6 +254,8 @@ Commits since `v3.8.2-rc.1`:
 
 Commits since `v3.8.2-rc.1`:
 
+* examples/minikube: adapt README to latest Make file changes ([`84864a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/84864a97c2a597c056893964dbd16fc75331a2d9))
+* Make default minikube example make target wait for cluster formation ([`114f266`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/114f2661154b05b4b3ed0a7151a0dc434ff31fcd))
 * List formatting ([`c86ec3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c86ec3a95ad45f09e0914ddd1ceb1cc543530fb1))
 * Merge pull request #60 from rabbitmq/convert-examples-to-minikube ([`25767cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/25767cf568fec63a2978ec04f85bd45b84b8f379))
 * Update rabbitmq-components.mk ([`734b9b7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/734b9b778e656542b1392b1d406a35b065e02b20))
@@ -293,6 +296,7 @@ Commits since `v3.8.1`:
 
 Commits since `v3.8.1`:
 
+* Merge pull request #2176 from rabbitmq/duplicated-consumers-metric ([`9565fca54`](https://github.com/rabbitmq/rabbitmq-server/commit/9565fca54fae851f660813988a17dd476190f966))
 * feature_flags_SUITE: Cleanup other plugins in `my_plugin/plugins` ([`cf0cf5289`](https://github.com/rabbitmq/rabbitmq-server/commit/cf0cf5289ab28a7ce23ddc191a14b00a999445b0))
 * feature_flags_SUITE: Use `ff_from_testsuite` wherever possible ([`c27c25b45`](https://github.com/rabbitmq/rabbitmq-server/commit/c27c25b45cc3adbd166b7c65ba24ef9f1d0e7806))
 * feature_flags_SUITE: Check feature flag support state ([`232a958d7`](https://github.com/rabbitmq/rabbitmq-server/commit/232a958d7c227b422f79443f7774be751dcb6add))
@@ -538,6 +542,8 @@ Commits since `v3.8.1`:
 
 Commits since `v3.8.1`:
 
+* examples/minikube: adapt README to latest Make file changes ([`84864a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/84864a97c2a597c056893964dbd16fc75331a2d9))
+* Make default minikube example make target wait for cluster formation ([`114f266`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/114f2661154b05b4b3ed0a7151a0dc434ff31fcd))
 * List formatting ([`c86ec3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c86ec3a95ad45f09e0914ddd1ceb1cc543530fb1))
 * Merge pull request #60 from rabbitmq/convert-examples-to-minikube ([`25767cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/25767cf568fec63a2978ec04f85bd45b84b8f379))
 * Update rabbitmq-components.mk ([`734b9b7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/734b9b778e656542b1392b1d406a35b065e02b20))
