@@ -20,6 +20,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Take consumers from `handle_tick` arguments, as stats from `infos` are not yet updated ([`222b25412`](https://github.com/rabbitmq/rabbitmq-server/commit/222b254121a1325f6b14f1c5e249c00c9477fe25))
+* Remove duplicated consumers metric in quorum queues ([`0fee9afc0`](https://github.com/rabbitmq/rabbitmq-server/commit/0fee9afc0832edd21915cfa69ab9b010307a5395))
 * feature_flags_SUITE: Cleanup other plugins in `my_plugin/plugins` ([`bc392db8a`](https://github.com/rabbitmq/rabbitmq-server/commit/bc392db8a02c347038ef41951f9b0882593ae5d4))
 * feature_flags_SUITE: Use `ff_from_testsuite` wherever possible ([`fc81a1399`](https://github.com/rabbitmq/rabbitmq-server/commit/fc81a1399f4ea708f49255be224cb218589a341a))
 * feature_flags_SUITE: Check feature flag support state ([`a53285ef7`](https://github.com/rabbitmq/rabbitmq-server/commit/a53285ef79b452e60d84ef16ee7ebd474a40bc2e))
@@ -487,6 +489,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* examples/minikube: adapt README to latest Make file changes ([`753ac6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/753ac6d1c4f74395eeb46e501ed25fe841b329b0))
 * Make default minikube example make target wait for cluster formation ([`4b488c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4b488c0c7f9bb249ec6528d502f7522f856148f7))
 * List formatting ([`ba8d6e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ba8d6e9de91860f0a3e4056e4842bbb13f6d961e))
 * RabbitMQ 3.6 is out of support, don't mention it ([`4172b48`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4172b481eb265b407088b0c12ed16a029f875182))
@@ -808,6 +811,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Take consumers from `handle_tick` arguments, as stats from `infos` are not yet updated ([`222b25412`](https://github.com/rabbitmq/rabbitmq-server/commit/222b254121a1325f6b14f1c5e249c00c9477fe25))
+* Remove duplicated consumers metric in quorum queues ([`0fee9afc0`](https://github.com/rabbitmq/rabbitmq-server/commit/0fee9afc0832edd21915cfa69ab9b010307a5395))
 * feature_flags_SUITE: Cleanup other plugins in `my_plugin/plugins` ([`bc392db8a`](https://github.com/rabbitmq/rabbitmq-server/commit/bc392db8a02c347038ef41951f9b0882593ae5d4))
 * feature_flags_SUITE: Use `ff_from_testsuite` wherever possible ([`fc81a1399`](https://github.com/rabbitmq/rabbitmq-server/commit/fc81a1399f4ea708f49255be224cb218589a341a))
 * feature_flags_SUITE: Check feature flag support state ([`a53285ef7`](https://github.com/rabbitmq/rabbitmq-server/commit/a53285ef79b452e60d84ef16ee7ebd474a40bc2e))
@@ -4573,6 +4578,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* examples/minikube: adapt README to latest Make file changes ([`753ac6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/753ac6d1c4f74395eeb46e501ed25fe841b329b0))
 * Make default minikube example make target wait for cluster formation ([`4b488c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4b488c0c7f9bb249ec6528d502f7522f856148f7))
 * List formatting ([`ba8d6e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ba8d6e9de91860f0a3e4056e4842bbb13f6d961e))
 * RabbitMQ 3.6 is out of support, don't mention it ([`4172b48`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4172b481eb265b407088b0c12ed16a029f875182))
