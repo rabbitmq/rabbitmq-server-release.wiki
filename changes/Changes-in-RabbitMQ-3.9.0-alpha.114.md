@@ -296,6 +296,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add case for undefined state, as this will be the case when errors / exits are raised early ([`e61982f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e61982f872f21b860bc349dcef4dba202475e9da))
+* Export ssl_login_name ([`ab71ea5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ab71ea5183cd7512e5b6d2d69fb88466b8cfc604))
 * Fix test by adding hide_server_info to schema ([`8a49a6e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8a49a6e5ce05cc35e596d20f02154650160fba8b))
 * Add support for hide_server_info ([`9a84f88`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9a84f88b8a76e3df91557c57f5a7e1ad95e5c5c0))
 * python_SUITE: Skip quorum queue test if they are unavailable ([`4ca1f52`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4ca1f523e4c18172ebf003e3dd3dcd9b1512468c))
@@ -451,6 +453,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Naming ([`a49be2c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a49be2c6e0647d41f9bb8e25211c929d2408a28c))
+* Add support for client certificate authentication ([`b60412f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b60412fba0fd356cb56cb0f2d0bacce3d3f0f016))
 * Refactor to use ranch:start_listener/5 ([`526a034`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/526a03479c181cb136ecdbf1fe6c530aaf82b37e))
 * Update rabbitmq-components.mk ([`03c84fb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/03c84fb1c076814981c9210d40f685b562ecc8dd))
 
@@ -3105,6 +3109,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add case for undefined state, as this will be the case when errors / exits are raised early ([`e61982f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e61982f872f21b860bc349dcef4dba202475e9da))
+* Export ssl_login_name ([`ab71ea5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ab71ea5183cd7512e5b6d2d69fb88466b8cfc604))
 * Fix test by adding hide_server_info to schema ([`8a49a6e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8a49a6e5ce05cc35e596d20f02154650160fba8b))
 * Add support for hide_server_info ([`9a84f88`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9a84f88b8a76e3df91557c57f5a7e1ad95e5c5c0))
 * python_SUITE: Skip quorum queue test if they are unavailable ([`4ca1f52`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4ca1f523e4c18172ebf003e3dd3dcd9b1512468c))
@@ -4242,6 +4248,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Naming ([`a49be2c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a49be2c6e0647d41f9bb8e25211c929d2408a28c))
+* Add support for client certificate authentication ([`b60412f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b60412fba0fd356cb56cb0f2d0bacce3d3f0f016))
 * Refactor to use ranch:start_listener/5 ([`526a034`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/526a03479c181cb136ecdbf1fe6c530aaf82b37e))
 * Update rabbitmq-components.mk ([`03c84fb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/03c84fb1c076814981c9210d40f685b562ecc8dd))
 * Update rabbitmq-components.mk ([`b3b865e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b3b865e8a37f0b70053b6a2799eab101efb3e72b))
