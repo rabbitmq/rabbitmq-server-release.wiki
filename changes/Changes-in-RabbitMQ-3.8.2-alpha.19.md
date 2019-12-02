@@ -134,6 +134,7 @@ Commits since `v3.8.2-rc.1`:
 
 Commits since `v3.8.2-rc.1`:
 
+* Merge pull request #142 from rabbitmq/rabbitmq-web-stomp-116 ([`68c201d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/68c201d0e29a6c4124f880b668b7efbaf7eaa1a2))
 * Update rabbitmq-components.mk ([`73afbbf`](https://github.com/rabbitmq/rabbitmq-stomp/commit/73afbbf64247507f6a1201a95fd287ee76a5c92f))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
@@ -224,6 +225,7 @@ Commits since `v3.8.2-rc.1`:
 
 Commits since `v3.8.2-rc.1`:
 
+* Merge pull request #117 from rabbitmq/rabbitmq-web-stomp-116 ([`3d915d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3d915d707caff02f860ce9c9d5bb8aec65011a22))
 * Update rabbitmq-components.mk ([`8f5098c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8f5098ced4452a77d0ab3712103e030d1803c948))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
@@ -421,6 +423,7 @@ Commits since `v3.8.1`:
 
 Commits since `v3.8.1`:
 
+* Merge pull request #142 from rabbitmq/rabbitmq-web-stomp-116 ([`68c201d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/68c201d0e29a6c4124f880b668b7efbaf7eaa1a2))
 * Update rabbitmq-components.mk ([`73afbbf`](https://github.com/rabbitmq/rabbitmq-stomp/commit/73afbbf64247507f6a1201a95fd287ee76a5c92f))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
@@ -512,6 +515,7 @@ Commits since `v3.8.1`:
 
 Commits since `v3.8.1`:
 
+* Merge pull request #117 from rabbitmq/rabbitmq-web-stomp-116 ([`3d915d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3d915d707caff02f860ce9c9d5bb8aec65011a22))
 * Update rabbitmq-components.mk ([`8f5098c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8f5098ced4452a77d0ab3712103e030d1803c948))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
