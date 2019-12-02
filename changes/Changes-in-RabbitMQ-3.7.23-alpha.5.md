@@ -16,12 +16,24 @@ Commits since `v3.7.22`:
 * Drop channel source, correct optional variable extraction ([`2344cd19d`](https://github.com/rabbitmq/rabbitmq-server/commit/2344cd19d92b9b580ccfe11537fa584abe5670ea))
 * avoid synchronous call to a connection process from a channel process ([`54986c20a`](https://github.com/rabbitmq/rabbitmq-server/commit/54986c20a6325027bf2e00994146eefcfb22aa6d))
 
+## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
+
+Commits since `v3.7.22`:
+
+* Merge pull request #142 from rabbitmq/rabbitmq-web-stomp-116 ([`f97a01c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f97a01c635aeb954fdcfc9a657bf9cda6a3e7b63))
+
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.7.22`:
 
 * Run down queue queries immediately after forcing vhost failure ([`62df694b`](https://github.com/rabbitmq/rabbitmq-management/commit/62df694bbb0a1424008f8d52349ae64eccaaac4b))
 * pass authorisation context instead of channel source ([`76e2b373`](https://github.com/rabbitmq/rabbitmq-management/commit/76e2b373321da26e071f07b7d85dff370c037996))
+
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `v3.7.22`:
+
+* Merge pull request #117 from rabbitmq/rabbitmq-web-stomp-116 Add support for client certificate authentication (cherry picked from commit 00dfc98fcd5f67bb0740fd5c8eab7ca6279dc6cd) ([`5b9eec7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5b9eec7840d865f0ef446c3ec52830293d95bda1))
 
 # Changes since RabbitMQ 3.7.22
 
@@ -41,9 +53,21 @@ Commits since `v3.7.22`:
 * Drop channel source, correct optional variable extraction ([`2344cd19d`](https://github.com/rabbitmq/rabbitmq-server/commit/2344cd19d92b9b580ccfe11537fa584abe5670ea))
 * avoid synchronous call to a connection process from a channel process ([`54986c20a`](https://github.com/rabbitmq/rabbitmq-server/commit/54986c20a6325027bf2e00994146eefcfb22aa6d))
 
+## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
+
+Commits since `v3.7.22`:
+
+* Merge pull request #142 from rabbitmq/rabbitmq-web-stomp-116 ([`f97a01c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f97a01c635aeb954fdcfc9a657bf9cda6a3e7b63))
+
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.7.22`:
 
 * Run down queue queries immediately after forcing vhost failure ([`62df694b`](https://github.com/rabbitmq/rabbitmq-management/commit/62df694bbb0a1424008f8d52349ae64eccaaac4b))
 * pass authorisation context instead of channel source ([`76e2b373`](https://github.com/rabbitmq/rabbitmq-management/commit/76e2b373321da26e071f07b7d85dff370c037996))
+
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `v3.7.22`:
+
+* Merge pull request #117 from rabbitmq/rabbitmq-web-stomp-116 Add support for client certificate authentication (cherry picked from commit 00dfc98fcd5f67bb0740fd5c8eab7ca6279dc6cd) ([`5b9eec7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5b9eec7840d865f0ef446c3ec52830293d95bda1))
