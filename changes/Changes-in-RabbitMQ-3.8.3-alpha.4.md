@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.2
+# Changes since RabbitMQ 3.8.2-rc.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -233,9 +233,9 @@ Commits since `v3.8.2-rc.1`:
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
-Commits since `v3.8.2-rc.1`:
+Commits since `v3.8.2`:
 
-* Update rabbitmq-components.mk ([`4d6ec0c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4d6ec0cd19e5c3a31950394ec34a3bad501a7a61))
+* Merge pull request #12 from rabbitmq/rabbitmq-peer-discovery-etcd-20 ([`9cb8c1a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9cb8c1ae60dc40bfb66da45ef7080cc698e194e3))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
@@ -257,17 +257,24 @@ Commits since `v3.8.2-rc.1`:
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
-Commits since `v3.8.2-rc.1`:
+Commits since `v3.8.2`:
 
-* Update rabbitmq-components.mk ([`bed8ad0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bed8ad0c7db9a3ebd2748ed1c64bfbb965ddbae4))
+* Merge pull request #38 from rabbitmq/rabbitmq-peer-discovery-etcd-20 ([`7f612f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7f612f00b707f91f0f81d3d47000fc46373fa137))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
+Commits since `v3.8.2`:
+
+* Merge pull request #21 from rabbitmq/rabbitmq-peer-discovery-etcd-20 ([`9dc0706`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9dc0706bbb15d60b130dada3b41a49e6c7103a00))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
 Commits since `v3.8.2-rc.1`:
 
-* Update rabbitmq-components.mk ([`dd8622b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dd8622b40517cde905b1afe7da861455313a2f11))
+* Add package changelog entries for 3.8.2 ([`a40e67c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a40e67c90ba75139cd7941e8bb70a6336c0e5ca8))
+* Update rabbitmq-components.mk ([`1c15e27`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1c15e2724624a9f722d289d1f12602a42dbd5311))
 
-# Changes since RabbitMQ 3.8.2
+# Changes since RabbitMQ 3.8.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -508,9 +515,9 @@ Commits since `v3.8.1`:
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
-Commits since `v3.8.1`:
+Commits since `v3.8.2`:
 
-* Update rabbitmq-components.mk ([`4d6ec0c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4d6ec0cd19e5c3a31950394ec34a3bad501a7a61))
+* Merge pull request #12 from rabbitmq/rabbitmq-peer-discovery-etcd-20 ([`9cb8c1a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9cb8c1ae60dc40bfb66da45ef7080cc698e194e3))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
@@ -532,12 +539,20 @@ Commits since `v3.8.1`:
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
-Commits since `v3.8.1`:
+Commits since `v3.8.2`:
 
-* Update rabbitmq-components.mk ([`bed8ad0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bed8ad0c7db9a3ebd2748ed1c64bfbb965ddbae4))
+* Merge pull request #38 from rabbitmq/rabbitmq-peer-discovery-etcd-20 ([`7f612f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7f612f00b707f91f0f81d3d47000fc46373fa137))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
+Commits since `v3.8.2`:
+
+* Merge pull request #21 from rabbitmq/rabbitmq-peer-discovery-etcd-20 ([`9dc0706`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9dc0706bbb15d60b130dada3b41a49e6c7103a00))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
 Commits since `v3.8.1`:
 
-* Update rabbitmq-components.mk ([`dd8622b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dd8622b40517cde905b1afe7da861455313a2f11))
+* Add package changelog entries for 3.8.2 ([`a40e67c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a40e67c90ba75139cd7941e8bb70a6336c0e5ca8))
+* Update rabbitmq-components.mk ([`1c15e27`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1c15e2724624a9f722d289d1f12602a42dbd5311))
+* Add package changelog entries for 3.8.2-rc.1 ([`d3e55db`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d3e55dbd5dda6b3482082438bc29a2bdc22eb6bc))
