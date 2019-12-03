@@ -35,6 +35,12 @@ Commits since `v3.7.22`:
 
 * Merge pull request #117 from rabbitmq/rabbitmq-web-stomp-116 Add support for client certificate authentication (cherry picked from commit 00dfc98fcd5f67bb0740fd5c8eab7ca6279dc6cd) ([`5b9eec7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5b9eec7840d865f0ef446c3ec52830293d95bda1))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.22`:
+
+* Add package changelog entries for 3.7.23-rc.1 ([`4bc8413`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4bc8413240a0e067ccbf35bea44abcd89927610b))
+
 # Changes since RabbitMQ 3.7.22
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
@@ -71,3 +77,9 @@ Commits since `v3.7.22`:
 Commits since `v3.7.22`:
 
 * Merge pull request #117 from rabbitmq/rabbitmq-web-stomp-116 Add support for client certificate authentication (cherry picked from commit 00dfc98fcd5f67bb0740fd5c8eab7ca6279dc6cd) ([`5b9eec7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5b9eec7840d865f0ef446c3ec52830293d95bda1))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.22`:
+
+* Add package changelog entries for 3.7.23-rc.1 ([`4bc8413`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4bc8413240a0e067ccbf35bea44abcd89927610b))
