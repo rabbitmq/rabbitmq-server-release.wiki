@@ -333,6 +333,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update API docs with existing behavior ([`3051c43a`](https://github.com/rabbitmq/rabbitmq-management/commit/3051c43a1fed9bee4637c1ed4dfb23df07f458ce))
 * A follow-up to 7b44510fc03139df0917686cce8c28da12846032, rabbitmq/rabbitmq-server#2171 ([`a73268d7`](https://github.com/rabbitmq/rabbitmq-management/commit/a73268d70c24821f1bf06df72d22390a2c850a02))
 * Adapt another test for rabbitmq/rabbitmq-server#2171 ([`7b44510f`](https://github.com/rabbitmq/rabbitmq-management/commit/7b44510fc03139df0917686cce8c28da12846032))
 * Adapt a test for rabbitmq/rabbitmq-server#2171 ([`cb2bb830`](https://github.com/rabbitmq/rabbitmq-management/commit/cb2bb830233eef33d919d891e58b22b0b1f5fac7))
@@ -3439,6 +3440,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update API docs with existing behavior ([`3051c43a`](https://github.com/rabbitmq/rabbitmq-management/commit/3051c43a1fed9bee4637c1ed4dfb23df07f458ce))
 * A follow-up to 7b44510fc03139df0917686cce8c28da12846032, rabbitmq/rabbitmq-server#2171 ([`a73268d7`](https://github.com/rabbitmq/rabbitmq-management/commit/a73268d70c24821f1bf06df72d22390a2c850a02))
 * Adapt another test for rabbitmq/rabbitmq-server#2171 ([`7b44510f`](https://github.com/rabbitmq/rabbitmq-management/commit/7b44510fc03139df0917686cce8c28da12846032))
 * Adapt a test for rabbitmq/rabbitmq-server#2171 ([`cb2bb830`](https://github.com/rabbitmq/rabbitmq-management/commit/cb2bb830233eef33d919d891e58b22b0b1f5fac7))
