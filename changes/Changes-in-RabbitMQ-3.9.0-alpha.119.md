@@ -363,6 +363,11 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Version control descriptions for all our grafana.com dashboards ([`a1f7a7b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a1f7a7b89d39d07e496264699b0e77f1d1604ffc))
+* Publish RabbitMQ-Quorum-Queues-Raft Grafana dashboard to grafana.com ([`6c40426`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6c404262a12fade4c6d154cf277bc1c67b62d2b6))
+* Decrease load on qq deployment ([`7e41c53`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7e41c53b4f89987836fa01a2721b7d0c0433b537))
+* Add auto-generated test rabbitmq_management.schema ([`9ca8bd1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9ca8bd16744d3bf5e9fc2470e38a55fef754ad31))
+* Bump RabbitMQ to latest alpha ([`9dec8e7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9dec8e757fede43a262b1b3eca1e4a44bedb8214))
 * Update Prometheus & Grafana to latest stable ([`e0fe2ff`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e0fe2ff2d9e25d3f7b888f2c130f4c89407f43f4))
 * Bump RabbitMQ to latest dev version + master ([`3140490`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/31404908e308adc8f20b1433176663d53a5a4719))
 * Use pgpkeys.uk instead of pgpkeys.eu ([`44c2cb3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44c2cb30996a8f62c4648588ff4b1d16ee9830c4))
@@ -475,6 +480,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Export function to facilitate config ([`86b3f0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/86b3f0fb8c5eb948708d6defbb17f0ba2f9a64fe))
 * If inet6 is defined in inetrc, use it in httpc ([`c9d8d75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c9d8d7518102b8878194ac1f6c62f1d89cd65c96))
 * Make it possible for config entries to not have an env variable ([`6cd232c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6cd232c9f0db8bd79c7c217bf89995a4933253cd))
 * Use distribution name of "bionic" here ([`bebe089`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bebe08949969c2faff4573ebd3c50574cf1802b2))
@@ -529,6 +535,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Move BACKEND_CONFIG_KEY definition to a header ([`da3ba0e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/da3ba0e595e6c51725015d555402311d6d962308))
+* Only run healthcheck when backend is configured ([`e4b9d0c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e4b9d0c866f8ab33a5a39d94d16c512b824754b7))
 * Ensure rabbit_peer_discovery_httpc:maybe_configure_inet6 is called ([`db3f3dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/db3f3dc0dbbff3d7780f3db35cbd544c8d602deb))
 * Squash a compilation warning ([`d4c1157`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d4c1157598829362b3863ad9ead230c9364e6092))
 * Compile ([`e6f0370`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e6f03702754baca3a6c3a9727024b62c4d13912a))
@@ -543,6 +551,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Only start heartbeat when backend configured ([`d198eb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d198eb5c1018a1280612755a24da739c076caf23))
 * Ensure rabbit_peer_discovery_httpc:maybe_configure_inet6 is called ([`765c9ab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/765c9ab8998b644b369cd711f3b215f3eec257e7))
 * Use distribution name of "bionic" here ([`9870d44`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9870d443eeab82544f9d6fef75be4accca2ad70d))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`46512f7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/46512f75e994b81b800ac2f30ebd9c3fcd1b5f1d))
@@ -3798,6 +3807,11 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Version control descriptions for all our grafana.com dashboards ([`a1f7a7b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a1f7a7b89d39d07e496264699b0e77f1d1604ffc))
+* Publish RabbitMQ-Quorum-Queues-Raft Grafana dashboard to grafana.com ([`6c40426`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6c404262a12fade4c6d154cf277bc1c67b62d2b6))
+* Decrease load on qq deployment ([`7e41c53`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7e41c53b4f89987836fa01a2721b7d0c0433b537))
+* Add auto-generated test rabbitmq_management.schema ([`9ca8bd1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9ca8bd16744d3bf5e9fc2470e38a55fef754ad31))
+* Bump RabbitMQ to latest alpha ([`9dec8e7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9dec8e757fede43a262b1b3eca1e4a44bedb8214))
 * Update Prometheus & Grafana to latest stable ([`e0fe2ff`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e0fe2ff2d9e25d3f7b888f2c130f4c89407f43f4))
 * Bump RabbitMQ to latest dev version + master ([`3140490`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/31404908e308adc8f20b1433176663d53a5a4719))
 * Use pgpkeys.uk instead of pgpkeys.eu ([`44c2cb3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44c2cb30996a8f62c4648588ff4b1d16ee9830c4))
@@ -4451,6 +4465,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Export function to facilitate config ([`86b3f0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/86b3f0fb8c5eb948708d6defbb17f0ba2f9a64fe))
 * If inet6 is defined in inetrc, use it in httpc ([`c9d8d75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c9d8d7518102b8878194ac1f6c62f1d89cd65c96))
 * Make it possible for config entries to not have an env variable ([`6cd232c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6cd232c9f0db8bd79c7c217bf89995a4933253cd))
 * Use distribution name of "bionic" here ([`bebe089`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bebe08949969c2faff4573ebd3c50574cf1802b2))
@@ -4703,6 +4718,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Move BACKEND_CONFIG_KEY definition to a header ([`da3ba0e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/da3ba0e595e6c51725015d555402311d6d962308))
+* Only run healthcheck when backend is configured ([`e4b9d0c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e4b9d0c866f8ab33a5a39d94d16c512b824754b7))
 * Ensure rabbit_peer_discovery_httpc:maybe_configure_inet6 is called ([`db3f3dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/db3f3dc0dbbff3d7780f3db35cbd544c8d602deb))
 * Squash a compilation warning ([`d4c1157`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d4c1157598829362b3863ad9ead230c9364e6092))
 * Compile ([`e6f0370`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e6f03702754baca3a6c3a9727024b62c4d13912a))
@@ -4785,6 +4802,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Only start heartbeat when backend configured ([`d198eb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d198eb5c1018a1280612755a24da739c076caf23))
 * Ensure rabbit_peer_discovery_httpc:maybe_configure_inet6 is called ([`765c9ab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/765c9ab8998b644b369cd711f3b215f3eec257e7))
 * Use distribution name of "bionic" here ([`9870d44`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9870d443eeab82544f9d6fef75be4accca2ad70d))
 * Travis CI: test on Ubuntu Bionic, OTP 22.1 ([`46512f7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/46512f75e994b81b800ac2f30ebd9c3fcd1b5f1d))
