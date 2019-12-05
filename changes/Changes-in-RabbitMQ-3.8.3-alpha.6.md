@@ -2,13 +2,9 @@
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.8.2-rc.1`:
+Commits since `v3.8.2`:
 
-* Bump Ra to 1.0.5 ([`34cbceb`](https://github.com/rabbitmq/rabbitmq-common/commit/34cbcebe6f117be236eb2ed53205715a0f29e0f9))
-* Merge pull request #340 from rabbitmq/lrb-epmd-starter-tweak ([`955b7a2`](https://github.com/rabbitmq/rabbitmq-common/commit/955b7a249e0ffb35ad7402082f4e45684ba9f424))
-* Extract parse_bool/1 and parse_int/1 from rabbit_mgmt_util ([`9350ed4`](https://github.com/rabbitmq/rabbitmq-common/commit/9350ed42913cea4b125a4bcd0999d9bce3c62ccc))
-* Merge pull request #339 from rabbitmq/rabbitmq-management-749 ([`409cd77`](https://github.com/rabbitmq/rabbitmq-common/commit/409cd77b922db21b47dd5b30955bde43b35228a4))
-* Merge pull request #342 from rabbitmq/rabbitmq-common-341 ([`045bded`](https://github.com/rabbitmq/rabbitmq-common/commit/045bded150af94d6a153d681e7c3258e7c74d8cc))
+* rabbit_misc:append_rpc_all_nodes/4: wrap non-list return values ([`01c313a`](https://github.com/rabbitmq/rabbitmq-common/commit/01c313ad0865376c933f1916f27a5029c5eb4880))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
@@ -162,6 +158,7 @@ Commits since `v3.8.2-rc.1`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #748 from rabbitmq/remove-direct-login-route ([`4e4fc005`](https://github.com/rabbitmq/rabbitmq-management/commit/4e4fc00591061269727b8b8205a3cfeeaa9d759a))
 * Merge pull request #757 from rabbitmq/rabbitmq_management-627 ([`d60539bf`](https://github.com/rabbitmq/rabbitmq-management/commit/d60539bfe63ac4776ac2825cd274db738edfba41))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
@@ -271,13 +268,9 @@ Commits since `v3.8.2`:
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.8.1`:
+Commits since `v3.8.2`:
 
-* Bump Ra to 1.0.5 ([`34cbceb`](https://github.com/rabbitmq/rabbitmq-common/commit/34cbcebe6f117be236eb2ed53205715a0f29e0f9))
-* Merge pull request #340 from rabbitmq/lrb-epmd-starter-tweak ([`955b7a2`](https://github.com/rabbitmq/rabbitmq-common/commit/955b7a249e0ffb35ad7402082f4e45684ba9f424))
-* Extract parse_bool/1 and parse_int/1 from rabbit_mgmt_util ([`9350ed4`](https://github.com/rabbitmq/rabbitmq-common/commit/9350ed42913cea4b125a4bcd0999d9bce3c62ccc))
-* Merge pull request #339 from rabbitmq/rabbitmq-management-749 ([`409cd77`](https://github.com/rabbitmq/rabbitmq-common/commit/409cd77b922db21b47dd5b30955bde43b35228a4))
-* Merge pull request #342 from rabbitmq/rabbitmq-common-341 ([`045bded`](https://github.com/rabbitmq/rabbitmq-common/commit/045bded150af94d6a153d681e7c3258e7c74d8cc))
+* rabbit_misc:append_rpc_all_nodes/4: wrap non-list return values ([`01c313a`](https://github.com/rabbitmq/rabbitmq-common/commit/01c313ad0865376c933f1916f27a5029c5eb4880))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
@@ -437,6 +430,7 @@ Commits since `v3.8.1`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #748 from rabbitmq/remove-direct-login-route ([`4e4fc005`](https://github.com/rabbitmq/rabbitmq-management/commit/4e4fc00591061269727b8b8205a3cfeeaa9d759a))
 * Merge pull request #757 from rabbitmq/rabbitmq_management-627 ([`d60539bf`](https://github.com/rabbitmq/rabbitmq-management/commit/d60539bfe63ac4776ac2825cd274db738edfba41))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
