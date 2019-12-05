@@ -363,6 +363,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Move the __inputs partial out of the Grafan dashboards dir ([`ce0fec0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ce0fec0a97bd04ab7a9b1f6ba9702b7ca2b2cd99))
+* Publish Erlang-Distribution Grafana dashboard to grafana.com ([`773e907`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/773e907ac79a9cf88a4bec409749fd47f56aacad))
+* Drop Visualise in Erlang-Memory-Allocators dashboard description ([`bd7b31d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bd7b31d99061e29239210e7e515b54e8739d1f7e))
+* Publish Erlang-Memory-Allocators Grafana dashboard to grafana.com ([`0888f19`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0888f196594c4c696a59df28344a99138f1fdb73))
 * Version control descriptions for all our grafana.com dashboards ([`a1f7a7b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a1f7a7b89d39d07e496264699b0e77f1d1604ffc))
 * Publish RabbitMQ-Quorum-Queues-Raft Grafana dashboard to grafana.com ([`6c40426`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6c404262a12fade4c6d154cf277bc1c67b62d2b6))
 * Decrease load on qq deployment ([`7e41c53`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7e41c53b4f89987836fa01a2721b7d0c0433b537))
@@ -3807,6 +3811,10 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Move the __inputs partial out of the Grafan dashboards dir ([`ce0fec0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ce0fec0a97bd04ab7a9b1f6ba9702b7ca2b2cd99))
+* Publish Erlang-Distribution Grafana dashboard to grafana.com ([`773e907`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/773e907ac79a9cf88a4bec409749fd47f56aacad))
+* Drop Visualise in Erlang-Memory-Allocators dashboard description ([`bd7b31d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bd7b31d99061e29239210e7e515b54e8739d1f7e))
+* Publish Erlang-Memory-Allocators Grafana dashboard to grafana.com ([`0888f19`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0888f196594c4c696a59df28344a99138f1fdb73))
 * Version control descriptions for all our grafana.com dashboards ([`a1f7a7b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a1f7a7b89d39d07e496264699b0e77f1d1604ffc))
 * Publish RabbitMQ-Quorum-Queues-Raft Grafana dashboard to grafana.com ([`6c40426`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6c404262a12fade4c6d154cf277bc1c67b62d2b6))
 * Decrease load on qq deployment ([`7e41c53`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7e41c53b4f89987836fa01a2721b7d0c0433b537))
