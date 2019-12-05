@@ -53,6 +53,12 @@ Commits since `v3.7.23-rc.1`:
 
 * Merge pull request #21 from rabbitmq/rabbitmq-peer-discovery-etcd-20 ([`f3212a0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f3212a020d68f098229dfbb252a0bd136edb55bd))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.23-rc.1`:
+
+* Add package changelog entries for 3.7.23 ([`8502a5f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8502a5f753545853d59dca204ae14b7ab361dd12))
+
 # Changes since RabbitMQ 3.7.22
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
@@ -112,4 +118,5 @@ Commits since `v3.7.22`:
 
 Commits since `v3.7.22`:
 
+* Add package changelog entries for 3.7.23 ([`8502a5f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8502a5f753545853d59dca204ae14b7ab361dd12))
 * Add package changelog entries for 3.7.23-rc.1 ([`4bc8413`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4bc8413240a0e067ccbf35bea44abcd89927610b))
