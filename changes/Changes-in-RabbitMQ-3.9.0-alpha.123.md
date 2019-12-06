@@ -4,6 +4,9 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbitmq-dist.mk: Ensure `make test-dist` is not always out-of-date ([`76006ac`](https://github.com/rabbitmq/rabbitmq-common/commit/76006acdaa9e5131c343ea19118a718c8a1e9fe7))
+* rabbit_misc: Use PowerShell to check process aliveness on Windows ([`819f164`](https://github.com/rabbitmq/rabbitmq-common/commit/819f164d3dd0e252259de4aa72c96158dc5c4d13))
+* rabbitmq-build.mk: Don't add Elixir lib dir to `$ERL_LIBS` ([`afdeff3`](https://github.com/rabbitmq/rabbitmq-common/commit/afdeff3bf3391f42adb51e968a614f16ee696612))
 * rabbit_misc:append_rpc_all_nodes/4: wrap non-list return values ([`262bd50`](https://github.com/rabbitmq/rabbitmq-common/commit/262bd50aea1bf5ec2eb85f627081ded7b510aaa5))
 * Extract parse_bool/1 and parse_int/1 from rabbit_mgmt_util ([`18a8bec`](https://github.com/rabbitmq/rabbitmq-common/commit/18a8bece50c2e3ba5063bec2a75d9cbdecc02bf5))
 * Special-case x-queue-type classic/undefined ([`0c8724b`](https://github.com/rabbitmq/rabbitmq-common/commit/0c8724b7b932bfc5c49becd3fd7e238e7a1a6c73))
@@ -21,6 +24,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_mnesia: Be more flexible in is_virgin_node() ([`8600e543e`](https://github.com/rabbitmq/rabbitmq-server/commit/8600e543e384470f972d81238a94449433ea0645))
+* rabbit_mnesia: Do not include `rabbit.hrl` ([`6e0b7d1ae`](https://github.com/rabbitmq/rabbitmq-server/commit/6e0b7d1ae0a0801290fc992445baf7263af4663e))
+* unit_inbroker_non_parallel_SUITE: Skip log file test if dir writable ([`28a41d370`](https://github.com/rabbitmq/rabbitmq-server/commit/28a41d37061b9c01f2f8e295d2d963cb1a07f36b))
+* scripts/rabbitmq-env.bat: Replace `where.exe` by a PowerShell command ([`cc98cb3c7`](https://github.com/rabbitmq/rabbitmq-server/commit/cc98cb3c79748cb623310f1500285d2a3d6a81d9))
 * Take consumers from `handle_tick` arguments, as stats from `infos` are not yet updated ([`222b25412`](https://github.com/rabbitmq/rabbitmq-server/commit/222b254121a1325f6b14f1c5e249c00c9477fe25))
 * Remove duplicated consumers metric in quorum queues ([`0fee9afc0`](https://github.com/rabbitmq/rabbitmq-server/commit/0fee9afc0832edd21915cfa69ab9b010307a5395))
 * feature_flags_SUITE: Cleanup other plugins in `my_plugin/plugins` ([`bc392db8a`](https://github.com/rabbitmq/rabbitmq-server/commit/bc392db8a02c347038ef41951f9b0882593ae5d4))
@@ -200,6 +207,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Move up aud/scope binary to array conversion ([`5fc6d89`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5fc6d892c7f42cc89c363bcaa164e450c111a077))
+* Polish extra scopes source tests ([`f1a4540`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f1a45405d9aaf809d903438cb8ff36fe9b3d6206))
+* Make this code less unorthodox, take 2 ([`5d57e5f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5d57e5ff0087d6ed8f7d68100ca35ca6576e968d))
+* Make this code less unorthodox, take 1 ([`740dfed`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/740dfedf6f1a0cfa95e50d030d2e6514373fbf2d))
+* Resolve PR comments - rename variables. ([`abf65b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/abf65b3052ac878b13756be84e3c1b91a9a98efa))
+* Implement support for gathering scopes from predefined JWT section and combine them with existing ones in post_process_payload () method. Create unit_SUITE and system_SUITE test cases. ([`5897612`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5897612ca1ff80ce805f0d6de268b6120e31e390))
 * Revert "Update rabbitmq-components.mk" ([`7911762`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7911762ebf145d9d88f37fd6f275f97b56187b98))
 * Update rabbitmq-components.mk ([`95eba4b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/95eba4b6d1ce531835fbeb66a454df2961650624))
 * Update rabbitmq-components.mk ([`293a60b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/293a60b88202e760086cb99ebea179412750562f))
@@ -581,6 +594,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-dist.mk: Ensure `make test-dist` is not always out-of-date ([`76006ac`](https://github.com/rabbitmq/rabbitmq-common/commit/76006acdaa9e5131c343ea19118a718c8a1e9fe7))
+* rabbit_misc: Use PowerShell to check process aliveness on Windows ([`819f164`](https://github.com/rabbitmq/rabbitmq-common/commit/819f164d3dd0e252259de4aa72c96158dc5c4d13))
+* rabbitmq-build.mk: Don't add Elixir lib dir to `$ERL_LIBS` ([`afdeff3`](https://github.com/rabbitmq/rabbitmq-common/commit/afdeff3bf3391f42adb51e968a614f16ee696612))
 * rabbit_misc:append_rpc_all_nodes/4: wrap non-list return values ([`262bd50`](https://github.com/rabbitmq/rabbitmq-common/commit/262bd50aea1bf5ec2eb85f627081ded7b510aaa5))
 * Extract parse_bool/1 and parse_int/1 from rabbit_mgmt_util ([`18a8bec`](https://github.com/rabbitmq/rabbitmq-common/commit/18a8bece50c2e3ba5063bec2a75d9cbdecc02bf5))
 * Special-case x-queue-type classic/undefined ([`0c8724b`](https://github.com/rabbitmq/rabbitmq-common/commit/0c8724b7b932bfc5c49becd3fd7e238e7a1a6c73))
@@ -833,6 +849,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_mnesia: Be more flexible in is_virgin_node() ([`8600e543e`](https://github.com/rabbitmq/rabbitmq-server/commit/8600e543e384470f972d81238a94449433ea0645))
+* rabbit_mnesia: Do not include `rabbit.hrl` ([`6e0b7d1ae`](https://github.com/rabbitmq/rabbitmq-server/commit/6e0b7d1ae0a0801290fc992445baf7263af4663e))
+* unit_inbroker_non_parallel_SUITE: Skip log file test if dir writable ([`28a41d370`](https://github.com/rabbitmq/rabbitmq-server/commit/28a41d37061b9c01f2f8e295d2d963cb1a07f36b))
+* scripts/rabbitmq-env.bat: Replace `where.exe` by a PowerShell command ([`cc98cb3c7`](https://github.com/rabbitmq/rabbitmq-server/commit/cc98cb3c79748cb623310f1500285d2a3d6a81d9))
 * Take consumers from `handle_tick` arguments, as stats from `infos` are not yet updated ([`222b25412`](https://github.com/rabbitmq/rabbitmq-server/commit/222b254121a1325f6b14f1c5e249c00c9477fe25))
 * Remove duplicated consumers metric in quorum queues ([`0fee9afc0`](https://github.com/rabbitmq/rabbitmq-server/commit/0fee9afc0832edd21915cfa69ab9b010307a5395))
 * feature_flags_SUITE: Cleanup other plugins in `my_plugin/plugins` ([`bc392db8a`](https://github.com/rabbitmq/rabbitmq-server/commit/bc392db8a02c347038ef41951f9b0882593ae5d4))
