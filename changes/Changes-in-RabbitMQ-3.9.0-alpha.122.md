@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_misc:append_rpc_all_nodes/4: wrap non-list return values ([`262bd50`](https://github.com/rabbitmq/rabbitmq-common/commit/262bd50aea1bf5ec2eb85f627081ded7b510aaa5))
 * Extract parse_bool/1 and parse_int/1 from rabbit_mgmt_util ([`18a8bec`](https://github.com/rabbitmq/rabbitmq-common/commit/18a8bece50c2e3ba5063bec2a75d9cbdecc02bf5))
 * Special-case x-queue-type classic/undefined ([`0c8724b`](https://github.com/rabbitmq/rabbitmq-common/commit/0c8724b7b932bfc5c49becd3fd7e238e7a1a6c73))
 * epmd-starter improvements ([`105bb0d`](https://github.com/rabbitmq/rabbitmq-common/commit/105bb0db55ad522451dc1121f548d148f4cbdac1))
@@ -566,6 +567,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* packaging: Cleanup of Debian and RPM packages ([`b6a206a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b6a206a39438c44c3960b12b15113f7221bb3c83))
+* packaging: Remove standalone package ([`038e870`](https://github.com/rabbitmq/rabbitmq-server-release/commit/038e8701b828bd94e139903b51ae5d772ebf446d))
 * RPM: New targets to build RHEL8 packages ([`9148053`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9148053c80b91e186e42cbfd03830467ecc195d2))
 * Remove rabbitmq.config.example from packages ([`49f7ea6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/49f7ea60c764a9f4976b952a34b6412e97c26999))
 * Install a new CLI, `rabbitmq-upgrade` ([`292d883`](https://github.com/rabbitmq/rabbitmq-server-release/commit/292d8836a949c73a2c9ab7a78369a77954f11b58))
@@ -578,6 +581,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* rabbit_misc:append_rpc_all_nodes/4: wrap non-list return values ([`262bd50`](https://github.com/rabbitmq/rabbitmq-common/commit/262bd50aea1bf5ec2eb85f627081ded7b510aaa5))
 * Extract parse_bool/1 and parse_int/1 from rabbit_mgmt_util ([`18a8bec`](https://github.com/rabbitmq/rabbitmq-common/commit/18a8bece50c2e3ba5063bec2a75d9cbdecc02bf5))
 * Special-case x-queue-type classic/undefined ([`0c8724b`](https://github.com/rabbitmq/rabbitmq-common/commit/0c8724b7b932bfc5c49becd3fd7e238e7a1a6c73))
 * epmd-starter improvements ([`105bb0d`](https://github.com/rabbitmq/rabbitmq-common/commit/105bb0db55ad522451dc1121f548d148f4cbdac1))
@@ -4889,6 +4893,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* packaging: Cleanup of Debian and RPM packages ([`b6a206a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b6a206a39438c44c3960b12b15113f7221bb3c83))
+* packaging: Remove standalone package ([`038e870`](https://github.com/rabbitmq/rabbitmq-server-release/commit/038e8701b828bd94e139903b51ae5d772ebf446d))
 * RPM: New targets to build RHEL8 packages ([`9148053`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9148053c80b91e186e42cbfd03830467ecc195d2))
 * Remove rabbitmq.config.example from packages ([`49f7ea6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/49f7ea60c764a9f4976b952a34b6412e97c26999))
 * Install a new CLI, `rabbitmq-upgrade` ([`292d883`](https://github.com/rabbitmq/rabbitmq-server-release/commit/292d8836a949c73a2c9ab7a78369a77954f11b58))
