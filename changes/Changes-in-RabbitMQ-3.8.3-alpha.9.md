@@ -232,6 +232,7 @@ Commits since `v3.8.2-rc.1`:
 
 Commits since `v3.8.2`:
 
+* Merge branch 'Gsantomaggio-add_post_parameters' ([`b2af1a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b2af1a53ea9ab090e789dd33f43291b70b916b46))
 * Merge pull request #12 from rabbitmq/rabbitmq-peer-discovery-etcd-20 ([`9cb8c1a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9cb8c1ae60dc40bfb66da45ef7080cc698e194e3))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
@@ -242,15 +243,9 @@ Commits since `v3.8.2-rc.1`:
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.8.2-rc.1`:
+Commits since `v3.8.2`:
 
-* examples/minikube: adapt README to latest Make file changes ([`84864a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/84864a97c2a597c056893964dbd16fc75331a2d9))
-* Make default minikube example make target wait for cluster formation ([`114f266`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/114f2661154b05b4b3ed0a7151a0dc434ff31fcd))
-* List formatting ([`c86ec3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c86ec3a95ad45f09e0914ddd1ceb1cc543530fb1))
-* Merge pull request #60 from rabbitmq/convert-examples-to-minikube ([`25767cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/25767cf568fec63a2978ec04f85bd45b84b8f379))
-* Update rabbitmq-components.mk ([`734b9b7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/734b9b778e656542b1392b1d406a35b065e02b20))
-* Sync the stateful set example with master ([`544a606`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/544a606554ca5636d33a566da2de7cf992b2fc4d))
-* Merge pull request #59 from linehrr/master fixed statefulSet deployment to be compatible to new k8s definition (cherry picked from commit c725987c9ec98b81289692ecb596682881be42c9) ([`237a668`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/237a66820918429030f0f511e618325ba7d27b53))
+* Merge branch 'Gsantomaggio-add_events' ([`10c9fd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/10c9fd2ca12827c3f4225a95b007d5332fab699a))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
@@ -511,6 +506,7 @@ Commits since `v3.8.1`:
 
 Commits since `v3.8.2`:
 
+* Merge branch 'Gsantomaggio-add_post_parameters' ([`b2af1a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b2af1a53ea9ab090e789dd33f43291b70b916b46))
 * Merge pull request #12 from rabbitmq/rabbitmq-peer-discovery-etcd-20 ([`9cb8c1a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9cb8c1ae60dc40bfb66da45ef7080cc698e194e3))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
@@ -521,15 +517,9 @@ Commits since `v3.8.1`:
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.8.1`:
+Commits since `v3.8.2`:
 
-* examples/minikube: adapt README to latest Make file changes ([`84864a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/84864a97c2a597c056893964dbd16fc75331a2d9))
-* Make default minikube example make target wait for cluster formation ([`114f266`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/114f2661154b05b4b3ed0a7151a0dc434ff31fcd))
-* List formatting ([`c86ec3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c86ec3a95ad45f09e0914ddd1ceb1cc543530fb1))
-* Merge pull request #60 from rabbitmq/convert-examples-to-minikube ([`25767cf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/25767cf568fec63a2978ec04f85bd45b84b8f379))
-* Update rabbitmq-components.mk ([`734b9b7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/734b9b778e656542b1392b1d406a35b065e02b20))
-* Sync the stateful set example with master ([`544a606`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/544a606554ca5636d33a566da2de7cf992b2fc4d))
-* Merge pull request #59 from linehrr/master fixed statefulSet deployment to be compatible to new k8s definition (cherry picked from commit c725987c9ec98b81289692ecb596682881be42c9) ([`237a668`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/237a66820918429030f0f511e618325ba7d27b53))
+* Merge branch 'Gsantomaggio-add_events' ([`10c9fd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/10c9fd2ca12827c3f4225a95b007d5332fab699a))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
