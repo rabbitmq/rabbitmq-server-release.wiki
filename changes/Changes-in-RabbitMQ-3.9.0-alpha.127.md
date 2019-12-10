@@ -207,6 +207,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Added missing comma in configuration example ([`660aa32`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/660aa3243dfc256342bc5498d5a9211319996d7c))
 * Move up aud/scope binary to array conversion ([`5fc6d89`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5fc6d892c7f42cc89c363bcaa164e450c111a077))
 * Polish extra scopes source tests ([`f1a4540`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f1a45405d9aaf809d903438cb8ff36fe9b3d6206))
 * Make this code less unorthodox, take 2 ([`5d57e5f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5d57e5ff0087d6ed8f7d68100ca35ca6576e968d))
@@ -498,6 +499,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add headers to the post method missing documentation ([`9d1878a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9d1878a3ed2990e03bffdf25fa8eaaa44b70452f))
+* Add headers to the post method ([`70421f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/70421f5e8d0915f928252f4b5771c02ad690c589))
 * Export function to facilitate config ([`86b3f0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/86b3f0fb8c5eb948708d6defbb17f0ba2f9a64fe))
 * If inet6 is defined in inetrc, use it in httpc ([`c9d8d75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c9d8d7518102b8878194ac1f6c62f1d89cd65c96))
 * Make it possible for config entries to not have an env variable ([`6cd232c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6cd232c9f0db8bd79c7c217bf89995a4933253cd))
@@ -518,6 +521,15 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Introduce a supervision tree for node monitoring ([`446ef09`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/446ef096f424f7cc0713afccf17baf6977badf49))
+* Wording ([`d853607`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d8536072ccaa3dfb6435c8f05399d1d89351fbf7))
+* Naming, take two ([`2508e79`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2508e799791d93d4e1dd4f7a404d877efe2e0c45))
+* Naming ([`015bc33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/015bc3319d79cc2dead4f2df6bc9d8fd85bd9e41))
+* Code formatting ([`0f942e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0f942e1592e2db85eb409eb0ea3de0b02be5aa88))
+* Code formatting ([`4396fba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4396fba3155d0e1d2951d6a0e20a973a51ea54a0))
+* Rename source, add test ([`5e5ea6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5e5ea6d314a2792e417f705f1111f82ba6e0cb04))
+* Add more info to the event ([`23e7f7f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/23e7f7f7f7b66d55496ac98845934699e92f2bbb))
+* Add events POC ([`1c309f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1c309f10f94b966daff9664d3fe6e2b870cd921b))
 * examples/minikube: adapt README to latest Make file changes ([`753ac6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/753ac6d1c4f74395eeb46e501ed25fe841b329b0))
 * Make default minikube example make target wait for cluster formation ([`4b488c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4b488c0c7f9bb249ec6528d502f7522f856148f7))
 * List formatting ([`ba8d6e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ba8d6e9de91860f0a3e4056e4842bbb13f6d961e))
@@ -4497,6 +4509,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add headers to the post method missing documentation ([`9d1878a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9d1878a3ed2990e03bffdf25fa8eaaa44b70452f))
+* Add headers to the post method ([`70421f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/70421f5e8d0915f928252f4b5771c02ad690c589))
 * Export function to facilitate config ([`86b3f0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/86b3f0fb8c5eb948708d6defbb17f0ba2f9a64fe))
 * If inet6 is defined in inetrc, use it in httpc ([`c9d8d75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c9d8d7518102b8878194ac1f6c62f1d89cd65c96))
 * Make it possible for config entries to not have an env variable ([`6cd232c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6cd232c9f0db8bd79c7c217bf89995a4933253cd))
@@ -4635,6 +4649,15 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Introduce a supervision tree for node monitoring ([`446ef09`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/446ef096f424f7cc0713afccf17baf6977badf49))
+* Wording ([`d853607`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d8536072ccaa3dfb6435c8f05399d1d89351fbf7))
+* Naming, take two ([`2508e79`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2508e799791d93d4e1dd4f7a404d877efe2e0c45))
+* Naming ([`015bc33`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/015bc3319d79cc2dead4f2df6bc9d8fd85bd9e41))
+* Code formatting ([`0f942e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0f942e1592e2db85eb409eb0ea3de0b02be5aa88))
+* Code formatting ([`4396fba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4396fba3155d0e1d2951d6a0e20a973a51ea54a0))
+* Rename source, add test ([`5e5ea6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5e5ea6d314a2792e417f705f1111f82ba6e0cb04))
+* Add more info to the event ([`23e7f7f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/23e7f7f7f7b66d55496ac98845934699e92f2bbb))
+* Add events POC ([`1c309f1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1c309f10f94b966daff9664d3fe6e2b870cd921b))
 * examples/minikube: adapt README to latest Make file changes ([`753ac6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/753ac6d1c4f74395eeb46e501ed25fe841b329b0))
 * Make default minikube example make target wait for cluster formation ([`4b488c0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4b488c0c7f9bb249ec6528d502f7522f856148f7))
 * List formatting ([`ba8d6e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ba8d6e9de91860f0a3e4056e4842bbb13f6d961e))
