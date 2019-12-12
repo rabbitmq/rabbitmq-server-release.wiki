@@ -8,26 +8,9 @@ Commits since `v3.8.2`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.2-rc.1`:
+Commits since `v3.8.2`:
 
-* Merge pull request #2176 from rabbitmq/duplicated-consumers-metric ([`9565fca54`](https://github.com/rabbitmq/rabbitmq-server/commit/9565fca54fae851f660813988a17dd476190f966))
-* feature_flags_SUITE: Cleanup other plugins in `my_plugin/plugins` ([`cf0cf5289`](https://github.com/rabbitmq/rabbitmq-server/commit/cf0cf5289ab28a7ce23ddc191a14b00a999445b0))
-* feature_flags_SUITE: Use `ff_from_testsuite` wherever possible ([`c27c25b45`](https://github.com/rabbitmq/rabbitmq-server/commit/c27c25b45cc3adbd166b7c65ba24ef9f1d0e7806))
-* feature_flags_SUITE: Check feature flag support state ([`232a958d7`](https://github.com/rabbitmq/rabbitmq-server/commit/232a958d7c227b422f79443f7774be751dcb6add))
-* feature_flags_SUITE: Just set the extra plugin path ([`12f4774b9`](https://github.com/rabbitmq/rabbitmq-server/commit/12f4774b9c9afd2bf2c9950aee4f0a3e8ebe3b73))
-* Merge pull request #2165 from rabbitmq/mgmt-less-improvements ([`467f14d73`](https://github.com/rabbitmq/rabbitmq-server/commit/467f14d736ca72b11db006d290aca707db1d46b1))
-* Update rabbitmq-components.mk ([`cca5d9b75`](https://github.com/rabbitmq/rabbitmq-server/commit/cca5d9b75f213e22aafff145a0c876541f4b1bca))
-* rabbit_channel: Restore start_link/11 for backward compatibility ([`22492826d`](https://github.com/rabbitmq/rabbitmq-server/commit/22492826d4f12d082f53d74dc54bc5b200cb9e23))
-* Add test for authn/authz context propagation ([`60f6237ed`](https://github.com/rabbitmq/rabbitmq-server/commit/60f6237ed5eb666dd0dbc0dd9fcd6c464bf623b4))
-* Merge pull request #2167 from rabbitmq/basic-get-sac-qq ([`9aae45a63`](https://github.com/rabbitmq/rabbitmq-server/commit/9aae45a632a19b2b28bdda0c7238e50b45a8c9f2))
-* Merge pull request #2172 from rabbitmq/velimir-avoid-get-amqp-params-call ([`b3510fe8e`](https://github.com/rabbitmq/rabbitmq-server/commit/b3510fe8e6aac8dd43db9ac99776abd62fcbc29c))
-* Merge pull request #2171 from rabbitmq/rabbitmq-server-2170 ([`a9faf63af`](https://github.com/rabbitmq/rabbitmq-server/commit/a9faf63afe22837a1d1967995f01f9955f188671))
-* Fix a rabbit_mgmt_util extraction leftover ([`27b2aaa74`](https://github.com/rabbitmq/rabbitmq-server/commit/27b2aaa74656a02b5cbd05a255ff1574290463b8))
-* Merge pull request #2160 from rabbitmq/rabbitmq-management-749 ([`5226eaf98`](https://github.com/rabbitmq/rabbitmq-server/commit/5226eaf98ac8081054f7b3a3fb8a351366ab98db))
-* Merge pull request #2146 from rabbitmq/qq-local-delivery ([`0458986a1`](https://github.com/rabbitmq/rabbitmq-server/commit/0458986a1b50166f4bb4cc0706ca056bedf4b147))
-* Merge pull request #2163 from rabbitmq/consumer-timeout-schema ([`1ff203957`](https://github.com/rabbitmq/rabbitmq-server/commit/1ff203957e618c3a5b1f1645accc473455d190d8))
-* Merge pull request #2162 from rabbitmq/rabbitmq-server-2161-empty-metadata-on-upgrade ([`2e4b07b6b`](https://github.com/rabbitmq/rabbitmq-server/commit/2e4b07b6b5bb3b6e9f60c53b9acfee0588ee3129))
-* Merge pull request #2154 from rabbitmq/improve-error-handling-qq ([`92f90d239`](https://github.com/rabbitmq/rabbitmq-server/commit/92f90d239d9aa3299392a9d0aaa500a5ba3d5d50))
+* Merge pull request #2181 from rabbitmq/rabbitmq-server-2044 ([`e00b95410`](https://github.com/rabbitmq/rabbitmq-server/commit/e00b95410e4c701255c67b3ddc92933870d7dfab))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
@@ -276,28 +259,9 @@ Commits since `v3.8.2`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.1`:
+Commits since `v3.8.2`:
 
-* Merge pull request #2176 from rabbitmq/duplicated-consumers-metric ([`9565fca54`](https://github.com/rabbitmq/rabbitmq-server/commit/9565fca54fae851f660813988a17dd476190f966))
-* feature_flags_SUITE: Cleanup other plugins in `my_plugin/plugins` ([`cf0cf5289`](https://github.com/rabbitmq/rabbitmq-server/commit/cf0cf5289ab28a7ce23ddc191a14b00a999445b0))
-* feature_flags_SUITE: Use `ff_from_testsuite` wherever possible ([`c27c25b45`](https://github.com/rabbitmq/rabbitmq-server/commit/c27c25b45cc3adbd166b7c65ba24ef9f1d0e7806))
-* feature_flags_SUITE: Check feature flag support state ([`232a958d7`](https://github.com/rabbitmq/rabbitmq-server/commit/232a958d7c227b422f79443f7774be751dcb6add))
-* feature_flags_SUITE: Just set the extra plugin path ([`12f4774b9`](https://github.com/rabbitmq/rabbitmq-server/commit/12f4774b9c9afd2bf2c9950aee4f0a3e8ebe3b73))
-* Merge pull request #2165 from rabbitmq/mgmt-less-improvements ([`467f14d73`](https://github.com/rabbitmq/rabbitmq-server/commit/467f14d736ca72b11db006d290aca707db1d46b1))
-* Update rabbitmq-components.mk ([`cca5d9b75`](https://github.com/rabbitmq/rabbitmq-server/commit/cca5d9b75f213e22aafff145a0c876541f4b1bca))
-* rabbit_channel: Restore start_link/11 for backward compatibility ([`22492826d`](https://github.com/rabbitmq/rabbitmq-server/commit/22492826d4f12d082f53d74dc54bc5b200cb9e23))
-* Add test for authn/authz context propagation ([`60f6237ed`](https://github.com/rabbitmq/rabbitmq-server/commit/60f6237ed5eb666dd0dbc0dd9fcd6c464bf623b4))
-* Merge pull request #2167 from rabbitmq/basic-get-sac-qq ([`9aae45a63`](https://github.com/rabbitmq/rabbitmq-server/commit/9aae45a632a19b2b28bdda0c7238e50b45a8c9f2))
-* Merge pull request #2172 from rabbitmq/velimir-avoid-get-amqp-params-call ([`b3510fe8e`](https://github.com/rabbitmq/rabbitmq-server/commit/b3510fe8e6aac8dd43db9ac99776abd62fcbc29c))
-* Merge pull request #2171 from rabbitmq/rabbitmq-server-2170 ([`a9faf63af`](https://github.com/rabbitmq/rabbitmq-server/commit/a9faf63afe22837a1d1967995f01f9955f188671))
-* Fix a rabbit_mgmt_util extraction leftover ([`27b2aaa74`](https://github.com/rabbitmq/rabbitmq-server/commit/27b2aaa74656a02b5cbd05a255ff1574290463b8))
-* Merge pull request #2160 from rabbitmq/rabbitmq-management-749 ([`5226eaf98`](https://github.com/rabbitmq/rabbitmq-server/commit/5226eaf98ac8081054f7b3a3fb8a351366ab98db))
-* Merge pull request #2146 from rabbitmq/qq-local-delivery ([`0458986a1`](https://github.com/rabbitmq/rabbitmq-server/commit/0458986a1b50166f4bb4cc0706ca056bedf4b147))
-* Merge pull request #2163 from rabbitmq/consumer-timeout-schema ([`1ff203957`](https://github.com/rabbitmq/rabbitmq-server/commit/1ff203957e618c3a5b1f1645accc473455d190d8))
-* Merge pull request #2162 from rabbitmq/rabbitmq-server-2161-empty-metadata-on-upgrade ([`2e4b07b6b`](https://github.com/rabbitmq/rabbitmq-server/commit/2e4b07b6b5bb3b6e9f60c53b9acfee0588ee3129))
-* Merge pull request #2154 from rabbitmq/improve-error-handling-qq ([`92f90d239`](https://github.com/rabbitmq/rabbitmq-server/commit/92f90d239d9aa3299392a9d0aaa500a5ba3d5d50))
-* Merge pull request #2159 from rabbitmq/rabbitmq-server-2158 ([`101d9a25d`](https://github.com/rabbitmq/rabbitmq-server/commit/101d9a25d811e344630ef1b5d2b3b39531e0b0eb))
-* Warn about HiPE deprecation ([`a78518702`](https://github.com/rabbitmq/rabbitmq-server/commit/a7851870291a8839e8ec97d98b1b735571ad1129))
+* Merge pull request #2181 from rabbitmq/rabbitmq-server-2044 ([`e00b95410`](https://github.com/rabbitmq/rabbitmq-server/commit/e00b95410e4c701255c67b3ddc92933870d7dfab))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
