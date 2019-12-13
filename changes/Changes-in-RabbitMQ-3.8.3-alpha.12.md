@@ -10,6 +10,8 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* quorum_queue_SUITE: Verify rabbit_ct_helpers:run_steps() return value ([`ac06d8ec4`](https://github.com/rabbitmq/rabbitmq-server/commit/ac06d8ec44553717201f66837dc4eb723bc33a3d))
+* Merge pull request #2183 from rabbitmq/rabbitmq-cli-389-part1 ([`0cfacd99b`](https://github.com/rabbitmq/rabbitmq-server/commit/0cfacd99b35d280a2a3ca7e2780b1f5e4496da79))
 * Merge pull request #2181 from rabbitmq/rabbitmq-server-2044 ([`e00b95410`](https://github.com/rabbitmq/rabbitmq-server/commit/e00b95410e4c701255c67b3ddc92933870d7dfab))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
@@ -68,9 +70,10 @@ Commits since `v3.8.2-rc.1`:
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
-Commits since `v3.8.2-rc.1`:
+Commits since `v3.8.2`:
 
-* Update rabbitmq-components.mk ([`e5b82d7`](https://github.com/rabbitmq/rabbitmq-federation/commit/e5b82d7817c02b7712b6ec68daa5eeda03576514))
+* Merge branch 'lrb-delete-federation-exchange' ([`8a94d21`](https://github.com/rabbitmq/rabbitmq-federation/commit/8a94d21d5082de38001a1b1e73a1b9d3b8463c5a))
+* Merge pull request #99 from rabbitmq/delete-federation-exchange ([`ea0ebc7`](https://github.com/rabbitmq/rabbitmq-federation/commit/ea0ebc74c4cd0d1bd5666db28ef0e01266358e47))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
@@ -261,6 +264,8 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* quorum_queue_SUITE: Verify rabbit_ct_helpers:run_steps() return value ([`ac06d8ec4`](https://github.com/rabbitmq/rabbitmq-server/commit/ac06d8ec44553717201f66837dc4eb723bc33a3d))
+* Merge pull request #2183 from rabbitmq/rabbitmq-cli-389-part1 ([`0cfacd99b`](https://github.com/rabbitmq/rabbitmq-server/commit/0cfacd99b35d280a2a3ca7e2780b1f5e4496da79))
 * Merge pull request #2181 from rabbitmq/rabbitmq-server-2044 ([`e00b95410`](https://github.com/rabbitmq/rabbitmq-server/commit/e00b95410e4c701255c67b3ddc92933870d7dfab))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
@@ -319,9 +324,10 @@ Commits since `v3.8.1`:
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
-Commits since `v3.8.1`:
+Commits since `v3.8.2`:
 
-* Update rabbitmq-components.mk ([`e5b82d7`](https://github.com/rabbitmq/rabbitmq-federation/commit/e5b82d7817c02b7712b6ec68daa5eeda03576514))
+* Merge branch 'lrb-delete-federation-exchange' ([`8a94d21`](https://github.com/rabbitmq/rabbitmq-federation/commit/8a94d21d5082de38001a1b1e73a1b9d3b8463c5a))
+* Merge pull request #99 from rabbitmq/delete-federation-exchange ([`ea0ebc7`](https://github.com/rabbitmq/rabbitmq-federation/commit/ea0ebc74c4cd0d1bd5666db28ef0e01266358e47))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
