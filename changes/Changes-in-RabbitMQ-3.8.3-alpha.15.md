@@ -173,6 +173,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #759 from rabbitmq/rabbitmq-management-758 ([`d7dc76ec`](https://github.com/rabbitmq/rabbitmq-management/commit/d7dc76ec8f0c5b20510dfad2fa07c0c97a348c4d))
 * Git: Sync .gitignore from master ([`7a59bf96`](https://github.com/rabbitmq/rabbitmq-management/commit/7a59bf965b94b00d3c49b5bb5cfc1675b63e0411))
 * Update rabbitmq-components.mk ([`f303c878`](https://github.com/rabbitmq/rabbitmq-management/commit/f303c8787be5c1763342fa61f5cc650d54f0fc1a))
 * Merge pull request #748 from rabbitmq/remove-direct-login-route ([`4e4fc005`](https://github.com/rabbitmq/rabbitmq-management/commit/4e4fc00591061269727b8b8205a3cfeeaa9d759a))
@@ -470,6 +471,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #759 from rabbitmq/rabbitmq-management-758 ([`d7dc76ec`](https://github.com/rabbitmq/rabbitmq-management/commit/d7dc76ec8f0c5b20510dfad2fa07c0c97a348c4d))
 * Git: Sync .gitignore from master ([`7a59bf96`](https://github.com/rabbitmq/rabbitmq-management/commit/7a59bf965b94b00d3c49b5bb5cfc1675b63e0411))
 * Update rabbitmq-components.mk ([`f303c878`](https://github.com/rabbitmq/rabbitmq-management/commit/f303c8787be5c1763342fa61f5cc650d54f0fc1a))
 * Merge pull request #748 from rabbitmq/remove-direct-login-route ([`4e4fc005`](https://github.com/rabbitmq/rabbitmq-management/commit/4e4fc00591061269727b8b8205a3cfeeaa9d759a))
