@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Remove RABBITMQ_GENERATED_CONFIG_DIR ([`6b3bc5c`](https://github.com/rabbitmq/rabbitmq-common/commit/6b3bc5cc602723b1732edcdae44238f5b68f62a8))
 * rabbitmq-tools.mk: Add `sync-gitignore-from-master` helper ([`b22d613`](https://github.com/rabbitmq/rabbitmq-common/commit/b22d6134a65cfbe37dd1e8882d3b620901bd4d06))
 * rabbitmq-components.mk: Locate Umbrella relative to $(APPS_DIR)/my_app as well ([`901a003`](https://github.com/rabbitmq/rabbitmq-common/commit/901a003b9becc50b6f8bfda7d99e01000af7e241))
 * rabbit_env: Fix typo in comment about Dialyzer ([`e3aa233`](https://github.com/rabbitmq/rabbitmq-common/commit/e3aa2336efad513b77d04ed21cfcdee06bbabb10))
@@ -397,6 +398,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Make sure to update certificate store even after fetching no certificates ([`92ea5de`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/92ea5dea3a16fba0d7498d735c996469f6e9b28b))
+* Correct log message formatting ([`0b462d5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0b462d5a546f77bfcac2aafdb84f958068123097))
+* Be more defensive when refreshing certificates ([`094be7b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/094be7b002d97783ea5ba7f5a40a2c2bee33d8e8))
+* Cosmetics ([`b9a946b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b9a946b869e4cb34b0ac629fc78d9e3ef0a52766))
 * Git: Ignore copied CLI ([`608a6bd`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/608a6bd812179789e6aae0793af96b5400b0f43e))
 * Update rabbitmq-components.mk ([`2ecdf76`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2ecdf76f2227c73987ae9d8977f8f81e106f3f0c))
 * Update rabbitmq-components.mk ([`37b72d7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/37b72d7a4ebf428f7c55d65025bfef2ce2e32f1c))
@@ -723,6 +728,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Remove RABBITMQ_GENERATED_CONFIG_DIR ([`6b3bc5c`](https://github.com/rabbitmq/rabbitmq-common/commit/6b3bc5cc602723b1732edcdae44238f5b68f62a8))
 * rabbitmq-tools.mk: Add `sync-gitignore-from-master` helper ([`b22d613`](https://github.com/rabbitmq/rabbitmq-common/commit/b22d6134a65cfbe37dd1e8882d3b620901bd4d06))
 * rabbitmq-components.mk: Locate Umbrella relative to $(APPS_DIR)/my_app as well ([`901a003`](https://github.com/rabbitmq/rabbitmq-common/commit/901a003b9becc50b6f8bfda7d99e01000af7e241))
 * rabbit_env: Fix typo in comment about Dialyzer ([`e3aa233`](https://github.com/rabbitmq/rabbitmq-common/commit/e3aa2336efad513b77d04ed21cfcdee06bbabb10))
@@ -3432,6 +3438,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Make sure to update certificate store even after fetching no certificates ([`92ea5de`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/92ea5dea3a16fba0d7498d735c996469f6e9b28b))
+* Correct log message formatting ([`0b462d5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0b462d5a546f77bfcac2aafdb84f958068123097))
+* Be more defensive when refreshing certificates ([`094be7b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/094be7b002d97783ea5ba7f5a40a2c2bee33d8e8))
+* Cosmetics ([`b9a946b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b9a946b869e4cb34b0ac629fc78d9e3ef0a52766))
 * Git: Ignore copied CLI ([`608a6bd`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/608a6bd812179789e6aae0793af96b5400b0f43e))
 * Update rabbitmq-components.mk ([`2ecdf76`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2ecdf76f2227c73987ae9d8977f8f81e106f3f0c))
 * Update rabbitmq-components.mk ([`37b72d7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/37b72d7a4ebf428f7c55d65025bfef2ce2e32f1c))
