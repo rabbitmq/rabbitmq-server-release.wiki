@@ -152,6 +152,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #74 from rabbitmq/rabbitmq-trust-store-73 ([`3055f24`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3055f2405684eeabaedfaf8b0d2ff37613171c30))
 * Git: Sync .gitignore from master ([`9abb382`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9abb382ee2003990a5db4ea168708554096a25ac))
 * Update rabbitmq-components.mk ([`f3d1306`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f3d13066e359d4de461a24cb3d20d87fea912441))
 
@@ -450,6 +451,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #74 from rabbitmq/rabbitmq-trust-store-73 ([`3055f24`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3055f2405684eeabaedfaf8b0d2ff37613171c30))
 * Git: Sync .gitignore from master ([`9abb382`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9abb382ee2003990a5db4ea168708554096a25ac))
 * Update rabbitmq-components.mk ([`f3d1306`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f3d13066e359d4de461a24cb3d20d87fea912441))
 
