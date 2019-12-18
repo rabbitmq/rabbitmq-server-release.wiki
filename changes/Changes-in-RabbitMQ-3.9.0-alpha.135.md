@@ -6,6 +6,7 @@ Commits since `v3.8.0-rc.1`:
 
 * Remove RABBITMQ_GENERATED_CONFIG_DIR ([`6b3bc5c`](https://github.com/rabbitmq/rabbitmq-common/commit/6b3bc5cc602723b1732edcdae44238f5b68f62a8))
 * rabbitmq-tools.mk: Add `sync-gitignore-from-master` helper ([`b22d613`](https://github.com/rabbitmq/rabbitmq-common/commit/b22d6134a65cfbe37dd1e8882d3b620901bd4d06))
+* Add MQTT and STOMP port calc to start-cluster ([`b8873ad`](https://github.com/rabbitmq/rabbitmq-common/commit/b8873ad39f98a647e0e4f71c9040ba5252fc85b4))
 * rabbitmq-components.mk: Locate Umbrella relative to $(APPS_DIR)/my_app as well ([`901a003`](https://github.com/rabbitmq/rabbitmq-common/commit/901a003b9becc50b6f8bfda7d99e01000af7e241))
 * rabbit_env: Fix typo in comment about Dialyzer ([`e3aa233`](https://github.com/rabbitmq/rabbitmq-common/commit/e3aa2336efad513b77d04ed21cfcdee06bbabb10))
 * rabbit_env: Fix Dialyzer warnings ([`fd2264c`](https://github.com/rabbitmq/rabbitmq-common/commit/fd2264c25f2e8ffad45decb2993d45537a89d55e))
@@ -730,6 +731,7 @@ Commits since `v3.7.4`:
 
 * Remove RABBITMQ_GENERATED_CONFIG_DIR ([`6b3bc5c`](https://github.com/rabbitmq/rabbitmq-common/commit/6b3bc5cc602723b1732edcdae44238f5b68f62a8))
 * rabbitmq-tools.mk: Add `sync-gitignore-from-master` helper ([`b22d613`](https://github.com/rabbitmq/rabbitmq-common/commit/b22d6134a65cfbe37dd1e8882d3b620901bd4d06))
+* Add MQTT and STOMP port calc to start-cluster ([`b8873ad`](https://github.com/rabbitmq/rabbitmq-common/commit/b8873ad39f98a647e0e4f71c9040ba5252fc85b4))
 * rabbitmq-components.mk: Locate Umbrella relative to $(APPS_DIR)/my_app as well ([`901a003`](https://github.com/rabbitmq/rabbitmq-common/commit/901a003b9becc50b6f8bfda7d99e01000af7e241))
 * rabbit_env: Fix typo in comment about Dialyzer ([`e3aa233`](https://github.com/rabbitmq/rabbitmq-common/commit/e3aa2336efad513b77d04ed21cfcdee06bbabb10))
 * rabbit_env: Fix Dialyzer warnings ([`fd2264c`](https://github.com/rabbitmq/rabbitmq-common/commit/fd2264c25f2e8ffad45decb2993d45537a89d55e))
