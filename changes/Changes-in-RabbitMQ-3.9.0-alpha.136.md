@@ -38,6 +38,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbitmq_prelaunch: Run rabbit_prelaunch_conf:setup/1 earlier ([`027f68648`](https://github.com/rabbitmq/rabbitmq-server/commit/027f68648648dbd25e8a329de5eaec574af4c529))
+* rabbitmq_prelaunch: Fix xref errors ([`2b4e0c873`](https://github.com/rabbitmq/rabbitmq-server/commit/2b4e0c8739407b13fca8e70c3c746933bb104bf4))
 * unit_inbroker_parallel_SUITE: Fix use of `?config()` ([`6ca895a30`](https://github.com/rabbitmq/rabbitmq-server/commit/6ca895a30105c0e0553e56cead0d72cb3148a15c))
 * Fix rabbit_fifo tests after aux eval/tick changes ([`d1d2567e1`](https://github.com/rabbitmq/rabbitmq-server/commit/d1d2567e13e881dded9b378836882f88ea88aba5))
 * rabbit: Notify systemd after marking RabbitMQ as ready ([`592644dd8`](https://github.com/rabbitmq/rabbitmq-server/commit/592644dd827ae20bffeef700e37e31c47018de4a))
@@ -633,6 +635,14 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Rmove $ ([`af46bd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/af46bd5900bf22423520377981c4a14d75f2df73))
+* Review README Connect ([`af792f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/af792f46c0424e7b3d735bd5664407ab633d3c4e))
+* Review README clean ([`a38f14a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a38f14a9b86a717a169dda747361e65fd9a2d94e))
+* Review README ([`0c1a7ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0c1a7ff5ecfaed05cb6b7522ffa8b482e2c3d4e4))
+* Add details README PV ([`af605fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/af605fc80fd695340a549f7a4c19dc31a8e21111))
+* Add details README ([`f6e4cd8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6e4cd878f6f19084f590058aadea3783403e3f1))
+* Add details ([`d882632`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d8826328c336e79495151e1404b097abef9c9972))
+* Add and example using KIND ([`a57d00d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a57d00d202cec3cfb6795a4dd2c1e587d5af11d2))
 * Git: Ignore copied CLI ([`57301fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/57301fc7117195bab07adc7bf6ef6def7f076861))
 * Update rabbitmq-components.mk ([`0721c50`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0721c506a0ff387f873591cf0159416c3207ef57))
 * Introduce a supervision tree for node monitoring ([`446ef09`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/446ef096f424f7cc0713afccf17baf6977badf49))
@@ -998,6 +1008,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq_prelaunch: Run rabbit_prelaunch_conf:setup/1 earlier ([`027f68648`](https://github.com/rabbitmq/rabbitmq-server/commit/027f68648648dbd25e8a329de5eaec574af4c529))
+* rabbitmq_prelaunch: Fix xref errors ([`2b4e0c873`](https://github.com/rabbitmq/rabbitmq-server/commit/2b4e0c8739407b13fca8e70c3c746933bb104bf4))
 * unit_inbroker_parallel_SUITE: Fix use of `?config()` ([`6ca895a30`](https://github.com/rabbitmq/rabbitmq-server/commit/6ca895a30105c0e0553e56cead0d72cb3148a15c))
 * Fix rabbit_fifo tests after aux eval/tick changes ([`d1d2567e1`](https://github.com/rabbitmq/rabbitmq-server/commit/d1d2567e13e881dded9b378836882f88ea88aba5))
 * rabbit: Notify systemd after marking RabbitMQ as ready ([`592644dd8`](https://github.com/rabbitmq/rabbitmq-server/commit/592644dd827ae20bffeef700e37e31c47018de4a))
@@ -4877,6 +4889,14 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Rmove $ ([`af46bd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/af46bd5900bf22423520377981c4a14d75f2df73))
+* Review README Connect ([`af792f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/af792f46c0424e7b3d735bd5664407ab633d3c4e))
+* Review README clean ([`a38f14a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a38f14a9b86a717a169dda747361e65fd9a2d94e))
+* Review README ([`0c1a7ff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0c1a7ff5ecfaed05cb6b7522ffa8b482e2c3d4e4))
+* Add details README PV ([`af605fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/af605fc80fd695340a549f7a4c19dc31a8e21111))
+* Add details README ([`f6e4cd8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6e4cd878f6f19084f590058aadea3783403e3f1))
+* Add details ([`d882632`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d8826328c336e79495151e1404b097abef9c9972))
+* Add and example using KIND ([`a57d00d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a57d00d202cec3cfb6795a4dd2c1e587d5af11d2))
 * Git: Ignore copied CLI ([`57301fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/57301fc7117195bab07adc7bf6ef6def7f076861))
 * Update rabbitmq-components.mk ([`0721c50`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0721c506a0ff387f873591cf0159416c3207ef57))
 * Introduce a supervision tree for node monitoring ([`446ef09`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/446ef096f424f7cc0713afccf17baf6977badf49))
