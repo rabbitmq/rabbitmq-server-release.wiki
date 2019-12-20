@@ -4,12 +4,14 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Bump default GC threshold to the same 1GB ([`102b57f`](https://github.com/rabbitmq/rabbitmq-common/commit/102b57f7536903f6d5a85432da3a021f491517e4))
 * Remove RABBITMQ_GENERATED_CONFIG_DIR ([`6b3bc5c`](https://github.com/rabbitmq/rabbitmq-common/commit/6b3bc5cc602723b1732edcdae44238f5b68f62a8))
 * rabbitmq-tools.mk: Add `sync-gitignore-from-master` helper ([`b22d613`](https://github.com/rabbitmq/rabbitmq-common/commit/b22d6134a65cfbe37dd1e8882d3b620901bd4d06))
 * Add MQTT and STOMP port calc to start-cluster ([`b8873ad`](https://github.com/rabbitmq/rabbitmq-common/commit/b8873ad39f98a647e0e4f71c9040ba5252fc85b4))
 * rabbitmq-components.mk: Locate Umbrella relative to $(APPS_DIR)/my_app as well ([`901a003`](https://github.com/rabbitmq/rabbitmq-common/commit/901a003b9becc50b6f8bfda7d99e01000af7e241))
 * rabbit_env: Fix typo in comment about Dialyzer ([`e3aa233`](https://github.com/rabbitmq/rabbitmq-common/commit/e3aa2336efad513b77d04ed21cfcdee06bbabb10))
 * rabbit_env: Fix Dialyzer warnings ([`fd2264c`](https://github.com/rabbitmq/rabbitmq-common/commit/fd2264c25f2e8ffad45decb2993d45537a89d55e))
+* make garbage collector threshold configurable ([`5d34d2a`](https://github.com/rabbitmq/rabbitmq-common/commit/5d34d2a860aa2d343a92c8ec9f53d5ffe515d7cc))
 * include/rabbit.hrl: Move Erlang/OTP required versions to `rabbitmq_prelaunch` ([`21cc837`](https://github.com/rabbitmq/rabbitmq-common/commit/21cc837c049034318911131ed6bbbd07fc58e8a2))
 * rabbitmq-dist.mk: Empty `$(DIST_AS_EZS)` to distribute plugins as dirs ([`2afaaa4`](https://github.com/rabbitmq/rabbitmq-common/commit/2afaaa48fe04b614126851419917e581a76e3ef3))
 * rabbitmq-run.mk: Don't run rabbitmq-plugins(8) to enable plugins ([`02e50d3`](https://github.com/rabbitmq/rabbitmq-common/commit/02e50d38554a091e2c162bae96ae16b22f6aaea2))
@@ -38,6 +40,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Bump default GC threshold to 1GB ([`7556580a5`](https://github.com/rabbitmq/rabbitmq-server/commit/7556580a518cbc74df9f10107910c47630d304ea))
 * Rename QQs to ClassicQs ([`17c1b4923`](https://github.com/rabbitmq/rabbitmq-server/commit/17c1b49237b5c46ee465e852ee493d2503e95ef6))
 * rabbitmq_prelaunch: Run rabbit_prelaunch_conf:setup/1 earlier ([`027f68648`](https://github.com/rabbitmq/rabbitmq-server/commit/027f68648648dbd25e8a329de5eaec574af4c529))
 * rabbitmq_prelaunch: Fix xref errors ([`2b4e0c873`](https://github.com/rabbitmq/rabbitmq-server/commit/2b4e0c8739407b13fca8e70c3c746933bb104bf4))
@@ -54,6 +57,7 @@ Commits since `v3.8.0-rc.1`:
 * Git: Ignore copied CLI ([`ec7cae29f`](https://github.com/rabbitmq/rabbitmq-server/commit/ec7cae29f182b0bede9d431d04084f1d4f258827))
 * Update rabbitmq-components.mk ([`815d5fce0`](https://github.com/rabbitmq/rabbitmq-server/commit/815d5fce0a378666534d5b04a6e9e07e52bfa1a8))
 * quorum_queue_SUITE: Verify rabbit_ct_helpers:run_steps() return value ([`ee47d69ec`](https://github.com/rabbitmq/rabbitmq-server/commit/ee47d69ecc5ce8d3a5552da39fb35b80eac586db))
+* make garbage collector threshold configurable ([`3daa6be55`](https://github.com/rabbitmq/rabbitmq-server/commit/3daa6be55cb81d86da0bddad39a06378c3b5aeba))
 * rabbit_lager: Use log levels from prelaunch context ([`4ca6d8047`](https://github.com/rabbitmq/rabbitmq-server/commit/4ca6d804765dde93508d3f475117faeea7e7c3dc))
 * Move most of shell scripts to Erlang code ([`68c30553c`](https://github.com/rabbitmq/rabbitmq-server/commit/68c30553ccf306325a64b1fe6069e6bcc9c26b41))
 * Ensure syslog application is started when used as backend ([`4c71cb656`](https://github.com/rabbitmq/rabbitmq-server/commit/4c71cb6568c68fef1c94624b212f3357450a7f73))
@@ -469,6 +473,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Bump grafana version to latest stable since flant-statusmap-panel v0.2.0 ([`1f8de1b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1f8de1b69dc09bdce74f0f320ed74031cbbddcbf))
+* Bump OTP to latest stable & RabbitMQ to latest dev in Dockerfile ([`b432423`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b432423a5e61b13be0cd1f9f53a4ecaac4e61c86))
 * Git: Ignore copied CLI ([`61f1093`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/61f10931fea9261997568bea0fd5b314bf3fd087))
 * Update rabbitmq-components.mk ([`6df43df`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6df43df67dee8783cbccca88b81774a275c29747))
 * Move the __inputs partial out of the Grafan dashboards dir ([`ce0fec0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ce0fec0a97bd04ab7a9b1f6ba9702b7ca2b2cd99))
@@ -741,12 +747,14 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Bump default GC threshold to the same 1GB ([`102b57f`](https://github.com/rabbitmq/rabbitmq-common/commit/102b57f7536903f6d5a85432da3a021f491517e4))
 * Remove RABBITMQ_GENERATED_CONFIG_DIR ([`6b3bc5c`](https://github.com/rabbitmq/rabbitmq-common/commit/6b3bc5cc602723b1732edcdae44238f5b68f62a8))
 * rabbitmq-tools.mk: Add `sync-gitignore-from-master` helper ([`b22d613`](https://github.com/rabbitmq/rabbitmq-common/commit/b22d6134a65cfbe37dd1e8882d3b620901bd4d06))
 * Add MQTT and STOMP port calc to start-cluster ([`b8873ad`](https://github.com/rabbitmq/rabbitmq-common/commit/b8873ad39f98a647e0e4f71c9040ba5252fc85b4))
 * rabbitmq-components.mk: Locate Umbrella relative to $(APPS_DIR)/my_app as well ([`901a003`](https://github.com/rabbitmq/rabbitmq-common/commit/901a003b9becc50b6f8bfda7d99e01000af7e241))
 * rabbit_env: Fix typo in comment about Dialyzer ([`e3aa233`](https://github.com/rabbitmq/rabbitmq-common/commit/e3aa2336efad513b77d04ed21cfcdee06bbabb10))
 * rabbit_env: Fix Dialyzer warnings ([`fd2264c`](https://github.com/rabbitmq/rabbitmq-common/commit/fd2264c25f2e8ffad45decb2993d45537a89d55e))
+* make garbage collector threshold configurable ([`5d34d2a`](https://github.com/rabbitmq/rabbitmq-common/commit/5d34d2a860aa2d343a92c8ec9f53d5ffe515d7cc))
 * include/rabbit.hrl: Move Erlang/OTP required versions to `rabbitmq_prelaunch` ([`21cc837`](https://github.com/rabbitmq/rabbitmq-common/commit/21cc837c049034318911131ed6bbbd07fc58e8a2))
 * rabbitmq-dist.mk: Empty `$(DIST_AS_EZS)` to distribute plugins as dirs ([`2afaaa4`](https://github.com/rabbitmq/rabbitmq-common/commit/2afaaa48fe04b614126851419917e581a76e3ef3))
 * rabbitmq-run.mk: Don't run rabbitmq-plugins(8) to enable plugins ([`02e50d3`](https://github.com/rabbitmq/rabbitmq-common/commit/02e50d38554a091e2c162bae96ae16b22f6aaea2))
@@ -1010,6 +1018,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Bump default GC threshold to 1GB ([`7556580a5`](https://github.com/rabbitmq/rabbitmq-server/commit/7556580a518cbc74df9f10107910c47630d304ea))
 * Rename QQs to ClassicQs ([`17c1b4923`](https://github.com/rabbitmq/rabbitmq-server/commit/17c1b49237b5c46ee465e852ee493d2503e95ef6))
 * rabbitmq_prelaunch: Run rabbit_prelaunch_conf:setup/1 earlier ([`027f68648`](https://github.com/rabbitmq/rabbitmq-server/commit/027f68648648dbd25e8a329de5eaec574af4c529))
 * rabbitmq_prelaunch: Fix xref errors ([`2b4e0c873`](https://github.com/rabbitmq/rabbitmq-server/commit/2b4e0c8739407b13fca8e70c3c746933bb104bf4))
@@ -1026,6 +1035,7 @@ Commits since `v3.7.4`:
 * Git: Ignore copied CLI ([`ec7cae29f`](https://github.com/rabbitmq/rabbitmq-server/commit/ec7cae29f182b0bede9d431d04084f1d4f258827))
 * Update rabbitmq-components.mk ([`815d5fce0`](https://github.com/rabbitmq/rabbitmq-server/commit/815d5fce0a378666534d5b04a6e9e07e52bfa1a8))
 * quorum_queue_SUITE: Verify rabbit_ct_helpers:run_steps() return value ([`ee47d69ec`](https://github.com/rabbitmq/rabbitmq-server/commit/ee47d69ecc5ce8d3a5552da39fb35b80eac586db))
+* make garbage collector threshold configurable ([`3daa6be55`](https://github.com/rabbitmq/rabbitmq-server/commit/3daa6be55cb81d86da0bddad39a06378c3b5aeba))
 * rabbit_lager: Use log levels from prelaunch context ([`4ca6d8047`](https://github.com/rabbitmq/rabbitmq-server/commit/4ca6d804765dde93508d3f475117faeea7e7c3dc))
 * Move most of shell scripts to Erlang code ([`68c30553c`](https://github.com/rabbitmq/rabbitmq-server/commit/68c30553ccf306325a64b1fe6069e6bcc9c26b41))
 * Ensure syslog application is started when used as backend ([`4c71cb656`](https://github.com/rabbitmq/rabbitmq-server/commit/4c71cb6568c68fef1c94624b212f3357450a7f73))
@@ -4066,6 +4076,8 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Bump grafana version to latest stable since flant-statusmap-panel v0.2.0 ([`1f8de1b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1f8de1b69dc09bdce74f0f320ed74031cbbddcbf))
+* Bump OTP to latest stable & RabbitMQ to latest dev in Dockerfile ([`b432423`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b432423a5e61b13be0cd1f9f53a4ecaac4e61c86))
 * Git: Ignore copied CLI ([`61f1093`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/61f10931fea9261997568bea0fd5b314bf3fd087))
 * Update rabbitmq-components.mk ([`6df43df`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6df43df67dee8783cbccca88b81774a275c29747))
 * Move the __inputs partial out of the Grafan dashboards dir ([`ce0fec0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ce0fec0a97bd04ab7a9b1f6ba9702b7ca2b2cd99))
