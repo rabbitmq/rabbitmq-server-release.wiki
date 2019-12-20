@@ -38,8 +38,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Rename QQs to ClassicQs ([`17c1b4923`](https://github.com/rabbitmq/rabbitmq-server/commit/17c1b49237b5c46ee465e852ee493d2503e95ef6))
 * rabbitmq_prelaunch: Run rabbit_prelaunch_conf:setup/1 earlier ([`027f68648`](https://github.com/rabbitmq/rabbitmq-server/commit/027f68648648dbd25e8a329de5eaec574af4c529))
 * rabbitmq_prelaunch: Fix xref errors ([`2b4e0c873`](https://github.com/rabbitmq/rabbitmq-server/commit/2b4e0c8739407b13fca8e70c3c746933bb104bf4))
+* More support functions for rabbitmq/rabbitmq-cli#389 ([`78905ab3b`](https://github.com/rabbitmq/rabbitmq-server/commit/78905ab3b7b116a1f35d5be973721303f9273b8f))
 * unit_inbroker_parallel_SUITE: Fix use of `?config()` ([`6ca895a30`](https://github.com/rabbitmq/rabbitmq-server/commit/6ca895a30105c0e0553e56cead0d72cb3148a15c))
 * Fix rabbit_fifo tests after aux eval/tick changes ([`d1d2567e1`](https://github.com/rabbitmq/rabbitmq-server/commit/d1d2567e13e881dded9b378836882f88ea88aba5))
 * rabbit: Notify systemd after marking RabbitMQ as ready ([`592644dd8`](https://github.com/rabbitmq/rabbitmq-server/commit/592644dd827ae20bffeef700e37e31c47018de4a))
@@ -1008,8 +1010,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Rename QQs to ClassicQs ([`17c1b4923`](https://github.com/rabbitmq/rabbitmq-server/commit/17c1b49237b5c46ee465e852ee493d2503e95ef6))
 * rabbitmq_prelaunch: Run rabbit_prelaunch_conf:setup/1 earlier ([`027f68648`](https://github.com/rabbitmq/rabbitmq-server/commit/027f68648648dbd25e8a329de5eaec574af4c529))
 * rabbitmq_prelaunch: Fix xref errors ([`2b4e0c873`](https://github.com/rabbitmq/rabbitmq-server/commit/2b4e0c8739407b13fca8e70c3c746933bb104bf4))
+* More support functions for rabbitmq/rabbitmq-cli#389 ([`78905ab3b`](https://github.com/rabbitmq/rabbitmq-server/commit/78905ab3b7b116a1f35d5be973721303f9273b8f))
 * unit_inbroker_parallel_SUITE: Fix use of `?config()` ([`6ca895a30`](https://github.com/rabbitmq/rabbitmq-server/commit/6ca895a30105c0e0553e56cead0d72cb3148a15c))
 * Fix rabbit_fifo tests after aux eval/tick changes ([`d1d2567e1`](https://github.com/rabbitmq/rabbitmq-server/commit/d1d2567e13e881dded9b378836882f88ea88aba5))
 * rabbit: Notify systemd after marking RabbitMQ as ready ([`592644dd8`](https://github.com/rabbitmq/rabbitmq-server/commit/592644dd827ae20bffeef700e37e31c47018de4a))
