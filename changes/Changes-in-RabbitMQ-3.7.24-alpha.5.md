@@ -4,6 +4,7 @@
 
 Commits since `v3.7.23`:
 
+* Merge branch 'nyczol-configurable_gc_threshold' ([`b70710a`](https://github.com/rabbitmq/rabbitmq-common/commit/b70710a8ddd276db831886e0debc6a5c661e61dd))
 * Git: Sync .gitignore from master ([`6ab6b04`](https://github.com/rabbitmq/rabbitmq-common/commit/6ab6b04f62bec811c3b5b82103a6e9771fc992d0))
 * rabbitmq-components.mk: Locate Umbrella relative to $(APPS_DIR)/my_app as well ([`c9acbb7`](https://github.com/rabbitmq/rabbitmq-common/commit/c9acbb7782eebec85b130f0c77ea01d7e9b9a1da))
 * rabbitmq-tools.mk: Add `sync-gitignore-from-master` helper ([`76032a7`](https://github.com/rabbitmq/rabbitmq-common/commit/76032a72b6bd6be3195a767417a9b9c6431eca78))
@@ -12,6 +13,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Merge branch 'nyczol-configurable_gc_threshold' ([`3c410ba3c`](https://github.com/rabbitmq/rabbitmq-server/commit/3c410ba3c8cb8f6d0566789cabdd32e0355514e2))
 * Git: Sync .gitignore from master ([`b9ebc6750`](https://github.com/rabbitmq/rabbitmq-server/commit/b9ebc67504308c46a410b79d13cd998603f0d6d0))
 * Update rabbitmq-components.mk ([`e77507fc2`](https://github.com/rabbitmq/rabbitmq-server/commit/e77507fc2dce4f12f6d694cc7402f91b3e3d1500))
 * Merge pull request #2181 from rabbitmq/rabbitmq-server-2044 ([`6bb89ad97`](https://github.com/rabbitmq/rabbitmq-server/commit/6bb89ad975f8acc53dbf8e707886e5044d930d30))
@@ -226,6 +228,8 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Pass xref on OTP 23 [master] ([`b9d94eb`](https://github.com/rabbitmq/rabbitmq-aws/commit/b9d94eb9d132ca427397e45d98038161d22f3afa))
+* Compile on OTP 23 [master] ([`e57ccee`](https://github.com/rabbitmq/rabbitmq-aws/commit/e57cceeed590f6ffaa22c3e039e780cc58789b43))
 * Git: Sync .gitignore from master ([`82e7a1b`](https://github.com/rabbitmq/rabbitmq-aws/commit/82e7a1b42387e9df2e015a84a1d9bd3b4f77024f))
 * Update rabbitmq-components.mk ([`918e854`](https://github.com/rabbitmq/rabbitmq-aws/commit/918e8548750db0bfe0d47848ec342c66822c2d01))
 
@@ -277,6 +281,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Merge branch 'nyczol-configurable_gc_threshold' ([`b70710a`](https://github.com/rabbitmq/rabbitmq-common/commit/b70710a8ddd276db831886e0debc6a5c661e61dd))
 * Git: Sync .gitignore from master ([`6ab6b04`](https://github.com/rabbitmq/rabbitmq-common/commit/6ab6b04f62bec811c3b5b82103a6e9771fc992d0))
 * rabbitmq-components.mk: Locate Umbrella relative to $(APPS_DIR)/my_app as well ([`c9acbb7`](https://github.com/rabbitmq/rabbitmq-common/commit/c9acbb7782eebec85b130f0c77ea01d7e9b9a1da))
 * rabbitmq-tools.mk: Add `sync-gitignore-from-master` helper ([`76032a7`](https://github.com/rabbitmq/rabbitmq-common/commit/76032a72b6bd6be3195a767417a9b9c6431eca78))
@@ -285,6 +290,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Merge branch 'nyczol-configurable_gc_threshold' ([`3c410ba3c`](https://github.com/rabbitmq/rabbitmq-server/commit/3c410ba3c8cb8f6d0566789cabdd32e0355514e2))
 * Git: Sync .gitignore from master ([`b9ebc6750`](https://github.com/rabbitmq/rabbitmq-server/commit/b9ebc67504308c46a410b79d13cd998603f0d6d0))
 * Update rabbitmq-components.mk ([`e77507fc2`](https://github.com/rabbitmq/rabbitmq-server/commit/e77507fc2dce4f12f6d694cc7402f91b3e3d1500))
 * Merge pull request #2181 from rabbitmq/rabbitmq-server-2044 ([`6bb89ad97`](https://github.com/rabbitmq/rabbitmq-server/commit/6bb89ad975f8acc53dbf8e707886e5044d930d30))
@@ -499,6 +505,8 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Pass xref on OTP 23 [master] ([`b9d94eb`](https://github.com/rabbitmq/rabbitmq-aws/commit/b9d94eb9d132ca427397e45d98038161d22f3afa))
+* Compile on OTP 23 [master] ([`e57ccee`](https://github.com/rabbitmq/rabbitmq-aws/commit/e57cceeed590f6ffaa22c3e039e780cc58789b43))
 * Git: Sync .gitignore from master ([`82e7a1b`](https://github.com/rabbitmq/rabbitmq-aws/commit/82e7a1b42387e9df2e015a84a1d9bd3b4f77024f))
 * Update rabbitmq-components.mk ([`918e854`](https://github.com/rabbitmq/rabbitmq-aws/commit/918e8548750db0bfe0d47848ec342c66822c2d01))
 
