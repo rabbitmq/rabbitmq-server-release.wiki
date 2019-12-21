@@ -608,6 +608,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Pass xref on OTP 23 [master] ([`76ce165`](https://github.com/rabbitmq/rabbitmq-aws/commit/76ce1651b7225b9e41866ec380b99728da0473c9))
+* Compile on OTP 23 [master] ([`3a20c6b`](https://github.com/rabbitmq/rabbitmq-aws/commit/3a20c6bd498d107bac94df0567d2ed5fd7b84366))
 * Git: Ignore copied CLI ([`f959557`](https://github.com/rabbitmq/rabbitmq-aws/commit/f959557b19b0a35b551833655e1a6ee9e410b025))
 * Update rabbitmq-components.mk ([`021f11f`](https://github.com/rabbitmq/rabbitmq-aws/commit/021f11f1f570e23ebb9b4dfaf336ea980b43fbef))
 * Update rabbitmq-components.mk ([`4cbdbcd`](https://github.com/rabbitmq/rabbitmq-aws/commit/4cbdbcd17e54e14b2dd40a505a4d902916671935))
@@ -4697,6 +4699,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Pass xref on OTP 23 [master] ([`76ce165`](https://github.com/rabbitmq/rabbitmq-aws/commit/76ce1651b7225b9e41866ec380b99728da0473c9))
+* Compile on OTP 23 [master] ([`3a20c6b`](https://github.com/rabbitmq/rabbitmq-aws/commit/3a20c6bd498d107bac94df0567d2ed5fd7b84366))
 * Git: Ignore copied CLI ([`f959557`](https://github.com/rabbitmq/rabbitmq-aws/commit/f959557b19b0a35b551833655e1a6ee9e410b025))
 * Update rabbitmq-components.mk ([`021f11f`](https://github.com/rabbitmq/rabbitmq-aws/commit/021f11f1f570e23ebb9b4dfaf336ea980b43fbef))
 * Update rabbitmq-components.mk ([`4cbdbcd`](https://github.com/rabbitmq/rabbitmq-aws/commit/4cbdbcd17e54e14b2dd40a505a4d902916671935))
