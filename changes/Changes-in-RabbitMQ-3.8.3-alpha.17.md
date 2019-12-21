@@ -13,6 +13,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #2188 from rabbitmq/rabbitmq-cli-389-part2 ([`dd6e8ba46`](https://github.com/rabbitmq/rabbitmq-server/commit/dd6e8ba46bd90581bb33f763b6d5fa6ed846299b))
 * Git: Sync .gitignore from master ([`4735a410c`](https://github.com/rabbitmq/rabbitmq-server/commit/4735a410cbb7a197d1e3bdea0fc0b59e7c3b73de))
 * Update rabbitmq-components.mk ([`724943365`](https://github.com/rabbitmq/rabbitmq-server/commit/72494336517ded4c58c600cf85379ac939b329d8))
 * quorum_queue_SUITE: Verify rabbit_ct_helpers:run_steps() return value ([`ac06d8ec4`](https://github.com/rabbitmq/rabbitmq-server/commit/ac06d8ec44553717201f66837dc4eb723bc33a3d))
@@ -270,6 +271,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #62 from Gsantomaggio/master ([`5519ff5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5519ff5fede115a0aba487f74175a397e5de750a))
 * Git: Sync .gitignore from master ([`7ea8568`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7ea856866c4d6a4b51cf2c2a2e752e7b86f2282b))
 * Update rabbitmq-components.mk ([`7910d29`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7910d29b4c553776a71d5334964e184138b3741a))
 * Merge branch 'Gsantomaggio-add_events' ([`10c9fd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/10c9fd2ca12827c3f4225a95b007d5332fab699a))
@@ -312,6 +314,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #2188 from rabbitmq/rabbitmq-cli-389-part2 ([`dd6e8ba46`](https://github.com/rabbitmq/rabbitmq-server/commit/dd6e8ba46bd90581bb33f763b6d5fa6ed846299b))
 * Git: Sync .gitignore from master ([`4735a410c`](https://github.com/rabbitmq/rabbitmq-server/commit/4735a410cbb7a197d1e3bdea0fc0b59e7c3b73de))
 * Update rabbitmq-components.mk ([`724943365`](https://github.com/rabbitmq/rabbitmq-server/commit/72494336517ded4c58c600cf85379ac939b329d8))
 * quorum_queue_SUITE: Verify rabbit_ct_helpers:run_steps() return value ([`ac06d8ec4`](https://github.com/rabbitmq/rabbitmq-server/commit/ac06d8ec44553717201f66837dc4eb723bc33a3d))
@@ -569,6 +572,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #62 from Gsantomaggio/master ([`5519ff5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5519ff5fede115a0aba487f74175a397e5de750a))
 * Git: Sync .gitignore from master ([`7ea8568`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7ea856866c4d6a4b51cf2c2a2e752e7b86f2282b))
 * Update rabbitmq-components.mk ([`7910d29`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7910d29b4c553776a71d5334964e184138b3741a))
 * Merge branch 'Gsantomaggio-add_events' ([`10c9fd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/10c9fd2ca12827c3f4225a95b007d5332fab699a))
