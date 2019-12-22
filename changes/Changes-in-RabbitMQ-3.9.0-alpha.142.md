@@ -303,12 +303,14 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Error handling around command channel ([`7c0a784`](https://github.com/rabbitmq/rabbitmq-federation/commit/7c0a784c70dc61f7f6433fccb3e857298038ce71))
 * Git: Ignore copied CLI ([`2f89900`](https://github.com/rabbitmq/rabbitmq-federation/commit/2f89900b0b8528e68cd50340ad1af4885f376906))
 * Update rabbitmq-components.mk ([`4b8194f`](https://github.com/rabbitmq/rabbitmq-federation/commit/4b8194f82207027c7d8dfd70be86ba64eeb59b45))
 * Filter by vhost for federated queues ([`f97e9f7`](https://github.com/rabbitmq/rabbitmq-federation/commit/f97e9f7285426772e77a1a386cc130e8aebf1ee9))
 * add test that fails for queue ([`871cc11`](https://github.com/rabbitmq/rabbitmq-federation/commit/871cc116b49c64f1d42b0948d5ef94fa79962d63))
 * Clarify the intent ([`2454ef9`](https://github.com/rabbitmq/rabbitmq-federation/commit/2454ef913011592cc696ea95faf52b976bafe25c))
 * Use vhost to delete federated exchange ([`b717934`](https://github.com/rabbitmq/rabbitmq-federation/commit/b717934d9d072402c911b2752787f170bdba55dd))
+* use separate channel for command operations ([`d8351a0`](https://github.com/rabbitmq/rabbitmq-federation/commit/d8351a0aaa06219dcd7c60f54ca28e75da840875))
 * Update rabbitmq-components.mk ([`72324e0`](https://github.com/rabbitmq/rabbitmq-federation/commit/72324e02cbf775fc38b8b88c6fcbe9ef67d47867))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
@@ -2782,12 +2784,14 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Error handling around command channel ([`7c0a784`](https://github.com/rabbitmq/rabbitmq-federation/commit/7c0a784c70dc61f7f6433fccb3e857298038ce71))
 * Git: Ignore copied CLI ([`2f89900`](https://github.com/rabbitmq/rabbitmq-federation/commit/2f89900b0b8528e68cd50340ad1af4885f376906))
 * Update rabbitmq-components.mk ([`4b8194f`](https://github.com/rabbitmq/rabbitmq-federation/commit/4b8194f82207027c7d8dfd70be86ba64eeb59b45))
 * Filter by vhost for federated queues ([`f97e9f7`](https://github.com/rabbitmq/rabbitmq-federation/commit/f97e9f7285426772e77a1a386cc130e8aebf1ee9))
 * add test that fails for queue ([`871cc11`](https://github.com/rabbitmq/rabbitmq-federation/commit/871cc116b49c64f1d42b0948d5ef94fa79962d63))
 * Clarify the intent ([`2454ef9`](https://github.com/rabbitmq/rabbitmq-federation/commit/2454ef913011592cc696ea95faf52b976bafe25c))
 * Use vhost to delete federated exchange ([`b717934`](https://github.com/rabbitmq/rabbitmq-federation/commit/b717934d9d072402c911b2752787f170bdba55dd))
+* use separate channel for command operations ([`d8351a0`](https://github.com/rabbitmq/rabbitmq-federation/commit/d8351a0aaa06219dcd7c60f54ca28e75da840875))
 * Update rabbitmq-components.mk ([`72324e0`](https://github.com/rabbitmq/rabbitmq-federation/commit/72324e02cbf775fc38b8b88c6fcbe9ef67d47867))
 * Update rabbitmq-components.mk ([`fed732a`](https://github.com/rabbitmq/rabbitmq-federation/commit/fed732a6f4f93c71430711b103e94606b04572ea))
 * Update erlang.mk ([`8e30cdd`](https://github.com/rabbitmq/rabbitmq-federation/commit/8e30cdd7a00b1222d40e7384fa576a08c68e7f1a))
