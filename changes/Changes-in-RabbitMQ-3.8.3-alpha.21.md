@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.2
+# Changes since RabbitMQ 3.8.3-beta.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -95,12 +95,9 @@ Commits since `v3.8.2`:
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
-Commits since `v3.8.2`:
+Commits since `v3.8.3-beta.1`:
 
-* Git: Sync .gitignore from master ([`1aa3475`](https://github.com/rabbitmq/rabbitmq-federation/commit/1aa3475b8471c3b26218de4175638e3a0310063e))
-* Update rabbitmq-components.mk ([`072a8a8`](https://github.com/rabbitmq/rabbitmq-federation/commit/072a8a88f67b7718aeaf11d4e607b5f2ec270866))
-* Merge branch 'lrb-delete-federation-exchange' ([`8a94d21`](https://github.com/rabbitmq/rabbitmq-federation/commit/8a94d21d5082de38001a1b1e73a1b9d3b8463c5a))
-* Merge pull request #99 from rabbitmq/delete-federation-exchange ([`ea0ebc7`](https://github.com/rabbitmq/rabbitmq-federation/commit/ea0ebc74c4cd0d1bd5666db28ef0e01266358e47))
+* Merge branch 'velimir-cmd-channel' ([`11f2664`](https://github.com/rabbitmq/rabbitmq-federation/commit/11f2664137df59b74bd121ef2f50a07da5d344de))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
@@ -296,14 +293,6 @@ Commits since `v3.8.2`:
 * Update rabbitmq-components.mk ([`db3a3c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/db3a3c248593356a6297cbbc1304493dd8060b8d))
 * Merge pull request #21 from rabbitmq/rabbitmq-peer-discovery-etcd-20 ([`9dc0706`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9dc0706bbb15d60b130dada3b41a49e6c7103a00))
 
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.2`:
-
-* Add package changelog entries for 3.8.3-beta.1 ([`8acf2ba`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8acf2bacb74bda3d0827ba3e95f997d8895bbc7d))
-* Git: Sync .gitignore from master ([`d55a0b6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d55a0b6e951aa4f030124af2e5f8f678559bca76))
-* Update rabbitmq-components.mk ([`652a451`](https://github.com/rabbitmq/rabbitmq-server-release/commit/652a451631c25b187afc2e068f1c14b2ead4a1fa))
-
 # Changes since RabbitMQ 3.8.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -403,6 +392,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge branch 'velimir-cmd-channel' ([`11f2664`](https://github.com/rabbitmq/rabbitmq-federation/commit/11f2664137df59b74bd121ef2f50a07da5d344de))
 * Git: Sync .gitignore from master ([`1aa3475`](https://github.com/rabbitmq/rabbitmq-federation/commit/1aa3475b8471c3b26218de4175638e3a0310063e))
 * Update rabbitmq-components.mk ([`072a8a8`](https://github.com/rabbitmq/rabbitmq-federation/commit/072a8a88f67b7718aeaf11d4e607b5f2ec270866))
 * Merge branch 'lrb-delete-federation-exchange' ([`8a94d21`](https://github.com/rabbitmq/rabbitmq-federation/commit/8a94d21d5082de38001a1b1e73a1b9d3b8463c5a))
