@@ -300,6 +300,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Add package changelog entries for 3.8.3-beta.1 ([`8acf2ba`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8acf2bacb74bda3d0827ba3e95f997d8895bbc7d))
 * Git: Sync .gitignore from master ([`d55a0b6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d55a0b6e951aa4f030124af2e5f8f678559bca76))
 * Update rabbitmq-components.mk ([`652a451`](https://github.com/rabbitmq/rabbitmq-server-release/commit/652a451631c25b187afc2e068f1c14b2ead4a1fa))
 
@@ -605,5 +606,6 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Add package changelog entries for 3.8.3-beta.1 ([`8acf2ba`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8acf2bacb74bda3d0827ba3e95f997d8895bbc7d))
 * Git: Sync .gitignore from master ([`d55a0b6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d55a0b6e951aa4f030124af2e5f8f678559bca76))
 * Update rabbitmq-components.mk ([`652a451`](https://github.com/rabbitmq/rabbitmq-server-release/commit/652a451631c25b187afc2e068f1c14b2ead4a1fa))
