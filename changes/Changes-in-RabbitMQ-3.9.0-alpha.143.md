@@ -442,6 +442,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Drive by change: reduce cyclomatic complexity highlighted by linter ([`b08c48de`](https://github.com/rabbitmq/rabbitmq-management/commit/b08c48de7a0b8632f7119fada7b9e0a9820c46cc))
+* Drive by change: address a couple of linter warnings ([`e4597cba`](https://github.com/rabbitmq/rabbitmq-management/commit/e4597cbaed2bae840695ecde7528affff2827499))
+* Add support for queue_type argument ([`dc40fb9f`](https://github.com/rabbitmq/rabbitmq-management/commit/dc40fb9f107526c2a6e1f663659478b1af48383c))
 * Fix misplaced brace ([`a080760f`](https://github.com/rabbitmq/rabbitmq-management/commit/a080760f862a700e9d905b1e9539b1b69267065d))
 * Git: Ignore copied CLI ([`6b26ad03`](https://github.com/rabbitmq/rabbitmq-management/commit/6b26ad03d59ed811f36aa8c864d0782064860db0))
 * Update rabbitmq-components.mk ([`1fb121fa`](https://github.com/rabbitmq/rabbitmq-management/commit/1fb121facea624ab7257b0e6cf28a7965b0dff38))
@@ -3721,6 +3724,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Drive by change: reduce cyclomatic complexity highlighted by linter ([`b08c48de`](https://github.com/rabbitmq/rabbitmq-management/commit/b08c48de7a0b8632f7119fada7b9e0a9820c46cc))
+* Drive by change: address a couple of linter warnings ([`e4597cba`](https://github.com/rabbitmq/rabbitmq-management/commit/e4597cbaed2bae840695ecde7528affff2827499))
+* Add support for queue_type argument ([`dc40fb9f`](https://github.com/rabbitmq/rabbitmq-management/commit/dc40fb9f107526c2a6e1f663659478b1af48383c))
 * Fix misplaced brace ([`a080760f`](https://github.com/rabbitmq/rabbitmq-management/commit/a080760f862a700e9d905b1e9539b1b69267065d))
 * Git: Ignore copied CLI ([`6b26ad03`](https://github.com/rabbitmq/rabbitmq-management/commit/6b26ad03d59ed811f36aa8c864d0782064860db0))
 * Update rabbitmq-components.mk ([`1fb121fa`](https://github.com/rabbitmq/rabbitmq-management/commit/1fb121facea624ab7257b0e6cf28a7965b0dff38))
