@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.3-beta.1
+# Changes since RabbitMQ 3.8.3-beta.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -172,13 +172,9 @@ Commits since `v3.8.2`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.8.2`:
+Commits since `v3.8.3-beta.2`:
 
-* Merge pull request #759 from rabbitmq/rabbitmq-management-758 ([`d7dc76ec`](https://github.com/rabbitmq/rabbitmq-management/commit/d7dc76ec8f0c5b20510dfad2fa07c0c97a348c4d))
-* Git: Sync .gitignore from master ([`7a59bf96`](https://github.com/rabbitmq/rabbitmq-management/commit/7a59bf965b94b00d3c49b5bb5cfc1675b63e0411))
-* Update rabbitmq-components.mk ([`f303c878`](https://github.com/rabbitmq/rabbitmq-management/commit/f303c8787be5c1763342fa61f5cc650d54f0fc1a))
-* Merge pull request #748 from rabbitmq/remove-direct-login-route ([`4e4fc005`](https://github.com/rabbitmq/rabbitmq-management/commit/4e4fc00591061269727b8b8205a3cfeeaa9d759a))
-* Merge pull request #757 from rabbitmq/rabbitmq_management-627 ([`d60539bf`](https://github.com/rabbitmq/rabbitmq-management/commit/d60539bfe63ac4776ac2825cd274db738edfba41))
+* Merge pull request #762 from rabbitmq/rabbitmq-management-761 ([`60f0d28f`](https://github.com/rabbitmq/rabbitmq-management/commit/60f0d28fb2de42ab9184b1116f02f2615771d363))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
@@ -292,12 +288,6 @@ Commits since `v3.8.2`:
 * Git: Sync .gitignore from master ([`ba7a13c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ba7a13c630369b2ed150f8a384c9eb520819a98a))
 * Update rabbitmq-components.mk ([`db3a3c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/db3a3c248593356a6297cbbc1304493dd8060b8d))
 * Merge pull request #21 from rabbitmq/rabbitmq-peer-discovery-etcd-20 ([`9dc0706`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9dc0706bbb15d60b130dada3b41a49e6c7103a00))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.3-beta.1`:
-
-* Add package changelog entries for 3.8.3-beta.2 ([`a57adf2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a57adf2452d1f4d6e38ca849de30c761647f964d))
 
 # Changes since RabbitMQ 3.8.2
 
@@ -479,6 +469,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #762 from rabbitmq/rabbitmq-management-761 ([`60f0d28f`](https://github.com/rabbitmq/rabbitmq-management/commit/60f0d28fb2de42ab9184b1116f02f2615771d363))
 * Merge pull request #759 from rabbitmq/rabbitmq-management-758 ([`d7dc76ec`](https://github.com/rabbitmq/rabbitmq-management/commit/d7dc76ec8f0c5b20510dfad2fa07c0c97a348c4d))
 * Git: Sync .gitignore from master ([`7a59bf96`](https://github.com/rabbitmq/rabbitmq-management/commit/7a59bf965b94b00d3c49b5bb5cfc1675b63e0411))
 * Update rabbitmq-components.mk ([`f303c878`](https://github.com/rabbitmq/rabbitmq-management/commit/f303c8787be5c1763342fa61f5cc650d54f0fc1a))
