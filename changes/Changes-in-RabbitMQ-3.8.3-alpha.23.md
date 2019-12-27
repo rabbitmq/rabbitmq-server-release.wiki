@@ -2,25 +2,16 @@
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.8.2`:
+Commits since `v3.8.3-beta.2`:
 
-* Merge branch 'nyczol-configurable_gc_threshold' ([`8bae766`](https://github.com/rabbitmq/rabbitmq-common/commit/8bae766f470473bb56acb661feceb8ecd9788383))
-* Git: Sync .gitignore from master ([`1d1d401`](https://github.com/rabbitmq/rabbitmq-common/commit/1d1d401a34b9e9ac03a077505f8f5cee6a441c1d))
-* rabbitmq-tools.mk: Add `sync-gitignore-from-master` helper ([`7b30384`](https://github.com/rabbitmq/rabbitmq-common/commit/7b30384c17b017d1d1a0a7d8201e38c74c69503d))
-* rabbitmq-components.mk: Locate Umbrella relative to $(APPS_DIR)/my_app as well ([`47e72b1`](https://github.com/rabbitmq/rabbitmq-common/commit/47e72b1b1b1f6f589b8387e06c37891bfa5815af))
-* rabbit_misc:append_rpc_all_nodes/4: wrap non-list return values ([`01c313a`](https://github.com/rabbitmq/rabbitmq-common/commit/01c313ad0865376c933f1916f27a5029c5eb4880))
+* rabbit_writer state: gc_threshold => writer_gc_threshold, references #343 ([`de6a468`](https://github.com/rabbitmq/rabbitmq-common/commit/de6a4680d68f1af145e2b08497a0b53acf026f6d))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.2`:
+Commits since `v3.8.3-beta.2`:
 
-* Merge branch 'nyczol-configurable_gc_threshold' ([`fcaf9a8a7`](https://github.com/rabbitmq/rabbitmq-server/commit/fcaf9a8a77190f7914684a5ac17fdc5440e3d207))
-* Merge pull request #2188 from rabbitmq/rabbitmq-cli-389-part2 ([`dd6e8ba46`](https://github.com/rabbitmq/rabbitmq-server/commit/dd6e8ba46bd90581bb33f763b6d5fa6ed846299b))
-* Git: Sync .gitignore from master ([`4735a410c`](https://github.com/rabbitmq/rabbitmq-server/commit/4735a410cbb7a197d1e3bdea0fc0b59e7c3b73de))
-* Update rabbitmq-components.mk ([`724943365`](https://github.com/rabbitmq/rabbitmq-server/commit/72494336517ded4c58c600cf85379ac939b329d8))
-* quorum_queue_SUITE: Verify rabbit_ct_helpers:run_steps() return value ([`ac06d8ec4`](https://github.com/rabbitmq/rabbitmq-server/commit/ac06d8ec44553717201f66837dc4eb723bc33a3d))
-* Merge pull request #2183 from rabbitmq/rabbitmq-cli-389-part1 ([`0cfacd99b`](https://github.com/rabbitmq/rabbitmq-server/commit/0cfacd99b35d280a2a3ca7e2780b1f5e4496da79))
-* Merge pull request #2181 from rabbitmq/rabbitmq-server-2044 ([`e00b95410`](https://github.com/rabbitmq/rabbitmq-server/commit/e00b95410e4c701255c67b3ddc92933870d7dfab))
+* Cuttlefish schema: introduce socket_writer.gc_threshold ([`934434468`](https://github.com/rabbitmq/rabbitmq-server/commit/934434468b5f38fb692f59a43e04ff57cacd7a36))
+* rabbit.gc_threshold => rabbit.writer_gc_threshold, references #2182 ([`3741b84fe`](https://github.com/rabbitmq/rabbitmq-server/commit/3741b84fe1302b308ef4674bcb11b254ecf61d90))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -295,6 +286,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* rabbit_writer state: gc_threshold => writer_gc_threshold, references #343 ([`de6a468`](https://github.com/rabbitmq/rabbitmq-common/commit/de6a4680d68f1af145e2b08497a0b53acf026f6d))
 * Merge branch 'nyczol-configurable_gc_threshold' ([`8bae766`](https://github.com/rabbitmq/rabbitmq-common/commit/8bae766f470473bb56acb661feceb8ecd9788383))
 * Git: Sync .gitignore from master ([`1d1d401`](https://github.com/rabbitmq/rabbitmq-common/commit/1d1d401a34b9e9ac03a077505f8f5cee6a441c1d))
 * rabbitmq-tools.mk: Add `sync-gitignore-from-master` helper ([`7b30384`](https://github.com/rabbitmq/rabbitmq-common/commit/7b30384c17b017d1d1a0a7d8201e38c74c69503d))
@@ -305,6 +297,8 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Cuttlefish schema: introduce socket_writer.gc_threshold ([`934434468`](https://github.com/rabbitmq/rabbitmq-server/commit/934434468b5f38fb692f59a43e04ff57cacd7a36))
+* rabbit.gc_threshold => rabbit.writer_gc_threshold, references #2182 ([`3741b84fe`](https://github.com/rabbitmq/rabbitmq-server/commit/3741b84fe1302b308ef4674bcb11b254ecf61d90))
 * Merge branch 'nyczol-configurable_gc_threshold' ([`fcaf9a8a7`](https://github.com/rabbitmq/rabbitmq-server/commit/fcaf9a8a77190f7914684a5ac17fdc5440e3d207))
 * Merge pull request #2188 from rabbitmq/rabbitmq-cli-389-part2 ([`dd6e8ba46`](https://github.com/rabbitmq/rabbitmq-server/commit/dd6e8ba46bd90581bb33f763b6d5fa6ed846299b))
 * Git: Sync .gitignore from master ([`4735a410c`](https://github.com/rabbitmq/rabbitmq-server/commit/4735a410cbb7a197d1e3bdea0fc0b59e7c3b73de))
