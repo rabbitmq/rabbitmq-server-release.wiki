@@ -11,12 +11,15 @@ Commits since `v3.7.23`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.23`:
+Commits since `v3.7.24-beta.1`:
 
-* Merge branch 'nyczol-configurable_gc_threshold' ([`3c410ba3c`](https://github.com/rabbitmq/rabbitmq-server/commit/3c410ba3c8cb8f6d0566789cabdd32e0355514e2))
-* Git: Sync .gitignore from master ([`b9ebc6750`](https://github.com/rabbitmq/rabbitmq-server/commit/b9ebc67504308c46a410b79d13cd998603f0d6d0))
-* Update rabbitmq-components.mk ([`e77507fc2`](https://github.com/rabbitmq/rabbitmq-server/commit/e77507fc2dce4f12f6d694cc7402f91b3e3d1500))
-* Merge pull request #2181 from rabbitmq/rabbitmq-server-2044 ([`6bb89ad97`](https://github.com/rabbitmq/rabbitmq-server/commit/6bb89ad975f8acc53dbf8e707886e5044d930d30))
+* rabbit_variable_queue: Adapt to new rabbit_recovery_terms:open_table/1 ([`256d04778`](https://github.com/rabbitmq/rabbitmq-server/commit/256d047788030256bb15c00f824b84f5d92638b6))
+* rabbit_variable_queue: Normalize indentation ([`113d40977`](https://github.com/rabbitmq/rabbitmq-server/commit/113d40977b128e87fee468d765beef978beb0f6e))
+* Reformatted #2198 by @nyczol, references #2197, #2199 ([`fa78a548a`](https://github.com/rabbitmq/rabbitmq-server/commit/fa78a548a1407f5e1b5a646bbcff0b592fc63ae0))
+* Remove an assertion that doesn't make much sense post-#2195 ([`69e15ebb2`](https://github.com/rabbitmq/rabbitmq-server/commit/69e15ebb2ce398a084f0df96abebb9c7e48b5617))
+* Wait for virtual host recovery longer, ref #2195 ([`b73ae5e8b`](https://github.com/rabbitmq/rabbitmq-server/commit/b73ae5e8b719c2edb3f1f05471a0424d42053c30))
+* vhost_SUITE: update expectations post-#2195 ([`5a022822e`](https://github.com/rabbitmq/rabbitmq-server/commit/5a022822e7b466d5648f099e9b0c0f2b9d8d6b06))
+* Merge pull request #2195 from rabbitmq/rabbitmq-server-2194 ([`218a682f7`](https://github.com/rabbitmq/rabbitmq-server/commit/218a682f75558fb0c5709e318849a0eb0382b188))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -27,10 +30,11 @@ Commits since `v3.7.23`:
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
-Commits since `v3.7.23`:
+Commits since `v3.7.24-beta.1`:
 
-* Git: Sync .gitignore from master ([`6457afa`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/6457afa3b02246ffe0d1b9a4ebe4f894413c6784))
-* Update rabbitmq-components.mk ([`42613de`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/42613de5ae0c6ca11b24cb7fc2a57e40a0e98f2e))
+* Disable OTP 23 warnings for xref, too ([`13fa0ed`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/13fa0ed78dc503f91da145edb4b1a5e3dc4f1303))
+* Exclude http_uri:parse/2, too ([`7b194eb`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/7b194ebcef54de15118f3851b14515d204bf1b33))
+* Silence new deprecation warnings on OTP 23 ([`e68c992`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/e68c9924912503d83dfd43e541bd18e544e692ee))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
@@ -149,10 +153,10 @@ Commits since `v3.7.23`:
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
-Commits since `v3.7.23`:
+Commits since `v3.7.24-beta.1`:
 
-* Git: Sync .gitignore from master ([`e5c04d6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e5c04d6a1a272f120bebd436385527bdc6a27c97))
-* Update rabbitmq-components.mk ([`2c381df`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2c381df8bad3218b1f7b2e28783f87a0831db223))
+* Revert "Merge pull request #42 from rabbitmq/rabbitmq-management-760" ([`6387535`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/63875357abf430c12a0364a20bd6a0e84bb7338a))
+* Merge pull request #42 from rabbitmq/rabbitmq-management-760 ([`64fb5e5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/64fb5e53ffc8aaa89f2d1b5aa3fc1176a5ec26dc))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
@@ -226,19 +230,19 @@ Commits since `v3.7.23`:
 
 ## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
 
-Commits since `v3.7.23`:
+Commits since `v3.7.24-beta.1`:
 
-* Pass xref on OTP 23 [master] ([`b9d94eb`](https://github.com/rabbitmq/rabbitmq-aws/commit/b9d94eb9d132ca427397e45d98038161d22f3afa))
-* Compile on OTP 23 [master] ([`e57ccee`](https://github.com/rabbitmq/rabbitmq-aws/commit/e57cceeed590f6ffaa22c3e039e780cc58789b43))
-* Git: Sync .gitignore from master ([`82e7a1b`](https://github.com/rabbitmq/rabbitmq-aws/commit/82e7a1b42387e9df2e015a84a1d9bd3b4f77024f))
-* Update rabbitmq-components.mk ([`918e854`](https://github.com/rabbitmq/rabbitmq-aws/commit/918e8548750db0bfe0d47848ec342c66822c2d01))
+* Ignore xrefr ([`5ca8792`](https://github.com/rabbitmq/rabbitmq-aws/commit/5ca8792f54eb048327d7445559eae8237acfb8cb))
+* Disable OTP 23 warnings for xref, too ([`6a4de40`](https://github.com/rabbitmq/rabbitmq-aws/commit/6a4de4093f0dee09a0c59fd40c6fc0d0fd0f38b7))
+* Silence one more deprecation warning new in OTP 23 ([`0a18a77`](https://github.com/rabbitmq/rabbitmq-aws/commit/0a18a7757904279f72373e1cd775e9a919caa4a4))
+* Silence new deprecation warnings on OTP 23 ([`75e1668`](https://github.com/rabbitmq/rabbitmq-aws/commit/75e1668f974e39836dcaeddac8a725b137a996b6))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
-Commits since `v3.7.23`:
+Commits since `v3.7.24-beta.1`:
 
-* Git: Sync .gitignore from master ([`4115741`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4115741bea922decfc0d2b46852c0764e2dee2a6))
-* Update rabbitmq-components.mk ([`3f0979a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3f0979a9874325e295a4193b891d7ff87a558b73))
+* Disable OTP 23 warnings for xref, too ([`f6c5c0c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6c5c0cf806fb80367fe4c9ddbdc1a5f6a4a027e))
+* Silence new deprecation warnings on OTP 23 ([`b377979`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b3779793c6371cef986337cd166148ec40df1599))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
@@ -283,6 +287,13 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* rabbit_variable_queue: Adapt to new rabbit_recovery_terms:open_table/1 ([`256d04778`](https://github.com/rabbitmq/rabbitmq-server/commit/256d047788030256bb15c00f824b84f5d92638b6))
+* rabbit_variable_queue: Normalize indentation ([`113d40977`](https://github.com/rabbitmq/rabbitmq-server/commit/113d40977b128e87fee468d765beef978beb0f6e))
+* Reformatted #2198 by @nyczol, references #2197, #2199 ([`fa78a548a`](https://github.com/rabbitmq/rabbitmq-server/commit/fa78a548a1407f5e1b5a646bbcff0b592fc63ae0))
+* Remove an assertion that doesn't make much sense post-#2195 ([`69e15ebb2`](https://github.com/rabbitmq/rabbitmq-server/commit/69e15ebb2ce398a084f0df96abebb9c7e48b5617))
+* Wait for virtual host recovery longer, ref #2195 ([`b73ae5e8b`](https://github.com/rabbitmq/rabbitmq-server/commit/b73ae5e8b719c2edb3f1f05471a0424d42053c30))
+* vhost_SUITE: update expectations post-#2195 ([`5a022822e`](https://github.com/rabbitmq/rabbitmq-server/commit/5a022822e7b466d5648f099e9b0c0f2b9d8d6b06))
+* Merge pull request #2195 from rabbitmq/rabbitmq-server-2194 ([`218a682f7`](https://github.com/rabbitmq/rabbitmq-server/commit/218a682f75558fb0c5709e318849a0eb0382b188))
 * Merge branch 'nyczol-configurable_gc_threshold' ([`3c410ba3c`](https://github.com/rabbitmq/rabbitmq-server/commit/3c410ba3c8cb8f6d0566789cabdd32e0355514e2))
 * Git: Sync .gitignore from master ([`b9ebc6750`](https://github.com/rabbitmq/rabbitmq-server/commit/b9ebc67504308c46a410b79d13cd998603f0d6d0))
 * Update rabbitmq-components.mk ([`e77507fc2`](https://github.com/rabbitmq/rabbitmq-server/commit/e77507fc2dce4f12f6d694cc7402f91b3e3d1500))
@@ -299,6 +310,9 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Disable OTP 23 warnings for xref, too ([`13fa0ed`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/13fa0ed78dc503f91da145edb4b1a5e3dc4f1303))
+* Exclude http_uri:parse/2, too ([`7b194eb`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/7b194ebcef54de15118f3851b14515d204bf1b33))
+* Silence new deprecation warnings on OTP 23 ([`e68c992`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/e68c9924912503d83dfd43e541bd18e544e692ee))
 * Git: Sync .gitignore from master ([`6457afa`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/6457afa3b02246ffe0d1b9a4ebe4f894413c6784))
 * Update rabbitmq-components.mk ([`42613de`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/42613de5ae0c6ca11b24cb7fc2a57e40a0e98f2e))
 
@@ -421,6 +435,8 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Revert "Merge pull request #42 from rabbitmq/rabbitmq-management-760" ([`6387535`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/63875357abf430c12a0364a20bd6a0e84bb7338a))
+* Merge pull request #42 from rabbitmq/rabbitmq-management-760 ([`64fb5e5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/64fb5e53ffc8aaa89f2d1b5aa3fc1176a5ec26dc))
 * Git: Sync .gitignore from master ([`e5c04d6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e5c04d6a1a272f120bebd436385527bdc6a27c97))
 * Update rabbitmq-components.mk ([`2c381df`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2c381df8bad3218b1f7b2e28783f87a0831db223))
 
@@ -498,6 +514,10 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Ignore xrefr ([`5ca8792`](https://github.com/rabbitmq/rabbitmq-aws/commit/5ca8792f54eb048327d7445559eae8237acfb8cb))
+* Disable OTP 23 warnings for xref, too ([`6a4de40`](https://github.com/rabbitmq/rabbitmq-aws/commit/6a4de4093f0dee09a0c59fd40c6fc0d0fd0f38b7))
+* Silence one more deprecation warning new in OTP 23 ([`0a18a77`](https://github.com/rabbitmq/rabbitmq-aws/commit/0a18a7757904279f72373e1cd775e9a919caa4a4))
+* Silence new deprecation warnings on OTP 23 ([`75e1668`](https://github.com/rabbitmq/rabbitmq-aws/commit/75e1668f974e39836dcaeddac8a725b137a996b6))
 * Pass xref on OTP 23 [master] ([`b9d94eb`](https://github.com/rabbitmq/rabbitmq-aws/commit/b9d94eb9d132ca427397e45d98038161d22f3afa))
 * Compile on OTP 23 [master] ([`e57ccee`](https://github.com/rabbitmq/rabbitmq-aws/commit/e57cceeed590f6ffaa22c3e039e780cc58789b43))
 * Git: Sync .gitignore from master ([`82e7a1b`](https://github.com/rabbitmq/rabbitmq-aws/commit/82e7a1b42387e9df2e015a84a1d9bd3b4f77024f))
@@ -507,6 +527,8 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Disable OTP 23 warnings for xref, too ([`f6c5c0c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6c5c0cf806fb80367fe4c9ddbdc1a5f6a4a027e))
+* Silence new deprecation warnings on OTP 23 ([`b377979`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b3779793c6371cef986337cd166148ec40df1599))
 * Git: Sync .gitignore from master ([`4115741`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4115741bea922decfc0d2b46852c0764e2dee2a6))
 * Update rabbitmq-components.mk ([`3f0979a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3f0979a9874325e295a4193b891d7ff87a558b73))
 
