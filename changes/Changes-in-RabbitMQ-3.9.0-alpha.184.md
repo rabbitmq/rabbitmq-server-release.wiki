@@ -517,6 +517,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Use $(JQ) instead of jq to reference the cli ([`57ab22c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57ab22c99f846d3fa171e9de7eae4fa07b5d2acf))
+* Convert raft_entry_commit_latency to seconds & be explicit about unit ([`a363a92`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a363a92a59c4c43bf6d7f74e6ee32d71455d8215))
+* Update Docker image to latest dev ([`dd11738`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd11738547177c0d83e9099147e6ccb042e38ea9))
 * (c) bump ([`eb2bd55`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eb2bd55c4713bf60dd65a234e2a321d3bb9e0456))
 * Bump grafana version to latest stable since flant-statusmap-panel v0.2.0 ([`1f8de1b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1f8de1b69dc09bdce74f0f320ed74031cbbddcbf))
 * Bump OTP to latest stable & RabbitMQ to latest dev in Dockerfile ([`b432423`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b432423a5e61b13be0cd1f9f53a4ecaac4e61c86))
@@ -4193,6 +4196,9 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Use $(JQ) instead of jq to reference the cli ([`57ab22c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57ab22c99f846d3fa171e9de7eae4fa07b5d2acf))
+* Convert raft_entry_commit_latency to seconds & be explicit about unit ([`a363a92`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a363a92a59c4c43bf6d7f74e6ee32d71455d8215))
+* Update Docker image to latest dev ([`dd11738`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd11738547177c0d83e9099147e6ccb042e38ea9))
 * (c) bump ([`eb2bd55`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eb2bd55c4713bf60dd65a234e2a321d3bb9e0456))
 * Bump grafana version to latest stable since flant-statusmap-panel v0.2.0 ([`1f8de1b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1f8de1b69dc09bdce74f0f320ed74031cbbddcbf))
 * Bump OTP to latest stable & RabbitMQ to latest dev in Dockerfile ([`b432423`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b432423a5e61b13be0cd1f9f53a4ecaac4e61c86))
