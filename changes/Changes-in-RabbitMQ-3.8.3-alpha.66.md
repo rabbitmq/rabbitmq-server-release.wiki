@@ -11,6 +11,7 @@ Commits since `v3.8.3-beta.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* Merge pull request #2204 from rabbitmq/vesc-959-change-msg-to-debug ([`7c139b3e3`](https://github.com/rabbitmq/rabbitmq-server/commit/7c139b3e35c1cea66b943526d778409ceb6ae28f))
 * rabbit_variable_queue: Adapt to new rabbit_recovery_terms:open_table/1 ([`ace740da2`](https://github.com/rabbitmq/rabbitmq-server/commit/ace740da2d5f49043fa771b01b61f371946cce2b))
 * rabbit_variable_queue: Normalize indentation ([`27c85e19f`](https://github.com/rabbitmq/rabbitmq-server/commit/27c85e19fb8823fae80b04c4c06c583a03474101))
 * Reformatted #2197 by @nyczol, references #2199 ([`35bdc89d7`](https://github.com/rabbitmq/rabbitmq-server/commit/35bdc89d7e8e0793868406560b3ac5b5662b6b25))
@@ -34,6 +35,8 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* Update README.md ([`4da3529`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/4da3529f01c4f308eef72796146702b535beb2de))
+* Minor doc updates ([`6f51e6b`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/6f51e6b5432a957b5a2b0b0d519dd85b7d401079))
 * This test breaks on OTP 21's uri_string ([`4f662ea`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/4f662ea42ac5b2b6909d99781063251e18d53a5e))
 * Reduce dependency on http_uri for warning-free OTP 23 compatibility ([`56aae45`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/56aae455bc5c3fae297755fcab7239f52faeb712))
 * (c) bump ([`80dde0c`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/80dde0cea84e8ab299cbf3381e23894f0b3065dc))
@@ -287,6 +290,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #2204 from rabbitmq/vesc-959-change-msg-to-debug ([`7c139b3e3`](https://github.com/rabbitmq/rabbitmq-server/commit/7c139b3e35c1cea66b943526d778409ceb6ae28f))
 * rabbit_variable_queue: Adapt to new rabbit_recovery_terms:open_table/1 ([`ace740da2`](https://github.com/rabbitmq/rabbitmq-server/commit/ace740da2d5f49043fa771b01b61f371946cce2b))
 * rabbit_variable_queue: Normalize indentation ([`27c85e19f`](https://github.com/rabbitmq/rabbitmq-server/commit/27c85e19fb8823fae80b04c4c06c583a03474101))
 * Reformatted #2197 by @nyczol, references #2199 ([`35bdc89d7`](https://github.com/rabbitmq/rabbitmq-server/commit/35bdc89d7e8e0793868406560b3ac5b5662b6b25))
@@ -317,6 +321,8 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Update README.md ([`4da3529`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/4da3529f01c4f308eef72796146702b535beb2de))
+* Minor doc updates ([`6f51e6b`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/6f51e6b5432a957b5a2b0b0d519dd85b7d401079))
 * This test breaks on OTP 21's uri_string ([`4f662ea`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/4f662ea42ac5b2b6909d99781063251e18d53a5e))
 * Reduce dependency on http_uri for warning-free OTP 23 compatibility ([`56aae45`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/56aae455bc5c3fae297755fcab7239f52faeb712))
 * (c) bump ([`80dde0c`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/80dde0cea84e8ab299cbf3381e23894f0b3065dc))
