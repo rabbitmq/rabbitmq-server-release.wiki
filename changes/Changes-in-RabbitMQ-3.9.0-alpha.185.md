@@ -42,6 +42,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Chang proxy protocol error message to debug ([`dc8ec7e3e`](https://github.com/rabbitmq/rabbitmq-server/commit/dc8ec7e3e3def1616165423b324a470469c29a1c))
 * Ensure powershell.exe runs without profile ([`87775fe4a`](https://github.com/rabbitmq/rabbitmq-server/commit/87775fe4aa994ad5f997335ac279726b0297170b))
 * rabbit_variable_queue: Adapt to new rabbit_recovery_terms:open_table/1 ([`6b273e467`](https://github.com/rabbitmq/rabbitmq-server/commit/6b273e46723ce05dbac5016e7d4c712c27671abb))
 * rabbit_variable_queue: Normalize indentation ([`070ebdba7`](https://github.com/rabbitmq/rabbitmq-server/commit/070ebdba752289c113b84c6ed3c98262c55298c5))
@@ -1097,6 +1098,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Chang proxy protocol error message to debug ([`dc8ec7e3e`](https://github.com/rabbitmq/rabbitmq-server/commit/dc8ec7e3e3def1616165423b324a470469c29a1c))
 * Ensure powershell.exe runs without profile ([`87775fe4a`](https://github.com/rabbitmq/rabbitmq-server/commit/87775fe4aa994ad5f997335ac279726b0297170b))
 * rabbit_variable_queue: Adapt to new rabbit_recovery_terms:open_table/1 ([`6b273e467`](https://github.com/rabbitmq/rabbitmq-server/commit/6b273e46723ce05dbac5016e7d4c712c27671abb))
 * rabbit_variable_queue: Normalize indentation ([`070ebdba7`](https://github.com/rabbitmq/rabbitmq-server/commit/070ebdba752289c113b84c6ed3c98262c55298c5))
