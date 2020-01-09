@@ -13,6 +13,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.24-beta.1`:
 
+* Merge pull request #2204 from rabbitmq/vesc-959-change-msg-to-debug ([`6d57e0a77`](https://github.com/rabbitmq/rabbitmq-server/commit/6d57e0a7746269cadef2f4903a2f1a0a03935202))
 * rabbit_variable_queue: Adapt to new rabbit_recovery_terms:open_table/1 ([`256d04778`](https://github.com/rabbitmq/rabbitmq-server/commit/256d047788030256bb15c00f824b84f5d92638b6))
 * rabbit_variable_queue: Normalize indentation ([`113d40977`](https://github.com/rabbitmq/rabbitmq-server/commit/113d40977b128e87fee468d765beef978beb0f6e))
 * Reformatted #2198 by @nyczol, references #2197, #2199 ([`fa78a548a`](https://github.com/rabbitmq/rabbitmq-server/commit/fa78a548a1407f5e1b5a646bbcff0b592fc63ae0))
@@ -287,6 +288,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Merge pull request #2204 from rabbitmq/vesc-959-change-msg-to-debug ([`6d57e0a77`](https://github.com/rabbitmq/rabbitmq-server/commit/6d57e0a7746269cadef2f4903a2f1a0a03935202))
 * rabbit_variable_queue: Adapt to new rabbit_recovery_terms:open_table/1 ([`256d04778`](https://github.com/rabbitmq/rabbitmq-server/commit/256d047788030256bb15c00f824b84f5d92638b6))
 * rabbit_variable_queue: Normalize indentation ([`113d40977`](https://github.com/rabbitmq/rabbitmq-server/commit/113d40977b128e87fee468d765beef978beb0f6e))
 * Reformatted #2198 by @nyczol, references #2197, #2199 ([`fa78a548a`](https://github.com/rabbitmq/rabbitmq-server/commit/fa78a548a1407f5e1b5a646bbcff0b592fc63ae0))
