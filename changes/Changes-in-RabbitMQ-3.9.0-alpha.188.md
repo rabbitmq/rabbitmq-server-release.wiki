@@ -42,6 +42,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* This feature flag log message should be a debug one ([`bc2fb1889`](https://github.com/rabbitmq/rabbitmq-server/commit/bc2fb1889c1ca98d51926d4ccee21d9dd1bad938))
+* rabbit_definitions: export more functions ([`066d6a0a9`](https://github.com/rabbitmq/rabbitmq-server/commit/066d6a0a94387f2a8e8e040403232989d2c9b7ad))
 * Chang proxy protocol error message to debug ([`dc8ec7e3e`](https://github.com/rabbitmq/rabbitmq-server/commit/dc8ec7e3e3def1616165423b324a470469c29a1c))
 * Ensure powershell.exe runs without profile ([`87775fe4a`](https://github.com/rabbitmq/rabbitmq-server/commit/87775fe4aa994ad5f997335ac279726b0297170b))
 * rabbit_variable_queue: Adapt to new rabbit_recovery_terms:open_table/1 ([`6b273e467`](https://github.com/rabbitmq/rabbitmq-server/commit/6b273e46723ce05dbac5016e7d4c712c27671abb))
@@ -233,6 +235,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update README.md ([`612923a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/612923a7ddc4dbaadb4af119eb7c0b43abdfba69))
+* Minor doc updates ([`54b9741`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/54b97414da762fbe99e8037e349598bc603d4cfb))
 * This test breaks on OTP 21's uri_string ([`b113c8a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b113c8acef6cdd70af596fba499363e28e890c3a))
 * Reduce dependency on http_uri for warning-free OTP 23 compatibility ([`79d4dfe`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/79d4dfe9fd4f08866d303cdeba43140b8903e78b))
 * (c) bump ([`cec3f5c`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/cec3f5c56dae6dea09bafa5da0ac19e7ede9f68c))
@@ -1098,6 +1102,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* This feature flag log message should be a debug one ([`bc2fb1889`](https://github.com/rabbitmq/rabbitmq-server/commit/bc2fb1889c1ca98d51926d4ccee21d9dd1bad938))
+* rabbit_definitions: export more functions ([`066d6a0a9`](https://github.com/rabbitmq/rabbitmq-server/commit/066d6a0a94387f2a8e8e040403232989d2c9b7ad))
 * Chang proxy protocol error message to debug ([`dc8ec7e3e`](https://github.com/rabbitmq/rabbitmq-server/commit/dc8ec7e3e3def1616165423b324a470469c29a1c))
 * Ensure powershell.exe runs without profile ([`87775fe4a`](https://github.com/rabbitmq/rabbitmq-server/commit/87775fe4aa994ad5f997335ac279726b0297170b))
 * rabbit_variable_queue: Adapt to new rabbit_recovery_terms:open_table/1 ([`6b273e467`](https://github.com/rabbitmq/rabbitmq-server/commit/6b273e46723ce05dbac5016e7d4c712c27671abb))
@@ -2177,6 +2183,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update README.md ([`612923a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/612923a7ddc4dbaadb4af119eb7c0b43abdfba69))
+* Minor doc updates ([`54b9741`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/54b97414da762fbe99e8037e349598bc603d4cfb))
 * This test breaks on OTP 21's uri_string ([`b113c8a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b113c8acef6cdd70af596fba499363e28e890c3a))
 * Reduce dependency on http_uri for warning-free OTP 23 compatibility ([`79d4dfe`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/79d4dfe9fd4f08866d303cdeba43140b8903e78b))
 * (c) bump ([`cec3f5c`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/cec3f5c56dae6dea09bafa5da0ac19e7ede9f68c))
