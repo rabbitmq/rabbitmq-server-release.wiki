@@ -11,6 +11,12 @@ Commits since `v3.8.3-beta.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* rabbit_definitions: ditto for global parameters ([`007fc9d90`](https://github.com/rabbitmq/rabbitmq-server/commit/007fc9d90e9d82e7afe37a8a2e37a8f4e0d73c0c))
+* rabbit_definitions: ditto for permissions ([`f4b434618`](https://github.com/rabbitmq/rabbitmq-server/commit/f4b434618206a09c0addf180ee3a2e6c83743207))
+* rabbit_definitions:list_users/0: make key type match other similar fns ([`e162d6dfd`](https://github.com/rabbitmq/rabbitmq-server/commit/e162d6dfdd269ea8fef24ac0fd3663902855a31a))
+* rabbit_feature_flags: Remove module part in local function calls ([`71a7e192b`](https://github.com/rabbitmq/rabbitmq-server/commit/71a7e192b05e53c4a6d4c641ba6770605f290c0a))
+* This feature flag log message should be a debug one ([`08650d1ff`](https://github.com/rabbitmq/rabbitmq-server/commit/08650d1ff1afcffd3ab8bd032b664434e5835723))
+* rabbit_definitions: export more functions ([`c61f3fd73`](https://github.com/rabbitmq/rabbitmq-server/commit/c61f3fd73a8ef5e13ecb484339d689c98709046d))
 * Merge pull request #2204 from rabbitmq/vesc-959-change-msg-to-debug ([`7c139b3e3`](https://github.com/rabbitmq/rabbitmq-server/commit/7c139b3e35c1cea66b943526d778409ceb6ae28f))
 * rabbit_variable_queue: Adapt to new rabbit_recovery_terms:open_table/1 ([`ace740da2`](https://github.com/rabbitmq/rabbitmq-server/commit/ace740da2d5f49043fa771b01b61f371946cce2b))
 * rabbit_variable_queue: Normalize indentation ([`27c85e19f`](https://github.com/rabbitmq/rabbitmq-server/commit/27c85e19fb8823fae80b04c4c06c583a03474101))
@@ -290,6 +296,12 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* rabbit_definitions: ditto for global parameters ([`007fc9d90`](https://github.com/rabbitmq/rabbitmq-server/commit/007fc9d90e9d82e7afe37a8a2e37a8f4e0d73c0c))
+* rabbit_definitions: ditto for permissions ([`f4b434618`](https://github.com/rabbitmq/rabbitmq-server/commit/f4b434618206a09c0addf180ee3a2e6c83743207))
+* rabbit_definitions:list_users/0: make key type match other similar fns ([`e162d6dfd`](https://github.com/rabbitmq/rabbitmq-server/commit/e162d6dfdd269ea8fef24ac0fd3663902855a31a))
+* rabbit_feature_flags: Remove module part in local function calls ([`71a7e192b`](https://github.com/rabbitmq/rabbitmq-server/commit/71a7e192b05e53c4a6d4c641ba6770605f290c0a))
+* This feature flag log message should be a debug one ([`08650d1ff`](https://github.com/rabbitmq/rabbitmq-server/commit/08650d1ff1afcffd3ab8bd032b664434e5835723))
+* rabbit_definitions: export more functions ([`c61f3fd73`](https://github.com/rabbitmq/rabbitmq-server/commit/c61f3fd73a8ef5e13ecb484339d689c98709046d))
 * Merge pull request #2204 from rabbitmq/vesc-959-change-msg-to-debug ([`7c139b3e3`](https://github.com/rabbitmq/rabbitmq-server/commit/7c139b3e35c1cea66b943526d778409ceb6ae28f))
 * rabbit_variable_queue: Adapt to new rabbit_recovery_terms:open_table/1 ([`ace740da2`](https://github.com/rabbitmq/rabbitmq-server/commit/ace740da2d5f49043fa771b01b61f371946cce2b))
 * rabbit_variable_queue: Normalize indentation ([`27c85e19f`](https://github.com/rabbitmq/rabbitmq-server/commit/27c85e19fb8823fae80b04c4c06c583a03474101))
