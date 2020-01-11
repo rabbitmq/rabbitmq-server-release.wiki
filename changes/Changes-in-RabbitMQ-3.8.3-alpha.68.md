@@ -30,13 +30,6 @@ Commits since `v3.8.3-beta.2`:
 * Cuttlefish schema: introduce socket_writer.gc_threshold ([`934434468`](https://github.com/rabbitmq/rabbitmq-server/commit/934434468b5f38fb692f59a43e04ff57cacd7a36))
 * rabbit.gc_threshold => rabbit.writer_gc_threshold, references #2182 ([`3741b84fe`](https://github.com/rabbitmq/rabbitmq-server/commit/3741b84fe1302b308ef4674bcb11b254ecf61d90))
 
-## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
-
-Commits since `v3.8.2`:
-
-* Git: Sync .gitignore from master ([`daae3c2`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/daae3c21c135edf97dd650ef253e27fc9834b213))
-* Update rabbitmq-components.mk ([`5966dcf`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/5966dcfd68baf27a7074a270f9d5e7de616e4ba1))
-
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
 Commits since `v3.8.3-beta.2`:
@@ -112,13 +105,6 @@ Commits since `v3.8.3-beta.2`:
 Commits since `v3.8.3-beta.2`:
 
 * (c) bump ([`c7d401a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c7d401aca33d5f4bf595b61916572c6a78d39b57))
-
-## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
-
-Commits since `v3.8.2`:
-
-* Git: Sync .gitignore from master ([`6138af8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6138af81a42f74e9467d88377b5c14cb13787796))
-* Update rabbitmq-components.mk ([`e934654`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e9346546abdfe5dd664b1715008509e6d9ace22c))
 
 ## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
 
@@ -210,6 +196,7 @@ Commits since `v3.8.3-beta.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* Merge pull request #3 from nopjia/master ([`062214a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/062214a567f1da89768303d5a032b5a489cfb79a))
 * (c) bump ([`0d45e23`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0d45e23417c25125c60dacc612a8277faef46d95))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
@@ -562,6 +549,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #3 from nopjia/master ([`062214a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/062214a567f1da89768303d5a032b5a489cfb79a))
 * (c) bump ([`0d45e23`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0d45e23417c25125c60dacc612a8277faef46d95))
 * Git: Sync .gitignore from master ([`c9b5ec5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c9b5ec56ee305b50ee3659b24c36b34b242f3206))
 * Update rabbitmq-components.mk ([`fa614d1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fa614d119bfb9dc254d4f4a98c2a84224466572f))
