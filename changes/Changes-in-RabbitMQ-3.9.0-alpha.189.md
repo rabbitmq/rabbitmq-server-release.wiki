@@ -42,6 +42,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_definitions: ditto for global parameters ([`b3c5fae8f`](https://github.com/rabbitmq/rabbitmq-server/commit/b3c5fae8fb12b5a194f7f6e652dbb03ebf520817))
+* rabbit_definitions: ditto for permissions ([`bbaa08a68`](https://github.com/rabbitmq/rabbitmq-server/commit/bbaa08a68ca99dd521d5c1b07643dc86bfa42b64))
+* rabbit_definitions:list_users/0: make key type match other similar fns ([`0989381bc`](https://github.com/rabbitmq/rabbitmq-server/commit/0989381bcd7e14b4b2feab755c12c3d25153fb63))
+* rabbit_feature_flags: Remove module part in local function calls ([`ca93da8f9`](https://github.com/rabbitmq/rabbitmq-server/commit/ca93da8f9124d1b433e2fba9c4f8312cf43e2481))
 * This feature flag log message should be a debug one ([`bc2fb1889`](https://github.com/rabbitmq/rabbitmq-server/commit/bc2fb1889c1ca98d51926d4ccee21d9dd1bad938))
 * rabbit_definitions: export more functions ([`066d6a0a9`](https://github.com/rabbitmq/rabbitmq-server/commit/066d6a0a94387f2a8e8e040403232989d2c9b7ad))
 * Chang proxy protocol error message to debug ([`dc8ec7e3e`](https://github.com/rabbitmq/rabbitmq-server/commit/dc8ec7e3e3def1616165423b324a470469c29a1c))
@@ -466,11 +470,13 @@ Commits since `v3.8.0-rc.1`:
 * Git: Ignore copied CLI ([`94eb837`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/94eb837f4cba30fca45203228fe09b3b3b66fdda))
 * Update rabbitmq-components.mk ([`63e2ad9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/63e2ad976efda648bf8425621dec0db733adefae))
 * Update rabbitmq-components.mk ([`72d2a95`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/72d2a95380dd16b98588fc031775dd85b2bd5f27))
+* URL Cleanup ([`b6a890c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b6a890c0b7a988b25394c3730a59782dc356b67b))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
 Commits since `v3.8.0-rc.1`:
 
+* Log missing handle.exe warnings as such, closes #90 ([`5000781`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/500078123d34f0004fbbf180fc79a22952d849f3))
 * (c) bump ([`c604ddf`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c604ddf956976745fb130e1f6ba64e5df25f75a6))
 * Git: Ignore copied CLI ([`2c8aa89`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2c8aa895a34eba3f03d8c7799c311d763bfbdd0d))
 * Update rabbitmq-components.mk ([`4762756`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4762756caed119553f47b892e598d5fe4f3933d4))
@@ -639,6 +645,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* fix topic name to remove "topic" prefix ([`74e8788`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/74e8788a64cb27f272f80df8bf507471596dae4a))
 * (c) bump ([`2af6f38`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2af6f38a5a3f3c51a8f830aab3bbc392a9929d5d))
 * Git: Ignore copied CLI ([`5377290`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5377290eb73bab9231c8bf5aa0f63ee5abb3bed2))
 * Update rabbitmq-components.mk ([`abbdd39`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/abbdd39a973e0c08792390f7ad900dd8587d110b))
@@ -1102,6 +1109,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_definitions: ditto for global parameters ([`b3c5fae8f`](https://github.com/rabbitmq/rabbitmq-server/commit/b3c5fae8fb12b5a194f7f6e652dbb03ebf520817))
+* rabbit_definitions: ditto for permissions ([`bbaa08a68`](https://github.com/rabbitmq/rabbitmq-server/commit/bbaa08a68ca99dd521d5c1b07643dc86bfa42b64))
+* rabbit_definitions:list_users/0: make key type match other similar fns ([`0989381bc`](https://github.com/rabbitmq/rabbitmq-server/commit/0989381bcd7e14b4b2feab755c12c3d25153fb63))
+* rabbit_feature_flags: Remove module part in local function calls ([`ca93da8f9`](https://github.com/rabbitmq/rabbitmq-server/commit/ca93da8f9124d1b433e2fba9c4f8312cf43e2481))
 * This feature flag log message should be a debug one ([`bc2fb1889`](https://github.com/rabbitmq/rabbitmq-server/commit/bc2fb1889c1ca98d51926d4ccee21d9dd1bad938))
 * rabbit_definitions: export more functions ([`066d6a0a9`](https://github.com/rabbitmq/rabbitmq-server/commit/066d6a0a94387f2a8e8e040403232989d2c9b7ad))
 * Chang proxy protocol error message to debug ([`dc8ec7e3e`](https://github.com/rabbitmq/rabbitmq-server/commit/dc8ec7e3e3def1616165423b324a470469c29a1c))
@@ -3688,6 +3699,7 @@ Commits since `v3.7.0`:
 * Update rabbitmq-components.mk ([`8ced6b7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8ced6b76e7b737682632d2b23b8720079f0a543d))
 * Update rabbitmq-components.mk ([`5a31557`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5a31557def281b344959e3f0212b4a4f5d6983c3))
 * Update rabbitmq-components.mk ([`3711b41`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3711b41e06e28ca4f9cc303076caacd667937a53))
+* URL Cleanup ([`b6a890c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b6a890c0b7a988b25394c3730a59782dc356b67b))
 * Use HTTP in this test, references 9591e227e45e8c98b60e770af1d0bcc16b391414 ([`4247f55`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4247f5598e00ed87988bfe8c05a415f0aab716b4))
 * URL Cleanup ([`9591e22`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9591e227e45e8c98b60e770af1d0bcc16b391414))
 * Travis: use Erlang 21.3, Elixir 1.8.1 ([`eb2f558`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/eb2f558c68c2f937170addc619dc4cb4151a5d8d))
@@ -3733,6 +3745,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Log missing handle.exe warnings as such, closes #90 ([`5000781`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/500078123d34f0004fbbf180fc79a22952d849f3))
 * (c) bump ([`c604ddf`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c604ddf956976745fb130e1f6ba64e5df25f75a6))
 * Git: Ignore copied CLI ([`2c8aa89`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2c8aa895a34eba3f03d8c7799c311d763bfbdd0d))
 * Update rabbitmq-components.mk ([`4762756`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4762756caed119553f47b892e598d5fe4f3933d4))
@@ -4640,6 +4653,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* fix topic name to remove "topic" prefix ([`74e8788`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/74e8788a64cb27f272f80df8bf507471596dae4a))
 * (c) bump ([`2af6f38`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2af6f38a5a3f3c51a8f830aab3bbc392a9929d5d))
 * Git: Ignore copied CLI ([`5377290`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5377290eb73bab9231c8bf5aa0f63ee5abb3bed2))
 * Update rabbitmq-components.mk ([`abbdd39`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/abbdd39a973e0c08792390f7ad900dd8587d110b))
