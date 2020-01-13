@@ -31,6 +31,12 @@ Commits since `v3.7.24-beta.1`:
 * Revert "Merge pull request #42 from rabbitmq/rabbitmq-management-760" ([`6387535`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/63875357abf430c12a0364a20bd6a0e84bb7338a))
 * Merge pull request #42 from rabbitmq/rabbitmq-management-760 ([`64fb5e5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/64fb5e53ffc8aaa89f2d1b5aa3fc1176a5ec26dc))
 
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.7.24-beta.1`:
+
+* Log missing handle.exe warnings as such, closes #90 ([`d849756`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d849756ca3e124a9cdb7c8b2e60d5bf8259bc82c))
+
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
 Commits since `v3.7.24-beta.1`:
@@ -229,6 +235,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Log missing handle.exe warnings as such, closes #90 ([`d849756`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d849756ca3e124a9cdb7c8b2e60d5bf8259bc82c))
 * Git: Sync .gitignore from master ([`449cad5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/449cad5ffac40ed80e4649ded606e24db7cb84b6))
 * Update rabbitmq-components.mk ([`b9f4fc8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b9f4fc8ec3d097f8576f7882596970fb4f4e1e04))
 
