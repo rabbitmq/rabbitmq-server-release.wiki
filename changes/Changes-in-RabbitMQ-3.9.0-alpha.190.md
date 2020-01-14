@@ -4,6 +4,9 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Sort feature_flags/federation log categories alphabetically ([`528b07c`](https://github.com/rabbitmq/rabbitmq-common/commit/528b07c46822e9d70779c9fcf2602ff10ba5780c))
+* Add `rabbit_log_feature_flags` log category ([`9a5a080`](https://github.com/rabbitmq/rabbitmq-common/commit/9a5a0808be7166451f567b23711f4c7a08848ee2))
+* rabbit_misc: Add `rabbitmq_related_module_attributes/0` ([`28a33e7`](https://github.com/rabbitmq/rabbitmq-common/commit/28a33e78b67a066d1e227cf9dc11b2ba5385dd1d))
 * (c) bump ([`47ac957`](https://github.com/rabbitmq/rabbitmq-common/commit/47ac957f839529f3a5f9c75499926c54e062a2ec))
 * rabbit_writer state: gc_threshold => writer_gc_threshold, references #343 ([`0c42ea8`](https://github.com/rabbitmq/rabbitmq-common/commit/0c42ea81ea88c193f099082b088848fdd9e132f7))
 * Bump default GC threshold to the same 1GB ([`102b57f`](https://github.com/rabbitmq/rabbitmq-common/commit/102b57f7536903f6d5a85432da3a021f491517e4))
@@ -42,6 +45,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_feature_flags: Lookup feature flags in RabbitMQ-related applications only ([`e4fdc7d6c`](https://github.com/rabbitmq/rabbitmq-server/commit/e4fdc7d6c657752b6e0df8f73d4c14159c292065))
+* rabbit_prelaunch_early_logging: Setup all categories early ([`decd38634`](https://github.com/rabbitmq/rabbitmq-server/commit/decd38634bc993ee5325ec4d9683c01c7e114f82))
+* rabbit_feature_flags: Use new `feature_flags` log category ([`672ce6034`](https://github.com/rabbitmq/rabbitmq-server/commit/672ce60348b6d766a8f071f5573a3385bc7dfa61))
+* unit_log_config_SUITE: Take new `feature_flags` category into account ([`5d32f7edc`](https://github.com/rabbitmq/rabbitmq-server/commit/5d32f7edc9afbc0f397e37b25e482071cee00c70))
+* Make autoheal state transition timeout configurable ([`8ff98742d`](https://github.com/rabbitmq/rabbitmq-server/commit/8ff98742d0d8ed5b64233d1bb9cf63b5a0c0d0e4))
+* Autoheal: loser node may miss the "autoheal_safe_to_start" notification from the winner ([`791056b2d`](https://github.com/rabbitmq/rabbitmq-server/commit/791056b2d1f78cc0094f836ceb779fe6a2d00699))
 * rabbit_definitions: ditto for global parameters ([`b3c5fae8f`](https://github.com/rabbitmq/rabbitmq-server/commit/b3c5fae8fb12b5a194f7f6e652dbb03ebf520817))
 * rabbit_definitions: ditto for permissions ([`bbaa08a68`](https://github.com/rabbitmq/rabbitmq-server/commit/bbaa08a68ca99dd521d5c1b07643dc86bfa42b64))
 * rabbit_definitions:list_users/0: make key type match other similar fns ([`0989381bc`](https://github.com/rabbitmq/rabbitmq-server/commit/0989381bcd7e14b4b2feab755c12c3d25153fb63))
@@ -836,6 +845,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Sort feature_flags/federation log categories alphabetically ([`528b07c`](https://github.com/rabbitmq/rabbitmq-common/commit/528b07c46822e9d70779c9fcf2602ff10ba5780c))
+* Add `rabbit_log_feature_flags` log category ([`9a5a080`](https://github.com/rabbitmq/rabbitmq-common/commit/9a5a0808be7166451f567b23711f4c7a08848ee2))
+* rabbit_misc: Add `rabbitmq_related_module_attributes/0` ([`28a33e7`](https://github.com/rabbitmq/rabbitmq-common/commit/28a33e78b67a066d1e227cf9dc11b2ba5385dd1d))
 * (c) bump ([`47ac957`](https://github.com/rabbitmq/rabbitmq-common/commit/47ac957f839529f3a5f9c75499926c54e062a2ec))
 * rabbit_writer state: gc_threshold => writer_gc_threshold, references #343 ([`0c42ea8`](https://github.com/rabbitmq/rabbitmq-common/commit/0c42ea81ea88c193f099082b088848fdd9e132f7))
 * Bump default GC threshold to the same 1GB ([`102b57f`](https://github.com/rabbitmq/rabbitmq-common/commit/102b57f7536903f6d5a85432da3a021f491517e4))
@@ -1109,6 +1121,12 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_feature_flags: Lookup feature flags in RabbitMQ-related applications only ([`e4fdc7d6c`](https://github.com/rabbitmq/rabbitmq-server/commit/e4fdc7d6c657752b6e0df8f73d4c14159c292065))
+* rabbit_prelaunch_early_logging: Setup all categories early ([`decd38634`](https://github.com/rabbitmq/rabbitmq-server/commit/decd38634bc993ee5325ec4d9683c01c7e114f82))
+* rabbit_feature_flags: Use new `feature_flags` log category ([`672ce6034`](https://github.com/rabbitmq/rabbitmq-server/commit/672ce60348b6d766a8f071f5573a3385bc7dfa61))
+* unit_log_config_SUITE: Take new `feature_flags` category into account ([`5d32f7edc`](https://github.com/rabbitmq/rabbitmq-server/commit/5d32f7edc9afbc0f397e37b25e482071cee00c70))
+* Make autoheal state transition timeout configurable ([`8ff98742d`](https://github.com/rabbitmq/rabbitmq-server/commit/8ff98742d0d8ed5b64233d1bb9cf63b5a0c0d0e4))
+* Autoheal: loser node may miss the "autoheal_safe_to_start" notification from the winner ([`791056b2d`](https://github.com/rabbitmq/rabbitmq-server/commit/791056b2d1f78cc0094f836ceb779fe6a2d00699))
 * rabbit_definitions: ditto for global parameters ([`b3c5fae8f`](https://github.com/rabbitmq/rabbitmq-server/commit/b3c5fae8fb12b5a194f7f6e652dbb03ebf520817))
 * rabbit_definitions: ditto for permissions ([`bbaa08a68`](https://github.com/rabbitmq/rabbitmq-server/commit/bbaa08a68ca99dd521d5c1b07643dc86bfa42b64))
 * rabbit_definitions:list_users/0: make key type match other similar fns ([`0989381bc`](https://github.com/rabbitmq/rabbitmq-server/commit/0989381bcd7e14b4b2feab755c12c3d25153fb63))
