@@ -11,6 +11,7 @@ Commits since `v3.8.3-beta.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* Merge pull request #2209 from rabbitmq/tomyouyou-tomyouyou-autoheal-l ([`715c65bdf`](https://github.com/rabbitmq/rabbitmq-server/commit/715c65bdfcd0b3ab86ab205acc90bf6ac6e32b07))
 * rabbit_definitions: ditto for global parameters ([`007fc9d90`](https://github.com/rabbitmq/rabbitmq-server/commit/007fc9d90e9d82e7afe37a8a2e37a8f4e0d73c0c))
 * rabbit_definitions: ditto for permissions ([`f4b434618`](https://github.com/rabbitmq/rabbitmq-server/commit/f4b434618206a09c0addf180ee3a2e6c83743207))
 * rabbit_definitions:list_users/0: make key type match other similar fns ([`e162d6dfd`](https://github.com/rabbitmq/rabbitmq-server/commit/e162d6dfdd269ea8fef24ac0fd3663902855a31a))
@@ -284,6 +285,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #2209 from rabbitmq/tomyouyou-tomyouyou-autoheal-l ([`715c65bdf`](https://github.com/rabbitmq/rabbitmq-server/commit/715c65bdfcd0b3ab86ab205acc90bf6ac6e32b07))
 * rabbit_definitions: ditto for global parameters ([`007fc9d90`](https://github.com/rabbitmq/rabbitmq-server/commit/007fc9d90e9d82e7afe37a8a2e37a8f4e0d73c0c))
 * rabbit_definitions: ditto for permissions ([`f4b434618`](https://github.com/rabbitmq/rabbitmq-server/commit/f4b434618206a09c0addf180ee3a2e6c83743207))
 * rabbit_definitions:list_users/0: make key type match other similar fns ([`e162d6dfd`](https://github.com/rabbitmq/rabbitmq-server/commit/e162d6dfdd269ea8fef24ac0fd3663902855a31a))
