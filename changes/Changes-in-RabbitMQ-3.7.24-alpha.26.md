@@ -4,6 +4,7 @@
 
 Commits since `v3.7.24-beta.1`:
 
+* Merge pull request #2209 from rabbitmq/tomyouyou-tomyouyou-autoheal-l ([`b55db118b`](https://github.com/rabbitmq/rabbitmq-server/commit/b55db118b67ca3428302c1351bd3424941f209d8))
 * Drive-by change: correct a typo ([`3b2c600d2`](https://github.com/rabbitmq/rabbitmq-server/commit/3b2c600d2baaae6e2184a3e7454ba1faab286b13))
 * rabbit_feature_flags: Remove module part in local function calls ([`5fb67e353`](https://github.com/rabbitmq/rabbitmq-server/commit/5fb67e35392a3d38036dde185da509f5054e9124))
 * This feature flag log message should be a debug one ([`84305ace6`](https://github.com/rabbitmq/rabbitmq-server/commit/84305ace6ffbe2bae497fa10ab58cd7d1c935d33))
@@ -74,6 +75,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Merge pull request #2209 from rabbitmq/tomyouyou-tomyouyou-autoheal-l ([`b55db118b`](https://github.com/rabbitmq/rabbitmq-server/commit/b55db118b67ca3428302c1351bd3424941f209d8))
 * Drive-by change: correct a typo ([`3b2c600d2`](https://github.com/rabbitmq/rabbitmq-server/commit/3b2c600d2baaae6e2184a3e7454ba1faab286b13))
 * rabbit_feature_flags: Remove module part in local function calls ([`5fb67e353`](https://github.com/rabbitmq/rabbitmq-server/commit/5fb67e35392a3d38036dde185da509f5054e9124))
 * This feature flag log message should be a debug one ([`84305ace6`](https://github.com/rabbitmq/rabbitmq-server/commit/84305ace6ffbe2bae497fa10ab58cd7d1c935d33))
