@@ -36,6 +36,7 @@ Commits since `v3.7.24-beta.1`:
 
 Commits since `v3.7.24-beta.1`:
 
+* Merge pull request #91 from rabbitmq/rabbitmq-management-agent-90-reduce-log-spam ([`88bce2b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/88bce2b3d4216c2c4db6d8ae914411f24768c659))
 * Log missing handle.exe warnings as such, closes #90 ([`d849756`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d849756ca3e124a9cdb7c8b2e60d5bf8259bc82c))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
@@ -237,6 +238,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Merge pull request #91 from rabbitmq/rabbitmq-management-agent-90-reduce-log-spam ([`88bce2b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/88bce2b3d4216c2c4db6d8ae914411f24768c659))
 * Log missing handle.exe warnings as such, closes #90 ([`d849756`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d849756ca3e124a9cdb7c8b2e60d5bf8259bc82c))
 * Git: Sync .gitignore from master ([`449cad5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/449cad5ffac40ed80e4649ded606e24db7cb84b6))
 * Update rabbitmq-components.mk ([`b9f4fc8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b9f4fc8ec3d097f8576f7882596970fb4f4e1e04))
