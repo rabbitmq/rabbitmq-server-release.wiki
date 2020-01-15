@@ -485,6 +485,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Store last error log in state ([`32be7cd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/32be7cd857d2567e674441450b27ac3f3ebb1469))
 * Log missing handle.exe warnings as such, closes #90 ([`5000781`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/500078123d34f0004fbbf180fc79a22952d849f3))
 * (c) bump ([`c604ddf`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c604ddf956976745fb130e1f6ba64e5df25f75a6))
 * Git: Ignore copied CLI ([`2c8aa89`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2c8aa895a34eba3f03d8c7799c311d763bfbdd0d))
@@ -3763,6 +3764,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Store last error log in state ([`32be7cd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/32be7cd857d2567e674441450b27ac3f3ebb1469))
 * Log missing handle.exe warnings as such, closes #90 ([`5000781`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/500078123d34f0004fbbf180fc79a22952d849f3))
 * (c) bump ([`c604ddf`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c604ddf956976745fb130e1f6ba64e5df25f75a6))
 * Git: Ignore copied CLI ([`2c8aa89`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2c8aa895a34eba3f03d8c7799c311d763bfbdd0d))
