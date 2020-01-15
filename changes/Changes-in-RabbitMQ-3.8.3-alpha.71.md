@@ -148,6 +148,7 @@ Commits since `v3.8.3-beta.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* Merge pull request #91 from rabbitmq/rabbitmq-management-agent-90-reduce-log-spam ([`c729f04`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c729f0404c0e1ed0f534b2ec35f11e00e0f2910e))
 * Log missing handle.exe warnings as such, closes #90 ([`64cccd7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/64cccd7a74e81b9fc733e37006a70ede17d834c6))
 * (c) bump ([`6809698`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/68096988fc8a77d6598184e278bd1f255ed83ac8))
 
@@ -484,6 +485,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #91 from rabbitmq/rabbitmq-management-agent-90-reduce-log-spam ([`c729f04`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c729f0404c0e1ed0f534b2ec35f11e00e0f2910e))
 * Log missing handle.exe warnings as such, closes #90 ([`64cccd7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/64cccd7a74e81b9fc733e37006a70ede17d834c6))
 * (c) bump ([`6809698`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/68096988fc8a77d6598184e278bd1f255ed83ac8))
 * Git: Sync .gitignore from master ([`20183d7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/20183d77f35c09cf3e80cb0807ba555b69d293a6))
