@@ -45,6 +45,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Filter policies that cannot be applied to quorum queues ([`f3b27c75a`](https://github.com/rabbitmq/rabbitmq-server/commit/f3b27c75a50bc1357f6eec7f8b1359083e9c51ad))
 * rabbit_feature_flags: Lookup feature flags in RabbitMQ-related applications only ([`e4fdc7d6c`](https://github.com/rabbitmq/rabbitmq-server/commit/e4fdc7d6c657752b6e0df8f73d4c14159c292065))
 * rabbit_prelaunch_early_logging: Setup all categories early ([`decd38634`](https://github.com/rabbitmq/rabbitmq-server/commit/decd38634bc993ee5325ec4d9683c01c7e114f82))
 * rabbit_feature_flags: Use new `feature_flags` log category ([`672ce6034`](https://github.com/rabbitmq/rabbitmq-server/commit/672ce60348b6d766a8f071f5573a3385bc7dfa61))
@@ -302,6 +303,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Use {pem, <<PEM>>} style configuration for asymmetric keys sample ([`3deaf92`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3deaf92f4fe74563f13a7be2822c44b0fb70a25a))
 * (c) bump ([`61f3f93`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/61f3f93e1bbe8f171ff72d419af8835ed08976af))
 * Git: Ignore copied CLI ([`9a9a642`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9a9a6423bb81d6e0b78d3da80184198634c54795))
 * Update rabbitmq-components.mk ([`a054ac0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a054ac089a75bb13d3cb44d7f790f80e76cd5301))
@@ -538,6 +540,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Fix QQ PerfTest instance name in Prometheus config ([`5ffff2c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5ffff2cef03007ff6c3dfaddfe6f9feafd8ea9f7))
 * Use $(JQ) instead of jq to reference the cli ([`57ab22c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57ab22c99f846d3fa171e9de7eae4fa07b5d2acf))
 * Convert raft_entry_commit_latency to seconds & be explicit about unit ([`a363a92`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a363a92a59c4c43bf6d7f74e6ee32d71455d8215))
 * Update Docker image to latest dev ([`dd11738`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd11738547177c0d83e9099147e6ccb042e38ea9))
@@ -1122,6 +1125,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Filter policies that cannot be applied to quorum queues ([`f3b27c75a`](https://github.com/rabbitmq/rabbitmq-server/commit/f3b27c75a50bc1357f6eec7f8b1359083e9c51ad))
 * rabbit_feature_flags: Lookup feature flags in RabbitMQ-related applications only ([`e4fdc7d6c`](https://github.com/rabbitmq/rabbitmq-server/commit/e4fdc7d6c657752b6e0df8f73d4c14159c292065))
 * rabbit_prelaunch_early_logging: Setup all categories early ([`decd38634`](https://github.com/rabbitmq/rabbitmq-server/commit/decd38634bc993ee5325ec4d9683c01c7e114f82))
 * rabbit_feature_flags: Use new `feature_flags` log category ([`672ce6034`](https://github.com/rabbitmq/rabbitmq-server/commit/672ce60348b6d766a8f071f5573a3385bc7dfa61))
@@ -4239,6 +4243,7 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Fix QQ PerfTest instance name in Prometheus config ([`5ffff2c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5ffff2cef03007ff6c3dfaddfe6f9feafd8ea9f7))
 * Use $(JQ) instead of jq to reference the cli ([`57ab22c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57ab22c99f846d3fa171e9de7eae4fa07b5d2acf))
 * Convert raft_entry_commit_latency to seconds & be explicit about unit ([`a363a92`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a363a92a59c4c43bf6d7f74e6ee32d71455d8215))
 * Update Docker image to latest dev ([`dd11738`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd11738547177c0d83e9099147e6ccb042e38ea9))
