@@ -70,6 +70,7 @@ Commits since `v3.8.3-beta.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* Use {pem, <<PEM>>} style configuration for asymmetric keys sample ([`58de336`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/58de3362331e8783eb3452d7ac6d307a769d275c))
 * (c) bump ([`35cf27d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/35cf27da1a9b68dfd465ff250a295b56e443909e))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
@@ -370,6 +371,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Use {pem, <<PEM>>} style configuration for asymmetric keys sample ([`58de336`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/58de3362331e8783eb3452d7ac6d307a769d275c))
 * (c) bump ([`35cf27d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/35cf27da1a9b68dfd465ff250a295b56e443909e))
 * Git: Sync .gitignore from master ([`34ef697`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/34ef697b5449b58b95cb0d49e091c7309a2e6a3a))
 * Update rabbitmq-components.mk ([`ea3a6d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ea3a6d16074a9bfc741024cbe8f74a38880ee864))
