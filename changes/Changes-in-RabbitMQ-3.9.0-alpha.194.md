@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* include/rabbit.hrl: Plugins' dependencies are a list of atom() ([`537825c`](https://github.com/rabbitmq/rabbitmq-common/commit/537825c4c7637f922cb07f4c6f8f7f70dfdc2b3f))
 * Sort feature_flags/federation log categories alphabetically ([`528b07c`](https://github.com/rabbitmq/rabbitmq-common/commit/528b07c46822e9d70779c9fcf2602ff10ba5780c))
 * Add `rabbit_log_feature_flags` log category ([`9a5a080`](https://github.com/rabbitmq/rabbitmq-common/commit/9a5a0808be7166451f567b23711f4c7a08848ee2))
 * rabbit_misc: Add `rabbitmq_related_module_attributes/0` ([`28a33e7`](https://github.com/rabbitmq/rabbitmq-common/commit/28a33e78b67a066d1e227cf9dc11b2ba5385dd1d))
@@ -849,6 +850,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* include/rabbit.hrl: Plugins' dependencies are a list of atom() ([`537825c`](https://github.com/rabbitmq/rabbitmq-common/commit/537825c4c7637f922cb07f4c6f8f7f70dfdc2b3f))
 * Sort feature_flags/federation log categories alphabetically ([`528b07c`](https://github.com/rabbitmq/rabbitmq-common/commit/528b07c46822e9d70779c9fcf2602ff10ba5780c))
 * Add `rabbit_log_feature_flags` log category ([`9a5a080`](https://github.com/rabbitmq/rabbitmq-common/commit/9a5a0808be7166451f567b23711f4c7a08848ee2))
 * rabbit_misc: Add `rabbitmq_related_module_attributes/0` ([`28a33e7`](https://github.com/rabbitmq/rabbitmq-common/commit/28a33e78b67a066d1e227cf9dc11b2ba5385dd1d))
