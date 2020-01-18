@@ -46,6 +46,11 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* quorum_queue_SUITE: Remove an unused variable ([`d8f94900f`](https://github.com/rabbitmq/rabbitmq-server/commit/d8f94900f087d7a381280bc46084ee859d4cd5ed))
+* unit_SUITE: Declare test plugins' dependencies ([`f1b1a1ad8`](https://github.com/rabbitmq/rabbitmq-server/commit/f1b1a1ad87a7f4ed6639c0d200fcf3d52a129dd6))
+* Revert "unit_SUITE: Fix test plugin's dependencies" ([`895fb699a`](https://github.com/rabbitmq/rabbitmq-server/commit/895fb699a2dfd534aba810cf07a03f33bbb9e1cd))
+* unit_SUITE: Fix test plugin's dependencies ([`3cf8b6384`](https://github.com/rabbitmq/rabbitmq-server/commit/3cf8b6384a9986e227dac3552f1b4208731ed84a))
+* rabbit_plugins: Filter non-plugins out ([`b07cf2ddb`](https://github.com/rabbitmq/rabbitmq-server/commit/b07cf2ddbfcfa3543c9cc98ecac07e2cac0fe351))
 * Filter policies that cannot be applied to quorum queues ([`f3b27c75a`](https://github.com/rabbitmq/rabbitmq-server/commit/f3b27c75a50bc1357f6eec7f8b1359083e9c51ad))
 * rabbit_feature_flags: Lookup feature flags in RabbitMQ-related applications only ([`e4fdc7d6c`](https://github.com/rabbitmq/rabbitmq-server/commit/e4fdc7d6c657752b6e0df8f73d4c14159c292065))
 * rabbit_prelaunch_early_logging: Setup all categories early ([`decd38634`](https://github.com/rabbitmq/rabbitmq-server/commit/decd38634bc993ee5325ec4d9683c01c7e114f82))
@@ -1127,6 +1132,11 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* quorum_queue_SUITE: Remove an unused variable ([`d8f94900f`](https://github.com/rabbitmq/rabbitmq-server/commit/d8f94900f087d7a381280bc46084ee859d4cd5ed))
+* unit_SUITE: Declare test plugins' dependencies ([`f1b1a1ad8`](https://github.com/rabbitmq/rabbitmq-server/commit/f1b1a1ad87a7f4ed6639c0d200fcf3d52a129dd6))
+* Revert "unit_SUITE: Fix test plugin's dependencies" ([`895fb699a`](https://github.com/rabbitmq/rabbitmq-server/commit/895fb699a2dfd534aba810cf07a03f33bbb9e1cd))
+* unit_SUITE: Fix test plugin's dependencies ([`3cf8b6384`](https://github.com/rabbitmq/rabbitmq-server/commit/3cf8b6384a9986e227dac3552f1b4208731ed84a))
+* rabbit_plugins: Filter non-plugins out ([`b07cf2ddb`](https://github.com/rabbitmq/rabbitmq-server/commit/b07cf2ddbfcfa3543c9cc98ecac07e2cac0fe351))
 * Filter policies that cannot be applied to quorum queues ([`f3b27c75a`](https://github.com/rabbitmq/rabbitmq-server/commit/f3b27c75a50bc1357f6eec7f8b1359083e9c51ad))
 * rabbit_feature_flags: Lookup feature flags in RabbitMQ-related applications only ([`e4fdc7d6c`](https://github.com/rabbitmq/rabbitmq-server/commit/e4fdc7d6c657752b6e0df8f73d4c14159c292065))
 * rabbit_prelaunch_early_logging: Setup all categories early ([`decd38634`](https://github.com/rabbitmq/rabbitmq-server/commit/decd38634bc993ee5325ec4d9683c01c7e114f82))
