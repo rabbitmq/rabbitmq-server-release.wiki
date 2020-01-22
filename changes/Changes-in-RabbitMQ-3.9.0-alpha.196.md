@@ -686,6 +686,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add GitHub templates, update CONTRIBUTING from rabbitmq-server ([`0d5e426`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0d5e42604ccd407ed8629351820e23d91449fb96))
 * (c) bump ([`7e7f2f7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7e7f2f703cdd4e9d7153c3790a48d33b0c41c323))
 * Git: Ignore copied CLI ([`28ce1ac`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/28ce1acc7d3c0588e2133c02081689317904f6a4))
 * Update rabbitmq-components.mk ([`442303d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/442303dda387d1c5dc089a55ca260897ba884ad5))
@@ -4837,6 +4838,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add GitHub templates, update CONTRIBUTING from rabbitmq-server ([`0d5e426`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0d5e42604ccd407ed8629351820e23d91449fb96))
 * (c) bump ([`7e7f2f7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7e7f2f703cdd4e9d7153c3790a48d33b0c41c323))
 * Git: Ignore copied CLI ([`28ce1ac`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/28ce1acc7d3c0588e2133c02081689317904f6a4))
 * Update rabbitmq-components.mk ([`442303d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/442303dda387d1c5dc089a55ca260897ba884ad5))
