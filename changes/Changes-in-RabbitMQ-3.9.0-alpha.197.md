@@ -46,11 +46,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Acting user not used in qq queue.delete with flags ([`9bd15aceb`](https://github.com/rabbitmq/rabbitmq-server/commit/9bd15aceb2ff34e8fde32a42a4b3daf935ba08fe))
 * quorum_queue_SUITE: Remove an unused variable ([`d8f94900f`](https://github.com/rabbitmq/rabbitmq-server/commit/d8f94900f087d7a381280bc46084ee859d4cd5ed))
 * unit_SUITE: Declare test plugins' dependencies ([`f1b1a1ad8`](https://github.com/rabbitmq/rabbitmq-server/commit/f1b1a1ad87a7f4ed6639c0d200fcf3d52a129dd6))
 * Revert "unit_SUITE: Fix test plugin's dependencies" ([`895fb699a`](https://github.com/rabbitmq/rabbitmq-server/commit/895fb699a2dfd534aba810cf07a03f33bbb9e1cd))
 * unit_SUITE: Fix test plugin's dependencies ([`3cf8b6384`](https://github.com/rabbitmq/rabbitmq-server/commit/3cf8b6384a9986e227dac3552f1b4208731ed84a))
 * rabbit_plugins: Filter non-plugins out ([`b07cf2ddb`](https://github.com/rabbitmq/rabbitmq-server/commit/b07cf2ddbfcfa3543c9cc98ecac07e2cac0fe351))
+* Unsupported if_empty and if_unused flags for delete quorum queues ([`6703f77b5`](https://github.com/rabbitmq/rabbitmq-server/commit/6703f77b5e6d0237f5cdd8feb01bd26b8c63b856))
 * Filter policies that cannot be applied to quorum queues ([`f3b27c75a`](https://github.com/rabbitmq/rabbitmq-server/commit/f3b27c75a50bc1357f6eec7f8b1359083e9c51ad))
 * rabbit_feature_flags: Lookup feature flags in RabbitMQ-related applications only ([`e4fdc7d6c`](https://github.com/rabbitmq/rabbitmq-server/commit/e4fdc7d6c657752b6e0df8f73d4c14159c292065))
 * rabbit_prelaunch_early_logging: Setup all categories early ([`decd38634`](https://github.com/rabbitmq/rabbitmq-server/commit/decd38634bc993ee5325ec4d9683c01c7e114f82))
@@ -509,6 +511,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Allow ;charset=utf-8 in content-type header ([`6754ddc5`](https://github.com/rabbitmq/rabbitmq-management/commit/6754ddc58260f962da2bb3adfdbed5580cf84543))
+* Always allow OPTIONS for /api/login ([`4141e491`](https://github.com/rabbitmq/rabbitmq-management/commit/4141e491c30aba685257ae19c14de3780d4ffbb1))
+* Add missing web module ([`b29a560c`](https://github.com/rabbitmq/rabbitmq-management/commit/b29a560c2c28a5a1a17d119a4e809a4121d2ebb4))
+* POST /login endpoint ([`cb01ee0d`](https://github.com/rabbitmq/rabbitmq-management/commit/cb01ee0dedee457696adc63470161dd66f44d3c5))
 * (c) bump ([`fba013b9`](https://github.com/rabbitmq/rabbitmq-management/commit/fba013b99807a6be086a4fc3be670d3770010fbb))
 * Drive by change: reduce cyclomatic complexity highlighted by linter ([`b08c48de`](https://github.com/rabbitmq/rabbitmq-management/commit/b08c48de7a0b8632f7119fada7b9e0a9820c46cc))
 * Drive by change: address a couple of linter warnings ([`e4597cba`](https://github.com/rabbitmq/rabbitmq-management/commit/e4597cbaed2bae840695ecde7528affff2827499))
@@ -1133,11 +1139,13 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Acting user not used in qq queue.delete with flags ([`9bd15aceb`](https://github.com/rabbitmq/rabbitmq-server/commit/9bd15aceb2ff34e8fde32a42a4b3daf935ba08fe))
 * quorum_queue_SUITE: Remove an unused variable ([`d8f94900f`](https://github.com/rabbitmq/rabbitmq-server/commit/d8f94900f087d7a381280bc46084ee859d4cd5ed))
 * unit_SUITE: Declare test plugins' dependencies ([`f1b1a1ad8`](https://github.com/rabbitmq/rabbitmq-server/commit/f1b1a1ad87a7f4ed6639c0d200fcf3d52a129dd6))
 * Revert "unit_SUITE: Fix test plugin's dependencies" ([`895fb699a`](https://github.com/rabbitmq/rabbitmq-server/commit/895fb699a2dfd534aba810cf07a03f33bbb9e1cd))
 * unit_SUITE: Fix test plugin's dependencies ([`3cf8b6384`](https://github.com/rabbitmq/rabbitmq-server/commit/3cf8b6384a9986e227dac3552f1b4208731ed84a))
 * rabbit_plugins: Filter non-plugins out ([`b07cf2ddb`](https://github.com/rabbitmq/rabbitmq-server/commit/b07cf2ddbfcfa3543c9cc98ecac07e2cac0fe351))
+* Unsupported if_empty and if_unused flags for delete quorum queues ([`6703f77b5`](https://github.com/rabbitmq/rabbitmq-server/commit/6703f77b5e6d0237f5cdd8feb01bd26b8c63b856))
 * Filter policies that cannot be applied to quorum queues ([`f3b27c75a`](https://github.com/rabbitmq/rabbitmq-server/commit/f3b27c75a50bc1357f6eec7f8b1359083e9c51ad))
 * rabbit_feature_flags: Lookup feature flags in RabbitMQ-related applications only ([`e4fdc7d6c`](https://github.com/rabbitmq/rabbitmq-server/commit/e4fdc7d6c657752b6e0df8f73d4c14159c292065))
 * rabbit_prelaunch_early_logging: Setup all categories early ([`decd38634`](https://github.com/rabbitmq/rabbitmq-server/commit/decd38634bc993ee5325ec4d9683c01c7e114f82))
@@ -3891,6 +3899,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Allow ;charset=utf-8 in content-type header ([`6754ddc5`](https://github.com/rabbitmq/rabbitmq-management/commit/6754ddc58260f962da2bb3adfdbed5580cf84543))
+* Always allow OPTIONS for /api/login ([`4141e491`](https://github.com/rabbitmq/rabbitmq-management/commit/4141e491c30aba685257ae19c14de3780d4ffbb1))
+* Add missing web module ([`b29a560c`](https://github.com/rabbitmq/rabbitmq-management/commit/b29a560c2c28a5a1a17d119a4e809a4121d2ebb4))
+* POST /login endpoint ([`cb01ee0d`](https://github.com/rabbitmq/rabbitmq-management/commit/cb01ee0dedee457696adc63470161dd66f44d3c5))
 * (c) bump ([`fba013b9`](https://github.com/rabbitmq/rabbitmq-management/commit/fba013b99807a6be086a4fc3be670d3770010fbb))
 * Drive by change: reduce cyclomatic complexity highlighted by linter ([`b08c48de`](https://github.com/rabbitmq/rabbitmq-management/commit/b08c48de7a0b8632f7119fada7b9e0a9820c46cc))
 * Drive by change: address a couple of linter warnings ([`e4597cba`](https://github.com/rabbitmq/rabbitmq-management/commit/e4597cbaed2bae840695ecde7528affff2827499))
