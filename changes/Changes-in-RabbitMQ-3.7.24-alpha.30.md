@@ -4,6 +4,10 @@
 
 Commits since `v3.7.24-beta.1`:
 
+* fix decrypt_start_app_wrong_passphrase in unit_SUITE ([`f993dd2f8`](https://github.com/rabbitmq/rabbitmq-server/commit/f993dd2f8a1aceb7a674b573ed9ced34ada5b579))
+* unit_SUITE: Declare test plugins' dependencies ([`d5a57bdfe`](https://github.com/rabbitmq/rabbitmq-server/commit/d5a57bdfebe167e64931998faea058d484ebd5c2))
+* unit_SUITE: Fix test plugin's dependencies ([`8267eb498`](https://github.com/rabbitmq/rabbitmq-server/commit/8267eb49867691b55d467129ed9bc055571e6bdf))
+* rabbit_plugins: Filter non-plugins out ([`d6746af0e`](https://github.com/rabbitmq/rabbitmq-server/commit/d6746af0ea025878b34612a28a4268b773091391))
 * Merge pull request #2209 from rabbitmq/tomyouyou-tomyouyou-autoheal-l ([`b55db118b`](https://github.com/rabbitmq/rabbitmq-server/commit/b55db118b67ca3428302c1351bd3424941f209d8))
 * Drive-by change: correct a typo ([`3b2c600d2`](https://github.com/rabbitmq/rabbitmq-server/commit/3b2c600d2baaae6e2184a3e7454ba1faab286b13))
 * rabbit_feature_flags: Remove module part in local function calls ([`5fb67e353`](https://github.com/rabbitmq/rabbitmq-server/commit/5fb67e35392a3d38036dde185da509f5054e9124))
@@ -38,6 +42,14 @@ Commits since `v3.7.24-beta.1`:
 
 * Merge pull request #91 from rabbitmq/rabbitmq-management-agent-90-reduce-log-spam ([`88bce2b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/88bce2b3d4216c2c4db6d8ae914411f24768c659))
 * Log missing handle.exe warnings as such, closes #90 ([`d849756`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d849756ca3e124a9cdb7c8b2e60d5bf8259bc82c))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.24-beta.1`:
+
+* Allow ;charset=utf-8 in content-type header ([`1d338c6c`](https://github.com/rabbitmq/rabbitmq-management/commit/1d338c6c725f2ed59a7e907c50ff9de7469278b8))
+* Always allow OPTIONS for /api/login ([`b305eb9f`](https://github.com/rabbitmq/rabbitmq-management/commit/b305eb9f7a9a7180518afac4548e42d4aa32fbda))
+* Merge pull request #765 from rabbitmq/post-login-endpoint ([`ceb84cd6`](https://github.com/rabbitmq/rabbitmq-management/commit/ceb84cd618a347d2c6423525df0ab379a087345b))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
@@ -76,6 +88,10 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* fix decrypt_start_app_wrong_passphrase in unit_SUITE ([`f993dd2f8`](https://github.com/rabbitmq/rabbitmq-server/commit/f993dd2f8a1aceb7a674b573ed9ced34ada5b579))
+* unit_SUITE: Declare test plugins' dependencies ([`d5a57bdfe`](https://github.com/rabbitmq/rabbitmq-server/commit/d5a57bdfebe167e64931998faea058d484ebd5c2))
+* unit_SUITE: Fix test plugin's dependencies ([`8267eb498`](https://github.com/rabbitmq/rabbitmq-server/commit/8267eb49867691b55d467129ed9bc055571e6bdf))
+* rabbit_plugins: Filter non-plugins out ([`d6746af0e`](https://github.com/rabbitmq/rabbitmq-server/commit/d6746af0ea025878b34612a28a4268b773091391))
 * Merge pull request #2209 from rabbitmq/tomyouyou-tomyouyou-autoheal-l ([`b55db118b`](https://github.com/rabbitmq/rabbitmq-server/commit/b55db118b67ca3428302c1351bd3424941f209d8))
 * Drive-by change: correct a typo ([`3b2c600d2`](https://github.com/rabbitmq/rabbitmq-server/commit/3b2c600d2baaae6e2184a3e7454ba1faab286b13))
 * rabbit_feature_flags: Remove module part in local function calls ([`5fb67e353`](https://github.com/rabbitmq/rabbitmq-server/commit/5fb67e35392a3d38036dde185da509f5054e9124))
@@ -247,6 +263,9 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Allow ;charset=utf-8 in content-type header ([`1d338c6c`](https://github.com/rabbitmq/rabbitmq-management/commit/1d338c6c725f2ed59a7e907c50ff9de7469278b8))
+* Always allow OPTIONS for /api/login ([`b305eb9f`](https://github.com/rabbitmq/rabbitmq-management/commit/b305eb9f7a9a7180518afac4548e42d4aa32fbda))
+* Merge pull request #765 from rabbitmq/post-login-endpoint ([`ceb84cd6`](https://github.com/rabbitmq/rabbitmq-management/commit/ceb84cd618a347d2c6423525df0ab379a087345b))
 * Git: Sync .gitignore from master ([`dd5b6579`](https://github.com/rabbitmq/rabbitmq-management/commit/dd5b657952d67efe65a22d37da1c956e64240993))
 * Update rabbitmq-components.mk ([`e5c6c624`](https://github.com/rabbitmq/rabbitmq-management/commit/e5c6c624b63a3169aa6667065b4e0a0e01b9f975))
 
