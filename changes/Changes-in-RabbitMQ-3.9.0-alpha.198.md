@@ -46,6 +46,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Makefile: Expand the list of slow testsuites ([`dd8262646`](https://github.com/rabbitmq/rabbitmq-server/commit/dd8262646d208e394844e26edbc1fec47949129d))
+* Handle timeout error on the rebalance function ([`96830f0b8`](https://github.com/rabbitmq/rabbitmq-server/commit/96830f0b84c6c6c29d4ac5013329b8725518a534))
 * Acting user not used in qq queue.delete with flags ([`9bd15aceb`](https://github.com/rabbitmq/rabbitmq-server/commit/9bd15aceb2ff34e8fde32a42a4b3daf935ba08fe))
 * quorum_queue_SUITE: Remove an unused variable ([`d8f94900f`](https://github.com/rabbitmq/rabbitmq-server/commit/d8f94900f087d7a381280bc46084ee859d4cd5ed))
 * unit_SUITE: Declare test plugins' dependencies ([`f1b1a1ad8`](https://github.com/rabbitmq/rabbitmq-server/commit/f1b1a1ad87a7f4ed6639c0d200fcf3d52a129dd6))
@@ -1139,6 +1141,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Makefile: Expand the list of slow testsuites ([`dd8262646`](https://github.com/rabbitmq/rabbitmq-server/commit/dd8262646d208e394844e26edbc1fec47949129d))
+* Handle timeout error on the rebalance function ([`96830f0b8`](https://github.com/rabbitmq/rabbitmq-server/commit/96830f0b84c6c6c29d4ac5013329b8725518a534))
 * Acting user not used in qq queue.delete with flags ([`9bd15aceb`](https://github.com/rabbitmq/rabbitmq-server/commit/9bd15aceb2ff34e8fde32a42a4b3daf935ba08fe))
 * quorum_queue_SUITE: Remove an unused variable ([`d8f94900f`](https://github.com/rabbitmq/rabbitmq-server/commit/d8f94900f087d7a381280bc46084ee859d4cd5ed))
 * unit_SUITE: Declare test plugins' dependencies ([`f1b1a1ad8`](https://github.com/rabbitmq/rabbitmq-server/commit/f1b1a1ad87a7f4ed6639c0d200fcf3d52a129dd6))
