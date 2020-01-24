@@ -11,6 +11,13 @@ Commits since `v3.8.3-beta.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* fix decrypt_start_app_wrong_passphrase in unit_SUITE ([`45406a59f`](https://github.com/rabbitmq/rabbitmq-server/commit/45406a59fbca0cec0fdc41fe497f5f2463666fe9))
+* unit_SUITE: Declare test plugins' dependencies ([`7295cf9c4`](https://github.com/rabbitmq/rabbitmq-server/commit/7295cf9c41fb514b5de3dcf9a1afa432d65831af))
+* unit_SUITE: Fix test plugin's dependencies ([`705dccfcc`](https://github.com/rabbitmq/rabbitmq-server/commit/705dccfcc4f4ac6fcfe51335e83f71b19de69734))
+* rabbit_plugins: Filter non-plugins out ([`c4352f42f`](https://github.com/rabbitmq/rabbitmq-server/commit/c4352f42f8fa62d4593f958c050f6cbee9f6154e))
+* Merge pull request #2218 from Gsantomaggio/rabbitmq_server_2214 ([`1a58f8abf`](https://github.com/rabbitmq/rabbitmq-server/commit/1a58f8abfaa535a1e2863ec63506d2e30c451095))
+* Acting user not used in qq queue.delete with flags ([`13c146331`](https://github.com/rabbitmq/rabbitmq-server/commit/13c146331d2067c6afe03693e5ccf8d3efc8a90e))
+* Unsupported if_empty and if_unused flags for delete quorum queues ([`1e22fbd3d`](https://github.com/rabbitmq/rabbitmq-server/commit/1e22fbd3d6fdb215fb6e01cebda0efa84e559556))
 * Merge pull request #2210 from rabbitmq/filter-applicable-policies ([`e3ae38650`](https://github.com/rabbitmq/rabbitmq-server/commit/e3ae38650754a4b1fe9ca3c932913ffe472e202c))
 * Merge pull request #2209 from rabbitmq/tomyouyou-tomyouyou-autoheal-l ([`715c65bdf`](https://github.com/rabbitmq/rabbitmq-server/commit/715c65bdfcd0b3ab86ab205acc90bf6ac6e32b07))
 * rabbit_definitions: ditto for global parameters ([`007fc9d90`](https://github.com/rabbitmq/rabbitmq-server/commit/007fc9d90e9d82e7afe37a8a2e37a8f4e0d73c0c))
@@ -158,6 +165,9 @@ Commits since `v3.8.3-beta.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* Allow ;charset=utf-8 in content-type header ([`614bb35f`](https://github.com/rabbitmq/rabbitmq-management/commit/614bb35f08e334bb72569b460ad07251e2d9e213))
+* Always allow OPTIONS for /api/login ([`6f564387`](https://github.com/rabbitmq/rabbitmq-management/commit/6f564387724c8d8abe9962dba871be0191e70325))
+* Merge pull request #765 from rabbitmq/post-login-endpoint ([`b0c20424`](https://github.com/rabbitmq/rabbitmq-management/commit/b0c204243cae268f4641ca43d50ca0d46558ddbc))
 * (c) bump ([`812b3947`](https://github.com/rabbitmq/rabbitmq-management/commit/812b3947c8a188a8945c84ee9a9fc667eed7df4e))
 * Merge pull request #762 from rabbitmq/rabbitmq-management-761 ([`60f0d28f`](https://github.com/rabbitmq/rabbitmq-management/commit/60f0d28fb2de42ab9184b1116f02f2615771d363))
 
@@ -288,6 +298,13 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* fix decrypt_start_app_wrong_passphrase in unit_SUITE ([`45406a59f`](https://github.com/rabbitmq/rabbitmq-server/commit/45406a59fbca0cec0fdc41fe497f5f2463666fe9))
+* unit_SUITE: Declare test plugins' dependencies ([`7295cf9c4`](https://github.com/rabbitmq/rabbitmq-server/commit/7295cf9c41fb514b5de3dcf9a1afa432d65831af))
+* unit_SUITE: Fix test plugin's dependencies ([`705dccfcc`](https://github.com/rabbitmq/rabbitmq-server/commit/705dccfcc4f4ac6fcfe51335e83f71b19de69734))
+* rabbit_plugins: Filter non-plugins out ([`c4352f42f`](https://github.com/rabbitmq/rabbitmq-server/commit/c4352f42f8fa62d4593f958c050f6cbee9f6154e))
+* Merge pull request #2218 from Gsantomaggio/rabbitmq_server_2214 ([`1a58f8abf`](https://github.com/rabbitmq/rabbitmq-server/commit/1a58f8abfaa535a1e2863ec63506d2e30c451095))
+* Acting user not used in qq queue.delete with flags ([`13c146331`](https://github.com/rabbitmq/rabbitmq-server/commit/13c146331d2067c6afe03693e5ccf8d3efc8a90e))
+* Unsupported if_empty and if_unused flags for delete quorum queues ([`1e22fbd3d`](https://github.com/rabbitmq/rabbitmq-server/commit/1e22fbd3d6fdb215fb6e01cebda0efa84e559556))
 * Merge pull request #2210 from rabbitmq/filter-applicable-policies ([`e3ae38650`](https://github.com/rabbitmq/rabbitmq-server/commit/e3ae38650754a4b1fe9ca3c932913ffe472e202c))
 * Merge pull request #2209 from rabbitmq/tomyouyou-tomyouyou-autoheal-l ([`715c65bdf`](https://github.com/rabbitmq/rabbitmq-server/commit/715c65bdfcd0b3ab86ab205acc90bf6ac6e32b07))
 * rabbit_definitions: ditto for global parameters ([`007fc9d90`](https://github.com/rabbitmq/rabbitmq-server/commit/007fc9d90e9d82e7afe37a8a2e37a8f4e0d73c0c))
@@ -499,6 +516,9 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Allow ;charset=utf-8 in content-type header ([`614bb35f`](https://github.com/rabbitmq/rabbitmq-management/commit/614bb35f08e334bb72569b460ad07251e2d9e213))
+* Always allow OPTIONS for /api/login ([`6f564387`](https://github.com/rabbitmq/rabbitmq-management/commit/6f564387724c8d8abe9962dba871be0191e70325))
+* Merge pull request #765 from rabbitmq/post-login-endpoint ([`b0c20424`](https://github.com/rabbitmq/rabbitmq-management/commit/b0c204243cae268f4641ca43d50ca0d46558ddbc))
 * (c) bump ([`812b3947`](https://github.com/rabbitmq/rabbitmq-management/commit/812b3947c8a188a8945c84ee9a9fc667eed7df4e))
 * Merge pull request #762 from rabbitmq/rabbitmq-management-761 ([`60f0d28f`](https://github.com/rabbitmq/rabbitmq-management/commit/60f0d28fb2de42ab9184b1116f02f2615771d363))
 * Merge pull request #759 from rabbitmq/rabbitmq-management-758 ([`d7dc76ec`](https://github.com/rabbitmq/rabbitmq-management/commit/d7dc76ec8f0c5b20510dfad2fa07c0c97a348c4d))
