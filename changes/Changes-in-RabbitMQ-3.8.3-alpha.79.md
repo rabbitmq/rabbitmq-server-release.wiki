@@ -178,6 +178,7 @@ Commits since `v3.8.3-beta.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* Use latest RabbitMQ 3.8.x alpha in all Docker containers ([`1f7b86f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1f7b86f02029b0144b77c077565c8489a1df91b5))
 * (c) bump ([`1e2a1ca`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1e2a1caf447c901aebbe34175bf4aab25407a60a))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
@@ -537,6 +538,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Use latest RabbitMQ 3.8.x alpha in all Docker containers ([`1f7b86f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1f7b86f02029b0144b77c077565c8489a1df91b5))
 * (c) bump ([`1e2a1ca`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1e2a1caf447c901aebbe34175bf4aab25407a60a))
 * Git: Sync .gitignore from master ([`e54574b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e54574bcda8d614d65daa6ff88f70ab9cf0f6aa8))
 * Update rabbitmq-components.mk ([`a6ee354`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a6ee354bc89e623ec688bfceb16de764245f3660))
