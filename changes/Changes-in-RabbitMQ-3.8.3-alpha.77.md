@@ -11,6 +11,7 @@ Commits since `v3.8.3-beta.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* Merge pull request #2221 from loguntsov/patch-1 ([`6c24398fc`](https://github.com/rabbitmq/rabbitmq-server/commit/6c24398fc657a6bda8d74e8129a236c68f4de4cb))
 * fix decrypt_start_app_wrong_passphrase in unit_SUITE ([`45406a59f`](https://github.com/rabbitmq/rabbitmq-server/commit/45406a59fbca0cec0fdc41fe497f5f2463666fe9))
 * unit_SUITE: Declare test plugins' dependencies ([`7295cf9c4`](https://github.com/rabbitmq/rabbitmq-server/commit/7295cf9c41fb514b5de3dcf9a1afa432d65831af))
 * unit_SUITE: Fix test plugin's dependencies ([`705dccfcc`](https://github.com/rabbitmq/rabbitmq-server/commit/705dccfcc4f4ac6fcfe51335e83f71b19de69734))
@@ -298,6 +299,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #2221 from loguntsov/patch-1 ([`6c24398fc`](https://github.com/rabbitmq/rabbitmq-server/commit/6c24398fc657a6bda8d74e8129a236c68f4de4cb))
 * fix decrypt_start_app_wrong_passphrase in unit_SUITE ([`45406a59f`](https://github.com/rabbitmq/rabbitmq-server/commit/45406a59fbca0cec0fdc41fe497f5f2463666fe9))
 * unit_SUITE: Declare test plugins' dependencies ([`7295cf9c4`](https://github.com/rabbitmq/rabbitmq-server/commit/7295cf9c41fb514b5de3dcf9a1afa432d65831af))
 * unit_SUITE: Fix test plugin's dependencies ([`705dccfcc`](https://github.com/rabbitmq/rabbitmq-server/commit/705dccfcc4f4ac6fcfe51335e83f71b19de69734))
