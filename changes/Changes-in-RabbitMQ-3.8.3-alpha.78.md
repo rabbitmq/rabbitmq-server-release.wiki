@@ -11,6 +11,8 @@ Commits since `v3.8.3-beta.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* rabbit_definitions: introduce a few types ([`4c2647621`](https://github.com/rabbitmq/rabbitmq-server/commit/4c264762142e281f5457a0f627cd66a385f92f89))
+* Makefile: Expand the list of slow testsuites ([`c962a6c26`](https://github.com/rabbitmq/rabbitmq-server/commit/c962a6c2686d2f3bd897e98ffa117cdf88263aaa))
 * Merge pull request #2221 from loguntsov/patch-1 ([`6c24398fc`](https://github.com/rabbitmq/rabbitmq-server/commit/6c24398fc657a6bda8d74e8129a236c68f4de4cb))
 * fix decrypt_start_app_wrong_passphrase in unit_SUITE ([`45406a59f`](https://github.com/rabbitmq/rabbitmq-server/commit/45406a59fbca0cec0fdc41fe497f5f2463666fe9))
 * unit_SUITE: Declare test plugins' dependencies ([`7295cf9c4`](https://github.com/rabbitmq/rabbitmq-server/commit/7295cf9c41fb514b5de3dcf9a1afa432d65831af))
@@ -299,6 +301,8 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* rabbit_definitions: introduce a few types ([`4c2647621`](https://github.com/rabbitmq/rabbitmq-server/commit/4c264762142e281f5457a0f627cd66a385f92f89))
+* Makefile: Expand the list of slow testsuites ([`c962a6c26`](https://github.com/rabbitmq/rabbitmq-server/commit/c962a6c2686d2f3bd897e98ffa117cdf88263aaa))
 * Merge pull request #2221 from loguntsov/patch-1 ([`6c24398fc`](https://github.com/rabbitmq/rabbitmq-server/commit/6c24398fc657a6bda8d74e8129a236c68f4de4cb))
 * fix decrypt_start_app_wrong_passphrase in unit_SUITE ([`45406a59f`](https://github.com/rabbitmq/rabbitmq-server/commit/45406a59fbca0cec0fdc41fe497f5f2463666fe9))
 * unit_SUITE: Declare test plugins' dependencies ([`7295cf9c4`](https://github.com/rabbitmq/rabbitmq-server/commit/7295cf9c41fb514b5de3dcf9a1afa432d65831af))
