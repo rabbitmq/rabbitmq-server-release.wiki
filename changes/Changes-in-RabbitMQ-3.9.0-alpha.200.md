@@ -46,6 +46,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_definitions: introduce a few types ([`d621ec907`](https://github.com/rabbitmq/rabbitmq-server/commit/d621ec907a4b7f33e85e4bc61f10d1c6e1ef0601))
+* Formatting. ([`7d6e681fa`](https://github.com/rabbitmq/rabbitmq-server/commit/7d6e681fa0d73b965ce51edc8f0f4c4cc88f7ef7))
+* Fix bad type of result of ack function. ([`7a402041d`](https://github.com/rabbitmq/rabbitmq-server/commit/7a402041d19bece5979b6da740cf8f222ba4280c))
 * rabbit: Change start_apps/2 to call application:ensure_all_started/2 ([`f5d8d88e7`](https://github.com/rabbitmq/rabbitmq-server/commit/f5d8d88e728cf08f971ba7acd3567aebc94a91d6))
 * rabbit: Fix plugins' run_boot_steps() vs. start order ([`ba1b6cbbf`](https://github.com/rabbitmq/rabbitmq-server/commit/ba1b6cbbfe24715d98eac5a6c97e199db137c76d))
 * Makefile: Expand the list of slow testsuites ([`dd8262646`](https://github.com/rabbitmq/rabbitmq-server/commit/dd8262646d208e394844e26edbc1fec47949129d))
@@ -1143,6 +1146,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_definitions: introduce a few types ([`d621ec907`](https://github.com/rabbitmq/rabbitmq-server/commit/d621ec907a4b7f33e85e4bc61f10d1c6e1ef0601))
+* Formatting. ([`7d6e681fa`](https://github.com/rabbitmq/rabbitmq-server/commit/7d6e681fa0d73b965ce51edc8f0f4c4cc88f7ef7))
+* Fix bad type of result of ack function. ([`7a402041d`](https://github.com/rabbitmq/rabbitmq-server/commit/7a402041d19bece5979b6da740cf8f222ba4280c))
 * rabbit: Change start_apps/2 to call application:ensure_all_started/2 ([`f5d8d88e7`](https://github.com/rabbitmq/rabbitmq-server/commit/f5d8d88e728cf08f971ba7acd3567aebc94a91d6))
 * rabbit: Fix plugins' run_boot_steps() vs. start order ([`ba1b6cbbf`](https://github.com/rabbitmq/rabbitmq-server/commit/ba1b6cbbfe24715d98eac5a6c97e199db137c76d))
 * Makefile: Expand the list of slow testsuites ([`dd8262646`](https://github.com/rabbitmq/rabbitmq-server/commit/dd8262646d208e394844e26edbc1fec47949129d))
