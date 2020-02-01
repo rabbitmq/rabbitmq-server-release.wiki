@@ -11,6 +11,9 @@ Commits since `v3.8.3-beta.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* Merge pull request #2228 from rabbitmq/rabbitmq-server-2222-2 ([`8c19bed93`](https://github.com/rabbitmq/rabbitmq-server/commit/8c19bed93c713cf55a186b2fdace6113ee2dad00))
+* Merge pull request #2227 from rabbitmq/rabbitmq-server-2222 ([`5038f93b3`](https://github.com/rabbitmq/rabbitmq-server/commit/5038f93b386faf2a6c8798981cc8da12a487241c))
+* Merge pull request #2226 from rabbitmq/mk-persistent-internal-cluster-id ([`da8a6e217`](https://github.com/rabbitmq/rabbitmq-server/commit/da8a6e2171de24f1d1ef5ae37f1f2e8d8cff8c0e))
 * rabbit_definitions: introduce a few types ([`4c2647621`](https://github.com/rabbitmq/rabbitmq-server/commit/4c264762142e281f5457a0f627cd66a385f92f89))
 * Makefile: Expand the list of slow testsuites ([`c962a6c26`](https://github.com/rabbitmq/rabbitmq-server/commit/c962a6c2686d2f3bd897e98ffa117cdf88263aaa))
 * Merge pull request #2221 from loguntsov/patch-1 ([`6c24398fc`](https://github.com/rabbitmq/rabbitmq-server/commit/6c24398fc657a6bda8d74e8129a236c68f4de4cb))
@@ -302,6 +305,9 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #2228 from rabbitmq/rabbitmq-server-2222-2 ([`8c19bed93`](https://github.com/rabbitmq/rabbitmq-server/commit/8c19bed93c713cf55a186b2fdace6113ee2dad00))
+* Merge pull request #2227 from rabbitmq/rabbitmq-server-2222 ([`5038f93b3`](https://github.com/rabbitmq/rabbitmq-server/commit/5038f93b386faf2a6c8798981cc8da12a487241c))
+* Merge pull request #2226 from rabbitmq/mk-persistent-internal-cluster-id ([`da8a6e217`](https://github.com/rabbitmq/rabbitmq-server/commit/da8a6e2171de24f1d1ef5ae37f1f2e8d8cff8c0e))
 * rabbit_definitions: introduce a few types ([`4c2647621`](https://github.com/rabbitmq/rabbitmq-server/commit/4c264762142e281f5457a0f627cd66a385f92f89))
 * Makefile: Expand the list of slow testsuites ([`c962a6c26`](https://github.com/rabbitmq/rabbitmq-server/commit/c962a6c2686d2f3bd897e98ffa117cdf88263aaa))
 * Merge pull request #2221 from loguntsov/patch-1 ([`6c24398fc`](https://github.com/rabbitmq/rabbitmq-server/commit/6c24398fc657a6bda8d74e8129a236c68f4de4cb))
