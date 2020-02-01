@@ -46,6 +46,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Override OTP handlers to gracefully shut down on SIGTERM, SIGQUIT ([`6a4d2721d`](https://github.com/rabbitmq/rabbitmq-server/commit/6a4d2721d06b8c70a36e29e6c51bbef6608def55))
+* Log message wording ([`eab324330`](https://github.com/rabbitmq/rabbitmq-server/commit/eab3243308e00f7558fb7814730afd401eca653f))
+* Introduce a persistent internal cluster ID ([`91b3a783b`](https://github.com/rabbitmq/rabbitmq-server/commit/91b3a783bfc227f67969c251fd8c74216c11d435))
 * rabbit_definitions: introduce a few types ([`d621ec907`](https://github.com/rabbitmq/rabbitmq-server/commit/d621ec907a4b7f33e85e4bc61f10d1c6e1ef0601))
 * Formatting. ([`7d6e681fa`](https://github.com/rabbitmq/rabbitmq-server/commit/7d6e681fa0d73b965ce51edc8f0f4c4cc88f7ef7))
 * Fix bad type of result of ack function. ([`7a402041d`](https://github.com/rabbitmq/rabbitmq-server/commit/7a402041d19bece5979b6da740cf8f222ba4280c))
@@ -518,6 +521,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Revert "Fixes a function_clause in httpc:request/5" ([`28e31397`](https://github.com/rabbitmq/rabbitmq-management/commit/28e313978d24c6f9658ac28d6342db21b9327101))
+* Fixes a function_clause in httpc:request/5 ([`604fc635`](https://github.com/rabbitmq/rabbitmq-management/commit/604fc63568e31964e419f9f060323f3b94dd6d8e))
+* Add test for CSP headers ([`3fd96b8e`](https://github.com/rabbitmq/rabbitmq-management/commit/3fd96b8e2f22ff2a4248a749efeea9558cff8cd3))
+* Set CSP headers for static content requests ([`64c4d6a3`](https://github.com/rabbitmq/rabbitmq-management/commit/64c4d6a394ce17cee46fe6906d35b5967140a195))
 * Allow ;charset=utf-8 in content-type header ([`6754ddc5`](https://github.com/rabbitmq/rabbitmq-management/commit/6754ddc58260f962da2bb3adfdbed5580cf84543))
 * Always allow OPTIONS for /api/login ([`4141e491`](https://github.com/rabbitmq/rabbitmq-management/commit/4141e491c30aba685257ae19c14de3780d4ffbb1))
 * Add missing web module ([`b29a560c`](https://github.com/rabbitmq/rabbitmq-management/commit/b29a560c2c28a5a1a17d119a4e809a4121d2ebb4))
@@ -849,6 +856,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Allow operator to disable iptables client blocking ([`6c33da5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6c33da543b954eabbc26cb73258e25af684e8565))
 * (c) bump ([`b0f49e1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b0f49e1517b2d7553e61798d384534591971d452))
 * packaging: Don't load rabbitmq-env from init scripts ([`4b70482`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4b7048205d1afa80bb0d644acb90e13106b2b8c1))
 * Git: Ignore copied CLI ([`ba19ba5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ba19ba552b0a6e1a9297feda3b78c192b0523f77))
@@ -1146,6 +1154,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Override OTP handlers to gracefully shut down on SIGTERM, SIGQUIT ([`6a4d2721d`](https://github.com/rabbitmq/rabbitmq-server/commit/6a4d2721d06b8c70a36e29e6c51bbef6608def55))
+* Log message wording ([`eab324330`](https://github.com/rabbitmq/rabbitmq-server/commit/eab3243308e00f7558fb7814730afd401eca653f))
+* Introduce a persistent internal cluster ID ([`91b3a783b`](https://github.com/rabbitmq/rabbitmq-server/commit/91b3a783bfc227f67969c251fd8c74216c11d435))
 * rabbit_definitions: introduce a few types ([`d621ec907`](https://github.com/rabbitmq/rabbitmq-server/commit/d621ec907a4b7f33e85e4bc61f10d1c6e1ef0601))
 * Formatting. ([`7d6e681fa`](https://github.com/rabbitmq/rabbitmq-server/commit/7d6e681fa0d73b965ce51edc8f0f4c4cc88f7ef7))
 * Fix bad type of result of ack function. ([`7a402041d`](https://github.com/rabbitmq/rabbitmq-server/commit/7a402041d19bece5979b6da740cf8f222ba4280c))
@@ -3913,6 +3924,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Revert "Fixes a function_clause in httpc:request/5" ([`28e31397`](https://github.com/rabbitmq/rabbitmq-management/commit/28e313978d24c6f9658ac28d6342db21b9327101))
+* Fixes a function_clause in httpc:request/5 ([`604fc635`](https://github.com/rabbitmq/rabbitmq-management/commit/604fc63568e31964e419f9f060323f3b94dd6d8e))
+* Add test for CSP headers ([`3fd96b8e`](https://github.com/rabbitmq/rabbitmq-management/commit/3fd96b8e2f22ff2a4248a749efeea9558cff8cd3))
+* Set CSP headers for static content requests ([`64c4d6a3`](https://github.com/rabbitmq/rabbitmq-management/commit/64c4d6a394ce17cee46fe6906d35b5967140a195))
 * Allow ;charset=utf-8 in content-type header ([`6754ddc5`](https://github.com/rabbitmq/rabbitmq-management/commit/6754ddc58260f962da2bb3adfdbed5580cf84543))
 * Always allow OPTIONS for /api/login ([`4141e491`](https://github.com/rabbitmq/rabbitmq-management/commit/4141e491c30aba685257ae19c14de3780d4ffbb1))
 * Add missing web module ([`b29a560c`](https://github.com/rabbitmq/rabbitmq-management/commit/b29a560c2c28a5a1a17d119a4e809a4121d2ebb4))
@@ -5447,6 +5462,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Allow operator to disable iptables client blocking ([`6c33da5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6c33da543b954eabbc26cb73258e25af684e8565))
 * (c) bump ([`b0f49e1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b0f49e1517b2d7553e61798d384534591971d452))
 * packaging: Don't load rabbitmq-env from init scripts ([`4b70482`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4b7048205d1afa80bb0d644acb90e13106b2b8c1))
 * Git: Ignore copied CLI ([`ba19ba5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ba19ba552b0a6e1a9297feda3b78c192b0523f77))
