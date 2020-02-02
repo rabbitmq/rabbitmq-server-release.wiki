@@ -4,6 +4,7 @@
 
 Commits since `v3.7.24-beta.1`:
 
+* Merge pull request #2228 from rabbitmq/rabbitmq-server-2222-2 ([`b35ac6ee2`](https://github.com/rabbitmq/rabbitmq-server/commit/b35ac6ee2aef64a29de23ccfcc3988742a796005))
 * Make it possible to pre-configure cluster name via config ([`a1ac3cde0`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ac3cde0c7815f0378f754815b06e04ebc6336c))
 * Merge pull request #2227 from rabbitmq/rabbitmq-server-2222 Override OTP handlers to gracefully shut down on SIGTERM, SIGQUIT (cherry picked from commit aa48d22d073c2b10122a920034dc4f6825424cab) ([`6ebf50b26`](https://github.com/rabbitmq/rabbitmq-server/commit/6ebf50b26f2eb6c2cac58ff368b367d263982845))
 * Merge pull request #2221 from loguntsov/patch-1 ([`399ae68df`](https://github.com/rabbitmq/rabbitmq-server/commit/399ae68df46b50d9badfa626e77db65a6237cc30))
@@ -93,6 +94,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Merge pull request #2228 from rabbitmq/rabbitmq-server-2222-2 ([`b35ac6ee2`](https://github.com/rabbitmq/rabbitmq-server/commit/b35ac6ee2aef64a29de23ccfcc3988742a796005))
 * Make it possible to pre-configure cluster name via config ([`a1ac3cde0`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ac3cde0c7815f0378f754815b06e04ebc6336c))
 * Merge pull request #2227 from rabbitmq/rabbitmq-server-2222 Override OTP handlers to gracefully shut down on SIGTERM, SIGQUIT (cherry picked from commit aa48d22d073c2b10122a920034dc4f6825424cab) ([`6ebf50b26`](https://github.com/rabbitmq/rabbitmq-server/commit/6ebf50b26f2eb6c2cac58ff368b367d263982845))
 * Merge pull request #2221 from loguntsov/patch-1 ([`399ae68df`](https://github.com/rabbitmq/rabbitmq-server/commit/399ae68df46b50d9badfa626e77db65a6237cc30))
