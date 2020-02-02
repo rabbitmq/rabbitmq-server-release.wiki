@@ -171,6 +171,8 @@ Commits since `v3.8.3-beta.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* Revert "Fixes a function_clause in httpc:request/5" ([`29c5bea8`](https://github.com/rabbitmq/rabbitmq-management/commit/29c5bea84af614d637f0b5d0f100a5c67095a507))
+* Merge pull request #768 from rabbitmq/rabbitmq-management-767 ([`1bae46d5`](https://github.com/rabbitmq/rabbitmq-management/commit/1bae46d5eb7d78ada4435ab56ec303d67d5c9f76))
 * Allow ;charset=utf-8 in content-type header ([`614bb35f`](https://github.com/rabbitmq/rabbitmq-management/commit/614bb35f08e334bb72569b460ad07251e2d9e213))
 * Always allow OPTIONS for /api/login ([`6f564387`](https://github.com/rabbitmq/rabbitmq-management/commit/6f564387724c8d8abe9962dba871be0191e70325))
 * Merge pull request #765 from rabbitmq/post-login-endpoint ([`b0c20424`](https://github.com/rabbitmq/rabbitmq-management/commit/b0c204243cae268f4641ca43d50ca0d46558ddbc))
@@ -529,6 +531,8 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Revert "Fixes a function_clause in httpc:request/5" ([`29c5bea8`](https://github.com/rabbitmq/rabbitmq-management/commit/29c5bea84af614d637f0b5d0f100a5c67095a507))
+* Merge pull request #768 from rabbitmq/rabbitmq-management-767 ([`1bae46d5`](https://github.com/rabbitmq/rabbitmq-management/commit/1bae46d5eb7d78ada4435ab56ec303d67d5c9f76))
 * Allow ;charset=utf-8 in content-type header ([`614bb35f`](https://github.com/rabbitmq/rabbitmq-management/commit/614bb35f08e334bb72569b460ad07251e2d9e213))
 * Always allow OPTIONS for /api/login ([`6f564387`](https://github.com/rabbitmq/rabbitmq-management/commit/6f564387724c8d8abe9962dba871be0191e70325))
 * Merge pull request #765 from rabbitmq/post-login-endpoint ([`b0c20424`](https://github.com/rabbitmq/rabbitmq-management/commit/b0c204243cae268f4641ca43d50ca0d46558ddbc))
