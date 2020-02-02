@@ -46,6 +46,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Ignore SIGUSR2 signal as well ([`fa607e4a2`](https://github.com/rabbitmq/rabbitmq-server/commit/fa607e4a25d6142bb17a90b44ef757572a923c09))
 * Override OTP handlers to gracefully shut down on SIGTERM, SIGQUIT ([`6a4d2721d`](https://github.com/rabbitmq/rabbitmq-server/commit/6a4d2721d06b8c70a36e29e6c51bbef6608def55))
 * Log message wording ([`eab324330`](https://github.com/rabbitmq/rabbitmq-server/commit/eab3243308e00f7558fb7814730afd401eca653f))
 * Introduce a persistent internal cluster ID ([`91b3a783b`](https://github.com/rabbitmq/rabbitmq-server/commit/91b3a783bfc227f67969c251fd8c74216c11d435))
@@ -1154,6 +1155,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Ignore SIGUSR2 signal as well ([`fa607e4a2`](https://github.com/rabbitmq/rabbitmq-server/commit/fa607e4a25d6142bb17a90b44ef757572a923c09))
 * Override OTP handlers to gracefully shut down on SIGTERM, SIGQUIT ([`6a4d2721d`](https://github.com/rabbitmq/rabbitmq-server/commit/6a4d2721d06b8c70a36e29e6c51bbef6608def55))
 * Log message wording ([`eab324330`](https://github.com/rabbitmq/rabbitmq-server/commit/eab3243308e00f7558fb7814730afd401eca653f))
 * Introduce a persistent internal cluster ID ([`91b3a783b`](https://github.com/rabbitmq/rabbitmq-server/commit/91b3a783bfc227f67969c251fd8c74216c11d435))
