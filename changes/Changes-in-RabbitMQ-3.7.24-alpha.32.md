@@ -4,6 +4,8 @@
 
 Commits since `v3.7.24-beta.1`:
 
+* Make it possible to pre-configure cluster name via config ([`a1ac3cde0`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ac3cde0c7815f0378f754815b06e04ebc6336c))
+* Merge pull request #2227 from rabbitmq/rabbitmq-server-2222 Override OTP handlers to gracefully shut down on SIGTERM, SIGQUIT (cherry picked from commit aa48d22d073c2b10122a920034dc4f6825424cab) ([`6ebf50b26`](https://github.com/rabbitmq/rabbitmq-server/commit/6ebf50b26f2eb6c2cac58ff368b367d263982845))
 * Merge pull request #2221 from loguntsov/patch-1 ([`399ae68df`](https://github.com/rabbitmq/rabbitmq-server/commit/399ae68df46b50d9badfa626e77db65a6237cc30))
 * fix decrypt_start_app_wrong_passphrase in unit_SUITE ([`f993dd2f8`](https://github.com/rabbitmq/rabbitmq-server/commit/f993dd2f8a1aceb7a674b573ed9ced34ada5b579))
 * unit_SUITE: Declare test plugins' dependencies ([`d5a57bdfe`](https://github.com/rabbitmq/rabbitmq-server/commit/d5a57bdfebe167e64931998faea058d484ebd5c2))
@@ -48,6 +50,8 @@ Commits since `v3.7.24-beta.1`:
 
 Commits since `v3.7.24-beta.1`:
 
+* Revert "Fixes a function_clause in httpc:request/5" ([`677ca591`](https://github.com/rabbitmq/rabbitmq-management/commit/677ca5910d9f4368ac46e7894017b1227fd813bf))
+* Merge pull request #768 from rabbitmq/rabbitmq-management-767 ([`6746b669`](https://github.com/rabbitmq/rabbitmq-management/commit/6746b669613d1dc1a3374f7e8ed20bd3beb281bd))
 * Allow ;charset=utf-8 in content-type header ([`1d338c6c`](https://github.com/rabbitmq/rabbitmq-management/commit/1d338c6c725f2ed59a7e907c50ff9de7469278b8))
 * Always allow OPTIONS for /api/login ([`b305eb9f`](https://github.com/rabbitmq/rabbitmq-management/commit/b305eb9f7a9a7180518afac4548e42d4aa32fbda))
 * Merge pull request #765 from rabbitmq/post-login-endpoint ([`ceb84cd6`](https://github.com/rabbitmq/rabbitmq-management/commit/ceb84cd618a347d2c6423525df0ab379a087345b))
@@ -89,6 +93,8 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Make it possible to pre-configure cluster name via config ([`a1ac3cde0`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ac3cde0c7815f0378f754815b06e04ebc6336c))
+* Merge pull request #2227 from rabbitmq/rabbitmq-server-2222 Override OTP handlers to gracefully shut down on SIGTERM, SIGQUIT (cherry picked from commit aa48d22d073c2b10122a920034dc4f6825424cab) ([`6ebf50b26`](https://github.com/rabbitmq/rabbitmq-server/commit/6ebf50b26f2eb6c2cac58ff368b367d263982845))
 * Merge pull request #2221 from loguntsov/patch-1 ([`399ae68df`](https://github.com/rabbitmq/rabbitmq-server/commit/399ae68df46b50d9badfa626e77db65a6237cc30))
 * fix decrypt_start_app_wrong_passphrase in unit_SUITE ([`f993dd2f8`](https://github.com/rabbitmq/rabbitmq-server/commit/f993dd2f8a1aceb7a674b573ed9ced34ada5b579))
 * unit_SUITE: Declare test plugins' dependencies ([`d5a57bdfe`](https://github.com/rabbitmq/rabbitmq-server/commit/d5a57bdfebe167e64931998faea058d484ebd5c2))
@@ -265,6 +271,8 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Revert "Fixes a function_clause in httpc:request/5" ([`677ca591`](https://github.com/rabbitmq/rabbitmq-management/commit/677ca5910d9f4368ac46e7894017b1227fd813bf))
+* Merge pull request #768 from rabbitmq/rabbitmq-management-767 ([`6746b669`](https://github.com/rabbitmq/rabbitmq-management/commit/6746b669613d1dc1a3374f7e8ed20bd3beb281bd))
 * Allow ;charset=utf-8 in content-type header ([`1d338c6c`](https://github.com/rabbitmq/rabbitmq-management/commit/1d338c6c725f2ed59a7e907c50ff9de7469278b8))
 * Always allow OPTIONS for /api/login ([`b305eb9f`](https://github.com/rabbitmq/rabbitmq-management/commit/b305eb9f7a9a7180518afac4548e42d4aa32fbda))
 * Merge pull request #765 from rabbitmq/post-login-endpoint ([`ceb84cd6`](https://github.com/rabbitmq/rabbitmq-management/commit/ceb84cd618a347d2c6423525df0ab379a087345b))
