@@ -46,6 +46,11 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Refactor definition import functions to log less ([`3be5483ec`](https://github.com/rabbitmq/rabbitmq-server/commit/3be5483ec22feca1460e09aaf21b629c9c72ec3e))
+* Introduce rabbit_{exchange,amqqueue}:lookup_many/1 ([`4216b2a64`](https://github.com/rabbitmq/rabbitmq-server/commit/4216b2a644019bd22354461c4a716203bf2bee30))
+* rabbit_exchange:lookup/1: support lists of keys ([`6eb714438`](https://github.com/rabbitmq/rabbitmq-server/commit/6eb7144387f89747e7d65b05a4dea42c20457e06))
+* rabbit_guide:string/2: support binary prefixes ([`de658de4a`](https://github.com/rabbitmq/rabbitmq-server/commit/de658de4a998dc3f205bb5882d06b5d1769c7db0))
+* Skip persistent cluster ID test for mixed version clusters ([`8f90d8fac`](https://github.com/rabbitmq/rabbitmq-server/commit/8f90d8facf0d887b24d283d287aa6811adfa4b35))
 * Ignore SIGUSR2 signal as well ([`fa607e4a2`](https://github.com/rabbitmq/rabbitmq-server/commit/fa607e4a25d6142bb17a90b44ef757572a923c09))
 * Override OTP handlers to gracefully shut down on SIGTERM, SIGQUIT ([`6a4d2721d`](https://github.com/rabbitmq/rabbitmq-server/commit/6a4d2721d06b8c70a36e29e6c51bbef6608def55))
 * Log message wording ([`eab324330`](https://github.com/rabbitmq/rabbitmq-server/commit/eab3243308e00f7558fb7814730afd401eca653f))
@@ -857,6 +862,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Fix upstream Travis CI for rabbitmq-server-ha ([`44cdf9b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/44cdf9b2a3733f57f5391750b7ff8448439bd863))
 * Allow operator to disable iptables client blocking ([`6c33da5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6c33da543b954eabbc26cb73258e25af684e8565))
 * (c) bump ([`b0f49e1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b0f49e1517b2d7553e61798d384534591971d452))
 * packaging: Don't load rabbitmq-env from init scripts ([`4b70482`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4b7048205d1afa80bb0d644acb90e13106b2b8c1))
@@ -1155,6 +1161,11 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Refactor definition import functions to log less ([`3be5483ec`](https://github.com/rabbitmq/rabbitmq-server/commit/3be5483ec22feca1460e09aaf21b629c9c72ec3e))
+* Introduce rabbit_{exchange,amqqueue}:lookup_many/1 ([`4216b2a64`](https://github.com/rabbitmq/rabbitmq-server/commit/4216b2a644019bd22354461c4a716203bf2bee30))
+* rabbit_exchange:lookup/1: support lists of keys ([`6eb714438`](https://github.com/rabbitmq/rabbitmq-server/commit/6eb7144387f89747e7d65b05a4dea42c20457e06))
+* rabbit_guide:string/2: support binary prefixes ([`de658de4a`](https://github.com/rabbitmq/rabbitmq-server/commit/de658de4a998dc3f205bb5882d06b5d1769c7db0))
+* Skip persistent cluster ID test for mixed version clusters ([`8f90d8fac`](https://github.com/rabbitmq/rabbitmq-server/commit/8f90d8facf0d887b24d283d287aa6811adfa4b35))
 * Ignore SIGUSR2 signal as well ([`fa607e4a2`](https://github.com/rabbitmq/rabbitmq-server/commit/fa607e4a25d6142bb17a90b44ef757572a923c09))
 * Override OTP handlers to gracefully shut down on SIGTERM, SIGQUIT ([`6a4d2721d`](https://github.com/rabbitmq/rabbitmq-server/commit/6a4d2721d06b8c70a36e29e6c51bbef6608def55))
 * Log message wording ([`eab324330`](https://github.com/rabbitmq/rabbitmq-server/commit/eab3243308e00f7558fb7814730afd401eca653f))
@@ -5464,6 +5475,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fix upstream Travis CI for rabbitmq-server-ha ([`44cdf9b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/44cdf9b2a3733f57f5391750b7ff8448439bd863))
 * Allow operator to disable iptables client blocking ([`6c33da5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6c33da543b954eabbc26cb73258e25af684e8565))
 * (c) bump ([`b0f49e1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b0f49e1517b2d7553e61798d384534591971d452))
 * packaging: Don't load rabbitmq-env from init scripts ([`4b70482`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4b7048205d1afa80bb0d644acb90e13106b2b8c1))
