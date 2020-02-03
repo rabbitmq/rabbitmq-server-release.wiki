@@ -669,6 +669,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* add GitHub templates ([`4b5c4df`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4b5c4df87c1bae66e39e1e4d424642d8c03281c2))
 * (c) bump ([`6126b6e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6126b6e91270596d78087191ed8163231bd9b569))
 * Git: Ignore copied CLI ([`0c38aa7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0c38aa70f557d41295a6397666232478d0ba3dcf))
 * Update rabbitmq-components.mk ([`96f368a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/96f368a0627bc0cf1e34458ac08bf2397d657b78))
@@ -4580,6 +4581,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* add GitHub templates ([`4b5c4df`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4b5c4df87c1bae66e39e1e4d424642d8c03281c2))
 * (c) bump ([`6126b6e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6126b6e91270596d78087191ed8163231bd9b569))
 * Git: Ignore copied CLI ([`0c38aa7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0c38aa70f557d41295a6397666232478d0ba3dcf))
 * Update rabbitmq-components.mk ([`96f368a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/96f368a0627bc0cf1e34458ac08bf2397d657b78))
