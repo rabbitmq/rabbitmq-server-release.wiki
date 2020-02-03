@@ -11,6 +11,12 @@ Commits since `v3.8.3-beta.2`:
 
 Commits since `v3.8.3-beta.2`:
 
+* quorum_queue_SUITE: squash a warning ([`2b110dcaf`](https://github.com/rabbitmq/rabbitmq-server/commit/2b110dcaf352b645fed93156988f700375e05088))
+* Refactor definition import functions to log less ([`05716adbf`](https://github.com/rabbitmq/rabbitmq-server/commit/05716adbf38294331115639b65ec570954ec2b85))
+* Introduce rabbit_{exchange,amqqueue}:lookup_many/1 ([`c45b4d758`](https://github.com/rabbitmq/rabbitmq-server/commit/c45b4d758d6072761d0e22b5d875c6f892564ac5))
+* rabbit_exchange:lookup/1: support lists of keys ([`b0751511d`](https://github.com/rabbitmq/rabbitmq-server/commit/b0751511d9c28323b240a064ba9207d044206cb8))
+* Skip persistent cluster ID test for mixed version clusters ([`0bb9f734d`](https://github.com/rabbitmq/rabbitmq-server/commit/0bb9f734dbc047e7a436e90d5e1a72fbe655d374))
+* rabbit_guide:string/2: support binary prefixes ([`6150fc721`](https://github.com/rabbitmq/rabbitmq-server/commit/6150fc7213b25fc1cdd033f758628543ab4d58f6))
 * Merge pull request #2228 from rabbitmq/rabbitmq-server-2222-2 ([`8c19bed93`](https://github.com/rabbitmq/rabbitmq-server/commit/8c19bed93c713cf55a186b2fdace6113ee2dad00))
 * Merge pull request #2227 from rabbitmq/rabbitmq-server-2222 ([`5038f93b3`](https://github.com/rabbitmq/rabbitmq-server/commit/5038f93b386faf2a6c8798981cc8da12a487241c))
 * Merge pull request #2226 from rabbitmq/mk-persistent-internal-cluster-id ([`da8a6e217`](https://github.com/rabbitmq/rabbitmq-server/commit/da8a6e2171de24f1d1ef5ae37f1f2e8d8cff8c0e))
@@ -307,6 +313,12 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* quorum_queue_SUITE: squash a warning ([`2b110dcaf`](https://github.com/rabbitmq/rabbitmq-server/commit/2b110dcaf352b645fed93156988f700375e05088))
+* Refactor definition import functions to log less ([`05716adbf`](https://github.com/rabbitmq/rabbitmq-server/commit/05716adbf38294331115639b65ec570954ec2b85))
+* Introduce rabbit_{exchange,amqqueue}:lookup_many/1 ([`c45b4d758`](https://github.com/rabbitmq/rabbitmq-server/commit/c45b4d758d6072761d0e22b5d875c6f892564ac5))
+* rabbit_exchange:lookup/1: support lists of keys ([`b0751511d`](https://github.com/rabbitmq/rabbitmq-server/commit/b0751511d9c28323b240a064ba9207d044206cb8))
+* Skip persistent cluster ID test for mixed version clusters ([`0bb9f734d`](https://github.com/rabbitmq/rabbitmq-server/commit/0bb9f734dbc047e7a436e90d5e1a72fbe655d374))
+* rabbit_guide:string/2: support binary prefixes ([`6150fc721`](https://github.com/rabbitmq/rabbitmq-server/commit/6150fc7213b25fc1cdd033f758628543ab4d58f6))
 * Merge pull request #2228 from rabbitmq/rabbitmq-server-2222-2 ([`8c19bed93`](https://github.com/rabbitmq/rabbitmq-server/commit/8c19bed93c713cf55a186b2fdace6113ee2dad00))
 * Merge pull request #2227 from rabbitmq/rabbitmq-server-2222 ([`5038f93b3`](https://github.com/rabbitmq/rabbitmq-server/commit/5038f93b386faf2a6c8798981cc8da12a487241c))
 * Merge pull request #2226 from rabbitmq/mk-persistent-internal-cluster-id ([`da8a6e217`](https://github.com/rabbitmq/rabbitmq-server/commit/da8a6e2171de24f1d1ef5ae37f1f2e8d8cff8c0e))
