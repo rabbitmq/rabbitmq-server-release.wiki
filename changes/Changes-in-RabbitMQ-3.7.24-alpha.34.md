@@ -4,6 +4,8 @@
 
 Commits since `v3.7.24-beta.1`:
 
+* Remove duplicate specs ([`5ec6bbd04`](https://github.com/rabbitmq/rabbitmq-server/commit/5ec6bbd046d4caa248c9286e66e5effec87557b6))
+* rabbit_guide:string/2: support binary prefixes (cherry picked from commit de658de4a998dc3f205bb5882d06b5d1769c7db0) ([`6c79213d4`](https://github.com/rabbitmq/rabbitmq-server/commit/6c79213d49c336f891c9a87ead15a6f50b8b793b))
 * Merge pull request #2228 from rabbitmq/rabbitmq-server-2222-2 ([`b35ac6ee2`](https://github.com/rabbitmq/rabbitmq-server/commit/b35ac6ee2aef64a29de23ccfcc3988742a796005))
 * Make it possible to pre-configure cluster name via config ([`a1ac3cde0`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ac3cde0c7815f0378f754815b06e04ebc6336c))
 * Merge pull request #2227 from rabbitmq/rabbitmq-server-2222 Override OTP handlers to gracefully shut down on SIGTERM, SIGQUIT (cherry picked from commit aa48d22d073c2b10122a920034dc4f6825424cab) ([`6ebf50b26`](https://github.com/rabbitmq/rabbitmq-server/commit/6ebf50b26f2eb6c2cac58ff368b367d263982845))
@@ -94,6 +96,8 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Remove duplicate specs ([`5ec6bbd04`](https://github.com/rabbitmq/rabbitmq-server/commit/5ec6bbd046d4caa248c9286e66e5effec87557b6))
+* rabbit_guide:string/2: support binary prefixes (cherry picked from commit de658de4a998dc3f205bb5882d06b5d1769c7db0) ([`6c79213d4`](https://github.com/rabbitmq/rabbitmq-server/commit/6c79213d49c336f891c9a87ead15a6f50b8b793b))
 * Merge pull request #2228 from rabbitmq/rabbitmq-server-2222-2 ([`b35ac6ee2`](https://github.com/rabbitmq/rabbitmq-server/commit/b35ac6ee2aef64a29de23ccfcc3988742a796005))
 * Make it possible to pre-configure cluster name via config ([`a1ac3cde0`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ac3cde0c7815f0378f754815b06e04ebc6336c))
 * Merge pull request #2227 from rabbitmq/rabbitmq-server-2222 Override OTP handlers to gracefully shut down on SIGTERM, SIGQUIT (cherry picked from commit aa48d22d073c2b10122a920034dc4f6825424cab) ([`6ebf50b26`](https://github.com/rabbitmq/rabbitmq-server/commit/6ebf50b26f2eb6c2cac58ff368b367d263982845))
