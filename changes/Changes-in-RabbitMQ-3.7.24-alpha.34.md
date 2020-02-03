@@ -81,6 +81,12 @@ Commits since `v3.7.24-beta.1`:
 * Disable OTP 23 warnings for xref, too ([`f6c5c0c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6c5c0cf806fb80367fe4c9ddbdc1a5f6a4a027e))
 * Silence new deprecation warnings on OTP 23 ([`b377979`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b3779793c6371cef986337cd166148ec40df1599))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.24-beta.1`:
+
+* Merge pull request #114 from bogdando/fix_ci ([`54d7660`](https://github.com/rabbitmq/rabbitmq-server-release/commit/54d7660b189d0ee720c58132eb5dcddf3e59a7bc))
+
 # Changes since RabbitMQ 3.7.23
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -396,6 +402,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Merge pull request #114 from bogdando/fix_ci ([`54d7660`](https://github.com/rabbitmq/rabbitmq-server-release/commit/54d7660b189d0ee720c58132eb5dcddf3e59a7bc))
 * Add package changelog entries for 3.7.24-beta.1 ([`9af5624`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9af5624ab56b034b04714e0d9be93b54b690f71a))
 * Git: Sync .gitignore from master ([`c940be4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c940be4607121c10d633418ffbefb1f973351316))
 * Update rabbitmq-components.mk ([`a7bc7b2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a7bc7b2ed6219e74e06522b161a546645fccd7f4))
