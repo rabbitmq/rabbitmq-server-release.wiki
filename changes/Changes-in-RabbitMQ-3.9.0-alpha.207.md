@@ -4,6 +4,12 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_env: Set $RABBITMQ_ENABLED_PLUGINS to an empty string to disable all plugins ([`46e4678`](https://github.com/rabbitmq/rabbitmq-common/commit/46e4678aa9c164ad7fe2a0096eecea2527d153ae))
+* rabbit_nodes_common: New name_type/1 function ([`4272b4c`](https://github.com/rabbitmq/rabbitmq-common/commit/4272b4c94cb41a50b1ea52d7a0709d7561eb06cc))
+* rabbit_env: Improve how we locate the plugins directory ([`4665bef`](https://github.com/rabbitmq/rabbitmq-common/commit/4665befd7e350bb94290fc816bb6fa8d97db2b29))
+* rabbit_env: Record variables' origin ([`87eb3b0`](https://github.com/rabbitmq/rabbitmq-common/commit/87eb3b0d99e6c109ab8337b859361a250d0efba9))
+* rabbit_env: Fix an error reported by Dialyzer ([`f48356b`](https://github.com/rabbitmq/rabbitmq-common/commit/f48356bc1f0a7568d5b3c78256c388e19dc32a21))
+* rabbitmq-dist.mk: Don't install CLI when testing rabbitmq-common ([`1adb87c`](https://github.com/rabbitmq/rabbitmq-common/commit/1adb87c7fe2a8e476b19328dffc1000b2e669dc4))
 * include/rabbit.hrl: Plugins' dependencies are a list of atom() ([`537825c`](https://github.com/rabbitmq/rabbitmq-common/commit/537825c4c7637f922cb07f4c6f8f7f70dfdc2b3f))
 * Sort feature_flags/federation log categories alphabetically ([`528b07c`](https://github.com/rabbitmq/rabbitmq-common/commit/528b07c46822e9d70779c9fcf2602ff10ba5780c))
 * Add `rabbit_log_feature_flags` log category ([`9a5a080`](https://github.com/rabbitmq/rabbitmq-common/commit/9a5a0808be7166451f567b23711f4c7a08848ee2))
@@ -46,6 +52,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_mnesia_rename: Use the new rabbit_nodes_common:name_type() function ([`96359ed3c`](https://github.com/rabbitmq/rabbitmq-server/commit/96359ed3c6d7d1555e3ffaa9ffb59d2b1a7d8b52))
+* Move all RabbitMQ-specific environment variables to `rabbit_env` ([`15b07b66c`](https://github.com/rabbitmq/rabbitmq-server/commit/15b07b66ceba56509da843f73c8c9a151bd6d08c))
 * Refactor definition import functions to log less ([`3be5483ec`](https://github.com/rabbitmq/rabbitmq-server/commit/3be5483ec22feca1460e09aaf21b629c9c72ec3e))
 * Introduce rabbit_{exchange,amqqueue}:lookup_many/1 ([`4216b2a64`](https://github.com/rabbitmq/rabbitmq-server/commit/4216b2a644019bd22354461c4a716203bf2bee30))
 * rabbit_exchange:lookup/1: support lists of keys ([`6eb714438`](https://github.com/rabbitmq/rabbitmq-server/commit/6eb7144387f89747e7d65b05a4dea42c20457e06))
@@ -885,6 +893,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* rabbit_env: Set $RABBITMQ_ENABLED_PLUGINS to an empty string to disable all plugins ([`46e4678`](https://github.com/rabbitmq/rabbitmq-common/commit/46e4678aa9c164ad7fe2a0096eecea2527d153ae))
+* rabbit_nodes_common: New name_type/1 function ([`4272b4c`](https://github.com/rabbitmq/rabbitmq-common/commit/4272b4c94cb41a50b1ea52d7a0709d7561eb06cc))
+* rabbit_env: Improve how we locate the plugins directory ([`4665bef`](https://github.com/rabbitmq/rabbitmq-common/commit/4665befd7e350bb94290fc816bb6fa8d97db2b29))
+* rabbit_env: Record variables' origin ([`87eb3b0`](https://github.com/rabbitmq/rabbitmq-common/commit/87eb3b0d99e6c109ab8337b859361a250d0efba9))
+* rabbit_env: Fix an error reported by Dialyzer ([`f48356b`](https://github.com/rabbitmq/rabbitmq-common/commit/f48356bc1f0a7568d5b3c78256c388e19dc32a21))
+* rabbitmq-dist.mk: Don't install CLI when testing rabbitmq-common ([`1adb87c`](https://github.com/rabbitmq/rabbitmq-common/commit/1adb87c7fe2a8e476b19328dffc1000b2e669dc4))
 * include/rabbit.hrl: Plugins' dependencies are a list of atom() ([`537825c`](https://github.com/rabbitmq/rabbitmq-common/commit/537825c4c7637f922cb07f4c6f8f7f70dfdc2b3f))
 * Sort feature_flags/federation log categories alphabetically ([`528b07c`](https://github.com/rabbitmq/rabbitmq-common/commit/528b07c46822e9d70779c9fcf2602ff10ba5780c))
 * Add `rabbit_log_feature_flags` log category ([`9a5a080`](https://github.com/rabbitmq/rabbitmq-common/commit/9a5a0808be7166451f567b23711f4c7a08848ee2))
@@ -1162,6 +1176,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_mnesia_rename: Use the new rabbit_nodes_common:name_type() function ([`96359ed3c`](https://github.com/rabbitmq/rabbitmq-server/commit/96359ed3c6d7d1555e3ffaa9ffb59d2b1a7d8b52))
+* Move all RabbitMQ-specific environment variables to `rabbit_env` ([`15b07b66c`](https://github.com/rabbitmq/rabbitmq-server/commit/15b07b66ceba56509da843f73c8c9a151bd6d08c))
 * Refactor definition import functions to log less ([`3be5483ec`](https://github.com/rabbitmq/rabbitmq-server/commit/3be5483ec22feca1460e09aaf21b629c9c72ec3e))
 * Introduce rabbit_{exchange,amqqueue}:lookup_many/1 ([`4216b2a64`](https://github.com/rabbitmq/rabbitmq-server/commit/4216b2a644019bd22354461c4a716203bf2bee30))
 * rabbit_exchange:lookup/1: support lists of keys ([`6eb714438`](https://github.com/rabbitmq/rabbitmq-server/commit/6eb7144387f89747e7d65b05a4dea42c20457e06))
