@@ -4,6 +4,8 @@
 
 Commits since `v3.7.24-beta.1`:
 
+* Introduce rabbit_{exchange,amqqueue}:lookup_many/1 ([`864ec1e7b`](https://github.com/rabbitmq/rabbitmq-server/commit/864ec1e7b3834203f18cf6528910ff05aac0e40c))
+* rabbit_exchange:lookup/1: support lists of keys like rabbit_amqqueue does (cherry picked from commit 6eb7144387f89747e7d65b05a4dea42c20457e06) ([`f26104137`](https://github.com/rabbitmq/rabbitmq-server/commit/f26104137ac922d7ca0c76b8b33cc3f43e9009ec))
 * Remove duplicate specs ([`5ec6bbd04`](https://github.com/rabbitmq/rabbitmq-server/commit/5ec6bbd046d4caa248c9286e66e5effec87557b6))
 * rabbit_guide:string/2: support binary prefixes (cherry picked from commit de658de4a998dc3f205bb5882d06b5d1769c7db0) ([`6c79213d4`](https://github.com/rabbitmq/rabbitmq-server/commit/6c79213d49c336f891c9a87ead15a6f50b8b793b))
 * Merge pull request #2228 from rabbitmq/rabbitmq-server-2222-2 ([`b35ac6ee2`](https://github.com/rabbitmq/rabbitmq-server/commit/b35ac6ee2aef64a29de23ccfcc3988742a796005))
@@ -85,6 +87,7 @@ Commits since `v3.7.24-beta.1`:
 
 Commits since `v3.7.24-beta.1`:
 
+* Add package changelog entries for 3.7.24-rc.1 ([`1962b1a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1962b1a1511a9de586d83afc33a5af91a2f3bfb2))
 * Merge pull request #114 from bogdando/fix_ci ([`54d7660`](https://github.com/rabbitmq/rabbitmq-server-release/commit/54d7660b189d0ee720c58132eb5dcddf3e59a7bc))
 
 # Changes since RabbitMQ 3.7.23
@@ -102,6 +105,8 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Introduce rabbit_{exchange,amqqueue}:lookup_many/1 ([`864ec1e7b`](https://github.com/rabbitmq/rabbitmq-server/commit/864ec1e7b3834203f18cf6528910ff05aac0e40c))
+* rabbit_exchange:lookup/1: support lists of keys like rabbit_amqqueue does (cherry picked from commit 6eb7144387f89747e7d65b05a4dea42c20457e06) ([`f26104137`](https://github.com/rabbitmq/rabbitmq-server/commit/f26104137ac922d7ca0c76b8b33cc3f43e9009ec))
 * Remove duplicate specs ([`5ec6bbd04`](https://github.com/rabbitmq/rabbitmq-server/commit/5ec6bbd046d4caa248c9286e66e5effec87557b6))
 * rabbit_guide:string/2: support binary prefixes (cherry picked from commit de658de4a998dc3f205bb5882d06b5d1769c7db0) ([`6c79213d4`](https://github.com/rabbitmq/rabbitmq-server/commit/6c79213d49c336f891c9a87ead15a6f50b8b793b))
 * Merge pull request #2228 from rabbitmq/rabbitmq-server-2222-2 ([`b35ac6ee2`](https://github.com/rabbitmq/rabbitmq-server/commit/b35ac6ee2aef64a29de23ccfcc3988742a796005))
@@ -402,6 +407,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Add package changelog entries for 3.7.24-rc.1 ([`1962b1a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1962b1a1511a9de586d83afc33a5af91a2f3bfb2))
 * Merge pull request #114 from bogdando/fix_ci ([`54d7660`](https://github.com/rabbitmq/rabbitmq-server-release/commit/54d7660b189d0ee720c58132eb5dcddf3e59a7bc))
 * Add package changelog entries for 3.7.24-beta.1 ([`9af5624`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9af5624ab56b034b04714e0d9be93b54b690f71a))
 * Git: Sync .gitignore from master ([`c940be4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c940be4607121c10d633418ffbefb1f973351316))
