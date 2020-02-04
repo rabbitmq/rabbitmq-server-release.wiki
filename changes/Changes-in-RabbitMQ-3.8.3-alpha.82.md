@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.3-beta.2
+# Changes since RabbitMQ 3.8.3-beta.3
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -288,13 +288,6 @@ Commits since `v3.8.3-beta.2`:
 
 * Adapt to rabbitmq/rabbitmq-peer-discovery-common API changes ([`5a5927d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5a5927d14022db7319d8e519c608629f3af82df2))
 * (c) bump ([`c28421b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c28421bb5fe333f40b0ad32e318d95b01fe78442))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.3-beta.2`:
-
-* Merge pull request #114 from bogdando/fix_ci ([`ba90de2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ba90de205afa15169d1e43d5d3cee5a4e478c5de))
-* (c) bump ([`c1f908e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c1f908e41dc8550e7a3614019de695c99ced4b45))
 
 # Changes since RabbitMQ 3.8.2
 
@@ -703,6 +696,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Add package changelog entries for 3.8.3-beta.3 ([`767c9d8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/767c9d87618e9ea013003997fa650da59a72d5d8))
 * Merge pull request #114 from bogdando/fix_ci ([`ba90de2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ba90de205afa15169d1e43d5d3cee5a4e478c5de))
 * (c) bump ([`c1f908e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c1f908e41dc8550e7a3614019de695c99ced4b45))
 * Add package changelog entries for 3.8.3-beta.2 ([`a57adf2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a57adf2452d1f4d6e38ca849de30c761647f964d))
