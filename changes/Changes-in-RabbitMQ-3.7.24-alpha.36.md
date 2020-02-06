@@ -1,94 +1,11 @@
-# Changes since RabbitMQ 3.7.24-beta.1
+# Changes since RabbitMQ 3.7.24-rc.1
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.7.24-beta.1`:
+Commits since `v3.7.24-rc.1`:
 
 * Introduce rabbit_{exchange,amqqueue}:lookup_many/1 ([`864ec1e7b`](https://github.com/rabbitmq/rabbitmq-server/commit/864ec1e7b3834203f18cf6528910ff05aac0e40c))
 * rabbit_exchange:lookup/1: support lists of keys like rabbit_amqqueue does (cherry picked from commit 6eb7144387f89747e7d65b05a4dea42c20457e06) ([`f26104137`](https://github.com/rabbitmq/rabbitmq-server/commit/f26104137ac922d7ca0c76b8b33cc3f43e9009ec))
-* Remove duplicate specs ([`5ec6bbd04`](https://github.com/rabbitmq/rabbitmq-server/commit/5ec6bbd046d4caa248c9286e66e5effec87557b6))
-* rabbit_guide:string/2: support binary prefixes (cherry picked from commit de658de4a998dc3f205bb5882d06b5d1769c7db0) ([`6c79213d4`](https://github.com/rabbitmq/rabbitmq-server/commit/6c79213d49c336f891c9a87ead15a6f50b8b793b))
-* Merge pull request #2228 from rabbitmq/rabbitmq-server-2222-2 ([`b35ac6ee2`](https://github.com/rabbitmq/rabbitmq-server/commit/b35ac6ee2aef64a29de23ccfcc3988742a796005))
-* Make it possible to pre-configure cluster name via config ([`a1ac3cde0`](https://github.com/rabbitmq/rabbitmq-server/commit/a1ac3cde0c7815f0378f754815b06e04ebc6336c))
-* Merge pull request #2227 from rabbitmq/rabbitmq-server-2222 Override OTP handlers to gracefully shut down on SIGTERM, SIGQUIT (cherry picked from commit aa48d22d073c2b10122a920034dc4f6825424cab) ([`6ebf50b26`](https://github.com/rabbitmq/rabbitmq-server/commit/6ebf50b26f2eb6c2cac58ff368b367d263982845))
-* Merge pull request #2221 from loguntsov/patch-1 ([`399ae68df`](https://github.com/rabbitmq/rabbitmq-server/commit/399ae68df46b50d9badfa626e77db65a6237cc30))
-* fix decrypt_start_app_wrong_passphrase in unit_SUITE ([`f993dd2f8`](https://github.com/rabbitmq/rabbitmq-server/commit/f993dd2f8a1aceb7a674b573ed9ced34ada5b579))
-* unit_SUITE: Declare test plugins' dependencies ([`d5a57bdfe`](https://github.com/rabbitmq/rabbitmq-server/commit/d5a57bdfebe167e64931998faea058d484ebd5c2))
-* unit_SUITE: Fix test plugin's dependencies ([`8267eb498`](https://github.com/rabbitmq/rabbitmq-server/commit/8267eb49867691b55d467129ed9bc055571e6bdf))
-* rabbit_plugins: Filter non-plugins out ([`d6746af0e`](https://github.com/rabbitmq/rabbitmq-server/commit/d6746af0ea025878b34612a28a4268b773091391))
-* Merge pull request #2209 from rabbitmq/tomyouyou-tomyouyou-autoheal-l ([`b55db118b`](https://github.com/rabbitmq/rabbitmq-server/commit/b55db118b67ca3428302c1351bd3424941f209d8))
-* Drive-by change: correct a typo ([`3b2c600d2`](https://github.com/rabbitmq/rabbitmq-server/commit/3b2c600d2baaae6e2184a3e7454ba1faab286b13))
-* rabbit_feature_flags: Remove module part in local function calls ([`5fb67e353`](https://github.com/rabbitmq/rabbitmq-server/commit/5fb67e35392a3d38036dde185da509f5054e9124))
-* This feature flag log message should be a debug one ([`84305ace6`](https://github.com/rabbitmq/rabbitmq-server/commit/84305ace6ffbe2bae497fa10ab58cd7d1c935d33))
-* Merge pull request #2204 from rabbitmq/vesc-959-change-msg-to-debug ([`6d57e0a77`](https://github.com/rabbitmq/rabbitmq-server/commit/6d57e0a7746269cadef2f4903a2f1a0a03935202))
-* rabbit_variable_queue: Adapt to new rabbit_recovery_terms:open_table/1 ([`256d04778`](https://github.com/rabbitmq/rabbitmq-server/commit/256d047788030256bb15c00f824b84f5d92638b6))
-* rabbit_variable_queue: Normalize indentation ([`113d40977`](https://github.com/rabbitmq/rabbitmq-server/commit/113d40977b128e87fee468d765beef978beb0f6e))
-* Reformatted #2198 by @nyczol, references #2197, #2199 ([`fa78a548a`](https://github.com/rabbitmq/rabbitmq-server/commit/fa78a548a1407f5e1b5a646bbcff0b592fc63ae0))
-* Remove an assertion that doesn't make much sense post-#2195 ([`69e15ebb2`](https://github.com/rabbitmq/rabbitmq-server/commit/69e15ebb2ce398a084f0df96abebb9c7e48b5617))
-* Wait for virtual host recovery longer, ref #2195 ([`b73ae5e8b`](https://github.com/rabbitmq/rabbitmq-server/commit/b73ae5e8b719c2edb3f1f05471a0424d42053c30))
-* vhost_SUITE: update expectations post-#2195 ([`5a022822e`](https://github.com/rabbitmq/rabbitmq-server/commit/5a022822e7b466d5648f099e9b0c0f2b9d8d6b06))
-* Merge pull request #2195 from rabbitmq/rabbitmq-server-2194 ([`218a682f7`](https://github.com/rabbitmq/rabbitmq-server/commit/218a682f75558fb0c5709e318849a0eb0382b188))
-
-## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
-
-Commits since `v3.7.24-beta.1`:
-
-* Disable OTP 23 warnings for xref, too ([`13fa0ed`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/13fa0ed78dc503f91da145edb4b1a5e3dc4f1303))
-* Exclude http_uri:parse/2, too ([`7b194eb`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/7b194ebcef54de15118f3851b14515d204bf1b33))
-* Silence new deprecation warnings on OTP 23 ([`e68c992`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/e68c9924912503d83dfd43e541bd18e544e692ee))
-
-## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
-
-Commits since `v3.7.24-beta.1`:
-
-* Revert "Merge pull request #42 from rabbitmq/rabbitmq-management-760" ([`6387535`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/63875357abf430c12a0364a20bd6a0e84bb7338a))
-* Merge pull request #42 from rabbitmq/rabbitmq-management-760 ([`64fb5e5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/64fb5e53ffc8aaa89f2d1b5aa3fc1176a5ec26dc))
-
-## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
-
-Commits since `v3.7.24-beta.1`:
-
-* Merge pull request #91 from rabbitmq/rabbitmq-management-agent-90-reduce-log-spam ([`88bce2b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/88bce2b3d4216c2c4db6d8ae914411f24768c659))
-* Log missing handle.exe warnings as such, closes #90 ([`d849756`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d849756ca3e124a9cdb7c8b2e60d5bf8259bc82c))
-
-## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
-
-Commits since `v3.7.24-beta.1`:
-
-* Revert "Fixes a function_clause in httpc:request/5" ([`677ca591`](https://github.com/rabbitmq/rabbitmq-management/commit/677ca5910d9f4368ac46e7894017b1227fd813bf))
-* Merge pull request #768 from rabbitmq/rabbitmq-management-767 ([`6746b669`](https://github.com/rabbitmq/rabbitmq-management/commit/6746b669613d1dc1a3374f7e8ed20bd3beb281bd))
-* Allow ;charset=utf-8 in content-type header ([`1d338c6c`](https://github.com/rabbitmq/rabbitmq-management/commit/1d338c6c725f2ed59a7e907c50ff9de7469278b8))
-* Always allow OPTIONS for /api/login ([`b305eb9f`](https://github.com/rabbitmq/rabbitmq-management/commit/b305eb9f7a9a7180518afac4548e42d4aa32fbda))
-* Merge pull request #765 from rabbitmq/post-login-endpoint ([`ceb84cd6`](https://github.com/rabbitmq/rabbitmq-management/commit/ceb84cd618a347d2c6423525df0ab379a087345b))
-
-## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
-
-Commits since `v3.7.24-beta.1`:
-
-* Merge pull request #3 from nopjia/master ([`cc0b30c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cc0b30c3e9b900da8fb794374f218886293432fa))
-
-## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
-
-Commits since `v3.7.24-beta.1`:
-
-* Ignore xrefr ([`5ca8792`](https://github.com/rabbitmq/rabbitmq-aws/commit/5ca8792f54eb048327d7445559eae8237acfb8cb))
-* Disable OTP 23 warnings for xref, too ([`6a4de40`](https://github.com/rabbitmq/rabbitmq-aws/commit/6a4de4093f0dee09a0c59fd40c6fc0d0fd0f38b7))
-* Silence one more deprecation warning new in OTP 23 ([`0a18a77`](https://github.com/rabbitmq/rabbitmq-aws/commit/0a18a7757904279f72373e1cd775e9a919caa4a4))
-* Silence new deprecation warnings on OTP 23 ([`75e1668`](https://github.com/rabbitmq/rabbitmq-aws/commit/75e1668f974e39836dcaeddac8a725b137a996b6))
-
-## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
-
-Commits since `v3.7.24-beta.1`:
-
-* Disable OTP 23 warnings for xref, too ([`f6c5c0c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6c5c0cf806fb80367fe4c9ddbdc1a5f6a4a027e))
-* Silence new deprecation warnings on OTP 23 ([`b377979`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b3779793c6371cef986337cd166148ec40df1599))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.7.24-beta.1`:
-
-* Add package changelog entries for 3.7.24-rc.1 ([`1962b1a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1962b1a1511a9de586d83afc33a5af91a2f3bfb2))
-* Merge pull request #114 from bogdando/fix_ci ([`54d7660`](https://github.com/rabbitmq/rabbitmq-server-release/commit/54d7660b189d0ee720c58132eb5dcddf3e59a7bc))
 
 # Changes since RabbitMQ 3.7.23
 
