@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_env_SUITE: Check if $RABBITMQ_FEATURE_FLAGS is overridden ([`9b6353d`](https://github.com/rabbitmq/rabbitmq-common/commit/9b6353d0e674dc7800659fb3c77b616852876f06))
 * rabbit_env: Set $RABBITMQ_ENABLED_PLUGINS to an empty string to disable all plugins ([`46e4678`](https://github.com/rabbitmq/rabbitmq-common/commit/46e4678aa9c164ad7fe2a0096eecea2527d153ae))
 * rabbit_nodes_common: New name_type/1 function ([`4272b4c`](https://github.com/rabbitmq/rabbitmq-common/commit/4272b4c94cb41a50b1ea52d7a0709d7561eb06cc))
 * rabbit_env: Improve how we locate the plugins directory ([`4665bef`](https://github.com/rabbitmq/rabbitmq-common/commit/4665befd7e350bb94290fc816bb6fa8d97db2b29))
@@ -535,6 +536,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add unsafe-inline to CSP policy ([`ec6c0f9f`](https://github.com/rabbitmq/rabbitmq-management/commit/ec6c0f9f6f38f5a9a35ebc7d2c592824838504cf))
 * Revert "Fixes a function_clause in httpc:request/5" ([`28e31397`](https://github.com/rabbitmq/rabbitmq-management/commit/28e313978d24c6f9658ac28d6342db21b9327101))
 * Fixes a function_clause in httpc:request/5 ([`604fc635`](https://github.com/rabbitmq/rabbitmq-management/commit/604fc63568e31964e419f9f060323f3b94dd6d8e))
 * Add test for CSP headers ([`3fd96b8e`](https://github.com/rabbitmq/rabbitmq-management/commit/3fd96b8e2f22ff2a4248a749efeea9558cff8cd3))
@@ -580,7 +582,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Remove K8S config related to rabbitmq/rabbitmq-prometheus#24 ([`e3df449`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3df449dd78babcb170f7b9df8b024ed0d5fb138))
+* Partially replicate the deployment mentioned in #24 ([`9c7624d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9c7624d9b599ece6927fb744a880f9b0c5a3239c))
+* Bump RabbitMQ to latest dev & OTP to latest stable ([`a853eb2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a853eb29eac7277786a1dfb369b13c5945e62011))
+* Make rabbitmq_prometheus compile ([`02141af`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/02141af9328c1ef641645f518b505a28a319fe73))
 * Fix QQ PerfTest instance name in Prometheus config ([`5ffff2c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5ffff2cef03007ff6c3dfaddfe6f9feafd8ea9f7))
+* Option to aggregate channel, queue and connection metrics ([`57b6256`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57b6256e45a2b5d7108537a0afb17c95d9c7b515))
 * Use $(JQ) instead of jq to reference the cli ([`57ab22c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57ab22c99f846d3fa171e9de7eae4fa07b5d2acf))
 * Convert raft_entry_commit_latency to seconds & be explicit about unit ([`a363a92`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a363a92a59c4c43bf6d7f74e6ee32d71455d8215))
 * Update Docker image to latest dev ([`dd11738`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd11738547177c0d83e9099147e6ccb042e38ea9))
@@ -871,6 +878,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Use 2-node and rise time limits for Jepsen case ([`f92d36d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f92d36d30e2cf0258a4da4986360e448421d61a4))
 * Fix upstream Travis CI for rabbitmq-server-ha ([`44cdf9b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/44cdf9b2a3733f57f5391750b7ff8448439bd863))
 * Allow operator to disable iptables client blocking ([`6c33da5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6c33da543b954eabbc26cb73258e25af684e8565))
 * (c) bump ([`b0f49e1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b0f49e1517b2d7553e61798d384534591971d452))
@@ -893,6 +901,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* rabbit_env_SUITE: Check if $RABBITMQ_FEATURE_FLAGS is overridden ([`9b6353d`](https://github.com/rabbitmq/rabbitmq-common/commit/9b6353d0e674dc7800659fb3c77b616852876f06))
 * rabbit_env: Set $RABBITMQ_ENABLED_PLUGINS to an empty string to disable all plugins ([`46e4678`](https://github.com/rabbitmq/rabbitmq-common/commit/46e4678aa9c164ad7fe2a0096eecea2527d153ae))
 * rabbit_nodes_common: New name_type/1 function ([`4272b4c`](https://github.com/rabbitmq/rabbitmq-common/commit/4272b4c94cb41a50b1ea52d7a0709d7561eb06cc))
 * rabbit_env: Improve how we locate the plugins directory ([`4665bef`](https://github.com/rabbitmq/rabbitmq-common/commit/4665befd7e350bb94290fc816bb6fa8d97db2b29))
@@ -3954,6 +3963,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Add unsafe-inline to CSP policy ([`ec6c0f9f`](https://github.com/rabbitmq/rabbitmq-management/commit/ec6c0f9f6f38f5a9a35ebc7d2c592824838504cf))
 * Revert "Fixes a function_clause in httpc:request/5" ([`28e31397`](https://github.com/rabbitmq/rabbitmq-management/commit/28e313978d24c6f9658ac28d6342db21b9327101))
 * Fixes a function_clause in httpc:request/5 ([`604fc635`](https://github.com/rabbitmq/rabbitmq-management/commit/604fc63568e31964e419f9f060323f3b94dd6d8e))
 * Add test for CSP headers ([`3fd96b8e`](https://github.com/rabbitmq/rabbitmq-management/commit/3fd96b8e2f22ff2a4248a749efeea9558cff8cd3))
@@ -4327,7 +4337,12 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Remove K8S config related to rabbitmq/rabbitmq-prometheus#24 ([`e3df449`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3df449dd78babcb170f7b9df8b024ed0d5fb138))
+* Partially replicate the deployment mentioned in #24 ([`9c7624d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9c7624d9b599ece6927fb744a880f9b0c5a3239c))
+* Bump RabbitMQ to latest dev & OTP to latest stable ([`a853eb2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a853eb29eac7277786a1dfb369b13c5945e62011))
+* Make rabbitmq_prometheus compile ([`02141af`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/02141af9328c1ef641645f518b505a28a319fe73))
 * Fix QQ PerfTest instance name in Prometheus config ([`5ffff2c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5ffff2cef03007ff6c3dfaddfe6f9feafd8ea9f7))
+* Option to aggregate channel, queue and connection metrics ([`57b6256`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57b6256e45a2b5d7108537a0afb17c95d9c7b515))
 * Use $(JQ) instead of jq to reference the cli ([`57ab22c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57ab22c99f846d3fa171e9de7eae4fa07b5d2acf))
 * Convert raft_entry_commit_latency to seconds & be explicit about unit ([`a363a92`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a363a92a59c4c43bf6d7f74e6ee32d71455d8215))
 * Update Docker image to latest dev ([`dd11738`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd11738547177c0d83e9099147e6ccb042e38ea9))
@@ -5493,6 +5508,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use 2-node and rise time limits for Jepsen case ([`f92d36d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f92d36d30e2cf0258a4da4986360e448421d61a4))
 * Fix upstream Travis CI for rabbitmq-server-ha ([`44cdf9b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/44cdf9b2a3733f57f5391750b7ff8448439bd863))
 * Allow operator to disable iptables client blocking ([`6c33da5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6c33da543b954eabbc26cb73258e25af684e8565))
 * (c) bump ([`b0f49e1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b0f49e1517b2d7553e61798d384534591971d452))
