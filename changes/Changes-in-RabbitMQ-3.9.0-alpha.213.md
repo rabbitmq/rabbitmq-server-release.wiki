@@ -582,6 +582,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Bump to latest RabbitMQ 3.9.0 dev build & Erlang/OTP v22.2.6 ([`7734a5a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7734a5a34f7991d608cb78906dc95f4adcd644bf))
+* Replace histogram type with gauge for raft_entry_commit_latency_seconds ([`3a24c4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3a24c4a7b44e3cb4c1b60918c85052bf667a053e))
 * Remove K8S config related to rabbitmq/rabbitmq-prometheus#24 ([`e3df449`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3df449dd78babcb170f7b9df8b024ed0d5fb138))
 * Partially replicate the deployment mentioned in #24 ([`9c7624d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9c7624d9b599ece6927fb744a880f9b0c5a3239c))
 * Bump RabbitMQ to latest dev & OTP to latest stable ([`a853eb2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a853eb29eac7277786a1dfb369b13c5945e62011))
@@ -4337,6 +4339,8 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Bump to latest RabbitMQ 3.9.0 dev build & Erlang/OTP v22.2.6 ([`7734a5a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7734a5a34f7991d608cb78906dc95f4adcd644bf))
+* Replace histogram type with gauge for raft_entry_commit_latency_seconds ([`3a24c4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3a24c4a7b44e3cb4c1b60918c85052bf667a053e))
 * Remove K8S config related to rabbitmq/rabbitmq-prometheus#24 ([`e3df449`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3df449dd78babcb170f7b9df8b024ed0d5fb138))
 * Partially replicate the deployment mentioned in #24 ([`9c7624d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9c7624d9b599ece6927fb744a880f9b0c5a3239c))
 * Bump RabbitMQ to latest dev & OTP to latest stable ([`a853eb2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a853eb29eac7277786a1dfb369b13c5945e62011))
