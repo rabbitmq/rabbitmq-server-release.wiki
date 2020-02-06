@@ -7,6 +7,12 @@ Commits since `v3.7.24-rc.1`:
 * Introduce rabbit_{exchange,amqqueue}:lookup_many/1 ([`864ec1e7b`](https://github.com/rabbitmq/rabbitmq-server/commit/864ec1e7b3834203f18cf6528910ff05aac0e40c))
 * rabbit_exchange:lookup/1: support lists of keys like rabbit_amqqueue does (cherry picked from commit 6eb7144387f89747e7d65b05a4dea42c20457e06) ([`f26104137`](https://github.com/rabbitmq/rabbitmq-server/commit/f26104137ac922d7ca0c76b8b33cc3f43e9009ec))
 
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.7.24-rc.1`:
+
+* Merge pull request #769 from rabbitmq/lrb-fix-csp ([`5cb600ce`](https://github.com/rabbitmq/rabbitmq-management/commit/5cb600cec17b37e748a53258e3645e9b2173105d))
+
 # Changes since RabbitMQ 3.7.23
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -205,6 +211,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Merge pull request #769 from rabbitmq/lrb-fix-csp ([`5cb600ce`](https://github.com/rabbitmq/rabbitmq-management/commit/5cb600cec17b37e748a53258e3645e9b2173105d))
 * Revert "Fixes a function_clause in httpc:request/5" ([`677ca591`](https://github.com/rabbitmq/rabbitmq-management/commit/677ca5910d9f4368ac46e7894017b1227fd813bf))
 * Merge pull request #768 from rabbitmq/rabbitmq-management-767 ([`6746b669`](https://github.com/rabbitmq/rabbitmq-management/commit/6746b669613d1dc1a3374f7e8ed20bd3beb281bd))
 * Allow ;charset=utf-8 in content-type header ([`1d338c6c`](https://github.com/rabbitmq/rabbitmq-management/commit/1d338c6c725f2ed59a7e907c50ff9de7469278b8))
