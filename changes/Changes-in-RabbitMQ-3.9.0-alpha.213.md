@@ -880,6 +880,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Fix make target for building Docker image using local RabbitMQ dev ([`f96937f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f96937f34d65d9c1e1d27327af7325d94781ca6d))
+* Add make target to build docker image using the local RabbitMQ dev ([`53a34fc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/53a34fc36830bd9a9572e81daeca2961a4d58bb0))
+* Do not use tar flags for reproducible builds on macOS ([`7f9c45a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7f9c45ac00137288cfb632cdfa093bc2f87c045b))
+* Makefile: Improve Hex cache export ([`52e6c65`](https://github.com/rabbitmq/rabbitmq-server-release/commit/52e6c65e004affb27489aab2d1bda2ca51aa7519))
 * Use 2-node and rise time limits for Jepsen case ([`f92d36d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f92d36d30e2cf0258a4da4986360e448421d61a4))
 * Fix upstream Travis CI for rabbitmq-server-ha ([`44cdf9b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/44cdf9b2a3733f57f5391750b7ff8448439bd863))
 * Allow operator to disable iptables client blocking ([`6c33da5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6c33da543b954eabbc26cb73258e25af684e8565))
@@ -5512,6 +5516,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fix make target for building Docker image using local RabbitMQ dev ([`f96937f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f96937f34d65d9c1e1d27327af7325d94781ca6d))
+* Add make target to build docker image using the local RabbitMQ dev ([`53a34fc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/53a34fc36830bd9a9572e81daeca2961a4d58bb0))
+* Do not use tar flags for reproducible builds on macOS ([`7f9c45a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7f9c45ac00137288cfb632cdfa093bc2f87c045b))
+* Makefile: Improve Hex cache export ([`52e6c65`](https://github.com/rabbitmq/rabbitmq-server-release/commit/52e6c65e004affb27489aab2d1bda2ca51aa7519))
 * Use 2-node and rise time limits for Jepsen case ([`f92d36d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f92d36d30e2cf0258a4da4986360e448421d61a4))
 * Fix upstream Travis CI for rabbitmq-server-ha ([`44cdf9b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/44cdf9b2a3733f57f5391750b7ff8448439bd863))
 * Allow operator to disable iptables client blocking ([`6c33da5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6c33da543b954eabbc26cb73258e25af684e8565))
