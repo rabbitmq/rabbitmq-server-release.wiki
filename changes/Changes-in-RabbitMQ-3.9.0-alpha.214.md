@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_misc:sort_field_table/1: support map arguments ([`ac3f53b`](https://github.com/rabbitmq/rabbitmq-common/commit/ac3f53bf0d26221954f5a83f6a387af268ebb170))
 * rabbit_env_SUITE: Check if $RABBITMQ_FEATURE_FLAGS is overridden ([`9b6353d`](https://github.com/rabbitmq/rabbitmq-common/commit/9b6353d0e674dc7800659fb3c77b616852876f06))
 * rabbit_env: Set $RABBITMQ_ENABLED_PLUGINS to an empty string to disable all plugins ([`46e4678`](https://github.com/rabbitmq/rabbitmq-common/commit/46e4678aa9c164ad7fe2a0096eecea2527d153ae))
 * rabbit_nodes_common: New name_type/1 function ([`4272b4c`](https://github.com/rabbitmq/rabbitmq-common/commit/4272b4c94cb41a50b1ea52d7a0709d7561eb06cc))
@@ -53,6 +54,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_binding: a few helpers to make it easier to delete bindings ([`0e5f68240`](https://github.com/rabbitmq/rabbitmq-server/commit/0e5f6824004543b63102fe7c211b4364f5c3adbc))
 * rabbit_mnesia_rename: Use the new rabbit_nodes_common:name_type() function ([`96359ed3c`](https://github.com/rabbitmq/rabbitmq-server/commit/96359ed3c6d7d1555e3ffaa9ffb59d2b1a7d8b52))
 * Move all RabbitMQ-specific environment variables to `rabbit_env` ([`15b07b66c`](https://github.com/rabbitmq/rabbitmq-server/commit/15b07b66ceba56509da843f73c8c9a151bd6d08c))
 * Refactor definition import functions to log less ([`3be5483ec`](https://github.com/rabbitmq/rabbitmq-server/commit/3be5483ec22feca1460e09aaf21b629c9c72ec3e))
@@ -907,6 +909,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* rabbit_misc:sort_field_table/1: support map arguments ([`ac3f53b`](https://github.com/rabbitmq/rabbitmq-common/commit/ac3f53bf0d26221954f5a83f6a387af268ebb170))
 * rabbit_env_SUITE: Check if $RABBITMQ_FEATURE_FLAGS is overridden ([`9b6353d`](https://github.com/rabbitmq/rabbitmq-common/commit/9b6353d0e674dc7800659fb3c77b616852876f06))
 * rabbit_env: Set $RABBITMQ_ENABLED_PLUGINS to an empty string to disable all plugins ([`46e4678`](https://github.com/rabbitmq/rabbitmq-common/commit/46e4678aa9c164ad7fe2a0096eecea2527d153ae))
 * rabbit_nodes_common: New name_type/1 function ([`4272b4c`](https://github.com/rabbitmq/rabbitmq-common/commit/4272b4c94cb41a50b1ea52d7a0709d7561eb06cc))
@@ -1191,6 +1194,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_binding: a few helpers to make it easier to delete bindings ([`0e5f68240`](https://github.com/rabbitmq/rabbitmq-server/commit/0e5f6824004543b63102fe7c211b4364f5c3adbc))
 * rabbit_mnesia_rename: Use the new rabbit_nodes_common:name_type() function ([`96359ed3c`](https://github.com/rabbitmq/rabbitmq-server/commit/96359ed3c6d7d1555e3ffaa9ffb59d2b1a7d8b52))
 * Move all RabbitMQ-specific environment variables to `rabbit_env` ([`15b07b66c`](https://github.com/rabbitmq/rabbitmq-server/commit/15b07b66ceba56509da843f73c8c9a151bd6d08c))
 * Refactor definition import functions to log less ([`3be5483ec`](https://github.com/rabbitmq/rabbitmq-server/commit/3be5483ec22feca1460e09aaf21b629c9c72ec3e))
