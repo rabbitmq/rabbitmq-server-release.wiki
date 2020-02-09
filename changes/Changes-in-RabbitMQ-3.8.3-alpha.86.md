@@ -4,6 +4,7 @@
 
 Commits since `v3.8.3-beta.3`:
 
+* rabbit_misc:sort_field_table/1: support map arguments ([`f968b20`](https://github.com/rabbitmq/rabbitmq-common/commit/f968b20a6d238525ccc0f79e558d2c99e3e823a5))
 * Ra: 1.0.6 ([`724031b`](https://github.com/rabbitmq/rabbitmq-common/commit/724031b849f4602655cd97df324eacd7099bbc6e))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
@@ -266,6 +267,7 @@ Commits since `v3.8.3-beta.3`:
 
 Commits since `v3.8.2`:
 
+* rabbit_misc:sort_field_table/1: support map arguments ([`f968b20`](https://github.com/rabbitmq/rabbitmq-common/commit/f968b20a6d238525ccc0f79e558d2c99e3e823a5))
 * Ra: 1.0.6 ([`724031b`](https://github.com/rabbitmq/rabbitmq-common/commit/724031b849f4602655cd97df324eacd7099bbc6e))
 * (c) bump ([`216bfce`](https://github.com/rabbitmq/rabbitmq-common/commit/216bfcebf62bbed9dc88e913beee873f40c7ce05))
 * rabbit_writer state: gc_threshold => writer_gc_threshold, references #343 ([`de6a468`](https://github.com/rabbitmq/rabbitmq-common/commit/de6a4680d68f1af145e2b08497a0b53acf026f6d))
