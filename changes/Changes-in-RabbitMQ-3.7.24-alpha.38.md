@@ -1,5 +1,12 @@
 # Changes since RabbitMQ 3.7.24-rc.1
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.24-rc.1`:
+
+* formatting & wording ([`f6a65ed`](https://github.com/rabbitmq/rabbitmq-common/commit/f6a65ed6ce6a04beed92a063a0776af0d6af2770))
+* improve handling of absent queues assumed to be alive ([`2cba481`](https://github.com/rabbitmq/rabbitmq-common/commit/2cba481ddc5ea5218aada34d77338e8ac55bac23))
+
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.24-rc.1`:
@@ -19,6 +26,8 @@ Commits since `v3.7.24-rc.1`:
 
 Commits since `v3.7.23`:
 
+* formatting & wording ([`f6a65ed`](https://github.com/rabbitmq/rabbitmq-common/commit/f6a65ed6ce6a04beed92a063a0776af0d6af2770))
+* improve handling of absent queues assumed to be alive ([`2cba481`](https://github.com/rabbitmq/rabbitmq-common/commit/2cba481ddc5ea5218aada34d77338e8ac55bac23))
 * Merge branch 'nyczol-configurable_gc_threshold' ([`b70710a`](https://github.com/rabbitmq/rabbitmq-common/commit/b70710a8ddd276db831886e0debc6a5c661e61dd))
 * Git: Sync .gitignore from master ([`6ab6b04`](https://github.com/rabbitmq/rabbitmq-common/commit/6ab6b04f62bec811c3b5b82103a6e9771fc992d0))
 * rabbitmq-components.mk: Locate Umbrella relative to $(APPS_DIR)/my_app as well ([`c9acbb7`](https://github.com/rabbitmq/rabbitmq-common/commit/c9acbb7782eebec85b130f0c77ea01d7e9b9a1da))
