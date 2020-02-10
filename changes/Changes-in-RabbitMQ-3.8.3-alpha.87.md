@@ -11,6 +11,10 @@ Commits since `v3.8.3-beta.3`:
 
 Commits since `v3.8.3-beta.3`:
 
+* Merge pull request #2233 from Ayanda-D/handle-absent-alive-queues ([`a3556d90e`](https://github.com/rabbitmq/rabbitmq-server/commit/a3556d90e9d79ddd23eb627653428ca159490833))
+* Wording ([`accf6f40a`](https://github.com/rabbitmq/rabbitmq-server/commit/accf6f40a3fb44d2340c0803535ca37e73f0e79e))
+* improve handling of absent queues assumed to be alive ([`fd9ddaa74`](https://github.com/rabbitmq/rabbitmq-server/commit/fd9ddaa7488bbb3d06cea8a88dd0e5559d145751))
+* rabbit_binding: a few helpers to make it easier to delete bindings ([`7eddadbee`](https://github.com/rabbitmq/rabbitmq-server/commit/7eddadbee3ecc10143e1320a411d7cbf4ee0f5d0))
 * Fix rabbit_fifo tests after aux eval/tick changes ([`9f82ac8bd`](https://github.com/rabbitmq/rabbitmq-server/commit/9f82ac8bdf4d603c55514204ee9633ca10e17352))
 * Update rabbit_fifo with Ra aux changes ([`7c3a1b7ca`](https://github.com/rabbitmq/rabbitmq-server/commit/7c3a1b7cadcdccaa57ea4fa1edee84652c47891e))
 * Update rabbitmq-components.mk ([`f30361822`](https://github.com/rabbitmq/rabbitmq-server/commit/f3036182239b4fd2ec575bc1719d950b54891c57))
@@ -281,6 +285,10 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #2233 from Ayanda-D/handle-absent-alive-queues ([`a3556d90e`](https://github.com/rabbitmq/rabbitmq-server/commit/a3556d90e9d79ddd23eb627653428ca159490833))
+* Wording ([`accf6f40a`](https://github.com/rabbitmq/rabbitmq-server/commit/accf6f40a3fb44d2340c0803535ca37e73f0e79e))
+* improve handling of absent queues assumed to be alive ([`fd9ddaa74`](https://github.com/rabbitmq/rabbitmq-server/commit/fd9ddaa7488bbb3d06cea8a88dd0e5559d145751))
+* rabbit_binding: a few helpers to make it easier to delete bindings ([`7eddadbee`](https://github.com/rabbitmq/rabbitmq-server/commit/7eddadbee3ecc10143e1320a411d7cbf4ee0f5d0))
 * Fix rabbit_fifo tests after aux eval/tick changes ([`9f82ac8bd`](https://github.com/rabbitmq/rabbitmq-server/commit/9f82ac8bdf4d603c55514204ee9633ca10e17352))
 * Update rabbit_fifo with Ra aux changes ([`7c3a1b7ca`](https://github.com/rabbitmq/rabbitmq-server/commit/7c3a1b7cadcdccaa57ea4fa1edee84652c47891e))
 * Update rabbitmq-components.mk ([`f30361822`](https://github.com/rabbitmq/rabbitmq-server/commit/f3036182239b4fd2ec575bc1719d950b54891c57))
