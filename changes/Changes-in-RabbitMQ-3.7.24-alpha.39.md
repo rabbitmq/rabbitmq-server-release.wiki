@@ -4,6 +4,7 @@
 
 Commits since `v3.7.24-rc.1`:
 
+* Transitonal step for OTP 23 [master] compat ([`584efd1`](https://github.com/rabbitmq/rabbitmq-common/commit/584efd1e586d72cae292ee7fe5b12f7e31e4ef4b))
 * formatting & wording ([`f6a65ed`](https://github.com/rabbitmq/rabbitmq-common/commit/f6a65ed6ce6a04beed92a063a0776af0d6af2770))
 * improve handling of absent queues assumed to be alive ([`2cba481`](https://github.com/rabbitmq/rabbitmq-common/commit/2cba481ddc5ea5218aada34d77338e8ac55bac23))
 
@@ -26,6 +27,7 @@ Commits since `v3.7.24-rc.1`:
 
 Commits since `v3.7.23`:
 
+* Transitonal step for OTP 23 [master] compat ([`584efd1`](https://github.com/rabbitmq/rabbitmq-common/commit/584efd1e586d72cae292ee7fe5b12f7e31e4ef4b))
 * formatting & wording ([`f6a65ed`](https://github.com/rabbitmq/rabbitmq-common/commit/f6a65ed6ce6a04beed92a063a0776af0d6af2770))
 * improve handling of absent queues assumed to be alive ([`2cba481`](https://github.com/rabbitmq/rabbitmq-common/commit/2cba481ddc5ea5218aada34d77338e8ac55bac23))
 * Merge branch 'nyczol-configurable_gc_threshold' ([`b70710a`](https://github.com/rabbitmq/rabbitmq-common/commit/b70710a8ddd276db831886e0debc6a5c661e61dd))
