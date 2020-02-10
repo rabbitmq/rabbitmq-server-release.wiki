@@ -587,6 +587,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Fix 0/0 and enable all tests ([`0743931`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/07439319f1c07854365df8ee3fa5e736813f5f42))
+* Aggregate metrics by default ([`378da2f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/378da2f7c32a03712e5f6b2181e102bce3c402a3))
 * Bump to latest RabbitMQ 3.9.0 dev build & Erlang/OTP v22.2.6 ([`7734a5a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7734a5a34f7991d608cb78906dc95f4adcd644bf))
 * Replace histogram type with gauge for raft_entry_commit_latency_seconds ([`3a24c4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3a24c4a7b44e3cb4c1b60918c85052bf667a053e))
 * Remove K8S config related to rabbitmq/rabbitmq-prometheus#24 ([`e3df449`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3df449dd78babcb170f7b9df8b024ed0d5fb138))
@@ -4353,6 +4355,8 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Fix 0/0 and enable all tests ([`0743931`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/07439319f1c07854365df8ee3fa5e736813f5f42))
+* Aggregate metrics by default ([`378da2f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/378da2f7c32a03712e5f6b2181e102bce3c402a3))
 * Bump to latest RabbitMQ 3.9.0 dev build & Erlang/OTP v22.2.6 ([`7734a5a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7734a5a34f7991d608cb78906dc95f4adcd644bf))
 * Replace histogram type with gauge for raft_entry_commit_latency_seconds ([`3a24c4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3a24c4a7b44e3cb4c1b60918c85052bf667a053e))
 * Remove K8S config related to rabbitmq/rabbitmq-prometheus#24 ([`e3df449`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e3df449dd78babcb170f7b9df8b024ed0d5fb138))
