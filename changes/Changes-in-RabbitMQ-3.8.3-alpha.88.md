@@ -4,6 +4,7 @@
 
 Commits since `v3.8.3-beta.3`:
 
+* Transitonal step for OTP 23 [master] compat ([`e73b091`](https://github.com/rabbitmq/rabbitmq-common/commit/e73b09166c9ad0c4e9b8ae619aac580fee226953))
 * rabbit_misc:sort_field_table/1: support map arguments ([`f968b20`](https://github.com/rabbitmq/rabbitmq-common/commit/f968b20a6d238525ccc0f79e558d2c99e3e823a5))
 * Ra: 1.0.6 ([`724031b`](https://github.com/rabbitmq/rabbitmq-common/commit/724031b849f4602655cd97df324eacd7099bbc6e))
 
@@ -271,6 +272,7 @@ Commits since `v3.8.3-beta.3`:
 
 Commits since `v3.8.2`:
 
+* Transitonal step for OTP 23 [master] compat ([`e73b091`](https://github.com/rabbitmq/rabbitmq-common/commit/e73b09166c9ad0c4e9b8ae619aac580fee226953))
 * rabbit_misc:sort_field_table/1: support map arguments ([`f968b20`](https://github.com/rabbitmq/rabbitmq-common/commit/f968b20a6d238525ccc0f79e558d2c99e3e823a5))
 * Ra: 1.0.6 ([`724031b`](https://github.com/rabbitmq/rabbitmq-common/commit/724031b849f4602655cd97df324eacd7099bbc6e))
 * (c) bump ([`216bfce`](https://github.com/rabbitmq/rabbitmq-common/commit/216bfcebf62bbed9dc88e913beee873f40c7ce05))
