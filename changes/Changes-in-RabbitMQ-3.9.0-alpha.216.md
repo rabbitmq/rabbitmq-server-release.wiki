@@ -54,6 +54,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Format pid correctly ([`6b8c24786`](https://github.com/rabbitmq/rabbitmq-server/commit/6b8c2478600105f458d16c7bfc38ed6beed94168))
 * Wording ([`9851a9dd2`](https://github.com/rabbitmq/rabbitmq-server/commit/9851a9dd254a1861dc3f0f51255e5f901b189752))
 * improve handling of absent queues assumed to be alive ([`ea24a686d`](https://github.com/rabbitmq/rabbitmq-server/commit/ea24a686d8525c01543e03487a067e8161aa6011))
 * rabbit_binding: a few helpers to make it easier to delete bindings ([`0e5f68240`](https://github.com/rabbitmq/rabbitmq-server/commit/0e5f6824004543b63102fe7c211b4364f5c3adbc))
@@ -1196,6 +1197,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Format pid correctly ([`6b8c24786`](https://github.com/rabbitmq/rabbitmq-server/commit/6b8c2478600105f458d16c7bfc38ed6beed94168))
 * Wording ([`9851a9dd2`](https://github.com/rabbitmq/rabbitmq-server/commit/9851a9dd254a1861dc3f0f51255e5f901b189752))
 * improve handling of absent queues assumed to be alive ([`ea24a686d`](https://github.com/rabbitmq/rabbitmq-server/commit/ea24a686d8525c01543e03487a067e8161aa6011))
 * rabbit_binding: a few helpers to make it easier to delete bindings ([`0e5f68240`](https://github.com/rabbitmq/rabbitmq-server/commit/0e5f6824004543b63102fe7c211b4364f5c3adbc))
