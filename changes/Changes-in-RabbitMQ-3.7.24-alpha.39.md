@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.24-rc.1
+# Changes since RabbitMQ 3.7.24-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -342,6 +342,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Add package changelog entries for 3.7.24-rc.2 ([`ec1e544`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ec1e54472743a98fb14005cba8755371fe3b4f71))
 * Add package changelog entries for 3.7.24-rc.1 ([`1962b1a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1962b1a1511a9de586d83afc33a5af91a2f3bfb2))
 * Merge pull request #114 from bogdando/fix_ci ([`54d7660`](https://github.com/rabbitmq/rabbitmq-server-release/commit/54d7660b189d0ee720c58132eb5dcddf3e59a7bc))
 * Add package changelog entries for 3.7.24-beta.1 ([`9af5624`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9af5624ab56b034b04714e0d9be93b54b690f71a))
