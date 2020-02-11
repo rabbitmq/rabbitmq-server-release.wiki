@@ -1,25 +1,23 @@
 # Changes since RabbitMQ 3.7.24-rc.2
 
-## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
-Commits since `v3.7.24-rc.1`:
+Commits since `v3.7.24-rc.2`:
 
-* Transitonal step for OTP 23 [master] compat ([`584efd1`](https://github.com/rabbitmq/rabbitmq-common/commit/584efd1e586d72cae292ee7fe5b12f7e31e4ef4b))
-* formatting & wording ([`f6a65ed`](https://github.com/rabbitmq/rabbitmq-common/commit/f6a65ed6ce6a04beed92a063a0776af0d6af2770))
-* improve handling of absent queues assumed to be alive ([`2cba481`](https://github.com/rabbitmq/rabbitmq-common/commit/2cba481ddc5ea5218aada34d77338e8ac55bac23))
+* Transitionary step for OTP 23 [master] compatibility ([`7403844`](https://github.com/rabbitmq/rabbitmq-federation/commit/7403844322ef35c6e0f45816a84a589cf1a5ee44))
+* Transitionary step for OTP 23 [master] compatibility ([`7698526`](https://github.com/rabbitmq/rabbitmq-federation/commit/769852624015d4970d7ec52165464463b476d374))
 
-## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.7.24-rc.1`:
+Commits since `v3.7.24-rc.2`:
 
-* Introduce rabbit_{exchange,amqqueue}:lookup_many/1 ([`864ec1e7b`](https://github.com/rabbitmq/rabbitmq-server/commit/864ec1e7b3834203f18cf6528910ff05aac0e40c))
-* rabbit_exchange:lookup/1: support lists of keys like rabbit_amqqueue does (cherry picked from commit 6eb7144387f89747e7d65b05a4dea42c20457e06) ([`f26104137`](https://github.com/rabbitmq/rabbitmq-server/commit/f26104137ac922d7ca0c76b8b33cc3f43e9009ec))
+* Transitionary step for OTP 23 [master] compatibility ([`25d2de2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/25d2de212e07d27cd660fd9c093500444f6a5df6))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.7.24-rc.1`:
+Commits since `v3.7.24-rc.2`:
 
-* Merge pull request #769 from rabbitmq/lrb-fix-csp ([`5cb600ce`](https://github.com/rabbitmq/rabbitmq-management/commit/5cb600cec17b37e748a53258e3645e9b2173105d))
+* Transitionary step for OTP 23 [master] compatibility ([`d786c949`](https://github.com/rabbitmq/rabbitmq-management/commit/d786c94938ac7f03612654e0711787852d403ca2))
 
 # Changes since RabbitMQ 3.7.23
 
@@ -138,6 +136,8 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Transitionary step for OTP 23 [master] compatibility ([`7403844`](https://github.com/rabbitmq/rabbitmq-federation/commit/7403844322ef35c6e0f45816a84a589cf1a5ee44))
+* Transitionary step for OTP 23 [master] compatibility ([`7698526`](https://github.com/rabbitmq/rabbitmq-federation/commit/769852624015d4970d7ec52165464463b476d374))
 * Make #amqqueue{} a private record ([`d877e20`](https://github.com/rabbitmq/rabbitmq-federation/commit/d877e20db28b5d7ec2c2a5589b047d3302dbaffe))
 * Git: Sync .gitignore from master ([`7e9f7fc`](https://github.com/rabbitmq/rabbitmq-federation/commit/7e9f7fcc2b524484c89f81a05e8155f0823d0d1a))
 * Update rabbitmq-components.mk ([`a9a4fbd`](https://github.com/rabbitmq/rabbitmq-federation/commit/a9a4fbd509c35fa275a7a59232de5db1b1ab02a7))
@@ -213,6 +213,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Transitionary step for OTP 23 [master] compatibility ([`25d2de2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/25d2de212e07d27cd660fd9c093500444f6a5df6))
 * Merge pull request #91 from rabbitmq/rabbitmq-management-agent-90-reduce-log-spam ([`88bce2b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/88bce2b3d4216c2c4db6d8ae914411f24768c659))
 * Log missing handle.exe warnings as such, closes #90 ([`d849756`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d849756ca3e124a9cdb7c8b2e60d5bf8259bc82c))
 * Git: Sync .gitignore from master ([`449cad5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/449cad5ffac40ed80e4649ded606e24db7cb84b6))
@@ -222,6 +223,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Transitionary step for OTP 23 [master] compatibility ([`d786c949`](https://github.com/rabbitmq/rabbitmq-management/commit/d786c94938ac7f03612654e0711787852d403ca2))
 * Merge pull request #769 from rabbitmq/lrb-fix-csp ([`5cb600ce`](https://github.com/rabbitmq/rabbitmq-management/commit/5cb600cec17b37e748a53258e3645e9b2173105d))
 * Revert "Fixes a function_clause in httpc:request/5" ([`677ca591`](https://github.com/rabbitmq/rabbitmq-management/commit/677ca5910d9f4368ac46e7894017b1227fd813bf))
 * Merge pull request #768 from rabbitmq/rabbitmq-management-767 ([`6746b669`](https://github.com/rabbitmq/rabbitmq-management/commit/6746b669613d1dc1a3374f7e8ed20bd3beb281bd))
