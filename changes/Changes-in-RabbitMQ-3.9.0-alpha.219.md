@@ -597,6 +597,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Build image with latest RabbitMQ 3.9.0 dev + local ([`79625ae`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/79625ae7b5f096157548b9f7233f5b02d01493fb))
+* Clean up NODES table on RabbitMQ-Overview ([`0748602`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0748602e5776f95dbc1945388ff987d4fc0ca28f))
+* Use publisher confirms for Quorum Queue workload ([`488f71c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/488f71c20bd054fe443cd535e52407c931025cfe))
+* Improve config for returning metrics per object ([`8b0c7c4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8b0c7c4f4e01ad0d7d2f39ec478add059da5c112))
+* Bump Grafana & Prometheus to latest ([`db3ffc5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/db3ffc5587e09329ab2fb0a1724b9ce3b8532307))
+* Bump Docker image to latest RabbitMQ 3.9 dev ([`e2f970f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e2f970f8ff2e7e7a635949f7cb518d0069194b7a))
 * Fix 0/0 and enable all tests ([`0743931`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/07439319f1c07854365df8ee3fa5e736813f5f42))
 * Aggregate metrics by default ([`378da2f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/378da2f7c32a03712e5f6b2181e102bce3c402a3))
 * Bump to latest RabbitMQ 3.9.0 dev build & Erlang/OTP v22.2.6 ([`7734a5a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7734a5a34f7991d608cb78906dc95f4adcd644bf))
@@ -4375,6 +4381,12 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Build image with latest RabbitMQ 3.9.0 dev + local ([`79625ae`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/79625ae7b5f096157548b9f7233f5b02d01493fb))
+* Clean up NODES table on RabbitMQ-Overview ([`0748602`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0748602e5776f95dbc1945388ff987d4fc0ca28f))
+* Use publisher confirms for Quorum Queue workload ([`488f71c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/488f71c20bd054fe443cd535e52407c931025cfe))
+* Improve config for returning metrics per object ([`8b0c7c4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8b0c7c4f4e01ad0d7d2f39ec478add059da5c112))
+* Bump Grafana & Prometheus to latest ([`db3ffc5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/db3ffc5587e09329ab2fb0a1724b9ce3b8532307))
+* Bump Docker image to latest RabbitMQ 3.9 dev ([`e2f970f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e2f970f8ff2e7e7a635949f7cb518d0069194b7a))
 * Fix 0/0 and enable all tests ([`0743931`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/07439319f1c07854365df8ee3fa5e736813f5f42))
 * Aggregate metrics by default ([`378da2f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/378da2f7c32a03712e5f6b2181e102bce3c402a3))
 * Bump to latest RabbitMQ 3.9.0 dev build & Erlang/OTP v22.2.6 ([`7734a5a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7734a5a34f7991d608cb78906dc95f4adcd644bf))
