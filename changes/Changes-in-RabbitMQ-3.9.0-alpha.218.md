@@ -4,7 +4,9 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Transitonal step for OTP 23 [master] compat ([`f91b973`](https://github.com/rabbitmq/rabbitmq-common/commit/f91b973a083a5b0900345db841327ef7446ad254))
 * rabbit_misc:sort_field_table/1: support map arguments ([`ac3f53b`](https://github.com/rabbitmq/rabbitmq-common/commit/ac3f53bf0d26221954f5a83f6a387af268ebb170))
+* Remove systemd_notify_socket ([`77a9126`](https://github.com/rabbitmq/rabbitmq-common/commit/77a9126499859a7b5b09c5d7592381883d3270fd))
 * rabbit_env_SUITE: Check if $RABBITMQ_FEATURE_FLAGS is overridden ([`9b6353d`](https://github.com/rabbitmq/rabbitmq-common/commit/9b6353d0e674dc7800659fb3c77b616852876f06))
 * rabbit_env: Set $RABBITMQ_ENABLED_PLUGINS to an empty string to disable all plugins ([`46e4678`](https://github.com/rabbitmq/rabbitmq-common/commit/46e4678aa9c164ad7fe2a0096eecea2527d153ae))
 * rabbit_nodes_common: New name_type/1 function ([`4272b4c`](https://github.com/rabbitmq/rabbitmq-common/commit/4272b4c94cb41a50b1ea52d7a0709d7561eb06cc))
@@ -54,6 +56,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Fix setting log level to debug ([`5895cee21`](https://github.com/rabbitmq/rabbitmq-server/commit/5895cee2108e4972f89944e409bedff327e31cbf))
+* Convert systemd notification to prelaunch steps ([`05fb82342`](https://github.com/rabbitmq/rabbitmq-server/commit/05fb823426b1aeb78a62c46c44ab8c92e1ac9722))
+* rabbit: Change boot state to `stopping` in prep_stop/1 ([`12e59d889`](https://github.com/rabbitmq/rabbitmq-server/commit/12e59d8892374d503676f40ba73c7def42eccb81))
+* rabbit: Merge start_apps/2 and start_loaded_apps/2 ([`14b69d279`](https://github.com/rabbitmq/rabbitmq-server/commit/14b69d279956705fa928f892be0148b74c957129))
+* unit_log_config_SUITE: Adapt after fixes to rabbit_lager ([`0f5538f03`](https://github.com/rabbitmq/rabbitmq-server/commit/0f5538f03bbeb23126892cf699a580b166c61a56))
+* rabbit_lager: Fix log level being set from the configuration file ([`15dfe7b1b`](https://github.com/rabbitmq/rabbitmq-server/commit/15dfe7b1bf63c6f6b9940738b219f08bcc241cbd))
+* rabbit_lager: Only use "\r\n" with the console backend ([`169eeeb42`](https://github.com/rabbitmq/rabbitmq-server/commit/169eeeb426b1c71e5b4e81f8fa813cab9570247a))
 * Format pid correctly ([`6b8c24786`](https://github.com/rabbitmq/rabbitmq-server/commit/6b8c2478600105f458d16c7bfc38ed6beed94168))
 * Wording ([`9851a9dd2`](https://github.com/rabbitmq/rabbitmq-server/commit/9851a9dd254a1861dc3f0f51255e5f901b189752))
 * improve handling of absent queues assumed to be alive ([`ea24a686d`](https://github.com/rabbitmq/rabbitmq-server/commit/ea24a686d8525c01543e03487a067e8161aa6011))
@@ -412,6 +421,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Make interactions with Ra async ([`400d269`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/400d2690fcc54b34027679c9e97635c8b4745195))
 * (c) bump ([`0f174ec`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0f174ec80b2ec568bd54190d1087580b7e7c5e78))
 * Git: Ignore copied CLI ([`9100363`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/91003633337fcc618e42fa634649b6f7271727a0))
 * Update rabbitmq-components.mk ([`db4c708`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/db4c7086e475dc947fdfac57fdacb2c9daee0e7b))
@@ -914,7 +924,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Transitonal step for OTP 23 [master] compat ([`f91b973`](https://github.com/rabbitmq/rabbitmq-common/commit/f91b973a083a5b0900345db841327ef7446ad254))
 * rabbit_misc:sort_field_table/1: support map arguments ([`ac3f53b`](https://github.com/rabbitmq/rabbitmq-common/commit/ac3f53bf0d26221954f5a83f6a387af268ebb170))
+* Remove systemd_notify_socket ([`77a9126`](https://github.com/rabbitmq/rabbitmq-common/commit/77a9126499859a7b5b09c5d7592381883d3270fd))
 * rabbit_env_SUITE: Check if $RABBITMQ_FEATURE_FLAGS is overridden ([`9b6353d`](https://github.com/rabbitmq/rabbitmq-common/commit/9b6353d0e674dc7800659fb3c77b616852876f06))
 * rabbit_env: Set $RABBITMQ_ENABLED_PLUGINS to an empty string to disable all plugins ([`46e4678`](https://github.com/rabbitmq/rabbitmq-common/commit/46e4678aa9c164ad7fe2a0096eecea2527d153ae))
 * rabbit_nodes_common: New name_type/1 function ([`4272b4c`](https://github.com/rabbitmq/rabbitmq-common/commit/4272b4c94cb41a50b1ea52d7a0709d7561eb06cc))
@@ -1199,6 +1211,13 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Fix setting log level to debug ([`5895cee21`](https://github.com/rabbitmq/rabbitmq-server/commit/5895cee2108e4972f89944e409bedff327e31cbf))
+* Convert systemd notification to prelaunch steps ([`05fb82342`](https://github.com/rabbitmq/rabbitmq-server/commit/05fb823426b1aeb78a62c46c44ab8c92e1ac9722))
+* rabbit: Change boot state to `stopping` in prep_stop/1 ([`12e59d889`](https://github.com/rabbitmq/rabbitmq-server/commit/12e59d8892374d503676f40ba73c7def42eccb81))
+* rabbit: Merge start_apps/2 and start_loaded_apps/2 ([`14b69d279`](https://github.com/rabbitmq/rabbitmq-server/commit/14b69d279956705fa928f892be0148b74c957129))
+* unit_log_config_SUITE: Adapt after fixes to rabbit_lager ([`0f5538f03`](https://github.com/rabbitmq/rabbitmq-server/commit/0f5538f03bbeb23126892cf699a580b166c61a56))
+* rabbit_lager: Fix log level being set from the configuration file ([`15dfe7b1b`](https://github.com/rabbitmq/rabbitmq-server/commit/15dfe7b1bf63c6f6b9940738b219f08bcc241cbd))
+* rabbit_lager: Only use "\r\n" with the console backend ([`169eeeb42`](https://github.com/rabbitmq/rabbitmq-server/commit/169eeeb426b1c71e5b4e81f8fa813cab9570247a))
 * Format pid correctly ([`6b8c24786`](https://github.com/rabbitmq/rabbitmq-server/commit/6b8c2478600105f458d16c7bfc38ed6beed94168))
 * Wording ([`9851a9dd2`](https://github.com/rabbitmq/rabbitmq-server/commit/9851a9dd254a1861dc3f0f51255e5f901b189752))
 * improve handling of absent queues assumed to be alive ([`ea24a686d`](https://github.com/rabbitmq/rabbitmq-server/commit/ea24a686d8525c01543e03487a067e8161aa6011))
@@ -3188,6 +3207,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Make interactions with Ra async ([`400d269`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/400d2690fcc54b34027679c9e97635c8b4745195))
 * (c) bump ([`0f174ec`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0f174ec80b2ec568bd54190d1087580b7e7c5e78))
 * Git: Ignore copied CLI ([`9100363`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/91003633337fcc618e42fa634649b6f7271727a0))
 * Update rabbitmq-components.mk ([`db4c708`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/db4c7086e475dc947fdfac57fdacb2c9daee0e7b))
