@@ -903,6 +903,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update rabbitmq-components.mk ([`86fca9f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/86fca9fd167cd4adbac476b9de90ae6c4e83cf62))
 * Fix make target for building Docker image using local RabbitMQ dev ([`f96937f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f96937f34d65d9c1e1d27327af7325d94781ca6d))
 * Add make target to build docker image using the local RabbitMQ dev ([`53a34fc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/53a34fc36830bd9a9572e81daeca2961a4d58bb0))
 * Do not use tar flags for reproducible builds on macOS ([`7f9c45a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7f9c45ac00137288cfb632cdfa093bc2f87c045b))
@@ -5562,6 +5563,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update rabbitmq-components.mk ([`86fca9f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/86fca9fd167cd4adbac476b9de90ae6c4e83cf62))
 * Fix make target for building Docker image using local RabbitMQ dev ([`f96937f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f96937f34d65d9c1e1d27327af7325d94781ca6d))
 * Add make target to build docker image using the local RabbitMQ dev ([`53a34fc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/53a34fc36830bd9a9572e81daeca2961a4d58bb0))
 * Do not use tar flags for reproducible builds on macOS ([`7f9c45a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7f9c45ac00137288cfb632cdfa093bc2f87c045b))
