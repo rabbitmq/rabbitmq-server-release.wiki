@@ -13,6 +13,7 @@ Commits since `v3.8.3-beta.3`:
 
 Commits since `v3.8.3-beta.3`:
 
+* Delist internal stats mode from rabbitmq.conf.example ([`d29be28df`](https://github.com/rabbitmq/rabbitmq-server/commit/d29be28dfbbce3922fe4db65df252abff2603bbd))
 * rabbitmq.conf.example: this should be a comment line ([`205b6bbdb`](https://github.com/rabbitmq/rabbitmq-server/commit/205b6bbdbbade273d68aea0d35bbdb97d665757e))
 * Add management.path_prefix to rabbitmq.conf.example ([`c03f4bfbd`](https://github.com/rabbitmq/rabbitmq-server/commit/c03f4bfbd65701d8f96b5dc08a1a7cb4d32359a7))
 * Update rabbitmq-components.mk ([`771bff2ec`](https://github.com/rabbitmq/rabbitmq-server/commit/771bff2eced2a40e0c4c91a8cf63fa6679033550))
@@ -336,6 +337,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Delist internal stats mode from rabbitmq.conf.example ([`d29be28df`](https://github.com/rabbitmq/rabbitmq-server/commit/d29be28dfbbce3922fe4db65df252abff2603bbd))
 * rabbitmq.conf.example: this should be a comment line ([`205b6bbdb`](https://github.com/rabbitmq/rabbitmq-server/commit/205b6bbdbbade273d68aea0d35bbdb97d665757e))
 * Add management.path_prefix to rabbitmq.conf.example ([`c03f4bfbd`](https://github.com/rabbitmq/rabbitmq-server/commit/c03f4bfbd65701d8f96b5dc08a1a7cb4d32359a7))
 * Update rabbitmq-components.mk ([`771bff2ec`](https://github.com/rabbitmq/rabbitmq-server/commit/771bff2eced2a40e0c4c91a8cf63fa6679033550))
