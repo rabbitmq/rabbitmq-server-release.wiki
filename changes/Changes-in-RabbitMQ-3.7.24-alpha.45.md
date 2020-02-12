@@ -1,5 +1,18 @@
 # Changes since RabbitMQ 3.7.24-rc.2
 
+## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
+
+Commits since `v3.7.24-rc.2`:
+
+* Bump (c) year ([`b8db1bb`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/b8db1bbfd13e68c63c8b9386a046a7ce4be8c064))
+
+## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
+
+Commits since `v3.7.24-rc.2`:
+
+* Log less on abrupt socket closure ([`24b0439`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/24b043980a2a580e7dd6575ddc6fc5a2721da824))
+* Bump (c) year ([`b47c37f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b47c37f82838cefd801404bbe0943cf4ba8ec1cd))
+
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
 Commits since `v3.7.24-rc.2`:
@@ -70,6 +83,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Bump (c) year ([`b8db1bb`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/b8db1bbfd13e68c63c8b9386a046a7ce4be8c064))
 * Git: Sync .gitignore from master ([`82c5b27`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/82c5b2720b576db557ebaaaa0aeadd2582116f30))
 * Update rabbitmq-components.mk ([`2fa89c9`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/2fa89c9e081af8f2a1772c991384f0f63d709e43))
 
@@ -77,6 +91,8 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Log less on abrupt socket closure ([`24b0439`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/24b043980a2a580e7dd6575ddc6fc5a2721da824))
+* Bump (c) year ([`b47c37f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b47c37f82838cefd801404bbe0943cf4ba8ec1cd))
 * Disable OTP 23 warnings for xref, too ([`13fa0ed`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/13fa0ed78dc503f91da145edb4b1a5e3dc4f1303))
 * Exclude http_uri:parse/2, too ([`7b194eb`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/7b194ebcef54de15118f3851b14515d204bf1b33))
 * Silence new deprecation warnings on OTP 23 ([`e68c992`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/e68c9924912503d83dfd43e541bd18e544e692ee))
