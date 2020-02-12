@@ -1,5 +1,19 @@
 # Changes since RabbitMQ 3.7.24-rc.2
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.24-rc.2`:
+
+* Bump (c) year ([`b33abc7`](https://github.com/rabbitmq/rabbitmq-common/commit/b33abc7dd9cdd43d456f5eff35b77dfe74fbd9dd))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.24-rc.2`:
+
+* rabbitmq.conf.example: this should be a comment line ([`192877749`](https://github.com/rabbitmq/rabbitmq-server/commit/1928777493357ca55e45a8102d06fb13b9ab0549))
+* Add management.path_prefix to rabbitmq.conf.example ([`6c6818a31`](https://github.com/rabbitmq/rabbitmq-server/commit/6c6818a3120cc2c44dbd90974a92099e7f47dc92))
+* Bump (c) year ([`34067cc0d`](https://github.com/rabbitmq/rabbitmq-server/commit/34067cc0d26595a7c50e2b0bb6bdedbc0a8a2b20))
+
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
 Commits since `v3.7.24-rc.2`:
@@ -38,6 +52,7 @@ Commits since `v3.7.24-rc.2`:
 
 Commits since `v3.7.23`:
 
+* Bump (c) year ([`b33abc7`](https://github.com/rabbitmq/rabbitmq-common/commit/b33abc7dd9cdd43d456f5eff35b77dfe74fbd9dd))
 * Transitonal step for OTP 23 [master] compat ([`584efd1`](https://github.com/rabbitmq/rabbitmq-common/commit/584efd1e586d72cae292ee7fe5b12f7e31e4ef4b))
 * formatting & wording ([`f6a65ed`](https://github.com/rabbitmq/rabbitmq-common/commit/f6a65ed6ce6a04beed92a063a0776af0d6af2770))
 * improve handling of absent queues assumed to be alive ([`2cba481`](https://github.com/rabbitmq/rabbitmq-common/commit/2cba481ddc5ea5218aada34d77338e8ac55bac23))
@@ -50,6 +65,9 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* rabbitmq.conf.example: this should be a comment line ([`192877749`](https://github.com/rabbitmq/rabbitmq-server/commit/1928777493357ca55e45a8102d06fb13b9ab0549))
+* Add management.path_prefix to rabbitmq.conf.example ([`6c6818a31`](https://github.com/rabbitmq/rabbitmq-server/commit/6c6818a3120cc2c44dbd90974a92099e7f47dc92))
+* Bump (c) year ([`34067cc0d`](https://github.com/rabbitmq/rabbitmq-server/commit/34067cc0d26595a7c50e2b0bb6bdedbc0a8a2b20))
 * Introduce rabbit_{exchange,amqqueue}:lookup_many/1 ([`864ec1e7b`](https://github.com/rabbitmq/rabbitmq-server/commit/864ec1e7b3834203f18cf6528910ff05aac0e40c))
 * rabbit_exchange:lookup/1: support lists of keys like rabbit_amqqueue does (cherry picked from commit 6eb7144387f89747e7d65b05a4dea42c20457e06) ([`f26104137`](https://github.com/rabbitmq/rabbitmq-server/commit/f26104137ac922d7ca0c76b8b33cc3f43e9009ec))
 * Remove duplicate specs ([`5ec6bbd04`](https://github.com/rabbitmq/rabbitmq-server/commit/5ec6bbd046d4caa248c9286e66e5effec87557b6))
