@@ -264,6 +264,7 @@ Commits since `v3.8.3-beta.3`:
 
 Commits since `v3.8.3-beta.3`:
 
+* Update rabbitmq-components.mk ([`a06751b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a06751b6bef859743e0fb268c6de084b5bd16312))
 * Update rabbitmq-components.mk ([`5df30dd`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5df30dd66598d75ba127f7d83874cdbc4748e015))
 
 # Changes since RabbitMQ 3.8.2
@@ -743,6 +744,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Update rabbitmq-components.mk ([`a06751b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a06751b6bef859743e0fb268c6de084b5bd16312))
 * Update rabbitmq-components.mk ([`5df30dd`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5df30dd66598d75ba127f7d83874cdbc4748e015))
 * Add package changelog entries for 3.8.3-beta.3 ([`767c9d8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/767c9d87618e9ea013003997fa650da59a72d5d8))
 * Merge pull request #114 from bogdando/fix_ci ([`ba90de2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ba90de205afa15169d1e43d5d3cee5a4e478c5de))
