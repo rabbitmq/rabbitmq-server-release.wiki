@@ -57,6 +57,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Delist internal stats mode from rabbitmq.conf.example ([`37cf51732`](https://github.com/rabbitmq/rabbitmq-server/commit/37cf5173205c0cdcf3a076331c83df23c346185c))
 * rabbitmq.conf.example: this should be a comment line ([`5d1ae73ea`](https://github.com/rabbitmq/rabbitmq-server/commit/5d1ae73ea22bee0514932e74b8ed2fea47dd005f))
 * Add management.path_prefix to rabbitmq.conf.example ([`7b0ea6c20`](https://github.com/rabbitmq/rabbitmq-server/commit/7b0ea6c201351c965223938f10a359246b6e38c6))
 * rabbitmq_prelaunch: Fix all warnings reported by Dialyzer ([`8a9b9fedb`](https://github.com/rabbitmq/rabbitmq-server/commit/8a9b9fedbab228d4060127572a8ebfefd7e2e230))
@@ -629,6 +630,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Bump to latest unverified generic-unix 3.9 dev build ([`8920e37`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8920e37713f1ebebcd6d1af61ba22453f0e702ec))
+* Use unverified generic-unix build for the Docker image ([`bde4747`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bde4747fb6e54ad34117850a7b9a414c61068356))
 * Update rabbitmq-components.mk ([`9e7cbf6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e7cbf66ada4a976576eebeb5912b36925081437))
 * Build image with latest RabbitMQ 3.9.0 dev + local ([`79625ae`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/79625ae7b5f096157548b9f7233f5b02d01493fb))
 * Clean up NODES table on RabbitMQ-Overview ([`0748602`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0748602e5776f95dbc1945388ff987d4fc0ca28f))
@@ -1266,6 +1269,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Delist internal stats mode from rabbitmq.conf.example ([`37cf51732`](https://github.com/rabbitmq/rabbitmq-server/commit/37cf5173205c0cdcf3a076331c83df23c346185c))
 * rabbitmq.conf.example: this should be a comment line ([`5d1ae73ea`](https://github.com/rabbitmq/rabbitmq-server/commit/5d1ae73ea22bee0514932e74b8ed2fea47dd005f))
 * Add management.path_prefix to rabbitmq.conf.example ([`7b0ea6c20`](https://github.com/rabbitmq/rabbitmq-server/commit/7b0ea6c201351c965223938f10a359246b6e38c6))
 * rabbitmq_prelaunch: Fix all warnings reported by Dialyzer ([`8a9b9fedb`](https://github.com/rabbitmq/rabbitmq-server/commit/8a9b9fedbab228d4060127572a8ebfefd7e2e230))
@@ -4460,6 +4464,8 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Bump to latest unverified generic-unix 3.9 dev build ([`8920e37`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8920e37713f1ebebcd6d1af61ba22453f0e702ec))
+* Use unverified generic-unix build for the Docker image ([`bde4747`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bde4747fb6e54ad34117850a7b9a414c61068356))
 * Update rabbitmq-components.mk ([`9e7cbf6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e7cbf66ada4a976576eebeb5912b36925081437))
 * Build image with latest RabbitMQ 3.9.0 dev + local ([`79625ae`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/79625ae7b5f096157548b9f7233f5b02d01493fb))
 * Clean up NODES table on RabbitMQ-Overview ([`0748602`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0748602e5776f95dbc1945388ff987d4fc0ca28f))
