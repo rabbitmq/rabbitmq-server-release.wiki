@@ -13,6 +13,8 @@ Commits since `v3.8.3-beta.3`:
 
 Commits since `v3.8.3-beta.3`:
 
+* rabbitmq.conf.example: this should be a comment line ([`205b6bbdb`](https://github.com/rabbitmq/rabbitmq-server/commit/205b6bbdbbade273d68aea0d35bbdb97d665757e))
+* Add management.path_prefix to rabbitmq.conf.example ([`c03f4bfbd`](https://github.com/rabbitmq/rabbitmq-server/commit/c03f4bfbd65701d8f96b5dc08a1a7cb4d32359a7))
 * Update rabbitmq-components.mk ([`771bff2ec`](https://github.com/rabbitmq/rabbitmq-server/commit/771bff2eced2a40e0c4c91a8cf63fa6679033550))
 * Merge pull request #2233 from Ayanda-D/handle-absent-alive-queues ([`a3556d90e`](https://github.com/rabbitmq/rabbitmq-server/commit/a3556d90e9d79ddd23eb627653428ca159490833))
 * Wording ([`accf6f40a`](https://github.com/rabbitmq/rabbitmq-server/commit/accf6f40a3fb44d2340c0803535ca37e73f0e79e))
@@ -333,6 +335,8 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* rabbitmq.conf.example: this should be a comment line ([`205b6bbdb`](https://github.com/rabbitmq/rabbitmq-server/commit/205b6bbdbbade273d68aea0d35bbdb97d665757e))
+* Add management.path_prefix to rabbitmq.conf.example ([`c03f4bfbd`](https://github.com/rabbitmq/rabbitmq-server/commit/c03f4bfbd65701d8f96b5dc08a1a7cb4d32359a7))
 * Update rabbitmq-components.mk ([`771bff2ec`](https://github.com/rabbitmq/rabbitmq-server/commit/771bff2eced2a40e0c4c91a8cf63fa6679033550))
 * Merge pull request #2233 from Ayanda-D/handle-absent-alive-queues ([`a3556d90e`](https://github.com/rabbitmq/rabbitmq-server/commit/a3556d90e9d79ddd23eb627653428ca159490833))
 * Wording ([`accf6f40a`](https://github.com/rabbitmq/rabbitmq-server/commit/accf6f40a3fb44d2340c0803535ca37e73f0e79e))
