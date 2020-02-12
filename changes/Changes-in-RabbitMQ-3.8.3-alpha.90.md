@@ -26,6 +26,7 @@ Commits since `v3.8.3-beta.3`:
 
 Commits since `v3.8.3-beta.3`:
 
+* Log less on abrupt socket closure ([`68eb4ff`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/68eb4ff75399f51db51e61f06281bbe1469b91c6))
 * Update rabbitmq-components.mk ([`be8444d`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/be8444dc2701afb8e3534cf1c512d1cc2f37247f))
 * Update rabbitmq-components.mk ([`81db3ae`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/81db3ae2b82e926771c71a9a0a011a3838c0f01f))
 
@@ -398,6 +399,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Log less on abrupt socket closure ([`68eb4ff`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/68eb4ff75399f51db51e61f06281bbe1469b91c6))
 * Update rabbitmq-components.mk ([`be8444d`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/be8444dc2701afb8e3534cf1c512d1cc2f37247f))
 * Update rabbitmq-components.mk ([`81db3ae`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/81db3ae2b82e926771c71a9a0a011a3838c0f01f))
 * Update README.md ([`4da3529`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/4da3529f01c4f308eef72796146702b535beb2de))
