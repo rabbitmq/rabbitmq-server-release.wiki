@@ -301,6 +301,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* amqp10_client_connection: Handle heartbeat in close_sent/2 ([`179a2cd`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/179a2cd207cd42a9547fb29f555200beb800ed8e))
 * Log less on abrupt socket closure ([`5991153`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/59911537b097b76290aafcd8d52f036f57e2af91))
 * Update rabbitmq-components.mk ([`8249b1c`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/8249b1cdb5c38480a21025d0c087f1a9e46e4e94))
 * Update README.md ([`612923a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/612923a7ddc4dbaadb4af119eb7c0b43abdfba69))
@@ -2397,6 +2398,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* amqp10_client_connection: Handle heartbeat in close_sent/2 ([`179a2cd`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/179a2cd207cd42a9547fb29f555200beb800ed8e))
 * Log less on abrupt socket closure ([`5991153`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/59911537b097b76290aafcd8d52f036f57e2af91))
 * Update rabbitmq-components.mk ([`8249b1c`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/8249b1cdb5c38480a21025d0c087f1a9e46e4e94))
 * Update README.md ([`612923a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/612923a7ddc4dbaadb4af119eb7c0b43abdfba69))
