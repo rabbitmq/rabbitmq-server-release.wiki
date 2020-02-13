@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbitmq-run.mk: Set console log level to debug ([`1c194f4`](https://github.com/rabbitmq/rabbitmq-common/commit/1c194f450df976ec4e3fada40d76ade6cc6e5ea1))
 * Bump prometheus.erl & observer_cli to latest ([`5d1e541`](https://github.com/rabbitmq/rabbitmq-common/commit/5d1e541c708b23003ad7e27c1b38eb7a523fe6c2))
 * Transitonal step for OTP 23 [master] compat ([`f91b973`](https://github.com/rabbitmq/rabbitmq-common/commit/f91b973a083a5b0900345db841327ef7446ad254))
 * rabbit_misc:sort_field_table/1: support map arguments ([`ac3f53b`](https://github.com/rabbitmq/rabbitmq-common/commit/ac3f53bf0d26221954f5a83f6a387af268ebb170))
@@ -981,6 +982,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-run.mk: Set console log level to debug ([`1c194f4`](https://github.com/rabbitmq/rabbitmq-common/commit/1c194f450df976ec4e3fada40d76ade6cc6e5ea1))
 * Bump prometheus.erl & observer_cli to latest ([`5d1e541`](https://github.com/rabbitmq/rabbitmq-common/commit/5d1e541c708b23003ad7e27c1b38eb7a523fe6c2))
 * Transitonal step for OTP 23 [master] compat ([`f91b973`](https://github.com/rabbitmq/rabbitmq-common/commit/f91b973a083a5b0900345db841327ef7446ad254))
 * rabbit_misc:sort_field_table/1: support map arguments ([`ac3f53b`](https://github.com/rabbitmq/rabbitmq-common/commit/ac3f53bf0d26221954f5a83f6a387af268ebb170))
