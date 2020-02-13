@@ -47,6 +47,12 @@ Commits since `v3.7.24-rc.2`:
 
 * Transitionary step for OTP 23 [master] compatibility ([`d786c949`](https://github.com/rabbitmq/rabbitmq-management/commit/d786c94938ac7f03612654e0711787852d403ca2))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.24-rc.2`:
+
+* Add package changelog entries for 3.7.24 ([`18d0076`](https://github.com/rabbitmq/rabbitmq-server-release/commit/18d007667ac4bad9119cb53d5a8bd8448eb4bc66))
+
 # Changes since RabbitMQ 3.7.23
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -380,6 +386,7 @@ Commits since `v3.7.23`:
 
 Commits since `v3.7.23`:
 
+* Add package changelog entries for 3.7.24 ([`18d0076`](https://github.com/rabbitmq/rabbitmq-server-release/commit/18d007667ac4bad9119cb53d5a8bd8448eb4bc66))
 * Add package changelog entries for 3.7.24-rc.2 ([`ec1e544`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ec1e54472743a98fb14005cba8755371fe3b4f71))
 * Add package changelog entries for 3.7.24-rc.1 ([`1962b1a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1962b1a1511a9de586d83afc33a5af91a2f3bfb2))
 * Merge pull request #114 from bogdando/fix_ci ([`54d7660`](https://github.com/rabbitmq/rabbitmq-server-release/commit/54d7660b189d0ee720c58132eb5dcddf3e59a7bc))
