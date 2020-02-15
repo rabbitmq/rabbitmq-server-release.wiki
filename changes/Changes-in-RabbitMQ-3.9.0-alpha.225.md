@@ -58,6 +58,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Speedup bootstep execution by removing unnecessary filtering and grouping of MFA specifications. This improves speed of execution by factor of 2N, where N is number of attributes per step, matching the passed `AttributeName`. Dropping constants, overall time complexity remains O(N), but cant be neglected for modules with multiple bootstep attributes. ([`826c21152`](https://github.com/rabbitmq/rabbitmq-server/commit/826c211528bb54ea90a7b5052973ac285d3fcf52))
 * Delist internal stats mode from rabbitmq.conf.example ([`37cf51732`](https://github.com/rabbitmq/rabbitmq-server/commit/37cf5173205c0cdcf3a076331c83df23c346185c))
 * rabbitmq.conf.example: this should be a comment line ([`5d1ae73ea`](https://github.com/rabbitmq/rabbitmq-server/commit/5d1ae73ea22bee0514932e74b8ed2fea47dd005f))
 * Add management.path_prefix to rabbitmq.conf.example ([`7b0ea6c20`](https://github.com/rabbitmq/rabbitmq-server/commit/7b0ea6c201351c965223938f10a359246b6e38c6))
@@ -1271,6 +1272,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Speedup bootstep execution by removing unnecessary filtering and grouping of MFA specifications. This improves speed of execution by factor of 2N, where N is number of attributes per step, matching the passed `AttributeName`. Dropping constants, overall time complexity remains O(N), but cant be neglected for modules with multiple bootstep attributes. ([`826c21152`](https://github.com/rabbitmq/rabbitmq-server/commit/826c211528bb54ea90a7b5052973ac285d3fcf52))
 * Delist internal stats mode from rabbitmq.conf.example ([`37cf51732`](https://github.com/rabbitmq/rabbitmq-server/commit/37cf5173205c0cdcf3a076331c83df23c346185c))
 * rabbitmq.conf.example: this should be a comment line ([`5d1ae73ea`](https://github.com/rabbitmq/rabbitmq-server/commit/5d1ae73ea22bee0514932e74b8ed2fea47dd005f))
 * Add management.path_prefix to rabbitmq.conf.example ([`7b0ea6c20`](https://github.com/rabbitmq/rabbitmq-server/commit/7b0ea6c201351c965223938f10a359246b6e38c6))
