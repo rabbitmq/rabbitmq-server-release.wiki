@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.3-beta.3
+# Changes since RabbitMQ 3.8.3-rc.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -12,20 +12,9 @@ Commits since `v3.8.3-beta.3`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.3-beta.3`:
+Commits since `v3.8.3-rc.1`:
 
-* Update rabbitmq-components.mk ([`6b1eb59b4`](https://github.com/rabbitmq/rabbitmq-server/commit/6b1eb59b425d1286bd3d3e7d729382bbadf7bc40))
-* Delist internal stats mode from rabbitmq.conf.example ([`d29be28df`](https://github.com/rabbitmq/rabbitmq-server/commit/d29be28dfbbce3922fe4db65df252abff2603bbd))
-* rabbitmq.conf.example: this should be a comment line ([`205b6bbdb`](https://github.com/rabbitmq/rabbitmq-server/commit/205b6bbdbbade273d68aea0d35bbdb97d665757e))
-* Add management.path_prefix to rabbitmq.conf.example ([`c03f4bfbd`](https://github.com/rabbitmq/rabbitmq-server/commit/c03f4bfbd65701d8f96b5dc08a1a7cb4d32359a7))
-* Update rabbitmq-components.mk ([`771bff2ec`](https://github.com/rabbitmq/rabbitmq-server/commit/771bff2eced2a40e0c4c91a8cf63fa6679033550))
-* Merge pull request #2233 from Ayanda-D/handle-absent-alive-queues ([`a3556d90e`](https://github.com/rabbitmq/rabbitmq-server/commit/a3556d90e9d79ddd23eb627653428ca159490833))
-* Wording ([`accf6f40a`](https://github.com/rabbitmq/rabbitmq-server/commit/accf6f40a3fb44d2340c0803535ca37e73f0e79e))
-* improve handling of absent queues assumed to be alive ([`fd9ddaa74`](https://github.com/rabbitmq/rabbitmq-server/commit/fd9ddaa7488bbb3d06cea8a88dd0e5559d145751))
-* rabbit_binding: a few helpers to make it easier to delete bindings ([`7eddadbee`](https://github.com/rabbitmq/rabbitmq-server/commit/7eddadbee3ecc10143e1320a411d7cbf4ee0f5d0))
-* Fix rabbit_fifo tests after aux eval/tick changes ([`9f82ac8bd`](https://github.com/rabbitmq/rabbitmq-server/commit/9f82ac8bdf4d603c55514204ee9633ca10e17352))
-* Update rabbit_fifo with Ra aux changes ([`7c3a1b7ca`](https://github.com/rabbitmq/rabbitmq-server/commit/7c3a1b7cadcdccaa57ea4fa1edee84652c47891e))
-* Update rabbitmq-components.mk ([`f30361822`](https://github.com/rabbitmq/rabbitmq-server/commit/f3036182239b4fd2ec575bc1719d950b54891c57))
+* Merge pull request #2246 from Ayanda-D/speedup-bootsteps ([`bdad2b3dc`](https://github.com/rabbitmq/rabbitmq-server/commit/bdad2b3dc5d1c26802ea655b5770a523b04cf033))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
@@ -354,15 +343,6 @@ Commits since `v3.8.3-beta.3`:
 * Update rabbitmq-components.mk ([`6a677af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6a677af4925fb5072b59665f5e2758832b0d49f7))
 * Update rabbitmq-components.mk ([`d268071`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d2680716ea102f102b425f8c68ddc62189f334c7))
 
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.3-beta.3`:
-
-* Add package changelog entries for 3.8.3-rc.1 ([`f49e4fa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f49e4fa9395642ed0a86831284846010c6effffa))
-* Update rabbitmq-components.mk ([`9424ad4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9424ad48e9bcc286b0af8428d3ddefc20e2aafd3))
-* Update rabbitmq-components.mk ([`a06751b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a06751b6bef859743e0fb268c6de084b5bd16312))
-* Update rabbitmq-components.mk ([`5df30dd`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5df30dd66598d75ba127f7d83874cdbc4748e015))
-
 # Changes since RabbitMQ 3.8.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -386,6 +366,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Merge pull request #2246 from Ayanda-D/speedup-bootsteps ([`bdad2b3dc`](https://github.com/rabbitmq/rabbitmq-server/commit/bdad2b3dc5d1c26802ea655b5770a523b04cf033))
 * Update rabbitmq-components.mk ([`6b1eb59b4`](https://github.com/rabbitmq/rabbitmq-server/commit/6b1eb59b425d1286bd3d3e7d729382bbadf7bc40))
 * Delist internal stats mode from rabbitmq.conf.example ([`d29be28df`](https://github.com/rabbitmq/rabbitmq-server/commit/d29be28dfbbce3922fe4db65df252abff2603bbd))
 * rabbitmq.conf.example: this should be a comment line ([`205b6bbdb`](https://github.com/rabbitmq/rabbitmq-server/commit/205b6bbdbbade273d68aea0d35bbdb97d665757e))
