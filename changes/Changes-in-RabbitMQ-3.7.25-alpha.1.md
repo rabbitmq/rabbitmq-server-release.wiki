@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.7.24-rc.2
+# Changes since RabbitMQ 3.7.24
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -46,11 +46,11 @@ Commits since `v3.7.24-rc.2`:
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
-Commits since `v3.7.24-rc.2`:
+Commits since `v3.7.24`:
 
-* Add package changelog entries for 3.7.24 ([`18d0076`](https://github.com/rabbitmq/rabbitmq-server-release/commit/18d007667ac4bad9119cb53d5a8bd8448eb4bc66))
+* Makefile: Ignore `docker` subdirectory when creating source archive ([`291d56b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/291d56bcde9dfa5ee31131bb7ef899b492f78470))
 
-# Changes since RabbitMQ 3.7.23
+# Changes since RabbitMQ 3.7.24
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -350,12 +350,6 @@ Commits since `v3.7.23`:
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
-Commits since `v3.7.23`:
+Commits since `v3.7.24`:
 
-* Add package changelog entries for 3.7.24 ([`18d0076`](https://github.com/rabbitmq/rabbitmq-server-release/commit/18d007667ac4bad9119cb53d5a8bd8448eb4bc66))
-* Add package changelog entries for 3.7.24-rc.2 ([`ec1e544`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ec1e54472743a98fb14005cba8755371fe3b4f71))
-* Add package changelog entries for 3.7.24-rc.1 ([`1962b1a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1962b1a1511a9de586d83afc33a5af91a2f3bfb2))
-* Merge pull request #114 from bogdando/fix_ci ([`54d7660`](https://github.com/rabbitmq/rabbitmq-server-release/commit/54d7660b189d0ee720c58132eb5dcddf3e59a7bc))
-* Add package changelog entries for 3.7.24-beta.1 ([`9af5624`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9af5624ab56b034b04714e0d9be93b54b690f71a))
-* Git: Sync .gitignore from master ([`c940be4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c940be4607121c10d633418ffbefb1f973351316))
-* Update rabbitmq-components.mk ([`a7bc7b2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a7bc7b2ed6219e74e06522b161a546645fccd7f4))
+* Makefile: Ignore `docker` subdirectory when creating source archive ([`291d56b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/291d56bcde9dfa5ee31131bb7ef899b492f78470))
