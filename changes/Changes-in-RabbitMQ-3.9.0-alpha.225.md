@@ -955,6 +955,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Makefile: Ignore `docker` subdirectory when creating source archive ([`2d9fd9e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2d9fd9e581e6409f48457be0902d826e3f939c07))
 * Update rabbitmq-components.mk ([`86fca9f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/86fca9fd167cd4adbac476b9de90ae6c4e83cf62))
 * Fix make target for building Docker image using local RabbitMQ dev ([`f96937f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f96937f34d65d9c1e1d27327af7325d94781ca6d))
 * Add make target to build docker image using the local RabbitMQ dev ([`53a34fc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/53a34fc36830bd9a9572e81daeca2961a4d58bb0))
@@ -5666,6 +5667,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Makefile: Ignore `docker` subdirectory when creating source archive ([`2d9fd9e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2d9fd9e581e6409f48457be0902d826e3f939c07))
 * Update rabbitmq-components.mk ([`86fca9f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/86fca9fd167cd4adbac476b9de90ae6c4e83cf62))
 * Fix make target for building Docker image using local RabbitMQ dev ([`f96937f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f96937f34d65d9c1e1d27327af7325d94781ca6d))
 * Add make target to build docker image using the local RabbitMQ dev ([`53a34fc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/53a34fc36830bd9a9572e81daeca2961a4d58bb0))
