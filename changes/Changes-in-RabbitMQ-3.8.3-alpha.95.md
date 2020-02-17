@@ -343,6 +343,12 @@ Commits since `v3.8.3-beta.3`:
 * Update rabbitmq-components.mk ([`6a677af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6a677af4925fb5072b59665f5e2758832b0d49f7))
 * Update rabbitmq-components.mk ([`d268071`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d2680716ea102f102b425f8c68ddc62189f334c7))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.3-rc.1`:
+
+* Makefile: Ignore `docker` subdirectory when creating source archive ([`e1f8749`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e1f87493be9f2901c3dfa25b7ca3026b9d0db7cd))
+
 # Changes since RabbitMQ 3.8.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -915,6 +921,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Makefile: Ignore `docker` subdirectory when creating source archive ([`e1f8749`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e1f87493be9f2901c3dfa25b7ca3026b9d0db7cd))
 * Add package changelog entries for 3.8.3-rc.1 ([`f49e4fa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f49e4fa9395642ed0a86831284846010c6effffa))
 * Update rabbitmq-components.mk ([`9424ad4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9424ad48e9bcc286b0af8428d3ddefc20e2aafd3))
 * Update rabbitmq-components.mk ([`a06751b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a06751b6bef859743e0fb268c6de084b5bd16312))
