@@ -32,6 +32,12 @@ Commits since `v3.7.24-rc.2`:
 * Transitionary step for OTP 23 [master] compatibility ([`7403844`](https://github.com/rabbitmq/rabbitmq-federation/commit/7403844322ef35c6e0f45816a84a589cf1a5ee44))
 * Transitionary step for OTP 23 [master] compatibility ([`7698526`](https://github.com/rabbitmq/rabbitmq-federation/commit/769852624015d4970d7ec52165464463b476d374))
 
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
+
+Commits since `v3.7.24`:
+
+* Merge pull request #74 from rabbitmq/rabbitmq-trust-store-73 ([`719f965`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/719f9658a0da10476915dee40b405134a9d25367))
+
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
 Commits since `v3.7.24-rc.2`:
@@ -203,10 +209,9 @@ Commits since `v3.7.23`:
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
-Commits since `v3.7.23`:
+Commits since `v3.7.24`:
 
-* Git: Sync .gitignore from master ([`736ea9d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/736ea9d0c93a8570d45ac690cb59eee4bf1a4bfb))
-* Update rabbitmq-components.mk ([`47aef8e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/47aef8e6679db28b63599a1bc1f80c4b1582915e))
+* Merge pull request #74 from rabbitmq/rabbitmq-trust-store-73 ([`719f965`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/719f9658a0da10476915dee40b405134a9d25367))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
