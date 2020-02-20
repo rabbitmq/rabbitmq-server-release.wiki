@@ -163,11 +163,9 @@ Commits since `v3.8.3-beta.3`:
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
-Commits since `v3.8.3-beta.3`:
+Commits since `v3.8.3-rc.1`:
 
-* Update rabbitmq-components.mk ([`1190867`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1190867204837cf7443701d1a1ca5c02af84aa04))
-* Update rabbitmq-components.mk ([`ec0335d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ec0335d0caf538350f9fc7fa50a71e5ed1d3882b))
-* Update rabbitmq-components.mk ([`3105d56`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3105d567d99164ff72167a0040b67f6190bed93f))
+* Remove RabbitMQ from HTTP listener registry log warning ([`59d2ef3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/59d2ef36067fb7543e4edab6f5d788fc8c46d1b9))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
@@ -652,6 +650,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Remove RabbitMQ from HTTP listener registry log warning ([`59d2ef3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/59d2ef36067fb7543e4edab6f5d788fc8c46d1b9))
 * Update rabbitmq-components.mk ([`1190867`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1190867204837cf7443701d1a1ca5c02af84aa04))
 * Update rabbitmq-components.mk ([`ec0335d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ec0335d0caf538350f9fc7fa50a71e5ed1d3882b))
 * Update rabbitmq-components.mk ([`3105d56`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3105d567d99164ff72167a0040b67f6190bed93f))
