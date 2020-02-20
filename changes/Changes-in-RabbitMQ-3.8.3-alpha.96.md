@@ -18,13 +18,9 @@ Commits since `v3.8.3-rc.1`:
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
-Commits since `v3.8.3-beta.3`:
+Commits since `v3.8.3-rc.1`:
 
-* Update rabbitmq-components.mk ([`50b8f4d`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/50b8f4d3389ad56aa3dc4b880049598dcfeddbe6))
-* Merge pull request #44 from rabbitmq/handle-heartbeat-in-close_sent ([`80c8526`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/80c8526882ddbf139c0afa2d6d26e7921d0dd0b3))
-* Log less on abrupt socket closure ([`68eb4ff`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/68eb4ff75399f51db51e61f06281bbe1469b91c6))
-* Update rabbitmq-components.mk ([`be8444d`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/be8444dc2701afb8e3534cf1c512d1cc2f37247f))
-* Update rabbitmq-components.mk ([`81db3ae`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/81db3ae2b82e926771c71a9a0a011a3838c0f01f))
+* Make it possible for connection starter to opt out of failure notifications ([`34dd9e8`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/34dd9e863cd9c309d792bae6cac1882ecd5ed04a))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
@@ -443,6 +439,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Make it possible for connection starter to opt out of failure notifications ([`34dd9e8`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/34dd9e863cd9c309d792bae6cac1882ecd5ed04a))
 * Update rabbitmq-components.mk ([`50b8f4d`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/50b8f4d3389ad56aa3dc4b880049598dcfeddbe6))
 * Merge pull request #44 from rabbitmq/handle-heartbeat-in-close_sent ([`80c8526`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/80c8526882ddbf139c0afa2d6d26e7921d0dd0b3))
 * Log less on abrupt socket closure ([`68eb4ff`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/68eb4ff75399f51db51e61f06281bbe1469b91c6))
