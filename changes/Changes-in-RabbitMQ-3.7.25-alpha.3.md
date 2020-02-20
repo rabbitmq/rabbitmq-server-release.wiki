@@ -20,10 +20,9 @@ Commits since `v3.7.24-rc.2`:
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
-Commits since `v3.7.24-rc.2`:
+Commits since `v3.7.24`:
 
-* Log less on abrupt socket closure ([`24b0439`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/24b043980a2a580e7dd6575ddc6fc5a2721da824))
-* Bump (c) year ([`b47c37f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b47c37f82838cefd801404bbe0943cf4ba8ec1cd))
+* Make it possible for connection starter to opt out of failure notifications ([`fe97487`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/fe97487bbcb0dd74c0d37540f992a6b13d9afb81))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
@@ -87,15 +86,9 @@ Commits since `v3.7.23`:
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
-Commits since `v3.7.23`:
+Commits since `v3.7.24`:
 
-* Log less on abrupt socket closure ([`24b0439`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/24b043980a2a580e7dd6575ddc6fc5a2721da824))
-* Bump (c) year ([`b47c37f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b47c37f82838cefd801404bbe0943cf4ba8ec1cd))
-* Disable OTP 23 warnings for xref, too ([`13fa0ed`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/13fa0ed78dc503f91da145edb4b1a5e3dc4f1303))
-* Exclude http_uri:parse/2, too ([`7b194eb`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/7b194ebcef54de15118f3851b14515d204bf1b33))
-* Silence new deprecation warnings on OTP 23 ([`e68c992`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/e68c9924912503d83dfd43e541bd18e544e692ee))
-* Git: Sync .gitignore from master ([`6457afa`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/6457afa3b02246ffe0d1b9a4ebe4f894413c6784))
-* Update rabbitmq-components.mk ([`42613de`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/42613de5ae0c6ca11b24cb7fc2a57e40a0e98f2e))
+* Make it possible for connection starter to opt out of failure notifications ([`fe97487`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/fe97487bbcb0dd74c0d37540f992a6b13d9afb81))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
