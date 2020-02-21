@@ -107,12 +107,9 @@ Commits since `v3.8.3-beta.3`:
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.8.3-beta.3`:
+Commits since `v3.8.3-rc.1`:
 
-* Update rabbitmq-components.mk ([`347db07`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/347db073d9e53f7889bd1a767b9e64a246c5e581))
-* Merge pull request #226 from rabbitmq/async-mqtt-node ([`7f323a9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7f323a9bd35818385144daf660ff6af2a032d274))
-* Update rabbitmq-components.mk ([`ab65ed8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ab65ed84153a200bb0357343d572eca54512db7a))
-* Update rabbitmq-components.mk ([`087e32d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/087e32de9a7b4e0f1c16cff0bd6fb7ec275e8465))
+* Ignore client ID tracker timeouts on connection closure ([`d75bee3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d75bee3f1bb76854cc575bb997f3445986fcf1b7))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
@@ -574,6 +571,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Ignore client ID tracker timeouts on connection closure ([`d75bee3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d75bee3f1bb76854cc575bb997f3445986fcf1b7))
 * Update rabbitmq-components.mk ([`347db07`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/347db073d9e53f7889bd1a767b9e64a246c5e581))
 * Merge pull request #226 from rabbitmq/async-mqtt-node ([`7f323a9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7f323a9bd35818385144daf660ff6af2a032d274))
 * Update rabbitmq-components.mk ([`ab65ed8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ab65ed84153a200bb0357343d572eca54512db7a))
