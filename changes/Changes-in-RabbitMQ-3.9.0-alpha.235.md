@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_env: Add $RABBITMQ_{PRODUCT_NAME,PRODUCT_VERSION,MOTD_FILE} ([`54b89f3`](https://github.com/rabbitmq/rabbitmq-common/commit/54b89f31a7cc0b052c07194e0eda42ab63775d73))
 * rabbitmq-run.mk: Set console log level to debug ([`1c194f4`](https://github.com/rabbitmq/rabbitmq-common/commit/1c194f450df976ec4e3fada40d76ade6cc6e5ea1))
 * Bump prometheus.erl & observer_cli to latest ([`5d1e541`](https://github.com/rabbitmq/rabbitmq-common/commit/5d1e541c708b23003ad7e27c1b38eb7a523fe6c2))
 * Transitonal step for OTP 23 [master] compat ([`f91b973`](https://github.com/rabbitmq/rabbitmq-common/commit/f91b973a083a5b0900345db841327ef7446ad254))
@@ -58,6 +59,17 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbitmq_prelaunch: Skip signal handler on Windows ([`187bcb6b5`](https://github.com/rabbitmq/rabbitmq-server/commit/187bcb6b5c988a1daec3674d3cd7ade6d0dbd63a))
+* Add ability to customize product name, version & banner ([`8d5cf5e15`](https://github.com/rabbitmq/rabbitmq-server/commit/8d5cf5e153d9c2ca957cbc8c1a0b0668c71172a2))
+* Compiles from scratch ([`a5f8ac40c`](https://github.com/rabbitmq/rabbitmq-server/commit/a5f8ac40c040cfcb51445065d9b76f59477b75c1))
+* Only handle SIGHUP and SIGTSTP ([`02aa73c36`](https://github.com/rabbitmq/rabbitmq-server/commit/02aa73c36b720ae713d182ede1b8fc59966fcb41))
+* Factor out some common code ([`e12edfa06`](https://github.com/rabbitmq/rabbitmq-server/commit/e12edfa06ca694d06642a14022f0b0abf1aeb8ee))
+* Catch and report errors when importing definitions concurrently ([`2406e12e0`](https://github.com/rabbitmq/rabbitmq-server/commit/2406e12e00ae10eef7f5176d9517bb8eabeb14c6))
+* gatherer:stop/1 now does the unlinking ([`8ad0eb0e5`](https://github.com/rabbitmq/rabbitmq-server/commit/8ad0eb0e5f70b09236e2ec0da91132762070930d))
+* rabbit_definitions:concurrent_for_all/4: avoid an unintentional match ([`d9318ab18`](https://github.com/rabbitmq/rabbitmq-server/commit/d9318ab187ac7794ec1767bc4fed58ab316972de))
+* Import definitions concurrently ([`12571627a`](https://github.com/rabbitmq/rabbitmq-server/commit/12571627a6089aa7d603e92b3e35745c8d398b3e))
+* Do not export definitions of built-in exchanges ([`a63606045`](https://github.com/rabbitmq/rabbitmq-server/commit/a63606045dbf34c082ba3a12cb1f5113db8d6a6f))
+* Make gatherer:stop/1 unlink the process ([`fd66eb377`](https://github.com/rabbitmq/rabbitmq-server/commit/fd66eb3778ef828523d2bf3229944e85e5a7b01a))
 * Speedup bootstep execution by removing unnecessary filtering and grouping of MFA specifications. This improves speed of execution by factor of 2N, where N is number of attributes per step, matching the passed `AttributeName`. Dropping constants, overall time complexity remains O(N), but cant be neglected for modules with multiple bootstep attributes. ([`826c21152`](https://github.com/rabbitmq/rabbitmq-server/commit/826c211528bb54ea90a7b5052973ac285d3fcf52))
 * Delist internal stats mode from rabbitmq.conf.example ([`37cf51732`](https://github.com/rabbitmq/rabbitmq-server/commit/37cf5173205c0cdcf3a076331c83df23c346185c))
 * rabbitmq.conf.example: this should be a comment line ([`5d1ae73ea`](https://github.com/rabbitmq/rabbitmq-server/commit/5d1ae73ea22bee0514932e74b8ed2fea47dd005f))
@@ -304,6 +316,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Support lists of endpoints ([`1883b52`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/1883b52dddfec5b3f107bbdb77caa10be58f7867))
 * Make it possible for connection starter to opt out of failure notifications ([`d14812e`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/d14812e1c0e8064437dd2dee156b51a2bece6b86))
 * amqp10_client_connection: Handle heartbeat in close_sent/2 ([`179a2cd`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/179a2cd207cd42a9547fb29f555200beb800ed8e))
 * Log less on abrupt socket closure ([`5991153`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/59911537b097b76290aafcd8d52f036f57e2af91))
@@ -445,6 +458,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Inject a delay before joining client ID tracking cluster ([`7af519b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7af519b5ca1114b8f019a332495fd3fa4af188cb))
+* Ignore client ID tracker timeouts on connection closure ([`e9b1c44`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e9b1c446abd91480973b3eeef1a867a200e324e6))
 * Update rabbitmq-components.mk ([`35d3da9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/35d3da9b84ebcc67c238a06e229d31b34bfcbe05))
 * Make interactions with Ra async ([`400d269`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/400d2690fcc54b34027679c9e97635c8b4745195))
 * (c) bump ([`0f174ec`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0f174ec80b2ec568bd54190d1087580b7e7c5e78))
@@ -555,6 +570,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Remove RabbitMQ from HTTP listener registry log warning ([`041497c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/041497c668ce4225c095d74658b6f622ec496129))
 * Update rabbitmq-components.mk ([`d8f2ac0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d8f2ac07a731eb917940a3155a07d1645a701198))
 * Include user in access logs ([`48e8d7b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/48e8d7b6921576e72a3351acf74e65488544b64b))
 * (c) bump ([`bf542fe`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bf542fe67e184bcca6bd08a761fb06c7759e320c))
@@ -633,6 +649,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Make Erlang-Memory-Allocators dashboard look better on light ([`cc50fba`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cc50fbabc5e65edf089e3597658e7f51673377ff))
+* Bump Prometheus & Grafana to latest stable ([`7c4b16b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7c4b16b5b55694af99c6d6b84573fb4bdd3ca35f))
+* Sum resident set size on Erlang-Memory-Allocators ([`4e62a33`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4e62a33d608ec928ee450da9cd78426f37021c7a))
 * Bump to latest unverified generic-unix 3.9 dev build ([`8920e37`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8920e37713f1ebebcd6d1af61ba22453f0e702ec))
 * Use unverified generic-unix build for the Docker image ([`bde4747`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bde4747fb6e54ad34117850a7b9a414c61068356))
 * Update rabbitmq-components.mk ([`9e7cbf6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e7cbf66ada4a976576eebeb5912b36925081437))
@@ -956,6 +975,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Use PROJECT_VERSION in Docker image build ([`bc4059b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bc4059be59edbb7bb6d9e7986d912af62a4d51a1))
+* Package generic-unix before building Docker image ([`6612884`](https://github.com/rabbitmq/rabbitmq-server-release/commit/661288476488efb1642b3dc8e017b387523b7e28))
+* Bump OTP to 22.2.7 when building Docker image ([`427a20f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/427a20fd6ff942e6b74a1b87171eaba6f24e7ef5))
 * Makefile: Ignore `docker` subdirectory when creating source archive ([`2d9fd9e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2d9fd9e581e6409f48457be0902d826e3f939c07))
 * Update rabbitmq-components.mk ([`86fca9f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/86fca9fd167cd4adbac476b9de90ae6c4e83cf62))
 * Fix make target for building Docker image using local RabbitMQ dev ([`f96937f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f96937f34d65d9c1e1d27327af7325d94781ca6d))
@@ -985,6 +1007,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* rabbit_env: Add $RABBITMQ_{PRODUCT_NAME,PRODUCT_VERSION,MOTD_FILE} ([`54b89f3`](https://github.com/rabbitmq/rabbitmq-common/commit/54b89f31a7cc0b052c07194e0eda42ab63775d73))
 * rabbitmq-run.mk: Set console log level to debug ([`1c194f4`](https://github.com/rabbitmq/rabbitmq-common/commit/1c194f450df976ec4e3fada40d76ade6cc6e5ea1))
 * Bump prometheus.erl & observer_cli to latest ([`5d1e541`](https://github.com/rabbitmq/rabbitmq-common/commit/5d1e541c708b23003ad7e27c1b38eb7a523fe6c2))
 * Transitonal step for OTP 23 [master] compat ([`f91b973`](https://github.com/rabbitmq/rabbitmq-common/commit/f91b973a083a5b0900345db841327ef7446ad254))
@@ -1274,6 +1297,17 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq_prelaunch: Skip signal handler on Windows ([`187bcb6b5`](https://github.com/rabbitmq/rabbitmq-server/commit/187bcb6b5c988a1daec3674d3cd7ade6d0dbd63a))
+* Add ability to customize product name, version & banner ([`8d5cf5e15`](https://github.com/rabbitmq/rabbitmq-server/commit/8d5cf5e153d9c2ca957cbc8c1a0b0668c71172a2))
+* Compiles from scratch ([`a5f8ac40c`](https://github.com/rabbitmq/rabbitmq-server/commit/a5f8ac40c040cfcb51445065d9b76f59477b75c1))
+* Only handle SIGHUP and SIGTSTP ([`02aa73c36`](https://github.com/rabbitmq/rabbitmq-server/commit/02aa73c36b720ae713d182ede1b8fc59966fcb41))
+* Factor out some common code ([`e12edfa06`](https://github.com/rabbitmq/rabbitmq-server/commit/e12edfa06ca694d06642a14022f0b0abf1aeb8ee))
+* Catch and report errors when importing definitions concurrently ([`2406e12e0`](https://github.com/rabbitmq/rabbitmq-server/commit/2406e12e00ae10eef7f5176d9517bb8eabeb14c6))
+* gatherer:stop/1 now does the unlinking ([`8ad0eb0e5`](https://github.com/rabbitmq/rabbitmq-server/commit/8ad0eb0e5f70b09236e2ec0da91132762070930d))
+* rabbit_definitions:concurrent_for_all/4: avoid an unintentional match ([`d9318ab18`](https://github.com/rabbitmq/rabbitmq-server/commit/d9318ab187ac7794ec1767bc4fed58ab316972de))
+* Import definitions concurrently ([`12571627a`](https://github.com/rabbitmq/rabbitmq-server/commit/12571627a6089aa7d603e92b3e35745c8d398b3e))
+* Do not export definitions of built-in exchanges ([`a63606045`](https://github.com/rabbitmq/rabbitmq-server/commit/a63606045dbf34c082ba3a12cb1f5113db8d6a6f))
+* Make gatherer:stop/1 unlink the process ([`fd66eb377`](https://github.com/rabbitmq/rabbitmq-server/commit/fd66eb3778ef828523d2bf3229944e85e5a7b01a))
 * Speedup bootstep execution by removing unnecessary filtering and grouping of MFA specifications. This improves speed of execution by factor of 2N, where N is number of attributes per step, matching the passed `AttributeName`. Dropping constants, overall time complexity remains O(N), but cant be neglected for modules with multiple bootstep attributes. ([`826c21152`](https://github.com/rabbitmq/rabbitmq-server/commit/826c211528bb54ea90a7b5052973ac285d3fcf52))
 * Delist internal stats mode from rabbitmq.conf.example ([`37cf51732`](https://github.com/rabbitmq/rabbitmq-server/commit/37cf5173205c0cdcf3a076331c83df23c346185c))
 * rabbitmq.conf.example: this should be a comment line ([`5d1ae73ea`](https://github.com/rabbitmq/rabbitmq-server/commit/5d1ae73ea22bee0514932e74b8ed2fea47dd005f))
@@ -2408,6 +2442,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Support lists of endpoints ([`1883b52`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/1883b52dddfec5b3f107bbdb77caa10be58f7867))
 * Make it possible for connection starter to opt out of failure notifications ([`d14812e`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/d14812e1c0e8064437dd2dee156b51a2bece6b86))
 * amqp10_client_connection: Handle heartbeat in close_sent/2 ([`179a2cd`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/179a2cd207cd42a9547fb29f555200beb800ed8e))
 * Log less on abrupt socket closure ([`5991153`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/59911537b097b76290aafcd8d52f036f57e2af91))
@@ -3291,6 +3326,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Inject a delay before joining client ID tracking cluster ([`7af519b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7af519b5ca1114b8f019a332495fd3fa4af188cb))
+* Ignore client ID tracker timeouts on connection closure ([`e9b1c44`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e9b1c446abd91480973b3eeef1a867a200e324e6))
 * Update rabbitmq-components.mk ([`35d3da9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/35d3da9b84ebcc67c238a06e229d31b34bfcbe05))
 * Make interactions with Ra async ([`400d269`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/400d2690fcc54b34027679c9e97635c8b4745195))
 * (c) bump ([`0f174ec`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0f174ec80b2ec568bd54190d1087580b7e7c5e78))
@@ -3913,6 +3950,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Remove RabbitMQ from HTTP listener registry log warning ([`041497c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/041497c668ce4225c095d74658b6f622ec496129))
 * Update rabbitmq-components.mk ([`d8f2ac0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d8f2ac07a731eb917940a3155a07d1645a701198))
 * Include user in access logs ([`48e8d7b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/48e8d7b6921576e72a3351acf74e65488544b64b))
 * (c) bump ([`bf542fe`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bf542fe67e184bcca6bd08a761fb06c7759e320c))
@@ -4471,6 +4509,9 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Make Erlang-Memory-Allocators dashboard look better on light ([`cc50fba`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cc50fbabc5e65edf089e3597658e7f51673377ff))
+* Bump Prometheus & Grafana to latest stable ([`7c4b16b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7c4b16b5b55694af99c6d6b84573fb4bdd3ca35f))
+* Sum resident set size on Erlang-Memory-Allocators ([`4e62a33`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4e62a33d608ec928ee450da9cd78426f37021c7a))
 * Bump to latest unverified generic-unix 3.9 dev build ([`8920e37`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8920e37713f1ebebcd6d1af61ba22453f0e702ec))
 * Use unverified generic-unix build for the Docker image ([`bde4747`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bde4747fb6e54ad34117850a7b9a414c61068356))
 * Update rabbitmq-components.mk ([`9e7cbf6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e7cbf66ada4a976576eebeb5912b36925081437))
@@ -5669,6 +5710,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use PROJECT_VERSION in Docker image build ([`bc4059b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bc4059be59edbb7bb6d9e7986d912af62a4d51a1))
+* Package generic-unix before building Docker image ([`6612884`](https://github.com/rabbitmq/rabbitmq-server-release/commit/661288476488efb1642b3dc8e017b387523b7e28))
+* Bump OTP to 22.2.7 when building Docker image ([`427a20f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/427a20fd6ff942e6b74a1b87171eaba6f24e7ef5))
 * Makefile: Ignore `docker` subdirectory when creating source archive ([`2d9fd9e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2d9fd9e581e6409f48457be0902d826e3f939c07))
 * Update rabbitmq-components.mk ([`86fca9f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/86fca9fd167cd4adbac476b9de90ae6c4e83cf62))
 * Fix make target for building Docker image using local RabbitMQ dev ([`f96937f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f96937f34d65d9c1e1d27327af7325d94781ca6d))
