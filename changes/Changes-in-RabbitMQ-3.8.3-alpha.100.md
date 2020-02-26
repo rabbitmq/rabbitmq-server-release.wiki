@@ -109,6 +109,9 @@ Commits since `v3.8.3-beta.3`:
 
 Commits since `v3.8.3-rc.1`:
 
+* Randomized Raft node startup delay ([`b1a84df`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1a84df201c27f352be7401b9b3393f3a7836e8a))
+* Synchronise plugin start with that of Raft node ([`ed6bcf2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ed6bcf291c6b4fc2d2b43a549552c1d18c77bdff))
+* Inject a delay before joining client ID tracking cluster ([`168fd15`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/168fd15e5f0bcd9d0c908eb57ba3f9fc63561905))
 * Ignore client ID tracker timeouts on connection closure ([`d75bee3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d75bee3f1bb76854cc575bb997f3445986fcf1b7))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
@@ -571,6 +574,9 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Randomized Raft node startup delay ([`b1a84df`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b1a84df201c27f352be7401b9b3393f3a7836e8a))
+* Synchronise plugin start with that of Raft node ([`ed6bcf2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ed6bcf291c6b4fc2d2b43a549552c1d18c77bdff))
+* Inject a delay before joining client ID tracking cluster ([`168fd15`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/168fd15e5f0bcd9d0c908eb57ba3f9fc63561905))
 * Ignore client ID tracker timeouts on connection closure ([`d75bee3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d75bee3f1bb76854cc575bb997f3445986fcf1b7))
 * Update rabbitmq-components.mk ([`347db07`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/347db073d9e53f7889bd1a767b9e64a246c5e581))
 * Merge pull request #226 from rabbitmq/async-mqtt-node ([`7f323a9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7f323a9bd35818385144daf660ff6af2a032d274))
