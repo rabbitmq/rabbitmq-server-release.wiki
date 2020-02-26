@@ -59,6 +59,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* quorum_queue suite: remove a couple of stray comments ([`5e99e8753`](https://github.com/rabbitmq/rabbitmq-server/commit/5e99e875363060f759e1391b8f8fa102fd7edcb5))
+* rabbit: Export product info in `status()` ([`bfcd6b899`](https://github.com/rabbitmq/rabbitmq-server/commit/bfcd6b899882daae5f4c045a92d013644203298d))
+* Fix QQ crash recovery bug ([`ac86a6cad`](https://github.com/rabbitmq/rabbitmq-server/commit/ac86a6cad73cbcee0e94e65f245c5b89fffb220b))
+* Split QQ remove member into two operations ([`cc01c0025`](https://github.com/rabbitmq/rabbitmq-server/commit/cc01c0025278e209b980dd3eb8a5971932a2498e))
 * rabbitmq_prelaunch: Skip signal handler on Windows ([`187bcb6b5`](https://github.com/rabbitmq/rabbitmq-server/commit/187bcb6b5c988a1daec3674d3cd7ade6d0dbd63a))
 * Add ability to customize product name, version & banner ([`8d5cf5e15`](https://github.com/rabbitmq/rabbitmq-server/commit/8d5cf5e153d9c2ca957cbc8c1a0b0668c71172a2))
 * Compiles from scratch ([`a5f8ac40c`](https://github.com/rabbitmq/rabbitmq-server/commit/a5f8ac40c040cfcb51445065d9b76f59477b75c1))
@@ -603,6 +607,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Replace RabbitMQ logo and favicon by higher definition versions ([`3ce85a98`](https://github.com/rabbitmq/rabbitmq-management/commit/3ce85a985513efe1107fdc15cf7a58bb7b5574a7))
+* Show product info (if available) in the web UI ([`fb493334`](https://github.com/rabbitmq/rabbitmq-management/commit/fb493334751605a2a4d758efb922450f372fb14f))
 * Transitionary step for OTP 23 [master] compatibility ([`17cf4cf9`](https://github.com/rabbitmq/rabbitmq-management/commit/17cf4cf92692bc492d7427b84eb7344b4bd82b67))
 * Update rabbitmq-components.mk ([`32ed5bc7`](https://github.com/rabbitmq/rabbitmq-management/commit/32ed5bc7ad56e983a5df0cf578138d9a1b54c5eb))
 * Add unsafe-inline to CSP policy ([`ec6c0f9f`](https://github.com/rabbitmq/rabbitmq-management/commit/ec6c0f9f6f38f5a9a35ebc7d2c592824838504cf))
@@ -1299,6 +1305,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* quorum_queue suite: remove a couple of stray comments ([`5e99e8753`](https://github.com/rabbitmq/rabbitmq-server/commit/5e99e875363060f759e1391b8f8fa102fd7edcb5))
+* rabbit: Export product info in `status()` ([`bfcd6b899`](https://github.com/rabbitmq/rabbitmq-server/commit/bfcd6b899882daae5f4c045a92d013644203298d))
+* Fix QQ crash recovery bug ([`ac86a6cad`](https://github.com/rabbitmq/rabbitmq-server/commit/ac86a6cad73cbcee0e94e65f245c5b89fffb220b))
+* Split QQ remove member into two operations ([`cc01c0025`](https://github.com/rabbitmq/rabbitmq-server/commit/cc01c0025278e209b980dd3eb8a5971932a2498e))
 * rabbitmq_prelaunch: Skip signal handler on Windows ([`187bcb6b5`](https://github.com/rabbitmq/rabbitmq-server/commit/187bcb6b5c988a1daec3674d3cd7ade6d0dbd63a))
 * Add ability to customize product name, version & banner ([`8d5cf5e15`](https://github.com/rabbitmq/rabbitmq-server/commit/8d5cf5e153d9c2ca957cbc8c1a0b0668c71172a2))
 * Compiles from scratch ([`a5f8ac40c`](https://github.com/rabbitmq/rabbitmq-server/commit/a5f8ac40c040cfcb51445065d9b76f59477b75c1))
@@ -4137,6 +4147,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Replace RabbitMQ logo and favicon by higher definition versions ([`3ce85a98`](https://github.com/rabbitmq/rabbitmq-management/commit/3ce85a985513efe1107fdc15cf7a58bb7b5574a7))
+* Show product info (if available) in the web UI ([`fb493334`](https://github.com/rabbitmq/rabbitmq-management/commit/fb493334751605a2a4d758efb922450f372fb14f))
 * Transitionary step for OTP 23 [master] compatibility ([`17cf4cf9`](https://github.com/rabbitmq/rabbitmq-management/commit/17cf4cf92692bc492d7427b84eb7344b4bd82b67))
 * Update rabbitmq-components.mk ([`32ed5bc7`](https://github.com/rabbitmq/rabbitmq-management/commit/32ed5bc7ad56e983a5df0cf578138d9a1b54c5eb))
 * Add unsafe-inline to CSP policy ([`ec6c0f9f`](https://github.com/rabbitmq/rabbitmq-management/commit/ec6c0f9f6f38f5a9a35ebc7d2c592824838504cf))
