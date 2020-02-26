@@ -14,6 +14,7 @@ Commits since `v3.8.3-beta.3`:
 
 Commits since `v3.8.3-rc.1`:
 
+* Fix QQ crash recovery bug ([`1d229ea08`](https://github.com/rabbitmq/rabbitmq-server/commit/1d229ea0837864aa7d109c1b6ccb631ddfc75846))
 * Merge pull request #2246 from Ayanda-D/speedup-bootsteps ([`bdad2b3dc`](https://github.com/rabbitmq/rabbitmq-server/commit/bdad2b3dc5d1c26802ea655b5770a523b04cf033))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
@@ -179,13 +180,9 @@ Commits since `v3.8.3-beta.3`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.8.3-beta.3`:
+Commits since `v3.8.3-rc.1`:
 
-* Update rabbitmq-components.mk ([`7fa5ef33`](https://github.com/rabbitmq/rabbitmq-management/commit/7fa5ef3356d21f441c2a109ec4c61ab752ad1740))
-* Transitionary step for OTP 23 [master] compatibility ([`5e5b1474`](https://github.com/rabbitmq/rabbitmq-management/commit/5e5b14743dce94acf281f8d0a5845321f90a7c82))
-* Update rabbitmq-components.mk ([`18ef2a95`](https://github.com/rabbitmq/rabbitmq-management/commit/18ef2a95a56c850fb1abae31c1dcb9b43ff10835))
-* Update rabbitmq-components.mk ([`90a19042`](https://github.com/rabbitmq/rabbitmq-management/commit/90a19042036888d4aefd94abc6ae9496537c5f8c))
-* Merge pull request #769 from rabbitmq/lrb-fix-csp ([`f1e59251`](https://github.com/rabbitmq/rabbitmq-management/commit/f1e592516481153a3c4cd39962e46baad6503632))
+* Replace RabbitMQ logo and favicon by higher definition versions ([`8880476c`](https://github.com/rabbitmq/rabbitmq-management/commit/8880476c9b76d8dc6b8611ee11fb488929391143))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
@@ -367,6 +364,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Fix QQ crash recovery bug ([`1d229ea08`](https://github.com/rabbitmq/rabbitmq-server/commit/1d229ea0837864aa7d109c1b6ccb631ddfc75846))
 * Merge pull request #2246 from Ayanda-D/speedup-bootsteps ([`bdad2b3dc`](https://github.com/rabbitmq/rabbitmq-server/commit/bdad2b3dc5d1c26802ea655b5770a523b04cf033))
 * Update rabbitmq-components.mk ([`6b1eb59b4`](https://github.com/rabbitmq/rabbitmq-server/commit/6b1eb59b425d1286bd3d3e7d729382bbadf7bc40))
 * Delist internal stats mode from rabbitmq.conf.example ([`d29be28df`](https://github.com/rabbitmq/rabbitmq-server/commit/d29be28dfbbce3922fe4db65df252abff2603bbd))
@@ -683,6 +681,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Replace RabbitMQ logo and favicon by higher definition versions ([`8880476c`](https://github.com/rabbitmq/rabbitmq-management/commit/8880476c9b76d8dc6b8611ee11fb488929391143))
 * Update rabbitmq-components.mk ([`7fa5ef33`](https://github.com/rabbitmq/rabbitmq-management/commit/7fa5ef3356d21f441c2a109ec4c61ab752ad1740))
 * Transitionary step for OTP 23 [master] compatibility ([`5e5b1474`](https://github.com/rabbitmq/rabbitmq-management/commit/5e5b14743dce94acf281f8d0a5845321f90a7c82))
 * Update rabbitmq-components.mk ([`18ef2a95`](https://github.com/rabbitmq/rabbitmq-management/commit/18ef2a95a56c850fb1abae31c1dcb9b43ff10835))
