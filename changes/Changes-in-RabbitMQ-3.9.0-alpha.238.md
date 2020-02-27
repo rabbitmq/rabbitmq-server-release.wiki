@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_env: Add `$RABBITMQ_CONFIG_FILES` ([`c7e4daa`](https://github.com/rabbitmq/rabbitmq-common/commit/c7e4daa7bc39e799bc76e26e47a75ab8676f8709))
 * rabbit_env: Add $RABBITMQ_{PRODUCT_NAME,PRODUCT_VERSION,MOTD_FILE} ([`54b89f3`](https://github.com/rabbitmq/rabbitmq-common/commit/54b89f31a7cc0b052c07194e0eda42ab63775d73))
 * rabbitmq-run.mk: Set console log level to debug ([`1c194f4`](https://github.com/rabbitmq/rabbitmq-common/commit/1c194f450df976ec4e3fada40d76ade6cc6e5ea1))
 * Bump prometheus.erl & observer_cli to latest ([`5d1e541`](https://github.com/rabbitmq/rabbitmq-common/commit/5d1e541c708b23003ad7e27c1b38eb7a523fe6c2))
@@ -59,6 +60,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Optimise messages_ready function by keeping counts of prefix messages rather than taking length/1. There could be a lot of prefix messages during during recovery which could make recovery unbearably slow. ([`7ee76ef6c`](https://github.com/rabbitmq/rabbitmq-server/commit/7ee76ef6c393c6f8522905b9f52d9670497030e8))
+* rabbit_prelaunch_sighandler: Comment out code which is unused ([`645fc2ffe`](https://github.com/rabbitmq/rabbitmq-server/commit/645fc2ffeb53223f6f06bb8d1bc282ded815638d))
 * quorum_queue suite: remove a couple of stray comments ([`5e99e8753`](https://github.com/rabbitmq/rabbitmq-server/commit/5e99e875363060f759e1391b8f8fa102fd7edcb5))
 * rabbit: Export product info in `status()` ([`bfcd6b899`](https://github.com/rabbitmq/rabbitmq-server/commit/bfcd6b899882daae5f4c045a92d013644203298d))
 * Fix QQ crash recovery bug ([`ac86a6cad`](https://github.com/rabbitmq/rabbitmq-server/commit/ac86a6cad73cbcee0e94e65f245c5b89fffb220b))
@@ -1015,6 +1018,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* rabbit_env: Add `$RABBITMQ_CONFIG_FILES` ([`c7e4daa`](https://github.com/rabbitmq/rabbitmq-common/commit/c7e4daa7bc39e799bc76e26e47a75ab8676f8709))
 * rabbit_env: Add $RABBITMQ_{PRODUCT_NAME,PRODUCT_VERSION,MOTD_FILE} ([`54b89f3`](https://github.com/rabbitmq/rabbitmq-common/commit/54b89f31a7cc0b052c07194e0eda42ab63775d73))
 * rabbitmq-run.mk: Set console log level to debug ([`1c194f4`](https://github.com/rabbitmq/rabbitmq-common/commit/1c194f450df976ec4e3fada40d76ade6cc6e5ea1))
 * Bump prometheus.erl & observer_cli to latest ([`5d1e541`](https://github.com/rabbitmq/rabbitmq-common/commit/5d1e541c708b23003ad7e27c1b38eb7a523fe6c2))
@@ -1305,6 +1309,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Optimise messages_ready function by keeping counts of prefix messages rather than taking length/1. There could be a lot of prefix messages during during recovery which could make recovery unbearably slow. ([`7ee76ef6c`](https://github.com/rabbitmq/rabbitmq-server/commit/7ee76ef6c393c6f8522905b9f52d9670497030e8))
+* rabbit_prelaunch_sighandler: Comment out code which is unused ([`645fc2ffe`](https://github.com/rabbitmq/rabbitmq-server/commit/645fc2ffeb53223f6f06bb8d1bc282ded815638d))
 * quorum_queue suite: remove a couple of stray comments ([`5e99e8753`](https://github.com/rabbitmq/rabbitmq-server/commit/5e99e875363060f759e1391b8f8fa102fd7edcb5))
 * rabbit: Export product info in `status()` ([`bfcd6b899`](https://github.com/rabbitmq/rabbitmq-server/commit/bfcd6b899882daae5f4c045a92d013644203298d))
 * Fix QQ crash recovery bug ([`ac86a6cad`](https://github.com/rabbitmq/rabbitmq-server/commit/ac86a6cad73cbcee0e94e65f245c5b89fffb220b))
