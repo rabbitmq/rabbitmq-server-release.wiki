@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`c8174ac`](https://github.com/rabbitmq/rabbitmq-common/commit/c8174ac0abec14b4f1ff0c06c800f27345283841))
 * rabbit_env: Add `$RABBITMQ_CONFIG_FILES` ([`c7e4daa`](https://github.com/rabbitmq/rabbitmq-common/commit/c7e4daa7bc39e799bc76e26e47a75ab8676f8709))
 * rabbit_env: Add $RABBITMQ_{PRODUCT_NAME,PRODUCT_VERSION,MOTD_FILE} ([`54b89f3`](https://github.com/rabbitmq/rabbitmq-common/commit/54b89f31a7cc0b052c07194e0eda42ab63775d73))
 * rabbitmq-run.mk: Set console log level to debug ([`1c194f4`](https://github.com/rabbitmq/rabbitmq-common/commit/1c194f450df976ec4e3fada40d76ade6cc6e5ea1))
@@ -60,6 +61,16 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* lower size of property test ([`41d5b5fe3`](https://github.com/rabbitmq/rabbitmq-server/commit/41d5b5fe3573ccf6edf6ffbb77c93d6322c2c5ea))
+* rabbit_fifo: release cursor effect ordering ([`9ab6c49f7`](https://github.com/rabbitmq/rabbitmq-server/commit/9ab6c49f78683d076cad2e30b379f56431a55ce1))
+* product_info_SUITE: New testsuite to check product name & version overrides ([`6836f81de`](https://github.com/rabbitmq/rabbitmq-server/commit/6836f81deeb4229325ee43e824a626e295792c8a))
+* min length validator: handle passwordless users gracefully ([`b06a07248`](https://github.com/rabbitmq/rabbitmq-server/commit/b06a0724846483a3fdc6d8e9ca02ab908ab5eece))
+* Take snapshots when messages are returned ([`7deac6b13`](https://github.com/rabbitmq/rabbitmq-server/commit/7deac6b136939338664f939227afb4aa694eec1c))
+* Fix QQ dead letter crash ([`877c1df30`](https://github.com/rabbitmq/rabbitmq-server/commit/877c1df3098af717f043e2fc8db32aae05257873))
+* rabbit_prelaunch_conf: Load additional Cuttlefish configuration files ([`c1e891c5e`](https://github.com/rabbitmq/rabbitmq-server/commit/c1e891c5ee343910a9b4537fd5930b0bb34d20a2))
+* rabbit_prelaunch_conf: Remove out-of-date comment ([`234be07b3`](https://github.com/rabbitmq/rabbitmq-server/commit/234be07b3cc8438b6a26a4c6be8ab02c4c94c872))
+* rabbit: Do not load configuration twice ([`1945c7fc7`](https://github.com/rabbitmq/rabbitmq-server/commit/1945c7fc78a026495b9eae63e0b23aa6877f90eb))
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`8ce1f3235`](https://github.com/rabbitmq/rabbitmq-server/commit/8ce1f32351a1536f687eb7e797be6e53b283c730))
 * Optimise messages_ready function by keeping counts of prefix messages rather than taking length/1. There could be a lot of prefix messages during during recovery which could make recovery unbearably slow. ([`7ee76ef6c`](https://github.com/rabbitmq/rabbitmq-server/commit/7ee76ef6c393c6f8522905b9f52d9670497030e8))
 * rabbit_prelaunch_sighandler: Comment out code which is unused ([`645fc2ffe`](https://github.com/rabbitmq/rabbitmq-server/commit/645fc2ffeb53223f6f06bb8d1bc282ded815638d))
 * quorum_queue suite: remove a couple of stray comments ([`5e99e8753`](https://github.com/rabbitmq/rabbitmq-server/commit/5e99e875363060f759e1391b8f8fa102fd7edcb5))
@@ -361,6 +372,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add some essential debug logging of requests issued ([`c30f976`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c30f9766129d1cdc077658c431d43060a69994b0))
+* Django example: white list localhost ([`59fd7c0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/59fd7c064a8d26bafd96b031282c0e3cafc85c62))
 * Update rabbitmq-components.mk ([`03f4301`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/03f430104f7e86bc8e9ffc915df3b7efb6cf68b7))
 * (c) bump ([`04206db`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/04206db48b582ef2a79fb4eb3788563b22eafcfc))
 * Git: Ignore copied CLI ([`71851b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/71851b5a1306b72008f3af432c4c283d159506be))
@@ -371,6 +384,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Remove unused variable ([`a3a0d3a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3a0d3a83288c2f1141bbe41dffe9f44f0b3b3a0))
+* Remove spammy log message ([`fdfeeb3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fdfeeb33e5ea4505f680192ff673b90f17fb00fa))
 * Update rabbitmq-components.mk ([`e8ad3f7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e8ad3f790f174a7b2d8429b997e9a3c97bcfb6b7))
 * (c) bump ([`3e05025`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3e0502522fd066b48ae8b82ba6498a1e30bcebec))
 * Git: Ignore copied CLI ([`cbc07aa`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cbc07aa635f071e364e6d5cf933a66a23762df7d))
@@ -386,6 +401,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`d16fd8f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d16fd8f70f48f052e459ac1865dc405100247141))
 * Update rabbitmq-components.mk ([`1aecc51`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1aecc514ca2ffa15fc1169c9fc8be2d4d6b6ceab))
 * Use {pem, <<PEM>>} style configuration for asymmetric keys sample ([`3deaf92`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3deaf92f4fe74563f13a7be2822c44b0fb70a25a))
 * (c) bump ([`61f3f93`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/61f3f93e1bbe8f171ff72d419af8835ed08976af))
@@ -465,6 +481,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`d74d914`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d74d9141a76a57b4c6afcdb49ed487efd26922eb))
 * Randomized Raft node startup delay ([`c111279`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c1112796a8e22eeeb3109f072ac90bb83165f4d3))
 * Synchronise plugin start with that of Raft node ([`7bff740`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7bff7409efa56e069e2c9c524f39992e9244a430))
 * Inject a delay before joining client ID tracking cluster ([`7af519b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7af519b5ca1114b8f019a332495fd3fa4af188cb))
@@ -536,6 +553,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* (c) year ([`2998708`](https://github.com/rabbitmq/rabbitmq-shovel/commit/29987085c2c6453bb42f0722d3268e11eaf4931d))
 * Update rabbitmq-components.mk ([`1649cc0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1649cc0abc4b6840a2a0b62d855deaa2fb1287d9))
 * (c) bump ([`9040862`](https://github.com/rabbitmq/rabbitmq-shovel/commit/90408628e186a41552c2000e6cfde63eb49bb804))
 * Git: Ignore copied CLI ([`6d76285`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6d7628527cf0ad1a63ac41ccff499b01e9b0db5b))
@@ -547,6 +565,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* python_SUITE: Use Pika 1.1.0 ([`17783ce`](https://github.com/rabbitmq/rabbitmq-stomp/commit/17783ce61c593c3d5f6bfc2442ff51f8c3af9f75))
 * Update rabbitmq-components.mk ([`e2b9021`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e2b9021d110f60498ceea7370d9f6c9c12d100e0))
 * (c) bump ([`2bc78f8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2bc78f83d37f83c208067c66431dde8cdc7dddc7))
 * Git: Ignore copied CLI ([`4f368f5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4f368f5c0c4510bc2750889242fc2f97a601d196))
@@ -565,6 +584,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`644ee19`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/644ee19a6df3362ae15d06af5127309015c1168c))
 * Update rabbitmq-components.mk ([`544561d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/544561d519c498f0c2227a1bb0b34c462c61ed63))
 * (c) bump ([`9323634`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/93236343f014ecab92a46405bbe398f73b0b53ed))
 * Make sure to update certificate store even after fetching no certificates ([`92ea5de`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/92ea5dea3a16fba0d7498d735c996469f6e9b28b))
@@ -610,6 +630,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* properties_key default value on binding deletable ([`eb081923`](https://github.com/rabbitmq/rabbitmq-management/commit/eb0819234225650a0b52f5097ce1433bcd71fff7))
 * Replace RabbitMQ logo and favicon by higher definition versions ([`3ce85a98`](https://github.com/rabbitmq/rabbitmq-management/commit/3ce85a985513efe1107fdc15cf7a58bb7b5574a7))
 * Show product info (if available) in the web UI ([`fb493334`](https://github.com/rabbitmq/rabbitmq-management/commit/fb493334751605a2a4d758efb922450f372fb14f))
 * Transitionary step for OTP 23 [master] compatibility ([`17cf4cf9`](https://github.com/rabbitmq/rabbitmq-management/commit/17cf4cf92692bc492d7427b84eb7344b4bd82b67))
@@ -760,6 +781,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Fix timing sensitive test ([`698e198`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/698e19809e3db01c4bbd3d7f94b65f3974b4bf39))
 * Update rabbitmq-components.mk ([`b049572`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b0495725220ae538a28d691a929afa5816693482))
 * (c) bump ([`0e68007`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0e680079e47db2a2bbdb6d07a8b468b91f904353))
 * Git: Ignore copied CLI ([`673674f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/673674f2811c64d97a5c3b35ddebe7f212404297))
@@ -949,6 +971,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_peer_discovery_consul: Remove unused header ([`de32383`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/de323832feaacc9fdce5225a55c73d973fbf94f6))
 * Update rabbitmq-components.mk ([`bfcb056`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bfcb0568f162c265c5840d4a872389257e4e0d8b))
 * Adapt to rabbitmq/rabbitmq-peer-discovery-common API changes ([`8c8bfd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8c8bfd2daccef670c6352b5bd113e9b16eb0ff2b))
 * (c) bump ([`496483a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/496483a4d74f6f3ec0abeb7f7ef55721dfee72b6))
@@ -986,6 +1009,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* RPM: Adapt build/runtime dependencies to the OpenSUSE Erlang package ([`4e814bd`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4e814bd478a6667a3898d64d274acd2c8d4363d0))
 * Use PROJECT_VERSION in Docker image build ([`bc4059b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bc4059be59edbb7bb6d9e7986d912af62a4d51a1))
 * Package generic-unix before building Docker image ([`6612884`](https://github.com/rabbitmq/rabbitmq-server-release/commit/661288476488efb1642b3dc8e017b387523b7e28))
 * Bump OTP to 22.2.7 when building Docker image ([`427a20f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/427a20fd6ff942e6b74a1b87171eaba6f24e7ef5))
@@ -1018,6 +1042,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`c8174ac`](https://github.com/rabbitmq/rabbitmq-common/commit/c8174ac0abec14b4f1ff0c06c800f27345283841))
 * rabbit_env: Add `$RABBITMQ_CONFIG_FILES` ([`c7e4daa`](https://github.com/rabbitmq/rabbitmq-common/commit/c7e4daa7bc39e799bc76e26e47a75ab8676f8709))
 * rabbit_env: Add $RABBITMQ_{PRODUCT_NAME,PRODUCT_VERSION,MOTD_FILE} ([`54b89f3`](https://github.com/rabbitmq/rabbitmq-common/commit/54b89f31a7cc0b052c07194e0eda42ab63775d73))
 * rabbitmq-run.mk: Set console log level to debug ([`1c194f4`](https://github.com/rabbitmq/rabbitmq-common/commit/1c194f450df976ec4e3fada40d76ade6cc6e5ea1))
@@ -1309,6 +1334,16 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* lower size of property test ([`41d5b5fe3`](https://github.com/rabbitmq/rabbitmq-server/commit/41d5b5fe3573ccf6edf6ffbb77c93d6322c2c5ea))
+* rabbit_fifo: release cursor effect ordering ([`9ab6c49f7`](https://github.com/rabbitmq/rabbitmq-server/commit/9ab6c49f78683d076cad2e30b379f56431a55ce1))
+* product_info_SUITE: New testsuite to check product name & version overrides ([`6836f81de`](https://github.com/rabbitmq/rabbitmq-server/commit/6836f81deeb4229325ee43e824a626e295792c8a))
+* min length validator: handle passwordless users gracefully ([`b06a07248`](https://github.com/rabbitmq/rabbitmq-server/commit/b06a0724846483a3fdc6d8e9ca02ab908ab5eece))
+* Take snapshots when messages are returned ([`7deac6b13`](https://github.com/rabbitmq/rabbitmq-server/commit/7deac6b136939338664f939227afb4aa694eec1c))
+* Fix QQ dead letter crash ([`877c1df30`](https://github.com/rabbitmq/rabbitmq-server/commit/877c1df3098af717f043e2fc8db32aae05257873))
+* rabbit_prelaunch_conf: Load additional Cuttlefish configuration files ([`c1e891c5e`](https://github.com/rabbitmq/rabbitmq-server/commit/c1e891c5ee343910a9b4537fd5930b0bb34d20a2))
+* rabbit_prelaunch_conf: Remove out-of-date comment ([`234be07b3`](https://github.com/rabbitmq/rabbitmq-server/commit/234be07b3cc8438b6a26a4c6be8ab02c4c94c872))
+* rabbit: Do not load configuration twice ([`1945c7fc7`](https://github.com/rabbitmq/rabbitmq-server/commit/1945c7fc78a026495b9eae63e0b23aa6877f90eb))
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`8ce1f3235`](https://github.com/rabbitmq/rabbitmq-server/commit/8ce1f32351a1536f687eb7e797be6e53b283c730))
 * Optimise messages_ready function by keeping counts of prefix messages rather than taking length/1. There could be a lot of prefix messages during during recovery which could make recovery unbearably slow. ([`7ee76ef6c`](https://github.com/rabbitmq/rabbitmq-server/commit/7ee76ef6c393c6f8522905b9f52d9670497030e8))
 * rabbit_prelaunch_sighandler: Comment out code which is unused ([`645fc2ffe`](https://github.com/rabbitmq/rabbitmq-server/commit/645fc2ffeb53223f6f06bb8d1bc282ded815638d))
 * quorum_queue suite: remove a couple of stray comments ([`5e99e8753`](https://github.com/rabbitmq/rabbitmq-server/commit/5e99e875363060f759e1391b8f8fa102fd7edcb5))
@@ -2717,6 +2752,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add some essential debug logging of requests issued ([`c30f976`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c30f9766129d1cdc077658c431d43060a69994b0))
+* Django example: white list localhost ([`59fd7c0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/59fd7c064a8d26bafd96b031282c0e3cafc85c62))
 * Update rabbitmq-components.mk ([`03f4301`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/03f430104f7e86bc8e9ffc915df3b7efb6cf68b7))
 * (c) bump ([`04206db`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/04206db48b582ef2a79fb4eb3788563b22eafcfc))
 * Git: Ignore copied CLI ([`71851b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/71851b5a1306b72008f3af432c4c283d159506be))
@@ -2834,6 +2871,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Remove unused variable ([`a3a0d3a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3a0d3a83288c2f1141bbe41dffe9f44f0b3b3a0))
+* Remove spammy log message ([`fdfeeb3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fdfeeb33e5ea4505f680192ff673b90f17fb00fa))
 * Update rabbitmq-components.mk ([`e8ad3f7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e8ad3f790f174a7b2d8429b997e9a3c97bcfb6b7))
 * (c) bump ([`3e05025`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3e0502522fd066b48ae8b82ba6498a1e30bcebec))
 * Git: Ignore copied CLI ([`cbc07aa`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cbc07aa635f071e364e6d5cf933a66a23762df7d))
@@ -3344,6 +3383,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`d74d914`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d74d9141a76a57b4c6afcdb49ed487efd26922eb))
 * Randomized Raft node startup delay ([`c111279`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c1112796a8e22eeeb3109f072ac90bb83165f4d3))
 * Synchronise plugin start with that of Raft node ([`7bff740`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7bff7409efa56e069e2c9c524f39992e9244a430))
 * Inject a delay before joining client ID tracking cluster ([`7af519b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7af519b5ca1114b8f019a332495fd3fa4af188cb))
@@ -3701,6 +3741,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* (c) year ([`2998708`](https://github.com/rabbitmq/rabbitmq-shovel/commit/29987085c2c6453bb42f0722d3268e11eaf4931d))
 * Update rabbitmq-components.mk ([`1649cc0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1649cc0abc4b6840a2a0b62d855deaa2fb1287d9))
 * (c) bump ([`9040862`](https://github.com/rabbitmq/rabbitmq-shovel/commit/90408628e186a41552c2000e6cfde63eb49bb804))
 * Git: Ignore copied CLI ([`6d76285`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6d7628527cf0ad1a63ac41ccff499b01e9b0db5b))
@@ -3797,6 +3838,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* python_SUITE: Use Pika 1.1.0 ([`17783ce`](https://github.com/rabbitmq/rabbitmq-stomp/commit/17783ce61c593c3d5f6bfc2442ff51f8c3af9f75))
 * Update rabbitmq-components.mk ([`e2b9021`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e2b9021d110f60498ceea7370d9f6c9c12d100e0))
 * (c) bump ([`2bc78f8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2bc78f83d37f83c208067c66431dde8cdc7dddc7))
 * Git: Ignore copied CLI ([`4f368f5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4f368f5c0c4510bc2750889242fc2f97a601d196))
@@ -3892,6 +3934,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`644ee19`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/644ee19a6df3362ae15d06af5127309015c1168c))
 * Update rabbitmq-components.mk ([`544561d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/544561d519c498f0c2227a1bb0b34c462c61ed63))
 * (c) bump ([`9323634`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/93236343f014ecab92a46405bbe398f73b0b53ed))
 * Make sure to update certificate store even after fetching no certificates ([`92ea5de`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/92ea5dea3a16fba0d7498d735c996469f6e9b28b))
@@ -4153,6 +4196,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* properties_key default value on binding deletable ([`eb081923`](https://github.com/rabbitmq/rabbitmq-management/commit/eb0819234225650a0b52f5097ce1433bcd71fff7))
 * Replace RabbitMQ logo and favicon by higher definition versions ([`3ce85a98`](https://github.com/rabbitmq/rabbitmq-management/commit/3ce85a985513efe1107fdc15cf7a58bb7b5574a7))
 * Show product info (if available) in the web UI ([`fb493334`](https://github.com/rabbitmq/rabbitmq-management/commit/fb493334751605a2a4d758efb922450f372fb14f))
 * Transitionary step for OTP 23 [master] compatibility ([`17cf4cf9`](https://github.com/rabbitmq/rabbitmq-management/commit/17cf4cf92692bc492d7427b84eb7344b4bd82b67))
@@ -4684,6 +4728,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fix timing sensitive test ([`698e198`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/698e19809e3db01c4bbd3d7f94b65f3974b4bf39))
 * Update rabbitmq-components.mk ([`b049572`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b0495725220ae538a28d691a929afa5816693482))
 * (c) bump ([`0e68007`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0e680079e47db2a2bbdb6d07a8b468b91f904353))
 * Git: Ignore copied CLI ([`673674f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/673674f2811c64d97a5c3b35ddebe7f212404297))
@@ -5559,6 +5604,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* rabbit_peer_discovery_consul: Remove unused header ([`de32383`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/de323832feaacc9fdce5225a55c73d973fbf94f6))
 * Update rabbitmq-components.mk ([`bfcb056`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bfcb0568f162c265c5840d4a872389257e4e0d8b))
 * Adapt to rabbitmq/rabbitmq-peer-discovery-common API changes ([`8c8bfd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8c8bfd2daccef670c6352b5bd113e9b16eb0ff2b))
 * (c) bump ([`496483a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/496483a4d74f6f3ec0abeb7f7ef55721dfee72b6))
@@ -5732,6 +5778,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* RPM: Adapt build/runtime dependencies to the OpenSUSE Erlang package ([`4e814bd`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4e814bd478a6667a3898d64d274acd2c8d4363d0))
 * Use PROJECT_VERSION in Docker image build ([`bc4059b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bc4059be59edbb7bb6d9e7986d912af62a4d51a1))
 * Package generic-unix before building Docker image ([`6612884`](https://github.com/rabbitmq/rabbitmq-server-release/commit/661288476488efb1642b3dc8e017b387523b7e28))
 * Bump OTP to 22.2.7 when building Docker image ([`427a20f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/427a20fd6ff942e6b74a1b87171eaba6f24e7ef5))
