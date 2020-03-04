@@ -352,6 +352,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`d1273d9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d1273d9bb64b879da1249e84648c3dbac6004e4a))
+* Travis CI: Refresh config patch ([`e7a0f5d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e7a0f5dfecaa51ab9fd2b6b0ee95e9f8674afa9f))
 * Update rabbitmq-components.mk ([`84d8c16`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/84d8c16024ede009c97d0b8896627a2109528489))
 * (c) bump ([`56d9590`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/56d9590ad57a83634c3f32d6388feac74edc123c))
 * Git: Ignore copied CLI ([`ac7aea7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ac7aea7ed11bc3298275ace41742797076f58ce4))
@@ -362,6 +364,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`1887109`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/18871093b007f97c245b21e5ea83ff4f39a7d437))
 * Update rabbitmq-components.mk ([`343df3b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/343df3b9620b90e7522f0c92a6e5ae2edb33c7f8))
 * (c) bump ([`da2d629`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/da2d62900cd6def5d83c6c481e326be4b676bf9d))
 * Git: Ignore copied CLI ([`a4da26e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a4da26e91cc8c98965062ed7c83fc0fc2295dd3d))
@@ -372,6 +375,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`47b4329`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/47b43290868590838b1f283cdfc073cd6a01380f))
 * Add some essential debug logging of requests issued ([`c30f976`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c30f9766129d1cdc077658c431d43060a69994b0))
 * Django example: white list localhost ([`59fd7c0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/59fd7c064a8d26bafd96b031282c0e3cafc85c62))
 * Update rabbitmq-components.mk ([`03f4301`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/03f430104f7e86bc8e9ffc915df3b7efb6cf68b7))
@@ -384,6 +388,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`72f5d4e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/72f5d4e9aecbd8b263e7f896dff58bee44537874))
+* Travis CI: Refresh config patch ([`b0b2b0e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b0b2b0e8dab88309d6f342cf493f41dcd530c053))
 * Remove unused variable ([`a3a0d3a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3a0d3a83288c2f1141bbe41dffe9f44f0b3b3a0))
 * Remove spammy log message ([`fdfeeb3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fdfeeb33e5ea4505f680192ff673b90f17fb00fa))
 * Update rabbitmq-components.mk ([`e8ad3f7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e8ad3f790f174a7b2d8429b997e9a3c97bcfb6b7))
@@ -401,6 +407,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`5c26c08`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c26c08e7d66c377cf7e86f03358322714973a2b))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`d16fd8f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d16fd8f70f48f052e459ac1865dc405100247141))
 * Update rabbitmq-components.mk ([`1aecc51`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1aecc514ca2ffa15fc1169c9fc8be2d4d6b6ceab))
 * Use {pem, <<PEM>>} style configuration for asymmetric keys sample ([`3deaf92`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3deaf92f4fe74563f13a7be2822c44b0fb70a25a))
@@ -422,6 +429,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`01d048d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/01d048d9f28dcb3660b7f116364cd0a74ff46fe0))
 * Update rabbitmq-components.mk ([`5468a2c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5468a2ceae53bbcccb6fbd6ec5970dca4261614e))
 * (c) bump ([`31f7c81`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/31f7c81eef875c6fd5f2c0b90ef1e9f2ca84ba1e))
 * Git: Ignore copied CLI ([`76e9228`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/76e92288310bc6f3acb895a4ca8325b4507aa573))
@@ -432,6 +440,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`d737582`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d737582e67e1b2a464933230d6c9257bd4cf2fa0))
 * Update rabbitmq-components.mk ([`eae8326`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/eae83265748d7b3b95c1b190730ac78483c554e8))
 * (c) bump ([`b7d7522`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b7d7522ec2ff1060fae4a2b7f688305e05a29298))
 * Git: Ignore copied CLI ([`d28b883`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d28b88300e622000c55771c61dccccfd7f236d55))
@@ -442,6 +451,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`fc49d6b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fc49d6b8a4708d772c6149cadae27b58447e832c))
 * Update rabbitmq-components.mk ([`a4f4565`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a4f4565df020a749976204fd185257683099b461))
 * (c) bump ([`21bc58d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/21bc58d45918daf2b10cee7d302685618f02d3dd))
 * Git: Ignore copied CLI ([`8e8f5b9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8e8f5b9304125107bde79b909c737eab716c79a1))
@@ -471,6 +481,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`66aa10d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/66aa10d9008d3b4834b6d8a730e093c58d7fe265))
 * Update rabbitmq-components.mk ([`f3282d2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f3282d210dc8834837eb85d1a7c5625ad1d4f785))
 * (c) bump ([`8715d8f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8715d8f5f91ea3adb0ef3aa1b791fb4a464e6087))
 * Git: Ignore copied CLI ([`143860f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/143860f79d8170aa0069ed690cf861cdebb174c5))
@@ -522,6 +533,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`d72d7d6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d72d7d682c3a2a580a0415651278031095c387c2))
 * Update rabbitmq-components.mk ([`9f208b3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9f208b399964c78e45808c91093266d94b77f61e))
 * Git: Ignore copied CLI ([`7932422`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7932422f85d1ca9c069efd82b871056f830213d6))
 * Update rabbitmq-components.mk ([`71fbf2b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/71fbf2b5b2b82c934ef61979b53599ca8b75605c))
@@ -531,6 +543,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`6533e65`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6533e65e133c185a5edf2e7e0eb39b3bf2e57b42))
 * Update rabbitmq-components.mk ([`a82b2f5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a82b2f5e3ee2a4ac1027b8f0d99d93556fca016c))
 * (c) bump ([`f5f464b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f5f464bb18eb35c00e9a8f42735dcefe2d9b4fdc))
 * Git: Ignore copied CLI ([`b8e6881`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b8e6881ade63fa31fb12bb5c48db93c17cba7f6c))
@@ -553,6 +566,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`6fb4c0f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6fb4c0fc4e08a3e27ccfc4e5305f20d8c188837e))
 * (c) year ([`2998708`](https://github.com/rabbitmq/rabbitmq-shovel/commit/29987085c2c6453bb42f0722d3268e11eaf4931d))
 * Update rabbitmq-components.mk ([`1649cc0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1649cc0abc4b6840a2a0b62d855deaa2fb1287d9))
 * (c) bump ([`9040862`](https://github.com/rabbitmq/rabbitmq-shovel/commit/90408628e186a41552c2000e6cfde63eb49bb804))
@@ -565,6 +579,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`67c580f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/67c580fff99770bcb13990ee2c0c4347a09105d2))
 * python_SUITE: Use Pika 1.1.0 ([`17783ce`](https://github.com/rabbitmq/rabbitmq-stomp/commit/17783ce61c593c3d5f6bfc2442ff51f8c3af9f75))
 * Update rabbitmq-components.mk ([`e2b9021`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e2b9021d110f60498ceea7370d9f6c9c12d100e0))
 * (c) bump ([`2bc78f8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2bc78f83d37f83c208067c66431dde8cdc7dddc7))
@@ -584,6 +599,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`a7c9482`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a7c9482662dbed7c2e2038e86c07ea8455cb2b68))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`644ee19`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/644ee19a6df3362ae15d06af5127309015c1168c))
 * Update rabbitmq-components.mk ([`544561d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/544561d519c498f0c2227a1bb0b34c462c61ed63))
 * (c) bump ([`9323634`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/93236343f014ecab92a46405bbe398f73b0b53ed))
@@ -599,6 +615,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`981ae13`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/981ae13adf065422d98dded1e11806a967308c7e))
 * Remove RabbitMQ from HTTP listener registry log warning ([`041497c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/041497c668ce4225c095d74658b6f622ec496129))
 * Update rabbitmq-components.mk ([`d8f2ac0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d8f2ac07a731eb917940a3155a07d1645a701198))
 * Include user in access logs ([`48e8d7b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/48e8d7b6921576e72a3351acf74e65488544b64b))
@@ -630,6 +647,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbitmqlogo.svg: Convert text to path ([`9bceaf1d`](https://github.com/rabbitmq/rabbitmq-management/commit/9bceaf1dbbbe9cfe2591916d242e05e090644389))
 * properties_key default value on binding deletable ([`eb081923`](https://github.com/rabbitmq/rabbitmq-management/commit/eb0819234225650a0b52f5097ce1433bcd71fff7))
 * Replace RabbitMQ logo and favicon by higher definition versions ([`3ce85a98`](https://github.com/rabbitmq/rabbitmq-management/commit/3ce85a985513efe1107fdc15cf7a58bb7b5574a7))
 * Show product info (if available) in the web UI ([`fb493334`](https://github.com/rabbitmq/rabbitmq-management/commit/fb493334751605a2a4d758efb922450f372fb14f))
@@ -768,6 +786,7 @@ Commits since `168734745`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`8e21810`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8e218107489880687992ebbfa16aa1b8367bf2f5))
 * Update rabbitmq-components.mk ([`7f05292`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7f052920eab20d83d66b850cfe2b3c78fb5e48b5))
 * (c) bump ([`89ae5e7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/89ae5e7108e9a1eb3899adb017720ecb2abeb820))
 * Git: Ignore copied CLI ([`d4321d0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d4321d0282c1d1835d678dfce68d539025033935))
@@ -781,6 +800,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`1cb9588`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1cb95882ffc4b6431f951ba9c752b032b1c9ce9d))
 * Fix timing sensitive test ([`698e198`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/698e19809e3db01c4bbd3d7f94b65f3974b4bf39))
 * Update rabbitmq-components.mk ([`b049572`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b0495725220ae538a28d691a929afa5816693482))
 * (c) bump ([`0e68007`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0e680079e47db2a2bbdb6d07a8b468b91f904353))
@@ -793,6 +813,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`452d572`](https://github.com/rabbitmq/rabbitmq-top/commit/452d5720bd48f72750168793e2b295eefc8efd25))
 * Update rabbitmq-components.mk ([`863c26f`](https://github.com/rabbitmq/rabbitmq-top/commit/863c26f59e8b4696ee0c2b157d039e41cf612838))
 * (c) bump ([`a8aaf6d`](https://github.com/rabbitmq/rabbitmq-top/commit/a8aaf6d0b077229c22dd7cd006f4fb182216cfac))
 * Git: Ignore copied CLI ([`17c0c53`](https://github.com/rabbitmq/rabbitmq-top/commit/17c0c5381701eea07b6795c699f12791cb7b04c9))
@@ -803,6 +824,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`ce42476`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ce42476b3c27963a1ae112a0c077e0c68ac493f9))
 * Update rabbitmq-components.mk ([`79714e4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/79714e45c4dd8f3adef53a8c2e5deed2a3158f1b))
 * add GitHub templates ([`4b5c4df`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4b5c4df87c1bae66e39e1e4d424642d8c03281c2))
 * (c) bump ([`6126b6e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6126b6e91270596d78087191ed8163231bd9b569))
@@ -815,6 +837,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`ff6383a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ff6383aed41843f9a2d38c50228f94485c550478))
 * Update rabbitmq-components.mk ([`b0dbd3f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b0dbd3f60e0f25f12e2628e7874cb09f4848a0eb))
 * (c) bump ([`7a20108`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7a201087f8cfc4d72114122f471b4306378d8c64))
 * Git: Ignore copied CLI ([`185bd7f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/185bd7fb54e013ce84458215d9ffddd0d3b1db30))
@@ -838,6 +861,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`26f8d5d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/26f8d5d690a45bdc9c040ca4b74330951cfdf456))
 * Update rabbitmq-components.mk ([`f26cea9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f26cea9467ec4ea4ee99919c0c0ce77c685b3236))
 * (c) bump ([`fc8630f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fc8630f5ad69ceda4923ef91a6969e5e973c7db1))
 * Git: Ignore copied CLI ([`5d9ce8b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5d9ce8bbc3a5516d1287470ff814f4860304db7b))
@@ -862,6 +886,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`8ae977e`](https://github.com/rabbitmq/rabbitmq-aws/commit/8ae977ea5de2270dac9b78c07fc142f1f01e3aaf))
 * Update rabbitmq-components.mk ([`5b50dc4`](https://github.com/rabbitmq/rabbitmq-aws/commit/5b50dc45320e3146dd81fdd95f64e2dca154be96))
 * EUnit expects a list here ([`4b816da`](https://github.com/rabbitmq/rabbitmq-aws/commit/4b816daa7c73a4f0fd4f099e3fe7aaeecdeb6979))
 * Avoid doubling leading slash that messed up request signing ([`5c88b93`](https://github.com/rabbitmq/rabbitmq-aws/commit/5c88b931b743d8321c30a5dccda097c5166d6bcc))
@@ -881,6 +906,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`0daf6c9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0daf6c90903d573531aa50da72125ffefc607cbd))
 * Update rabbitmq-components.mk ([`aa97aff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/aa97aff2d8466ac358b4514325bf12dcd0e03249))
 * Migrate away from http_uri for warning-free OTP 23 compatibility ([`5bb397c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5bb397ceb4f9e61317f9c2d4cdc8069b4fa0011e))
 * (c) bump ([`f79ef30`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f79ef306c22548dd3be8a34f8af11f3621614c3b))
@@ -899,6 +925,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`02043ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/02043ced4731ba1aad3d13d1259a18e8251a79e2))
 * Update rabbitmq-components.mk ([`408c9ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/408c9edb092a5bd396b631f03938960a0ca48d53))
 * (c) bump ([`46257dd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/46257dd6b28411a68e26b2c09a41f7c7c3d3e928))
 * Git: Ignore copied CLI ([`2311852`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2311852da0b7b9a245f79f16d7c46cfc41bb6be8))
@@ -913,6 +940,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`70589da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/70589da6cab91e49b213f06893fefe92b502db9c))
 * Update rabbitmq-components.mk ([`1f67829`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1f678292a26c33b757b51eab33e46a6ce1f833c5))
 * Update README.md ([`b872cd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b872cd7a3bebde1e5d1c6ce98eccfcba3360b14d))
 * Adapt to rabbitmq/rabbitmq-peer-discovery-common API changes ([`1b56cc9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1b56cc910c2a77ab9a3ba74f165264093ca0d82b))
@@ -971,6 +999,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`6a0461a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6a0461ac246f2da4d53c63da5542d1d90914be2a))
 * rabbit_peer_discovery_consul: Remove unused header ([`de32383`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/de323832feaacc9fdce5225a55c73d973fbf94f6))
 * Update rabbitmq-components.mk ([`bfcb056`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bfcb0568f162c265c5840d4a872389257e4e0d8b))
 * Adapt to rabbitmq/rabbitmq-peer-discovery-common API changes ([`8c8bfd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8c8bfd2daccef670c6352b5bd113e9b16eb0ff2b))
@@ -993,6 +1022,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`3debbcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3debbcda908cad878027e943dd1bb18432592240))
 * Update rabbitmq-components.mk ([`7fffecc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7fffecc38d73182929efb05d0c88adbc1cf69c4d))
 * Adapt to rabbitmq/rabbitmq-peer-discovery-common API changes ([`49029c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/49029c29bd79ccf086f7a584962ce86a9b080292))
 * (c) bump ([`68f9d07`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/68f9d0772a401f21f780d6ab5541a8df71af119b))
@@ -1009,6 +1039,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`91153bc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/91153bc9c3433a4205b778ca0eaed812578c133c))
 * RPM: Adapt build/runtime dependencies to the OpenSUSE Erlang package ([`4e814bd`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4e814bd478a6667a3898d64d274acd2c8d4363d0))
 * Use PROJECT_VERSION in Docker image build ([`bc4059b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bc4059be59edbb7bb6d9e7986d912af62a4d51a1))
 * Package generic-unix before building Docker image ([`6612884`](https://github.com/rabbitmq/rabbitmq-server-release/commit/661288476488efb1642b3dc8e017b387523b7e28))
@@ -2595,6 +2626,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`d1273d9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d1273d9bb64b879da1249e84648c3dbac6004e4a))
+* Travis CI: Refresh config patch ([`e7a0f5d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e7a0f5dfecaa51ab9fd2b6b0ee95e9f8674afa9f))
 * Update rabbitmq-components.mk ([`84d8c16`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/84d8c16024ede009c97d0b8896627a2109528489))
 * (c) bump ([`56d9590`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/56d9590ad57a83634c3f32d6388feac74edc123c))
 * Git: Ignore copied CLI ([`ac7aea7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ac7aea7ed11bc3298275ace41742797076f58ce4))
@@ -2672,6 +2705,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`1887109`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/18871093b007f97c245b21e5ea83ff4f39a7d437))
 * Update rabbitmq-components.mk ([`343df3b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/343df3b9620b90e7522f0c92a6e5ae2edb33c7f8))
 * (c) bump ([`da2d629`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/da2d62900cd6def5d83c6c481e326be4b676bf9d))
 * Git: Ignore copied CLI ([`a4da26e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a4da26e91cc8c98965062ed7c83fc0fc2295dd3d))
@@ -2752,6 +2786,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`47b4329`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/47b43290868590838b1f283cdfc073cd6a01380f))
 * Add some essential debug logging of requests issued ([`c30f976`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c30f9766129d1cdc077658c431d43060a69994b0))
 * Django example: white list localhost ([`59fd7c0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/59fd7c064a8d26bafd96b031282c0e3cafc85c62))
 * Update rabbitmq-components.mk ([`03f4301`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/03f430104f7e86bc8e9ffc915df3b7efb6cf68b7))
@@ -2871,6 +2906,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`72f5d4e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/72f5d4e9aecbd8b263e7f896dff58bee44537874))
+* Travis CI: Refresh config patch ([`b0b2b0e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b0b2b0e8dab88309d6f342cf493f41dcd530c053))
 * Remove unused variable ([`a3a0d3a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3a0d3a83288c2f1141bbe41dffe9f44f0b3b3a0))
 * Remove spammy log message ([`fdfeeb3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fdfeeb33e5ea4505f680192ff673b90f17fb00fa))
 * Update rabbitmq-components.mk ([`e8ad3f7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e8ad3f790f174a7b2d8429b997e9a3c97bcfb6b7))
@@ -2975,6 +3012,7 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`01d048d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/01d048d9f28dcb3660b7f116364cd0a74ff46fe0))
 * Update rabbitmq-components.mk ([`5468a2c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5468a2ceae53bbcccb6fbd6ec5970dca4261614e))
 * (c) bump ([`31f7c81`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/31f7c81eef875c6fd5f2c0b90ef1e9f2ca84ba1e))
 * Git: Ignore copied CLI ([`76e9228`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/76e92288310bc6f3acb895a4ca8325b4507aa573))
@@ -3037,6 +3075,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`d737582`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d737582e67e1b2a464933230d6c9257bd4cf2fa0))
 * Update rabbitmq-components.mk ([`eae8326`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/eae83265748d7b3b95c1b190730ac78483c554e8))
 * (c) bump ([`b7d7522`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b7d7522ec2ff1060fae4a2b7f688305e05a29298))
 * Git: Ignore copied CLI ([`d28b883`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d28b88300e622000c55771c61dccccfd7f236d55))
@@ -3148,6 +3187,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`fc49d6b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fc49d6b8a4708d772c6149cadae27b58447e832c))
 * Update rabbitmq-components.mk ([`a4f4565`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a4f4565df020a749976204fd185257683099b461))
 * (c) bump ([`21bc58d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/21bc58d45918daf2b10cee7d302685618f02d3dd))
 * Git: Ignore copied CLI ([`8e8f5b9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8e8f5b9304125107bde79b909c737eab716c79a1))
@@ -3323,6 +3363,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`66aa10d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/66aa10d9008d3b4834b6d8a730e093c58d7fe265))
 * Update rabbitmq-components.mk ([`f3282d2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f3282d210dc8834837eb85d1a7c5625ad1d4f785))
 * (c) bump ([`8715d8f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8715d8f5f91ea3adb0ef3aa1b791fb4a464e6087))
 * Git: Ignore copied CLI ([`143860f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/143860f79d8170aa0069ed690cf861cdebb174c5))
@@ -3564,6 +3605,7 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`d72d7d6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d72d7d682c3a2a580a0415651278031095c387c2))
 * Update rabbitmq-components.mk ([`9f208b3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9f208b399964c78e45808c91093266d94b77f61e))
 * Git: Ignore copied CLI ([`7932422`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7932422f85d1ca9c069efd82b871056f830213d6))
 * Update rabbitmq-components.mk ([`71fbf2b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/71fbf2b5b2b82c934ef61979b53599ca8b75605c))
@@ -3621,6 +3663,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`6533e65`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6533e65e133c185a5edf2e7e0eb39b3bf2e57b42))
 * Update rabbitmq-components.mk ([`a82b2f5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a82b2f5e3ee2a4ac1027b8f0d99d93556fca016c))
 * (c) bump ([`f5f464b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f5f464bb18eb35c00e9a8f42735dcefe2d9b4fdc))
 * Git: Ignore copied CLI ([`b8e6881`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b8e6881ade63fa31fb12bb5c48db93c17cba7f6c))
@@ -3741,6 +3784,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`6fb4c0f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6fb4c0fc4e08a3e27ccfc4e5305f20d8c188837e))
 * (c) year ([`2998708`](https://github.com/rabbitmq/rabbitmq-shovel/commit/29987085c2c6453bb42f0722d3268e11eaf4931d))
 * Update rabbitmq-components.mk ([`1649cc0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1649cc0abc4b6840a2a0b62d855deaa2fb1287d9))
 * (c) bump ([`9040862`](https://github.com/rabbitmq/rabbitmq-shovel/commit/90408628e186a41552c2000e6cfde63eb49bb804))
@@ -3838,6 +3882,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`67c580f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/67c580fff99770bcb13990ee2c0c4347a09105d2))
 * python_SUITE: Use Pika 1.1.0 ([`17783ce`](https://github.com/rabbitmq/rabbitmq-stomp/commit/17783ce61c593c3d5f6bfc2442ff51f8c3af9f75))
 * Update rabbitmq-components.mk ([`e2b9021`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e2b9021d110f60498ceea7370d9f6c9c12d100e0))
 * (c) bump ([`2bc78f8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2bc78f83d37f83c208067c66431dde8cdc7dddc7))
@@ -3934,6 +3979,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`a7c9482`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a7c9482662dbed7c2e2038e86c07ea8455cb2b68))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`644ee19`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/644ee19a6df3362ae15d06af5127309015c1168c))
 * Update rabbitmq-components.mk ([`544561d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/544561d519c498f0c2227a1bb0b34c462c61ed63))
 * (c) bump ([`9323634`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/93236343f014ecab92a46405bbe398f73b0b53ed))
@@ -4013,6 +4059,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`981ae13`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/981ae13adf065422d98dded1e11806a967308c7e))
 * Remove RabbitMQ from HTTP listener registry log warning ([`041497c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/041497c668ce4225c095d74658b6f622ec496129))
 * Update rabbitmq-components.mk ([`d8f2ac0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d8f2ac07a731eb917940a3155a07d1645a701198))
 * Include user in access logs ([`48e8d7b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/48e8d7b6921576e72a3351acf74e65488544b64b))
@@ -4196,6 +4243,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* rabbitmqlogo.svg: Convert text to path ([`9bceaf1d`](https://github.com/rabbitmq/rabbitmq-management/commit/9bceaf1dbbbe9cfe2591916d242e05e090644389))
 * properties_key default value on binding deletable ([`eb081923`](https://github.com/rabbitmq/rabbitmq-management/commit/eb0819234225650a0b52f5097ce1433bcd71fff7))
 * Replace RabbitMQ logo and favicon by higher definition versions ([`3ce85a98`](https://github.com/rabbitmq/rabbitmq-management/commit/3ce85a985513efe1107fdc15cf7a58bb7b5574a7))
 * Show product info (if available) in the web UI ([`fb493334`](https://github.com/rabbitmq/rabbitmq-management/commit/fb493334751605a2a4d758efb922450f372fb14f))
@@ -4662,6 +4710,7 @@ Commits since `168734745`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`8e21810`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8e218107489880687992ebbfa16aa1b8367bf2f5))
 * Update rabbitmq-components.mk ([`7f05292`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7f052920eab20d83d66b850cfe2b3c78fb5e48b5))
 * (c) bump ([`89ae5e7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/89ae5e7108e9a1eb3899adb017720ecb2abeb820))
 * Git: Ignore copied CLI ([`d4321d0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d4321d0282c1d1835d678dfce68d539025033935))
@@ -4728,6 +4777,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`1cb9588`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1cb95882ffc4b6431f951ba9c752b032b1c9ce9d))
 * Fix timing sensitive test ([`698e198`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/698e19809e3db01c4bbd3d7f94b65f3974b4bf39))
 * Update rabbitmq-components.mk ([`b049572`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b0495725220ae538a28d691a929afa5816693482))
 * (c) bump ([`0e68007`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0e680079e47db2a2bbdb6d07a8b468b91f904353))
@@ -4801,6 +4851,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`452d572`](https://github.com/rabbitmq/rabbitmq-top/commit/452d5720bd48f72750168793e2b295eefc8efd25))
 * Update rabbitmq-components.mk ([`863c26f`](https://github.com/rabbitmq/rabbitmq-top/commit/863c26f59e8b4696ee0c2b157d039e41cf612838))
 * (c) bump ([`a8aaf6d`](https://github.com/rabbitmq/rabbitmq-top/commit/a8aaf6d0b077229c22dd7cd006f4fb182216cfac))
 * Git: Ignore copied CLI ([`17c0c53`](https://github.com/rabbitmq/rabbitmq-top/commit/17c0c5381701eea07b6795c699f12791cb7b04c9))
@@ -4870,6 +4921,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`ce42476`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ce42476b3c27963a1ae112a0c077e0c68ac493f9))
 * Update rabbitmq-components.mk ([`79714e4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/79714e45c4dd8f3adef53a8c2e5deed2a3158f1b))
 * add GitHub templates ([`4b5c4df`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4b5c4df87c1bae66e39e1e4d424642d8c03281c2))
 * (c) bump ([`6126b6e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6126b6e91270596d78087191ed8163231bd9b569))
@@ -4939,6 +4991,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`ff6383a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ff6383aed41843f9a2d38c50228f94485c550478))
 * Update rabbitmq-components.mk ([`b0dbd3f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b0dbd3f60e0f25f12e2628e7874cb09f4848a0eb))
 * (c) bump ([`7a20108`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7a201087f8cfc4d72114122f471b4306378d8c64))
 * Git: Ignore copied CLI ([`185bd7f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/185bd7fb54e013ce84458215d9ffddd0d3b1db30))
@@ -5093,6 +5146,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`26f8d5d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/26f8d5d690a45bdc9c040ca4b74330951cfdf456))
 * Update rabbitmq-components.mk ([`f26cea9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f26cea9467ec4ea4ee99919c0c0ce77c685b3236))
 * (c) bump ([`fc8630f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fc8630f5ad69ceda4923ef91a6969e5e973c7db1))
 * Git: Ignore copied CLI ([`5d9ce8b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5d9ce8bbc3a5516d1287470ff814f4860304db7b))
@@ -5242,6 +5296,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`8ae977e`](https://github.com/rabbitmq/rabbitmq-aws/commit/8ae977ea5de2270dac9b78c07fc142f1f01e3aaf))
 * Update rabbitmq-components.mk ([`5b50dc4`](https://github.com/rabbitmq/rabbitmq-aws/commit/5b50dc45320e3146dd81fdd95f64e2dca154be96))
 * EUnit expects a list here ([`4b816da`](https://github.com/rabbitmq/rabbitmq-aws/commit/4b816daa7c73a4f0fd4f099e3fe7aaeecdeb6979))
 * Avoid doubling leading slash that messed up request signing ([`5c88b93`](https://github.com/rabbitmq/rabbitmq-aws/commit/5c88b931b743d8321c30a5dccda097c5166d6bcc))
@@ -5316,6 +5371,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`0daf6c9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0daf6c90903d573531aa50da72125ffefc607cbd))
 * Update rabbitmq-components.mk ([`aa97aff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/aa97aff2d8466ac358b4514325bf12dcd0e03249))
 * Migrate away from http_uri for warning-free OTP 23 compatibility ([`5bb397c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5bb397ceb4f9e61317f9c2d4cdc8069b4fa0011e))
 * (c) bump ([`f79ef30`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f79ef306c22548dd3be8a34f8af11f3621614c3b))
@@ -5388,6 +5444,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Travis CI: Update config from rabbitmq-common ([`02043ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/02043ced4731ba1aad3d13d1259a18e8251a79e2))
 * Update rabbitmq-components.mk ([`408c9ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/408c9edb092a5bd396b631f03938960a0ca48d53))
 * (c) bump ([`46257dd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/46257dd6b28411a68e26b2c09a41f7c7c3d3e928))
 * Git: Ignore copied CLI ([`2311852`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2311852da0b7b9a245f79f16d7c46cfc41bb6be8))
@@ -5466,6 +5523,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`70589da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/70589da6cab91e49b213f06893fefe92b502db9c))
 * Update rabbitmq-components.mk ([`1f67829`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1f678292a26c33b757b51eab33e46a6ce1f833c5))
 * Update README.md ([`b872cd7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b872cd7a3bebde1e5d1c6ce98eccfcba3360b14d))
 * Adapt to rabbitmq/rabbitmq-peer-discovery-common API changes ([`1b56cc9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1b56cc910c2a77ab9a3ba74f165264093ca0d82b))
@@ -5604,6 +5662,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`6a0461a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6a0461ac246f2da4d53c63da5542d1d90914be2a))
 * rabbit_peer_discovery_consul: Remove unused header ([`de32383`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/de323832feaacc9fdce5225a55c73d973fbf94f6))
 * Update rabbitmq-components.mk ([`bfcb056`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bfcb0568f162c265c5840d4a872389257e4e0d8b))
 * Adapt to rabbitmq/rabbitmq-peer-discovery-common API changes ([`8c8bfd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8c8bfd2daccef670c6352b5bd113e9b16eb0ff2b))
@@ -5694,6 +5753,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`3debbcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3debbcda908cad878027e943dd1bb18432592240))
 * Update rabbitmq-components.mk ([`7fffecc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7fffecc38d73182929efb05d0c88adbc1cf69c4d))
 * Adapt to rabbitmq/rabbitmq-peer-discovery-common API changes ([`49029c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/49029c29bd79ccf086f7a584962ce86a9b080292))
 * (c) bump ([`68f9d07`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/68f9d0772a401f21f780d6ab5541a8df71af119b))
@@ -5778,6 +5838,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`91153bc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/91153bc9c3433a4205b778ca0eaed812578c133c))
 * RPM: Adapt build/runtime dependencies to the OpenSUSE Erlang package ([`4e814bd`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4e814bd478a6667a3898d64d274acd2c8d4363d0))
 * Use PROJECT_VERSION in Docker image build ([`bc4059b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bc4059be59edbb7bb6d9e7986d912af62a4d51a1))
 * Package generic-unix before building Docker image ([`6612884`](https://github.com/rabbitmq/rabbitmq-server-release/commit/661288476488efb1642b3dc8e017b387523b7e28))
