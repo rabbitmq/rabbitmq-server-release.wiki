@@ -61,6 +61,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* signal_handling_SUITE: New testsuite to check the signal handlers behavior ([`a16e62c68`](https://github.com/rabbitmq/rabbitmq-server/commit/a16e62c68739417ecd627e26e479acb8e44912b7))
 * lower size of property test ([`41d5b5fe3`](https://github.com/rabbitmq/rabbitmq-server/commit/41d5b5fe3573ccf6edf6ffbb77c93d6322c2c5ea))
 * rabbit_fifo: release cursor effect ordering ([`9ab6c49f7`](https://github.com/rabbitmq/rabbitmq-server/commit/9ab6c49f78683d076cad2e30b379f56431a55ce1))
 * product_info_SUITE: New testsuite to check product name & version overrides ([`6836f81de`](https://github.com/rabbitmq/rabbitmq-server/commit/6836f81deeb4229325ee43e824a626e295792c8a))
@@ -352,6 +353,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`3b0e43d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3b0e43debbad6b93d09dd63578344126552935ff))
+* Travis CI: Update .NET repository URL ([`6bbe868`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6bbe8681205b975f2550b100b8ef776f54f013fb))
 * Travis CI: Update config from rabbitmq-common ([`d1273d9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d1273d9bb64b879da1249e84648c3dbac6004e4a))
 * Travis CI: Refresh config patch ([`e7a0f5d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e7a0f5dfecaa51ab9fd2b6b0ee95e9f8674afa9f))
 * Update rabbitmq-components.mk ([`84d8c16`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/84d8c16024ede009c97d0b8896627a2109528489))
@@ -492,6 +495,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`8b0e92f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8b0e92fb0b944ac59474f8b522ddad40f1ec70e3))
+* Travis CI: Refresh config patch ([`4ddffb6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4ddffb635b9977afb19a3cf9bd09e67b00f7cbf0))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`d74d914`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d74d9141a76a57b4c6afcdb49ed487efd26922eb))
 * Randomized Raft node startup delay ([`c111279`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c1112796a8e22eeeb3109f072ac90bb83165f4d3))
 * Synchronise plugin start with that of Raft node ([`7bff740`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7bff7409efa56e069e2c9c524f39992e9244a430))
@@ -543,6 +548,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* system_SUITE: Give a chance to all messages to be queued ([`2f4ebeb`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2f4ebeb5b08d6bb1c0078e0e7c11d99212b9a4b5))
 * Travis CI: Update config from rabbitmq-common ([`6533e65`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6533e65e133c185a5edf2e7e0eb39b3bf2e57b42))
 * Update rabbitmq-components.mk ([`a82b2f5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a82b2f5e3ee2a4ac1027b8f0d99d93556fca016c))
 * (c) bump ([`f5f464b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f5f464bb18eb35c00e9a8f42735dcefe2d9b4fdc))
@@ -647,6 +653,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`bc761d29`](https://github.com/rabbitmq/rabbitmq-management/commit/bc761d293a3289e4fd4433ef2f6cabed1ae0f16e))
 * rabbitmqlogo.svg: Convert text to path ([`9bceaf1d`](https://github.com/rabbitmq/rabbitmq-management/commit/9bceaf1dbbbe9cfe2591916d242e05e090644389))
 * properties_key default value on binding deletable ([`eb081923`](https://github.com/rabbitmq/rabbitmq-management/commit/eb0819234225650a0b52f5097ce1433bcd71fff7))
 * Replace RabbitMQ logo and favicon by higher definition versions ([`3ce85a98`](https://github.com/rabbitmq/rabbitmq-management/commit/3ce85a985513efe1107fdc15cf7a58bb7b5574a7))
@@ -1365,6 +1372,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* signal_handling_SUITE: New testsuite to check the signal handlers behavior ([`a16e62c68`](https://github.com/rabbitmq/rabbitmq-server/commit/a16e62c68739417ecd627e26e479acb8e44912b7))
 * lower size of property test ([`41d5b5fe3`](https://github.com/rabbitmq/rabbitmq-server/commit/41d5b5fe3573ccf6edf6ffbb77c93d6322c2c5ea))
 * rabbit_fifo: release cursor effect ordering ([`9ab6c49f7`](https://github.com/rabbitmq/rabbitmq-server/commit/9ab6c49f78683d076cad2e30b379f56431a55ce1))
 * product_info_SUITE: New testsuite to check product name & version overrides ([`6836f81de`](https://github.com/rabbitmq/rabbitmq-server/commit/6836f81deeb4229325ee43e824a626e295792c8a))
@@ -2626,6 +2634,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`3b0e43d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3b0e43debbad6b93d09dd63578344126552935ff))
+* Travis CI: Update .NET repository URL ([`6bbe868`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6bbe8681205b975f2550b100b8ef776f54f013fb))
 * Travis CI: Update config from rabbitmq-common ([`d1273d9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d1273d9bb64b879da1249e84648c3dbac6004e4a))
 * Travis CI: Refresh config patch ([`e7a0f5d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e7a0f5dfecaa51ab9fd2b6b0ee95e9f8674afa9f))
 * Update rabbitmq-components.mk ([`84d8c16`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/84d8c16024ede009c97d0b8896627a2109528489))
@@ -3424,6 +3434,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`8b0e92f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8b0e92fb0b944ac59474f8b522ddad40f1ec70e3))
+* Travis CI: Refresh config patch ([`4ddffb6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4ddffb635b9977afb19a3cf9bd09e67b00f7cbf0))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`d74d914`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d74d9141a76a57b4c6afcdb49ed487efd26922eb))
 * Randomized Raft node startup delay ([`c111279`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c1112796a8e22eeeb3109f072ac90bb83165f4d3))
 * Synchronise plugin start with that of Raft node ([`7bff740`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7bff7409efa56e069e2c9c524f39992e9244a430))
@@ -3663,6 +3675,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* system_SUITE: Give a chance to all messages to be queued ([`2f4ebeb`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2f4ebeb5b08d6bb1c0078e0e7c11d99212b9a4b5))
 * Travis CI: Update config from rabbitmq-common ([`6533e65`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6533e65e133c185a5edf2e7e0eb39b3bf2e57b42))
 * Update rabbitmq-components.mk ([`a82b2f5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a82b2f5e3ee2a4ac1027b8f0d99d93556fca016c))
 * (c) bump ([`f5f464b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f5f464bb18eb35c00e9a8f42735dcefe2d9b4fdc))
@@ -4243,6 +4256,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Travis CI: Update config from rabbitmq-common ([`bc761d29`](https://github.com/rabbitmq/rabbitmq-management/commit/bc761d293a3289e4fd4433ef2f6cabed1ae0f16e))
 * rabbitmqlogo.svg: Convert text to path ([`9bceaf1d`](https://github.com/rabbitmq/rabbitmq-management/commit/9bceaf1dbbbe9cfe2591916d242e05e090644389))
 * properties_key default value on binding deletable ([`eb081923`](https://github.com/rabbitmq/rabbitmq-management/commit/eb0819234225650a0b52f5097ce1433bcd71fff7))
 * Replace RabbitMQ logo and favicon by higher definition versions ([`3ce85a98`](https://github.com/rabbitmq/rabbitmq-management/commit/3ce85a985513efe1107fdc15cf7a58bb7b5574a7))
