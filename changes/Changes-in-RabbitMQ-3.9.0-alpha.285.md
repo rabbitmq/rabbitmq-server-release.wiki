@@ -66,6 +66,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_fifo: change release cursor calculation ([`34f3a0066`](https://github.com/rabbitmq/rabbitmq-server/commit/34f3a0066e050f3eaaebf67d73db462e4262b699))
 * Travis CI: Update config from rabbitmq-common ([`f1cc93a0b`](https://github.com/rabbitmq/rabbitmq-server/commit/f1cc93a0bb951c2f10e16fe6e0a068b4c172e0f6))
 * Travis CI: Refresh config patch ([`fa691886d`](https://github.com/rabbitmq/rabbitmq-server/commit/fa691886dbd0cc60c6648f1e16fa131d3e87e28d))
 * Travis CI: Update config from rabbitmq-common ([`5c09547a8`](https://github.com/rabbitmq/rabbitmq-server/commit/5c09547a8e99e13b52667b4112530ef8bdc51d3f))
@@ -1458,6 +1459,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_fifo: change release cursor calculation ([`34f3a0066`](https://github.com/rabbitmq/rabbitmq-server/commit/34f3a0066e050f3eaaebf67d73db462e4262b699))
 * Travis CI: Update config from rabbitmq-common ([`f1cc93a0b`](https://github.com/rabbitmq/rabbitmq-server/commit/f1cc93a0bb951c2f10e16fe6e0a068b4c172e0f6))
 * Travis CI: Refresh config patch ([`fa691886d`](https://github.com/rabbitmq/rabbitmq-server/commit/fa691886dbd0cc60c6648f1e16fa131d3e87e28d))
 * Travis CI: Update config from rabbitmq-common ([`5c09547a8`](https://github.com/rabbitmq/rabbitmq-server/commit/5c09547a8e99e13b52667b4112530ef8bdc51d3f))
