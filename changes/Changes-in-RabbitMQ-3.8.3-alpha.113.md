@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.3-rc.1
+# Changes since RabbitMQ 3.8.3-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -309,16 +309,6 @@ Commits since `v3.8.3-rc.1`:
 
 * Travis CI: Update config from rabbitmq-common ([`b4a9b21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b4a9b21704fc0a7e68bddf212dcbdd37b8c03a48))
 * Update rabbitmq-components.mk ([`18f757b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/18f757b345af215c6be7edd09831bff91f50b865))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.3-rc.1`:
-
-* Travis CI: Update config from rabbitmq-common ([`4dd56c9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4dd56c989f74c481a78e049f219bbfc6d241b7e3))
-* RPM: Adapt build/runtime dependencies to the OpenSUSE Erlang package ([`4df4c2e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4df4c2efbf8979b86bcb77337c68508776b9840b))
-* packaging: Cleanup of Debian and RPM packages ([`2aa9e53`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2aa9e5335fdab0177a19d13b315870c86d8c2db4))
-* Update rabbitmq-components.mk ([`8bb9f54`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8bb9f54f0e3db220586c8b68efcd326ddc5439c1))
-* Makefile: Ignore `docker` subdirectory when creating source archive ([`e1f8749`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e1f87493be9f2901c3dfa25b7ca3026b9d0db7cd))
 
 # Changes since RabbitMQ 3.8.2
 
@@ -1011,6 +1001,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Add package changelog entries for 3.8.3-rc.2 ([`672d1b2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/672d1b2d1fda5d3f6ff88b09cd8a87d02101d3a3))
 * Travis CI: Update config from rabbitmq-common ([`4dd56c9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4dd56c989f74c481a78e049f219bbfc6d241b7e3))
 * RPM: Adapt build/runtime dependencies to the OpenSUSE Erlang package ([`4df4c2e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4df4c2efbf8979b86bcb77337c68508776b9840b))
 * packaging: Cleanup of Debian and RPM packages ([`2aa9e53`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2aa9e5335fdab0177a19d13b315870c86d8c2db4))
