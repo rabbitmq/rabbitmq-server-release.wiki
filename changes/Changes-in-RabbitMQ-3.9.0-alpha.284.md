@@ -4,6 +4,11 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbitmq-tools.mk: Only update `.travis.yml` if branches match ([`6647c97`](https://github.com/rabbitmq/rabbitmq-common/commit/6647c97d04a74eabfad413fabbe98ef49a8852ae))
+* Travis CI: Set $current_rmq_ref based on Travis variables ([`0182ccb`](https://github.com/rabbitmq/rabbitmq-common/commit/0182ccbfecd9ff0a5edbc260d90b2b7454430249))
+* Travis CI: Ensure Elixir is installed ([`141930b`](https://github.com/rabbitmq/rabbitmq-common/commit/141930b00b6880a6eaa9964ab09f44338871051a))
+* rabbitmq-run.mk: Skip builds in `make run-broker NOBUILD=1` ([`8188b4f`](https://github.com/rabbitmq/rabbitmq-common/commit/8188b4f2a4fb8b9c560d81990501b9fea660b91c))
+* rabbitmq-tools.mk: Don't add .travis.yml is there none in the first place ([`00cf765`](https://github.com/rabbitmq/rabbitmq-common/commit/00cf765dbdb361330b247c8309e8eaf1ae88477f))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`c8174ac`](https://github.com/rabbitmq/rabbitmq-common/commit/c8174ac0abec14b4f1ff0c06c800f27345283841))
 * rabbit_env: Add `$RABBITMQ_CONFIG_FILES` ([`c7e4daa`](https://github.com/rabbitmq/rabbitmq-common/commit/c7e4daa7bc39e799bc76e26e47a75ab8676f8709))
 * rabbit_env: Add $RABBITMQ_{PRODUCT_NAME,PRODUCT_VERSION,MOTD_FILE} ([`54b89f3`](https://github.com/rabbitmq/rabbitmq-common/commit/54b89f31a7cc0b052c07194e0eda42ab63775d73))
@@ -61,6 +66,15 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`f1cc93a0b`](https://github.com/rabbitmq/rabbitmq-server/commit/f1cc93a0bb951c2f10e16fe6e0a068b4c172e0f6))
+* Travis CI: Refresh config patch ([`fa691886d`](https://github.com/rabbitmq/rabbitmq-server/commit/fa691886dbd0cc60c6648f1e16fa131d3e87e28d))
+* Travis CI: Update config from rabbitmq-common ([`5c09547a8`](https://github.com/rabbitmq/rabbitmq-server/commit/5c09547a8e99e13b52667b4112530ef8bdc51d3f))
+* rabbit_fifo_prop: revert config change ([`23745d6a8`](https://github.com/rabbitmq/rabbitmq-server/commit/23745d6a880e10836145c429518d3e5faded7c3d))
+* Travis CI: Update config from rabbitmq-common ([`de4f55e53`](https://github.com/rabbitmq/rabbitmq-server/commit/de4f55e534fa316fe36e3129ca4e3d05af0aa8dd))
+* Travis CI: Add config patch to ensure we use `make ct-fast` ([`f89a00a8f`](https://github.com/rabbitmq/rabbitmq-server/commit/f89a00a8f556b0d659177d2a141ba8ed5e87add7))
+* README.md: Add Travis CI build status (master branch) ([`a0083fd3b`](https://github.com/rabbitmq/rabbitmq-server/commit/a0083fd3b9c980c4d5029693944b5c017584e774))
+* Travis CI: Update config from rabbitmq-common ([`7c67c0c8e`](https://github.com/rabbitmq/rabbitmq-server/commit/7c67c0c8e7067885a695d06c2f49d69a3d5aa29d))
+* rabbit_fifo_props: add tests that tests config changes ([`505bf0593`](https://github.com/rabbitmq/rabbitmq-server/commit/505bf0593804051398af1a5686ffa687dda2a920))
 * signal_handling_SUITE: New testsuite to check the signal handlers behavior ([`a16e62c68`](https://github.com/rabbitmq/rabbitmq-server/commit/a16e62c68739417ecd627e26e479acb8e44912b7))
 * lower size of property test ([`41d5b5fe3`](https://github.com/rabbitmq/rabbitmq-server/commit/41d5b5fe3573ccf6edf6ffbb77c93d6322c2c5ea))
 * rabbit_fifo: release cursor effect ordering ([`9ab6c49f7`](https://github.com/rabbitmq/rabbitmq-server/commit/9ab6c49f78683d076cad2e30b379f56431a55ce1))
@@ -353,6 +367,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`0db7687`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0db76879166f0c63825cc59583b0d3ee612c4630))
 * Travis CI: Update config from rabbitmq-common ([`f2b7cbd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f2b7cbd72ed746de80eb50b6cb5420ae07edce74))
 * Travis CI: Update config from rabbitmq-common ([`3b0e43d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3b0e43debbad6b93d09dd63578344126552935ff))
 * Travis CI: Update .NET repository URL ([`6bbe868`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6bbe8681205b975f2550b100b8ef776f54f013fb))
@@ -368,6 +383,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`0d27abe`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0d27abe73e478ab8a9cb3e438cf517ed032bf2c6))
 * Travis CI: Update config from rabbitmq-common ([`da90489`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/da90489244c6a826b45445f1aed110b56d2c045d))
 * Travis CI: Update config from rabbitmq-common ([`1887109`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/18871093b007f97c245b21e5ea83ff4f39a7d437))
 * Update rabbitmq-components.mk ([`343df3b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/343df3b9620b90e7522f0c92a6e5ae2edb33c7f8))
@@ -380,6 +396,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`9f8e104`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9f8e1044761fc3672b7271443a00c1638f73ae65))
 * Travis CI: Update config from rabbitmq-common ([`fecdc39`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fecdc3973b4a2b83ec081714047d8b1d56de27a5))
 * Travis CI: Update config from rabbitmq-common ([`47b4329`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/47b43290868590838b1f283cdfc073cd6a01380f))
 * Add some essential debug logging of requests issued ([`c30f976`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c30f9766129d1cdc077658c431d43060a69994b0))
@@ -394,6 +411,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`7d66421`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7d664217e01694e1f0ad62d2f90dcf3d81bbe1bd))
+* Travis CI: Refresh config patch ([`11ad3c1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/11ad3c15a7da832f48623f70f5f967eb8bbf11f2))
 * Travis CI: Update config from rabbitmq-common ([`e5dd573`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e5dd573c2905559e3840829f39b3212f489604a7))
 * Travis CI: Update config from rabbitmq-common ([`72f5d4e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/72f5d4e9aecbd8b263e7f896dff58bee44537874))
 * Travis CI: Refresh config patch ([`b0b2b0e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b0b2b0e8dab88309d6f342cf493f41dcd530c053))
@@ -414,6 +433,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`fc81a35`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fc81a35773106ad28a7439107d9fe433e27bebeb))
 * Travis CI: Update config from rabbitmq-common ([`93bad57`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/93bad57cf894c9de552373f2c1b8235c75d11e70))
 * Travis CI: Update config from rabbitmq-common ([`5c26c08`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c26c08e7d66c377cf7e86f03358322714973a2b))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`d16fd8f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d16fd8f70f48f052e459ac1865dc405100247141))
@@ -437,6 +457,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`abd892f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/abd892f2f94a3245c4d4220f383773aefff26a41))
 * Travis CI: Update config from rabbitmq-common ([`cd1889e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cd1889e084b2dd9dddd4f15157012acc36786256))
 * Travis CI: Update config from rabbitmq-common ([`01d048d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/01d048d9f28dcb3660b7f116364cd0a74ff46fe0))
 * Update rabbitmq-components.mk ([`5468a2c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5468a2ceae53bbcccb6fbd6ec5970dca4261614e))
@@ -449,6 +470,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`0830b44`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0830b4486ec05c46a76eb9616f96f9230ec92e30))
 * Travis CI: Update config from rabbitmq-common ([`819a8f4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/819a8f45d01eacafd3c0fe47d7ac7cb96b5ec218))
 * Travis CI: Update config from rabbitmq-common ([`d737582`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d737582e67e1b2a464933230d6c9257bd4cf2fa0))
 * Update rabbitmq-components.mk ([`eae8326`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/eae83265748d7b3b95c1b190730ac78483c554e8))
@@ -461,6 +483,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`885770b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/885770b355f3eeda9be6c910c11ab28ab81043f1))
 * Travis CI: Update config from rabbitmq-common ([`0afcaa8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0afcaa8e62ef1d4089d72ba060b9bf6833f3d298))
 * Travis CI: Update config from rabbitmq-common ([`fc49d6b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fc49d6b8a4708d772c6149cadae27b58447e832c))
 * Update rabbitmq-components.mk ([`a4f4565`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a4f4565df020a749976204fd185257683099b461))
@@ -474,6 +497,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`8b54934`](https://github.com/rabbitmq/rabbitmq-federation/commit/8b549345240f58adc98b94bef12cf05ea46343d8))
+* Travis CI: Update config from rabbitmq-common ([`3875a31`](https://github.com/rabbitmq/rabbitmq-federation/commit/3875a3175425b5c03553b8376d57b919334f85ba))
 * Transitionary step for OTP 23 [master] compatibility ([`29daa30`](https://github.com/rabbitmq/rabbitmq-federation/commit/29daa3030e619bd8e076e48cf157fe60fbeb3f1c))
 * Transitionary step for OTP 23 [master] compatibility ([`d56cc48`](https://github.com/rabbitmq/rabbitmq-federation/commit/d56cc487362fd22f0a62e8fe160a85dc9c0de295))
 * Update rabbitmq-components.mk ([`713cfc1`](https://github.com/rabbitmq/rabbitmq-federation/commit/713cfc1a25273cfbe25f9f904e23f36c4e25f472))
@@ -492,6 +517,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`d7c8823`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7c8823a6dde849b23c5dca56325080a507093d7))
 * Travis CI: Update config from rabbitmq-common ([`17581d1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/17581d144e523fe0c6e1625dada93a5f289494b8))
 * Travis CI: Update config from rabbitmq-common ([`66aa10d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/66aa10d9008d3b4834b6d8a730e093c58d7fe265))
 * Update rabbitmq-components.mk ([`f3282d2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f3282d210dc8834837eb85d1a7c5625ad1d4f785))
@@ -504,6 +530,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`366295e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/366295ebb0ad0073ddd6435237606222d671fb28))
+* Travis CI: Update config from rabbitmq-common ([`fc10380`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fc10380abc2f8528d76ba290aa19ed9067a04601))
 * Travis CI: Update config from rabbitmq-common ([`8b0e92f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8b0e92fb0b944ac59474f8b522ddad40f1ec70e3))
 * Travis CI: Refresh config patch ([`4ddffb6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4ddffb635b9977afb19a3cf9bd09e67b00f7cbf0))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`d74d914`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d74d9141a76a57b4c6afcdb49ed487efd26922eb))
@@ -547,6 +575,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`3e59837`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3e598372e5b4333de45a939bd4dbb0ff6080e214))
 * Travis CI: Update config from rabbitmq-common ([`aac67fa`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/aac67fac846f23c8fef761f540fc1d3140679b03))
 * Travis CI: Update config from rabbitmq-common ([`d72d7d6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d72d7d682c3a2a580a0415651278031095c387c2))
 * Update rabbitmq-components.mk ([`9f208b3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9f208b399964c78e45808c91093266d94b77f61e))
@@ -558,6 +587,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`5c917ba`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c917ba0c96f23c9bf9b186b52e7c7c99d7c648a))
 * Travis CI: Update config from rabbitmq-common ([`067c089`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/067c0899e5b7dde0522495d2f8004e3a8cf14f5d))
 * system_SUITE: Give a chance to all messages to be queued ([`2f4ebeb`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2f4ebeb5b08d6bb1c0078e0e7c11d99212b9a4b5))
 * Travis CI: Update config from rabbitmq-common ([`6533e65`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6533e65e133c185a5edf2e7e0eb39b3bf2e57b42))
@@ -571,6 +601,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`4558a9f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/4558a9fc1131fb264a68f7ec71428a7671f2de3d))
 * Travis CI: Update config from rabbitmq-common ([`480ef47`](https://github.com/rabbitmq/rabbitmq-sharding/commit/480ef47cef5716fe06219569f659bb7674125574))
 * Update rabbitmq-components.mk ([`86a33a4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/86a33a49ab43c9c62bb436046b6ac87b06a21924))
 * (c) bump ([`57da63b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/57da63b77891515f96b030784fe8ca0cb4b22440))
@@ -584,6 +615,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`6a65f6f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6a65f6f7239859e15d5dfe21c99c7e1be850b00e))
+* Travis CI: Update config from rabbitmq-common ([`5d77e03`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5d77e03b00546f8c12d0c25879f9c12b1b15c1ff))
 * Travis CI: Update config from rabbitmq-common ([`6fb4c0f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6fb4c0fc4e08a3e27ccfc4e5305f20d8c188837e))
 * (c) year ([`2998708`](https://github.com/rabbitmq/rabbitmq-shovel/commit/29987085c2c6453bb42f0722d3268e11eaf4931d))
 * Update rabbitmq-components.mk ([`1649cc0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1649cc0abc4b6840a2a0b62d855deaa2fb1287d9))
@@ -597,6 +630,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`1392f39`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1392f39cc0a80c120fafdbc88912a92ee75b77fe))
 * Travis CI: Update config from rabbitmq-common ([`282b76c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/282b76c0ee6c6af51a2bff531b2cb817bd6955e2))
 * Travis CI: Update config from rabbitmq-common ([`67c580f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/67c580fff99770bcb13990ee2c0c4347a09105d2))
 * python_SUITE: Use Pika 1.1.0 ([`17783ce`](https://github.com/rabbitmq/rabbitmq-stomp/commit/17783ce61c593c3d5f6bfc2442ff51f8c3af9f75))
@@ -618,6 +652,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`4760704`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/4760704262a64c99046cd4199371c29fc5b43e1b))
+* Travis CI: Update config from rabbitmq-common ([`0dd0184`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0dd018428e73794561221cabf5a45da4e03326ea))
 * Travis CI: Update config from rabbitmq-common ([`a7c9482`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a7c9482662dbed7c2e2038e86c07ea8455cb2b68))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`644ee19`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/644ee19a6df3362ae15d06af5127309015c1168c))
 * Update rabbitmq-components.mk ([`544561d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/544561d519c498f0c2227a1bb0b34c462c61ed63))
@@ -634,6 +670,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`d70101b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d70101bb304c1dbdab6e96a9249836c8a7c78f83))
 * Travis CI: Update config from rabbitmq-common ([`e31b5ed`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e31b5ed6525ed1e0a1d330e515e1fa1f2beba23e))
 * Travis CI: Update config from rabbitmq-common ([`981ae13`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/981ae13adf065422d98dded1e11806a967308c7e))
 * Remove RabbitMQ from HTTP listener registry log warning ([`041497c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/041497c668ce4225c095d74658b6f622ec496129))
@@ -649,6 +686,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`d2ce735`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d2ce735ce94ee791652a5a10ac816c2241aa9fe8))
 * Travis CI: Update config from rabbitmq-common ([`aef4187`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/aef4187eff54da589cefc9024d8e222e4999e5b3))
 * Transitionary step for OTP 23 [master] compatibility ([`f885598`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f885598c1d48a1a8f27204192557446a3fe89bc0))
 * Update rabbitmq-components.mk ([`e1b4472`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e1b447242f072bc7f9c5e66d7cd175548fd4d0ee))
@@ -668,6 +706,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`7e4aaeac`](https://github.com/rabbitmq/rabbitmq-management/commit/7e4aaeac6430a60c73c0c75ee19aed11de92a7ed))
 * Travis CI: Update config from rabbitmq-common ([`2dd3599b`](https://github.com/rabbitmq/rabbitmq-management/commit/2dd3599b8ca4b2ff1eea0b4854878b6af9a6e145))
 * Travis CI: Update config from rabbitmq-common ([`bc761d29`](https://github.com/rabbitmq/rabbitmq-management/commit/bc761d293a3289e4fd4433ef2f6cabed1ae0f16e))
 * rabbitmqlogo.svg: Convert text to path ([`9bceaf1d`](https://github.com/rabbitmq/rabbitmq-management/commit/9bceaf1dbbbe9cfe2591916d242e05e090644389))
@@ -809,6 +848,7 @@ Commits since `168734745`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`cfc0e5d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cfc0e5dddc6c1a5dc6eca872085121d52dc047a4))
 * Travis CI: Update config from rabbitmq-common ([`8f63848`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8f638484725014aa1c322311faa62b1a0d8177ed))
 * Travis CI: Update config from rabbitmq-common ([`8e21810`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8e218107489880687992ebbfa16aa1b8367bf2f5))
 * Update rabbitmq-components.mk ([`7f05292`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7f052920eab20d83d66b850cfe2b3c78fb5e48b5))
@@ -824,6 +864,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`cc9c912`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cc9c912b2824fdd54b4e3bd721d23e14147f1bc0))
 * Travis CI: Update config from rabbitmq-common ([`a8965f2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a8965f2f0d11dcf1e14ab9f5529968e641304826))
 * Travis CI: Update config from rabbitmq-common ([`1cb9588`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1cb95882ffc4b6431f951ba9c752b032b1c9ce9d))
 * Fix timing sensitive test ([`698e198`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/698e19809e3db01c4bbd3d7f94b65f3974b4bf39))
@@ -838,6 +879,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`29059a5`](https://github.com/rabbitmq/rabbitmq-top/commit/29059a5fdf0b99b0803e563949c18b7b36959b2d))
 * Travis CI: Update config from rabbitmq-common ([`e19ac30`](https://github.com/rabbitmq/rabbitmq-top/commit/e19ac3029ffc0b52c56ad253f0de3269660948b8))
 * Travis CI: Update config from rabbitmq-common ([`452d572`](https://github.com/rabbitmq/rabbitmq-top/commit/452d5720bd48f72750168793e2b295eefc8efd25))
 * Update rabbitmq-components.mk ([`863c26f`](https://github.com/rabbitmq/rabbitmq-top/commit/863c26f59e8b4696ee0c2b157d039e41cf612838))
@@ -850,6 +892,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`54025d1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/54025d1721a6de79bb1c81bb36fed3adf489b154))
 * Travis CI: Update config from rabbitmq-common ([`207700e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/207700e9e3ff8c9e900ea1ded27ea3047c1fd5b2))
 * Travis CI: Update config from rabbitmq-common ([`ce42476`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ce42476b3c27963a1ae112a0c077e0c68ac493f9))
 * Update rabbitmq-components.mk ([`79714e4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/79714e45c4dd8f3adef53a8c2e5deed2a3158f1b))
@@ -864,6 +907,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`a3d1cb7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a3d1cb7fd2d6c8138820e95a2031f1d8ae30e703))
+* Travis CI: Update config from rabbitmq-common ([`a9d6f82`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a9d6f82cd2452a9ef46798912ece63b2fe059c39))
 * Travis CI: Update config from rabbitmq-common ([`ff6383a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ff6383aed41843f9a2d38c50228f94485c550478))
 * Update rabbitmq-components.mk ([`b0dbd3f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b0dbd3f60e0f25f12e2628e7874cb09f4848a0eb))
 * (c) bump ([`7a20108`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7a201087f8cfc4d72114122f471b4306378d8c64))
@@ -888,6 +933,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`884a45d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/884a45d98847cd25fd6663edebb6405a4b8e5482))
 * Travis CI: Update config from rabbitmq-common ([`7b5fabf`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7b5fabf8744f3df8eb4ff327e39940681025509e))
 * Travis CI: Update config from rabbitmq-common ([`26f8d5d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/26f8d5d690a45bdc9c040ca4b74330951cfdf456))
 * Update rabbitmq-components.mk ([`f26cea9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f26cea9467ec4ea4ee99919c0c0ce77c685b3236))
@@ -914,6 +960,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`8c50e38`](https://github.com/rabbitmq/rabbitmq-aws/commit/8c50e380b4c2953b48bee9a090992894fb994653))
 * Travis CI: Update config from rabbitmq-common ([`9a1bf61`](https://github.com/rabbitmq/rabbitmq-aws/commit/9a1bf61e4cee14dc9367ce11710cc47e3d4991d3))
 * Travis CI: Update config from rabbitmq-common ([`8ae977e`](https://github.com/rabbitmq/rabbitmq-aws/commit/8ae977ea5de2270dac9b78c07fc142f1f01e3aaf))
 * Update rabbitmq-components.mk ([`5b50dc4`](https://github.com/rabbitmq/rabbitmq-aws/commit/5b50dc45320e3146dd81fdd95f64e2dca154be96))
@@ -935,6 +982,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`0a0b4ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0a0b4ad213380506e9c5b8d6c0d26f840662b6c6))
 * Travis CI: Update config from rabbitmq-common ([`4a06835`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4a06835e2de9d531a622ad0197ef5744d334833b))
 * Travis CI: Update config from rabbitmq-common ([`0daf6c9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0daf6c90903d573531aa50da72125ffefc607cbd))
 * Update rabbitmq-components.mk ([`aa97aff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/aa97aff2d8466ac358b4514325bf12dcd0e03249))
@@ -955,6 +1003,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`e53d6f3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e53d6f3f08f3cabdea89e95d4c88ab854fd56ba3))
 * Travis CI: Update config from rabbitmq-common ([`2b6a9b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2b6a9b38ee906fd541b673cdff25d75a715d56c5))
 * Travis CI: Update config from rabbitmq-common ([`02043ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/02043ced4731ba1aad3d13d1259a18e8251a79e2))
 * Update rabbitmq-components.mk ([`408c9ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/408c9edb092a5bd396b631f03938960a0ca48d53))
@@ -971,6 +1020,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`8942281`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8942281d4c25ffce009210ffc827e06774c5430c))
 * Travis CI: Update config from rabbitmq-common ([`1ae7ccd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1ae7ccd2732e3c38e608ba1096b1c06bab99b80c))
 * Travis CI: Update config from rabbitmq-common ([`70589da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/70589da6cab91e49b213f06893fefe92b502db9c))
 * Update rabbitmq-components.mk ([`1f67829`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1f678292a26c33b757b51eab33e46a6ce1f833c5))
@@ -1031,6 +1081,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`9aca39e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9aca39e7ad507f3ada2ad20af5e3ecd2425fb0cc))
 * Travis CI: Update config from rabbitmq-common ([`a72a24d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a72a24d4d9361330061f670d0f12fd01d3b2e24a))
 * Travis CI: Update config from rabbitmq-common ([`6a0461a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6a0461ac246f2da4d53c63da5542d1d90914be2a))
 * rabbit_peer_discovery_consul: Remove unused header ([`de32383`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/de323832feaacc9fdce5225a55c73d973fbf94f6))
@@ -1055,6 +1106,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`318fb3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/318fb3d6d6bf9d5e9414ef821d0bdf03ebc0e38c))
 * Travis CI: Update config from rabbitmq-common ([`53861b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/53861b262e85807edc48c68ad1f7c3d5ace27339))
 * Travis CI: Update config from rabbitmq-common ([`3debbcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3debbcda908cad878027e943dd1bb18432592240))
 * Update rabbitmq-components.mk ([`7fffecc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7fffecc38d73182929efb05d0c88adbc1cf69c4d))
@@ -1109,6 +1161,11 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-tools.mk: Only update `.travis.yml` if branches match ([`6647c97`](https://github.com/rabbitmq/rabbitmq-common/commit/6647c97d04a74eabfad413fabbe98ef49a8852ae))
+* Travis CI: Set $current_rmq_ref based on Travis variables ([`0182ccb`](https://github.com/rabbitmq/rabbitmq-common/commit/0182ccbfecd9ff0a5edbc260d90b2b7454430249))
+* Travis CI: Ensure Elixir is installed ([`141930b`](https://github.com/rabbitmq/rabbitmq-common/commit/141930b00b6880a6eaa9964ab09f44338871051a))
+* rabbitmq-run.mk: Skip builds in `make run-broker NOBUILD=1` ([`8188b4f`](https://github.com/rabbitmq/rabbitmq-common/commit/8188b4f2a4fb8b9c560d81990501b9fea660b91c))
+* rabbitmq-tools.mk: Don't add .travis.yml is there none in the first place ([`00cf765`](https://github.com/rabbitmq/rabbitmq-common/commit/00cf765dbdb361330b247c8309e8eaf1ae88477f))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`c8174ac`](https://github.com/rabbitmq/rabbitmq-common/commit/c8174ac0abec14b4f1ff0c06c800f27345283841))
 * rabbit_env: Add `$RABBITMQ_CONFIG_FILES` ([`c7e4daa`](https://github.com/rabbitmq/rabbitmq-common/commit/c7e4daa7bc39e799bc76e26e47a75ab8676f8709))
 * rabbit_env: Add $RABBITMQ_{PRODUCT_NAME,PRODUCT_VERSION,MOTD_FILE} ([`54b89f3`](https://github.com/rabbitmq/rabbitmq-common/commit/54b89f31a7cc0b052c07194e0eda42ab63775d73))
@@ -1401,6 +1458,15 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Travis CI: Update config from rabbitmq-common ([`f1cc93a0b`](https://github.com/rabbitmq/rabbitmq-server/commit/f1cc93a0bb951c2f10e16fe6e0a068b4c172e0f6))
+* Travis CI: Refresh config patch ([`fa691886d`](https://github.com/rabbitmq/rabbitmq-server/commit/fa691886dbd0cc60c6648f1e16fa131d3e87e28d))
+* Travis CI: Update config from rabbitmq-common ([`5c09547a8`](https://github.com/rabbitmq/rabbitmq-server/commit/5c09547a8e99e13b52667b4112530ef8bdc51d3f))
+* rabbit_fifo_prop: revert config change ([`23745d6a8`](https://github.com/rabbitmq/rabbitmq-server/commit/23745d6a880e10836145c429518d3e5faded7c3d))
+* Travis CI: Update config from rabbitmq-common ([`de4f55e53`](https://github.com/rabbitmq/rabbitmq-server/commit/de4f55e534fa316fe36e3129ca4e3d05af0aa8dd))
+* Travis CI: Add config patch to ensure we use `make ct-fast` ([`f89a00a8f`](https://github.com/rabbitmq/rabbitmq-server/commit/f89a00a8f556b0d659177d2a141ba8ed5e87add7))
+* README.md: Add Travis CI build status (master branch) ([`a0083fd3b`](https://github.com/rabbitmq/rabbitmq-server/commit/a0083fd3b9c980c4d5029693944b5c017584e774))
+* Travis CI: Update config from rabbitmq-common ([`7c67c0c8e`](https://github.com/rabbitmq/rabbitmq-server/commit/7c67c0c8e7067885a695d06c2f49d69a3d5aa29d))
+* rabbit_fifo_props: add tests that tests config changes ([`505bf0593`](https://github.com/rabbitmq/rabbitmq-server/commit/505bf0593804051398af1a5686ffa687dda2a920))
 * signal_handling_SUITE: New testsuite to check the signal handlers behavior ([`a16e62c68`](https://github.com/rabbitmq/rabbitmq-server/commit/a16e62c68739417ecd627e26e479acb8e44912b7))
 * lower size of property test ([`41d5b5fe3`](https://github.com/rabbitmq/rabbitmq-server/commit/41d5b5fe3573ccf6edf6ffbb77c93d6322c2c5ea))
 * rabbit_fifo: release cursor effect ordering ([`9ab6c49f7`](https://github.com/rabbitmq/rabbitmq-server/commit/9ab6c49f78683d076cad2e30b379f56431a55ce1))
@@ -2663,6 +2729,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`0db7687`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0db76879166f0c63825cc59583b0d3ee612c4630))
 * Travis CI: Update config from rabbitmq-common ([`f2b7cbd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f2b7cbd72ed746de80eb50b6cb5420ae07edce74))
 * Travis CI: Update config from rabbitmq-common ([`3b0e43d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3b0e43debbad6b93d09dd63578344126552935ff))
 * Travis CI: Update .NET repository URL ([`6bbe868`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6bbe8681205b975f2550b100b8ef776f54f013fb))
@@ -2745,6 +2812,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`0d27abe`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0d27abe73e478ab8a9cb3e438cf517ed032bf2c6))
 * Travis CI: Update config from rabbitmq-common ([`da90489`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/da90489244c6a826b45445f1aed110b56d2c045d))
 * Travis CI: Update config from rabbitmq-common ([`1887109`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/18871093b007f97c245b21e5ea83ff4f39a7d437))
 * Update rabbitmq-components.mk ([`343df3b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/343df3b9620b90e7522f0c92a6e5ae2edb33c7f8))
@@ -2827,6 +2895,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`9f8e104`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9f8e1044761fc3672b7271443a00c1638f73ae65))
 * Travis CI: Update config from rabbitmq-common ([`fecdc39`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fecdc3973b4a2b83ec081714047d8b1d56de27a5))
 * Travis CI: Update config from rabbitmq-common ([`47b4329`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/47b43290868590838b1f283cdfc073cd6a01380f))
 * Add some essential debug logging of requests issued ([`c30f976`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c30f9766129d1cdc077658c431d43060a69994b0))
@@ -2948,6 +3017,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`7d66421`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7d664217e01694e1f0ad62d2f90dcf3d81bbe1bd))
+* Travis CI: Refresh config patch ([`11ad3c1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/11ad3c15a7da832f48623f70f5f967eb8bbf11f2))
 * Travis CI: Update config from rabbitmq-common ([`e5dd573`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e5dd573c2905559e3840829f39b3212f489604a7))
 * Travis CI: Update config from rabbitmq-common ([`72f5d4e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/72f5d4e9aecbd8b263e7f896dff58bee44537874))
 * Travis CI: Refresh config patch ([`b0b2b0e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b0b2b0e8dab88309d6f342cf493f41dcd530c053))
@@ -3055,6 +3126,7 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`abd892f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/abd892f2f94a3245c4d4220f383773aefff26a41))
 * Travis CI: Update config from rabbitmq-common ([`cd1889e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cd1889e084b2dd9dddd4f15157012acc36786256))
 * Travis CI: Update config from rabbitmq-common ([`01d048d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/01d048d9f28dcb3660b7f116364cd0a74ff46fe0))
 * Update rabbitmq-components.mk ([`5468a2c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5468a2ceae53bbcccb6fbd6ec5970dca4261614e))
@@ -3119,6 +3191,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`0830b44`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0830b4486ec05c46a76eb9616f96f9230ec92e30))
 * Travis CI: Update config from rabbitmq-common ([`819a8f4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/819a8f45d01eacafd3c0fe47d7ac7cb96b5ec218))
 * Travis CI: Update config from rabbitmq-common ([`d737582`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d737582e67e1b2a464933230d6c9257bd4cf2fa0))
 * Update rabbitmq-components.mk ([`eae8326`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/eae83265748d7b3b95c1b190730ac78483c554e8))
@@ -3232,6 +3305,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`885770b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/885770b355f3eeda9be6c910c11ab28ab81043f1))
 * Travis CI: Update config from rabbitmq-common ([`0afcaa8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0afcaa8e62ef1d4089d72ba060b9bf6833f3d298))
 * Travis CI: Update config from rabbitmq-common ([`fc49d6b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fc49d6b8a4708d772c6149cadae27b58447e832c))
 * Update rabbitmq-components.mk ([`a4f4565`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a4f4565df020a749976204fd185257683099b461))
@@ -3307,6 +3381,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Travis CI: Update config from rabbitmq-common ([`8b54934`](https://github.com/rabbitmq/rabbitmq-federation/commit/8b549345240f58adc98b94bef12cf05ea46343d8))
+* Travis CI: Update config from rabbitmq-common ([`3875a31`](https://github.com/rabbitmq/rabbitmq-federation/commit/3875a3175425b5c03553b8376d57b919334f85ba))
 * Transitionary step for OTP 23 [master] compatibility ([`29daa30`](https://github.com/rabbitmq/rabbitmq-federation/commit/29daa3030e619bd8e076e48cf157fe60fbeb3f1c))
 * Transitionary step for OTP 23 [master] compatibility ([`d56cc48`](https://github.com/rabbitmq/rabbitmq-federation/commit/d56cc487362fd22f0a62e8fe160a85dc9c0de295))
 * Update rabbitmq-components.mk ([`713cfc1`](https://github.com/rabbitmq/rabbitmq-federation/commit/713cfc1a25273cfbe25f9f904e23f36c4e25f472))
@@ -3409,6 +3485,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`d7c8823`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d7c8823a6dde849b23c5dca56325080a507093d7))
 * Travis CI: Update config from rabbitmq-common ([`17581d1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/17581d144e523fe0c6e1625dada93a5f289494b8))
 * Travis CI: Update config from rabbitmq-common ([`66aa10d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/66aa10d9008d3b4834b6d8a730e093c58d7fe265))
 * Update rabbitmq-components.mk ([`f3282d2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f3282d210dc8834837eb85d1a7c5625ad1d4f785))
@@ -3471,6 +3548,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`366295e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/366295ebb0ad0073ddd6435237606222d671fb28))
+* Travis CI: Update config from rabbitmq-common ([`fc10380`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fc10380abc2f8528d76ba290aa19ed9067a04601))
 * Travis CI: Update config from rabbitmq-common ([`8b0e92f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8b0e92fb0b944ac59474f8b522ddad40f1ec70e3))
 * Travis CI: Refresh config patch ([`4ddffb6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4ddffb635b9977afb19a3cf9bd09e67b00f7cbf0))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`d74d914`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d74d9141a76a57b4c6afcdb49ed487efd26922eb))
@@ -3654,6 +3733,7 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`3e59837`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3e598372e5b4333de45a939bd4dbb0ff6080e214))
 * Travis CI: Update config from rabbitmq-common ([`aac67fa`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/aac67fac846f23c8fef761f540fc1d3140679b03))
 * Travis CI: Update config from rabbitmq-common ([`d72d7d6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d72d7d682c3a2a580a0415651278031095c387c2))
 * Update rabbitmq-components.mk ([`9f208b3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9f208b399964c78e45808c91093266d94b77f61e))
@@ -3713,6 +3793,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`5c917ba`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5c917ba0c96f23c9bf9b186b52e7c7c99d7c648a))
 * Travis CI: Update config from rabbitmq-common ([`067c089`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/067c0899e5b7dde0522495d2f8004e3a8cf14f5d))
 * system_SUITE: Give a chance to all messages to be queued ([`2f4ebeb`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2f4ebeb5b08d6bb1c0078e0e7c11d99212b9a4b5))
 * Travis CI: Update config from rabbitmq-common ([`6533e65`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6533e65e133c185a5edf2e7e0eb39b3bf2e57b42))
@@ -3773,6 +3854,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`4558a9f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/4558a9fc1131fb264a68f7ec71428a7671f2de3d))
 * Travis CI: Update config from rabbitmq-common ([`480ef47`](https://github.com/rabbitmq/rabbitmq-sharding/commit/480ef47cef5716fe06219569f659bb7674125574))
 * Update rabbitmq-components.mk ([`86a33a4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/86a33a49ab43c9c62bb436046b6ac87b06a21924))
 * (c) bump ([`57da63b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/57da63b77891515f96b030784fe8ca0cb4b22440))
@@ -3837,6 +3919,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`6a65f6f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6a65f6f7239859e15d5dfe21c99c7e1be850b00e))
+* Travis CI: Update config from rabbitmq-common ([`5d77e03`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5d77e03b00546f8c12d0c25879f9c12b1b15c1ff))
 * Travis CI: Update config from rabbitmq-common ([`6fb4c0f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6fb4c0fc4e08a3e27ccfc4e5305f20d8c188837e))
 * (c) year ([`2998708`](https://github.com/rabbitmq/rabbitmq-shovel/commit/29987085c2c6453bb42f0722d3268e11eaf4931d))
 * Update rabbitmq-components.mk ([`1649cc0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1649cc0abc4b6840a2a0b62d855deaa2fb1287d9))
@@ -3935,6 +4019,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`1392f39`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1392f39cc0a80c120fafdbc88912a92ee75b77fe))
 * Travis CI: Update config from rabbitmq-common ([`282b76c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/282b76c0ee6c6af51a2bff531b2cb817bd6955e2))
 * Travis CI: Update config from rabbitmq-common ([`67c580f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/67c580fff99770bcb13990ee2c0c4347a09105d2))
 * python_SUITE: Use Pika 1.1.0 ([`17783ce`](https://github.com/rabbitmq/rabbitmq-stomp/commit/17783ce61c593c3d5f6bfc2442ff51f8c3af9f75))
@@ -4033,6 +4118,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`4760704`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/4760704262a64c99046cd4199371c29fc5b43e1b))
+* Travis CI: Update config from rabbitmq-common ([`0dd0184`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0dd018428e73794561221cabf5a45da4e03326ea))
 * Travis CI: Update config from rabbitmq-common ([`a7c9482`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a7c9482662dbed7c2e2038e86c07ea8455cb2b68))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`644ee19`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/644ee19a6df3362ae15d06af5127309015c1168c))
 * Update rabbitmq-components.mk ([`544561d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/544561d519c498f0c2227a1bb0b34c462c61ed63))
@@ -4113,6 +4200,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`d70101b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d70101bb304c1dbdab6e96a9249836c8a7c78f83))
 * Travis CI: Update config from rabbitmq-common ([`e31b5ed`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e31b5ed6525ed1e0a1d330e515e1fa1f2beba23e))
 * Travis CI: Update config from rabbitmq-common ([`981ae13`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/981ae13adf065422d98dded1e11806a967308c7e))
 * Remove RabbitMQ from HTTP listener registry log warning ([`041497c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/041497c668ce4225c095d74658b6f622ec496129))
@@ -4186,6 +4274,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`d2ce735`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d2ce735ce94ee791652a5a10ac816c2241aa9fe8))
 * Travis CI: Update config from rabbitmq-common ([`aef4187`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/aef4187eff54da589cefc9024d8e222e4999e5b3))
 * Transitionary step for OTP 23 [master] compatibility ([`f885598`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f885598c1d48a1a8f27204192557446a3fe89bc0))
 * Update rabbitmq-components.mk ([`e1b4472`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e1b447242f072bc7f9c5e66d7cd175548fd4d0ee))
@@ -4299,6 +4388,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Travis CI: Update config from rabbitmq-common ([`7e4aaeac`](https://github.com/rabbitmq/rabbitmq-management/commit/7e4aaeac6430a60c73c0c75ee19aed11de92a7ed))
 * Travis CI: Update config from rabbitmq-common ([`2dd3599b`](https://github.com/rabbitmq/rabbitmq-management/commit/2dd3599b8ca4b2ff1eea0b4854878b6af9a6e145))
 * Travis CI: Update config from rabbitmq-common ([`bc761d29`](https://github.com/rabbitmq/rabbitmq-management/commit/bc761d293a3289e4fd4433ef2f6cabed1ae0f16e))
 * rabbitmqlogo.svg: Convert text to path ([`9bceaf1d`](https://github.com/rabbitmq/rabbitmq-management/commit/9bceaf1dbbbe9cfe2591916d242e05e090644389))
@@ -4768,6 +4858,7 @@ Commits since `168734745`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`cfc0e5d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cfc0e5dddc6c1a5dc6eca872085121d52dc047a4))
 * Travis CI: Update config from rabbitmq-common ([`8f63848`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8f638484725014aa1c322311faa62b1a0d8177ed))
 * Travis CI: Update config from rabbitmq-common ([`8e21810`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8e218107489880687992ebbfa16aa1b8367bf2f5))
 * Update rabbitmq-components.mk ([`7f05292`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7f052920eab20d83d66b850cfe2b3c78fb5e48b5))
@@ -4836,6 +4927,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`cc9c912`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cc9c912b2824fdd54b4e3bd721d23e14147f1bc0))
 * Travis CI: Update config from rabbitmq-common ([`a8965f2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a8965f2f0d11dcf1e14ab9f5529968e641304826))
 * Travis CI: Update config from rabbitmq-common ([`1cb9588`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1cb95882ffc4b6431f951ba9c752b032b1c9ce9d))
 * Fix timing sensitive test ([`698e198`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/698e19809e3db01c4bbd3d7f94b65f3974b4bf39))
@@ -4911,6 +5003,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`29059a5`](https://github.com/rabbitmq/rabbitmq-top/commit/29059a5fdf0b99b0803e563949c18b7b36959b2d))
 * Travis CI: Update config from rabbitmq-common ([`e19ac30`](https://github.com/rabbitmq/rabbitmq-top/commit/e19ac3029ffc0b52c56ad253f0de3269660948b8))
 * Travis CI: Update config from rabbitmq-common ([`452d572`](https://github.com/rabbitmq/rabbitmq-top/commit/452d5720bd48f72750168793e2b295eefc8efd25))
 * Update rabbitmq-components.mk ([`863c26f`](https://github.com/rabbitmq/rabbitmq-top/commit/863c26f59e8b4696ee0c2b157d039e41cf612838))
@@ -4982,6 +5075,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`54025d1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/54025d1721a6de79bb1c81bb36fed3adf489b154))
 * Travis CI: Update config from rabbitmq-common ([`207700e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/207700e9e3ff8c9e900ea1ded27ea3047c1fd5b2))
 * Travis CI: Update config from rabbitmq-common ([`ce42476`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ce42476b3c27963a1ae112a0c077e0c68ac493f9))
 * Update rabbitmq-components.mk ([`79714e4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/79714e45c4dd8f3adef53a8c2e5deed2a3158f1b))
@@ -5053,6 +5147,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`a3d1cb7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a3d1cb7fd2d6c8138820e95a2031f1d8ae30e703))
+* Travis CI: Update config from rabbitmq-common ([`a9d6f82`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a9d6f82cd2452a9ef46798912ece63b2fe059c39))
 * Travis CI: Update config from rabbitmq-common ([`ff6383a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ff6383aed41843f9a2d38c50228f94485c550478))
 * Update rabbitmq-components.mk ([`b0dbd3f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b0dbd3f60e0f25f12e2628e7874cb09f4848a0eb))
 * (c) bump ([`7a20108`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7a201087f8cfc4d72114122f471b4306378d8c64))
@@ -5208,6 +5304,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`884a45d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/884a45d98847cd25fd6663edebb6405a4b8e5482))
 * Travis CI: Update config from rabbitmq-common ([`7b5fabf`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7b5fabf8744f3df8eb4ff327e39940681025509e))
 * Travis CI: Update config from rabbitmq-common ([`26f8d5d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/26f8d5d690a45bdc9c040ca4b74330951cfdf456))
 * Update rabbitmq-components.mk ([`f26cea9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f26cea9467ec4ea4ee99919c0c0ce77c685b3236))
@@ -5359,6 +5456,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`8c50e38`](https://github.com/rabbitmq/rabbitmq-aws/commit/8c50e380b4c2953b48bee9a090992894fb994653))
 * Travis CI: Update config from rabbitmq-common ([`9a1bf61`](https://github.com/rabbitmq/rabbitmq-aws/commit/9a1bf61e4cee14dc9367ce11710cc47e3d4991d3))
 * Travis CI: Update config from rabbitmq-common ([`8ae977e`](https://github.com/rabbitmq/rabbitmq-aws/commit/8ae977ea5de2270dac9b78c07fc142f1f01e3aaf))
 * Update rabbitmq-components.mk ([`5b50dc4`](https://github.com/rabbitmq/rabbitmq-aws/commit/5b50dc45320e3146dd81fdd95f64e2dca154be96))
@@ -5435,6 +5533,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`0a0b4ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0a0b4ad213380506e9c5b8d6c0d26f840662b6c6))
 * Travis CI: Update config from rabbitmq-common ([`4a06835`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4a06835e2de9d531a622ad0197ef5744d334833b))
 * Travis CI: Update config from rabbitmq-common ([`0daf6c9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0daf6c90903d573531aa50da72125ffefc607cbd))
 * Update rabbitmq-components.mk ([`aa97aff`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/aa97aff2d8466ac358b4514325bf12dcd0e03249))
@@ -5509,6 +5608,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Travis CI: Update config from rabbitmq-common ([`e53d6f3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e53d6f3f08f3cabdea89e95d4c88ab854fd56ba3))
 * Travis CI: Update config from rabbitmq-common ([`2b6a9b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2b6a9b38ee906fd541b673cdff25d75a715d56c5))
 * Travis CI: Update config from rabbitmq-common ([`02043ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/02043ced4731ba1aad3d13d1259a18e8251a79e2))
 * Update rabbitmq-components.mk ([`408c9ed`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/408c9edb092a5bd396b631f03938960a0ca48d53))
@@ -5589,6 +5689,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`8942281`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8942281d4c25ffce009210ffc827e06774c5430c))
 * Travis CI: Update config from rabbitmq-common ([`1ae7ccd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1ae7ccd2732e3c38e608ba1096b1c06bab99b80c))
 * Travis CI: Update config from rabbitmq-common ([`70589da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/70589da6cab91e49b213f06893fefe92b502db9c))
 * Update rabbitmq-components.mk ([`1f67829`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1f678292a26c33b757b51eab33e46a6ce1f833c5))
@@ -5729,6 +5830,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`9aca39e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9aca39e7ad507f3ada2ad20af5e3ecd2425fb0cc))
 * Travis CI: Update config from rabbitmq-common ([`a72a24d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a72a24d4d9361330061f670d0f12fd01d3b2e24a))
 * Travis CI: Update config from rabbitmq-common ([`6a0461a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6a0461ac246f2da4d53c63da5542d1d90914be2a))
 * rabbit_peer_discovery_consul: Remove unused header ([`de32383`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/de323832feaacc9fdce5225a55c73d973fbf94f6))
@@ -5821,6 +5923,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Update config from rabbitmq-common ([`318fb3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/318fb3d6d6bf9d5e9414ef821d0bdf03ebc0e38c))
 * Travis CI: Update config from rabbitmq-common ([`53861b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/53861b262e85807edc48c68ad1f7c3d5ace27339))
 * Travis CI: Update config from rabbitmq-common ([`3debbcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3debbcda908cad878027e943dd1bb18432592240))
 * Update rabbitmq-components.mk ([`7fffecc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7fffecc38d73182929efb05d0c88adbc1cf69c4d))
