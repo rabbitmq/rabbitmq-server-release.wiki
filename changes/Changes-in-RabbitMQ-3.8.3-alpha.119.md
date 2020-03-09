@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.3-rc.2
+# Changes since RabbitMQ 3.8.3
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -70,7 +70,7 @@ Commits since `v3.8.3-rc.1`:
 
 * Update rabbitmq-components.mk ([`74bb4d1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/74bb4d1c54c84e5ff5f0d339c32472f8586819bd))
 
-# Changes since RabbitMQ 3.8.2
+# Changes since RabbitMQ 3.8.3
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -768,25 +768,3 @@ Commits since `v3.8.2`:
 * Git: Sync .gitignore from master ([`ba7a13c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ba7a13c630369b2ed150f8a384c9eb520819a98a))
 * Update rabbitmq-components.mk ([`db3a3c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/db3a3c248593356a6297cbbc1304493dd8060b8d))
 * Merge pull request #21 from rabbitmq/rabbitmq-peer-discovery-etcd-20 ([`9dc0706`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9dc0706bbb15d60b130dada3b41a49e6c7103a00))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.2`:
-
-* Add package changelog entries for 3.8.3-rc.2 ([`672d1b2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/672d1b2d1fda5d3f6ff88b09cd8a87d02101d3a3))
-* Travis CI: Update config from rabbitmq-common ([`4dd56c9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4dd56c989f74c481a78e049f219bbfc6d241b7e3))
-* RPM: Adapt build/runtime dependencies to the OpenSUSE Erlang package ([`4df4c2e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4df4c2efbf8979b86bcb77337c68508776b9840b))
-* packaging: Cleanup of Debian and RPM packages ([`2aa9e53`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2aa9e5335fdab0177a19d13b315870c86d8c2db4))
-* Update rabbitmq-components.mk ([`8bb9f54`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8bb9f54f0e3db220586c8b68efcd326ddc5439c1))
-* Makefile: Ignore `docker` subdirectory when creating source archive ([`e1f8749`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e1f87493be9f2901c3dfa25b7ca3026b9d0db7cd))
-* Add package changelog entries for 3.8.3-rc.1 ([`f49e4fa`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f49e4fa9395642ed0a86831284846010c6effffa))
-* Update rabbitmq-components.mk ([`9424ad4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9424ad48e9bcc286b0af8428d3ddefc20e2aafd3))
-* Update rabbitmq-components.mk ([`a06751b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a06751b6bef859743e0fb268c6de084b5bd16312))
-* Update rabbitmq-components.mk ([`5df30dd`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5df30dd66598d75ba127f7d83874cdbc4748e015))
-* Add package changelog entries for 3.8.3-beta.3 ([`767c9d8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/767c9d87618e9ea013003997fa650da59a72d5d8))
-* Merge pull request #114 from bogdando/fix_ci ([`ba90de2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ba90de205afa15169d1e43d5d3cee5a4e478c5de))
-* (c) bump ([`c1f908e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c1f908e41dc8550e7a3614019de695c99ced4b45))
-* Add package changelog entries for 3.8.3-beta.2 ([`a57adf2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a57adf2452d1f4d6e38ca849de30c761647f964d))
-* Add package changelog entries for 3.8.3-beta.1 ([`8acf2ba`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8acf2bacb74bda3d0827ba3e95f997d8895bbc7d))
-* Git: Sync .gitignore from master ([`d55a0b6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d55a0b6e951aa4f030124af2e5f8f678559bca76))
-* Update rabbitmq-components.mk ([`652a451`](https://github.com/rabbitmq/rabbitmq-server-release/commit/652a451631c25b187afc2e068f1c14b2ead4a1fa))
