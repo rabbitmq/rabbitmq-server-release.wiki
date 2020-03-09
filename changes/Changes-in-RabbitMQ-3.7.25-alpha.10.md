@@ -248,6 +248,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Travis CI: Update config from rabbitmq-common ([`a835fc9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a835fc9af0b111ec29401ef653ac8780957233f8))
 * Travis CI: Update config from rabbitmq-common ([`7705977`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7705977c87a9b50a2daef7144424b69e698f90e9))
 * RPM: Adapt build/runtime dependencies to the OpenSUSE Erlang package ([`71f864e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/71f864e5ec7d0db3299c7228293ed084ad5a8b98))
 * packaging: Cleanup of Debian and RPM packages ([`b182643`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b182643bb06c507f1ea27c0fa54e4394f89d46ce))
@@ -503,6 +504,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Travis CI: Update config from rabbitmq-common ([`a835fc9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a835fc9af0b111ec29401ef653ac8780957233f8))
 * Travis CI: Update config from rabbitmq-common ([`7705977`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7705977c87a9b50a2daef7144424b69e698f90e9))
 * RPM: Adapt build/runtime dependencies to the OpenSUSE Erlang package ([`71f864e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/71f864e5ec7d0db3299c7228293ed084ad5a8b98))
 * packaging: Cleanup of Debian and RPM packages ([`b182643`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b182643bb06c507f1ea27c0fa54e4394f89d46ce))
