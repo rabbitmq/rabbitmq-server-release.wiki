@@ -18,6 +18,19 @@ Commits since `v3.8.3-rc.2`:
 
 * Merge pull request #2268 from rabbitmq/rabbitmq-management-782 ([`486f3adb6`](https://github.com/rabbitmq/rabbitmq-server/commit/486f3adb6bab6ec19c312828c2746ffd69c07a4f))
 
+## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
+
+Commits since `v3.8.3-rc.2`:
+
+* Bump jose to 1.10.1 ([`b6f1f4f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b6f1f4f38fff34f2aa47748478c4315755b98de5))
+
+## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
+
+Commits since `v3.8.3-rc.2`:
+
+* Update license file name ([`80788e6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/80788e6d2fb8bf6379a3cba10f891f6036fb55ce))
+* Correct misleading licensing info ([`79810e8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/79810e8f1d48bf2c7399767d9e0a49cbc3d72f54))
+
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
 Commits since `v3.8.3-rc.1`:
@@ -248,6 +261,7 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Bump jose to 1.10.1 ([`b6f1f4f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b6f1f4f38fff34f2aa47748478c4315755b98de5))
 * Travis CI: Update config from rabbitmq-common ([`c457f67`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c457f670fd3bbf8acb966508a26cfbd0cee83187))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`7771ce5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7771ce5a14c9662629fdd3959cd7c726fd490763))
 * Update rabbitmq-components.mk ([`8000460`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8000460be3a9985deb1b6354cdbdbafe50276797))
@@ -366,6 +380,8 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Update license file name ([`80788e6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/80788e6d2fb8bf6379a3cba10f891f6036fb55ce))
+* Correct misleading licensing info ([`79810e8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/79810e8f1d48bf2c7399767d9e0a49cbc3d72f54))
 * Travis CI: Update config from rabbitmq-common ([`2c4f635`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2c4f63569693c80f605d88a6c6f09519552e44b0))
 * Update rabbitmq-components.mk ([`8f07d9d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8f07d9d84f9b0ff6d564a570cbcfe35c90216b18))
 * Update rabbitmq-components.mk ([`9a6026b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9a6026ba2e1372dde32094de04d2fcbc3cdd9b25))
