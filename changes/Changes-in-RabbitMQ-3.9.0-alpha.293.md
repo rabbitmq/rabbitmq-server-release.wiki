@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbitmq-run.mk: Set Ra's wal_sync_method to `sync` ([`bbe7aa7`](https://github.com/rabbitmq/rabbitmq-common/commit/bbe7aa7af4c7ddf3f6add419df7b656dab814c15))
 * rabbitmq-dist.mk: Change the condition again to match $(PORJECT) instead ([`22a8d35`](https://github.com/rabbitmq/rabbitmq-common/commit/22a8d353136d54b2259a436ada30b004005ce840))
 * rabbitmq-dist.mk: Consider $TEST_DEPS when installing CLI (or not) ([`bf6cae1`](https://github.com/rabbitmq/rabbitmq-common/commit/bf6cae1577541eadf24696abf95c51daa484466c))
 * rabbitmq-dist.mk: Don't install CLI if the project dost not depend on `rabbit` ([`f848595`](https://github.com/rabbitmq/rabbitmq-common/commit/f848595f0cfc5574758d55eab5296baec5b533e3))
@@ -1265,6 +1266,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-run.mk: Set Ra's wal_sync_method to `sync` ([`bbe7aa7`](https://github.com/rabbitmq/rabbitmq-common/commit/bbe7aa7af4c7ddf3f6add419df7b656dab814c15))
 * rabbitmq-dist.mk: Change the condition again to match $(PORJECT) instead ([`22a8d35`](https://github.com/rabbitmq/rabbitmq-common/commit/22a8d353136d54b2259a436ada30b004005ce840))
 * rabbitmq-dist.mk: Consider $TEST_DEPS when installing CLI (or not) ([`bf6cae1`](https://github.com/rabbitmq/rabbitmq-common/commit/bf6cae1577541eadf24696abf95c51daa484466c))
 * rabbitmq-dist.mk: Don't install CLI if the project dost not depend on `rabbit` ([`f848595`](https://github.com/rabbitmq/rabbitmq-common/commit/f848595f0cfc5574758d55eab5296baec5b533e3))
