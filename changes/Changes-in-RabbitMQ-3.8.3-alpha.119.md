@@ -18,6 +18,16 @@ Commits since `v3.8.3-rc.2`:
 
 * Merge pull request #2268 from rabbitmq/rabbitmq-management-782 ([`486f3adb6`](https://github.com/rabbitmq/rabbitmq-server/commit/486f3adb6bab6ec19c312828c2746ffd69c07a4f))
 
+## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
+
+Commits since `v3.8.3-rc.2`:
+
+* Travis CI: Update config from rabbitmq-common ([`41c4597`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/41c459759b9f019f95c4103e05e81b55a7da987b))
+* Update erlang.mk ([`91a861f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/91a861f87cfdf2add734b32c842558831c27db15))
+* Update rabbitmq-components.mk ([`1e5ca41`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/1e5ca4139efd0e634e267a4f6d64732ab5392db9))
+* Makefile: Add rabbit_common to $BUILD_DEPS ([`6480fa4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/6480fa4a0c6a56337c91af74c3bddd2128d411ae))
+* Makefile: Include Erlang.mk plugins ([`60a533f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/60a533fc23cbacc55dd3bededfd9a25b4036e3ee))
+
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
 Commits since `v3.8.3-rc.2`:
@@ -175,6 +185,11 @@ Commits since `v3.8.2`:
 
 Commits since `v3.8.2`:
 
+* Travis CI: Update config from rabbitmq-common ([`41c4597`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/41c459759b9f019f95c4103e05e81b55a7da987b))
+* Update erlang.mk ([`91a861f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/91a861f87cfdf2add734b32c842558831c27db15))
+* Update rabbitmq-components.mk ([`1e5ca41`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/1e5ca4139efd0e634e267a4f6d64732ab5392db9))
+* Makefile: Add rabbit_common to $BUILD_DEPS ([`6480fa4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/6480fa4a0c6a56337c91af74c3bddd2128d411ae))
+* Makefile: Include Erlang.mk plugins ([`60a533f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/60a533fc23cbacc55dd3bededfd9a25b4036e3ee))
 * Git: Sync .gitignore from master ([`daae3c2`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/daae3c21c135edf97dd650ef253e27fc9834b213))
 * Update rabbitmq-components.mk ([`5966dcf`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/5966dcfd68baf27a7074a270f9d5e7de616e4ba1))
 
