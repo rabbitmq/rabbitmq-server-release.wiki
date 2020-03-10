@@ -15,6 +15,10 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* rabbit_feature_flags: Use the new try Class:Reason:Stacktrace syntax ([`86b67a155`](https://github.com/rabbitmq/rabbitmq-server/commit/86b67a1551a3b2f0261a3b7d920cbf5ef2118724))
+* Revert "OTP 21 compatibility" ([`e268c2dab`](https://github.com/rabbitmq/rabbitmq-server/commit/e268c2daba6885aaddac04e757a37d4fe11ac0a7))
+* Revert "Pre Erlang 21 stacktrace" ([`720afd2f9`](https://github.com/rabbitmq/rabbitmq-server/commit/720afd2f9ad186b57e262bc59754f46fa9317985))
+* Use the new try/catch syntax to get the stacktrace in several testsuites ([`2eef1f1ef`](https://github.com/rabbitmq/rabbitmq-server/commit/2eef1f1ef4fc720e171e0bc176f74956cd475c6e))
 * Travis CI: Update config from rabbitmq-common ([`b8b034cd6`](https://github.com/rabbitmq/rabbitmq-server/commit/b8b034cd6b5b1fa8a00d01c4e0acdb06b47159b3))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`cbf147537`](https://github.com/rabbitmq/rabbitmq-server/commit/cbf147537ebfa057ce111b8fac95beb69b7e04c0))
 * Travis CI: Update config from rabbitmq-common ([`edd1a1e3e`](https://github.com/rabbitmq/rabbitmq-server/commit/edd1a1e3ef6249fe777a9bea7e2a551cd7b7664e))
@@ -313,6 +317,10 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* rabbit_feature_flags: Use the new try Class:Reason:Stacktrace syntax ([`86b67a155`](https://github.com/rabbitmq/rabbitmq-server/commit/86b67a1551a3b2f0261a3b7d920cbf5ef2118724))
+* Revert "OTP 21 compatibility" ([`e268c2dab`](https://github.com/rabbitmq/rabbitmq-server/commit/e268c2daba6885aaddac04e757a37d4fe11ac0a7))
+* Revert "Pre Erlang 21 stacktrace" ([`720afd2f9`](https://github.com/rabbitmq/rabbitmq-server/commit/720afd2f9ad186b57e262bc59754f46fa9317985))
+* Use the new try/catch syntax to get the stacktrace in several testsuites ([`2eef1f1ef`](https://github.com/rabbitmq/rabbitmq-server/commit/2eef1f1ef4fc720e171e0bc176f74956cd475c6e))
 * Travis CI: Update config from rabbitmq-common ([`b8b034cd6`](https://github.com/rabbitmq/rabbitmq-server/commit/b8b034cd6b5b1fa8a00d01c4e0acdb06b47159b3))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`cbf147537`](https://github.com/rabbitmq/rabbitmq-server/commit/cbf147537ebfa057ce111b8fac95beb69b7e04c0))
 * Travis CI: Update config from rabbitmq-common ([`edd1a1e3e`](https://github.com/rabbitmq/rabbitmq-server/commit/edd1a1e3ef6249fe777a9bea7e2a551cd7b7664e))
