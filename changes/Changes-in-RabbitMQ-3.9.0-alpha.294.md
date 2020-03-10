@@ -460,6 +460,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Log authentication rejection messages ([`c278bc3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c278bc34bf07436af396557bf28d9178a78d71b7))
+* Add a docker based example of rsa_keys ([`09e3dca`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/09e3dca477694daa1c16c02dfe7d161f2819b6db))
 * Bump jose to 1.10.1 ([`73bed6c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/73bed6c394c0be4029558520d38366d81473ecc2))
 * Update rabbitmq-components.mk ([`a585c8f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a585c8f27ef2911d379092e24e3f3834f8755c30))
 * Update erlang.mk ([`4b6d9a6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/4b6d9a6d76c3c4589450bd88ad59e991b7894067))
