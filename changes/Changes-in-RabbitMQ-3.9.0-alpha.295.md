@@ -72,6 +72,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* dynamic_ha_SUITE: Increase the chance of concurrent rebalances ([`cb9e739d9`](https://github.com/rabbitmq/rabbitmq-server/commit/cb9e739d98f3924696ed2410715a188667ace496))
 * More logging ([`462f963cd`](https://github.com/rabbitmq/rabbitmq-server/commit/462f963cd4b6546d378d69eed2dabec7fd30251e))
 * Add test that should fail ([`93179acf5`](https://github.com/rabbitmq/rabbitmq-server/commit/93179acf580a69eb3e4fd6f6f7412a6a8d85caa6))
 * Update rabbitmq-components.mk ([`4406d8eab`](https://github.com/rabbitmq/rabbitmq-server/commit/4406d8eab7334f07d5caef9a61ca6412a54a6e4c))
@@ -1571,6 +1572,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* dynamic_ha_SUITE: Increase the chance of concurrent rebalances ([`cb9e739d9`](https://github.com/rabbitmq/rabbitmq-server/commit/cb9e739d98f3924696ed2410715a188667ace496))
 * More logging ([`462f963cd`](https://github.com/rabbitmq/rabbitmq-server/commit/462f963cd4b6546d378d69eed2dabec7fd30251e))
 * Add test that should fail ([`93179acf5`](https://github.com/rabbitmq/rabbitmq-server/commit/93179acf580a69eb3e4fd6f6f7412a6a8d85caa6))
 * Update rabbitmq-components.mk ([`4406d8eab`](https://github.com/rabbitmq/rabbitmq-server/commit/4406d8eab7334f07d5caef9a61ca6412a54a6e4c))
