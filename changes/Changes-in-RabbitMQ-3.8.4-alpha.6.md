@@ -4,12 +4,14 @@
 
 Commits since `v3.8.3`:
 
+* Enable colourful debug logging by default ([`7486f07`](https://github.com/rabbitmq/rabbitmq-common/commit/7486f07b06b82d7e367baf19f7b1724e4683aa8d))
 * Merge pull request #359 from rabbitmq/erlang-mk-query-deps ([`a392950`](https://github.com/rabbitmq/rabbitmq-common/commit/a3929507d4e9e0ce52e6fbc5b15c44ff8a0e400a))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.3`:
 
+* fix crashing queues starting up while other node is not fully running ([`364ced0e8`](https://github.com/rabbitmq/rabbitmq-server/commit/364ced0e8160ef7f2401cf8658bcd4478374eb66))
 * dynamic_ha_SUITE: Increase the chance of concurrent rebalances ([`3b1bf444e`](https://github.com/rabbitmq/rabbitmq-server/commit/3b1bf444eb306202b2fbbfca2cd625e496bb0892))
 * Update erlang.mk ([`b1711b732`](https://github.com/rabbitmq/rabbitmq-server/commit/b1711b732e109433e8446211f3f0bf880a55922f))
 
@@ -142,6 +144,8 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #788 from rabbitmq/db-cache-gc ([`3fcac505`](https://github.com/rabbitmq/rabbitmq-management/commit/3fcac5051a2db6186eee46a326b5fc4930ba222f))
+* Revert "Merge pull request #789 from rabbitmq/rabbitmq-management-787" ([`e8527f0f`](https://github.com/rabbitmq/rabbitmq-management/commit/e8527f0ffc9f8b45955da3151fc43d0a19e72cb5))
 * Merge pull request #789 from rabbitmq/rabbitmq-management-787 ([`29dd5f1a`](https://github.com/rabbitmq/rabbitmq-management/commit/29dd5f1a17b8d31e150a8bba4902732d9ecaace5))
 * rabbitmqadmin: update shebang to run on Python 3 by default ([`60205ece`](https://github.com/rabbitmq/rabbitmq-management/commit/60205ece09f2b921bf45cad1d4e99f430ca84233))
 * Update erlang.mk ([`ea1fc749`](https://github.com/rabbitmq/rabbitmq-management/commit/ea1fc749c097c7f3971375d9d04629a249343286))
@@ -248,12 +252,14 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Enable colourful debug logging by default ([`7486f07`](https://github.com/rabbitmq/rabbitmq-common/commit/7486f07b06b82d7e367baf19f7b1724e4683aa8d))
 * Merge pull request #359 from rabbitmq/erlang-mk-query-deps ([`a392950`](https://github.com/rabbitmq/rabbitmq-common/commit/a3929507d4e9e0ce52e6fbc5b15c44ff8a0e400a))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.3`:
 
+* fix crashing queues starting up while other node is not fully running ([`364ced0e8`](https://github.com/rabbitmq/rabbitmq-server/commit/364ced0e8160ef7f2401cf8658bcd4478374eb66))
 * dynamic_ha_SUITE: Increase the chance of concurrent rebalances ([`3b1bf444e`](https://github.com/rabbitmq/rabbitmq-server/commit/3b1bf444eb306202b2fbbfca2cd625e496bb0892))
 * Update erlang.mk ([`b1711b732`](https://github.com/rabbitmq/rabbitmq-server/commit/b1711b732e109433e8446211f3f0bf880a55922f))
 
@@ -388,6 +394,8 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #788 from rabbitmq/db-cache-gc ([`3fcac505`](https://github.com/rabbitmq/rabbitmq-management/commit/3fcac5051a2db6186eee46a326b5fc4930ba222f))
+* Revert "Merge pull request #789 from rabbitmq/rabbitmq-management-787" ([`e8527f0f`](https://github.com/rabbitmq/rabbitmq-management/commit/e8527f0ffc9f8b45955da3151fc43d0a19e72cb5))
 * Merge pull request #789 from rabbitmq/rabbitmq-management-787 ([`29dd5f1a`](https://github.com/rabbitmq/rabbitmq-management/commit/29dd5f1a17b8d31e150a8bba4902732d9ecaace5))
 * rabbitmqadmin: update shebang to run on Python 3 by default ([`60205ece`](https://github.com/rabbitmq/rabbitmq-management/commit/60205ece09f2b921bf45cad1d4e99f430ca84233))
 * Update erlang.mk ([`ea1fc749`](https://github.com/rabbitmq/rabbitmq-management/commit/ea1fc749c097c7f3971375d9d04629a249343286))
