@@ -10,6 +10,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* dynamic_ha_SUITE: Increase the chance of concurrent rebalances ([`3b1bf444e`](https://github.com/rabbitmq/rabbitmq-server/commit/3b1bf444eb306202b2fbbfca2cd625e496bb0892))
 * Update erlang.mk ([`b1711b732`](https://github.com/rabbitmq/rabbitmq-server/commit/b1711b732e109433e8446211f3f0bf880a55922f))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
@@ -141,6 +142,8 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #789 from rabbitmq/rabbitmq-management-787 ([`29dd5f1a`](https://github.com/rabbitmq/rabbitmq-management/commit/29dd5f1a17b8d31e150a8bba4902732d9ecaace5))
+* rabbitmqadmin: update shebang to run on Python 3 by default ([`60205ece`](https://github.com/rabbitmq/rabbitmq-management/commit/60205ece09f2b921bf45cad1d4e99f430ca84233))
 * Update erlang.mk ([`ea1fc749`](https://github.com/rabbitmq/rabbitmq-management/commit/ea1fc749c097c7f3971375d9d04629a249343286))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
@@ -251,6 +254,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* dynamic_ha_SUITE: Increase the chance of concurrent rebalances ([`3b1bf444e`](https://github.com/rabbitmq/rabbitmq-server/commit/3b1bf444eb306202b2fbbfca2cd625e496bb0892))
 * Update erlang.mk ([`b1711b732`](https://github.com/rabbitmq/rabbitmq-server/commit/b1711b732e109433e8446211f3f0bf880a55922f))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
@@ -384,6 +388,8 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #789 from rabbitmq/rabbitmq-management-787 ([`29dd5f1a`](https://github.com/rabbitmq/rabbitmq-management/commit/29dd5f1a17b8d31e150a8bba4902732d9ecaace5))
+* rabbitmqadmin: update shebang to run on Python 3 by default ([`60205ece`](https://github.com/rabbitmq/rabbitmq-management/commit/60205ece09f2b921bf45cad1d4e99f430ca84233))
 * Update erlang.mk ([`ea1fc749`](https://github.com/rabbitmq/rabbitmq-management/commit/ea1fc749c097c7f3971375d9d04629a249343286))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
