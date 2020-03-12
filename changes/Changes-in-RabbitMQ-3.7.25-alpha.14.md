@@ -15,6 +15,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Merge pull request #2273 from luos/fix_crashed_queues_on_startup ([`44e854d34`](https://github.com/rabbitmq/rabbitmq-server/commit/44e854d34ee62bd36347929ebf1b3478ea5921a2))
 * rabbit_feature_flags: Use the new try Class:Reason:Stacktrace syntax ([`86b67a155`](https://github.com/rabbitmq/rabbitmq-server/commit/86b67a1551a3b2f0261a3b7d920cbf5ef2118724))
 * Revert "OTP 21 compatibility" ([`e268c2dab`](https://github.com/rabbitmq/rabbitmq-server/commit/e268c2daba6885aaddac04e757a37d4fe11ac0a7))
 * Revert "Pre Erlang 21 stacktrace" ([`720afd2f9`](https://github.com/rabbitmq/rabbitmq-server/commit/720afd2f9ad186b57e262bc59754f46fa9317985))
@@ -318,6 +319,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Merge pull request #2273 from luos/fix_crashed_queues_on_startup ([`44e854d34`](https://github.com/rabbitmq/rabbitmq-server/commit/44e854d34ee62bd36347929ebf1b3478ea5921a2))
 * rabbit_feature_flags: Use the new try Class:Reason:Stacktrace syntax ([`86b67a155`](https://github.com/rabbitmq/rabbitmq-server/commit/86b67a1551a3b2f0261a3b7d920cbf5ef2118724))
 * Revert "OTP 21 compatibility" ([`e268c2dab`](https://github.com/rabbitmq/rabbitmq-server/commit/e268c2daba6885aaddac04e757a37d4fe11ac0a7))
 * Revert "Pre Erlang 21 stacktrace" ([`720afd2f9`](https://github.com/rabbitmq/rabbitmq-server/commit/720afd2f9ad186b57e262bc59754f46fa9317985))
