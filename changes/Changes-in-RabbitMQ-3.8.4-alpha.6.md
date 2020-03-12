@@ -244,6 +244,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Makefile: Improve Hex cache export ([`7186a11`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7186a1109535a3cf8fa913f839996d890d447dad))
 * Update erlang.mk ([`f60f6c0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f60f6c0dab0201ff03e7698a7ce53267ca2c3bfd))
 
 # Changes since RabbitMQ 3.8.3
@@ -494,4 +495,5 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Makefile: Improve Hex cache export ([`7186a11`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7186a1109535a3cf8fa913f839996d890d447dad))
 * Update erlang.mk ([`f60f6c0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f60f6c0dab0201ff03e7698a7ce53267ca2c3bfd))
