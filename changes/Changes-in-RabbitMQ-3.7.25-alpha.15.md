@@ -188,6 +188,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* rabbitmqadmin: update shebang to run on Python 3 by default ([`cd080669`](https://github.com/rabbitmq/rabbitmq-management/commit/cd08066948abc2e87eaaf82229ef2ebecf9f88b0))
 * Merge pull request #788 from rabbitmq/db-cache-gc ([`f8625844`](https://github.com/rabbitmq/rabbitmq-management/commit/f8625844ceb9ee648cb404eb0810968a90f96366))
 * Travis CI: Update config from rabbitmq-common ([`4c629316`](https://github.com/rabbitmq/rabbitmq-management/commit/4c629316f5ccc289d56045f211ed6c3321daabc8))
 * Travis CI: Update config from rabbitmq-common ([`bc5ab337`](https://github.com/rabbitmq/rabbitmq-management/commit/bc5ab337b3d6009d8558c288317940be5505b078))
@@ -492,6 +493,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* rabbitmqadmin: update shebang to run on Python 3 by default ([`cd080669`](https://github.com/rabbitmq/rabbitmq-management/commit/cd08066948abc2e87eaaf82229ef2ebecf9f88b0))
 * Merge pull request #788 from rabbitmq/db-cache-gc ([`f8625844`](https://github.com/rabbitmq/rabbitmq-management/commit/f8625844ceb9ee648cb404eb0810968a90f96366))
 * Travis CI: Update config from rabbitmq-common ([`4c629316`](https://github.com/rabbitmq/rabbitmq-management/commit/4c629316f5ccc289d56045f211ed6c3321daabc8))
 * Travis CI: Update config from rabbitmq-common ([`bc5ab337`](https://github.com/rabbitmq/rabbitmq-management/commit/bc5ab337b3d6009d8558c288317940be5505b078))
