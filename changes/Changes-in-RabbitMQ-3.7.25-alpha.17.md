@@ -151,6 +151,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Merge pull request #69 from rabbitmq/rabbitmq-shovel-68 ([`ddbd7f4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ddbd7f43a1b7e1cf8283902c1d380a2d6762a04f))
 * Travis CI: Update config from rabbitmq-common ([`3e0b0ab`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3e0b0ab94c34ab9980273fc54fcec12bb8acce4a))
 * Travis CI: Update config from rabbitmq-common ([`63f7ebf`](https://github.com/rabbitmq/rabbitmq-shovel/commit/63f7ebf152d5b9c3e293e2463ec84d691c4dd7bf))
 * (c) year ([`9b3a3c0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9b3a3c020115e8cfc83fca41ee6ab5d59bfc80c8))
@@ -205,6 +206,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Merge pull request #40 from rabbitmq/rabbitmq-shovel-68 ([`299a7e5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/299a7e5f2436aad1a7ea51cd68b7da8d39aa5880))
 * Travis CI: Update config from rabbitmq-common ([`c85e068`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c85e0689905d5ca474a491c727a5c8985dd0c737))
 * Travis CI: Update config from rabbitmq-common ([`54e7e31`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/54e7e31c3114233269c78e07fa0cdfd4dfdf9a50))
 
@@ -456,6 +458,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Merge pull request #69 from rabbitmq/rabbitmq-shovel-68 ([`ddbd7f4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ddbd7f43a1b7e1cf8283902c1d380a2d6762a04f))
 * Travis CI: Update config from rabbitmq-common ([`3e0b0ab`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3e0b0ab94c34ab9980273fc54fcec12bb8acce4a))
 * Travis CI: Update config from rabbitmq-common ([`63f7ebf`](https://github.com/rabbitmq/rabbitmq-shovel/commit/63f7ebf152d5b9c3e293e2463ec84d691c4dd7bf))
 * (c) year ([`9b3a3c0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9b3a3c020115e8cfc83fca41ee6ab5d59bfc80c8))
@@ -510,6 +513,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Merge pull request #40 from rabbitmq/rabbitmq-shovel-68 ([`299a7e5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/299a7e5f2436aad1a7ea51cd68b7da8d39aa5880))
 * Travis CI: Update config from rabbitmq-common ([`c85e068`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c85e0689905d5ca474a491c727a5c8985dd0c737))
 * Travis CI: Update config from rabbitmq-common ([`54e7e31`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/54e7e31c3114233269c78e07fa0cdfd4dfdf9a50))
 
