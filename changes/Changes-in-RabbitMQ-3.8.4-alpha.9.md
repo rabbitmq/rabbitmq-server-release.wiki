@@ -114,6 +114,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #69 from rabbitmq/rabbitmq-shovel-68 ([`a14e27c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a14e27ce624d55f2e7b6259af8eec80afbcca5fa))
 * Update erlang.mk ([`d8e0cea`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d8e0cea33cb89ba51130588ed87bbff5424554e0))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
@@ -167,6 +168,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #40 from rabbitmq/rabbitmq-shovel-68 ([`9df66a1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9df66a1225246b78a324858958b964bcb4ef06ee))
 * Update erlang.mk ([`b6d3623`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b6d36234750c89b7997fa56e9a4af882bed859a9))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
@@ -366,6 +368,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #69 from rabbitmq/rabbitmq-shovel-68 ([`a14e27c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a14e27ce624d55f2e7b6259af8eec80afbcca5fa))
 * Update erlang.mk ([`d8e0cea`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d8e0cea33cb89ba51130588ed87bbff5424554e0))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
@@ -419,6 +422,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #40 from rabbitmq/rabbitmq-shovel-68 ([`9df66a1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9df66a1225246b78a324858958b964bcb4ef06ee))
 * Update erlang.mk ([`b6d3623`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b6d36234750c89b7997fa56e9a4af882bed859a9))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
