@@ -145,6 +145,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #793 from rabbitmq/rabbitmq-management-785 ([`d687837f`](https://github.com/rabbitmq/rabbitmq-management/commit/d687837fb639211a86e3f72e8cefa84277b0d633))
 * Merge pull request #791 from rabbitmq/rabbitmq-management-787 ([`c980edbc`](https://github.com/rabbitmq/rabbitmq-management/commit/c980edbc6989c1928663b44a1b6508d44049e138))
 * Merge pull request #788 from rabbitmq/db-cache-gc ([`3fcac505`](https://github.com/rabbitmq/rabbitmq-management/commit/3fcac5051a2db6186eee46a326b5fc4930ba222f))
 * Revert "Merge pull request #789 from rabbitmq/rabbitmq-management-787" ([`e8527f0f`](https://github.com/rabbitmq/rabbitmq-management/commit/e8527f0ffc9f8b45955da3151fc43d0a19e72cb5))
@@ -399,6 +400,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #793 from rabbitmq/rabbitmq-management-785 ([`d687837f`](https://github.com/rabbitmq/rabbitmq-management/commit/d687837fb639211a86e3f72e8cefa84277b0d633))
 * Merge pull request #791 from rabbitmq/rabbitmq-management-787 ([`c980edbc`](https://github.com/rabbitmq/rabbitmq-management/commit/c980edbc6989c1928663b44a1b6508d44049e138))
 * Merge pull request #788 from rabbitmq/db-cache-gc ([`3fcac505`](https://github.com/rabbitmq/rabbitmq-management/commit/3fcac5051a2db6186eee46a326b5fc4930ba222f))
 * Revert "Merge pull request #789 from rabbitmq/rabbitmq-management-787" ([`e8527f0f`](https://github.com/rabbitmq/rabbitmq-management/commit/e8527f0ffc9f8b45955da3151fc43d0a19e72cb5))
