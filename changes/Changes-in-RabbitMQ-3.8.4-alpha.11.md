@@ -4,6 +4,9 @@
 
 Commits since `v3.8.3`:
 
+* Merge pull request #363 from rabbitmq/lrb-fix-color-formatting ([`ae8237d`](https://github.com/rabbitmq/rabbitmq-common/commit/ae8237d3a5e7f920db9577fc501877d7844bc311))
+* Use a better colour for all debug logs ([`fcbadfb`](https://github.com/rabbitmq/rabbitmq-common/commit/fcbadfb54e5b9793d880550e41918887b69f7922))
+* Keep test_rabbitmq_config_with_tls in sync with the default one ([`1160f9f`](https://github.com/rabbitmq/rabbitmq-common/commit/1160f9fa79f8fe24ddacab14f3c5258f4c1379f6))
 * Enable colourful debug logging by default ([`7486f07`](https://github.com/rabbitmq/rabbitmq-common/commit/7486f07b06b82d7e367baf19f7b1724e4683aa8d))
 * Merge pull request #359 from rabbitmq/erlang-mk-query-deps ([`a392950`](https://github.com/rabbitmq/rabbitmq-common/commit/a3929507d4e9e0ce52e6fbc5b15c44ff8a0e400a))
 
@@ -11,6 +14,11 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Compiles from scratch ([`c6d2e98a1`](https://github.com/rabbitmq/rabbitmq-server/commit/c6d2e98a195013df72d288580d7ca800f16529c3))
+* Add a test case that imports definitions on boot ([`e94292c68`](https://github.com/rabbitmq/rabbitmq-server/commit/e94292c68f298a6e9fbc7ca88ad2864374c6f21a))
+* Make sure definition import work pool is started before actual import boot step ([`bdf4e1602`](https://github.com/rabbitmq/rabbitmq-server/commit/bdf4e16029e22c2ccbe586a26d70a5a5037b4095))
+* Merge pull request #2248 from rabbitmq/mk-concurrent-definition-import ([`72154747b`](https://github.com/rabbitmq/rabbitmq-server/commit/72154747bc078eb89854dffbbf208f97ac857c51))
+* Do not export definitions of built-in exchanges ([`367a4c731`](https://github.com/rabbitmq/rabbitmq-server/commit/367a4c73148a6812078fcfd7a545be6ea34817ed))
 * fix crashing queues starting up while other node is not fully running ([`364ced0e8`](https://github.com/rabbitmq/rabbitmq-server/commit/364ced0e8160ef7f2401cf8658bcd4478374eb66))
 * dynamic_ha_SUITE: Increase the chance of concurrent rebalances ([`3b1bf444e`](https://github.com/rabbitmq/rabbitmq-server/commit/3b1bf444eb306202b2fbbfca2cd625e496bb0892))
 * Update erlang.mk ([`b1711b732`](https://github.com/rabbitmq/rabbitmq-server/commit/b1711b732e109433e8446211f3f0bf880a55922f))
@@ -257,6 +265,9 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #363 from rabbitmq/lrb-fix-color-formatting ([`ae8237d`](https://github.com/rabbitmq/rabbitmq-common/commit/ae8237d3a5e7f920db9577fc501877d7844bc311))
+* Use a better colour for all debug logs ([`fcbadfb`](https://github.com/rabbitmq/rabbitmq-common/commit/fcbadfb54e5b9793d880550e41918887b69f7922))
+* Keep test_rabbitmq_config_with_tls in sync with the default one ([`1160f9f`](https://github.com/rabbitmq/rabbitmq-common/commit/1160f9fa79f8fe24ddacab14f3c5258f4c1379f6))
 * Enable colourful debug logging by default ([`7486f07`](https://github.com/rabbitmq/rabbitmq-common/commit/7486f07b06b82d7e367baf19f7b1724e4683aa8d))
 * Merge pull request #359 from rabbitmq/erlang-mk-query-deps ([`a392950`](https://github.com/rabbitmq/rabbitmq-common/commit/a3929507d4e9e0ce52e6fbc5b15c44ff8a0e400a))
 
@@ -264,6 +275,11 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Compiles from scratch ([`c6d2e98a1`](https://github.com/rabbitmq/rabbitmq-server/commit/c6d2e98a195013df72d288580d7ca800f16529c3))
+* Add a test case that imports definitions on boot ([`e94292c68`](https://github.com/rabbitmq/rabbitmq-server/commit/e94292c68f298a6e9fbc7ca88ad2864374c6f21a))
+* Make sure definition import work pool is started before actual import boot step ([`bdf4e1602`](https://github.com/rabbitmq/rabbitmq-server/commit/bdf4e16029e22c2ccbe586a26d70a5a5037b4095))
+* Merge pull request #2248 from rabbitmq/mk-concurrent-definition-import ([`72154747b`](https://github.com/rabbitmq/rabbitmq-server/commit/72154747bc078eb89854dffbbf208f97ac857c51))
+* Do not export definitions of built-in exchanges ([`367a4c731`](https://github.com/rabbitmq/rabbitmq-server/commit/367a4c73148a6812078fcfd7a545be6ea34817ed))
 * fix crashing queues starting up while other node is not fully running ([`364ced0e8`](https://github.com/rabbitmq/rabbitmq-server/commit/364ced0e8160ef7f2401cf8658bcd4478374eb66))
 * dynamic_ha_SUITE: Increase the chance of concurrent rebalances ([`3b1bf444e`](https://github.com/rabbitmq/rabbitmq-server/commit/3b1bf444eb306202b2fbbfca2cd625e496bb0892))
 * Update erlang.mk ([`b1711b732`](https://github.com/rabbitmq/rabbitmq-server/commit/b1711b732e109433e8446211f3f0bf880a55922f))
