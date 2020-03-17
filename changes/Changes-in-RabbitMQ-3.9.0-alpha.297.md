@@ -795,6 +795,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Hide consumers on queue page when stats are disabled ([`b858fe25`](https://github.com/rabbitmq/rabbitmq-management/commit/b858fe25ffcb8abf67dc6da81fed0ffdd56b35dc))
 * rabbitmqadmin: update shebang to run on Python 3 by default ([`70020304`](https://github.com/rabbitmq/rabbitmq-management/commit/700203040f61c35d5eaee99b8033e1dc9552903f))
 * Update copyright (year 2020) ([`5262e052`](https://github.com/rabbitmq/rabbitmq-management/commit/5262e0528d7b8d2cabd486f2053884b8398768d8))
 * /rebalance/queues: allow OPTIONS requests ([`0d95f460`](https://github.com/rabbitmq/rabbitmq-management/commit/0d95f460e6f8e5d7c139c24d6150b98f312540f5))
@@ -1272,6 +1273,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Use Python 3 explicitly in Dockerfile for rabbitmqadmin ([`1695862`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1695862c640669909d44bb781b3c5855b565b802))
+* Speed-up Docker image builds by re-using generic-unix package archive ([`28f00e0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/28f00e066dd7fd066342d386ad986ff07d9bac83))
+* Bump OTP to 22.2.8 for Docker image ([`26d8101`](https://github.com/rabbitmq/rabbitmq-server-release/commit/26d8101202b69f1bddd7d1b60beab13be1eddd86))
 * Update copyright (year 2020) ([`1cf3af5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1cf3af5a79bc5267fafc3703d24c3f816b34a718))
 * Windows: Change organization from Pivotal to VMware ([`3cce2b5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3cce2b5b4d17692486b593284de11358006e55ef))
 * Debian: Bump minimum required Elixir to 1.8.0 ([`c9f15a1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c9f15a187f062f5ebf20d8d8f8262043a17bcd04))
@@ -4623,6 +4627,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Hide consumers on queue page when stats are disabled ([`b858fe25`](https://github.com/rabbitmq/rabbitmq-management/commit/b858fe25ffcb8abf67dc6da81fed0ffdd56b35dc))
 * rabbitmqadmin: update shebang to run on Python 3 by default ([`70020304`](https://github.com/rabbitmq/rabbitmq-management/commit/700203040f61c35d5eaee99b8033e1dc9552903f))
 * Update copyright (year 2020) ([`5262e052`](https://github.com/rabbitmq/rabbitmq-management/commit/5262e0528d7b8d2cabd486f2053884b8398768d8))
 * /rebalance/queues: allow OPTIONS requests ([`0d95f460`](https://github.com/rabbitmq/rabbitmq-management/commit/0d95f460e6f8e5d7c139c24d6150b98f312540f5))
@@ -6303,6 +6308,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use Python 3 explicitly in Dockerfile for rabbitmqadmin ([`1695862`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1695862c640669909d44bb781b3c5855b565b802))
+* Speed-up Docker image builds by re-using generic-unix package archive ([`28f00e0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/28f00e066dd7fd066342d386ad986ff07d9bac83))
+* Bump OTP to 22.2.8 for Docker image ([`26d8101`](https://github.com/rabbitmq/rabbitmq-server-release/commit/26d8101202b69f1bddd7d1b60beab13be1eddd86))
 * Update copyright (year 2020) ([`1cf3af5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1cf3af5a79bc5267fafc3703d24c3f816b34a718))
 * Windows: Change organization from Pivotal to VMware ([`3cce2b5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3cce2b5b4d17692486b593284de11358006e55ef))
 * Debian: Bump minimum required Elixir to 1.8.0 ([`c9f15a1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c9f15a187f062f5ebf20d8d8f8262043a17bcd04))
