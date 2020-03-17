@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Enable colourful debug logging by default ([`60422e6`](https://github.com/rabbitmq/rabbitmq-common/commit/60422e69dffdbf87fa59f4d75c1e8eaa2b90ea03))
 * Update copyright (year 2020) ([`379bbf7`](https://github.com/rabbitmq/rabbitmq-common/commit/379bbf7e7a6deafb88c49c8d0c200ae31d314e1c))
 * rabbitmq-run.mk: Set Ra's wal_sync_method to `sync` ([`bbe7aa7`](https://github.com/rabbitmq/rabbitmq-common/commit/bbe7aa7af4c7ddf3f6add419df7b656dab814c15))
 * rabbitmq-dist.mk: Change the condition again to match $(PORJECT) instead ([`22a8d35`](https://github.com/rabbitmq/rabbitmq-common/commit/22a8d353136d54b2259a436ada30b004005ce840))
@@ -73,6 +74,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Merge pull request #2273 from luos/fix_crashed_queues_on_startup ([`f8d47976d`](https://github.com/rabbitmq/rabbitmq-server/commit/f8d47976d999e8816dacf981f86b71f387dc18fc))
 * Update copyright (year 2020) ([`2d7ce9961`](https://github.com/rabbitmq/rabbitmq-server/commit/2d7ce9961237de7f5ab67375ec99da9299d39a3a))
 * Remove unused old `check_xref` and `quickcheck` scripts ([`050f77ccf`](https://github.com/rabbitmq/rabbitmq-server/commit/050f77ccf558c9352adac242221fd9a621e35982))
 * dynamic_ha_SUITE: Increase the chance of concurrent rebalances ([`cb9e739d9`](https://github.com/rabbitmq/rabbitmq-server/commit/cb9e739d98f3924696ed2410715a188667ace496))
@@ -689,6 +691,11 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Change error_string to error as the return is not from the parameters module any more ([`ce2928d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ce2928dc9ccd353ff17fa01584a2b497ea30a2a3))
+* Fix restart banner by using a default for vhost ([`7c34b0c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7c34b0c0524771d803234b5b676e00d8211f15ee))
+* Fix function clause ([`ed85bf1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ed85bf1d929187bb58ef498721d17f09241df732))
+* Add utility function to restart a shovel ([`15bb217`](https://github.com/rabbitmq/rabbitmq-shovel/commit/15bb21742e7579512f922fab5576630935c8151d))
+* Add utility function to delete a shovel ([`494929d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/494929da4252b24c8877a6d7891b6d852f018bcc))
 * Update copyright (year 2020) ([`bf82a20`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bf82a200c1d422a3fbf1020758726f9486967512))
 * Update rabbitmq-components.mk ([`adce809`](https://github.com/rabbitmq/rabbitmq-shovel/commit/adce80987bdf290b9f680873aa00362020195c4b))
 * Update erlang.mk ([`29d4cf8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/29d4cf81a0b2d7bbdf78f71e88e0c3a72e54e22d))
@@ -795,7 +802,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Encode data to bytes here ([`23b80e1f`](https://github.com/rabbitmq/rabbitmq-management/commit/23b80e1f1f7ca74ca4c4c6d5438daae3caea2c05))
+* Read / write files in binary mode ([`2dda7cae`](https://github.com/rabbitmq/rabbitmq-management/commit/2dda7cae9c653a1d69a2edac6668d7e3edb0110f))
+* Hide consumers when stats are disabled ([`f8ede949`](https://github.com/rabbitmq/rabbitmq-management/commit/f8ede949e6ed30dba9540683adea4b6cdd3829fd))
+* Comment wording ([`9ac1ab3c`](https://github.com/rabbitmq/rabbitmq-management/commit/9ac1ab3cbf7cba2dc7c6b9592346e3e1ad579c1d))
+* Revert "Hide consumers on queue page when stats are disabled" ([`48c11056`](https://github.com/rabbitmq/rabbitmq-management/commit/48c11056bbf1390e8920f5930a6593c50f0f262b))
 * Hide consumers on queue page when stats are disabled ([`b858fe25`](https://github.com/rabbitmq/rabbitmq-management/commit/b858fe25ffcb8abf67dc6da81fed0ffdd56b35dc))
+* Try reclaiming memory better in db cache process ([`ebca57be`](https://github.com/rabbitmq/rabbitmq-management/commit/ebca57be2d99371fa2370f60889f63f2de4592c7))
 * rabbitmqadmin: update shebang to run on Python 3 by default ([`70020304`](https://github.com/rabbitmq/rabbitmq-management/commit/700203040f61c35d5eaee99b8033e1dc9552903f))
 * Update copyright (year 2020) ([`5262e052`](https://github.com/rabbitmq/rabbitmq-management/commit/5262e0528d7b8d2cabd486f2053884b8398768d8))
 * /rebalance/queues: allow OPTIONS requests ([`0d95f460`](https://github.com/rabbitmq/rabbitmq-management/commit/0d95f460e6f8e5d7c139c24d6150b98f312540f5))
@@ -973,6 +986,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add warning popup for shovel restart ([`9f34fac`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9f34facc3262a627b8def8b2b4ac9029df7ff25d))
+* Differentiate between shovel restart and deletion ([`5ba8547`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5ba8547734c420ae9ce7bdeb1dfdd984cedca892))
 * Update copyright (year 2020) ([`18062c4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/18062c4cc36eda0580cc01a77bd6dd97729ff662))
 * Update rabbitmq-components.mk ([`87eaae2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/87eaae2cc443d6a63745219e7a0af522b9a5e35a))
 * Update erlang.mk ([`8846de0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8846de089084e024c13cc0dad1d1886d26323241))
@@ -1139,6 +1154,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update type spec to include errors ([`79c42ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/79c42ece2e846f25853123138a0516d432a6a453))
 * Update copyright (year 2020) ([`d5424ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d5424cee4acd33fa310c1e4ee63da0c8f8b6653a))
 * Update rabbitmq-components.mk ([`cd913d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cd913d2647cdc571a494c056f5f2be459d447778))
 * Update erlang.mk ([`208eaf7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/208eaf72cb9928d0f10221433b6e916ea4da9110))
@@ -1273,6 +1289,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Bump OTP to 22.3 for Docker image ([`d4f20ff`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d4f20ff1d2a7c8b699a8c714f9a9aab6dd9d2d7c))
+* Use `J` tar flag for extracting `.tar.xz` ([`5be133f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5be133f49eb60c2576571afd7aeaed36be866f86))
 * Use Python 3 explicitly in Dockerfile for rabbitmqadmin ([`1695862`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1695862c640669909d44bb781b3c5855b565b802))
 * Speed-up Docker image builds by re-using generic-unix package archive ([`28f00e0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/28f00e066dd7fd066342d386ad986ff07d9bac83))
 * Bump OTP to 22.2.8 for Docker image ([`26d8101`](https://github.com/rabbitmq/rabbitmq-server-release/commit/26d8101202b69f1bddd7d1b60beab13be1eddd86))
@@ -1317,6 +1335,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Enable colourful debug logging by default ([`60422e6`](https://github.com/rabbitmq/rabbitmq-common/commit/60422e69dffdbf87fa59f4d75c1e8eaa2b90ea03))
 * Update copyright (year 2020) ([`379bbf7`](https://github.com/rabbitmq/rabbitmq-common/commit/379bbf7e7a6deafb88c49c8d0c200ae31d314e1c))
 * rabbitmq-run.mk: Set Ra's wal_sync_method to `sync` ([`bbe7aa7`](https://github.com/rabbitmq/rabbitmq-common/commit/bbe7aa7af4c7ddf3f6add419df7b656dab814c15))
 * rabbitmq-dist.mk: Change the condition again to match $(PORJECT) instead ([`22a8d35`](https://github.com/rabbitmq/rabbitmq-common/commit/22a8d353136d54b2259a436ada30b004005ce840))
@@ -1621,6 +1640,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Merge pull request #2273 from luos/fix_crashed_queues_on_startup ([`f8d47976d`](https://github.com/rabbitmq/rabbitmq-server/commit/f8d47976d999e8816dacf981f86b71f387dc18fc))
 * Update copyright (year 2020) ([`2d7ce9961`](https://github.com/rabbitmq/rabbitmq-server/commit/2d7ce9961237de7f5ab67375ec99da9299d39a3a))
 * Remove unused old `check_xref` and `quickcheck` scripts ([`050f77ccf`](https://github.com/rabbitmq/rabbitmq-server/commit/050f77ccf558c9352adac242221fd9a621e35982))
 * dynamic_ha_SUITE: Increase the chance of concurrent rebalances ([`cb9e739d9`](https://github.com/rabbitmq/rabbitmq-server/commit/cb9e739d98f3924696ed2410715a188667ace496))
@@ -4143,6 +4163,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Change error_string to error as the return is not from the parameters module any more ([`ce2928d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ce2928dc9ccd353ff17fa01584a2b497ea30a2a3))
+* Fix restart banner by using a default for vhost ([`7c34b0c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7c34b0c0524771d803234b5b676e00d8211f15ee))
+* Fix function clause ([`ed85bf1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ed85bf1d929187bb58ef498721d17f09241df732))
+* Add utility function to restart a shovel ([`15bb217`](https://github.com/rabbitmq/rabbitmq-shovel/commit/15bb21742e7579512f922fab5576630935c8151d))
+* Add utility function to delete a shovel ([`494929d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/494929da4252b24c8877a6d7891b6d852f018bcc))
 * Update copyright (year 2020) ([`bf82a20`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bf82a200c1d422a3fbf1020758726f9486967512))
 * Update rabbitmq-components.mk ([`adce809`](https://github.com/rabbitmq/rabbitmq-shovel/commit/adce80987bdf290b9f680873aa00362020195c4b))
 * Update erlang.mk ([`29d4cf8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/29d4cf81a0b2d7bbdf78f71e88e0c3a72e54e22d))
@@ -4627,7 +4652,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Encode data to bytes here ([`23b80e1f`](https://github.com/rabbitmq/rabbitmq-management/commit/23b80e1f1f7ca74ca4c4c6d5438daae3caea2c05))
+* Read / write files in binary mode ([`2dda7cae`](https://github.com/rabbitmq/rabbitmq-management/commit/2dda7cae9c653a1d69a2edac6668d7e3edb0110f))
+* Hide consumers when stats are disabled ([`f8ede949`](https://github.com/rabbitmq/rabbitmq-management/commit/f8ede949e6ed30dba9540683adea4b6cdd3829fd))
+* Comment wording ([`9ac1ab3c`](https://github.com/rabbitmq/rabbitmq-management/commit/9ac1ab3cbf7cba2dc7c6b9592346e3e1ad579c1d))
+* Revert "Hide consumers on queue page when stats are disabled" ([`48c11056`](https://github.com/rabbitmq/rabbitmq-management/commit/48c11056bbf1390e8920f5930a6593c50f0f262b))
 * Hide consumers on queue page when stats are disabled ([`b858fe25`](https://github.com/rabbitmq/rabbitmq-management/commit/b858fe25ffcb8abf67dc6da81fed0ffdd56b35dc))
+* Try reclaiming memory better in db cache process ([`ebca57be`](https://github.com/rabbitmq/rabbitmq-management/commit/ebca57be2d99371fa2370f60889f63f2de4592c7))
 * rabbitmqadmin: update shebang to run on Python 3 by default ([`70020304`](https://github.com/rabbitmq/rabbitmq-management/commit/700203040f61c35d5eaee99b8033e1dc9552903f))
 * Update copyright (year 2020) ([`5262e052`](https://github.com/rabbitmq/rabbitmq-management/commit/5262e0528d7b8d2cabd486f2053884b8398768d8))
 * /rebalance/queues: allow OPTIONS requests ([`0d95f460`](https://github.com/rabbitmq/rabbitmq-management/commit/0d95f460e6f8e5d7c139c24d6150b98f312540f5))
@@ -5186,6 +5217,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add warning popup for shovel restart ([`9f34fac`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9f34facc3262a627b8def8b2b4ac9029df7ff25d))
+* Differentiate between shovel restart and deletion ([`5ba8547`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5ba8547734c420ae9ce7bdeb1dfdd984cedca892))
 * Update copyright (year 2020) ([`18062c4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/18062c4cc36eda0580cc01a77bd6dd97729ff662))
 * Update rabbitmq-components.mk ([`87eaae2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/87eaae2cc443d6a63745219e7a0af522b9a5e35a))
 * Update erlang.mk ([`8846de0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8846de089084e024c13cc0dad1d1886d26323241))
@@ -5894,6 +5927,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update type spec to include errors ([`79c42ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/79c42ece2e846f25853123138a0516d432a6a453))
 * Update copyright (year 2020) ([`d5424ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d5424cee4acd33fa310c1e4ee63da0c8f8b6653a))
 * Update rabbitmq-components.mk ([`cd913d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cd913d2647cdc571a494c056f5f2be459d447778))
 * Update erlang.mk ([`208eaf7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/208eaf72cb9928d0f10221433b6e916ea4da9110))
@@ -6308,6 +6342,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Bump OTP to 22.3 for Docker image ([`d4f20ff`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d4f20ff1d2a7c8b699a8c714f9a9aab6dd9d2d7c))
+* Use `J` tar flag for extracting `.tar.xz` ([`5be133f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5be133f49eb60c2576571afd7aeaed36be866f86))
 * Use Python 3 explicitly in Dockerfile for rabbitmqadmin ([`1695862`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1695862c640669909d44bb781b3c5855b565b802))
 * Speed-up Docker image builds by re-using generic-unix package archive ([`28f00e0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/28f00e066dd7fd066342d386ad986ff07d9bac83))
 * Bump OTP to 22.2.8 for Docker image ([`26d8101`](https://github.com/rabbitmq/rabbitmq-server-release/commit/26d8101202b69f1bddd7d1b60beab13be1eddd86))
