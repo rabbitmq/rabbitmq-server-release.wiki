@@ -4,6 +4,16 @@
 
 Commits since `v3.8.3`:
 
+* Default TAR to tar, use gtar on FreeBSD & Darwin ([`0583bfd`](https://github.com/rabbitmq/rabbitmq-common/commit/0583bfd12b64f136dcdee9f898d9aa71195355b3))
+* rabbitmq-tools.mk: Exclude nodes' `mnesia` directory form archive ([`7e3d1e4`](https://github.com/rabbitmq/rabbitmq-common/commit/7e3d1e41aed096bdf04293cffbf9a179ebb86418))
+* rabbitmq-tools.mk: Add compress-ct-logs target ([`82f8d66`](https://github.com/rabbitmq/rabbitmq-common/commit/82f8d6623674e009cb166bb0a40e07f434ddb946))
+* rabbitmq-run.mk: Build RabbitMQ once when using start-{brokers,cluster} ([`d24640d`](https://github.com/rabbitmq/rabbitmq-common/commit/d24640d349c49c8ece7eb9a4364de9452c045d1d))
+* rabbitmq-run.mk: Use := instead of ?= in target-specific var. assignment ([`d874c90`](https://github.com/rabbitmq/rabbitmq-common/commit/d874c9063bc6c95235cd766cd7c4dcd9dd9a3f3b))
+* rabbitmq-run.mk: Re-use $(comma) from Erlang.mk ([`d545198`](https://github.com/rabbitmq/rabbitmq-common/commit/d54519841364f5fa9fc480c2c069191841760593))
+* rabbitmq-build.mk: Don't add Elixir lib dir to `$ERL_LIBS` ([`99e5008`](https://github.com/rabbitmq/rabbitmq-common/commit/99e5008d199729d58d2d394f29807179af0052f2))
+* Add MQTT and STOMP port calc to start-cluster ([`11bbda1`](https://github.com/rabbitmq/rabbitmq-common/commit/11bbda145e63989bf78323f72105850572b1ca83))
+* (c) updates for 2020 ([`a7b2465`](https://github.com/rabbitmq/rabbitmq-common/commit/a7b246598c29e122157051e95dfe803ddc89a814))
+* rabbit_nodes_common:make/1: support node parts that are not strings ([`a00588d`](https://github.com/rabbitmq/rabbitmq-common/commit/a00588d29e75600ddc71edbe0f5c6bae9aad1cde))
 * Merge pull request #363 from rabbitmq/lrb-fix-color-formatting ([`ae8237d`](https://github.com/rabbitmq/rabbitmq-common/commit/ae8237d3a5e7f920db9577fc501877d7844bc311))
 * Use a better colour for all debug logs ([`fcbadfb`](https://github.com/rabbitmq/rabbitmq-common/commit/fcbadfb54e5b9793d880550e41918887b69f7922))
 * Keep test_rabbitmq_config_with_tls in sync with the default one ([`1160f9f`](https://github.com/rabbitmq/rabbitmq-common/commit/1160f9fa79f8fe24ddacab14f3c5258f4c1379f6))
@@ -14,6 +24,14 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Make the list of discovered nodes unique before using it ([`a83d700c0`](https://github.com/rabbitmq/rabbitmq-server/commit/a83d700c0a65a3896cab07184d14ac1089ea388d))
+* Make sure peer discovery module is loaded before initialisation ([`7ef5eef85`](https://github.com/rabbitmq/rabbitmq-server/commit/7ef5eef850a78274632b73a79365a059effcd4e4))
+* Make default peer discovery retry settings consistent ([`66204ef50`](https://github.com/rabbitmq/rabbitmq-server/commit/66204ef508396c9216d2bbc87fe99df1ed37633c))
+* Retry on [some] peer discovery failures ([`30e0b84bd`](https://github.com/rabbitmq/rabbitmq-server/commit/30e0b84bd5d9c9059fefdbb38b1dd07cf1f646bf))
+* Classic config peer discovery: conditionally support registration ([`0d93ebcec`](https://github.com/rabbitmq/rabbitmq-server/commit/0d93ebceccd040e79e5b1a5be5bc2c2fbb001a58))
+* rabbit_nodes: introduce make/2 for convenience ([`c1f107b00`](https://github.com/rabbitmq/rabbitmq-server/commit/c1f107b00e8c396ba6b2c21559c4373f96ed66b0))
+* Integration tess for classic config peer discovery backend ([`d430525a9`](https://github.com/rabbitmq/rabbitmq-server/commit/d430525a9320df3c76b15cf0d4f1c646bcd38d19))
+* Log it when schema tables were successfully synced ([`a5378aa8d`](https://github.com/rabbitmq/rabbitmq-server/commit/a5378aa8dcea5b1879af206b07dcc493fa9e17aa))
 * Compiles from scratch ([`c6d2e98a1`](https://github.com/rabbitmq/rabbitmq-server/commit/c6d2e98a195013df72d288580d7ca800f16529c3))
 * Add a test case that imports definitions on boot ([`e94292c68`](https://github.com/rabbitmq/rabbitmq-server/commit/e94292c68f298a6e9fbc7ca88ad2864374c6f21a))
 * Make sure definition import work pool is started before actual import boot step ([`bdf4e1602`](https://github.com/rabbitmq/rabbitmq-server/commit/bdf4e16029e22c2ccbe586a26d70a5a5037b4095))
@@ -55,6 +73,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #120 from rabbitmq/ldap-gsuite-171933299 ([`57a88cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/57a88cd516865aa4583895ba1f9921f442672acc))
 * Update erlang.mk ([`9377b5f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9377b5f53532c080caea3dceeb2cffa6af8fff52))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
@@ -129,6 +148,8 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Cuttlefish schema: comment edits ([`9b6c743`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b6c743529142948d0824bb97e228b808e71c4ed))
+* Merge pull request #146 from gor181/stomp-default-nack-requeue ([`2ad91fb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2ad91fb596dba998a609ced36d507a2d3c974c7a))
 * Update erlang.mk ([`b4b622f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b4b622f63a98098c415d3313bfe42ae3d4ca2f83))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
@@ -265,6 +286,16 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Default TAR to tar, use gtar on FreeBSD & Darwin ([`0583bfd`](https://github.com/rabbitmq/rabbitmq-common/commit/0583bfd12b64f136dcdee9f898d9aa71195355b3))
+* rabbitmq-tools.mk: Exclude nodes' `mnesia` directory form archive ([`7e3d1e4`](https://github.com/rabbitmq/rabbitmq-common/commit/7e3d1e41aed096bdf04293cffbf9a179ebb86418))
+* rabbitmq-tools.mk: Add compress-ct-logs target ([`82f8d66`](https://github.com/rabbitmq/rabbitmq-common/commit/82f8d6623674e009cb166bb0a40e07f434ddb946))
+* rabbitmq-run.mk: Build RabbitMQ once when using start-{brokers,cluster} ([`d24640d`](https://github.com/rabbitmq/rabbitmq-common/commit/d24640d349c49c8ece7eb9a4364de9452c045d1d))
+* rabbitmq-run.mk: Use := instead of ?= in target-specific var. assignment ([`d874c90`](https://github.com/rabbitmq/rabbitmq-common/commit/d874c9063bc6c95235cd766cd7c4dcd9dd9a3f3b))
+* rabbitmq-run.mk: Re-use $(comma) from Erlang.mk ([`d545198`](https://github.com/rabbitmq/rabbitmq-common/commit/d54519841364f5fa9fc480c2c069191841760593))
+* rabbitmq-build.mk: Don't add Elixir lib dir to `$ERL_LIBS` ([`99e5008`](https://github.com/rabbitmq/rabbitmq-common/commit/99e5008d199729d58d2d394f29807179af0052f2))
+* Add MQTT and STOMP port calc to start-cluster ([`11bbda1`](https://github.com/rabbitmq/rabbitmq-common/commit/11bbda145e63989bf78323f72105850572b1ca83))
+* (c) updates for 2020 ([`a7b2465`](https://github.com/rabbitmq/rabbitmq-common/commit/a7b246598c29e122157051e95dfe803ddc89a814))
+* rabbit_nodes_common:make/1: support node parts that are not strings ([`a00588d`](https://github.com/rabbitmq/rabbitmq-common/commit/a00588d29e75600ddc71edbe0f5c6bae9aad1cde))
 * Merge pull request #363 from rabbitmq/lrb-fix-color-formatting ([`ae8237d`](https://github.com/rabbitmq/rabbitmq-common/commit/ae8237d3a5e7f920db9577fc501877d7844bc311))
 * Use a better colour for all debug logs ([`fcbadfb`](https://github.com/rabbitmq/rabbitmq-common/commit/fcbadfb54e5b9793d880550e41918887b69f7922))
 * Keep test_rabbitmq_config_with_tls in sync with the default one ([`1160f9f`](https://github.com/rabbitmq/rabbitmq-common/commit/1160f9fa79f8fe24ddacab14f3c5258f4c1379f6))
@@ -275,6 +306,14 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Make the list of discovered nodes unique before using it ([`a83d700c0`](https://github.com/rabbitmq/rabbitmq-server/commit/a83d700c0a65a3896cab07184d14ac1089ea388d))
+* Make sure peer discovery module is loaded before initialisation ([`7ef5eef85`](https://github.com/rabbitmq/rabbitmq-server/commit/7ef5eef850a78274632b73a79365a059effcd4e4))
+* Make default peer discovery retry settings consistent ([`66204ef50`](https://github.com/rabbitmq/rabbitmq-server/commit/66204ef508396c9216d2bbc87fe99df1ed37633c))
+* Retry on [some] peer discovery failures ([`30e0b84bd`](https://github.com/rabbitmq/rabbitmq-server/commit/30e0b84bd5d9c9059fefdbb38b1dd07cf1f646bf))
+* Classic config peer discovery: conditionally support registration ([`0d93ebcec`](https://github.com/rabbitmq/rabbitmq-server/commit/0d93ebceccd040e79e5b1a5be5bc2c2fbb001a58))
+* rabbit_nodes: introduce make/2 for convenience ([`c1f107b00`](https://github.com/rabbitmq/rabbitmq-server/commit/c1f107b00e8c396ba6b2c21559c4373f96ed66b0))
+* Integration tess for classic config peer discovery backend ([`d430525a9`](https://github.com/rabbitmq/rabbitmq-server/commit/d430525a9320df3c76b15cf0d4f1c646bcd38d19))
+* Log it when schema tables were successfully synced ([`a5378aa8d`](https://github.com/rabbitmq/rabbitmq-server/commit/a5378aa8dcea5b1879af206b07dcc493fa9e17aa))
 * Compiles from scratch ([`c6d2e98a1`](https://github.com/rabbitmq/rabbitmq-server/commit/c6d2e98a195013df72d288580d7ca800f16529c3))
 * Add a test case that imports definitions on boot ([`e94292c68`](https://github.com/rabbitmq/rabbitmq-server/commit/e94292c68f298a6e9fbc7ca88ad2864374c6f21a))
 * Make sure definition import work pool is started before actual import boot step ([`bdf4e1602`](https://github.com/rabbitmq/rabbitmq-server/commit/bdf4e16029e22c2ccbe586a26d70a5a5037b4095))
@@ -318,6 +357,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #120 from rabbitmq/ldap-gsuite-171933299 ([`57a88cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/57a88cd516865aa4583895ba1f9921f442672acc))
 * Update erlang.mk ([`9377b5f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9377b5f53532c080caea3dceeb2cffa6af8fff52))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
@@ -392,6 +432,8 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Cuttlefish schema: comment edits ([`9b6c743`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b6c743529142948d0824bb97e228b808e71c4ed))
+* Merge pull request #146 from gor181/stomp-default-nack-requeue ([`2ad91fb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2ad91fb596dba998a609ced36d507a2d3c974c7a))
 * Update erlang.mk ([`b4b622f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b4b622f63a98098c415d3313bfe42ae3d4ca2f83))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
