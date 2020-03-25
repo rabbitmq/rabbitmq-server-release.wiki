@@ -4,6 +4,24 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Avoid the dependency on rabbit_ct_helpers in worker_pool_SUITE ([`268c8e9`](https://github.com/rabbitmq/rabbitmq-common/commit/268c8e9bac3f6346e6e385b84cf958f420d41817))
+* Add rabbitmq_ct_helpers to test dependencies ([`fe1e7bc`](https://github.com/rabbitmq/rabbitmq-common/commit/fe1e7bcb4a23a8ed983a2abcfec7ee21b5ad7719))
+* Move over worker_pool_SUITE from rabbitmq-server ([`36c9fbe`](https://github.com/rabbitmq/rabbitmq-common/commit/36c9fbe59af6d6cce67fc430b333c44f30cc4c40))
+* use is_process_alive for a cleaner test ([`6504e7d`](https://github.com/rabbitmq/rabbitmq-common/commit/6504e7dd2a77ee069b8020925d37422b9e6737f5))
+* Add worker_pool:dispatch_sync funtion ([`150f8b5`](https://github.com/rabbitmq/rabbitmq-common/commit/150f8b52089e4a8d30a3727dbe59019325adc3e6))
+* rabbitmq-run.mk: Remove uses of $RABBITMQ_SCHEMA_DIR ([`aef0bbc`](https://github.com/rabbitmq/rabbitmq-common/commit/aef0bbc09acdd19df7670eb2276b3a8322812110))
+* Default TAR to tar, use gtar on FreeBSD & Darwin ([`0cddfa0`](https://github.com/rabbitmq/rabbitmq-common/commit/0cddfa01c17bbf6a153483ea3e6a9a89a8031d42))
+* rabbitmq-tools.mk: Exclude nodes' `mnesia` directory form archive ([`15f989b`](https://github.com/rabbitmq/rabbitmq-common/commit/15f989b8700288527bf82232b83e573c880a11e7))
+* rabbitmq-tools.mk: Add compress-ct-logs target ([`f393408`](https://github.com/rabbitmq/rabbitmq-common/commit/f393408a9755db4a1317013682410be1d4e8126c))
+* rabbitmq-run.mk: Build RabbitMQ once when using start-{brokers,cluster} ([`2abdbf7`](https://github.com/rabbitmq/rabbitmq-common/commit/2abdbf76f07f94c4f752f364db26875138b0b602))
+* rabbitmq-run.mk: Use := instead of ?= in target-specific var. assignment ([`983f11c`](https://github.com/rabbitmq/rabbitmq-common/commit/983f11c25752ba4803fe1927e1d059cf4f2693a6))
+* rabbitmq-run.mk: Re-use $(comma) from Erlang.mk ([`0a90d9d`](https://github.com/rabbitmq/rabbitmq-common/commit/0a90d9d067e8dfbc0f210e97f6e0c16d96c862cf))
+* Fix leading tabs ([`ca7a4dd`](https://github.com/rabbitmq/rabbitmq-common/commit/ca7a4dd803087a45b7f2d69554697e6901cffab1))
+* (c) updates for 2020 ([`4b368e6`](https://github.com/rabbitmq/rabbitmq-common/commit/4b368e697722ac2f70fdc2af9661e7acacc0649e))
+* rabbit_nodes_common:make/1: support node parts that are not strings ([`613225b`](https://github.com/rabbitmq/rabbitmq-common/commit/613225b91ebbb5d37bc6f78b0a9bbeabb4b7ddb9))
+* Double-escape \ so that the config file is generated correctly ([`a216b3a`](https://github.com/rabbitmq/rabbitmq-common/commit/a216b3a06249defd70c7917f42dff0e8058ef771))
+* Use a better colour for all debug logs ([`4b8d1dc`](https://github.com/rabbitmq/rabbitmq-common/commit/4b8d1dc57cef55f995583823d56d210da04925a0))
+* Keep test_rabbitmq_config_with_tls in sync with the default one ([`c92c534`](https://github.com/rabbitmq/rabbitmq-common/commit/c92c5340273ffd774503cdf4f508438e88e33f7c))
 * Enable colourful debug logging by default ([`60422e6`](https://github.com/rabbitmq/rabbitmq-common/commit/60422e69dffdbf87fa59f4d75c1e8eaa2b90ea03))
 * Update copyright (year 2020) ([`379bbf7`](https://github.com/rabbitmq/rabbitmq-common/commit/379bbf7e7a6deafb88c49c8d0c200ae31d314e1c))
 * rabbitmq-run.mk: Set Ra's wal_sync_method to `sync` ([`bbe7aa7`](https://github.com/rabbitmq/rabbitmq-common/commit/bbe7aa7af4c7ddf3f6add419df7b656dab814c15))
@@ -74,6 +92,36 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Create SECURITY.md ([`41b2de3b6`](https://github.com/rabbitmq/rabbitmq-server/commit/41b2de3b6dd46cd6787e029ed501a93699fef143))
+* More logging around peer discovery backend initialisation ([`88c7bbcc4`](https://github.com/rabbitmq/rabbitmq-server/commit/88c7bbcc47f182faeb1b407d23792eb32ee7cab0))
+* product_info_SUITE: Try to grep several times ([`bbd30b0c4`](https://github.com/rabbitmq/rabbitmq-server/commit/bbd30b0c44ccd4dac86d1762e799afc1947f28ad))
+* Compile from scratch ([`260c0a0b6`](https://github.com/rabbitmq/rabbitmq-server/commit/260c0a0b6a61d8506b712c8b7580715e5bd99c63))
+* Wait for commits on test suite ([`fd6e0901b`](https://github.com/rabbitmq/rabbitmq-server/commit/fd6e0901bbb462a17d9d1e28b9b65cab00a0a265))
+* feature_flags_SUITE: Make sure `rabbit` is not recompiled ([`75f8cb8c6`](https://github.com/rabbitmq/rabbitmq-server/commit/75f8cb8c6f20ae59dd2417ebc136d269ff040884))
+* Move worker_pool_SUITE to rabbitmq-common ([`1e0e0ed8f`](https://github.com/rabbitmq/rabbitmq-server/commit/1e0e0ed8fb7e764b370585bb0e9268c37ede8c3d))
+* Fail vhost startup if index workers are queued unsuccessfully ([`5d32cc351`](https://github.com/rabbitmq/rabbitmq-server/commit/5d32cc351af0c291b6b84aef65ed6abf7694827c))
+* Improve worker_pool worker utilization ([`01270fd3c`](https://github.com/rabbitmq/rabbitmq-server/commit/01270fd3cdd381d14af7a1861e7f8b839a5d3130))
+* feature_flags_SUITE: Adapt `registry` test ([`194bc4c8b`](https://github.com/rabbitmq/rabbitmq-server/commit/194bc4c8b665c47a152f6b186a0c3579717c5cdc))
+* Make the list of discovered nodes unique before using it ([`2bef03c67`](https://github.com/rabbitmq/rabbitmq-server/commit/2bef03c67d5645b59a941d36a923b0e83fe4873c))
+* Make sure peer discovery module is loaded before initialisation ([`c998cc4b8`](https://github.com/rabbitmq/rabbitmq-server/commit/c998cc4b8ff7ea7430b14322f19dab3de5c13b1d))
+* rabbit_feature_flags: Wait for old registry to be purged ([`2bd71325c`](https://github.com/rabbitmq/rabbitmq-server/commit/2bd71325ce32b7ae31c2954f56e06da793a8a285))
+* rabbit_feature_flags: Add an API for testsuites to add their own feature flags ([`e9547d3ea`](https://github.com/rabbitmq/rabbitmq-server/commit/e9547d3eaf6f8fddbc1f8bebfe93eb0b3d804d3b))
+* Reduce memory usage during startup ([`bfdb74cbd`](https://github.com/rabbitmq/rabbitmq-server/commit/bfdb74cbd867d6e882c4e6fa434793b94c8d229f))
+* rabbit_fifo_SUITE mock log better ([`abc0b522d`](https://github.com/rabbitmq/rabbitmq-server/commit/abc0b522de83e36650e873d2065646dc1f4ae1d4))
+* Make default peer discovery retry settings consistent ([`17890d5b7`](https://github.com/rabbitmq/rabbitmq-server/commit/17890d5b7ad775485d7d5021a6dc430735321a4b))
+* Retry on [some] peer discovery failures ([`ffc477d45`](https://github.com/rabbitmq/rabbitmq-server/commit/ffc477d45d8611b1976d61ea466f037d03af1cdf))
+* Classic config peer discovery: conditionally support registration ([`8e3078880`](https://github.com/rabbitmq/rabbitmq-server/commit/8e307888054028ce5a6c37f457dd2634f0dd2968))
+* rabbit_nodes: introduce make/2 for convenience ([`8a4fa255d`](https://github.com/rabbitmq/rabbitmq-server/commit/8a4fa255ddef8e6e488c89dc1735d9a6d0243a9c))
+* Integration tess for classic config peer discovery backend ([`03c6635fd`](https://github.com/rabbitmq/rabbitmq-server/commit/03c6635fdfa8ec40fef8519e6f54107549fc33dc))
+* Log it when schema tables were successfully synced ([`7f71aecad`](https://github.com/rabbitmq/rabbitmq-server/commit/7f71aecadf8cff5076e08273e7bcc79164ee89fc))
+* Log full GC sweep as debug, not info ([`f446bd26a`](https://github.com/rabbitmq/rabbitmq-server/commit/f446bd26a4f9918e23310d1afc22a4175aff5993))
+* Add a test case that imports definitions on boot ([`141f6bfc2`](https://github.com/rabbitmq/rabbitmq-server/commit/141f6bfc2ba058b5e57f93dc08a2d5a0595a3f1e))
+* rabbit_fifo: force gc when queue is empty ([`fa502138b`](https://github.com/rabbitmq/rabbitmq-server/commit/fa502138b974933d6bbb7b70d1fee76f9cb0debf))
+* Make sure definition import work pool is started before actual import boot step ([`c503d57e8`](https://github.com/rabbitmq/rabbitmq-server/commit/c503d57e884dd440aa6b830bb9835be4dd2d8f69))
+* Revert "Use default work pool for definition import" ([`4e970134a`](https://github.com/rabbitmq/rabbitmq-server/commit/4e970134a55f5ccb2ab4726f62524f3313a3f190))
+* Add a comment to remind us to discuss IMPORT_WORK_POOL ([`21a63b205`](https://github.com/rabbitmq/rabbitmq-server/commit/21a63b205196b5ba9ab874d9488e6414f9ff6342))
+* Log if definitions are imported sequentially vs concurrently ([`b9d672c4f`](https://github.com/rabbitmq/rabbitmq-server/commit/b9d672c4fa07ef8645547db091bc4d3752109637))
+* Use default work pool for definition import ([`1a60b43aa`](https://github.com/rabbitmq/rabbitmq-server/commit/1a60b43aa99bb8d97fe29a3c5266ede7678fe26e))
 * Merge pull request #2273 from luos/fix_crashed_queues_on_startup ([`f8d47976d`](https://github.com/rabbitmq/rabbitmq-server/commit/f8d47976d999e8816dacf981f86b71f387dc18fc))
 * Update copyright (year 2020) ([`2d7ce9961`](https://github.com/rabbitmq/rabbitmq-server/commit/2d7ce9961237de7f5ab67375ec99da9299d39a3a))
 * Remove unused old `check_xref` and `quickcheck` scripts ([`050f77ccf`](https://github.com/rabbitmq/rabbitmq-server/commit/050f77ccf558c9352adac242221fd9a621e35982))
@@ -447,6 +495,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Explain ([`118fc9b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/118fc9b34eacfe1794c7cc658b3794965bc2bb59))
+* Setting idle_timeout to 0 will request a connection for every operation ([`556f331`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/556f3319fae9a20bfbb9871796a08e0f36bf0d13))
+* Setting idle_timeout to 0 will request a connection for every operation ([`560293b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/560293becc2dc50445f50c1cf8e5969d0870a9fd))
 * Update copyright (year 2020) ([`f3c0fad`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f3c0fad23ea07789b7814d07c0b99ec836a2d62f))
 * Update copyright (year 2020) ([`e4670d8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e4670d8f427db67401668f00440c7610e95777f5))
 * Update rabbitmq-components.mk ([`798a3dd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/798a3dd7c0724fa80b9a5d55ea17892b76be43a3))
@@ -714,6 +765,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Cuttlefish schema: comment edits ([`f4d5f14`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f4d5f144448db356dd29f133414087221c1d488a))
+* Avoid using application:get_env on hot code path ([`f759b7f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f759b7fdf2d275be4414025bc18fea4e5c82c3ac))
+* Allow controlling nack requeue on plugin level ([`5b02b7d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5b02b7dcce5cdbb784613a5fd4fb3acc0632f361))
 * Update copyright (year 2020) ([`4ff9b9b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4ff9b9b95b2d671629942eaf9d74d8bcdf272570))
 * Update rabbitmq-components.mk ([`997aa36`](https://github.com/rabbitmq/rabbitmq-stomp/commit/997aa36bac0d59f2ebc2aea2ea3b5020a8f1e6c5))
 * Update erlang.mk ([`bccdfe0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bccdfe073c7db9aef690cefeac52e20de0e1ee35))
@@ -1130,6 +1184,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* More debug logging ([`182e57d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/182e57dfd23392f34675c47afebc8ec0c6badaca))
 * Update copyright (year 2020) ([`9567b22`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9567b22a2872859a459a2590c2d32657727675c3))
 * Update rabbitmq-components.mk ([`608fd17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/608fd17b1434fadc14689fbff8410b97a26b1725))
 * Update erlang.mk ([`9ca0b73`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9ca0b73d02d58c5bf7f7553a02b23b238fec21ea))
@@ -1335,6 +1390,24 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Avoid the dependency on rabbit_ct_helpers in worker_pool_SUITE ([`268c8e9`](https://github.com/rabbitmq/rabbitmq-common/commit/268c8e9bac3f6346e6e385b84cf958f420d41817))
+* Add rabbitmq_ct_helpers to test dependencies ([`fe1e7bc`](https://github.com/rabbitmq/rabbitmq-common/commit/fe1e7bcb4a23a8ed983a2abcfec7ee21b5ad7719))
+* Move over worker_pool_SUITE from rabbitmq-server ([`36c9fbe`](https://github.com/rabbitmq/rabbitmq-common/commit/36c9fbe59af6d6cce67fc430b333c44f30cc4c40))
+* use is_process_alive for a cleaner test ([`6504e7d`](https://github.com/rabbitmq/rabbitmq-common/commit/6504e7dd2a77ee069b8020925d37422b9e6737f5))
+* Add worker_pool:dispatch_sync funtion ([`150f8b5`](https://github.com/rabbitmq/rabbitmq-common/commit/150f8b52089e4a8d30a3727dbe59019325adc3e6))
+* rabbitmq-run.mk: Remove uses of $RABBITMQ_SCHEMA_DIR ([`aef0bbc`](https://github.com/rabbitmq/rabbitmq-common/commit/aef0bbc09acdd19df7670eb2276b3a8322812110))
+* Default TAR to tar, use gtar on FreeBSD & Darwin ([`0cddfa0`](https://github.com/rabbitmq/rabbitmq-common/commit/0cddfa01c17bbf6a153483ea3e6a9a89a8031d42))
+* rabbitmq-tools.mk: Exclude nodes' `mnesia` directory form archive ([`15f989b`](https://github.com/rabbitmq/rabbitmq-common/commit/15f989b8700288527bf82232b83e573c880a11e7))
+* rabbitmq-tools.mk: Add compress-ct-logs target ([`f393408`](https://github.com/rabbitmq/rabbitmq-common/commit/f393408a9755db4a1317013682410be1d4e8126c))
+* rabbitmq-run.mk: Build RabbitMQ once when using start-{brokers,cluster} ([`2abdbf7`](https://github.com/rabbitmq/rabbitmq-common/commit/2abdbf76f07f94c4f752f364db26875138b0b602))
+* rabbitmq-run.mk: Use := instead of ?= in target-specific var. assignment ([`983f11c`](https://github.com/rabbitmq/rabbitmq-common/commit/983f11c25752ba4803fe1927e1d059cf4f2693a6))
+* rabbitmq-run.mk: Re-use $(comma) from Erlang.mk ([`0a90d9d`](https://github.com/rabbitmq/rabbitmq-common/commit/0a90d9d067e8dfbc0f210e97f6e0c16d96c862cf))
+* Fix leading tabs ([`ca7a4dd`](https://github.com/rabbitmq/rabbitmq-common/commit/ca7a4dd803087a45b7f2d69554697e6901cffab1))
+* (c) updates for 2020 ([`4b368e6`](https://github.com/rabbitmq/rabbitmq-common/commit/4b368e697722ac2f70fdc2af9661e7acacc0649e))
+* rabbit_nodes_common:make/1: support node parts that are not strings ([`613225b`](https://github.com/rabbitmq/rabbitmq-common/commit/613225b91ebbb5d37bc6f78b0a9bbeabb4b7ddb9))
+* Double-escape \ so that the config file is generated correctly ([`a216b3a`](https://github.com/rabbitmq/rabbitmq-common/commit/a216b3a06249defd70c7917f42dff0e8058ef771))
+* Use a better colour for all debug logs ([`4b8d1dc`](https://github.com/rabbitmq/rabbitmq-common/commit/4b8d1dc57cef55f995583823d56d210da04925a0))
+* Keep test_rabbitmq_config_with_tls in sync with the default one ([`c92c534`](https://github.com/rabbitmq/rabbitmq-common/commit/c92c5340273ffd774503cdf4f508438e88e33f7c))
 * Enable colourful debug logging by default ([`60422e6`](https://github.com/rabbitmq/rabbitmq-common/commit/60422e69dffdbf87fa59f4d75c1e8eaa2b90ea03))
 * Update copyright (year 2020) ([`379bbf7`](https://github.com/rabbitmq/rabbitmq-common/commit/379bbf7e7a6deafb88c49c8d0c200ae31d314e1c))
 * rabbitmq-run.mk: Set Ra's wal_sync_method to `sync` ([`bbe7aa7`](https://github.com/rabbitmq/rabbitmq-common/commit/bbe7aa7af4c7ddf3f6add419df7b656dab814c15))
@@ -1640,6 +1713,36 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Create SECURITY.md ([`41b2de3b6`](https://github.com/rabbitmq/rabbitmq-server/commit/41b2de3b6dd46cd6787e029ed501a93699fef143))
+* More logging around peer discovery backend initialisation ([`88c7bbcc4`](https://github.com/rabbitmq/rabbitmq-server/commit/88c7bbcc47f182faeb1b407d23792eb32ee7cab0))
+* product_info_SUITE: Try to grep several times ([`bbd30b0c4`](https://github.com/rabbitmq/rabbitmq-server/commit/bbd30b0c44ccd4dac86d1762e799afc1947f28ad))
+* Compile from scratch ([`260c0a0b6`](https://github.com/rabbitmq/rabbitmq-server/commit/260c0a0b6a61d8506b712c8b7580715e5bd99c63))
+* Wait for commits on test suite ([`fd6e0901b`](https://github.com/rabbitmq/rabbitmq-server/commit/fd6e0901bbb462a17d9d1e28b9b65cab00a0a265))
+* feature_flags_SUITE: Make sure `rabbit` is not recompiled ([`75f8cb8c6`](https://github.com/rabbitmq/rabbitmq-server/commit/75f8cb8c6f20ae59dd2417ebc136d269ff040884))
+* Move worker_pool_SUITE to rabbitmq-common ([`1e0e0ed8f`](https://github.com/rabbitmq/rabbitmq-server/commit/1e0e0ed8fb7e764b370585bb0e9268c37ede8c3d))
+* Fail vhost startup if index workers are queued unsuccessfully ([`5d32cc351`](https://github.com/rabbitmq/rabbitmq-server/commit/5d32cc351af0c291b6b84aef65ed6abf7694827c))
+* Improve worker_pool worker utilization ([`01270fd3c`](https://github.com/rabbitmq/rabbitmq-server/commit/01270fd3cdd381d14af7a1861e7f8b839a5d3130))
+* feature_flags_SUITE: Adapt `registry` test ([`194bc4c8b`](https://github.com/rabbitmq/rabbitmq-server/commit/194bc4c8b665c47a152f6b186a0c3579717c5cdc))
+* Make the list of discovered nodes unique before using it ([`2bef03c67`](https://github.com/rabbitmq/rabbitmq-server/commit/2bef03c67d5645b59a941d36a923b0e83fe4873c))
+* Make sure peer discovery module is loaded before initialisation ([`c998cc4b8`](https://github.com/rabbitmq/rabbitmq-server/commit/c998cc4b8ff7ea7430b14322f19dab3de5c13b1d))
+* rabbit_feature_flags: Wait for old registry to be purged ([`2bd71325c`](https://github.com/rabbitmq/rabbitmq-server/commit/2bd71325ce32b7ae31c2954f56e06da793a8a285))
+* rabbit_feature_flags: Add an API for testsuites to add their own feature flags ([`e9547d3ea`](https://github.com/rabbitmq/rabbitmq-server/commit/e9547d3eaf6f8fddbc1f8bebfe93eb0b3d804d3b))
+* Reduce memory usage during startup ([`bfdb74cbd`](https://github.com/rabbitmq/rabbitmq-server/commit/bfdb74cbd867d6e882c4e6fa434793b94c8d229f))
+* rabbit_fifo_SUITE mock log better ([`abc0b522d`](https://github.com/rabbitmq/rabbitmq-server/commit/abc0b522de83e36650e873d2065646dc1f4ae1d4))
+* Make default peer discovery retry settings consistent ([`17890d5b7`](https://github.com/rabbitmq/rabbitmq-server/commit/17890d5b7ad775485d7d5021a6dc430735321a4b))
+* Retry on [some] peer discovery failures ([`ffc477d45`](https://github.com/rabbitmq/rabbitmq-server/commit/ffc477d45d8611b1976d61ea466f037d03af1cdf))
+* Classic config peer discovery: conditionally support registration ([`8e3078880`](https://github.com/rabbitmq/rabbitmq-server/commit/8e307888054028ce5a6c37f457dd2634f0dd2968))
+* rabbit_nodes: introduce make/2 for convenience ([`8a4fa255d`](https://github.com/rabbitmq/rabbitmq-server/commit/8a4fa255ddef8e6e488c89dc1735d9a6d0243a9c))
+* Integration tess for classic config peer discovery backend ([`03c6635fd`](https://github.com/rabbitmq/rabbitmq-server/commit/03c6635fdfa8ec40fef8519e6f54107549fc33dc))
+* Log it when schema tables were successfully synced ([`7f71aecad`](https://github.com/rabbitmq/rabbitmq-server/commit/7f71aecadf8cff5076e08273e7bcc79164ee89fc))
+* Log full GC sweep as debug, not info ([`f446bd26a`](https://github.com/rabbitmq/rabbitmq-server/commit/f446bd26a4f9918e23310d1afc22a4175aff5993))
+* Add a test case that imports definitions on boot ([`141f6bfc2`](https://github.com/rabbitmq/rabbitmq-server/commit/141f6bfc2ba058b5e57f93dc08a2d5a0595a3f1e))
+* rabbit_fifo: force gc when queue is empty ([`fa502138b`](https://github.com/rabbitmq/rabbitmq-server/commit/fa502138b974933d6bbb7b70d1fee76f9cb0debf))
+* Make sure definition import work pool is started before actual import boot step ([`c503d57e8`](https://github.com/rabbitmq/rabbitmq-server/commit/c503d57e884dd440aa6b830bb9835be4dd2d8f69))
+* Revert "Use default work pool for definition import" ([`4e970134a`](https://github.com/rabbitmq/rabbitmq-server/commit/4e970134a55f5ccb2ab4726f62524f3313a3f190))
+* Add a comment to remind us to discuss IMPORT_WORK_POOL ([`21a63b205`](https://github.com/rabbitmq/rabbitmq-server/commit/21a63b205196b5ba9ab874d9488e6414f9ff6342))
+* Log if definitions are imported sequentially vs concurrently ([`b9d672c4f`](https://github.com/rabbitmq/rabbitmq-server/commit/b9d672c4fa07ef8645547db091bc4d3752109637))
+* Use default work pool for definition import ([`1a60b43aa`](https://github.com/rabbitmq/rabbitmq-server/commit/1a60b43aa99bb8d97fe29a3c5266ede7678fe26e))
 * Merge pull request #2273 from luos/fix_crashed_queues_on_startup ([`f8d47976d`](https://github.com/rabbitmq/rabbitmq-server/commit/f8d47976d999e8816dacf981f86b71f387dc18fc))
 * Update copyright (year 2020) ([`2d7ce9961`](https://github.com/rabbitmq/rabbitmq-server/commit/2d7ce9961237de7f5ab67375ec99da9299d39a3a))
 * Remove unused old `check_xref` and `quickcheck` scripts ([`050f77ccf`](https://github.com/rabbitmq/rabbitmq-server/commit/050f77ccf558c9352adac242221fd9a621e35982))
@@ -3227,6 +3330,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Explain ([`118fc9b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/118fc9b34eacfe1794c7cc658b3794965bc2bb59))
+* Setting idle_timeout to 0 will request a connection for every operation ([`556f331`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/556f3319fae9a20bfbb9871796a08e0f36bf0d13))
+* Setting idle_timeout to 0 will request a connection for every operation ([`560293b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/560293becc2dc50445f50c1cf8e5969d0870a9fd))
 * Update copyright (year 2020) ([`f3c0fad`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f3c0fad23ea07789b7814d07c0b99ec836a2d62f))
 * Update copyright (year 2020) ([`e4670d8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e4670d8f427db67401668f00440c7610e95777f5))
 * Update rabbitmq-components.mk ([`798a3dd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/798a3dd7c0724fa80b9a5d55ea17892b76be43a3))
@@ -4271,6 +4377,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Cuttlefish schema: comment edits ([`f4d5f14`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f4d5f144448db356dd29f133414087221c1d488a))
+* Avoid using application:get_env on hot code path ([`f759b7f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f759b7fdf2d275be4414025bc18fea4e5c82c3ac))
+* Allow controlling nack requeue on plugin level ([`5b02b7d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5b02b7dcce5cdbb784613a5fd4fb3acc0632f361))
 * Update copyright (year 2020) ([`4ff9b9b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4ff9b9b95b2d671629942eaf9d74d8bcdf272570))
 * Update rabbitmq-components.mk ([`997aa36`](https://github.com/rabbitmq/rabbitmq-stomp/commit/997aa36bac0d59f2ebc2aea2ea3b5020a8f1e6c5))
 * Update erlang.mk ([`bccdfe0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bccdfe073c7db9aef690cefeac52e20de0e1ee35))
@@ -5849,6 +5958,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* More debug logging ([`182e57d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/182e57dfd23392f34675c47afebc8ec0c6badaca))
 * Update copyright (year 2020) ([`9567b22`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9567b22a2872859a459a2590c2d32657727675c3))
 * Update rabbitmq-components.mk ([`608fd17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/608fd17b1434fadc14689fbff8410b97a26b1725))
 * Update erlang.mk ([`9ca0b73`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9ca0b73d02d58c5bf7f7553a02b23b238fec21ea))
