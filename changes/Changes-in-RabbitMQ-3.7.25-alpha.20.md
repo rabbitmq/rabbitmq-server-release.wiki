@@ -15,6 +15,10 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* feature_flags_SUITE: Make sure `rabbit` is not recompiled ([`a28432706`](https://github.com/rabbitmq/rabbitmq-server/commit/a2843270632f1982da305cc01dfd467ff0f80bc7))
+* feature_flags_SUITE: Adapt `registry` test ([`fde30a0aa`](https://github.com/rabbitmq/rabbitmq-server/commit/fde30a0aaf78f1c52bdc1bf94592b8238b094f05))
+* rabbit_feature_flags: Wait for old registry to be purged ([`fc0c2a135`](https://github.com/rabbitmq/rabbitmq-server/commit/fc0c2a1354e95f67b430877a4b4cb7b5c29646aa))
+* rabbit_feature_flags: Add an API for testsuites to add their own feature flags ([`fca7492bb`](https://github.com/rabbitmq/rabbitmq-server/commit/fca7492bbe86ac7e3ec38f178d62f24bdb675870))
 * Merge pull request #2273 from luos/fix_crashed_queues_on_startup ([`44e854d34`](https://github.com/rabbitmq/rabbitmq-server/commit/44e854d34ee62bd36347929ebf1b3478ea5921a2))
 * rabbit_feature_flags: Use the new try Class:Reason:Stacktrace syntax ([`86b67a155`](https://github.com/rabbitmq/rabbitmq-server/commit/86b67a1551a3b2f0261a3b7d920cbf5ef2118724))
 * Revert "OTP 21 compatibility" ([`e268c2dab`](https://github.com/rabbitmq/rabbitmq-server/commit/e268c2daba6885aaddac04e757a37d4fe11ac0a7))
@@ -160,6 +164,8 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Cuttlefish schema: comment edits ([`1a3dc9c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1a3dc9ca7d816ffcb24a2ff31da9be13e74d7e50))
+* Merge pull request #146 from gor181/stomp-default-nack-requeue ([`b4501fd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b4501fd93fb49fb077475c3604be2e5bb696a8df))
 * Travis CI: Update config from rabbitmq-common ([`9a8ed9a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9a8ed9a0eff080557038b8614b1f59ad3cadc9bf))
 * Travis CI: Update config from rabbitmq-common ([`89c5759`](https://github.com/rabbitmq/rabbitmq-stomp/commit/89c57590c6948ff3a67f322ccf0614cb84ef57ed))
 
@@ -323,6 +329,10 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* feature_flags_SUITE: Make sure `rabbit` is not recompiled ([`a28432706`](https://github.com/rabbitmq/rabbitmq-server/commit/a2843270632f1982da305cc01dfd467ff0f80bc7))
+* feature_flags_SUITE: Adapt `registry` test ([`fde30a0aa`](https://github.com/rabbitmq/rabbitmq-server/commit/fde30a0aaf78f1c52bdc1bf94592b8238b094f05))
+* rabbit_feature_flags: Wait for old registry to be purged ([`fc0c2a135`](https://github.com/rabbitmq/rabbitmq-server/commit/fc0c2a1354e95f67b430877a4b4cb7b5c29646aa))
+* rabbit_feature_flags: Add an API for testsuites to add their own feature flags ([`fca7492bb`](https://github.com/rabbitmq/rabbitmq-server/commit/fca7492bbe86ac7e3ec38f178d62f24bdb675870))
 * Merge pull request #2273 from luos/fix_crashed_queues_on_startup ([`44e854d34`](https://github.com/rabbitmq/rabbitmq-server/commit/44e854d34ee62bd36347929ebf1b3478ea5921a2))
 * rabbit_feature_flags: Use the new try Class:Reason:Stacktrace syntax ([`86b67a155`](https://github.com/rabbitmq/rabbitmq-server/commit/86b67a1551a3b2f0261a3b7d920cbf5ef2118724))
 * Revert "OTP 21 compatibility" ([`e268c2dab`](https://github.com/rabbitmq/rabbitmq-server/commit/e268c2daba6885aaddac04e757a37d4fe11ac0a7))
@@ -468,6 +478,8 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Cuttlefish schema: comment edits ([`1a3dc9c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1a3dc9ca7d816ffcb24a2ff31da9be13e74d7e50))
+* Merge pull request #146 from gor181/stomp-default-nack-requeue ([`b4501fd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b4501fd93fb49fb077475c3604be2e5bb696a8df))
 * Travis CI: Update config from rabbitmq-common ([`9a8ed9a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9a8ed9a0eff080557038b8614b1f59ad3cadc9bf))
 * Travis CI: Update config from rabbitmq-common ([`89c5759`](https://github.com/rabbitmq/rabbitmq-stomp/commit/89c57590c6948ff3a67f322ccf0614cb84ef57ed))
 
