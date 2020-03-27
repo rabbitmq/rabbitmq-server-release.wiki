@@ -495,6 +495,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`b863754`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b8637547c99e7d8ebf68dc143934ac4b6033ced5))
+* system_SUITE: Setup slapd(8) at the beginning of the testsuite ([`305b0f7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/305b0f71cd8745c3932dc49ca1f0e90a6f2995ff))
+* example/README.md: Record the source of those LDIF files ([`a3b71a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3b71a3fe708c8bb8f26c1acd5455be5a3b577be))
+* rabbit_ldap_seed: Remove trailing whitespace ([`89bd619`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/89bd619dfcedabcbbb967207917e3c6a0d8510ea))
 * Explain ([`118fc9b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/118fc9b34eacfe1794c7cc658b3794965bc2bb59))
 * Setting idle_timeout to 0 will request a connection for every operation ([`556f331`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/556f3319fae9a20bfbb9871796a08e0f36bf0d13))
 * Setting idle_timeout to 0 will request a connection for every operation ([`560293b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/560293becc2dc50445f50c1cf8e5969d0870a9fd))
@@ -603,6 +607,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* exchange_SUITE: Wait for federation on the correct node ([`f8d6e12`](https://github.com/rabbitmq/rabbitmq-federation/commit/f8d6e122ae3c42783138ff16b9b1d71891ce95fc))
+* exchange_SUITE: Bump a few more timeouts ([`ba396fe`](https://github.com/rabbitmq/rabbitmq-federation/commit/ba396fe4f7962809820e552491131396254d1c3d))
+* exchange_SUITE: Throw an exception if wait_for_federation() times out ([`df24b9d`](https://github.com/rabbitmq/rabbitmq-federation/commit/df24b9d0e266676d5f02a062d24f2ce39f7ea91a))
 * Update copyright (year 2020) ([`4443763`](https://github.com/rabbitmq/rabbitmq-federation/commit/44437632a9fc8b1683233470c5ba5c69d565b43a))
 * Update rabbitmq-components.mk ([`05fe578`](https://github.com/rabbitmq/rabbitmq-federation/commit/05fe57806d9efcbd218e83b718058729d562fc11))
 * Update erlang.mk ([`158cbfa`](https://github.com/rabbitmq/rabbitmq-federation/commit/158cbfaa7ba110ebd4c1d2178447a46afac6c5c2))
@@ -3330,6 +3337,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Travis CI: Update config from rabbitmq-common ([`b863754`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b8637547c99e7d8ebf68dc143934ac4b6033ced5))
+* system_SUITE: Setup slapd(8) at the beginning of the testsuite ([`305b0f7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/305b0f71cd8745c3932dc49ca1f0e90a6f2995ff))
+* example/README.md: Record the source of those LDIF files ([`a3b71a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3b71a3fe708c8bb8f26c1acd5455be5a3b577be))
+* rabbit_ldap_seed: Remove trailing whitespace ([`89bd619`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/89bd619dfcedabcbbb967207917e3c6a0d8510ea))
 * Explain ([`118fc9b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/118fc9b34eacfe1794c7cc658b3794965bc2bb59))
 * Setting idle_timeout to 0 will request a connection for every operation ([`556f331`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/556f3319fae9a20bfbb9871796a08e0f36bf0d13))
 * Setting idle_timeout to 0 will request a connection for every operation ([`560293b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/560293becc2dc50445f50c1cf8e5969d0870a9fd))
@@ -3710,6 +3721,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* exchange_SUITE: Wait for federation on the correct node ([`f8d6e12`](https://github.com/rabbitmq/rabbitmq-federation/commit/f8d6e122ae3c42783138ff16b9b1d71891ce95fc))
+* exchange_SUITE: Bump a few more timeouts ([`ba396fe`](https://github.com/rabbitmq/rabbitmq-federation/commit/ba396fe4f7962809820e552491131396254d1c3d))
+* exchange_SUITE: Throw an exception if wait_for_federation() times out ([`df24b9d`](https://github.com/rabbitmq/rabbitmq-federation/commit/df24b9d0e266676d5f02a062d24f2ce39f7ea91a))
 * Update copyright (year 2020) ([`4443763`](https://github.com/rabbitmq/rabbitmq-federation/commit/44437632a9fc8b1683233470c5ba5c69d565b43a))
 * Update rabbitmq-components.mk ([`05fe578`](https://github.com/rabbitmq/rabbitmq-federation/commit/05fe57806d9efcbd218e83b718058729d562fc11))
 * Update erlang.mk ([`158cbfa`](https://github.com/rabbitmq/rabbitmq-federation/commit/158cbfaa7ba110ebd4c1d2178447a46afac6c5c2))
