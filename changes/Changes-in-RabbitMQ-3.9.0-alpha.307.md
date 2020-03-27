@@ -607,6 +607,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* exchange_SUITE: Improve wait condition in `binding_recovery` ([`b050018`](https://github.com/rabbitmq/rabbitmq-federation/commit/b050018f005333b73eb15c979744f16b9c59ac52))
 * exchange_SUITE: Wait for federation on the correct node ([`f8d6e12`](https://github.com/rabbitmq/rabbitmq-federation/commit/f8d6e122ae3c42783138ff16b9b1d71891ce95fc))
 * exchange_SUITE: Bump a few more timeouts ([`ba396fe`](https://github.com/rabbitmq/rabbitmq-federation/commit/ba396fe4f7962809820e552491131396254d1c3d))
 * exchange_SUITE: Throw an exception if wait_for_federation() times out ([`df24b9d`](https://github.com/rabbitmq/rabbitmq-federation/commit/df24b9d0e266676d5f02a062d24f2ce39f7ea91a))
@@ -3721,6 +3722,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* exchange_SUITE: Improve wait condition in `binding_recovery` ([`b050018`](https://github.com/rabbitmq/rabbitmq-federation/commit/b050018f005333b73eb15c979744f16b9c59ac52))
 * exchange_SUITE: Wait for federation on the correct node ([`f8d6e12`](https://github.com/rabbitmq/rabbitmq-federation/commit/f8d6e122ae3c42783138ff16b9b1d71891ce95fc))
 * exchange_SUITE: Bump a few more timeouts ([`ba396fe`](https://github.com/rabbitmq/rabbitmq-federation/commit/ba396fe4f7962809820e552491131396254d1c3d))
 * exchange_SUITE: Throw an exception if wait_for_federation() times out ([`df24b9d`](https://github.com/rabbitmq/rabbitmq-federation/commit/df24b9d0e266676d5f02a062d24f2ce39f7ea91a))
