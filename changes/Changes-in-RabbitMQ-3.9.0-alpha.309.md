@@ -1358,6 +1358,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Travis CI: Restore correct configuration ([`f9add37`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f9add37c60d64d175d3102e6df927571c19ecafc))
 * Bump OTP to 22.3 for Docker image ([`d4f20ff`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d4f20ff1d2a7c8b699a8c714f9a9aab6dd9d2d7c))
 * Use `J` tar flag for extracting `.tar.xz` ([`5be133f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5be133f49eb60c2576571afd7aeaed36be866f86))
 * Use Python 3 explicitly in Dockerfile for rabbitmqadmin ([`1695862`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1695862c640669909d44bb781b3c5855b565b802))
@@ -6480,6 +6481,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Travis CI: Restore correct configuration ([`f9add37`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f9add37c60d64d175d3102e6df927571c19ecafc))
 * Bump OTP to 22.3 for Docker image ([`d4f20ff`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d4f20ff1d2a7c8b699a8c714f9a9aab6dd9d2d7c))
 * Use `J` tar flag for extracting `.tar.xz` ([`5be133f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5be133f49eb60c2576571afd7aeaed36be866f86))
 * Use Python 3 explicitly in Dockerfile for rabbitmqadmin ([`1695862`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1695862c640669909d44bb781b3c5855b565b802))
