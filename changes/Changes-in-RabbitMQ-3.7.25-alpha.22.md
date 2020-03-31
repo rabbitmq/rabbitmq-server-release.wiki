@@ -80,6 +80,10 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Travis CI: Update config from rabbitmq-common ([`7e64787`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7e647873c138bd166f4a4342f2c17fb652341529))
+* system_SUITE: Setup slapd(8) at the beginning of the testsuite ([`87b68e2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/87b68e29fd85459665581bc65c2b58f8e2115f79))
+* example/README.md: Record the source of those LDIF files ([`4aeb60a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4aeb60a46a546482630b9b978619b7ce141a130a))
+* rabbit_ldap_seed: Remove trailing whitespace ([`f36da5c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f36da5c3f7bcdec8b67c194da543b74c3554a778))
 * Travis CI: Update config from rabbitmq-common ([`6701548`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6701548f76810e6ec3d69d6111bdb5843d74056d))
 * Travis CI: Update config from rabbitmq-common ([`2a979d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2a979d29eb9eac405e1b3a451cbb054a6feae26d))
 * Travis CI: Refresh config patch ([`c1389d0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c1389d0c3eae135ee65090311db1258eeb0ccabb))
@@ -112,6 +116,16 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* README.md: Add Travis CI badge ([`317d161`](https://github.com/rabbitmq/rabbitmq-federation/commit/317d161205be0be362098900c5320b006c3bc2fe))
+* exchange_SUITE: Remove the `binding_recovery` testcase ([`366ab3f`](https://github.com/rabbitmq/rabbitmq-federation/commit/366ab3f6ecd0f9011064d378954252b2919575b2))
+* queue_SUITE: Wait for federation in `dynamic_plugin_stop_start` ([`9d8ebb6`](https://github.com/rabbitmq/rabbitmq-federation/commit/9d8ebb685bcaa260578d3611f48971f601d03ede))
+* exchange_SUITE: Bump wait in several testcases ([`8bfc4de`](https://github.com/rabbitmq/rabbitmq-federation/commit/8bfc4de2837b3ae5f8c9e08810426759778d727c))
+* exchange_SUITE: Add a wait condition in `dynamic_plugin_stop_start` ([`d2a674f`](https://github.com/rabbitmq/rabbitmq-federation/commit/d2a674f0ec9dba74c825f761b746b2a0b1e8370d))
+* exchange_SUITE: Review all wait conditions ([`1250600`](https://github.com/rabbitmq/rabbitmq-federation/commit/1250600bf699f9d4d8edbeab95ca0f1bf1b00800))
+* exchange_SUITE: Improve wait condition in `binding_recovery` ([`8e54ac3`](https://github.com/rabbitmq/rabbitmq-federation/commit/8e54ac3d67e4c6b0b27b3eda332b7eda18def3ff))
+* exchange_SUITE: Wait for federation on the correct node ([`153b017`](https://github.com/rabbitmq/rabbitmq-federation/commit/153b0177760fdcab983de1823897d51ff938ef56))
+* exchange_SUITE: Bump a few more timeouts ([`235891b`](https://github.com/rabbitmq/rabbitmq-federation/commit/235891b905d653dca17898336381ffdf050fff68))
+* exchange_SUITE: Throw an exception if wait_for_federation() times out ([`f855911`](https://github.com/rabbitmq/rabbitmq-federation/commit/f8559116fea9069641051312f48e259d4161dd1e))
 * Travis CI: Update config from rabbitmq-common ([`4b393e3`](https://github.com/rabbitmq/rabbitmq-federation/commit/4b393e3188e3e87c077b6b72b62a0aa27cd57641))
 * Travis CI: Update config from rabbitmq-common ([`5602b18`](https://github.com/rabbitmq/rabbitmq-federation/commit/5602b188ce510df5e140ee59f51c36eeac76d2bc))
 
@@ -305,6 +319,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Travis CI: Restore correct configuration (3.7.x) ([`9440a47`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9440a473a286a235e0ff3164d3d4649c014a5d1f))
 * Debian, RPM: Require Erlang 21.3 ([`596bae2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/596bae2dac3982788222bcbac4fb3db61594a859))
 * Travis CI: Update config from rabbitmq-common ([`a835fc9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a835fc9af0b111ec29401ef653ac8780957233f8))
 * Travis CI: Update config from rabbitmq-common ([`7705977`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7705977c87a9b50a2daef7144424b69e698f90e9))
@@ -394,6 +409,10 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Travis CI: Update config from rabbitmq-common ([`7e64787`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7e647873c138bd166f4a4342f2c17fb652341529))
+* system_SUITE: Setup slapd(8) at the beginning of the testsuite ([`87b68e2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/87b68e29fd85459665581bc65c2b58f8e2115f79))
+* example/README.md: Record the source of those LDIF files ([`4aeb60a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4aeb60a46a546482630b9b978619b7ce141a130a))
+* rabbit_ldap_seed: Remove trailing whitespace ([`f36da5c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f36da5c3f7bcdec8b67c194da543b74c3554a778))
 * Travis CI: Update config from rabbitmq-common ([`6701548`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6701548f76810e6ec3d69d6111bdb5843d74056d))
 * Travis CI: Update config from rabbitmq-common ([`2a979d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2a979d29eb9eac405e1b3a451cbb054a6feae26d))
 * Travis CI: Refresh config patch ([`c1389d0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c1389d0c3eae135ee65090311db1258eeb0ccabb))
@@ -426,6 +445,16 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* README.md: Add Travis CI badge ([`317d161`](https://github.com/rabbitmq/rabbitmq-federation/commit/317d161205be0be362098900c5320b006c3bc2fe))
+* exchange_SUITE: Remove the `binding_recovery` testcase ([`366ab3f`](https://github.com/rabbitmq/rabbitmq-federation/commit/366ab3f6ecd0f9011064d378954252b2919575b2))
+* queue_SUITE: Wait for federation in `dynamic_plugin_stop_start` ([`9d8ebb6`](https://github.com/rabbitmq/rabbitmq-federation/commit/9d8ebb685bcaa260578d3611f48971f601d03ede))
+* exchange_SUITE: Bump wait in several testcases ([`8bfc4de`](https://github.com/rabbitmq/rabbitmq-federation/commit/8bfc4de2837b3ae5f8c9e08810426759778d727c))
+* exchange_SUITE: Add a wait condition in `dynamic_plugin_stop_start` ([`d2a674f`](https://github.com/rabbitmq/rabbitmq-federation/commit/d2a674f0ec9dba74c825f761b746b2a0b1e8370d))
+* exchange_SUITE: Review all wait conditions ([`1250600`](https://github.com/rabbitmq/rabbitmq-federation/commit/1250600bf699f9d4d8edbeab95ca0f1bf1b00800))
+* exchange_SUITE: Improve wait condition in `binding_recovery` ([`8e54ac3`](https://github.com/rabbitmq/rabbitmq-federation/commit/8e54ac3d67e4c6b0b27b3eda332b7eda18def3ff))
+* exchange_SUITE: Wait for federation on the correct node ([`153b017`](https://github.com/rabbitmq/rabbitmq-federation/commit/153b0177760fdcab983de1823897d51ff938ef56))
+* exchange_SUITE: Bump a few more timeouts ([`235891b`](https://github.com/rabbitmq/rabbitmq-federation/commit/235891b905d653dca17898336381ffdf050fff68))
+* exchange_SUITE: Throw an exception if wait_for_federation() times out ([`f855911`](https://github.com/rabbitmq/rabbitmq-federation/commit/f8559116fea9069641051312f48e259d4161dd1e))
 * Travis CI: Update config from rabbitmq-common ([`4b393e3`](https://github.com/rabbitmq/rabbitmq-federation/commit/4b393e3188e3e87c077b6b72b62a0aa27cd57641))
 * Travis CI: Update config from rabbitmq-common ([`5602b18`](https://github.com/rabbitmq/rabbitmq-federation/commit/5602b188ce510df5e140ee59f51c36eeac76d2bc))
 
@@ -619,6 +648,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Travis CI: Restore correct configuration (3.7.x) ([`9440a47`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9440a473a286a235e0ff3164d3d4649c014a5d1f))
 * Debian, RPM: Require Erlang 21.3 ([`596bae2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/596bae2dac3982788222bcbac4fb3db61594a859))
 * Travis CI: Update config from rabbitmq-common ([`a835fc9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a835fc9af0b111ec29401ef653ac8780957233f8))
 * Travis CI: Update config from rabbitmq-common ([`7705977`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7705977c87a9b50a2daef7144424b69e698f90e9))
