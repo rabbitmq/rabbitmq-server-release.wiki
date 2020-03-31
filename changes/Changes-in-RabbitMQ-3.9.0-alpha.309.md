@@ -607,6 +607,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* README.md: Add Travis CI badge ([`3773d45`](https://github.com/rabbitmq/rabbitmq-federation/commit/3773d45689b0cf5388bb36b3168930eb1a613fe2))
+* exchange_SUITE: Remove the `binding_recovery` testcase ([`0c8b6af`](https://github.com/rabbitmq/rabbitmq-federation/commit/0c8b6af22e06f02f99bec782e06ac5f20efce395))
+* queue_SUITE: Wait for federation in `dynamic_plugin_stop_start` ([`09d518d`](https://github.com/rabbitmq/rabbitmq-federation/commit/09d518d98499882ee71aa30284a31204bd108b1d))
+* exchange_SUITE: Bump wait in several testcases ([`9ed50d9`](https://github.com/rabbitmq/rabbitmq-federation/commit/9ed50d9724e13a7c57190813722c2d848f11f5bf))
+* exchange_SUITE: Add a wait condition in `dynamic_plugin_stop_start` ([`920797c`](https://github.com/rabbitmq/rabbitmq-federation/commit/920797c4f6c97ff11c5e2e32f0ac1f53d8c06359))
+* exchange_SUITE: Review all wait conditions ([`5e4cd30`](https://github.com/rabbitmq/rabbitmq-federation/commit/5e4cd3097abfacf5cbc941bb8c8d2412414e814b))
 * exchange_SUITE: Improve wait condition in `binding_recovery` ([`b050018`](https://github.com/rabbitmq/rabbitmq-federation/commit/b050018f005333b73eb15c979744f16b9c59ac52))
 * exchange_SUITE: Wait for federation on the correct node ([`f8d6e12`](https://github.com/rabbitmq/rabbitmq-federation/commit/f8d6e122ae3c42783138ff16b9b1d71891ce95fc))
 * exchange_SUITE: Bump a few more timeouts ([`ba396fe`](https://github.com/rabbitmq/rabbitmq-federation/commit/ba396fe4f7962809820e552491131396254d1c3d))
@@ -3722,6 +3728,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* README.md: Add Travis CI badge ([`3773d45`](https://github.com/rabbitmq/rabbitmq-federation/commit/3773d45689b0cf5388bb36b3168930eb1a613fe2))
+* exchange_SUITE: Remove the `binding_recovery` testcase ([`0c8b6af`](https://github.com/rabbitmq/rabbitmq-federation/commit/0c8b6af22e06f02f99bec782e06ac5f20efce395))
+* queue_SUITE: Wait for federation in `dynamic_plugin_stop_start` ([`09d518d`](https://github.com/rabbitmq/rabbitmq-federation/commit/09d518d98499882ee71aa30284a31204bd108b1d))
+* exchange_SUITE: Bump wait in several testcases ([`9ed50d9`](https://github.com/rabbitmq/rabbitmq-federation/commit/9ed50d9724e13a7c57190813722c2d848f11f5bf))
+* exchange_SUITE: Add a wait condition in `dynamic_plugin_stop_start` ([`920797c`](https://github.com/rabbitmq/rabbitmq-federation/commit/920797c4f6c97ff11c5e2e32f0ac1f53d8c06359))
+* exchange_SUITE: Review all wait conditions ([`5e4cd30`](https://github.com/rabbitmq/rabbitmq-federation/commit/5e4cd3097abfacf5cbc941bb8c8d2412414e814b))
 * exchange_SUITE: Improve wait condition in `binding_recovery` ([`b050018`](https://github.com/rabbitmq/rabbitmq-federation/commit/b050018f005333b73eb15c979744f16b9c59ac52))
 * exchange_SUITE: Wait for federation on the correct node ([`f8d6e12`](https://github.com/rabbitmq/rabbitmq-federation/commit/f8d6e122ae3c42783138ff16b9b1d71891ce95fc))
 * exchange_SUITE: Bump a few more timeouts ([`ba396fe`](https://github.com/rabbitmq/rabbitmq-federation/commit/ba396fe4f7962809820e552491131396254d1c3d))
