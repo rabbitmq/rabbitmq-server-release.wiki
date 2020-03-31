@@ -145,6 +145,10 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Travis CI: Update config from rabbitmq-common ([`9e3fb11`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9e3fb1129a2ea9afe4a26f4d222e2c4d617cb320))
+* system_SUITE: Setup slapd(8) at the beginning of the testsuite ([`966c8f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/966c8f238cd6d16961d3d76f29b99978d1a63cac))
+* example/README.md: Record the source of those LDIF files ([`839df09`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/839df09ccf44516099efffb0090259edae44c91c))
+* rabbit_ldap_seed: Remove trailing whitespace ([`1153005`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/115300550f8dddc3d2c78d8872a4e5e4d5ec5701))
 * Explain ([`db4968e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/db4968edbd2be9cf05a7e895b414d95a624dac74))
 * Merge pull request #120 from rabbitmq/ldap-gsuite-171933299 ([`57a88cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/57a88cd516865aa4583895ba1f9921f442672acc))
 * Update erlang.mk ([`9377b5f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9377b5f53532c080caea3dceeb2cffa6af8fff52))
@@ -178,6 +182,16 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* README.md: Add Travis CI badge ([`ce0094a`](https://github.com/rabbitmq/rabbitmq-federation/commit/ce0094a8a6e4acbb3da7b143258f99d9ebac7d90))
+* exchange_SUITE: Remove the `binding_recovery` testcase ([`72a9fef`](https://github.com/rabbitmq/rabbitmq-federation/commit/72a9feffb3e0041ee4173f65fb9cdf9b9ec5367e))
+* queue_SUITE: Wait for federation in `dynamic_plugin_stop_start` ([`fa30877`](https://github.com/rabbitmq/rabbitmq-federation/commit/fa308778cafa2bb2c751da4c3c1b9e5e03d22e75))
+* exchange_SUITE: Bump wait in several testcases ([`b73e5bb`](https://github.com/rabbitmq/rabbitmq-federation/commit/b73e5bbaa367262449ca1f908e6a6bda7630c663))
+* exchange_SUITE: Add a wait condition in `dynamic_plugin_stop_start` ([`9b2fa43`](https://github.com/rabbitmq/rabbitmq-federation/commit/9b2fa4345411ec833249ae7b6e3f403b48cf5b1f))
+* exchange_SUITE: Review all wait conditions ([`18d93f9`](https://github.com/rabbitmq/rabbitmq-federation/commit/18d93f95e2f83e9564182ab4af85f7f3ea92dd07))
+* exchange_SUITE: Improve wait condition in `binding_recovery` ([`59af87a`](https://github.com/rabbitmq/rabbitmq-federation/commit/59af87ac738c1bde6a234cd0b99be229b9041956))
+* exchange_SUITE: Wait for federation on the correct node ([`1ecca34`](https://github.com/rabbitmq/rabbitmq-federation/commit/1ecca34b196c417fe63fd5008964d00066a34768))
+* exchange_SUITE: Bump a few more timeouts ([`80b15b5`](https://github.com/rabbitmq/rabbitmq-federation/commit/80b15b5cf6e680e28b019359d22061f5d1100a86))
+* exchange_SUITE: Throw an exception if wait_for_federation() times out ([`94c4b2e`](https://github.com/rabbitmq/rabbitmq-federation/commit/94c4b2e74d255408f04b7604e87fd38cc6f83782))
 * Update erlang.mk ([`7dcdb1d`](https://github.com/rabbitmq/rabbitmq-federation/commit/7dcdb1d17f9c7e1ee1f8157d930d85cd046b133f))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
@@ -511,6 +525,10 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Travis CI: Update config from rabbitmq-common ([`9e3fb11`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9e3fb1129a2ea9afe4a26f4d222e2c4d617cb320))
+* system_SUITE: Setup slapd(8) at the beginning of the testsuite ([`966c8f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/966c8f238cd6d16961d3d76f29b99978d1a63cac))
+* example/README.md: Record the source of those LDIF files ([`839df09`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/839df09ccf44516099efffb0090259edae44c91c))
+* rabbit_ldap_seed: Remove trailing whitespace ([`1153005`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/115300550f8dddc3d2c78d8872a4e5e4d5ec5701))
 * Explain ([`db4968e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/db4968edbd2be9cf05a7e895b414d95a624dac74))
 * Merge pull request #120 from rabbitmq/ldap-gsuite-171933299 ([`57a88cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/57a88cd516865aa4583895ba1f9921f442672acc))
 * Update erlang.mk ([`9377b5f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9377b5f53532c080caea3dceeb2cffa6af8fff52))
@@ -544,6 +562,16 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* README.md: Add Travis CI badge ([`ce0094a`](https://github.com/rabbitmq/rabbitmq-federation/commit/ce0094a8a6e4acbb3da7b143258f99d9ebac7d90))
+* exchange_SUITE: Remove the `binding_recovery` testcase ([`72a9fef`](https://github.com/rabbitmq/rabbitmq-federation/commit/72a9feffb3e0041ee4173f65fb9cdf9b9ec5367e))
+* queue_SUITE: Wait for federation in `dynamic_plugin_stop_start` ([`fa30877`](https://github.com/rabbitmq/rabbitmq-federation/commit/fa308778cafa2bb2c751da4c3c1b9e5e03d22e75))
+* exchange_SUITE: Bump wait in several testcases ([`b73e5bb`](https://github.com/rabbitmq/rabbitmq-federation/commit/b73e5bbaa367262449ca1f908e6a6bda7630c663))
+* exchange_SUITE: Add a wait condition in `dynamic_plugin_stop_start` ([`9b2fa43`](https://github.com/rabbitmq/rabbitmq-federation/commit/9b2fa4345411ec833249ae7b6e3f403b48cf5b1f))
+* exchange_SUITE: Review all wait conditions ([`18d93f9`](https://github.com/rabbitmq/rabbitmq-federation/commit/18d93f95e2f83e9564182ab4af85f7f3ea92dd07))
+* exchange_SUITE: Improve wait condition in `binding_recovery` ([`59af87a`](https://github.com/rabbitmq/rabbitmq-federation/commit/59af87ac738c1bde6a234cd0b99be229b9041956))
+* exchange_SUITE: Wait for federation on the correct node ([`1ecca34`](https://github.com/rabbitmq/rabbitmq-federation/commit/1ecca34b196c417fe63fd5008964d00066a34768))
+* exchange_SUITE: Bump a few more timeouts ([`80b15b5`](https://github.com/rabbitmq/rabbitmq-federation/commit/80b15b5cf6e680e28b019359d22061f5d1100a86))
+* exchange_SUITE: Throw an exception if wait_for_federation() times out ([`94c4b2e`](https://github.com/rabbitmq/rabbitmq-federation/commit/94c4b2e74d255408f04b7604e87fd38cc6f83782))
 * Update erlang.mk ([`7dcdb1d`](https://github.com/rabbitmq/rabbitmq-federation/commit/7dcdb1d17f9c7e1ee1f8157d930d85cd046b133f))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
