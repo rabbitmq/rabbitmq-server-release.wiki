@@ -57,6 +57,26 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* More debug logging around peer discovery locking ([`74b9b88c2`](https://github.com/rabbitmq/rabbitmq-server/commit/74b9b88c204ebeca5adad86fe0071f735650954b))
+* Rename one more test suite ([`352e76985`](https://github.com/rabbitmq/rabbitmq-server/commit/352e769852257f54f06578aa836059418700443c))
+* Rename one more test suite ([`2ea8c6825`](https://github.com/rabbitmq/rabbitmq-server/commit/2ea8c68251372fb66104c1f9fcf89adcc1babaf9))
+* peer_discovery_classic_config_SUITE: re-evaluate cluster formation condition for up to N seconds ([`b7c7b5f48`](https://github.com/rabbitmq/rabbitmq-server/commit/b7c7b5f48d9f51fb5b10e1ecdd58e1df773dfb1b))
+* Rename a test suite ([`75e34d4ea`](https://github.com/rabbitmq/rabbitmq-server/commit/75e34d4eae92685c832e8c892fba3cb509d0b47f))
+* Merge pull request #2293 from rabbitmq/fix-rabbit-channel-record ([`97a355863`](https://github.com/rabbitmq/rabbitmq-server/commit/97a35586376ba424cf51b0c74027a9f2b3eda128))
+* unit_log_management_SUITE: handle erofs returned on macOS ([`d6e141945`](https://github.com/rabbitmq/rabbitmq-server/commit/d6e141945ca094e5e5eeb99bcb7941eb0990ce8f))
+* Merge pull request #2292 from rabbitmq/rabbit_fifo_int_tweaks ([`e34772bbd`](https://github.com/rabbitmq/rabbitmq-server/commit/e34772bbd2c199791ea36a860c17baf4bca206c7))
+* Remove a test suite split artifact ([`f9c2755d1`](https://github.com/rabbitmq/rabbitmq-server/commit/f9c2755d1b268b0bcbfa205338b347413206ffa8))
+* Finish splitting unit_*_SUITE suites ([`0f804a5ea`](https://github.com/rabbitmq/rabbitmq-server/commit/0f804a5eadb36e7dc0201d6c2ae083cc3c804176))
+* Rename a suite to group better together with unit_access_control ([`f4c395077`](https://github.com/rabbitmq/rabbitmq-server/commit/f4c3950776016c6925ef93c5dc485ba862d9a164))
+* Continue splitting unit_*_SUITE suites ([`5de5768ab`](https://github.com/rabbitmq/rabbitmq-server/commit/5de5768abe35a567a9d113729035cc798cd1beb3))
+* Extract several more focused test suites ([`566269632`](https://github.com/rabbitmq/rabbitmq-server/commit/566269632dc9c6d0eda34196559f55d51ac6d308))
+* unit_SUITE: extract tests for memory monitor and pg_local ([`c82e9895a`](https://github.com/rabbitmq/rabbitmq-server/commit/c82e9895ad315e379ea5d35d3a8ba87b46e80eae))
+* Move VM memory monitor unit tests into their own suite ([`3b34ac3fc`](https://github.com/rabbitmq/rabbitmq-server/commit/3b34ac3fce9e8aa865aa3b5f287c4cd05b59bec3))
+* Split the rest of unit_inbroker_non_parallel_SUITE ([`71a2bb3d2`](https://github.com/rabbitmq/rabbitmq-server/commit/71a2bb3d22cc742d19d678afd5ba3a82053e0cec))
+* Move app management unit tests into their own suite ([`92a46667f`](https://github.com/rabbitmq/rabbitmq-server/commit/92a46667f5cea1089e364abbce6a6ee5b1f04939))
+* Move disk space monitor tests into their own suite ([`364e2372d`](https://github.com/rabbitmq/rabbitmq-server/commit/364e2372d4921b5c2709c88786254518c2edcf3f))
+* Move file handle cache tests into their own suite ([`290d7a027`](https://github.com/rabbitmq/rabbitmq-server/commit/290d7a027634dca85bf7f94de05f72e38a989a66))
+* Move log management tests into their own suite ([`b921da7ac`](https://github.com/rabbitmq/rabbitmq-server/commit/b921da7ac20fcc6372e3d83689aba5b532de33c4))
 * feature_flags_SUITE: Make sure `rabbit` is not recompiled ([`4a47df47d`](https://github.com/rabbitmq/rabbitmq-server/commit/4a47df47d640bebad0f843b842c8453ffd2a3b6e))
 * rabbit_feature_flags: Lookup feature flags in RabbitMQ-related applications only ([`8768fe700`](https://github.com/rabbitmq/rabbitmq-server/commit/8768fe700fb080eee48254eb4142f8397cea5f96))
 * product_info_SUITE: Try to grep several times ([`c5262b2ff`](https://github.com/rabbitmq/rabbitmq-server/commit/c5262b2ffbc6961f8a0eab978a7d1c7b52e6dcd3))
@@ -366,6 +386,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Travis CI: Restore correct configuration (3.8.x) ([`a9e987b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a9e987b2ffb5acb2397a4fadee602a650bf69449))
 * Debian: Bump minimum required Elixir to 1.8.0 ([`1ea0461`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1ea04617b4482966178d123d296f3e6cb2743766))
 * packaging: Don't load rabbitmq-env from init scripts ([`7b2eb0f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7b2eb0f60434244cbed4e5d855d10129bcb582aa))
 * Makefile: Don't copy rabbit's `ebin` and `priv` dirs to install dir ([`18e8260`](https://github.com/rabbitmq/rabbitmq-server-release/commit/18e8260a33d506f306a3d8e82948893c4de1e72f))
@@ -435,6 +456,26 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* More debug logging around peer discovery locking ([`74b9b88c2`](https://github.com/rabbitmq/rabbitmq-server/commit/74b9b88c204ebeca5adad86fe0071f735650954b))
+* Rename one more test suite ([`352e76985`](https://github.com/rabbitmq/rabbitmq-server/commit/352e769852257f54f06578aa836059418700443c))
+* Rename one more test suite ([`2ea8c6825`](https://github.com/rabbitmq/rabbitmq-server/commit/2ea8c68251372fb66104c1f9fcf89adcc1babaf9))
+* peer_discovery_classic_config_SUITE: re-evaluate cluster formation condition for up to N seconds ([`b7c7b5f48`](https://github.com/rabbitmq/rabbitmq-server/commit/b7c7b5f48d9f51fb5b10e1ecdd58e1df773dfb1b))
+* Rename a test suite ([`75e34d4ea`](https://github.com/rabbitmq/rabbitmq-server/commit/75e34d4eae92685c832e8c892fba3cb509d0b47f))
+* Merge pull request #2293 from rabbitmq/fix-rabbit-channel-record ([`97a355863`](https://github.com/rabbitmq/rabbitmq-server/commit/97a35586376ba424cf51b0c74027a9f2b3eda128))
+* unit_log_management_SUITE: handle erofs returned on macOS ([`d6e141945`](https://github.com/rabbitmq/rabbitmq-server/commit/d6e141945ca094e5e5eeb99bcb7941eb0990ce8f))
+* Merge pull request #2292 from rabbitmq/rabbit_fifo_int_tweaks ([`e34772bbd`](https://github.com/rabbitmq/rabbitmq-server/commit/e34772bbd2c199791ea36a860c17baf4bca206c7))
+* Remove a test suite split artifact ([`f9c2755d1`](https://github.com/rabbitmq/rabbitmq-server/commit/f9c2755d1b268b0bcbfa205338b347413206ffa8))
+* Finish splitting unit_*_SUITE suites ([`0f804a5ea`](https://github.com/rabbitmq/rabbitmq-server/commit/0f804a5eadb36e7dc0201d6c2ae083cc3c804176))
+* Rename a suite to group better together with unit_access_control ([`f4c395077`](https://github.com/rabbitmq/rabbitmq-server/commit/f4c3950776016c6925ef93c5dc485ba862d9a164))
+* Continue splitting unit_*_SUITE suites ([`5de5768ab`](https://github.com/rabbitmq/rabbitmq-server/commit/5de5768abe35a567a9d113729035cc798cd1beb3))
+* Extract several more focused test suites ([`566269632`](https://github.com/rabbitmq/rabbitmq-server/commit/566269632dc9c6d0eda34196559f55d51ac6d308))
+* unit_SUITE: extract tests for memory monitor and pg_local ([`c82e9895a`](https://github.com/rabbitmq/rabbitmq-server/commit/c82e9895ad315e379ea5d35d3a8ba87b46e80eae))
+* Move VM memory monitor unit tests into their own suite ([`3b34ac3fc`](https://github.com/rabbitmq/rabbitmq-server/commit/3b34ac3fce9e8aa865aa3b5f287c4cd05b59bec3))
+* Split the rest of unit_inbroker_non_parallel_SUITE ([`71a2bb3d2`](https://github.com/rabbitmq/rabbitmq-server/commit/71a2bb3d22cc742d19d678afd5ba3a82053e0cec))
+* Move app management unit tests into their own suite ([`92a46667f`](https://github.com/rabbitmq/rabbitmq-server/commit/92a46667f5cea1089e364abbce6a6ee5b1f04939))
+* Move disk space monitor tests into their own suite ([`364e2372d`](https://github.com/rabbitmq/rabbitmq-server/commit/364e2372d4921b5c2709c88786254518c2edcf3f))
+* Move file handle cache tests into their own suite ([`290d7a027`](https://github.com/rabbitmq/rabbitmq-server/commit/290d7a027634dca85bf7f94de05f72e38a989a66))
+* Move log management tests into their own suite ([`b921da7ac`](https://github.com/rabbitmq/rabbitmq-server/commit/b921da7ac20fcc6372e3d83689aba5b532de33c4))
 * feature_flags_SUITE: Make sure `rabbit` is not recompiled ([`4a47df47d`](https://github.com/rabbitmq/rabbitmq-server/commit/4a47df47d640bebad0f843b842c8453ffd2a3b6e))
 * rabbit_feature_flags: Lookup feature flags in RabbitMQ-related applications only ([`8768fe700`](https://github.com/rabbitmq/rabbitmq-server/commit/8768fe700fb080eee48254eb4142f8397cea5f96))
 * product_info_SUITE: Try to grep several times ([`c5262b2ff`](https://github.com/rabbitmq/rabbitmq-server/commit/c5262b2ffbc6961f8a0eab978a7d1c7b52e6dcd3))
@@ -746,6 +787,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Travis CI: Restore correct configuration (3.8.x) ([`a9e987b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a9e987b2ffb5acb2397a4fadee602a650bf69449))
 * Debian: Bump minimum required Elixir to 1.8.0 ([`1ea0461`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1ea04617b4482966178d123d296f3e6cb2743766))
 * packaging: Don't load rabbitmq-env from init scripts ([`7b2eb0f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7b2eb0f60434244cbed4e5d855d10129bcb582aa))
 * Makefile: Don't copy rabbit's `ebin` and `priv` dirs to install dir ([`18e8260`](https://github.com/rabbitmq/rabbitmq-server-release/commit/18e8260a33d506f306a3d8e82948893c4de1e72f))
