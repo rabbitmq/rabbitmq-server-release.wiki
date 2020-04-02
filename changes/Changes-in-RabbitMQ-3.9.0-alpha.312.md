@@ -92,6 +92,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Bump test timeouts ([`ebd54924e`](https://github.com/rabbitmq/rabbitmq-server/commit/ebd54924e9628da5172fb91dfa519b5fe07993f8))
+* rabbit_fifo: set timer when publish rejected ([`d289b7c45`](https://github.com/rabbitmq/rabbitmq-server/commit/d289b7c4553b0467068af11021f21bb36dc0cb6f))
 * Reduce randomized startup delay range for this test ([`609501c46`](https://github.com/rabbitmq/rabbitmq-server/commit/609501c46d7e18a7ea103bfa0188e73c3c4fc951))
 * Wait for up to 90s in this test ([`639164227`](https://github.com/rabbitmq/rabbitmq-server/commit/639164227433461219f79388d7b44ea368806820))
 * Await cluster formation for 40s ([`52e70be3c`](https://github.com/rabbitmq/rabbitmq-server/commit/52e70be3c4e9dc79002857ed868f75caf7a829f1))
@@ -1753,6 +1755,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Bump test timeouts ([`ebd54924e`](https://github.com/rabbitmq/rabbitmq-server/commit/ebd54924e9628da5172fb91dfa519b5fe07993f8))
+* rabbit_fifo: set timer when publish rejected ([`d289b7c45`](https://github.com/rabbitmq/rabbitmq-server/commit/d289b7c4553b0467068af11021f21bb36dc0cb6f))
 * Reduce randomized startup delay range for this test ([`609501c46`](https://github.com/rabbitmq/rabbitmq-server/commit/609501c46d7e18a7ea103bfa0188e73c3c4fc951))
 * Wait for up to 90s in this test ([`639164227`](https://github.com/rabbitmq/rabbitmq-server/commit/639164227433461219f79388d7b44ea368806820))
 * Await cluster formation for 40s ([`52e70be3c`](https://github.com/rabbitmq/rabbitmq-server/commit/52e70be3c4e9dc79002857ed868f75caf7a829f1))
