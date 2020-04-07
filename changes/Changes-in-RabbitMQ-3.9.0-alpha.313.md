@@ -634,6 +634,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Ditto ([`2144298`](https://github.com/rabbitmq/rabbitmq-federation/commit/21442982415a478e7cffa9e93f608ece7e4ee4ea))
+* Wording ([`0391e20`](https://github.com/rabbitmq/rabbitmq-federation/commit/0391e204cbbf72290e22471fa08fee99ce383bde))
+* Introduce a new upstream parameter, resource-cleanup-mode ([`b1ee170`](https://github.com/rabbitmq/rabbitmq-federation/commit/b1ee170f1eb235071f263a4e611b2033bcf8f62b))
+* Remove a log message we ended up not adding ([`193b545`](https://github.com/rabbitmq/rabbitmq-federation/commit/193b545b7aa040dd74278d4a966c8ebff5761dda))
+* Handle one more possible termination reason ([`cf5028a`](https://github.com/rabbitmq/rabbitmq-federation/commit/cf5028a99263435232f7930e8542ee98fc8478fe))
+* Exchange federation: do not clean up internal queue on abnormal link termination ([`435ae45`](https://github.com/rabbitmq/rabbitmq-federation/commit/435ae45253da66c099ed55b539894af93c753471))
 * README.md: Add Travis CI badge ([`3773d45`](https://github.com/rabbitmq/rabbitmq-federation/commit/3773d45689b0cf5388bb36b3168930eb1a613fe2))
 * exchange_SUITE: Remove the `binding_recovery` testcase ([`0c8b6af`](https://github.com/rabbitmq/rabbitmq-federation/commit/0c8b6af22e06f02f99bec782e06ac5f20efce395))
 * queue_SUITE: Wait for federation in `dynamic_plugin_stop_start` ([`09d518d`](https://github.com/rabbitmq/rabbitmq-federation/commit/09d518d98499882ee71aa30284a31204bd108b1d))
@@ -3783,6 +3789,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Ditto ([`2144298`](https://github.com/rabbitmq/rabbitmq-federation/commit/21442982415a478e7cffa9e93f608ece7e4ee4ea))
+* Wording ([`0391e20`](https://github.com/rabbitmq/rabbitmq-federation/commit/0391e204cbbf72290e22471fa08fee99ce383bde))
+* Introduce a new upstream parameter, resource-cleanup-mode ([`b1ee170`](https://github.com/rabbitmq/rabbitmq-federation/commit/b1ee170f1eb235071f263a4e611b2033bcf8f62b))
+* Remove a log message we ended up not adding ([`193b545`](https://github.com/rabbitmq/rabbitmq-federation/commit/193b545b7aa040dd74278d4a966c8ebff5761dda))
+* Handle one more possible termination reason ([`cf5028a`](https://github.com/rabbitmq/rabbitmq-federation/commit/cf5028a99263435232f7930e8542ee98fc8478fe))
+* Exchange federation: do not clean up internal queue on abnormal link termination ([`435ae45`](https://github.com/rabbitmq/rabbitmq-federation/commit/435ae45253da66c099ed55b539894af93c753471))
 * README.md: Add Travis CI badge ([`3773d45`](https://github.com/rabbitmq/rabbitmq-federation/commit/3773d45689b0cf5388bb36b3168930eb1a613fe2))
 * exchange_SUITE: Remove the `binding_recovery` testcase ([`0c8b6af`](https://github.com/rabbitmq/rabbitmq-federation/commit/0c8b6af22e06f02f99bec782e06ac5f20efce395))
 * queue_SUITE: Wait for federation in `dynamic_plugin_stop_start` ([`09d518d`](https://github.com/rabbitmq/rabbitmq-federation/commit/09d518d98499882ee71aa30284a31204bd108b1d))
