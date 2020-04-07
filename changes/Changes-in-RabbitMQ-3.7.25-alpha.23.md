@@ -116,6 +116,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Merge pull request #106 from rabbitmq/rabbitmq-federation-105 ([`2ce981c`](https://github.com/rabbitmq/rabbitmq-federation/commit/2ce981cd88146966d30fba09facb08ee6203d31c))
 * README.md: Add Travis CI badge ([`317d161`](https://github.com/rabbitmq/rabbitmq-federation/commit/317d161205be0be362098900c5320b006c3bc2fe))
 * exchange_SUITE: Remove the `binding_recovery` testcase ([`366ab3f`](https://github.com/rabbitmq/rabbitmq-federation/commit/366ab3f6ecd0f9011064d378954252b2919575b2))
 * queue_SUITE: Wait for federation in `dynamic_plugin_stop_start` ([`9d8ebb6`](https://github.com/rabbitmq/rabbitmq-federation/commit/9d8ebb685bcaa260578d3611f48971f601d03ede))
@@ -445,6 +446,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Merge pull request #106 from rabbitmq/rabbitmq-federation-105 ([`2ce981c`](https://github.com/rabbitmq/rabbitmq-federation/commit/2ce981cd88146966d30fba09facb08ee6203d31c))
 * README.md: Add Travis CI badge ([`317d161`](https://github.com/rabbitmq/rabbitmq-federation/commit/317d161205be0be362098900c5320b006c3bc2fe))
 * exchange_SUITE: Remove the `binding_recovery` testcase ([`366ab3f`](https://github.com/rabbitmq/rabbitmq-federation/commit/366ab3f6ecd0f9011064d378954252b2919575b2))
 * queue_SUITE: Wait for federation in `dynamic_plugin_stop_start` ([`9d8ebb6`](https://github.com/rabbitmq/rabbitmq-federation/commit/9d8ebb685bcaa260578d3611f48971f601d03ede))
