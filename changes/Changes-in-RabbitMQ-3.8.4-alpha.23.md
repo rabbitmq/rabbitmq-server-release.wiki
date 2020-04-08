@@ -57,6 +57,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #2301 from rabbitmq/lrb-fix-flaky-peer_discovery_classic_config-test ([`36cbcb49a`](https://github.com/rabbitmq/rabbitmq-server/commit/36cbcb49addc155ae0103a9e99937693f69ddf2d))
 * clustering_management_SUITE: No need to stop node after start_app failure ([`fd9c681ed`](https://github.com/rabbitmq/rabbitmq-server/commit/fd9c681ed263b35b97f4736fb9fa890295d1781e))
 * Reduce randomized startup delay range for this test ([`56d052c76`](https://github.com/rabbitmq/rabbitmq-server/commit/56d052c760d8fbcc390291f5d455def48c43891d))
 * Wait for up to 90s in this test ([`be242fe70`](https://github.com/rabbitmq/rabbitmq-server/commit/be242fe7011cce41a37564f19ce9698dbaee3bc9))
@@ -461,6 +462,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #2301 from rabbitmq/lrb-fix-flaky-peer_discovery_classic_config-test ([`36cbcb49a`](https://github.com/rabbitmq/rabbitmq-server/commit/36cbcb49addc155ae0103a9e99937693f69ddf2d))
 * clustering_management_SUITE: No need to stop node after start_app failure ([`fd9c681ed`](https://github.com/rabbitmq/rabbitmq-server/commit/fd9c681ed263b35b97f4736fb9fa890295d1781e))
 * Reduce randomized startup delay range for this test ([`56d052c76`](https://github.com/rabbitmq/rabbitmq-server/commit/56d052c760d8fbcc390291f5d455def48c43891d))
 * Wait for up to 90s in this test ([`be242fe70`](https://github.com/rabbitmq/rabbitmq-server/commit/be242fe7011cce41a37564f19ce9698dbaee3bc9))
