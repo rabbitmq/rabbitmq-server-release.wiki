@@ -57,6 +57,10 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* clustering_management_SUITE: No need to stop node after start_app failure ([`fd9c681ed`](https://github.com/rabbitmq/rabbitmq-server/commit/fd9c681ed263b35b97f4736fb9fa890295d1781e))
+* Reduce randomized startup delay range for this test ([`56d052c76`](https://github.com/rabbitmq/rabbitmq-server/commit/56d052c760d8fbcc390291f5d455def48c43891d))
+* Wait for up to 90s in this test ([`be242fe70`](https://github.com/rabbitmq/rabbitmq-server/commit/be242fe7011cce41a37564f19ce9698dbaee3bc9))
+* Await cluster formation for 40s ([`1d25855a2`](https://github.com/rabbitmq/rabbitmq-server/commit/1d25855a24dc4585684b3cfcd668cdcaeb0e4023))
 * More debug logging around peer discovery locking ([`74b9b88c2`](https://github.com/rabbitmq/rabbitmq-server/commit/74b9b88c204ebeca5adad86fe0071f735650954b))
 * Rename one more test suite ([`352e76985`](https://github.com/rabbitmq/rabbitmq-server/commit/352e769852257f54f06578aa836059418700443c))
 * Rename one more test suite ([`2ea8c6825`](https://github.com/rabbitmq/rabbitmq-server/commit/2ea8c68251372fb66104c1f9fcf89adcc1babaf9))
@@ -202,6 +206,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #106 from rabbitmq/rabbitmq-federation-105 ([`b41833a`](https://github.com/rabbitmq/rabbitmq-federation/commit/b41833a65c9defb84114a1e2687a07309fc7d20b))
 * README.md: Add Travis CI badge ([`ce0094a`](https://github.com/rabbitmq/rabbitmq-federation/commit/ce0094a8a6e4acbb3da7b143258f99d9ebac7d90))
 * exchange_SUITE: Remove the `binding_recovery` testcase ([`72a9fef`](https://github.com/rabbitmq/rabbitmq-federation/commit/72a9feffb3e0041ee4173f65fb9cdf9b9ec5367e))
 * queue_SUITE: Wait for federation in `dynamic_plugin_stop_start` ([`fa30877`](https://github.com/rabbitmq/rabbitmq-federation/commit/fa308778cafa2bb2c751da4c3c1b9e5e03d22e75))
@@ -456,6 +461,10 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* clustering_management_SUITE: No need to stop node after start_app failure ([`fd9c681ed`](https://github.com/rabbitmq/rabbitmq-server/commit/fd9c681ed263b35b97f4736fb9fa890295d1781e))
+* Reduce randomized startup delay range for this test ([`56d052c76`](https://github.com/rabbitmq/rabbitmq-server/commit/56d052c760d8fbcc390291f5d455def48c43891d))
+* Wait for up to 90s in this test ([`be242fe70`](https://github.com/rabbitmq/rabbitmq-server/commit/be242fe7011cce41a37564f19ce9698dbaee3bc9))
+* Await cluster formation for 40s ([`1d25855a2`](https://github.com/rabbitmq/rabbitmq-server/commit/1d25855a24dc4585684b3cfcd668cdcaeb0e4023))
 * More debug logging around peer discovery locking ([`74b9b88c2`](https://github.com/rabbitmq/rabbitmq-server/commit/74b9b88c204ebeca5adad86fe0071f735650954b))
 * Rename one more test suite ([`352e76985`](https://github.com/rabbitmq/rabbitmq-server/commit/352e769852257f54f06578aa836059418700443c))
 * Rename one more test suite ([`2ea8c6825`](https://github.com/rabbitmq/rabbitmq-server/commit/2ea8c68251372fb66104c1f9fcf89adcc1babaf9))
@@ -603,6 +612,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Merge pull request #106 from rabbitmq/rabbitmq-federation-105 ([`b41833a`](https://github.com/rabbitmq/rabbitmq-federation/commit/b41833a65c9defb84114a1e2687a07309fc7d20b))
 * README.md: Add Travis CI badge ([`ce0094a`](https://github.com/rabbitmq/rabbitmq-federation/commit/ce0094a8a6e4acbb3da7b143258f99d9ebac7d90))
 * exchange_SUITE: Remove the `binding_recovery` testcase ([`72a9fef`](https://github.com/rabbitmq/rabbitmq-federation/commit/72a9feffb3e0041ee4173f65fb9cdf9b9ec5367e))
 * queue_SUITE: Wait for federation in `dynamic_plugin_stop_start` ([`fa30877`](https://github.com/rabbitmq/rabbitmq-federation/commit/fa308778cafa2bb2c751da4c3c1b9e5e03d22e75))
