@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbitmq-dist.mk: Fix `install-cli-scripts` when rabbit is top-level ([`f72b353`](https://github.com/rabbitmq/rabbitmq-common/commit/f72b353e13cfbfec8d9a1abbce8f8ad3b2b38286))
 * Avoid the dependency on rabbit_ct_helpers in worker_pool_SUITE ([`268c8e9`](https://github.com/rabbitmq/rabbitmq-common/commit/268c8e9bac3f6346e6e385b84cf958f420d41817))
 * Add rabbitmq_ct_helpers to test dependencies ([`fe1e7bc`](https://github.com/rabbitmq/rabbitmq-common/commit/fe1e7bcb4a23a8ed983a2abcfec7ee21b5ad7719))
 * Move over worker_pool_SUITE from rabbitmq-server ([`36c9fbe`](https://github.com/rabbitmq/rabbitmq-common/commit/36c9fbe59af6d6cce67fc430b333c44f30cc4c40))
@@ -92,6 +93,14 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Remove a few integration tests that rely on sigkill ([`209273035`](https://github.com/rabbitmq/rabbitmq-server/commit/2092730359a59742fd6b76ff086665e507bdeed6))
+* Factor out common code, add multiple tries ([`d08779efa`](https://github.com/rabbitmq/rabbitmq-server/commit/d08779efacb1879d0cd783eee32d25da694bd3d2))
+* peer_discovery_classic_config_SUITE: Handle dead-locks ([`3a405bea3`](https://github.com/rabbitmq/rabbitmq-server/commit/3a405bea3b2254b9c12231d39c92620d46b3d366))
+* Remove overly cautious comment from sample config ([`02b234356`](https://github.com/rabbitmq/rabbitmq-server/commit/02b2343566cd76197af7e01d80e0acad7bdb0fc6))
+* rabbitmq-env: Fix indentation ([`be9a642f9`](https://github.com/rabbitmq/rabbitmq-server/commit/be9a642f928816f9d02856012ff6d7a421004c1e))
+* feature_flags_SUITE: Work around CLI/rabbitmq-server circular dependency ([`3b4a7ff22`](https://github.com/rabbitmq/rabbitmq-server/commit/3b4a7ff2242c576867e63e55c9f73d6f97e9c43d))
+* Ensure randomized_startup_delay_range custom value is used ([`3407e3a73`](https://github.com/rabbitmq/rabbitmq-server/commit/3407e3a73dcfd077f91355d2ebac3d299b7b367a))
+* Remove Ra segment_max_entries override ([`b6ee65036`](https://github.com/rabbitmq/rabbitmq-server/commit/b6ee6503641a46e28360a7480ad56b38b53af766))
 * Bump test timeouts ([`ebd54924e`](https://github.com/rabbitmq/rabbitmq-server/commit/ebd54924e9628da5172fb91dfa519b5fe07993f8))
 * rabbit_fifo: set timer when publish rejected ([`d289b7c45`](https://github.com/rabbitmq/rabbitmq-server/commit/d289b7c4553b0467068af11021f21bb36dc0cb6f))
 * Reduce randomized startup delay range for this test ([`609501c46`](https://github.com/rabbitmq/rabbitmq-server/commit/609501c46d7e18a7ea103bfa0188e73c3c4fc951))
@@ -1438,6 +1447,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-dist.mk: Fix `install-cli-scripts` when rabbit is top-level ([`f72b353`](https://github.com/rabbitmq/rabbitmq-common/commit/f72b353e13cfbfec8d9a1abbce8f8ad3b2b38286))
 * Avoid the dependency on rabbit_ct_helpers in worker_pool_SUITE ([`268c8e9`](https://github.com/rabbitmq/rabbitmq-common/commit/268c8e9bac3f6346e6e385b84cf958f420d41817))
 * Add rabbitmq_ct_helpers to test dependencies ([`fe1e7bc`](https://github.com/rabbitmq/rabbitmq-common/commit/fe1e7bcb4a23a8ed983a2abcfec7ee21b5ad7719))
 * Move over worker_pool_SUITE from rabbitmq-server ([`36c9fbe`](https://github.com/rabbitmq/rabbitmq-common/commit/36c9fbe59af6d6cce67fc430b333c44f30cc4c40))
@@ -1761,6 +1771,14 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Remove a few integration tests that rely on sigkill ([`209273035`](https://github.com/rabbitmq/rabbitmq-server/commit/2092730359a59742fd6b76ff086665e507bdeed6))
+* Factor out common code, add multiple tries ([`d08779efa`](https://github.com/rabbitmq/rabbitmq-server/commit/d08779efacb1879d0cd783eee32d25da694bd3d2))
+* peer_discovery_classic_config_SUITE: Handle dead-locks ([`3a405bea3`](https://github.com/rabbitmq/rabbitmq-server/commit/3a405bea3b2254b9c12231d39c92620d46b3d366))
+* Remove overly cautious comment from sample config ([`02b234356`](https://github.com/rabbitmq/rabbitmq-server/commit/02b2343566cd76197af7e01d80e0acad7bdb0fc6))
+* rabbitmq-env: Fix indentation ([`be9a642f9`](https://github.com/rabbitmq/rabbitmq-server/commit/be9a642f928816f9d02856012ff6d7a421004c1e))
+* feature_flags_SUITE: Work around CLI/rabbitmq-server circular dependency ([`3b4a7ff22`](https://github.com/rabbitmq/rabbitmq-server/commit/3b4a7ff2242c576867e63e55c9f73d6f97e9c43d))
+* Ensure randomized_startup_delay_range custom value is used ([`3407e3a73`](https://github.com/rabbitmq/rabbitmq-server/commit/3407e3a73dcfd077f91355d2ebac3d299b7b367a))
+* Remove Ra segment_max_entries override ([`b6ee65036`](https://github.com/rabbitmq/rabbitmq-server/commit/b6ee6503641a46e28360a7480ad56b38b53af766))
 * Bump test timeouts ([`ebd54924e`](https://github.com/rabbitmq/rabbitmq-server/commit/ebd54924e9628da5172fb91dfa519b5fe07993f8))
 * rabbit_fifo: set timer when publish rejected ([`d289b7c45`](https://github.com/rabbitmq/rabbitmq-server/commit/d289b7c4553b0467068af11021f21bb36dc0cb6f))
 * Reduce randomized startup delay range for this test ([`609501c46`](https://github.com/rabbitmq/rabbitmq-server/commit/609501c46d7e18a7ea103bfa0188e73c3c4fc951))
