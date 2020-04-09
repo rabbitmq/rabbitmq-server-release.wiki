@@ -316,6 +316,12 @@ Commits since `v3.7.24`:
 * Travis CI: Update config from rabbitmq-common ([`71aaa74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/71aaa74d301066b41fac10d73fae2e59d5a5c1db))
 * Travis CI: Update config from rabbitmq-common ([`1768f20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1768f202bfa18f1a26bc275285bfae907f060681))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.25-rc.1`:
+
+* Add package changelog entries for 3.7.25 ([`ec1c61c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ec1c61c461c82cd830bf72647806de5d48ff4ae6))
+
 # Changes since RabbitMQ 3.7.24
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -638,6 +644,7 @@ Commits since `v3.7.24`:
 
 Commits since `v3.7.24`:
 
+* Add package changelog entries for 3.7.25 ([`ec1c61c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ec1c61c461c82cd830bf72647806de5d48ff4ae6))
 * Add package changelog entries for 3.7.25-rc.1 ([`841cafb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/841cafb5b6fd077df9614ae1516c38f869c35ffc))
 * Travis CI: Restore correct configuration (3.7.x) ([`9440a47`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9440a473a286a235e0ff3164d3d4649c014a5d1f))
 * Debian, RPM: Require Erlang 21.3 ([`596bae2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/596bae2dac3982788222bcbac4fb3db61594a859))
