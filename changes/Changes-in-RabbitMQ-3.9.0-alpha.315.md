@@ -93,6 +93,32 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* dynamic_ha_SUITE: make some tests less timing-dependent ([`9ccb9c5c4`](https://github.com/rabbitmq/rabbitmq-server/commit/9ccb9c5c4285bd6f6597e7d9f379f74c021e2989))
+* Simplify a flaky test that overlaps with other tests and suites ([`fdec832f8`](https://github.com/rabbitmq/rabbitmq-server/commit/fdec832f88d0df282d1acab649a858a823d0c184))
+* Add docs for check_if_node_is_mirror_sync_critical and check_if_node_is_quorum_critical ([`eab1148b9`](https://github.com/rabbitmq/rabbitmq-server/commit/eab1148b9f7e519df97b1e9556d58d10bb670b56))
+* Wait until node detects new cluster configuration ([`ae07ff289`](https://github.com/rabbitmq/rabbitmq-server/commit/ae07ff2892892068bda8abc996f7b4d2150fdf3f))
+* Attempt to correct a test ([`be144f487`](https://github.com/rabbitmq/rabbitmq-server/commit/be144f487c2eb69df0e6c39a58e3ce0adb8d8a26))
+* Remove tests from ct-simple_ha that fail frequently ([`9aced82a5`](https://github.com/rabbitmq/rabbitmq-server/commit/9aced82a5bdf25aa9819556e8ee1f5134668af18))
+* Remove publisher_confirms & confirm_nack from mirrored_queue tests ([`838632f3d`](https://github.com/rabbitmq/rabbitmq-server/commit/838632f3dffd56c9112c0d546027e8ce45ec08fc))
+* Remove rejects_survive test flake ([`eb079377b`](https://github.com/rabbitmq/rabbitmq-server/commit/eb079377b3064a646cf4f24f88fafcc2ba1a4a46))
+* Remove variable_queue_fold test flake ([`229ac6bfb`](https://github.com/rabbitmq/rabbitmq-server/commit/229ac6bfb7429b12bfb9ebe37eb5431d90f7268c))
+* Remove calculate_client_local test flake ([`12e3ad79e`](https://github.com/rabbitmq/rabbitmq-server/commit/12e3ad79eef8c21b39502f3e3ff55f63ea479e21))
+* Remove mixed_dead_alive_queues_reject test flake ([`d8771acee`](https://github.com/rabbitmq/rabbitmq-server/commit/d8771acee402446071b945c76b9dc737e572b992))
+* Remove member_death test flake ([`598c14f76`](https://github.com/rabbitmq/rabbitmq-server/commit/598c14f76ff593f19faa0a01458273dc5b09197b))
+* Remove dead_queue_rejects test flake ([`9772aa8f8`](https://github.com/rabbitmq/rabbitmq-server/commit/9772aa8f8256a410bcc13ae5038f949ffe1d5b84))
+* Remove all ct-partition test flakes ([`276370bd6`](https://github.com/rabbitmq/rabbitmq-server/commit/276370bd606caf2962541937306ea8f67ae5aa5f))
+* unit_log_management_SUITE: Simplify code of `log_file_fails_to_initialise_during_startup` ([`5dc474fb1`](https://github.com/rabbitmq/rabbitmq-server/commit/5dc474fb1eed9ef672974d376a56fd589b553783))
+* rabbit_feature_flags: Add a FIXME to try_to_write_enabled_feature_flags_list() ([`e13fbe551`](https://github.com/rabbitmq/rabbitmq-server/commit/e13fbe5519930c3726e3d711b27f9c7b84f53909))
+* rabbit_feature_flags: Restart registry regen if it changed meanwhile ([`63a533df6`](https://github.com/rabbitmq/rabbitmq-server/commit/63a533df6788abecbda5823080125ebe2812367d))
+* rabbit_feature_flags: Fix concurrent registry module reload ([`9f4b27736`](https://github.com/rabbitmq/rabbitmq-server/commit/9f4b27736ab7569f952828963ef3371aa95d3ac9))
+* rabbit_feature_flags: Log more details during registry reloading ([`91d17eb28`](https://github.com/rabbitmq/rabbitmq-server/commit/91d17eb28a81b682b3ce4a4a388d5269e04ddf75))
+* feature_flags_SUITE: Fix Lager configuration ([`6b8407318`](https://github.com/rabbitmq/rabbitmq-server/commit/6b8407318c23797a881399d0b5d1067b0cf2468e))
+* feature_flags_SUITE: New testcase to test concurrent registry loading ([`ccd559495`](https://github.com/rabbitmq/rabbitmq-server/commit/ccd559495ddb7b1fbaee9451c78655a6d8417ef0))
+* rabbit_feature_flags: Translate a comment to English ([`e034a6858`](https://github.com/rabbitmq/rabbitmq-server/commit/e034a68583c3f8725f56e2a1b0260acbde22beff))
+* rabbit_feature_flags: Don't re-initiliaze registry if no feature flags ([`dd45ad537`](https://github.com/rabbitmq/rabbitmq-server/commit/dd45ad5375906e58a673f78264135354c343b0dc))
+* Use rabbit_ct_helpers:await_condition/2 ([`cf30cb864`](https://github.com/rabbitmq/rabbitmq-server/commit/cf30cb864a4d47d3d81209b6b29d2deda65c9cac))
+* Fix flaky test - connection tracking is asynchronous ([`ef499231b`](https://github.com/rabbitmq/rabbitmq-server/commit/ef499231bb4b08a52bc25d56acd55e3031c60f41))
+* Fixes race conditions on rabbit_fifo_int ([`44f62df58`](https://github.com/rabbitmq/rabbitmq-server/commit/44f62df58d4487dbd13ded63aac59f525a7abbc6))
 * Remove a few integration tests that rely on sigkill ([`209273035`](https://github.com/rabbitmq/rabbitmq-server/commit/2092730359a59742fd6b76ff086665e507bdeed6))
 * Factor out common code, add multiple tries ([`d08779efa`](https://github.com/rabbitmq/rabbitmq-server/commit/d08779efacb1879d0cd783eee32d25da694bd3d2))
 * peer_discovery_classic_config_SUITE: Handle dead-locks ([`3a405bea3`](https://github.com/rabbitmq/rabbitmq-server/commit/3a405bea3b2254b9c12231d39c92620d46b3d366))
@@ -478,6 +504,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Improve handling of errors related to unsiffient permissions ([`12a53c2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/12a53c228f72c9dbc183832d284613c14433b50d))
+* Log selected virtual host ([`fb62fde`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fb62fde2dd59126eec883a21ce8441605f482b15))
 * Update copyright (year 2020) ([`22a315e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/22a315e25f270083955e737645e9fc74d09edbbd))
 * Update rabbitmq-components.mk ([`c5083a1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c5083a1686c82b42fdb23545cdeb5e6d77fb1020))
 * Update erlang.mk ([`d6fb338`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d6fb33849a6301a2d318836354d11c18ef730c2b))
@@ -497,6 +525,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Typo fix ([`829687e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/829687e19c0f0da6bc60fa2d6e56929dd5ab33d8))
 * Update copyright (year 2020) ([`1ec473c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1ec473c113d28488a330a814f01909009723e380))
 * Update rabbitmq-components.mk ([`73b63d9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/73b63d9d7fd852331b084dbf26208bdda452dcd8))
 * Update erlang.mk ([`5788110`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5788110a1fa4d405ed0f109c24c5d96b62b8f39f))
@@ -798,6 +827,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Fall back to delete-after where src-delete-after is used in a few more places ([`464a366`](https://github.com/rabbitmq/rabbitmq-shovel/commit/464a366ea43f933fb6220b2e6bd96963ca4818a7))
+* Import rabbit_data_coercion:to_binary/1 ([`c654921`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c6549213f7145132dc613edd257101bd710c17b9))
+* Increase meta-data fidelity ([`d827a97`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d827a97ea0d05d1b26634011ff88498388d7e16f))
 * Change error_string to error as the return is not from the parameters module any more ([`ce2928d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ce2928dc9ccd353ff17fa01584a2b497ea30a2a3))
 * Fix restart banner by using a default for vhost ([`7c34b0c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7c34b0c0524771d803234b5b676e00d8211f15ee))
 * Fix function clause ([`ed85bf1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ed85bf1d929187bb58ef498721d17f09241df732))
@@ -912,6 +944,17 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add info for federation links ([`0caed485`](https://github.com/rabbitmq/rabbitmq-management/commit/0caed48594435bbd63f9d927e5f0eef8a5d3895c))
+* Fix export using python 3 ([`ec983510`](https://github.com/rabbitmq/rabbitmq-management/commit/ec98351075ce9e9f9e2f6dce6a60f8613a47adb9))
+* One more test ([`98ff64cb`](https://github.com/rabbitmq/rabbitmq-management/commit/98ff64cb9532413bd73e02102dd8d83bedfff0b8))
+* Remove a function that's no longer used ([`fc89a6d8`](https://github.com/rabbitmq/rabbitmq-management/commit/fc89a6d826428bffa935f28b244105a5f953a73f))
+* Handle the combination of TLS options and cowboy_opts ([`259739a2`](https://github.com/rabbitmq/rabbitmq-management/commit/259739a2e74765ca2a0cde98e14af15b84889882))
+* Simplify and adapt listener_config_SUITE ([`f6993e95`](https://github.com/rabbitmq/rabbitmq-management/commit/f6993e9565ce588c5d173111b06cab2c7ea7e03c))
+* Squash a compilation warning ([`3ce31a5c`](https://github.com/rabbitmq/rabbitmq-management/commit/3ce31a5c7caeaa2bcf8a54723d84378716ff6696))
+* Squash a compilation warning ([`4a1a534e`](https://github.com/rabbitmq/rabbitmq-management/commit/4a1a534e9995423f6f60193b7967689159607635))
+* Return TLS listener correctly ([`4b2e70c4`](https://github.com/rabbitmq/rabbitmq-management/commit/4b2e70c48b2549cfe90a0f3ee8f24383dad6edd5))
+* Use rabbit_ct_helpers:await_condition/2 to detect rate changes ([`c8c8f97d`](https://github.com/rabbitmq/rabbitmq-management/commit/c8c8f97d1bf6d0698d485d91bad09ba32557afe5))
+* Make pretty_json Python 3 compatible ([`f8aa420b`](https://github.com/rabbitmq/rabbitmq-management/commit/f8aa420b3ce34db689ac52dec0f9fc440ffb7e5f))
 * Encode data to bytes here ([`23b80e1f`](https://github.com/rabbitmq/rabbitmq-management/commit/23b80e1f1f7ca74ca4c4c6d5438daae3caea2c05))
 * Read / write files in binary mode ([`2dda7cae`](https://github.com/rabbitmq/rabbitmq-management/commit/2dda7cae9c653a1d69a2edac6668d7e3edb0110f))
 * Hide consumers when stats are disabled ([`f8ede949`](https://github.com/rabbitmq/rabbitmq-management/commit/f8ede949e6ed30dba9540683adea4b6cdd3829fd))
@@ -987,6 +1030,19 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Use Grafana 6.7.2 schema defaults in Erlang-Distribution ([`70b196c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/70b196c55511609193c575e8994e6eb28f9153b2))
+* Improve make targets & aliases ([`8756baf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8756baff69745c554dc90b7da48d8bc14cc3945d))
+* Add GitHub code owners ([`7f566d2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7f566d2e6c0463eff945c177212fabed0268dc57))
+* Add build & Grafana dashboard badges ([`d037801`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d0378011a986bdd4077000b3a8d141b30ca6c41b))
+* Fix test that was made to fail on purpose ([`50b5662`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/50b56628153826c93540d7d7fad8820bc9d74c56))
+* Print the response body by default ([`f51a604`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f51a604c1210ffd01e4edff5ff74789042f3e4ff))
+* Run tests on GitHub Actions on every push ([`9c2ce63`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9c2ce63c51575743caae30287d5147e4e62ef02e))
+* Bump versions across a number of deps ([`f955463`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f9554634399c2cce8873835f8acc73a09d070e70))
+* Simplify ([`d17e176`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d17e176b800abfec9e51b975388857645fef6277))
+* Explain that the endpoint is at /metrics ([`39ba30a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/39ba30a0b846e126c9b9290839d454b9091fa68c))
+* Handle the combination of TLS options and cowboy_opts ([`5b954d1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5b954d1f650ba8866808bf3956d15698c615f69a))
+* Return TLS listener correctly ([`e25ee28`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e25ee281f008aea8ee2f880177991d66901a65a1))
+* Color labelling grafana fix ([`8efce88`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8efce88497015be625cf4d33554b80b9b978c4f3))
 * Update copyright (year 2020) ([`1fb5736`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1fb5736a985690c46897c41e4e932f9d927c9265))
 * Update rabbitmq-components.mk ([`c7b7e5a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c7b7e5a99697a5b37afc16b42b3db9c4c5e0fbd4))
 * Update erlang.mk ([`2ee5c74`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2ee5c7462646592fcd77492811349510ee59eafb))
@@ -1378,6 +1434,48 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* init-etcd.sh: add /usr/sbin to PATH ([`52c099c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52c099c3a42fe2a392f8d92ca518826b9976e872))
+* Remove an outdated example ([`cecb66d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cecb66ddfa92ac8fd811c88bb169dac5eb2c11b4))
+* Fix syntax errors ([`c487f0a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c487f0a8a3fac74bd4b90d2b1d79c6ef48972c4d))
+* More idempotent tests ([`c73d469`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c73d469fe61d5ea1ff2a70a702a8ef2841ba2dac))
+* Small re-work for test instructions ([`74b6349`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/74b6349a6c26826625db8f8fb27a8b89d3abea4e))
+* Use eetcd 0.3.2 from Hex.pm ([`d25882d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d25882df59500cb2849cd7aed314ca6581af2383))
+* Explain ([`2d30f84`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2d30f84693b9f3f6b0e68422b775b8e18df17fe3))
+* Bump zhongwencool/eetcd to 337c07ebf86 ([`f1df78d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f1df78d68a79bac72e7cbed9616038cb9a5c74fd))
+* Travis: require Bionic which provides daemonize ([`2fefd11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2fefd11d4bbd41008034865ee857e8c5fe1af644))
+* Manually patch .travis.yml ([`d67ba88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d67ba88dbcb8d165d24a3c486f1e7c926f7fd8e8))
+* Make .travis.yml.patch more -p0-friendly ([`766a3fd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/766a3fd8d12284b712399f11cb3850d91472cc3e))
+* We use a Debian package now, drop install_daemonize.sh ([`e4a3fcc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e4a3fccbeadbac6cf2d1d53a737c602b61e598ff))
+* Store .travis.yml modifications as a .travis.yml.patch ([`9b306b1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9b306b1816e97ac6d254bb30fb382d62a282b9f6))
+* Undo changes to .travis.yml ([`db9804a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/db9804ab0b0dd827d1e983a2a10d07e9c0bb638f))
+* Introduce TLS support for connections to etcd ([`1d1bf4b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1d1bf4bd1ebcb4750e3d9a96d241fb21b9767e4d))
+* Output init-etcd.sh exit code and output on failures ([`25b8c0c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/25b8c0cd0aae80560f1d5abfbf1b7cb75fcf91ce))
+* Adapt init-etcd.sh for Linux ([`053d6ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/053d6acc061035b3368abc1afb25ec995f84634d))
+* README updates ([`830ee26`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/830ee26bcd736fa42091cc2f8c19bd32e0773dfd))
+* Add a script that install daemonize(1) ([`6e3b2aa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6e3b2aa5bbf91517a76c394897320e993d9575b2))
+* Obfuscate password in etcd v3 client state ([`838d778`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/838d77842fb194271ca9ee6d1a032211f18d99f6))
+* Initial support for authentication with etcd ([`6d52a78`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6d52a7870c0764bd182226d92f1d5266b0405935))
+* Bump eetcd dependency ref ([`0e0c391`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0e0c3911140ef7f497d2bea5d78eafc2e0c1fd7a))
+* New integration tests ([`2ca8049`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2ca804991060fa07471dabf6f1f26242cde73356))
+* Introduce a script that starts an etcd node ([`3f625b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3f625b966fe96b86e6780ac0b6d3bbc51395f40c))
+* Initial tests for v3 API-based implementation ([`5545ab4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5545ab4d7086c920b7bc6646e21e521f82e81539))
+* Move statem_data to a header file ([`7b95c52`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7b95c520ad25b31ab8bf602a800fe089a6e93f21))
+* Introduce sensible minimums for node key and lock lease TTLs ([`1fb9c65`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1fb9c65f5756ac1f44455b9bf242660f9bd10ab4))
+* Maintain node key's lease continuously ([`47a1641`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/47a16414a61a062698816a9aeba943f6a37dbc45))
+* Switch eetcd dependency back to mainline ([`f5b6fb3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f5b6fb382b169cb0c8ce42cb67c38a071afd908f))
+* Belated Gun messages only arrive when client timeouts are unreasonably low ([`fd1dc1e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fd1dc1e8262d437f008ed9364306ec123b3e1582))
+* Extract a function ([`5b8ee97`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5b8ee97c7bc6da4f86ddab3afd348877c005ead9))
+* Reimplement lock and unlock ops in rabbit_peer_discovery_etcd ([`4ec6d49`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4ec6d4996cfb02d631bac5b569d1e9c0bc10ce19))
+* Switch to michaelklishin/eetcd@a1f8cccc12a1 ([`aa3a60e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/aa3a60efc09d94dab449ebfe2c7b1024be406a25))
+* etcd v3 API lease TTL is in seconds ([`72073e5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/72073e5410987da03aec9abf111facdb541be8a9))
+* Bump eetcd ([`e5639f7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e5639f7d336077c1dd1a4ed0be3d1b0fdcde7c29))
+* List existing cluster members via etcd v3 API ([`4028cec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4028cec07562b1a38530254392bc44329ddea66a))
+* Rework etcd client management so that it does not block application stop ([`06f1e9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/06f1e9a7709320ce18cf94719e146644e1045dde))
+* Explain ([`b731684`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b73168441a858c4b8fa7507f2a8b7f8e102d2da8))
+* Anchor etcd v3 API client under rabbit_sup ([`1d87f5c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1d87f5c9955f4cef2bc197932740595fa92174da))
+* Don't use persistent cluster ID in etcd cluster name calculation ([`18b47d8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/18b47d8b680670f1823ff6045ec99cbdff32c1d4))
+* Initialise etcd v3 API client early ([`1d62854`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1d62854c06ec63a4d375e38e54777722da5609f8))
+* Initial steps towards switching to v3 API ([`378df4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/378df4a8e3126c94afa81fd72ae9a2fd8e8eb0d8))
 * Update copyright (year 2020) ([`54c0ae0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/54c0ae094dabf3ee2b7617e54027f92c26561f7a))
 * Update rabbitmq-components.mk ([`52bd910`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52bd9103e397f53e65fe1700b25b69aeb10bc905))
 * Update erlang.mk ([`0061ed1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0061ed1da89633dd3b128abaa54cb4dfe403e256))
@@ -1400,6 +1498,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add timeout to rabbitmqctl wait statement ([`6945402`](https://github.com/rabbitmq/rabbitmq-server-release/commit/694540270c8d1ef14a78812709a2b28776727483))
 * Travis CI: Restore correct configuration ([`f9add37`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f9add37c60d64d175d3102e6df927571c19ecafc))
 * Bump OTP to 22.3 for Docker image ([`d4f20ff`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d4f20ff1d2a7c8b699a8c714f9a9aab6dd9d2d7c))
 * Use `J` tar flag for extracting `.tar.xz` ([`5be133f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5be133f49eb60c2576571afd7aeaed36be866f86))
@@ -1771,6 +1870,32 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* dynamic_ha_SUITE: make some tests less timing-dependent ([`9ccb9c5c4`](https://github.com/rabbitmq/rabbitmq-server/commit/9ccb9c5c4285bd6f6597e7d9f379f74c021e2989))
+* Simplify a flaky test that overlaps with other tests and suites ([`fdec832f8`](https://github.com/rabbitmq/rabbitmq-server/commit/fdec832f88d0df282d1acab649a858a823d0c184))
+* Add docs for check_if_node_is_mirror_sync_critical and check_if_node_is_quorum_critical ([`eab1148b9`](https://github.com/rabbitmq/rabbitmq-server/commit/eab1148b9f7e519df97b1e9556d58d10bb670b56))
+* Wait until node detects new cluster configuration ([`ae07ff289`](https://github.com/rabbitmq/rabbitmq-server/commit/ae07ff2892892068bda8abc996f7b4d2150fdf3f))
+* Attempt to correct a test ([`be144f487`](https://github.com/rabbitmq/rabbitmq-server/commit/be144f487c2eb69df0e6c39a58e3ce0adb8d8a26))
+* Remove tests from ct-simple_ha that fail frequently ([`9aced82a5`](https://github.com/rabbitmq/rabbitmq-server/commit/9aced82a5bdf25aa9819556e8ee1f5134668af18))
+* Remove publisher_confirms & confirm_nack from mirrored_queue tests ([`838632f3d`](https://github.com/rabbitmq/rabbitmq-server/commit/838632f3dffd56c9112c0d546027e8ce45ec08fc))
+* Remove rejects_survive test flake ([`eb079377b`](https://github.com/rabbitmq/rabbitmq-server/commit/eb079377b3064a646cf4f24f88fafcc2ba1a4a46))
+* Remove variable_queue_fold test flake ([`229ac6bfb`](https://github.com/rabbitmq/rabbitmq-server/commit/229ac6bfb7429b12bfb9ebe37eb5431d90f7268c))
+* Remove calculate_client_local test flake ([`12e3ad79e`](https://github.com/rabbitmq/rabbitmq-server/commit/12e3ad79eef8c21b39502f3e3ff55f63ea479e21))
+* Remove mixed_dead_alive_queues_reject test flake ([`d8771acee`](https://github.com/rabbitmq/rabbitmq-server/commit/d8771acee402446071b945c76b9dc737e572b992))
+* Remove member_death test flake ([`598c14f76`](https://github.com/rabbitmq/rabbitmq-server/commit/598c14f76ff593f19faa0a01458273dc5b09197b))
+* Remove dead_queue_rejects test flake ([`9772aa8f8`](https://github.com/rabbitmq/rabbitmq-server/commit/9772aa8f8256a410bcc13ae5038f949ffe1d5b84))
+* Remove all ct-partition test flakes ([`276370bd6`](https://github.com/rabbitmq/rabbitmq-server/commit/276370bd606caf2962541937306ea8f67ae5aa5f))
+* unit_log_management_SUITE: Simplify code of `log_file_fails_to_initialise_during_startup` ([`5dc474fb1`](https://github.com/rabbitmq/rabbitmq-server/commit/5dc474fb1eed9ef672974d376a56fd589b553783))
+* rabbit_feature_flags: Add a FIXME to try_to_write_enabled_feature_flags_list() ([`e13fbe551`](https://github.com/rabbitmq/rabbitmq-server/commit/e13fbe5519930c3726e3d711b27f9c7b84f53909))
+* rabbit_feature_flags: Restart registry regen if it changed meanwhile ([`63a533df6`](https://github.com/rabbitmq/rabbitmq-server/commit/63a533df6788abecbda5823080125ebe2812367d))
+* rabbit_feature_flags: Fix concurrent registry module reload ([`9f4b27736`](https://github.com/rabbitmq/rabbitmq-server/commit/9f4b27736ab7569f952828963ef3371aa95d3ac9))
+* rabbit_feature_flags: Log more details during registry reloading ([`91d17eb28`](https://github.com/rabbitmq/rabbitmq-server/commit/91d17eb28a81b682b3ce4a4a388d5269e04ddf75))
+* feature_flags_SUITE: Fix Lager configuration ([`6b8407318`](https://github.com/rabbitmq/rabbitmq-server/commit/6b8407318c23797a881399d0b5d1067b0cf2468e))
+* feature_flags_SUITE: New testcase to test concurrent registry loading ([`ccd559495`](https://github.com/rabbitmq/rabbitmq-server/commit/ccd559495ddb7b1fbaee9451c78655a6d8417ef0))
+* rabbit_feature_flags: Translate a comment to English ([`e034a6858`](https://github.com/rabbitmq/rabbitmq-server/commit/e034a68583c3f8725f56e2a1b0260acbde22beff))
+* rabbit_feature_flags: Don't re-initiliaze registry if no feature flags ([`dd45ad537`](https://github.com/rabbitmq/rabbitmq-server/commit/dd45ad5375906e58a673f78264135354c343b0dc))
+* Use rabbit_ct_helpers:await_condition/2 ([`cf30cb864`](https://github.com/rabbitmq/rabbitmq-server/commit/cf30cb864a4d47d3d81209b6b29d2deda65c9cac))
+* Fix flaky test - connection tracking is asynchronous ([`ef499231b`](https://github.com/rabbitmq/rabbitmq-server/commit/ef499231bb4b08a52bc25d56acd55e3031c60f41))
+* Fixes race conditions on rabbit_fifo_int ([`44f62df58`](https://github.com/rabbitmq/rabbitmq-server/commit/44f62df58d4487dbd13ded63aac59f525a7abbc6))
 * Remove a few integration tests that rely on sigkill ([`209273035`](https://github.com/rabbitmq/rabbitmq-server/commit/2092730359a59742fd6b76ff086665e507bdeed6))
 * Factor out common code, add multiple tries ([`d08779efa`](https://github.com/rabbitmq/rabbitmq-server/commit/d08779efacb1879d0cd783eee32d25da694bd3d2))
 * peer_discovery_classic_config_SUITE: Handle dead-locks ([`3a405bea3`](https://github.com/rabbitmq/rabbitmq-server/commit/3a405bea3b2254b9c12231d39c92620d46b3d366))
@@ -3126,6 +3251,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Improve handling of errors related to unsiffient permissions ([`12a53c2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/12a53c228f72c9dbc183832d284613c14433b50d))
+* Log selected virtual host ([`fb62fde`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fb62fde2dd59126eec883a21ce8441605f482b15))
 * Update copyright (year 2020) ([`22a315e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/22a315e25f270083955e737645e9fc74d09edbbd))
 * Update rabbitmq-components.mk ([`c5083a1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c5083a1686c82b42fdb23545cdeb5e6d77fb1020))
 * Update erlang.mk ([`d6fb338`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d6fb33849a6301a2d318836354d11c18ef730c2b))
@@ -3212,6 +3339,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Typo fix ([`829687e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/829687e19c0f0da6bc60fa2d6e56929dd5ab33d8))
 * Update copyright (year 2020) ([`1ec473c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1ec473c113d28488a330a814f01909009723e380))
 * Update rabbitmq-components.mk ([`73b63d9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/73b63d9d7fd852331b084dbf26208bdda452dcd8))
 * Update erlang.mk ([`5788110`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5788110a1fa4d405ed0f109c24c5d96b62b8f39f))
@@ -4382,6 +4510,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fall back to delete-after where src-delete-after is used in a few more places ([`464a366`](https://github.com/rabbitmq/rabbitmq-shovel/commit/464a366ea43f933fb6220b2e6bd96963ca4818a7))
+* Import rabbit_data_coercion:to_binary/1 ([`c654921`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c6549213f7145132dc613edd257101bd710c17b9))
+* Increase meta-data fidelity ([`d827a97`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d827a97ea0d05d1b26634011ff88498388d7e16f))
 * Change error_string to error as the return is not from the parameters module any more ([`ce2928d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ce2928dc9ccd353ff17fa01584a2b497ea30a2a3))
 * Fix restart banner by using a default for vhost ([`7c34b0c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7c34b0c0524771d803234b5b676e00d8211f15ee))
 * Fix function clause ([`ed85bf1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ed85bf1d929187bb58ef498721d17f09241df732))
@@ -4874,6 +5005,17 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Add info for federation links ([`0caed485`](https://github.com/rabbitmq/rabbitmq-management/commit/0caed48594435bbd63f9d927e5f0eef8a5d3895c))
+* Fix export using python 3 ([`ec983510`](https://github.com/rabbitmq/rabbitmq-management/commit/ec98351075ce9e9f9e2f6dce6a60f8613a47adb9))
+* One more test ([`98ff64cb`](https://github.com/rabbitmq/rabbitmq-management/commit/98ff64cb9532413bd73e02102dd8d83bedfff0b8))
+* Remove a function that's no longer used ([`fc89a6d8`](https://github.com/rabbitmq/rabbitmq-management/commit/fc89a6d826428bffa935f28b244105a5f953a73f))
+* Handle the combination of TLS options and cowboy_opts ([`259739a2`](https://github.com/rabbitmq/rabbitmq-management/commit/259739a2e74765ca2a0cde98e14af15b84889882))
+* Simplify and adapt listener_config_SUITE ([`f6993e95`](https://github.com/rabbitmq/rabbitmq-management/commit/f6993e9565ce588c5d173111b06cab2c7ea7e03c))
+* Squash a compilation warning ([`3ce31a5c`](https://github.com/rabbitmq/rabbitmq-management/commit/3ce31a5c7caeaa2bcf8a54723d84378716ff6696))
+* Squash a compilation warning ([`4a1a534e`](https://github.com/rabbitmq/rabbitmq-management/commit/4a1a534e9995423f6f60193b7967689159607635))
+* Return TLS listener correctly ([`4b2e70c4`](https://github.com/rabbitmq/rabbitmq-management/commit/4b2e70c48b2549cfe90a0f3ee8f24383dad6edd5))
+* Use rabbit_ct_helpers:await_condition/2 to detect rate changes ([`c8c8f97d`](https://github.com/rabbitmq/rabbitmq-management/commit/c8c8f97d1bf6d0698d485d91bad09ba32557afe5))
+* Make pretty_json Python 3 compatible ([`f8aa420b`](https://github.com/rabbitmq/rabbitmq-management/commit/f8aa420b3ce34db689ac52dec0f9fc440ffb7e5f))
 * Encode data to bytes here ([`23b80e1f`](https://github.com/rabbitmq/rabbitmq-management/commit/23b80e1f1f7ca74ca4c4c6d5438daae3caea2c05))
 * Read / write files in binary mode ([`2dda7cae`](https://github.com/rabbitmq/rabbitmq-management/commit/2dda7cae9c653a1d69a2edac6668d7e3edb0110f))
 * Hide consumers when stats are disabled ([`f8ede949`](https://github.com/rabbitmq/rabbitmq-management/commit/f8ede949e6ed30dba9540683adea4b6cdd3829fd))
@@ -5277,6 +5419,19 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Use Grafana 6.7.2 schema defaults in Erlang-Distribution ([`70b196c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/70b196c55511609193c575e8994e6eb28f9153b2))
+* Improve make targets & aliases ([`8756baf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8756baff69745c554dc90b7da48d8bc14cc3945d))
+* Add GitHub code owners ([`7f566d2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7f566d2e6c0463eff945c177212fabed0268dc57))
+* Add build & Grafana dashboard badges ([`d037801`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d0378011a986bdd4077000b3a8d141b30ca6c41b))
+* Fix test that was made to fail on purpose ([`50b5662`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/50b56628153826c93540d7d7fad8820bc9d74c56))
+* Print the response body by default ([`f51a604`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f51a604c1210ffd01e4edff5ff74789042f3e4ff))
+* Run tests on GitHub Actions on every push ([`9c2ce63`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9c2ce63c51575743caae30287d5147e4e62ef02e))
+* Bump versions across a number of deps ([`f955463`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f9554634399c2cce8873835f8acc73a09d070e70))
+* Simplify ([`d17e176`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d17e176b800abfec9e51b975388857645fef6277))
+* Explain that the endpoint is at /metrics ([`39ba30a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/39ba30a0b846e126c9b9290839d454b9091fa68c))
+* Handle the combination of TLS options and cowboy_opts ([`5b954d1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5b954d1f650ba8866808bf3956d15698c615f69a))
+* Return TLS listener correctly ([`e25ee28`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e25ee281f008aea8ee2f880177991d66901a65a1))
+* Color labelling grafana fix ([`8efce88`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8efce88497015be625cf4d33554b80b9b978c4f3))
 * Update copyright (year 2020) ([`1fb5736`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1fb5736a985690c46897c41e4e932f9d927c9265))
 * Update rabbitmq-components.mk ([`c7b7e5a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c7b7e5a99697a5b37afc16b42b3db9c4c5e0fbd4))
 * Update erlang.mk ([`2ee5c74`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2ee5c7462646592fcd77492811349510ee59eafb))
@@ -6475,6 +6630,48 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* init-etcd.sh: add /usr/sbin to PATH ([`52c099c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52c099c3a42fe2a392f8d92ca518826b9976e872))
+* Remove an outdated example ([`cecb66d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cecb66ddfa92ac8fd811c88bb169dac5eb2c11b4))
+* Fix syntax errors ([`c487f0a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c487f0a8a3fac74bd4b90d2b1d79c6ef48972c4d))
+* More idempotent tests ([`c73d469`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c73d469fe61d5ea1ff2a70a702a8ef2841ba2dac))
+* Small re-work for test instructions ([`74b6349`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/74b6349a6c26826625db8f8fb27a8b89d3abea4e))
+* Use eetcd 0.3.2 from Hex.pm ([`d25882d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d25882df59500cb2849cd7aed314ca6581af2383))
+* Explain ([`2d30f84`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2d30f84693b9f3f6b0e68422b775b8e18df17fe3))
+* Bump zhongwencool/eetcd to 337c07ebf86 ([`f1df78d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f1df78d68a79bac72e7cbed9616038cb9a5c74fd))
+* Travis: require Bionic which provides daemonize ([`2fefd11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2fefd11d4bbd41008034865ee857e8c5fe1af644))
+* Manually patch .travis.yml ([`d67ba88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d67ba88dbcb8d165d24a3c486f1e7c926f7fd8e8))
+* Make .travis.yml.patch more -p0-friendly ([`766a3fd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/766a3fd8d12284b712399f11cb3850d91472cc3e))
+* We use a Debian package now, drop install_daemonize.sh ([`e4a3fcc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e4a3fccbeadbac6cf2d1d53a737c602b61e598ff))
+* Store .travis.yml modifications as a .travis.yml.patch ([`9b306b1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9b306b1816e97ac6d254bb30fb382d62a282b9f6))
+* Undo changes to .travis.yml ([`db9804a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/db9804ab0b0dd827d1e983a2a10d07e9c0bb638f))
+* Introduce TLS support for connections to etcd ([`1d1bf4b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1d1bf4bd1ebcb4750e3d9a96d241fb21b9767e4d))
+* Output init-etcd.sh exit code and output on failures ([`25b8c0c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/25b8c0cd0aae80560f1d5abfbf1b7cb75fcf91ce))
+* Adapt init-etcd.sh for Linux ([`053d6ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/053d6acc061035b3368abc1afb25ec995f84634d))
+* README updates ([`830ee26`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/830ee26bcd736fa42091cc2f8c19bd32e0773dfd))
+* Add a script that install daemonize(1) ([`6e3b2aa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6e3b2aa5bbf91517a76c394897320e993d9575b2))
+* Obfuscate password in etcd v3 client state ([`838d778`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/838d77842fb194271ca9ee6d1a032211f18d99f6))
+* Initial support for authentication with etcd ([`6d52a78`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6d52a7870c0764bd182226d92f1d5266b0405935))
+* Bump eetcd dependency ref ([`0e0c391`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0e0c3911140ef7f497d2bea5d78eafc2e0c1fd7a))
+* New integration tests ([`2ca8049`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2ca804991060fa07471dabf6f1f26242cde73356))
+* Introduce a script that starts an etcd node ([`3f625b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3f625b966fe96b86e6780ac0b6d3bbc51395f40c))
+* Initial tests for v3 API-based implementation ([`5545ab4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5545ab4d7086c920b7bc6646e21e521f82e81539))
+* Move statem_data to a header file ([`7b95c52`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7b95c520ad25b31ab8bf602a800fe089a6e93f21))
+* Introduce sensible minimums for node key and lock lease TTLs ([`1fb9c65`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1fb9c65f5756ac1f44455b9bf242660f9bd10ab4))
+* Maintain node key's lease continuously ([`47a1641`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/47a16414a61a062698816a9aeba943f6a37dbc45))
+* Switch eetcd dependency back to mainline ([`f5b6fb3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f5b6fb382b169cb0c8ce42cb67c38a071afd908f))
+* Belated Gun messages only arrive when client timeouts are unreasonably low ([`fd1dc1e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fd1dc1e8262d437f008ed9364306ec123b3e1582))
+* Extract a function ([`5b8ee97`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5b8ee97c7bc6da4f86ddab3afd348877c005ead9))
+* Reimplement lock and unlock ops in rabbit_peer_discovery_etcd ([`4ec6d49`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4ec6d4996cfb02d631bac5b569d1e9c0bc10ce19))
+* Switch to michaelklishin/eetcd@a1f8cccc12a1 ([`aa3a60e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/aa3a60efc09d94dab449ebfe2c7b1024be406a25))
+* etcd v3 API lease TTL is in seconds ([`72073e5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/72073e5410987da03aec9abf111facdb541be8a9))
+* Bump eetcd ([`e5639f7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e5639f7d336077c1dd1a4ed0be3d1b0fdcde7c29))
+* List existing cluster members via etcd v3 API ([`4028cec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4028cec07562b1a38530254392bc44329ddea66a))
+* Rework etcd client management so that it does not block application stop ([`06f1e9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/06f1e9a7709320ce18cf94719e146644e1045dde))
+* Explain ([`b731684`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b73168441a858c4b8fa7507f2a8b7f8e102d2da8))
+* Anchor etcd v3 API client under rabbit_sup ([`1d87f5c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1d87f5c9955f4cef2bc197932740595fa92174da))
+* Don't use persistent cluster ID in etcd cluster name calculation ([`18b47d8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/18b47d8b680670f1823ff6045ec99cbdff32c1d4))
+* Initialise etcd v3 API client early ([`1d62854`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1d62854c06ec63a4d375e38e54777722da5609f8))
+* Initial steps towards switching to v3 API ([`378df4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/378df4a8e3126c94afa81fd72ae9a2fd8e8eb0d8))
 * Update copyright (year 2020) ([`54c0ae0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/54c0ae094dabf3ee2b7617e54027f92c26561f7a))
 * Update rabbitmq-components.mk ([`52bd910`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52bd9103e397f53e65fe1700b25b69aeb10bc905))
 * Update erlang.mk ([`0061ed1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0061ed1da89633dd3b128abaa54cb4dfe403e256))
@@ -6565,6 +6762,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add timeout to rabbitmqctl wait statement ([`6945402`](https://github.com/rabbitmq/rabbitmq-server-release/commit/694540270c8d1ef14a78812709a2b28776727483))
 * Travis CI: Restore correct configuration ([`f9add37`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f9add37c60d64d175d3102e6df927571c19ecafc))
 * Bump OTP to 22.3 for Docker image ([`d4f20ff`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d4f20ff1d2a7c8b699a8c714f9a9aab6dd9d2d7c))
 * Use `J` tar flag for extracting `.tar.xz` ([`5be133f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5be133f49eb60c2576571afd7aeaed36be866f86))
