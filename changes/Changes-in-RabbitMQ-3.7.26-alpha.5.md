@@ -4,6 +4,7 @@
 
 Commits since `v3.7.25`:
 
+* Merge pull request #47 from rabbitmq/rabbitmq-amqp1.0-client-45-2 ([`2b9c01b`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/2b9c01b24660730ac0cd9eb323aac7ee45635f5a))
 * Merge pull request #46 from rabbitmq/rabbitmq-amqp1.0-client-45 ([`37e6955`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/37e6955da540790b7dc66df7689ef2f23420112a))
 * Merge pull request #44 from rabbitmq/handle-heartbeat-in-close_sent ([`d9c3ed0`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/d9c3ed05db8c8359471624986fa9227bb0141387))
 
@@ -31,6 +32,7 @@ Commits since `v3.7.25`:
 
 Commits since `v3.7.25`:
 
+* Merge pull request #47 from rabbitmq/rabbitmq-amqp1.0-client-45-2 ([`2b9c01b`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/2b9c01b24660730ac0cd9eb323aac7ee45635f5a))
 * Merge pull request #46 from rabbitmq/rabbitmq-amqp1.0-client-45 ([`37e6955`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/37e6955da540790b7dc66df7689ef2f23420112a))
 * Merge pull request #44 from rabbitmq/handle-heartbeat-in-close_sent ([`d9c3ed0`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/d9c3ed05db8c8359471624986fa9227bb0141387))
 
