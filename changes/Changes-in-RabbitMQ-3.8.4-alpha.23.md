@@ -138,16 +138,6 @@ Commits since `v3.8.3`:
 * dynamic_ha_SUITE: Increase the chance of concurrent rebalances ([`3b1bf444e`](https://github.com/rabbitmq/rabbitmq-server/commit/3b1bf444eb306202b2fbbfca2cd625e496bb0892))
 * Update erlang.mk ([`b1711b732`](https://github.com/rabbitmq/rabbitmq-server/commit/b1711b732e109433e8446211f3f0bf880a55922f))
 
-## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
-
-Commits since `v3.8.3-rc.2`:
-
-* Travis CI: Update config from rabbitmq-common ([`41c4597`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/41c459759b9f019f95c4103e05e81b55a7da987b))
-* Update erlang.mk ([`91a861f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/91a861f87cfdf2add734b32c842558831c27db15))
-* Update rabbitmq-components.mk ([`1e5ca41`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/1e5ca4139efd0e634e267a4f6d64732ab5392db9))
-* Makefile: Add rabbit_common to $BUILD_DEPS ([`6480fa4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/6480fa4a0c6a56337c91af74c3bddd2128d411ae))
-* Makefile: Include Erlang.mk plugins ([`60a533f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/60a533fc23cbacc55dd3bededfd9a25b4036e3ee))
-
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
 Commits since `v3.8.3`:
@@ -392,6 +382,8 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Update rabbitmq-components.mk ([`50a32d9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/50a32d99e3fdfc8ebf0f0980208c160eb1885974))
+* Update rabbitmq-components.mk ([`ec86583`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ec865833e299ab9a10b22b1c699eec1a8d1da564))
 * Travis CI: Restore correct configuration (3.8.x) ([`a9e987b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a9e987b2ffb5acb2397a4fadee602a650bf69449))
 * Debian: Bump minimum required Elixir to 1.8.0 ([`1ea0461`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1ea04617b4482966178d123d296f3e6cb2743766))
 * packaging: Don't load rabbitmq-env from init scripts ([`7b2eb0f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7b2eb0f60434244cbed4e5d855d10129bcb582aa))
@@ -543,18 +535,6 @@ Commits since `v3.8.3`:
 * dynamic_ha_SUITE: Increase the chance of concurrent rebalances ([`3b1bf444e`](https://github.com/rabbitmq/rabbitmq-server/commit/3b1bf444eb306202b2fbbfca2cd625e496bb0892))
 * Update erlang.mk ([`b1711b732`](https://github.com/rabbitmq/rabbitmq-server/commit/b1711b732e109433e8446211f3f0bf880a55922f))
 
-## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
-
-Commits since `v3.8.2`:
-
-* Travis CI: Update config from rabbitmq-common ([`41c4597`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/41c459759b9f019f95c4103e05e81b55a7da987b))
-* Update erlang.mk ([`91a861f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/91a861f87cfdf2add734b32c842558831c27db15))
-* Update rabbitmq-components.mk ([`1e5ca41`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/1e5ca4139efd0e634e267a4f6d64732ab5392db9))
-* Makefile: Add rabbit_common to $BUILD_DEPS ([`6480fa4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/6480fa4a0c6a56337c91af74c3bddd2128d411ae))
-* Makefile: Include Erlang.mk plugins ([`60a533f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/60a533fc23cbacc55dd3bededfd9a25b4036e3ee))
-* Git: Sync .gitignore from master ([`daae3c2`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/daae3c21c135edf97dd650ef253e27fc9834b213))
-* Update rabbitmq-components.mk ([`5966dcf`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/5966dcfd68baf27a7074a270f9d5e7de616e4ba1))
-
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
 Commits since `v3.8.3`:
@@ -799,6 +779,8 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Update rabbitmq-components.mk ([`50a32d9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/50a32d99e3fdfc8ebf0f0980208c160eb1885974))
+* Update rabbitmq-components.mk ([`ec86583`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ec865833e299ab9a10b22b1c699eec1a8d1da564))
 * Travis CI: Restore correct configuration (3.8.x) ([`a9e987b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a9e987b2ffb5acb2397a4fadee602a650bf69449))
 * Debian: Bump minimum required Elixir to 1.8.0 ([`1ea0461`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1ea04617b4482966178d123d296f3e6cb2743766))
 * packaging: Don't load rabbitmq-env from init scripts ([`7b2eb0f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7b2eb0f60434244cbed4e5d855d10129bcb582aa))
