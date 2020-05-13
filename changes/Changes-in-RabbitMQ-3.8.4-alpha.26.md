@@ -210,6 +210,9 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Revert "Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader" ([`0daca1f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/0daca1fd077b748c92c4a4b9cc035cd0de70859b))
+* Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader ([`2fecb54`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/2fecb54f040c9fa065841bc7e593ad9be5cf73cd))
+* Merge pull request #48 from bougueil/sasl_outcome_failure_codes ([`91fa24b`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/91fa24bc3718054482baa4efa7e9b5aecd305ec1))
 * Update rabbitmq-components.mk ([`4d108d0`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/4d108d0dfc6b102552c0cd62eaa32c3fc7e60cfc))
 * Merge pull request #47 from rabbitmq/rabbitmq-amqp1.0-client-45-2 ([`4340e0d`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/4340e0d939f7e4096bb1134e930c86d325821295))
 * Merge pull request #46 from rabbitmq/rabbitmq-amqp1.0-client-45 ([`8db0ed6`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/8db0ed6aa007ac5c968b73ddbb1c49f1f08cbc17))
@@ -781,6 +784,9 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Revert "Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader" ([`0daca1f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/0daca1fd077b748c92c4a4b9cc035cd0de70859b))
+* Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader ([`2fecb54`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/2fecb54f040c9fa065841bc7e593ad9be5cf73cd))
+* Merge pull request #48 from bougueil/sasl_outcome_failure_codes ([`91fa24b`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/91fa24bc3718054482baa4efa7e9b5aecd305ec1))
 * Update rabbitmq-components.mk ([`4d108d0`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/4d108d0dfc6b102552c0cd62eaa32c3fc7e60cfc))
 * Merge pull request #47 from rabbitmq/rabbitmq-amqp1.0-client-45-2 ([`4340e0d`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/4340e0d939f7e4096bb1134e930c86d325821295))
 * Merge pull request #46 from rabbitmq/rabbitmq-amqp1.0-client-45 ([`8db0ed6`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/8db0ed6aa007ac5c968b73ddbb1c49f1f08cbc17))
