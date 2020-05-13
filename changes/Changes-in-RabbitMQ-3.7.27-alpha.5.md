@@ -2,11 +2,11 @@
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
-Commits since `v3.7.25`:
+Commits since `v3.7.26`:
 
-* Merge pull request #47 from rabbitmq/rabbitmq-amqp1.0-client-45-2 ([`2b9c01b`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/2b9c01b24660730ac0cd9eb323aac7ee45635f5a))
-* Merge pull request #46 from rabbitmq/rabbitmq-amqp1.0-client-45 ([`37e6955`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/37e6955da540790b7dc66df7689ef2f23420112a))
-* Merge pull request #44 from rabbitmq/handle-heartbeat-in-close_sent ([`d9c3ed0`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/d9c3ed05db8c8359471624986fa9227bb0141387))
+* Revert "Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader" ([`01d8311`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/01d83116b1b93ecaa12ad778ad32787c781eab66))
+* Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader ([`826cbb4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/826cbb45eaba1ca3069217364e8ce45f343e414c))
+* Merge pull request #48 from bougueil/sasl_outcome_failure_codes ([`591147a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/591147acf572a68826c8dd865042b9c4ae309732))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
@@ -42,11 +42,11 @@ Commits since `v3.7.26`:
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
-Commits since `v3.7.25`:
+Commits since `v3.7.26`:
 
-* Merge pull request #47 from rabbitmq/rabbitmq-amqp1.0-client-45-2 ([`2b9c01b`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/2b9c01b24660730ac0cd9eb323aac7ee45635f5a))
-* Merge pull request #46 from rabbitmq/rabbitmq-amqp1.0-client-45 ([`37e6955`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/37e6955da540790b7dc66df7689ef2f23420112a))
-* Merge pull request #44 from rabbitmq/handle-heartbeat-in-close_sent ([`d9c3ed0`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/d9c3ed05db8c8359471624986fa9227bb0141387))
+* Revert "Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader" ([`01d8311`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/01d83116b1b93ecaa12ad778ad32787c781eab66))
+* Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader ([`826cbb4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/826cbb45eaba1ca3069217364e8ce45f343e414c))
+* Merge pull request #48 from bougueil/sasl_outcome_failure_codes ([`591147a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/591147acf572a68826c8dd865042b9c4ae309732))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
