@@ -222,6 +222,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* rabbit_amqp1_0_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`92460dc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/92460dcee39d4d53fe5762c52bfe405808c52ea5))
 * Update rabbitmq-components.mk ([`2cdc8db`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2cdc8dbaf90059df6960de77c88928cb10f725c5))
 * Improve handling of errors related to unsiffient permissions ([`92d6534`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/92d653433d4e4e39850140e55d5afde1701669f5))
 * Log selected virtual host ([`ef8badd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ef8baddb1d1f62e2b5e3d8718214d0f9c037aae4))
@@ -559,6 +560,8 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Update rabbitmq-components.mk ([`901c3b3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/901c3b37524a8a95d90286ce959f4dddcb82dc05))
+* Merge pull request #130 from nicolasbock/watch ([`615d95a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/615d95a77bb24d745993e3a5daabd4baf7437698))
 * Update rabbitmq-components.mk ([`50a32d9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/50a32d99e3fdfc8ebf0f0980208c160eb1885974))
 * Update rabbitmq-components.mk ([`ec86583`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ec865833e299ab9a10b22b1c699eec1a8d1da564))
 * Travis CI: Restore correct configuration (3.8.x) ([`a9e987b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a9e987b2ffb5acb2397a4fadee602a650bf69449))
@@ -796,6 +799,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* rabbit_amqp1_0_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`92460dc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/92460dcee39d4d53fe5762c52bfe405808c52ea5))
 * Update rabbitmq-components.mk ([`2cdc8db`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2cdc8dbaf90059df6960de77c88928cb10f725c5))
 * Improve handling of errors related to unsiffient permissions ([`92d6534`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/92d653433d4e4e39850140e55d5afde1701669f5))
 * Log selected virtual host ([`ef8badd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ef8baddb1d1f62e2b5e3d8718214d0f9c037aae4))
@@ -1133,6 +1137,8 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Update rabbitmq-components.mk ([`901c3b3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/901c3b37524a8a95d90286ce959f4dddcb82dc05))
+* Merge pull request #130 from nicolasbock/watch ([`615d95a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/615d95a77bb24d745993e3a5daabd4baf7437698))
 * Update rabbitmq-components.mk ([`50a32d9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/50a32d99e3fdfc8ebf0f0980208c160eb1885974))
 * Update rabbitmq-components.mk ([`ec86583`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ec865833e299ab9a10b22b1c699eec1a8d1da564))
 * Travis CI: Restore correct configuration (3.8.x) ([`a9e987b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a9e987b2ffb5acb2397a4fadee602a650bf69449))
