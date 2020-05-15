@@ -8,6 +8,12 @@ Commits since `v3.7.26`:
 * Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader ([`826cbb4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/826cbb45eaba1ca3069217364e8ce45f343e414c))
 * Merge pull request #48 from bougueil/sasl_outcome_failure_codes ([`591147a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/591147acf572a68826c8dd865042b9c4ae309732))
 
+## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
+
+Commits since `v3.7.26`:
+
+* rabbit_amqp1_0_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`6b2c803`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6b2c803dcd30ffa41bea873e18bc72d0ec8a88d9))
+
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
 Commits since `v3.7.26`:
@@ -37,6 +43,13 @@ Commits since `v3.7.26`:
 Commits since `v3.7.26`:
 
 * Fix export using python 3 ([`c43478b9`](https://github.com/rabbitmq/rabbitmq-management/commit/c43478b9784b19539f9c93fc2474ed4b88790acd))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.26`:
+
+* Update rabbitmq-components.mk ([`bebb403`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bebb40387d77eba131cdbb230c3200e8248205b8))
+* Merge pull request #130 from nicolasbock/watch ([`d75683b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d75683b854948f5f206563d794bfa88d6269f97a))
 
 # Changes since RabbitMQ 3.7.26
 
@@ -48,6 +61,12 @@ Commits since `v3.7.26`:
 * Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader ([`826cbb4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/826cbb45eaba1ca3069217364e8ce45f343e414c))
 * Merge pull request #48 from bougueil/sasl_outcome_failure_codes ([`591147a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/591147acf572a68826c8dd865042b9c4ae309732))
 
+## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
+
+Commits since `v3.7.26`:
+
+* rabbit_amqp1_0_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`6b2c803`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6b2c803dcd30ffa41bea873e18bc72d0ec8a88d9))
+
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
 Commits since `v3.7.26`:
@@ -77,3 +96,10 @@ Commits since `v3.7.26`:
 Commits since `v3.7.26`:
 
 * Fix export using python 3 ([`c43478b9`](https://github.com/rabbitmq/rabbitmq-management/commit/c43478b9784b19539f9c93fc2474ed4b88790acd))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.26`:
+
+* Update rabbitmq-components.mk ([`bebb403`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bebb40387d77eba131cdbb230c3200e8248205b8))
+* Merge pull request #130 from nicolasbock/watch ([`d75683b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d75683b854948f5f206563d794bfa88d6269f97a))
