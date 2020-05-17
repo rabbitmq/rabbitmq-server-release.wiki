@@ -643,6 +643,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Add package changelog entries for 3.8.4-beta.1 ([`3a9e2b8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a9e2b8636357c2a89cd12d7ce7d02c2cc82f857))
 * Update rabbitmq-components.mk ([`901c3b3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/901c3b37524a8a95d90286ce959f4dddcb82dc05))
 * Merge pull request #130 from nicolasbock/watch ([`615d95a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/615d95a77bb24d745993e3a5daabd4baf7437698))
 * Update rabbitmq-components.mk ([`50a32d9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/50a32d99e3fdfc8ebf0f0980208c160eb1885974))
@@ -1303,6 +1304,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Add package changelog entries for 3.8.4-beta.1 ([`3a9e2b8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a9e2b8636357c2a89cd12d7ce7d02c2cc82f857))
 * Update rabbitmq-components.mk ([`901c3b3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/901c3b37524a8a95d90286ce959f4dddcb82dc05))
 * Merge pull request #130 from nicolasbock/watch ([`615d95a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/615d95a77bb24d745993e3a5daabd4baf7437698))
 * Update rabbitmq-components.mk ([`50a32d9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/50a32d99e3fdfc8ebf0f0980208c160eb1885974))
