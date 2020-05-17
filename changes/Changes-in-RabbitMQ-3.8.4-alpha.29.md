@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.3
+# Changes since RabbitMQ 3.8.4-beta.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -638,26 +638,6 @@ Commits since `v3.8.3`:
 * Remove an outdated example ([`7bdf67a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7bdf67a9f2a8908d7e33a165b5f95e3632cf889b))
 * Merge pull request #25 from rabbitmq/rabbitmq-peer-discovery-etcd-22 ([`b19ce5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b19ce5dd568efa3aa947271af653ee58058e54f1))
 * Update erlang.mk ([`a65467c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a65467c96f11ef5cecb62cddf19d7aa29a9907b4))
-
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.3`:
-
-* Add package changelog entries for 3.8.4-beta.1 ([`3a9e2b8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a9e2b8636357c2a89cd12d7ce7d02c2cc82f857))
-* Update rabbitmq-components.mk ([`901c3b3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/901c3b37524a8a95d90286ce959f4dddcb82dc05))
-* Merge pull request #130 from nicolasbock/watch ([`615d95a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/615d95a77bb24d745993e3a5daabd4baf7437698))
-* Update rabbitmq-components.mk ([`50a32d9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/50a32d99e3fdfc8ebf0f0980208c160eb1885974))
-* Update rabbitmq-components.mk ([`ec86583`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ec865833e299ab9a10b22b1c699eec1a8d1da564))
-* Travis CI: Restore correct configuration (3.8.x) ([`a9e987b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a9e987b2ffb5acb2397a4fadee602a650bf69449))
-* Debian: Bump minimum required Elixir to 1.8.0 ([`1ea0461`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1ea04617b4482966178d123d296f3e6cb2743766))
-* packaging: Don't load rabbitmq-env from init scripts ([`7b2eb0f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7b2eb0f60434244cbed4e5d855d10129bcb582aa))
-* Makefile: Don't copy rabbit's `ebin` and `priv` dirs to install dir ([`18e8260`](https://github.com/rabbitmq/rabbitmq-server-release/commit/18e8260a33d506f306a3d8e82948893c4de1e72f))
-* Makefile: cuttlefish(1) is gone ([`332dd77`](https://github.com/rabbitmq/rabbitmq-server-release/commit/332dd77ace4bd425a5b72703a52f2df491c06a6d))
-* Allow operator to disable iptables client blocking ([`e3ebb49`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e3ebb49dd1871a7459f8272eb10395bbca84f7e6))
-* Do not use tar flags for reproducible builds on macOS ([`7632806`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7632806ea0df8bc14c995dfa308386013493f30d))
-* packaging: Remove standalone package ([`4f7f105`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4f7f1059fc5859c555c8c972e0edde8a3705e684))
-* Makefile: Improve Hex cache export ([`7186a11`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7186a1109535a3cf8fa913f839996d890d447dad))
-* Update erlang.mk ([`f60f6c0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f60f6c0dab0201ff03e7698a7ce53267ca2c3bfd))
 
 # Changes since RabbitMQ 3.8.3
 
