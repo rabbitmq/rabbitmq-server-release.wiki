@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.4-rc.1
+# Changes since RabbitMQ 3.8.4-beta.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -638,6 +638,12 @@ Commits since `v3.8.3`:
 * Remove an outdated example ([`7bdf67a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7bdf67a9f2a8908d7e33a165b5f95e3632cf889b))
 * Merge pull request #25 from rabbitmq/rabbitmq-peer-discovery-etcd-22 ([`b19ce5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b19ce5dd568efa3aa947271af653ee58058e54f1))
 * Update erlang.mk ([`a65467c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a65467c96f11ef5cecb62cddf19d7aa29a9907b4))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.4-beta.1`:
+
+* Add package changelog entries for 3.8.4-rc.1 ([`174b043`](https://github.com/rabbitmq/rabbitmq-server-release/commit/174b043e01bf1599d461b267d8f48346553a48a7))
 
 # Changes since RabbitMQ 3.8.3
 
