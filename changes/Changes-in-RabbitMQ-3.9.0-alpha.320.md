@@ -121,6 +121,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Fix dependency ([`d9e3d7e8a`](https://github.com/rabbitmq/rabbitmq-server/commit/d9e3d7e8acaf407904924685e76ecb53f8398c95))
+* Update dependencies to use rabbitmq-common stream-queue branch ([`99bfefb02`](https://github.com/rabbitmq/rabbitmq-server/commit/99bfefb02d322fa6c380890102ea4c2ad84c1e48))
 * rabbit_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`396b3e999`](https://github.com/rabbitmq/rabbitmq-server/commit/396b3e9998db85722acdb81d584993427a1c70c6))
 * Emit a consumer.created event for quorum queues ([`76af44a78`](https://github.com/rabbitmq/rabbitmq-server/commit/76af44a781cc74c96ee0d63e301d3ddc17c1c80c))
 * dynamic_ha_SUITE: decrement the number of attempts left ([`056f665c6`](https://github.com/rabbitmq/rabbitmq-server/commit/056f665c615e2ad47c0e59ab24b4f07f992dad89))
@@ -1605,6 +1607,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Copy upstream changes ([`36f2f09`](https://github.com/rabbitmq/rabbitmq-server-release/commit/36f2f096ba716853052c4ee7c660191b7d5f372f))
 * Update debian/watch file to pull from GitHub ([`3a7b6b2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a7b6b2f63721730319b9b2535430b11d22cee00))
 * Add timeout to rabbitmqctl wait statement ([`6945402`](https://github.com/rabbitmq/rabbitmq-server-release/commit/694540270c8d1ef14a78812709a2b28776727483))
 * Travis CI: Restore correct configuration ([`f9add37`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f9add37c60d64d175d3102e6df927571c19ecafc))
@@ -2006,6 +2009,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Fix dependency ([`d9e3d7e8a`](https://github.com/rabbitmq/rabbitmq-server/commit/d9e3d7e8acaf407904924685e76ecb53f8398c95))
+* Update dependencies to use rabbitmq-common stream-queue branch ([`99bfefb02`](https://github.com/rabbitmq/rabbitmq-server/commit/99bfefb02d322fa6c380890102ea4c2ad84c1e48))
 * rabbit_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`396b3e999`](https://github.com/rabbitmq/rabbitmq-server/commit/396b3e9998db85722acdb81d584993427a1c70c6))
 * Emit a consumer.created event for quorum queues ([`76af44a78`](https://github.com/rabbitmq/rabbitmq-server/commit/76af44a781cc74c96ee0d63e301d3ddc17c1c80c))
 * dynamic_ha_SUITE: decrement the number of attempts left ([`056f665c6`](https://github.com/rabbitmq/rabbitmq-server/commit/056f665c615e2ad47c0e59ab24b4f07f992dad89))
@@ -6975,6 +6980,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Copy upstream changes ([`36f2f09`](https://github.com/rabbitmq/rabbitmq-server-release/commit/36f2f096ba716853052c4ee7c660191b7d5f372f))
 * Update debian/watch file to pull from GitHub ([`3a7b6b2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a7b6b2f63721730319b9b2535430b11d22cee00))
 * Add timeout to rabbitmqctl wait statement ([`6945402`](https://github.com/rabbitmq/rabbitmq-server-release/commit/694540270c8d1ef14a78812709a2b28776727483))
 * Travis CI: Restore correct configuration ([`f9add37`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f9add37c60d64d175d3102e6df927571c19ecafc))
