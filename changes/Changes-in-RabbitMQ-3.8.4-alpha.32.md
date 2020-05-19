@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.4-beta.1
+# Changes since RabbitMQ 3.8.4-rc.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -315,15 +315,10 @@ Commits since `v3.8.3`:
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
-Commits since `v3.8.3`:
+Commits since `v3.8.4-rc.1`:
 
-* Update rabbitmq-components.mk ([`aa864da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/aa864da284b611b253607e0ed0d17de838ceeef2))
-* Update rabbitmq-components.mk ([`a12e26b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a12e26b33eea2f2225b9c4ec82fe13a34045633d))
-* Update README.md ([`b4dbce4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b4dbce4e541cd060d76d51a70795834c28b404d4))
-* Update README.md ([`ac32ddd`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ac32ddd53545a6d01871398762ff3bbb017c234b))
-* Update rabbitmq-components.mk ([`b86b3a7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b86b3a75eaa513f170eb27d00e21b23c31ce0a5d))
-* Merge pull request #45 from rabbitmq/rsa_keys ([`8634fd0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8634fd02e42ac8ee884f7020dfc2e4e910ea87f0))
-* Update erlang.mk ([`b81d102`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b81d1027ac7176703c24f7a6cffc46c89b6c7d67))
+* Update README.md ([`5c679aa`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c679aa0a2ca1de23705dcf4afe6a3c56859b0a8))
+* Reword a confusing sentence ([`5a2cd88`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5a2cd887dcfe886309f9fd651fa83e1509c7e240))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
@@ -641,9 +636,9 @@ Commits since `v3.8.3`:
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
-Commits since `v3.8.4-beta.1`:
+Commits since `v3.8.4-rc.1`:
 
-* Add package changelog entries for 3.8.4-rc.1 ([`174b043`](https://github.com/rabbitmq/rabbitmq-server-release/commit/174b043e01bf1599d461b267d8f48346553a48a7))
+* Debian control file: mark Erlang 23.0 as compatible ([`f414de4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f414de4276899ae5e78dcaa245f4942be8d3b38b))
 
 # Changes since RabbitMQ 3.8.3
 
@@ -964,6 +959,8 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Update README.md ([`5c679aa`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5c679aa0a2ca1de23705dcf4afe6a3c56859b0a8))
+* Reword a confusing sentence ([`5a2cd88`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5a2cd887dcfe886309f9fd651fa83e1509c7e240))
 * Update rabbitmq-components.mk ([`aa864da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/aa864da284b611b253607e0ed0d17de838ceeef2))
 * Update rabbitmq-components.mk ([`a12e26b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a12e26b33eea2f2225b9c4ec82fe13a34045633d))
 * Update README.md ([`b4dbce4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b4dbce4e541cd060d76d51a70795834c28b404d4))
@@ -1290,6 +1287,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Debian control file: mark Erlang 23.0 as compatible ([`f414de4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f414de4276899ae5e78dcaa245f4942be8d3b38b))
 * Add package changelog entries for 3.8.4-rc.1 ([`174b043`](https://github.com/rabbitmq/rabbitmq-server-release/commit/174b043e01bf1599d461b267d8f48346553a48a7))
 * Add package changelog entries for 3.8.4-beta.1 ([`3a9e2b8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a9e2b8636357c2a89cd12d7ce7d02c2cc82f857))
 * Update rabbitmq-components.mk ([`901c3b3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/901c3b37524a8a95d90286ce959f4dddcb82dc05))
