@@ -4,12 +4,21 @@
 
 Commits since `v3.7.26`:
 
+* Revert switch to sys:get_log/1 ([`8146339`](https://github.com/rabbitmq/rabbitmq-common/commit/8146339a8fbdd65b83d1dec53c25ceaf5a635ca7))
+* Address deprecation of erlang:get_stacktrace/0 and sys:get_debug/3 ([`4288ee3`](https://github.com/rabbitmq/rabbitmq-common/commit/4288ee3884bf43d3211da0f4e5767c85f3cbcb79))
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`518b2d1`](https://github.com/rabbitmq/rabbitmq-common/commit/518b2d1a65e6a85ebd4f514e19532467a18bdf3f))
+* include/rabbit.hrl: Add type spec for #amqqueue{} record ([`c1a231e`](https://github.com/rabbitmq/rabbitmq-common/commit/c1a231e6e7bf243719803641200eff8e97660093))
 * Add OAuth 2 plugin to rabbitmq-components.mk ([`f4a5624`](https://github.com/rabbitmq/rabbitmq-common/commit/f4a56249e34b024dc99d430d2a8328076cd29a85))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.26`:
 
+* amqqueue_backward_compatibility_SUITE: Fix initial queue state ([`d6777ac85`](https://github.com/rabbitmq/rabbitmq-server/commit/d6777ac8542b9114885048f6cd21b9df3b0bb6b6))
+* Fix several type specs ([`d66538885`](https://github.com/rabbitmq/rabbitmq-server/commit/d6653888550e5fae9f19bd204b0d4f40dc086f4c))
+* rabbit_connection_tracking: Disable `race_conditions` check for register_connection/1 ([`18e02f288`](https://github.com/rabbitmq/rabbitmq-server/commit/18e02f2889c5af640744cb122a349c588c973eee))
+* rabbit_feature_flags: Fix type specs ([`a71f73b57`](https://github.com/rabbitmq/rabbitmq-server/commit/a71f73b57cabbdde8e2828b4f61c3515fbefb8a7))
+* Type fixes to keep dialyzer happy ([`dc178e3df`](https://github.com/rabbitmq/rabbitmq-server/commit/dc178e3df57ec64e5f1296c999addff18b07513a))
 * Remove all ct-partition test flakes ([`e7cc9c090`](https://github.com/rabbitmq/rabbitmq-server/commit/e7cc9c0902022e449536b5b2af353acb89cbb6cd))
 * Update rabbitmq-components.mk ([`33c08bff1`](https://github.com/rabbitmq/rabbitmq-server/commit/33c08bff176441769ab18916cce27540df323d43))
 * rabbit_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`3ad5c993a`](https://github.com/rabbitmq/rabbitmq-server/commit/3ad5c993a1f57c3c26ae5967db2eb8a13e424751))
@@ -258,12 +267,21 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* Revert switch to sys:get_log/1 ([`8146339`](https://github.com/rabbitmq/rabbitmq-common/commit/8146339a8fbdd65b83d1dec53c25ceaf5a635ca7))
+* Address deprecation of erlang:get_stacktrace/0 and sys:get_debug/3 ([`4288ee3`](https://github.com/rabbitmq/rabbitmq-common/commit/4288ee3884bf43d3211da0f4e5767c85f3cbcb79))
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`518b2d1`](https://github.com/rabbitmq/rabbitmq-common/commit/518b2d1a65e6a85ebd4f514e19532467a18bdf3f))
+* include/rabbit.hrl: Add type spec for #amqqueue{} record ([`c1a231e`](https://github.com/rabbitmq/rabbitmq-common/commit/c1a231e6e7bf243719803641200eff8e97660093))
 * Add OAuth 2 plugin to rabbitmq-components.mk ([`f4a5624`](https://github.com/rabbitmq/rabbitmq-common/commit/f4a56249e34b024dc99d430d2a8328076cd29a85))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.7.26`:
 
+* amqqueue_backward_compatibility_SUITE: Fix initial queue state ([`d6777ac85`](https://github.com/rabbitmq/rabbitmq-server/commit/d6777ac8542b9114885048f6cd21b9df3b0bb6b6))
+* Fix several type specs ([`d66538885`](https://github.com/rabbitmq/rabbitmq-server/commit/d6653888550e5fae9f19bd204b0d4f40dc086f4c))
+* rabbit_connection_tracking: Disable `race_conditions` check for register_connection/1 ([`18e02f288`](https://github.com/rabbitmq/rabbitmq-server/commit/18e02f2889c5af640744cb122a349c588c973eee))
+* rabbit_feature_flags: Fix type specs ([`a71f73b57`](https://github.com/rabbitmq/rabbitmq-server/commit/a71f73b57cabbdde8e2828b4f61c3515fbefb8a7))
+* Type fixes to keep dialyzer happy ([`dc178e3df`](https://github.com/rabbitmq/rabbitmq-server/commit/dc178e3df57ec64e5f1296c999addff18b07513a))
 * Remove all ct-partition test flakes ([`e7cc9c090`](https://github.com/rabbitmq/rabbitmq-server/commit/e7cc9c0902022e449536b5b2af353acb89cbb6cd))
 * Update rabbitmq-components.mk ([`33c08bff1`](https://github.com/rabbitmq/rabbitmq-server/commit/33c08bff176441769ab18916cce27540df323d43))
 * rabbit_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`3ad5c993a`](https://github.com/rabbitmq/rabbitmq-server/commit/3ad5c993a1f57c3c26ae5967db2eb8a13e424751))
