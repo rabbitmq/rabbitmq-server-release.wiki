@@ -638,6 +638,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.4-rc.1`:
 
+* Add package changelog entries for 3.8.4-rc.3 ([`ffe0887`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ffe0887755c13c17a0d7e4bfd34ce708534941eb))
 * Debian control file: mark Erlang 23.0 as compatible ([`f414de4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f414de4276899ae5e78dcaa245f4942be8d3b38b))
 
 # Changes since RabbitMQ 3.8.3
@@ -1287,6 +1288,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Add package changelog entries for 3.8.4-rc.3 ([`ffe0887`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ffe0887755c13c17a0d7e4bfd34ce708534941eb))
 * Debian control file: mark Erlang 23.0 as compatible ([`f414de4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f414de4276899ae5e78dcaa245f4942be8d3b38b))
 * Add package changelog entries for 3.8.4-rc.1 ([`174b043`](https://github.com/rabbitmq/rabbitmq-server-release/commit/174b043e01bf1599d461b267d8f48346553a48a7))
 * Add package changelog entries for 3.8.4-beta.1 ([`3a9e2b8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a9e2b8636357c2a89cd12d7ce7d02c2cc82f857))
