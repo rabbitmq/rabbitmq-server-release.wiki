@@ -4,6 +4,12 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Update type specs in rabbit_pbe ([`295ffb7`](https://github.com/rabbitmq/rabbitmq-common/commit/295ffb7df910757d5c22280493b1eabf73a29fb8))
+* Add function heads to rabbit_pbe to take credentials-obfuscation 2.0 into account ([`a06167b`](https://github.com/rabbitmq/rabbitmq-common/commit/a06167b4a089ab4752b36a74c09b43b7b8aff590))
+* Update to credentials_obfuscation 2.0 ([`043d1b4`](https://github.com/rabbitmq/rabbitmq-common/commit/043d1b48d7c0c6a01c9599ac2a562da7055b89f7))
+* rabbitmq-build.mk: Don't add rabbitmq_cli to compiler path in amqp_client ([`f1a7112`](https://github.com/rabbitmq/rabbitmq-common/commit/f1a7112d8d097b30aa311c92c423c5b4fa552abc))
+* Revert switch to sys:get_log/1 ([`5491f21`](https://github.com/rabbitmq/rabbitmq-common/commit/5491f2128b87e2111247f3477233169f9ce9bf04))
+* Address deprecation of erlang:get_stacktrace/0 and sys:get_debug/3 ([`5c00c19`](https://github.com/rabbitmq/rabbitmq-common/commit/5c00c1929f2de5a7e06cf295536f3bc920681c1c))
 * GitHub Actions: Run Dialyzer with the latest Erlang version ([`ded6419`](https://github.com/rabbitmq/rabbitmq-common/commit/ded641913782bc17b27dab6b1875ae5492b887e4))
 * GitHub Actions: Recreate secondary umbrellas in case of cache failure ([`25067d3`](https://github.com/rabbitmq/rabbitmq-common/commit/25067d32fc2fd95dfa1d22e02d16da91c5d1a826))
 * GitHub Actions: Improve caching of secondary umbrellas ([`6a70f3c`](https://github.com/rabbitmq/rabbitmq-common/commit/6a70f3ca1ae21c9920054e61e19eeefc60655b23))
@@ -121,6 +127,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update README.md ([`e9ba4ab28`](https://github.com/rabbitmq/rabbitmq-server/commit/e9ba4ab28cfb9efac3aee09aef7df58acc5825b0))
+* Fix rabbit_pbe and rabbit_control_pbe to take credentials-obfuscation 2.0 into account ([`03c4a59d5`](https://github.com/rabbitmq/rabbitmq-server/commit/03c4a59d568c34e376e21762fdec21e17e82cd94))
+* Pass expected {encrypted, _} form to credentials_obfuscation ([`52853f604`](https://github.com/rabbitmq/rabbitmq-server/commit/52853f604864646b1d4d25ba192b52ff74f8bc2f))
+* Cosmetics ([`68d8cd012`](https://github.com/rabbitmq/rabbitmq-server/commit/68d8cd012126a1968dfacf61fa33eae20ab63de2))
+* Refresh credentials_obfuscation configuration ([`f66323caf`](https://github.com/rabbitmq/rabbitmq-server/commit/f66323caf1131334d5ac94d94e3f1b60ba77ccc3))
+* Set credentials_obfuscation secret to cookie ([`5ea510504`](https://github.com/rabbitmq/rabbitmq-server/commit/5ea51050452ea45874e89166090cb825c1277656))
+* Fix several type specs ([`12d5f1654`](https://github.com/rabbitmq/rabbitmq-server/commit/12d5f16547a1e9a18d6e144103ead2e8108d7e95))
 * Fix dependency ([`d9e3d7e8a`](https://github.com/rabbitmq/rabbitmq-server/commit/d9e3d7e8acaf407904924685e76ecb53f8398c95))
 * Update dependencies to use rabbitmq-common stream-queue branch ([`99bfefb02`](https://github.com/rabbitmq/rabbitmq-server/commit/99bfefb02d322fa6c380890102ea4c2ad84c1e48))
 * rabbit_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`396b3e999`](https://github.com/rabbitmq/rabbitmq-server/commit/396b3e9998db85722acdb81d584993427a1c70c6))
@@ -694,6 +707,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update README.md ([`08a6428`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/08a642805ba0c0b30895e00793feb57d09f7d95e))
+* Reword a confusing sentence ([`d9af53f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d9af53fac13fe6f1b04c0112d016a8a12a36a3fb))
 * Update README.md ([`13310eb`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/13310ebca0eb327d91693161db8b998741e9d074))
 * Update README.md ([`e96e87c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e96e87c4b2f2fe58687a170fa74e5e249ebb3a4b))
 * Update copyright (year 2020) ([`ccb35a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ccb35a2ee3a4131a68cd519c9a9efe239c7073a3))
@@ -1405,6 +1420,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Squash a compiler warning ([`a9f380c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a9f380c0af5cda4b44f0f5ef056b793b6cf770d3))
+* Update type specs to communicate the idea ([`fd3a359`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fd3a35989719db001f97f740faf184af0f7620a5))
+* rabbit_peer_discovery_config: introduce a way to get integer values ([`f0b2ed6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f0b2ed6a8ce4df840d9e6f98c31f1b0278679404))
 * More debug logging ([`182e57d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/182e57dfd23392f34675c47afebc8ec0c6badaca))
 * Update copyright (year 2020) ([`9567b22`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9567b22a2872859a459a2590c2d32657727675c3))
 * Update rabbitmq-components.mk ([`608fd17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/608fd17b1434fadc14689fbff8410b97a26b1725))
@@ -1515,6 +1533,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Get configured Consul port as an integer value ([`2a258b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2a258b5b72712e21847c334e36981426213d5fa3))
 * Update copyright (year 2020) ([`8150d9d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8150d9d32a03db27656f000457888fc2bfe7527e))
 * Update rabbitmq-components.mk ([`df22537`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/df225373f824c3675775091ff72d954de2e5b3e2))
 * Update erlang.mk ([`cf7c3b7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cf7c3b745edac2b9cfc83cd76312fd60a79eaa2a))
@@ -1607,6 +1626,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Debian control file: mark Erlang 23.0 as compatible ([`e2d9b5f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e2d9b5fd8772220fef9d9edf00472fe640314b43))
 * Copy upstream changes ([`36f2f09`](https://github.com/rabbitmq/rabbitmq-server-release/commit/36f2f096ba716853052c4ee7c660191b7d5f372f))
 * Update debian/watch file to pull from GitHub ([`3a7b6b2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a7b6b2f63721730319b9b2535430b11d22cee00))
 * Add timeout to rabbitmqctl wait statement ([`6945402`](https://github.com/rabbitmq/rabbitmq-server-release/commit/694540270c8d1ef14a78812709a2b28776727483))
@@ -1657,6 +1677,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Update type specs in rabbit_pbe ([`295ffb7`](https://github.com/rabbitmq/rabbitmq-common/commit/295ffb7df910757d5c22280493b1eabf73a29fb8))
+* Add function heads to rabbit_pbe to take credentials-obfuscation 2.0 into account ([`a06167b`](https://github.com/rabbitmq/rabbitmq-common/commit/a06167b4a089ab4752b36a74c09b43b7b8aff590))
+* Update to credentials_obfuscation 2.0 ([`043d1b4`](https://github.com/rabbitmq/rabbitmq-common/commit/043d1b48d7c0c6a01c9599ac2a562da7055b89f7))
+* rabbitmq-build.mk: Don't add rabbitmq_cli to compiler path in amqp_client ([`f1a7112`](https://github.com/rabbitmq/rabbitmq-common/commit/f1a7112d8d097b30aa311c92c423c5b4fa552abc))
+* Revert switch to sys:get_log/1 ([`5491f21`](https://github.com/rabbitmq/rabbitmq-common/commit/5491f2128b87e2111247f3477233169f9ce9bf04))
+* Address deprecation of erlang:get_stacktrace/0 and sys:get_debug/3 ([`5c00c19`](https://github.com/rabbitmq/rabbitmq-common/commit/5c00c1929f2de5a7e06cf295536f3bc920681c1c))
 * GitHub Actions: Run Dialyzer with the latest Erlang version ([`ded6419`](https://github.com/rabbitmq/rabbitmq-common/commit/ded641913782bc17b27dab6b1875ae5492b887e4))
 * GitHub Actions: Recreate secondary umbrellas in case of cache failure ([`25067d3`](https://github.com/rabbitmq/rabbitmq-common/commit/25067d32fc2fd95dfa1d22e02d16da91c5d1a826))
 * GitHub Actions: Improve caching of secondary umbrellas ([`6a70f3c`](https://github.com/rabbitmq/rabbitmq-common/commit/6a70f3ca1ae21c9920054e61e19eeefc60655b23))
@@ -2009,6 +2035,13 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Update README.md ([`e9ba4ab28`](https://github.com/rabbitmq/rabbitmq-server/commit/e9ba4ab28cfb9efac3aee09aef7df58acc5825b0))
+* Fix rabbit_pbe and rabbit_control_pbe to take credentials-obfuscation 2.0 into account ([`03c4a59d5`](https://github.com/rabbitmq/rabbitmq-server/commit/03c4a59d568c34e376e21762fdec21e17e82cd94))
+* Pass expected {encrypted, _} form to credentials_obfuscation ([`52853f604`](https://github.com/rabbitmq/rabbitmq-server/commit/52853f604864646b1d4d25ba192b52ff74f8bc2f))
+* Cosmetics ([`68d8cd012`](https://github.com/rabbitmq/rabbitmq-server/commit/68d8cd012126a1968dfacf61fa33eae20ab63de2))
+* Refresh credentials_obfuscation configuration ([`f66323caf`](https://github.com/rabbitmq/rabbitmq-server/commit/f66323caf1131334d5ac94d94e3f1b60ba77ccc3))
+* Set credentials_obfuscation secret to cookie ([`5ea510504`](https://github.com/rabbitmq/rabbitmq-server/commit/5ea51050452ea45874e89166090cb825c1277656))
+* Fix several type specs ([`12d5f1654`](https://github.com/rabbitmq/rabbitmq-server/commit/12d5f16547a1e9a18d6e144103ead2e8108d7e95))
 * Fix dependency ([`d9e3d7e8a`](https://github.com/rabbitmq/rabbitmq-server/commit/d9e3d7e8acaf407904924685e76ecb53f8398c95))
 * Update dependencies to use rabbitmq-common stream-queue branch ([`99bfefb02`](https://github.com/rabbitmq/rabbitmq-server/commit/99bfefb02d322fa6c380890102ea4c2ad84c1e48))
 * rabbit_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`396b3e999`](https://github.com/rabbitmq/rabbitmq-server/commit/396b3e9998db85722acdb81d584993427a1c70c6))
@@ -6444,6 +6477,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Squash a compiler warning ([`a9f380c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a9f380c0af5cda4b44f0f5ef056b793b6cf770d3))
+* Update type specs to communicate the idea ([`fd3a359`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fd3a35989719db001f97f740faf184af0f7620a5))
+* rabbit_peer_discovery_config: introduce a way to get integer values ([`f0b2ed6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f0b2ed6a8ce4df840d9e6f98c31f1b0278679404))
 * More debug logging ([`182e57d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/182e57dfd23392f34675c47afebc8ec0c6badaca))
 * Update copyright (year 2020) ([`9567b22`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9567b22a2872859a459a2590c2d32657727675c3))
 * Update rabbitmq-components.mk ([`608fd17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/608fd17b1434fadc14689fbff8410b97a26b1725))
@@ -6752,6 +6788,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Get configured Consul port as an integer value ([`2a258b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2a258b5b72712e21847c334e36981426213d5fa3))
 * Update copyright (year 2020) ([`8150d9d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8150d9d32a03db27656f000457888fc2bfe7527e))
 * Update rabbitmq-components.mk ([`df22537`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/df225373f824c3675775091ff72d954de2e5b3e2))
 * Update erlang.mk ([`cf7c3b7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cf7c3b745edac2b9cfc83cd76312fd60a79eaa2a))
@@ -6980,6 +7017,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Debian control file: mark Erlang 23.0 as compatible ([`e2d9b5f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e2d9b5fd8772220fef9d9edf00472fe640314b43))
 * Copy upstream changes ([`36f2f09`](https://github.com/rabbitmq/rabbitmq-server-release/commit/36f2f096ba716853052c4ee7c660191b7d5f372f))
 * Update debian/watch file to pull from GitHub ([`3a7b6b2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a7b6b2f63721730319b9b2535430b11d22cee00))
 * Add timeout to rabbitmqctl wait statement ([`6945402`](https://github.com/rabbitmq/rabbitmq-server-release/commit/694540270c8d1ef14a78812709a2b28776727483))
