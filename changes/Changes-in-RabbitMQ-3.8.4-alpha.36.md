@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.4-rc.3
+# Changes since RabbitMQ 3.8.4-rc.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -11,6 +11,7 @@ Commits since `v3.8.4-rc.3`:
 
 Commits since `v3.8.4-rc.3`:
 
+* Update README.md ([`79825c9be`](https://github.com/rabbitmq/rabbitmq-server/commit/79825c9bea9ed6ebbe5d6dc330cced1fc30c1615))
 * Merge pull request #2351 from rabbitmq/credentials-obfuscation-2 ([`febe2c23c`](https://github.com/rabbitmq/rabbitmq-server/commit/febe2c23c349f9b232402b69c30731f036800b58))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
@@ -397,6 +398,13 @@ Commits since `v3.8.3`:
 * Merge pull request #25 from rabbitmq/rabbitmq-peer-discovery-etcd-22 ([`b19ce5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b19ce5dd568efa3aa947271af653ee58058e54f1))
 * Update erlang.mk ([`a65467c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a65467c96f11ef5cecb62cddf19d7aa29a9907b4))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.4-rc.1`:
+
+* Add package changelog entries for 3.8.4-rc.3 ([`ffe0887`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ffe0887755c13c17a0d7e4bfd34ce708534941eb))
+* Debian control file: mark Erlang 23.0 as compatible ([`f414de4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f414de4276899ae5e78dcaa245f4942be8d3b38b))
+
 # Changes since RabbitMQ 3.8.3
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -476,6 +484,7 @@ Commits since `v3.8.3`:
 
 Commits since `v3.8.3`:
 
+* Update README.md ([`79825c9be`](https://github.com/rabbitmq/rabbitmq-server/commit/79825c9bea9ed6ebbe5d6dc330cced1fc30c1615))
 * Merge pull request #2351 from rabbitmq/credentials-obfuscation-2 ([`febe2c23c`](https://github.com/rabbitmq/rabbitmq-server/commit/febe2c23c349f9b232402b69c30731f036800b58))
 * Update rabbitmq-components.mk ([`f8faae74f`](https://github.com/rabbitmq/rabbitmq-server/commit/f8faae74f401351f1acc22c9219e18b92ab08251))
 * rabbit_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`312b4c3e4`](https://github.com/rabbitmq/rabbitmq-server/commit/312b4c3e4118a7c70f5cbdff90eaeaebe646da09))
