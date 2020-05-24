@@ -4,6 +4,7 @@
 
 Commits since `v3.8.4-rc.3`:
 
+* Update copyright (year 2020) ([`be934c3`](https://github.com/rabbitmq/rabbitmq-common/commit/be934c3af8f210d370083ad384ea2ce0c78f080e))
 * Merge pull request #390 from rabbitmq/mk-rabbit_pbe-type-specs ([`25ef4d1`](https://github.com/rabbitmq/rabbitmq-common/commit/25ef4d1748a2a565b38717b2f8cd5f162b2d3a37))
 * Merge pull request #389 from rabbitmq/credentials-obfuscation-2.0.0 ([`125b2de`](https://github.com/rabbitmq/rabbitmq-common/commit/125b2de3517dbd64c74dc52eff78548c6bf6d2cd))
 
@@ -411,6 +412,7 @@ Commits since `v3.8.4-rc.1`:
 
 Commits since `v3.8.3`:
 
+* Update copyright (year 2020) ([`be934c3`](https://github.com/rabbitmq/rabbitmq-common/commit/be934c3af8f210d370083ad384ea2ce0c78f080e))
 * Merge pull request #390 from rabbitmq/mk-rabbit_pbe-type-specs ([`25ef4d1`](https://github.com/rabbitmq/rabbitmq-common/commit/25ef4d1748a2a565b38717b2f8cd5f162b2d3a37))
 * Merge pull request #389 from rabbitmq/credentials-obfuscation-2.0.0 ([`125b2de`](https://github.com/rabbitmq/rabbitmq-common/commit/125b2de3517dbd64c74dc52eff78548c6bf6d2cd))
 * Bump prometheus.erl & ra to latest ([`5c3c1bf`](https://github.com/rabbitmq/rabbitmq-common/commit/5c3c1bf5ca18d8d90c6a4f10b47ae41ac912ebe0))
