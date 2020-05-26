@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* GitHub Actions: Pass files between jobs using artefacts ([`8724660`](https://github.com/rabbitmq/rabbitmq-common/commit/8724660b197b0df757feeecbc1d1172988493470))
 * Update type specs in rabbit_pbe ([`295ffb7`](https://github.com/rabbitmq/rabbitmq-common/commit/295ffb7df910757d5c22280493b1eabf73a29fb8))
 * Add function heads to rabbit_pbe to take credentials-obfuscation 2.0 into account ([`a06167b`](https://github.com/rabbitmq/rabbitmq-common/commit/a06167b4a089ab4752b36a74c09b43b7b8aff590))
 * Update to credentials_obfuscation 2.0 ([`043d1b4`](https://github.com/rabbitmq/rabbitmq-common/commit/043d1b48d7c0c6a01c9599ac2a562da7055b89f7))
@@ -127,6 +128,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* GitHub Actions: Regen workflows ([`efed9b0a6`](https://github.com/rabbitmq/rabbitmq-server/commit/efed9b0a6c13847778689851b5c2a079187ba9a1))
 * Update README.md ([`e9ba4ab28`](https://github.com/rabbitmq/rabbitmq-server/commit/e9ba4ab28cfb9efac3aee09aef7df58acc5825b0))
 * Fix rabbit_pbe and rabbit_control_pbe to take credentials-obfuscation 2.0 into account ([`03c4a59d5`](https://github.com/rabbitmq/rabbitmq-server/commit/03c4a59d568c34e376e21762fdec21e17e82cd94))
 * Pass expected {encrypted, _} form to credentials_obfuscation ([`52853f604`](https://github.com/rabbitmq/rabbitmq-server/commit/52853f604864646b1d4d25ba192b52ff74f8bc2f))
@@ -1677,6 +1679,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* GitHub Actions: Pass files between jobs using artefacts ([`8724660`](https://github.com/rabbitmq/rabbitmq-common/commit/8724660b197b0df757feeecbc1d1172988493470))
 * Update type specs in rabbit_pbe ([`295ffb7`](https://github.com/rabbitmq/rabbitmq-common/commit/295ffb7df910757d5c22280493b1eabf73a29fb8))
 * Add function heads to rabbit_pbe to take credentials-obfuscation 2.0 into account ([`a06167b`](https://github.com/rabbitmq/rabbitmq-common/commit/a06167b4a089ab4752b36a74c09b43b7b8aff590))
 * Update to credentials_obfuscation 2.0 ([`043d1b4`](https://github.com/rabbitmq/rabbitmq-common/commit/043d1b48d7c0c6a01c9599ac2a562da7055b89f7))
@@ -2035,6 +2038,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* GitHub Actions: Regen workflows ([`efed9b0a6`](https://github.com/rabbitmq/rabbitmq-server/commit/efed9b0a6c13847778689851b5c2a079187ba9a1))
 * Update README.md ([`e9ba4ab28`](https://github.com/rabbitmq/rabbitmq-server/commit/e9ba4ab28cfb9efac3aee09aef7df58acc5825b0))
 * Fix rabbit_pbe and rabbit_control_pbe to take credentials-obfuscation 2.0 into account ([`03c4a59d5`](https://github.com/rabbitmq/rabbitmq-server/commit/03c4a59d568c34e376e21762fdec21e17e82cd94))
 * Pass expected {encrypted, _} form to credentials_obfuscation ([`52853f604`](https://github.com/rabbitmq/rabbitmq-server/commit/52853f604864646b1d4d25ba192b52ff74f8bc2f))
