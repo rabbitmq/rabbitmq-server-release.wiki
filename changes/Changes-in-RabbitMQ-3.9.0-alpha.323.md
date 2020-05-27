@@ -1364,6 +1364,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Expose use_http_auth in new style config schema ([`3bffafd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3bffafd6f894b6485779db510d3ecff7b65e8f0c))
 * Update copyright (year 2020) ([`00da687`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/00da68725219057dc26d20f0913ac76777b580b5))
 * Update rabbitmq-components.mk ([`d76d908`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d76d9083b1ec1638c8085f26228663fd04ff1416))
 * Update erlang.mk ([`6bafa1a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6bafa1aa033f31ab7f26e5ddf18400c82e639eb4))
@@ -6243,6 +6244,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Expose use_http_auth in new style config schema ([`3bffafd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3bffafd6f894b6485779db510d3ecff7b65e8f0c))
 * Update copyright (year 2020) ([`00da687`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/00da68725219057dc26d20f0913ac76777b580b5))
 * Update rabbitmq-components.mk ([`d76d908`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d76d9083b1ec1638c8085f26228663fd04ff1416))
 * Update erlang.mk ([`6bafa1a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6bafa1aa033f31ab7f26e5ddf18400c82e639eb4))
