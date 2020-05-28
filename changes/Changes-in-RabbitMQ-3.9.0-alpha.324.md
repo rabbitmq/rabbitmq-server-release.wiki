@@ -1066,6 +1066,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Fix net_timetime typo ([`a86b3738`](https://github.com/rabbitmq/rabbitmq-management/commit/a86b37380e243acbcd5c68a0b47fabe897e4780a))
 * rabbit_mgmt_rabbitmqadmin_SUITE: Reset $HOME in end_per_testcase ([`9100530f`](https://github.com/rabbitmq/rabbitmq-management/commit/9100530f9884239b2edf93277a16934c3174f573))
 * rabbit_mgmt_wm_definitions: Adapt call to `rabbit:product_*` ([`a5844ab2`](https://github.com/rabbitmq/rabbitmq-management/commit/a5844ab2f0e8321ba1025aaf90eeb2f3b3f48f4e))
 * rabbitmqadmin: make --cli-switches take precedence over config file values ([`7e59998e`](https://github.com/rabbitmq/rabbitmq-management/commit/7e59998ecaf39cb08d01bd5cc40f2e1716602520))
@@ -5257,6 +5258,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Fix net_timetime typo ([`a86b3738`](https://github.com/rabbitmq/rabbitmq-management/commit/a86b37380e243acbcd5c68a0b47fabe897e4780a))
 * rabbit_mgmt_rabbitmqadmin_SUITE: Reset $HOME in end_per_testcase ([`9100530f`](https://github.com/rabbitmq/rabbitmq-management/commit/9100530f9884239b2edf93277a16934c3174f573))
 * rabbit_mgmt_wm_definitions: Adapt call to `rabbit:product_*` ([`a5844ab2`](https://github.com/rabbitmq/rabbitmq-management/commit/a5844ab2f0e8321ba1025aaf90eeb2f3b3f48f4e))
 * rabbitmqadmin: make --cli-switches take precedence over config file values ([`7e59998e`](https://github.com/rabbitmq/rabbitmq-management/commit/7e59998ecaf39cb08d01bd5cc40f2e1716602520))
