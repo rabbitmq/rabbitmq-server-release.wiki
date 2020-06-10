@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Introduce rabbit_types:error/2 ([`d7be5de`](https://github.com/rabbitmq/rabbitmq-common/commit/d7be5dee144658eebad8675366286397601c6dc4))
 * GitHub Actions: Pass files between jobs using artefacts ([`8724660`](https://github.com/rabbitmq/rabbitmq-common/commit/8724660b197b0df757feeecbc1d1172988493470))
 * Update type specs in rabbit_pbe ([`295ffb7`](https://github.com/rabbitmq/rabbitmq-common/commit/295ffb7df910757d5c22280493b1eabf73a29fb8))
 * Add function heads to rabbit_pbe to take credentials-obfuscation 2.0 into account ([`a06167b`](https://github.com/rabbitmq/rabbitmq-common/commit/a06167b4a089ab4752b36a74c09b43b7b8aff590))
@@ -128,6 +129,11 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_mnesia:is_virgin_node/0: take overridden Ra data directory into account ([`2d4bce218`](https://github.com/rabbitmq/rabbitmq-server/commit/2d4bce218988aaa43c2318c3864bc5a9f84a2cb8))
+* Expose Ra data directory in rabbit:status/0 ([`d367bf88e`](https://github.com/rabbitmq/rabbitmq-server/commit/d367bf88e3177371f76fc2ddf51c6d8ee7d8f787))
+* Regenerate GitHub Action workflows post #2356 ([`a53ec39f0`](https://github.com/rabbitmq/rabbitmq-server/commit/a53ec39f0eb64e4c99c68067f733b160b2cf8f8f))
+* New policy validators test suite ([`bc75a7bb5`](https://github.com/rabbitmq/rabbitmq-server/commit/bc75a7bb524aa708cd2242e066fb7da5f8886efc))
+* Introduce raft.data_dir to new style configuration schema ([`e4464aabb`](https://github.com/rabbitmq/rabbitmq-server/commit/e4464aabbf5902f804145fbc3dcc89124672eab9))
 * GitHub Actions: Regen workflows ([`efed9b0a6`](https://github.com/rabbitmq/rabbitmq-server/commit/efed9b0a6c13847778689851b5c2a079187ba9a1))
 * Update README.md ([`e9ba4ab28`](https://github.com/rabbitmq/rabbitmq-server/commit/e9ba4ab28cfb9efac3aee09aef7df58acc5825b0))
 * Fix rabbit_pbe and rabbit_control_pbe to take credentials-obfuscation 2.0 into account ([`03c4a59d5`](https://github.com/rabbitmq/rabbitmq-server/commit/03c4a59d568c34e376e21762fdec21e17e82cd94))
@@ -847,6 +853,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Use a higher Ra operation timeout ([`7dd22ce`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7dd22cebf562668e589f02a133a38c7e5826f89c))
 * Update copyright (year 2020) ([`1e9ec7b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1e9ec7b8dd172beaf8892837dcfa464712ffa1d0))
 * Update rabbitmq-components.mk ([`8b180e7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8b180e7344d4b09ca8546ad7bc502062869c6643))
 * Update erlang.mk ([`ea42c92`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ea42c9278fc3a2be5d97a4d02990cccfbf769818))
@@ -1157,6 +1164,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Update README.md ([`8c14b50`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8c14b5094a154ec18c0edde150f5b53e16ca5f37))
 * Use Grafana 6.7.2 schema defaults in Erlang-Distribution ([`70b196c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/70b196c55511609193c575e8994e6eb28f9153b2))
 * Improve make targets & aliases ([`8756baf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8756baff69745c554dc90b7da48d8bc14cc3945d))
 * Add GitHub code owners ([`7f566d2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7f566d2e6c0463eff945c177212fabed0268dc57))
@@ -1452,6 +1460,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Test cases for short peer discovery mechanism alias ([`c70bd0a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c70bd0ad1591685ef2575fc03db5d471c6dfafaf))
+* Alias rabbit_peer_discovery_aws as rabbitmq_peer_discovery_aws ([`b4043ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b4043ac7cf1ecf56ba6b015f437ccc13ec524a1f))
 * Update type spec to include errors ([`79c42ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/79c42ece2e846f25853123138a0516d432a6a453))
 * Update copyright (year 2020) ([`d5424ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d5424cee4acd33fa310c1e4ee63da0c8f8b6653a))
 * Update rabbitmq-components.mk ([`cd913d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cd913d2647cdc571a494c056f5f2be459d447778))
@@ -1473,6 +1483,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Test cases for short peer discovery mechanism alias ([`2c12482`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2c124821f689b6e82c2ae74b2ce2ff8a598c6fa9))
+* Make xref pass ([`3d87dbb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3d87dbbc73a94dde695dc2df4123e3fff05850c6))
+* Correct a typo, references #65, #66 ([`a35394a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a35394afd7d545f883712c52c6b7c435fef94700))
+* Alias rabbit_peer_discovery_k8s as rabbitmq_peer_discovery_k8s ([`110c81e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/110c81e8d2979478816572e2092c812366fb43f3))
 * Update copyright (year 2020) ([`01f6cbb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/01f6cbb46e658a5e8014b6516f440a99d4d04aae))
 * Update rabbitmq-components.mk ([`2fcc43d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2fcc43d3c67438593f0c98932e5e249b1ae69e9f))
 * Update erlang.mk ([`6b06d10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6b06d103713705412e86314e2685653c926c35b3))
@@ -1537,6 +1551,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Test cases for short peer discovery mechanism alias ([`7757cdd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7757cdd0192a16bef716d9d7d8a7d03a7aa192da))
+* Alias rabbit_peer_discovery_consul as rabbitmq_peer_discovery_consul ([`7e49a9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7e49a9a8ea8acc704105e3debd5843013cb9bb60))
 * Get configured Consul port as an integer value ([`2a258b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2a258b5b72712e21847c334e36981426213d5fa3))
 * Update copyright (year 2020) ([`8150d9d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8150d9d32a03db27656f000457888fc2bfe7527e))
 * Update rabbitmq-components.mk ([`df22537`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/df225373f824c3675775091ff72d954de2e5b3e2))
@@ -1566,6 +1582,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Test cases for short peer discovery mechanism alias ([`072f1da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/072f1da71f251d44cfb52f25ba8d84b708b58594))
+* Correct rabbit_peer_discovery_etcd:lock/1 return value ([`64bf876`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/64bf87610f5c813badb563212b442a5d1cc1aaf6))
 * init-etcd.sh: add /usr/sbin to PATH ([`52c099c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52c099c3a42fe2a392f8d92ca518826b9976e872))
 * Remove an outdated example ([`cecb66d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cecb66ddfa92ac8fd811c88bb169dac5eb2c11b4))
 * Fix syntax errors ([`c487f0a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c487f0a8a3fac74bd4b90d2b1d79c6ef48972c4d))
@@ -1630,6 +1648,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Sync rabbitmq-components.mk ([`d8b5ced`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d8b5cedbc7d8848a7e02eef11a6cc6384718322f))
+* scripts/rabbitmq-script-wrapper: Don't mess with console redirection ([`9022b9c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9022b9ce0c77006324620893f1b1a5defb48b9c7))
+* packaging: Use $RABBITMQ_SERVER_CONSOLE_OUTPUT_DIR to configure stdout/stderr redirections ([`aef4872`](https://github.com/rabbitmq/rabbitmq-server-release/commit/aef4872ea0b7f4ca37ea2433b78aafecd5751c00))
 * Debian control file: mark Erlang 23.0 as compatible ([`e2d9b5f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e2d9b5fd8772220fef9d9edf00472fe640314b43))
 * Copy upstream changes ([`36f2f09`](https://github.com/rabbitmq/rabbitmq-server-release/commit/36f2f096ba716853052c4ee7c660191b7d5f372f))
 * Update debian/watch file to pull from GitHub ([`3a7b6b2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a7b6b2f63721730319b9b2535430b11d22cee00))
@@ -1681,6 +1702,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Introduce rabbit_types:error/2 ([`d7be5de`](https://github.com/rabbitmq/rabbitmq-common/commit/d7be5dee144658eebad8675366286397601c6dc4))
 * GitHub Actions: Pass files between jobs using artefacts ([`8724660`](https://github.com/rabbitmq/rabbitmq-common/commit/8724660b197b0df757feeecbc1d1172988493470))
 * Update type specs in rabbit_pbe ([`295ffb7`](https://github.com/rabbitmq/rabbitmq-common/commit/295ffb7df910757d5c22280493b1eabf73a29fb8))
 * Add function heads to rabbit_pbe to take credentials-obfuscation 2.0 into account ([`a06167b`](https://github.com/rabbitmq/rabbitmq-common/commit/a06167b4a089ab4752b36a74c09b43b7b8aff590))
@@ -2040,6 +2062,11 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_mnesia:is_virgin_node/0: take overridden Ra data directory into account ([`2d4bce218`](https://github.com/rabbitmq/rabbitmq-server/commit/2d4bce218988aaa43c2318c3864bc5a9f84a2cb8))
+* Expose Ra data directory in rabbit:status/0 ([`d367bf88e`](https://github.com/rabbitmq/rabbitmq-server/commit/d367bf88e3177371f76fc2ddf51c6d8ee7d8f787))
+* Regenerate GitHub Action workflows post #2356 ([`a53ec39f0`](https://github.com/rabbitmq/rabbitmq-server/commit/a53ec39f0eb64e4c99c68067f733b160b2cf8f8f))
+* New policy validators test suite ([`bc75a7bb5`](https://github.com/rabbitmq/rabbitmq-server/commit/bc75a7bb524aa708cd2242e066fb7da5f8886efc))
+* Introduce raft.data_dir to new style configuration schema ([`e4464aabb`](https://github.com/rabbitmq/rabbitmq-server/commit/e4464aabbf5902f804145fbc3dcc89124672eab9))
 * GitHub Actions: Regen workflows ([`efed9b0a6`](https://github.com/rabbitmq/rabbitmq-server/commit/efed9b0a6c13847778689851b5c2a079187ba9a1))
 * Update README.md ([`e9ba4ab28`](https://github.com/rabbitmq/rabbitmq-server/commit/e9ba4ab28cfb9efac3aee09aef7df58acc5825b0))
 * Fix rabbit_pbe and rabbit_control_pbe to take credentials-obfuscation 2.0 into account ([`03c4a59d5`](https://github.com/rabbitmq/rabbitmq-server/commit/03c4a59d568c34e376e21762fdec21e17e82cd94))
@@ -4375,6 +4402,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Use a higher Ra operation timeout ([`7dd22ce`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7dd22cebf562668e589f02a133a38c7e5826f89c))
 * Update copyright (year 2020) ([`1e9ec7b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1e9ec7b8dd172beaf8892837dcfa464712ffa1d0))
 * Update rabbitmq-components.mk ([`8b180e7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8b180e7344d4b09ca8546ad7bc502062869c6643))
 * Update erlang.mk ([`ea42c92`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ea42c9278fc3a2be5d97a4d02990cccfbf769818))
@@ -5677,6 +5705,7 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Update README.md ([`8c14b50`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8c14b5094a154ec18c0edde150f5b53e16ca5f37))
 * Use Grafana 6.7.2 schema defaults in Erlang-Distribution ([`70b196c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/70b196c55511609193c575e8994e6eb28f9153b2))
 * Improve make targets & aliases ([`8756baf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8756baff69745c554dc90b7da48d8bc14cc3945d))
 * Add GitHub code owners ([`7f566d2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7f566d2e6c0463eff945c177212fabed0268dc57))
@@ -6567,6 +6596,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Test cases for short peer discovery mechanism alias ([`c70bd0a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c70bd0ad1591685ef2575fc03db5d471c6dfafaf))
+* Alias rabbit_peer_discovery_aws as rabbitmq_peer_discovery_aws ([`b4043ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b4043ac7cf1ecf56ba6b015f437ccc13ec524a1f))
 * Update type spec to include errors ([`79c42ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/79c42ece2e846f25853123138a0516d432a6a453))
 * Update copyright (year 2020) ([`d5424ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d5424cee4acd33fa310c1e4ee63da0c8f8b6653a))
 * Update rabbitmq-components.mk ([`cd913d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cd913d2647cdc571a494c056f5f2be459d447778))
@@ -6652,6 +6683,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Test cases for short peer discovery mechanism alias ([`2c12482`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2c124821f689b6e82c2ae74b2ce2ff8a598c6fa9))
+* Make xref pass ([`3d87dbb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3d87dbbc73a94dde695dc2df4123e3fff05850c6))
+* Correct a typo, references #65, #66 ([`a35394a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a35394afd7d545f883712c52c6b7c435fef94700))
+* Alias rabbit_peer_discovery_k8s as rabbitmq_peer_discovery_k8s ([`110c81e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/110c81e8d2979478816572e2092c812366fb43f3))
 * Update copyright (year 2020) ([`01f6cbb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/01f6cbb46e658a5e8014b6516f440a99d4d04aae))
 * Update rabbitmq-components.mk ([`2fcc43d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2fcc43d3c67438593f0c98932e5e249b1ae69e9f))
 * Update erlang.mk ([`6b06d10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6b06d103713705412e86314e2685653c926c35b3))
@@ -6796,6 +6831,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Test cases for short peer discovery mechanism alias ([`7757cdd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7757cdd0192a16bef716d9d7d8a7d03a7aa192da))
+* Alias rabbit_peer_discovery_consul as rabbitmq_peer_discovery_consul ([`7e49a9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7e49a9a8ea8acc704105e3debd5843013cb9bb60))
 * Get configured Consul port as an integer value ([`2a258b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2a258b5b72712e21847c334e36981426213d5fa3))
 * Update copyright (year 2020) ([`8150d9d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8150d9d32a03db27656f000457888fc2bfe7527e))
 * Update rabbitmq-components.mk ([`df22537`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/df225373f824c3675775091ff72d954de2e5b3e2))
@@ -6893,6 +6930,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Test cases for short peer discovery mechanism alias ([`072f1da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/072f1da71f251d44cfb52f25ba8d84b708b58594))
+* Correct rabbit_peer_discovery_etcd:lock/1 return value ([`64bf876`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/64bf87610f5c813badb563212b442a5d1cc1aaf6))
 * init-etcd.sh: add /usr/sbin to PATH ([`52c099c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52c099c3a42fe2a392f8d92ca518826b9976e872))
 * Remove an outdated example ([`cecb66d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cecb66ddfa92ac8fd811c88bb169dac5eb2c11b4))
 * Fix syntax errors ([`c487f0a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c487f0a8a3fac74bd4b90d2b1d79c6ef48972c4d))
@@ -7025,6 +7064,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Sync rabbitmq-components.mk ([`d8b5ced`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d8b5cedbc7d8848a7e02eef11a6cc6384718322f))
+* scripts/rabbitmq-script-wrapper: Don't mess with console redirection ([`9022b9c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9022b9ce0c77006324620893f1b1a5defb48b9c7))
+* packaging: Use $RABBITMQ_SERVER_CONSOLE_OUTPUT_DIR to configure stdout/stderr redirections ([`aef4872`](https://github.com/rabbitmq/rabbitmq-server-release/commit/aef4872ea0b7f4ca37ea2433b78aafecd5751c00))
 * Debian control file: mark Erlang 23.0 as compatible ([`e2d9b5f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e2d9b5fd8772220fef9d9edf00472fe640314b43))
 * Copy upstream changes ([`36f2f09`](https://github.com/rabbitmq/rabbitmq-server-release/commit/36f2f096ba716853052c4ee7c660191b7d5f372f))
 * Update debian/watch file to pull from GitHub ([`3a7b6b2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3a7b6b2f63721730319b9b2535430b11d22cee00))
