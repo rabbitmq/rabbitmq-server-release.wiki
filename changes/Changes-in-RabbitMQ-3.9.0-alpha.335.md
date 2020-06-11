@@ -815,6 +815,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Ditto for the Python example ([`6d8830f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6d8830f389e66f682fe96b2b1659c89bc5470f13))
+* Explain what the [Ruby] example does ([`d242b0f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d242b0f8de431aade3b2735c80a4053aca54a4dc))
+* Update Bunny dependency ([`cab2ada`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cab2adadc9f00b8fe16be881b7999712f976c6ad))
 * Update rabbitmq-components.mk ([`1b0838e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1b0838ef8b774c89d5aaa07201c89fa1cfce3cd0))
 * Update copyright (year 2020) ([`587edf7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/587edf7561c90e2fd70b30765839b5cf614fbf11))
 * Update rabbitmq-components.mk ([`5c30cd5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c30cd515d558eb9556a9b33a14147bd31adf6ac))
@@ -4152,6 +4155,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Ditto for the Python example ([`6d8830f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6d8830f389e66f682fe96b2b1659c89bc5470f13))
+* Explain what the [Ruby] example does ([`d242b0f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d242b0f8de431aade3b2735c80a4053aca54a4dc))
+* Update Bunny dependency ([`cab2ada`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cab2adadc9f00b8fe16be881b7999712f976c6ad))
 * Update rabbitmq-components.mk ([`1b0838e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1b0838ef8b774c89d5aaa07201c89fa1cfce3cd0))
 * Update copyright (year 2020) ([`587edf7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/587edf7561c90e2fd70b30765839b5cf614fbf11))
 * Update rabbitmq-components.mk ([`5c30cd5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5c30cd515d558eb9556a9b33a14147bd31adf6ac))
