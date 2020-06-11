@@ -165,6 +165,7 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* Merge pull request #816 from rabbitmq/rabbitmq-management-815 ([`dd45ceb9`](https://github.com/rabbitmq/rabbitmq-management/commit/dd45ceb9946fdd0d9d6ca637dd493f8ccff24818))
 * rabbit_mgmt_rabbitmqadmin_SUITE: Reset $HOME in end_per_testcase ([`407eb991`](https://github.com/rabbitmq/rabbitmq-management/commit/407eb991d18fc556d423822ca292d47aaab135a8))
 * Update rabbitmq-components.mk ([`937c6ca9`](https://github.com/rabbitmq/rabbitmq-management/commit/937c6ca959498af94723c7627f73a3325afcaed9))
 * Drive by change: reduce cyclomatic complexity highlighted by linter ([`04adac4a`](https://github.com/rabbitmq/rabbitmq-management/commit/04adac4a8d7ce33a6818f9ccfabbf314d9ca1a04))
@@ -429,6 +430,7 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* Merge pull request #816 from rabbitmq/rabbitmq-management-815 ([`dd45ceb9`](https://github.com/rabbitmq/rabbitmq-management/commit/dd45ceb9946fdd0d9d6ca637dd493f8ccff24818))
 * rabbit_mgmt_rabbitmqadmin_SUITE: Reset $HOME in end_per_testcase ([`407eb991`](https://github.com/rabbitmq/rabbitmq-management/commit/407eb991d18fc556d423822ca292d47aaab135a8))
 * Update rabbitmq-components.mk ([`937c6ca9`](https://github.com/rabbitmq/rabbitmq-management/commit/937c6ca959498af94723c7627f73a3325afcaed9))
 * Drive by change: reduce cyclomatic complexity highlighted by linter ([`04adac4a`](https://github.com/rabbitmq/rabbitmq-management/commit/04adac4a8d7ce33a6818f9ccfabbf314d9ca1a04))
