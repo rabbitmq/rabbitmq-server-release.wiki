@@ -15,6 +15,10 @@ Commits since `v3.8.4`:
 
 Commits since `v3.8.4`:
 
+* Merge pull request #2378 from rabbitmq/load-conf-before-erlang-dist-setup ([`9b5b78d31`](https://github.com/rabbitmq/rabbitmq-server/commit/9b5b78d316e36c653736fa328517dc142192a1f6))
+* Merge pull request #2375 from rabbitmq/rabbit-fifo-int-test-stability ([`63746beeb`](https://github.com/rabbitmq/rabbitmq-server/commit/63746beeb35e79f4dd80938cfb6fcdd25308866b))
+* Merge pull request #2374 from rabbitmq/metrics-suite-test-stability ([`27eaf7449`](https://github.com/rabbitmq/rabbitmq-server/commit/27eaf74490ff6fababa44566807a3a1e8f163f18))
+* Merge pull request #2376 from rabbitmq/simple-ha-test-stability ([`6917caaab`](https://github.com/rabbitmq/rabbitmq-server/commit/6917caaab6f701afa3f709663f38eae2c9126777))
 * More logging for boot time definition import ([`36fa274d9`](https://github.com/rabbitmq/rabbitmq-server/commit/36fa274d9dd5ab40a851ec01a9d63a805c45ffed))
 * Don't try to load management.load_definitions in the core ([`c2d162187`](https://github.com/rabbitmq/rabbitmq-server/commit/c2d1621878bdf5c212699ea8f8dd601f6fe681f1))
 * Merge pull request #2373 from rabbitmq/revert-2368-lrb-fix-definition-import ([`3df1356de`](https://github.com/rabbitmq/rabbitmq-server/commit/3df1356de64bdbd94fe1aa39c0a4d42feee0e9de))
@@ -295,6 +299,10 @@ Commits since `v3.8.4`:
 
 Commits since `v3.8.4`:
 
+* Merge pull request #2378 from rabbitmq/load-conf-before-erlang-dist-setup ([`9b5b78d31`](https://github.com/rabbitmq/rabbitmq-server/commit/9b5b78d316e36c653736fa328517dc142192a1f6))
+* Merge pull request #2375 from rabbitmq/rabbit-fifo-int-test-stability ([`63746beeb`](https://github.com/rabbitmq/rabbitmq-server/commit/63746beeb35e79f4dd80938cfb6fcdd25308866b))
+* Merge pull request #2374 from rabbitmq/metrics-suite-test-stability ([`27eaf7449`](https://github.com/rabbitmq/rabbitmq-server/commit/27eaf74490ff6fababa44566807a3a1e8f163f18))
+* Merge pull request #2376 from rabbitmq/simple-ha-test-stability ([`6917caaab`](https://github.com/rabbitmq/rabbitmq-server/commit/6917caaab6f701afa3f709663f38eae2c9126777))
 * More logging for boot time definition import ([`36fa274d9`](https://github.com/rabbitmq/rabbitmq-server/commit/36fa274d9dd5ab40a851ec01a9d63a805c45ffed))
 * Don't try to load management.load_definitions in the core ([`c2d162187`](https://github.com/rabbitmq/rabbitmq-server/commit/c2d1621878bdf5c212699ea8f8dd601f6fe681f1))
 * Merge pull request #2373 from rabbitmq/revert-2368-lrb-fix-definition-import ([`3df1356de`](https://github.com/rabbitmq/rabbitmq-server/commit/3df1356de64bdbd94fe1aa39c0a4d42feee0e9de))
