@@ -14,6 +14,7 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* Merge pull request #2365 from rabbitmq/simple_ha-test-stability ([`c700ff899`](https://github.com/rabbitmq/rabbitmq-server/commit/c700ff899d12d6b2c9ca9e7257266a2522948538))
 * rabbit: Take stacktrace from try/catch instead of erlang:get_stacktrace() ([`dda1be45a`](https://github.com/rabbitmq/rabbitmq-server/commit/dda1be45a73b1622076d202e3f668116e897b958))
 * amqqueue_backward_compatibility_SUITE: Fix initial queue state ([`d6777ac85`](https://github.com/rabbitmq/rabbitmq-server/commit/d6777ac8542b9114885048f6cd21b9df3b0bb6b6))
 * Fix several type specs ([`d66538885`](https://github.com/rabbitmq/rabbitmq-server/commit/d6653888550e5fae9f19bd204b0d4f40dc086f4c))
@@ -279,6 +280,7 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* Merge pull request #2365 from rabbitmq/simple_ha-test-stability ([`c700ff899`](https://github.com/rabbitmq/rabbitmq-server/commit/c700ff899d12d6b2c9ca9e7257266a2522948538))
 * rabbit: Take stacktrace from try/catch instead of erlang:get_stacktrace() ([`dda1be45a`](https://github.com/rabbitmq/rabbitmq-server/commit/dda1be45a73b1622076d202e3f668116e897b958))
 * amqqueue_backward_compatibility_SUITE: Fix initial queue state ([`d6777ac85`](https://github.com/rabbitmq/rabbitmq-server/commit/d6777ac8542b9114885048f6cd21b9df3b0bb6b6))
 * Fix several type specs ([`d66538885`](https://github.com/rabbitmq/rabbitmq-server/commit/d6653888550e5fae9f19bd204b0d4f40dc086f4c))
