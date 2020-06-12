@@ -219,10 +219,9 @@ Commits since `v3.8.4`:
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
-Commits since `v3.8.4`:
+Commits since `v3.8.5-rc.1`:
 
-* Update rabbitmq-components.mk ([`28818f6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/28818f6fa36f0befb21c963ad30aadf78a0528c3))
-* Update copyright (year 2020) ([`9e66600`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9e66600f55cb404a3deaad33de451d8727e7e81c))
+* Merge pull request #122 from rabbitmq/rabbitmq-web-stomp-121 ([`340d8ba`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/340d8bacc0e15a86d87cb7a01c2d2a0942d01756))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
@@ -511,6 +510,7 @@ Commits since `v3.8.4`:
 
 Commits since `v3.8.4`:
 
+* Merge pull request #122 from rabbitmq/rabbitmq-web-stomp-121 ([`340d8ba`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/340d8bacc0e15a86d87cb7a01c2d2a0942d01756))
 * Update rabbitmq-components.mk ([`28818f6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/28818f6fa36f0befb21c963ad30aadf78a0528c3))
 * Update copyright (year 2020) ([`9e66600`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9e66600f55cb404a3deaad33de451d8727e7e81c))
 
