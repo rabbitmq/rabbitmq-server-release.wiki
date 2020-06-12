@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.5-rc.1
+# Changes since RabbitMQ 3.8.4
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -84,9 +84,13 @@ Commits since `v3.8.4`:
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
 
-Commits since `v3.8.4`:
+Commits since `v3.8.5-rc.1`:
 
-* Update rabbitmq-components.mk ([`940d0ad`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/940d0ad7a3aac2eba3c25bf50894dd14a3207add))
+* Merge pull request #46 from rabbitmq/rabbitmq-consistent-hash-exchange-45 ([`3f0ed7a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3f0ed7abfada83f8e6ba310d7e4b21f76f0b6164))
+* Mention routing locality in the README ([`d873083`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d87308362f428212c820f135f0ce00d959e8a722))
+* Ditto for the Python example ([`d623301`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d6233019254fb5ab8ff685711ee20f12b9d8a388))
+* Explain what the [Ruby] example does ([`ffc0593`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ffc0593cad25069692c80007ab7ff174d4bc0544))
+* Update Bunny dependency ([`1f3b97a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1f3b97a887b107bf1021591c852a3494657afce8))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
@@ -272,6 +276,17 @@ Commits since `v3.8.4`:
 * Test cases for short peer discovery mechanism alias ([`0a96f1d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0a96f1d41a317e4eb5068ee576f605556f6fe87a))
 * Merge pull request #27 from rabbitmq/rabbitmq-peer-discovery-etcd-26 ([`46faa2a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/46faa2a994d10c3dcbe5a2c5baee31af777ee275))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.4`:
+
+* Add package changelog entries for 3.8.5-rc.1 ([`48886d0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/48886d0ba362a82c84c30a296ce94edbddce7911))
+* [Re-]resolve a conflict ([`9f03d07`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9f03d07055f51a11ac06c553011997d33ee366df))
+* Add timeout to rabbitmqctl wait statement ([`af87ddb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/af87ddb637f1c9de7788203e2a8f47f027cd16e9))
+* Debian: Fix committed merge conflict ([`ea256c9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ea256c9dea6dcf19888aee1ef523c9b764492fea))
+* Update rabbitmq-components.mk ([`3937858`](https://github.com/rabbitmq/rabbitmq-server-release/commit/393785815c8dd4546e4eab4fb393674a728fb886))
+* Merge pull request #132 from rabbitmq/fix-console-redirection ([`b8f1958`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b8f19587a5d529e02223b79029dc77993576e3fd))
+
 # Changes since RabbitMQ 3.8.4
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -360,6 +375,11 @@ Commits since `v3.8.4`:
 
 Commits since `v3.8.4`:
 
+* Merge pull request #46 from rabbitmq/rabbitmq-consistent-hash-exchange-45 ([`3f0ed7a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3f0ed7abfada83f8e6ba310d7e4b21f76f0b6164))
+* Mention routing locality in the README ([`d873083`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d87308362f428212c820f135f0ce00d959e8a722))
+* Ditto for the Python example ([`d623301`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d6233019254fb5ab8ff685711ee20f12b9d8a388))
+* Explain what the [Ruby] example does ([`ffc0593`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ffc0593cad25069692c80007ab7ff174d4bc0544))
+* Update Bunny dependency ([`1f3b97a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1f3b97a887b107bf1021591c852a3494657afce8))
 * Update rabbitmq-components.mk ([`940d0ad`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/940d0ad7a3aac2eba3c25bf50894dd14a3207add))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
