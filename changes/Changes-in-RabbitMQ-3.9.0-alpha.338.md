@@ -1461,6 +1461,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Use the new-style return value. ([`66d8c36`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/66d8c36ea43fa4dbfeb6b4f24eddacf298ea0733))
+* Use correct close code and provide error information ([`7675fef`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7675fefed024721e15ef3b080d83c340c2ebc397))
+* Squash a compiler warning ([`3014868`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/30148688ea535541676902bcde85b33c1b82bae3))
+* Stop on errors ([`d2e6683`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d2e6683db4f2c9f8677206b181a2ca8d3e1d7578))
 * Bump Recon to 2.5.1 ([`c85da20`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c85da206fbed9788279c42cbff48e1505c9e405a))
 * Expose use_http_auth in new style config schema ([`3bffafd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3bffafd6f894b6485779db510d3ecff7b65e8f0c))
 * Update copyright (year 2020) ([`00da687`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/00da68725219057dc26d20f0913ac76777b580b5))
@@ -6458,6 +6462,10 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use the new-style return value. ([`66d8c36`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/66d8c36ea43fa4dbfeb6b4f24eddacf298ea0733))
+* Use correct close code and provide error information ([`7675fef`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7675fefed024721e15ef3b080d83c340c2ebc397))
+* Squash a compiler warning ([`3014868`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/30148688ea535541676902bcde85b33c1b82bae3))
+* Stop on errors ([`d2e6683`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d2e6683db4f2c9f8677206b181a2ca8d3e1d7578))
 * Bump Recon to 2.5.1 ([`c85da20`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c85da206fbed9788279c42cbff48e1505c9e405a))
 * Expose use_http_auth in new style config schema ([`3bffafd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3bffafd6f894b6485779db510d3ecff7b65e8f0c))
 * Update copyright (year 2020) ([`00da687`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/00da68725219057dc26d20f0913ac76777b580b5))
