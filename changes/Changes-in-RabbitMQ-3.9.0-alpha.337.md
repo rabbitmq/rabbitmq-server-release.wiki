@@ -815,6 +815,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Python examples: bump Pika to 1.1 ([`a8f0906`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a8f090654fc28040de45a626427e5ea9097f59a5))
+* Integration tests for #45 ([`4a6cf97`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4a6cf97c2654120709e49a810b6cfe44ffea9fe4))
+* Formatting ([`004b208`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/004b2089920952624e2b7afa473e52010779196a))
+* Improve formatting of exchange source and destination in a log message ([`3c8137e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3c8137e50ce254eb9392a1932f72dd271f5c574e))
+* Explain ([`f214902`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f214902d04374439806a37cdcbf5a01a0a1ef2b7))
+* Manually recover ring state from durable exchanges and bindings ([`9976605`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9976605472027b1b5ae08f34ad40802e45fc3299))
 * Mention routing locality in the README ([`105d9f6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/105d9f6377865640dc8b2f9cbc63318ee5de190d))
 * Ditto for the Python example ([`6d8830f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6d8830f389e66f682fe96b2b1659c89bc5470f13))
 * Explain what the [Ruby] example does ([`d242b0f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d242b0f8de431aade3b2735c80a4053aca54a4dc))
@@ -4156,6 +4162,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Python examples: bump Pika to 1.1 ([`a8f0906`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a8f090654fc28040de45a626427e5ea9097f59a5))
+* Integration tests for #45 ([`4a6cf97`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4a6cf97c2654120709e49a810b6cfe44ffea9fe4))
+* Formatting ([`004b208`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/004b2089920952624e2b7afa473e52010779196a))
+* Improve formatting of exchange source and destination in a log message ([`3c8137e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3c8137e50ce254eb9392a1932f72dd271f5c574e))
+* Explain ([`f214902`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f214902d04374439806a37cdcbf5a01a0a1ef2b7))
+* Manually recover ring state from durable exchanges and bindings ([`9976605`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9976605472027b1b5ae08f34ad40802e45fc3299))
 * Mention routing locality in the README ([`105d9f6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/105d9f6377865640dc8b2f9cbc63318ee5de190d))
 * Ditto for the Python example ([`6d8830f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6d8830f389e66f682fe96b2b1659c89bc5470f13))
 * Explain what the [Ruby] example does ([`d242b0f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d242b0f8de431aade3b2735c80a4053aca54a4dc))
