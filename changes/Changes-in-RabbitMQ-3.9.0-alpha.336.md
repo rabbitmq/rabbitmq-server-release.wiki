@@ -815,6 +815,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Mention routing locality in the README ([`105d9f6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/105d9f6377865640dc8b2f9cbc63318ee5de190d))
 * Ditto for the Python example ([`6d8830f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6d8830f389e66f682fe96b2b1659c89bc5470f13))
 * Explain what the [Ruby] example does ([`d242b0f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d242b0f8de431aade3b2735c80a4053aca54a4dc))
 * Update Bunny dependency ([`cab2ada`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cab2adadc9f00b8fe16be881b7999712f976c6ad))
@@ -4155,6 +4156,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Mention routing locality in the README ([`105d9f6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/105d9f6377865640dc8b2f9cbc63318ee5de190d))
 * Ditto for the Python example ([`6d8830f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6d8830f389e66f682fe96b2b1659c89bc5470f13))
 * Explain what the [Ruby] example does ([`d242b0f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d242b0f8de431aade3b2735c80a4053aca54a4dc))
 * Update Bunny dependency ([`cab2ada`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cab2adadc9f00b8fe16be881b7999712f976c6ad))
