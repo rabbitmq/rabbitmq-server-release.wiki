@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.4
+# Changes since RabbitMQ 3.8.5-rc.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -48,9 +48,9 @@ Commits since `v3.8.4`:
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
-Commits since `v3.8.4`:
+Commits since `v3.8.5-rc.1`:
 
-* Update rabbitmq-components.mk ([`881891c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/881891c3fd55acaba63c5cb977dd5d3cb5dbaef0))
+* Avoid using erlang:get_stacktrace/0 ([`b1ba4ef`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b1ba4efda25b16b3570cef79df037793307344f0))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
@@ -86,6 +86,8 @@ Commits since `v3.8.4`:
 
 Commits since `v3.8.5-rc.1`:
 
+* README updates ([`ac41933`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ac41933cde6ba2090ff07fce31e7df46676bbf7b))
+* Merge pull request #47 from rabbitmq/mk-chx-ring-inspection ([`3c9edce`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3c9edce574792189a72fd76f3c6f0c3b11690d93))
 * Merge pull request #46 from rabbitmq/rabbitmq-consistent-hash-exchange-45 ([`3f0ed7a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3f0ed7abfada83f8e6ba310d7e4b21f76f0b6164))
 * Mention routing locality in the README ([`d873083`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d87308362f428212c820f135f0ce00d959e8a722))
 * Ditto for the Python example ([`d623301`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d6233019254fb5ab8ff685711ee20f12b9d8a388))
@@ -161,9 +163,9 @@ Commits since `v3.8.4`:
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.8.4`:
+Commits since `v3.8.5-rc.1`:
 
-* Update rabbitmq-components.mk ([`aa674f1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/aa674f1e9724d5f8c5a0c4900710d3f6dfc08052))
+* Avoid using erlang:get_stacktrace/0 ([`85b748f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/85b748f8d51a7968e362f2bf6bf7da50c56a96f8))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
@@ -275,17 +277,6 @@ Commits since `v3.8.4`:
 * Test cases for short peer discovery mechanism alias ([`0a96f1d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0a96f1d41a317e4eb5068ee576f605556f6fe87a))
 * Merge pull request #27 from rabbitmq/rabbitmq-peer-discovery-etcd-26 ([`46faa2a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/46faa2a994d10c3dcbe5a2c5baee31af777ee275))
 
-## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
-
-Commits since `v3.8.4`:
-
-* Add package changelog entries for 3.8.5-rc.1 ([`48886d0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/48886d0ba362a82c84c30a296ce94edbddce7911))
-* [Re-]resolve a conflict ([`9f03d07`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9f03d07055f51a11ac06c553011997d33ee366df))
-* Add timeout to rabbitmqctl wait statement ([`af87ddb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/af87ddb637f1c9de7788203e2a8f47f027cd16e9))
-* Debian: Fix committed merge conflict ([`ea256c9`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ea256c9dea6dcf19888aee1ef523c9b764492fea))
-* Update rabbitmq-components.mk ([`3937858`](https://github.com/rabbitmq/rabbitmq-server-release/commit/393785815c8dd4546e4eab4fb393674a728fb886))
-* Merge pull request #132 from rabbitmq/fix-console-redirection ([`b8f1958`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b8f19587a5d529e02223b79029dc77993576e3fd))
-
 # Changes since RabbitMQ 3.8.4
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -338,6 +329,7 @@ Commits since `v3.8.4`:
 
 Commits since `v3.8.4`:
 
+* Avoid using erlang:get_stacktrace/0 ([`b1ba4ef`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b1ba4efda25b16b3570cef79df037793307344f0))
 * Update rabbitmq-components.mk ([`881891c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/881891c3fd55acaba63c5cb977dd5d3cb5dbaef0))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
@@ -374,6 +366,8 @@ Commits since `v3.8.4`:
 
 Commits since `v3.8.4`:
 
+* README updates ([`ac41933`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ac41933cde6ba2090ff07fce31e7df46676bbf7b))
+* Merge pull request #47 from rabbitmq/mk-chx-ring-inspection ([`3c9edce`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3c9edce574792189a72fd76f3c6f0c3b11690d93))
 * Merge pull request #46 from rabbitmq/rabbitmq-consistent-hash-exchange-45 ([`3f0ed7a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3f0ed7abfada83f8e6ba310d7e4b21f76f0b6164))
 * Mention routing locality in the README ([`d873083`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d87308362f428212c820f135f0ce00d959e8a722))
 * Ditto for the Python example ([`d623301`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d6233019254fb5ab8ff685711ee20f12b9d8a388))
@@ -452,6 +446,7 @@ Commits since `v3.8.4`:
 
 Commits since `v3.8.4`:
 
+* Avoid using erlang:get_stacktrace/0 ([`85b748f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/85b748f8d51a7968e362f2bf6bf7da50c56a96f8))
 * Update rabbitmq-components.mk ([`aa674f1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/aa674f1e9724d5f8c5a0c4900710d3f6dfc08052))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
