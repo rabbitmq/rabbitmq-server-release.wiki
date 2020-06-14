@@ -277,6 +277,12 @@ Commits since `v3.8.4`:
 * Test cases for short peer discovery mechanism alias ([`0a96f1d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0a96f1d41a317e4eb5068ee576f605556f6fe87a))
 * Merge pull request #27 from rabbitmq/rabbitmq-peer-discovery-etcd-26 ([`46faa2a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/46faa2a994d10c3dcbe5a2c5baee31af777ee275))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.5-rc.1`:
+
+* Add package changelog entries for 3.8.5-rc.2 ([`4e2ed40`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4e2ed4022b51add54aa0b9480a8fb4462ea92dd6))
+
 # Changes since RabbitMQ 3.8.4
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -565,6 +571,7 @@ Commits since `v3.8.4`:
 
 Commits since `v3.8.4`:
 
+* Add package changelog entries for 3.8.5-rc.2 ([`4e2ed40`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4e2ed4022b51add54aa0b9480a8fb4462ea92dd6))
 * Add package changelog entries for 3.8.5-rc.1 ([`48886d0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/48886d0ba362a82c84c30a296ce94edbddce7911))
 * [Re-]resolve a conflict ([`9f03d07`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9f03d07055f51a11ac06c553011997d33ee366df))
 * Add timeout to rabbitmqctl wait statement ([`af87ddb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/af87ddb637f1c9de7788203e2a8f47f027cd16e9))
