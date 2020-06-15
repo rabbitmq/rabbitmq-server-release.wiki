@@ -1,4 +1,4 @@
-# Changes since RabbitMQ 3.8.5-rc.1
+# Changes since RabbitMQ 3.8.5-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
@@ -279,9 +279,9 @@ Commits since `v3.8.4`:
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
-Commits since `v3.8.5-rc.1`:
+Commits since `v3.8.5-rc.2`:
 
-* Add package changelog entries for 3.8.5-rc.2 ([`4e2ed40`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4e2ed4022b51add54aa0b9480a8fb4462ea92dd6))
+* Add package changelog entries for 3.8.5 ([`7173078`](https://github.com/rabbitmq/rabbitmq-server-release/commit/71730783065ab165533801de6d4e3bc98d1beb48))
 
 # Changes since RabbitMQ 3.8.4
 
@@ -571,6 +571,7 @@ Commits since `v3.8.4`:
 
 Commits since `v3.8.4`:
 
+* Add package changelog entries for 3.8.5 ([`7173078`](https://github.com/rabbitmq/rabbitmq-server-release/commit/71730783065ab165533801de6d4e3bc98d1beb48))
 * Add package changelog entries for 3.8.5-rc.2 ([`4e2ed40`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4e2ed4022b51add54aa0b9480a8fb4462ea92dd6))
 * Add package changelog entries for 3.8.5-rc.1 ([`48886d0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/48886d0ba362a82c84c30a296ce94edbddce7911))
 * [Re-]resolve a conflict ([`9f03d07`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9f03d07055f51a11ac06c553011997d33ee366df))
