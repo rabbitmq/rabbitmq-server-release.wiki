@@ -668,6 +668,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Avoid using erlang:get_stacktrace/0 ([`f7e578c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f7e578cdbef77cf72e275ca2e025043ff7654c10))
 * Bump Recon to 2.5.1 ([`f5ec619`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f5ec61981d05b4f26b366fe0ef3b0c4886893439))
 * rabbit_amqp1_0_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`69bd88f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/69bd88fae54ad743a5c924dd27fb409690c56305))
 * Improve handling of errors related to unsiffient permissions ([`12a53c2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/12a53c228f72c9dbc183832d284613c14433b50d))
@@ -815,6 +816,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* README updates ([`80e6bf1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/80e6bf16b26e140a940f5062e5becb875cf57637))
+* Cosmetics ([`d230708`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d230708e1d3780cc0c5c5671d048efbcba3bf9f2))
+* Introduce a CLI command for consistent hashing ring inspection ([`c7be3ab`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c7be3abc66cc0420d01b173923e5e48c2836eb54))
 * Python examples: bump Pika to 1.1 ([`a8f0906`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a8f090654fc28040de45a626427e5ea9097f59a5))
 * Integration tests for #45 ([`4a6cf97`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4a6cf97c2654120709e49a810b6cfe44ffea9fe4))
 * Formatting ([`004b208`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/004b2089920952624e2b7afa473e52010779196a))
@@ -1122,6 +1126,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Avoid using erlang:get_stacktrace/0 ([`359e174`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/359e174e2750a773134c7d38e9676f9a9af7eb54))
 * Bump Recon to 2.5.1 ([`9b0d435`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b0d435472a475189a646f6a50897e1e9218a10e))
 * Update copyright (year 2020) ([`5bc5efd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5bc5efdb494e35574f002b967d96f093f08e9ab4))
 * Update rabbitmq-components.mk ([`99121fd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/99121fd6cc4674c97f0fe296e02b7da4975d6d48))
@@ -3671,6 +3676,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Avoid using erlang:get_stacktrace/0 ([`f7e578c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f7e578cdbef77cf72e275ca2e025043ff7654c10))
 * Bump Recon to 2.5.1 ([`f5ec619`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f5ec61981d05b4f26b366fe0ef3b0c4886893439))
 * rabbit_amqp1_0_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`69bd88f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/69bd88fae54ad743a5c924dd27fb409690c56305))
 * Improve handling of errors related to unsiffient permissions ([`12a53c2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/12a53c228f72c9dbc183832d284613c14433b50d))
@@ -4166,6 +4172,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* README updates ([`80e6bf1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/80e6bf16b26e140a940f5062e5becb875cf57637))
+* Cosmetics ([`d230708`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d230708e1d3780cc0c5c5671d048efbcba3bf9f2))
+* Introduce a CLI command for consistent hashing ring inspection ([`c7be3ab`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c7be3abc66cc0420d01b173923e5e48c2836eb54))
 * Python examples: bump Pika to 1.1 ([`a8f0906`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a8f090654fc28040de45a626427e5ea9097f59a5))
 * Integration tests for #45 ([`4a6cf97`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4a6cf97c2654120709e49a810b6cfe44ffea9fe4))
 * Formatting ([`004b208`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/004b2089920952624e2b7afa473e52010779196a))
@@ -5340,6 +5349,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Avoid using erlang:get_stacktrace/0 ([`359e174`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/359e174e2750a773134c7d38e9676f9a9af7eb54))
 * Bump Recon to 2.5.1 ([`9b0d435`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b0d435472a475189a646f6a50897e1e9218a10e))
 * Update copyright (year 2020) ([`5bc5efd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5bc5efdb494e35574f002b967d96f093f08e9ab4))
 * Update rabbitmq-components.mk ([`99121fd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/99121fd6cc4674c97f0fe296e02b7da4975d6d48))
