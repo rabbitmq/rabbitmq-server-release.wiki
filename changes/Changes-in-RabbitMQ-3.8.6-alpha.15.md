@@ -1,0 +1,437 @@
+# Changes since RabbitMQ 3.8.5
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.8.5`:
+
+* Forward compatibility with 3.9.x events ([`f3ad532b4`](https://github.com/rabbitmq/rabbitmq-server/commit/f3ad532b4cd20fc808b81f86ad907d53d8df4854))
+
+## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`4af2015`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/4af2015c191ed9d761b099daffec5d96d18322b2))
+
+## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`d7c0d8f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/d7c0d8f896ffb6748b283da531466576e276fb13))
+
+## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`06f1e0e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/06f1e0e5a27e703c773b9dda355d1b817e0a3a8e))
+
+## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`8b5c22b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8b5c22bcbfb74f9dc2a8dcdc590cdfe81c6abbe7))
+
+## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`476b194`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/476b194e0846787c69032fa6ae7b9ddde09240f1))
+
+## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`d88efb9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d88efb90a4e1a7f5c654513b95ebdec70e8c725a))
+
+## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`fdc3c92`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fdc3c920f2bb49c8f213550fba2ea3f4f32d4e80))
+
+## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`ab06238`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ab0623806a5302b3a0d01962e63acc334de23586))
+
+## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`8440653`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/844065398431060443380c3b1a4fc326fc97166b))
+
+## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`56b986f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/56b986f6fb389a535e8b97638edfc1b80c08c047))
+
+## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`c0a918a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c0a918a639c6d43d3e3053246564fe6e273e82a6))
+
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`ad6fe53`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ad6fe5349148560f2e71079c16c9cb0606ebff4d))
+
+## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`ebf4a17`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ebf4a17f70c8445c12a4f7a7824b8efd3e506995))
+
+## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`384bb27`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/384bb2708637caf5590dc990541ca480da0c25ea))
+
+## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`0f36ded`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0f36ded4011f1152f3d441c7a7eda275bbf3ebd4))
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`f2fa7bf`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f2fa7bf94f2d34c2bd2b306e05edc94b0f131ae6))
+
+## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`e7a008d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e7a008d2a0a51a6a32ee2f031f847d73f7d0d787))
+
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`b7504eb`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b7504eb5ca0d928375118f68c952ce250043032b))
+
+## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`762d129`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/762d129fa8c45088a15a65dd9eec6e095db2eaad))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`7ddf66f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7ddf66f939e26e0134a9f84d2db97bbfc10e9c6b))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.8.5`:
+
+* Change copyright holder from Pivotal to VMware ([`158d40ed`](https://github.com/rabbitmq/rabbitmq-management/commit/158d40ed4f2f91f84f582445db53ee4460561cca))
+* Update copyright (year 2020) ([`a40b020e`](https://github.com/rabbitmq/rabbitmq-management/commit/a40b020e3dd64b6ff2ef6bd893358f5ce1130360))
+
+## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`e75bcc8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e75bcc8d9869807ac23d712d583485b4647692eb))
+
+## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`b527295`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b52729594d5ca877532bcc8be5fb86256c78dc92))
+
+## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`d06db63`](https://github.com/rabbitmq/rabbitmq-top/commit/d06db63121b9ffcf238b894341abeb531460882a))
+
+## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`17271f7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/17271f785edb19448a82e9f4c2d80a4ec3f6e590))
+
+## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`93d3711`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/93d3711c3a085a3dcb20f59d236a5c34b8d74ab4))
+
+## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`51b59c2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/51b59c2bcf4052330d6f4afcb066463379af6af1))
+
+## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`aa21e26`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/aa21e26fbe2881b33c9cbf8941617f42efa90faf))
+
+## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`e1ed3dc`](https://github.com/rabbitmq/rabbitmq-aws/commit/e1ed3dc2b867d71cbdca43ebb8f431a6f58d9638))
+
+## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`04afc17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/04afc177f190ec46752332f5e95fbe9d7172545a))
+
+## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`bf8be54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bf8be543d4f0d880528f643db358bc40d4c290b5))
+
+## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`705cbb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/705cbb8e4ee455c9d52421031a5b9d90c0936d78))
+
+## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`5072887`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/50728871b6e435deda788462b96625103108f526))
+
+## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`1775e08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1775e08d5f52cbe5efef57b0a0144c5ec58c20d3))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`a749a22`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a749a226eebc281e603bf562c2d89ac4471b0d48))
+
+# Changes since RabbitMQ 3.8.5
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.8.5`:
+
+* Forward compatibility with 3.9.x events ([`f3ad532b4`](https://github.com/rabbitmq/rabbitmq-server/commit/f3ad532b4cd20fc808b81f86ad907d53d8df4854))
+
+## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`4af2015`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/4af2015c191ed9d761b099daffec5d96d18322b2))
+
+## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`d7c0d8f`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/d7c0d8f896ffb6748b283da531466576e276fb13))
+
+## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`06f1e0e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/06f1e0e5a27e703c773b9dda355d1b817e0a3a8e))
+
+## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`8b5c22b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8b5c22bcbfb74f9dc2a8dcdc590cdfe81c6abbe7))
+
+## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`476b194`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/476b194e0846787c69032fa6ae7b9ddde09240f1))
+
+## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`d88efb9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d88efb90a4e1a7f5c654513b95ebdec70e8c725a))
+
+## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`fdc3c92`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fdc3c920f2bb49c8f213550fba2ea3f4f32d4e80))
+
+## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`ab06238`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ab0623806a5302b3a0d01962e63acc334de23586))
+
+## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`8440653`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/844065398431060443380c3b1a4fc326fc97166b))
+
+## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`56b986f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/56b986f6fb389a535e8b97638edfc1b80c08c047))
+
+## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`c0a918a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c0a918a639c6d43d3e3053246564fe6e273e82a6))
+
+## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`ad6fe53`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ad6fe5349148560f2e71079c16c9cb0606ebff4d))
+
+## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`ebf4a17`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ebf4a17f70c8445c12a4f7a7824b8efd3e506995))
+
+## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`384bb27`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/384bb2708637caf5590dc990541ca480da0c25ea))
+
+## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`0f36ded`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0f36ded4011f1152f3d441c7a7eda275bbf3ebd4))
+
+## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`f2fa7bf`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f2fa7bf94f2d34c2bd2b306e05edc94b0f131ae6))
+
+## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`e7a008d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e7a008d2a0a51a6a32ee2f031f847d73f7d0d787))
+
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`b7504eb`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b7504eb5ca0d928375118f68c952ce250043032b))
+
+## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`762d129`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/762d129fa8c45088a15a65dd9eec6e095db2eaad))
+
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`7ddf66f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7ddf66f939e26e0134a9f84d2db97bbfc10e9c6b))
+
+## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+
+Commits since `v3.8.5`:
+
+* Change copyright holder from Pivotal to VMware ([`158d40ed`](https://github.com/rabbitmq/rabbitmq-management/commit/158d40ed4f2f91f84f582445db53ee4460561cca))
+* Update copyright (year 2020) ([`a40b020e`](https://github.com/rabbitmq/rabbitmq-management/commit/a40b020e3dd64b6ff2ef6bd893358f5ce1130360))
+
+## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`e75bcc8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e75bcc8d9869807ac23d712d583485b4647692eb))
+
+## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`b527295`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b52729594d5ca877532bcc8be5fb86256c78dc92))
+
+## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`d06db63`](https://github.com/rabbitmq/rabbitmq-top/commit/d06db63121b9ffcf238b894341abeb531460882a))
+
+## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`17271f7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/17271f785edb19448a82e9f4c2d80a4ec3f6e590))
+
+## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`93d3711`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/93d3711c3a085a3dcb20f59d236a5c34b8d74ab4))
+
+## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`51b59c2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/51b59c2bcf4052330d6f4afcb066463379af6af1))
+
+## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`aa21e26`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/aa21e26fbe2881b33c9cbf8941617f42efa90faf))
+
+## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`e1ed3dc`](https://github.com/rabbitmq/rabbitmq-aws/commit/e1ed3dc2b867d71cbdca43ebb8f431a6f58d9638))
+
+## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`04afc17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/04afc177f190ec46752332f5e95fbe9d7172545a))
+
+## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`bf8be54`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bf8be543d4f0d880528f643db358bc40d4c290b5))
+
+## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`705cbb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/705cbb8e4ee455c9d52421031a5b9d90c0936d78))
+
+## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`5072887`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/50728871b6e435deda788462b96625103108f526))
+
+## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`1775e08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1775e08d5f52cbe5efef57b0a0144c5ec58c20d3))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.5`:
+
+* Update copyright (year 2020) ([`a749a22`](https://github.com/rabbitmq/rabbitmq-server-release/commit/a749a226eebc281e603bf562c2d89ac4471b0d48))
