@@ -864,6 +864,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Log effective internal exchange check interval ([`df18dc7`](https://github.com/rabbitmq/rabbitmq-federation/commit/df18dc7cc5725efbea0aa7c2416250c527b87c0d))
+* Handle more failures around one-off connection calls ([`ae02ee2`](https://github.com/rabbitmq/rabbitmq-federation/commit/ae02ee2b4ab4ca239846e8f0dffc40dc20286ecd))
+* Decrease internal exchange check frequency ([`c80368d`](https://github.com/rabbitmq/rabbitmq-federation/commit/c80368dd548ec83db78fc499b86d9fd04be60aa7))
 * Bump Recon to 2.5.1 ([`ecd1355`](https://github.com/rabbitmq/rabbitmq-federation/commit/ecd1355ae703de78f157838e5998d0b3ad3dcb07))
 * Ditto ([`2144298`](https://github.com/rabbitmq/rabbitmq-federation/commit/21442982415a478e7cffa9e93f608ece7e4ee4ea))
 * Wording ([`0391e20`](https://github.com/rabbitmq/rabbitmq-federation/commit/0391e204cbbf72290e22471fa08fee99ce383bde))
@@ -1151,6 +1154,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Change copyright holder from Pivotal to VMware ([`a1671580`](https://github.com/rabbitmq/rabbitmq-management/commit/a167158066c2d3ad4ec969b681dfcd0cf136116d))
 * Make it possible to configure db cache multiplier via rabbitmq.conf ([`c3134fbd`](https://github.com/rabbitmq/rabbitmq-management/commit/c3134fbd0a6d6885f482e0cc0fcb60077cacbe65))
 * Load definitions from rabbitmq.load_definitions via a boot step ([`a0baf507`](https://github.com/rabbitmq/rabbitmq-management/commit/a0baf50743b33ee09d7bdc84d88a3dc08f043506))
 * Bump Recon to 2.5.1 ([`14deeaa3`](https://github.com/rabbitmq/rabbitmq-management/commit/14deeaa34ec374349522b1a554db126846ebeb67))
@@ -4383,6 +4387,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Log effective internal exchange check interval ([`df18dc7`](https://github.com/rabbitmq/rabbitmq-federation/commit/df18dc7cc5725efbea0aa7c2416250c527b87c0d))
+* Handle more failures around one-off connection calls ([`ae02ee2`](https://github.com/rabbitmq/rabbitmq-federation/commit/ae02ee2b4ab4ca239846e8f0dffc40dc20286ecd))
+* Decrease internal exchange check frequency ([`c80368d`](https://github.com/rabbitmq/rabbitmq-federation/commit/c80368dd548ec83db78fc499b86d9fd04be60aa7))
 * Bump Recon to 2.5.1 ([`ecd1355`](https://github.com/rabbitmq/rabbitmq-federation/commit/ecd1355ae703de78f157838e5998d0b3ad3dcb07))
 * Ditto ([`2144298`](https://github.com/rabbitmq/rabbitmq-federation/commit/21442982415a478e7cffa9e93f608ece7e4ee4ea))
 * Wording ([`0391e20`](https://github.com/rabbitmq/rabbitmq-federation/commit/0391e204cbbf72290e22471fa08fee99ce383bde))
@@ -5468,6 +5475,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Change copyright holder from Pivotal to VMware ([`a1671580`](https://github.com/rabbitmq/rabbitmq-management/commit/a167158066c2d3ad4ec969b681dfcd0cf136116d))
 * Make it possible to configure db cache multiplier via rabbitmq.conf ([`c3134fbd`](https://github.com/rabbitmq/rabbitmq-management/commit/c3134fbd0a6d6885f482e0cc0fcb60077cacbe65))
 * Load definitions from rabbitmq.load_definitions via a boot step ([`a0baf507`](https://github.com/rabbitmq/rabbitmq-management/commit/a0baf50743b33ee09d7bdc84d88a3dc08f043506))
 * Bump Recon to 2.5.1 ([`14deeaa3`](https://github.com/rabbitmq/rabbitmq-management/commit/14deeaa34ec374349522b1a554db126846ebeb67))
