@@ -99,6 +99,8 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* Merge pull request #107 from rabbitmq/mk-handle-internal-exchange-check-timeouts ([`b4ce9ba`](https://github.com/rabbitmq/rabbitmq-federation/commit/b4ce9badfc394f3efa030d95a5c0be6d58a69652))
+* Error handling around command channel ([`468b4ff`](https://github.com/rabbitmq/rabbitmq-federation/commit/468b4ffbfed8ecb8e5730d0367c4aa159376d53d))
 * Update rabbitmq-components.mk ([`55b04cd`](https://github.com/rabbitmq/rabbitmq-federation/commit/55b04cd5237f11d8df8a6d6a535590b0f85ed222))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
@@ -365,6 +367,8 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* Merge pull request #107 from rabbitmq/mk-handle-internal-exchange-check-timeouts ([`b4ce9ba`](https://github.com/rabbitmq/rabbitmq-federation/commit/b4ce9badfc394f3efa030d95a5c0be6d58a69652))
+* Error handling around command channel ([`468b4ff`](https://github.com/rabbitmq/rabbitmq-federation/commit/468b4ffbfed8ecb8e5730d0367c4aa159376d53d))
 * Update rabbitmq-components.mk ([`55b04cd`](https://github.com/rabbitmq/rabbitmq-federation/commit/55b04cd5237f11d8df8a6d6a535590b0f85ed222))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
