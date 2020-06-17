@@ -67,6 +67,12 @@ Commits since `v3.8.5`:
 
 * Update copyright (year 2020) ([`56b986f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/56b986f6fb389a535e8b97638edfc1b80c08c047))
 
+## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
+
+Commits since `v3.8.5`:
+
+* Merge pull request #107 from rabbitmq/mk-handle-internal-exchange-check-timeouts ([`795d66e`](https://github.com/rabbitmq/rabbitmq-federation/commit/795d66ee951a0040e7c7159302a0155c84bc2da2))
+
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
 Commits since `v3.8.5`:
@@ -286,6 +292,12 @@ Commits since `v3.8.5`:
 Commits since `v3.8.5`:
 
 * Update copyright (year 2020) ([`56b986f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/56b986f6fb389a535e8b97638edfc1b80c08c047))
+
+## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
+
+Commits since `v3.8.5`:
+
+* Merge pull request #107 from rabbitmq/mk-handle-internal-exchange-check-timeouts ([`795d66e`](https://github.com/rabbitmq/rabbitmq-federation/commit/795d66ee951a0040e7c7159302a0155c84bc2da2))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
