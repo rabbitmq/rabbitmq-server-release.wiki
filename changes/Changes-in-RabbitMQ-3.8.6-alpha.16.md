@@ -4,6 +4,7 @@
 
 Commits since `v3.8.5`:
 
+* Update copyright (year 2020) ([`b3623a574`](https://github.com/rabbitmq/rabbitmq-server/commit/b3623a5747b94299b490ef440cacd90d78681c28))
 * Forward compatibility with 3.9.x events ([`f3ad532b4`](https://github.com/rabbitmq/rabbitmq-server/commit/f3ad532b4cd20fc808b81f86ad907d53d8df4854))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
@@ -223,6 +224,7 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Update copyright (year 2020) ([`b3623a574`](https://github.com/rabbitmq/rabbitmq-server/commit/b3623a5747b94299b490ef440cacd90d78681c28))
 * Forward compatibility with 3.9.x events ([`f3ad532b4`](https://github.com/rabbitmq/rabbitmq-server/commit/f3ad532b4cd20fc808b81f86ad907d53d8df4854))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
