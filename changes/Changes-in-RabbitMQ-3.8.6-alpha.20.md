@@ -113,6 +113,7 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Use a supervisor flag map here ([`cea1699`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cea16998ccb1c7a874c0181ee0157988fe31a7a2))
 * Update copyright (year 2020) ([`e7a008d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e7a008d2a0a51a6a32ee2f031f847d73f7d0d787))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
@@ -168,6 +169,7 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Merge pull request #65 from rabbitmq/rabbitmq-web-mqtt-64 ([`e997e95`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e997e9584159a4a0dfd5093eace905b607ee8df6))
 * Update copyright (year 2020) ([`93d3711`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/93d3711c3a085a3dcb20f59d236a5c34b8d74ab4))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
@@ -175,6 +177,12 @@ Commits since `v3.8.5`:
 Commits since `v3.8.5`:
 
 * Update copyright (year 2020) ([`51b59c2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/51b59c2bcf4052330d6f4afcb066463379af6af1))
+
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `v3.8.5`:
+
+* Merge pull request #123 from rabbitmq/rabbitmq-web-stomp-121-followup ([`56040d2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/56040d2ba51fe9024f88d1929c2d5007aef5679e))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
@@ -339,6 +347,7 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Use a supervisor flag map here ([`cea1699`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cea16998ccb1c7a874c0181ee0157988fe31a7a2))
 * Update copyright (year 2020) ([`e7a008d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e7a008d2a0a51a6a32ee2f031f847d73f7d0d787))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
@@ -394,6 +403,7 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Merge pull request #65 from rabbitmq/rabbitmq-web-mqtt-64 ([`e997e95`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e997e9584159a4a0dfd5093eace905b607ee8df6))
 * Update copyright (year 2020) ([`93d3711`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/93d3711c3a085a3dcb20f59d236a5c34b8d74ab4))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
@@ -401,6 +411,12 @@ Commits since `v3.8.5`:
 Commits since `v3.8.5`:
 
 * Update copyright (year 2020) ([`51b59c2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/51b59c2bcf4052330d6f4afcb066463379af6af1))
+
+## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
+
+Commits since `v3.8.5`:
+
+* Merge pull request #123 from rabbitmq/rabbitmq-web-stomp-121-followup ([`56040d2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/56040d2ba51fe9024f88d1929c2d5007aef5679e))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
