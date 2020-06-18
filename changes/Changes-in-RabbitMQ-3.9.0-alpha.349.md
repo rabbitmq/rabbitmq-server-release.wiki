@@ -924,6 +924,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Closes #233 ([`fead36c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fead36c11cedc9e61ee5c91d55f4ab87106ee659))
+* Switch to classic OTP supervisor for two modules ([`c6d1f7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c6d1f7a0b74b968e5423588669cae72ce0527392))
 * Bump Recon to 2.5.1 ([`e1f2d3a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e1f2d3a6ea3239ad84f1ae04851951d62e128d1f))
 * Use a higher Ra operation timeout ([`7dd22ce`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7dd22cebf562668e589f02a133a38c7e5826f89c))
 * Update copyright (year 2020) ([`1e9ec7b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1e9ec7b8dd172beaf8892837dcfa464712ffa1d0))
@@ -4584,6 +4586,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Closes #233 ([`fead36c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fead36c11cedc9e61ee5c91d55f4ab87106ee659))
+* Switch to classic OTP supervisor for two modules ([`c6d1f7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c6d1f7a0b74b968e5423588669cae72ce0527392))
 * Bump Recon to 2.5.1 ([`e1f2d3a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e1f2d3a6ea3239ad84f1ae04851951d62e128d1f))
 * Use a higher Ra operation timeout ([`7dd22ce`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7dd22cebf562668e589f02a133a38c7e5826f89c))
 * Update copyright (year 2020) ([`1e9ec7b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1e9ec7b8dd172beaf8892837dcfa464712ffa1d0))
