@@ -83,6 +83,8 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Closes #233 ([`6f8bbc2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6f8bbc2ae9274ae977d2ba9d3ae6a0bfc0b3e2c5))
+* Switch to classic OTP supervisor for two modules ([`4749308`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4749308e02f112f5faaf7f6621e9aa8a2d2a2960))
 * Update copyright (year 2020) ([`ad6fe53`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ad6fe5349148560f2e71079c16c9cb0606ebff4d))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
@@ -317,6 +319,8 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Closes #233 ([`6f8bbc2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6f8bbc2ae9274ae977d2ba9d3ae6a0bfc0b3e2c5))
+* Switch to classic OTP supervisor for two modules ([`4749308`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4749308e02f112f5faaf7f6621e9aa8a2d2a2960))
 * Update copyright (year 2020) ([`ad6fe53`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ad6fe5349148560f2e71079c16c9cb0606ebff4d))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
