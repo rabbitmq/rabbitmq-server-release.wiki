@@ -1257,6 +1257,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Build Docker image from latest 3.9 dev release + this PR ([`e74bcc5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e74bcc504c3623a463415463e7c3a20933b6ab15))
+* Add tests for product name & version ([`4337100`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/433710081a6f12a048f891f9f718aa054fff01d2))
+* prometheus_rabbitmq_core_metrics_collector: Expose product info ([`058de20`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/058de2072792705857b70b2daad8239aafcf5987))
 * Update rabbitmq-components.mk ([`5bc0dbb`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5bc0dbb60ad3df59013c69fe8d62ed3c53d03a1f))
 * Update README.md ([`8c14b50`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8c14b5094a154ec18c0edde150f5b53e16ca5f37))
 * Use Grafana 6.7.2 schema defaults in Erlang-Distribution ([`70b196c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/70b196c55511609193c575e8994e6eb28f9153b2))
@@ -5911,6 +5914,9 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Build Docker image from latest 3.9 dev release + this PR ([`e74bcc5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e74bcc504c3623a463415463e7c3a20933b6ab15))
+* Add tests for product name & version ([`4337100`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/433710081a6f12a048f891f9f718aa054fff01d2))
+* prometheus_rabbitmq_core_metrics_collector: Expose product info ([`058de20`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/058de2072792705857b70b2daad8239aafcf5987))
 * Update rabbitmq-components.mk ([`5bc0dbb`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5bc0dbb60ad3df59013c69fe8d62ed3c53d03a1f))
 * Update README.md ([`8c14b50`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8c14b5094a154ec18c0edde150f5b53e16ca5f37))
 * Use Grafana 6.7.2 schema defaults in Erlang-Distribution ([`70b196c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/70b196c55511609193c575e8994e6eb28f9153b2))
