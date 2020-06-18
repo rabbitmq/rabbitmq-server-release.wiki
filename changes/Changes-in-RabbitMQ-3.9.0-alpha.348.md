@@ -1056,6 +1056,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Use a supervisor flag map here ([`a062c8a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a062c8a209b019eefc0874d7865bb81abcb11b8b))
 * Bump Recon to 2.5.1 ([`ac701ae`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ac701aeeefb15e0ad7ca82cf2a8734b854f8f2c6))
 * python_SUITE: Add more log messages to test_util.py ([`726f31e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/726f31e5cc7148af8d1bbd6c6a9f57471e2ca869))
 * Cuttlefish schema: comment edits ([`f4d5f14`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f4d5f144448db356dd29f133414087221c1d488a))
@@ -1436,6 +1437,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Stop on errors ([`dd69a6b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dd69a6bed107e6aaff7521a53f861beef9920487))
 * Bump Recon to 2.5.1 ([`2e62823`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2e62823ebad1e3820e6c542f91f32cba9ebb47bd))
 * Update copyright (year 2020) ([`a23a87c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a23a87c51d14ee7bb3c1a42ad7308d26a70ed5a3))
 * Update rabbitmq-components.mk ([`6a20b45`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6a20b453d36421cba0511865e57d987a5be76fde))
@@ -1470,6 +1472,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Ensure that framing error is logged ([`5320c8f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5320c8f783b24e4ed64c6a0b1954a1c712cb31b7))
 * Use the new-style return value. ([`66d8c36`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/66d8c36ea43fa4dbfeb6b4f24eddacf298ea0733))
 * Use correct close code and provide error information ([`7675fef`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7675fefed024721e15ef3b080d83c340c2ebc397))
 * Squash a compiler warning ([`3014868`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/30148688ea535541676902bcde85b33c1b82bae3))
@@ -5084,6 +5087,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Use a supervisor flag map here ([`a062c8a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a062c8a209b019eefc0874d7865bb81abcb11b8b))
 * Bump Recon to 2.5.1 ([`ac701ae`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ac701aeeefb15e0ad7ca82cf2a8734b854f8f2c6))
 * python_SUITE: Add more log messages to test_util.py ([`726f31e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/726f31e5cc7148af8d1bbd6c6a9f57471e2ca869))
 * Cuttlefish schema: comment edits ([`f4d5f14`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f4d5f144448db356dd29f133414087221c1d488a))
@@ -6315,6 +6319,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Stop on errors ([`dd69a6b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dd69a6bed107e6aaff7521a53f861beef9920487))
 * Bump Recon to 2.5.1 ([`2e62823`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2e62823ebad1e3820e6c542f91f32cba9ebb47bd))
 * Update copyright (year 2020) ([`a23a87c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a23a87c51d14ee7bb3c1a42ad7308d26a70ed5a3))
 * Update rabbitmq-components.mk ([`6a20b45`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6a20b453d36421cba0511865e57d987a5be76fde))
@@ -6480,6 +6485,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Ensure that framing error is logged ([`5320c8f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5320c8f783b24e4ed64c6a0b1954a1c712cb31b7))
 * Use the new-style return value. ([`66d8c36`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/66d8c36ea43fa4dbfeb6b4f24eddacf298ea0733))
 * Use correct close code and provide error information ([`7675fef`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7675fefed024721e15ef3b080d83c340c2ebc397))
 * Squash a compiler warning ([`3014868`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/30148688ea535541676902bcde85b33c1b82bae3))
