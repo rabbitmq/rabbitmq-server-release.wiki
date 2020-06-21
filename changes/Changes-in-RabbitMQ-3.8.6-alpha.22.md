@@ -147,6 +147,10 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Add tests for product name & version ([`e5124f9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e5124f97a78ed2f803d39fdb6020d10e94dc5ba8))
+* prometheus_rabbitmq_core_metrics_collector: Expose product info ([`926b297`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/926b29740aaf98c56ad8881892d1229055dd5fe1))
+* Fix test that was made to fail on purpose ([`d555a1f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d555a1f34621827e66893b818450c10baf1ec721))
+* Print the response body by default ([`5c53606`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c53606bee6d9632f437e00a41c04c78a5946d05))
 * Update copyright (year 2020) ([`e75bcc8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e75bcc8d9869807ac23d712d583485b4647692eb))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
@@ -383,6 +387,10 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Add tests for product name & version ([`e5124f9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e5124f97a78ed2f803d39fdb6020d10e94dc5ba8))
+* prometheus_rabbitmq_core_metrics_collector: Expose product info ([`926b297`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/926b29740aaf98c56ad8881892d1229055dd5fe1))
+* Fix test that was made to fail on purpose ([`d555a1f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d555a1f34621827e66893b818450c10baf1ec721))
+* Print the response body by default ([`5c53606`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5c53606bee6d9632f437e00a41c04c78a5946d05))
 * Update copyright (year 2020) ([`e75bcc8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e75bcc8d9869807ac23d712d583485b4647692eb))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
