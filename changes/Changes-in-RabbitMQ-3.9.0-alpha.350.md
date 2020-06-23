@@ -1765,6 +1765,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`92e0902`](https://github.com/rabbitmq/rabbitmq-server-release/commit/92e09023fea397ccf63fa45f4e52dc839c05678d))
 * Sync rabbitmq-components.mk ([`d8b5ced`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d8b5cedbc7d8848a7e02eef11a6cc6384718322f))
 * scripts/rabbitmq-script-wrapper: Don't mess with console redirection ([`9022b9c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9022b9ce0c77006324620893f1b1a5defb48b9c7))
 * packaging: Use $RABBITMQ_SERVER_CONSOLE_OUTPUT_DIR to configure stdout/stderr redirections ([`aef4872`](https://github.com/rabbitmq/rabbitmq-server-release/commit/aef4872ea0b7f4ca37ea2433b78aafecd5751c00))
@@ -7297,6 +7298,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`92e0902`](https://github.com/rabbitmq/rabbitmq-server-release/commit/92e09023fea397ccf63fa45f4e52dc839c05678d))
 * Sync rabbitmq-components.mk ([`d8b5ced`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d8b5cedbc7d8848a7e02eef11a6cc6384718322f))
 * scripts/rabbitmq-script-wrapper: Don't mess with console redirection ([`9022b9c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9022b9ce0c77006324620893f1b1a5defb48b9c7))
 * packaging: Use $RABBITMQ_SERVER_CONSOLE_OUTPUT_DIR to configure stdout/stderr redirections ([`aef4872`](https://github.com/rabbitmq/rabbitmq-server-release/commit/aef4872ea0b7f4ca37ea2433b78aafecd5751c00))
