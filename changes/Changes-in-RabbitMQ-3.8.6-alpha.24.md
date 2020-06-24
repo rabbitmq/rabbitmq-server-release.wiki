@@ -147,6 +147,7 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Merge pull request #51 from rabbitmq/add-zdbbl-metric-demo ([`0612960`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0612960036d0c0cc29eefe48de224a4db81fc5d4))
 * Add tests for product name & version ([`e5124f9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e5124f97a78ed2f803d39fdb6020d10e94dc5ba8))
 * prometheus_rabbitmq_core_metrics_collector: Expose product info ([`926b297`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/926b29740aaf98c56ad8881892d1229055dd5fe1))
 * Fix test that was made to fail on purpose ([`d555a1f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d555a1f34621827e66893b818450c10baf1ec721))
@@ -387,6 +388,7 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Merge pull request #51 from rabbitmq/add-zdbbl-metric-demo ([`0612960`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0612960036d0c0cc29eefe48de224a4db81fc5d4))
 * Add tests for product name & version ([`e5124f9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e5124f97a78ed2f803d39fdb6020d10e94dc5ba8))
 * prometheus_rabbitmq_core_metrics_collector: Expose product info ([`926b297`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/926b29740aaf98c56ad8881892d1229055dd5fe1))
 * Fix test that was made to fail on purpose ([`d555a1f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d555a1f34621827e66893b818450c10baf1ec721))
