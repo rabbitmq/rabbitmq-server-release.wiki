@@ -141,6 +141,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Fix a typo spotted by @VVD ([`1c0cab5cd`](https://github.com/rabbitmq/rabbitmq-server/commit/1c0cab5cddce5e6757fcfb9e10c2ff918bd4c61d))
 * Update erlang.mk ([`84442c437`](https://github.com/rabbitmq/rabbitmq-server/commit/84442c437f22ba4d8f28613cec8393191a1790a6))
 * scripts/rabbitmq-service.bat: Configure Erlang distribution port ([`b806315ab`](https://github.com/rabbitmq/rabbitmq-server/commit/b806315ab13a95a7280bb0087ef1bfd4d3c96749))
 * rabbit_prelaunch: Load configuration before Erlang dist. is started ([`0f8974930`](https://github.com/rabbitmq/rabbitmq-server/commit/0f8974930d0719dc152ef65c7aace87ac1b80e54))
@@ -1283,6 +1284,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Add erlang_vm_dist_node_queue_size_bytes to metrics.md ([`f43bedd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f43beddc6805c12d1a162ba805278b65ee768d38))
+* Fix metric name & description in zdbbl graph, Erlang Distribution ([`55562bf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/55562bf681ec48095b1fcb7b323c5687758fc860))
+* Fix specific_erlang_metrics_present_test ([`92c44e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/92c44e6ac1d9a945e666f44261d2eeec4df3dae9))
+* Add failing test for erlang_vm_dist_node_queue_size_bytes ([`8020ebc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8020ebce2d3009072bb4a918526b460f23d17404))
 * Update erlang.mk ([`1492d6f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1492d6f664a764cb9c8ac54d5c8a019568ba3d25))
 * Build Docker image from latest 3.9 dev release + this PR ([`e74bcc5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e74bcc504c3623a463415463e7c3a20933b6ab15))
 * Add tests for product name & version ([`4337100`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/433710081a6f12a048f891f9f718aa054fff01d2))
@@ -2233,6 +2238,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Fix a typo spotted by @VVD ([`1c0cab5cd`](https://github.com/rabbitmq/rabbitmq-server/commit/1c0cab5cddce5e6757fcfb9e10c2ff918bd4c61d))
 * Update erlang.mk ([`84442c437`](https://github.com/rabbitmq/rabbitmq-server/commit/84442c437f22ba4d8f28613cec8393191a1790a6))
 * scripts/rabbitmq-service.bat: Configure Erlang distribution port ([`b806315ab`](https://github.com/rabbitmq/rabbitmq-server/commit/b806315ab13a95a7280bb0087ef1bfd4d3c96749))
 * rabbit_prelaunch: Load configuration before Erlang dist. is started ([`0f8974930`](https://github.com/rabbitmq/rabbitmq-server/commit/0f8974930d0719dc152ef65c7aace87ac1b80e54))
@@ -5981,6 +5987,10 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Add erlang_vm_dist_node_queue_size_bytes to metrics.md ([`f43bedd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f43beddc6805c12d1a162ba805278b65ee768d38))
+* Fix metric name & description in zdbbl graph, Erlang Distribution ([`55562bf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/55562bf681ec48095b1fcb7b323c5687758fc860))
+* Fix specific_erlang_metrics_present_test ([`92c44e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/92c44e6ac1d9a945e666f44261d2eeec4df3dae9))
+* Add failing test for erlang_vm_dist_node_queue_size_bytes ([`8020ebc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8020ebce2d3009072bb4a918526b460f23d17404))
 * Update erlang.mk ([`1492d6f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1492d6f664a764cb9c8ac54d5c8a019568ba3d25))
 * Build Docker image from latest 3.9 dev release + this PR ([`e74bcc5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e74bcc504c3623a463415463e7c3a20933b6ab15))
 * Add tests for product name & version ([`4337100`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/433710081a6f12a048f891f9f718aa054fff01d2))
