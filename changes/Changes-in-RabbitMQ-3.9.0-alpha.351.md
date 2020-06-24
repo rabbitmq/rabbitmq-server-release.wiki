@@ -692,6 +692,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update README.md ([`9cbb294`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9cbb2940ebc842811e6d6b63f1355b5dbc49872a))
+* Update erlang.mk ([`6c35bc5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6c35bc5d9394ac11d1fb948b815ea50e4a3a83ef))
 * Update rabbitmq-components.mk ([`f53dcdf`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f53dcdf5ade45124b381b404ba6dc477af0f4257))
 * Broken links fix ([`159d2f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/159d2f92ba0743d1e8cfbd5b39e9270e5e341fdc))
 * Typo fix ([`829687e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/829687e19c0f0da6bc60fa2d6e56929dd5ab33d8))
@@ -3780,6 +3782,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update README.md ([`9cbb294`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9cbb2940ebc842811e6d6b63f1355b5dbc49872a))
+* Update erlang.mk ([`6c35bc5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6c35bc5d9394ac11d1fb948b815ea50e4a3a83ef))
 * Update rabbitmq-components.mk ([`f53dcdf`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f53dcdf5ade45124b381b404ba6dc477af0f4257))
 * Broken links fix ([`159d2f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/159d2f92ba0743d1e8cfbd5b39e9270e5e341fdc))
 * Typo fix ([`829687e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/829687e19c0f0da6bc60fa2d6e56929dd5ab33d8))
