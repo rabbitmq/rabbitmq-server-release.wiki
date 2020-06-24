@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`a38e4f9`](https://github.com/rabbitmq/rabbitmq-common/commit/a38e4f983acdd9eec418c2fd5663b00e2a8fde37))
 * GitHub Actions: Fix mentions of "rabbitmq-cli" ([`93986a0`](https://github.com/rabbitmq/rabbitmq-common/commit/93986a0f828035b760b003d6dd64668b753a933e))
 * GitHub Actions: Trigger rabbitmq-server workflows after a commit ([`6acf819`](https://github.com/rabbitmq/rabbitmq-common/commit/6acf81905746f8458652f9e220783500f1e29141))
 * Bump Recon to 2.5.1 ([`2f5d634`](https://github.com/rabbitmq/rabbitmq-common/commit/2f5d634da45aec88eca9ef23568ac081d195da57))
@@ -140,6 +141,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`84442c437`](https://github.com/rabbitmq/rabbitmq-server/commit/84442c437f22ba4d8f28613cec8393191a1790a6))
+* scripts/rabbitmq-service.bat: Configure Erlang distribution port ([`b806315ab`](https://github.com/rabbitmq/rabbitmq-server/commit/b806315ab13a95a7280bb0087ef1bfd4d3c96749))
 * rabbit_prelaunch: Load configuration before Erlang dist. is started ([`0f8974930`](https://github.com/rabbitmq/rabbitmq-server/commit/0f8974930d0719dc152ef65c7aace87ac1b80e54))
 * rabbit_prelaunch_conf: Style fixes ([`03f1e7a0c`](https://github.com/rabbitmq/rabbitmq-server/commit/03f1e7a0c1dde2e1395e941c912289b485f1b4a2))
 * Stricter setup in the confirms_survive_* tests ([`a3fa9c857`](https://github.com/rabbitmq/rabbitmq-server/commit/a3fa9c857b2c79c4bec8a41db1f1438a91396ebb))
@@ -625,6 +628,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`5727e0a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/5727e0a9fdba6356499b02c853ab82e172f5f4cd))
 * Bump Recon to 2.5.1 ([`19f3cf3`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/19f3cf37c1033e9529b2f44f1c42a483d2f769b3))
 * Update copyright (year 2020) ([`a8b2a41`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/a8b2a41d6086c9e1124def293aabd6b36f603f6d))
 * Update rabbitmq-components.mk ([`fd49086`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/fd49086c657b6ffd2507f0b4a0c4be5578da2f6d))
@@ -640,6 +644,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`9cb7007`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/9cb700776629f78927d2624db0850814d20aa448))
 * Bump Recon to 2.5.1 ([`93c0065`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/93c00655ee67db75faf19b9c3cc5d10e7c57f7e0))
 * Revert "Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader" ([`166af63`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/166af63541ebb50094eca0bd950ee784a66e20ca))
 * Convert frame reader to `gen_statem` ([`2ebe88c`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/2ebe88c4e510a99a6e44ad359eead326c97ba688))
@@ -668,6 +673,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`e2711ac`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e2711ac780459ff2e4cfdc7dbe910461c8bfd3b7))
 * Avoid using erlang:get_stacktrace/0 ([`f7e578c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f7e578cdbef77cf72e275ca2e025043ff7654c10))
 * Bump Recon to 2.5.1 ([`f5ec619`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f5ec61981d05b4f26b366fe0ef3b0c4886893439))
 * rabbit_amqp1_0_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`69bd88f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/69bd88fae54ad743a5c924dd27fb409690c56305))
@@ -713,6 +719,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`a32c76c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a32c76c189f095762c5ba5bf564b379685370e3b))
 * Bump Recon to 2.5.1 ([`a7ba5af`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a7ba5af27c0daa4cbef10bd823912ed90774ff40))
 * Update copyright (year 2020) ([`b5dec19`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b5dec19f0fd673889398edaf5db6bdbb5fe4e916))
 * Update rabbitmq-components.mk ([`6762f0e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6762f0e034eabe60d4a75143afbf8341488bf496))
@@ -821,6 +828,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`06aa208`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/06aa2082396538f3d4e58b3badd6f438efa83f6c))
 * README updates ([`80e6bf1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/80e6bf16b26e140a940f5062e5becb875cf57637))
 * Cosmetics ([`d230708`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d230708e1d3780cc0c5c5671d048efbcba3bf9f2))
 * Introduce a CLI command for consistent hashing ring inspection ([`c7be3ab`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c7be3abc66cc0420d01b173923e5e48c2836eb54))
@@ -851,6 +859,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`2451575`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/24515752c7493ae6fcd6e8e1f3b9cb9bc1e9195b))
 * Update rabbitmq-components.mk ([`66dd56d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/66dd56dd2dc2d8c4dcba7bfdfec1a5ba6bba9fd6))
 * Update copyright (year 2020) ([`f963cd1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f963cd1d3014bab92019b3cd6ee96d59057d5a1f))
 * Update rabbitmq-components.mk ([`9aab30c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9aab30c0da0025eee84621140143ebd6d6bcc997))
@@ -913,6 +922,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`7efcf33`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7efcf33573fd503b0471f5f472fef0939e9b394b))
 * Update rabbitmq-components.mk ([`8b18e46`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8b18e46f20294ebd83effecbd062f8f48b69a492))
 * Update copyright (year 2020) ([`123abae`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/123abae3b48e6d5f54e72c619f7a675300ecd482))
 * Update rabbitmq-components.mk ([`9b2d417`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9b2d417e7a8499436aedd5501e07d8196c6c6651))
@@ -930,6 +940,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`4c7cedd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4c7cedd8c9fa1435ab69f8cf594c5e35c266f9f7))
 * Closes #233 ([`fead36c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fead36c11cedc9e61ee5c91d55f4ab87106ee659))
 * Switch to classic OTP supervisor for two modules ([`c6d1f7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c6d1f7a0b74b968e5423588669cae72ce0527392))
 * Bump Recon to 2.5.1 ([`e1f2d3a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e1f2d3a6ea3239ad84f1ae04851951d62e128d1f))
@@ -982,6 +993,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`444b77a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/444b77afa967f52e13ed5a7b4ddd3e87823a2806))
 * Update rabbitmq-components.mk ([`b6e46f9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b6e46f9c33e5acae20b3d855f7df97c5b9217ec5))
 * Update copyright (year 2020) ([`ad3063d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ad3063dbf62e3db4429813578d9c14146bfed09e))
 * Update rabbitmq-components.mk ([`c12b6d4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c12b6d4829dd00d5dce6ed08a3313076d921c43b))
@@ -1020,6 +1032,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`1064e51`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1064e5131879bd8eaf52c8b940fff13fadffe0ef))
 * Update rabbitmq-components.mk ([`69b7c7d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/69b7c7d147e1753dc68e4d8b191fd6d2c29bd9b3))
 * Update copyright (year 2020) ([`15d147f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/15d147f0bf2ce0554c22aae0f323289b92d18ba5))
 * Update rabbitmq-components.mk ([`287b4a8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/287b4a8adb21e5decd6fae88b80ee219793468e0))
@@ -1038,6 +1051,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`c43a721`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c43a721c8f5633aae2422dcfad901bfbe60bfb5f))
 * Bump Recon to 2.5.1 ([`390b905`](https://github.com/rabbitmq/rabbitmq-shovel/commit/390b905610b7cd7e5272c84091529a351fbb1b20))
 * Fall back to delete-after where src-delete-after is used in a few more places ([`464a366`](https://github.com/rabbitmq/rabbitmq-shovel/commit/464a366ea43f933fb6220b2e6bd96963ca4818a7))
 * Import rabbit_data_coercion:to_binary/1 ([`c654921`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c6549213f7145132dc613edd257101bd710c17b9))
@@ -1065,6 +1079,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`3bf6561`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3bf6561baa0db2b309a23a9ddaafe36bb33b5d45))
 * Use a supervisor flag map here ([`a062c8a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a062c8a209b019eefc0874d7865bb81abcb11b8b))
 * Bump Recon to 2.5.1 ([`ac701ae`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ac701aeeefb15e0ad7ca82cf2a8734b854f8f2c6))
 * python_SUITE: Add more log messages to test_util.py ([`726f31e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/726f31e5cc7148af8d1bbd6c6a9f57471e2ca869))
@@ -1120,6 +1135,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`767872c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/767872ce1ba4b3d39f0c3386e2b2c4772bb9eef1))
 * Update rabbitmq-components.mk ([`d651401`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d65140153856d636e50b7bd90041f1522ed4e69c))
 * Update copyright (year 2020) ([`ba4c042`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ba4c042d5f5a037514acbe0141f3f66c4b9357dd))
 * Update rabbitmq-components.mk ([`e0d8435`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e0d8435be380f615f74c4ddcc5f221ef7be5bcb3))
@@ -1166,6 +1182,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`c99122c4`](https://github.com/rabbitmq/rabbitmq-management/commit/c99122c411c71a4a309a6b737914efec78637050))
 * Change copyright holder from Pivotal to VMware ([`a1671580`](https://github.com/rabbitmq/rabbitmq-management/commit/a167158066c2d3ad4ec969b681dfcd0cf136116d))
 * Make it possible to configure db cache multiplier via rabbitmq.conf ([`c3134fbd`](https://github.com/rabbitmq/rabbitmq-management/commit/c3134fbd0a6d6885f482e0cc0fcb60077cacbe65))
 * Load definitions from rabbitmq.load_definitions via a boot step ([`a0baf507`](https://github.com/rabbitmq/rabbitmq-management/commit/a0baf50743b33ee09d7bdc84d88a3dc08f043506))
@@ -1266,6 +1283,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Update erlang.mk ([`1492d6f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1492d6f664a764cb9c8ac54d5c8a019568ba3d25))
 * Build Docker image from latest 3.9 dev release + this PR ([`e74bcc5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e74bcc504c3623a463415463e7c3a20933b6ab15))
 * Add tests for product name & version ([`4337100`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/433710081a6f12a048f891f9f718aa054fff01d2))
 * prometheus_rabbitmq_core_metrics_collector: Expose product info ([`058de20`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/058de2072792705857b70b2daad8239aafcf5987))
@@ -1374,6 +1392,7 @@ Commits since `168734745`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`2fcaed4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2fcaed48eb9a6210511df8c39387d0b6559dd55e))
 * Update rabbitmq-components.mk ([`56ed805`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/56ed805b42b61e9cb2b0b4def0b65a36ceffe2c1))
 * Update copyright (year 2020) ([`1d2757d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1d2757de1ee891a831ee4b3ece0a960fe8e2a7d6))
 * Update rabbitmq-components.mk ([`7661cb0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7661cb0f559e59a868893b6548ed688e6065d914))
@@ -1394,6 +1413,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`96a28d0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/96a28d0eb571bd2e5160189879d2f99305d7c7cc))
 * Bump Recon to 2.5.1 ([`f6d7f7d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6d7f7dbe8b9cdb9974023090901fc7d6e712925))
 * Add warning popup for shovel restart ([`9f34fac`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9f34facc3262a627b8def8b2b4ac9029df7ff25d))
 * Differentiate between shovel restart and deletion ([`5ba8547`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5ba8547734c420ae9ce7bdeb1dfdd984cedca892))
@@ -1415,6 +1435,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`bd5c23f`](https://github.com/rabbitmq/rabbitmq-top/commit/bd5c23f845d9ccedbc26bf22e0819717793a4fa8))
 * Update rabbitmq-components.mk ([`de69737`](https://github.com/rabbitmq/rabbitmq-top/commit/de6973789e0ba6865c6c4a5add0821788c9d36bf))
 * Update copyright (year 2020) ([`594a698`](https://github.com/rabbitmq/rabbitmq-top/commit/594a6981196d6e7c2a124fa75c2c8d9d182eb637))
 * Update rabbitmq-components.mk ([`178c2ac`](https://github.com/rabbitmq/rabbitmq-top/commit/178c2ac227abd7c520273b508508f838a2e225cc))
@@ -1432,6 +1453,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`8983806`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8983806d3e9ac9cc013dec67ab2b7134f6d3e98f))
 * Update rabbitmq-components.mk ([`632a728`](https://github.com/rabbitmq/rabbitmq-tracing/commit/632a72898993a8d4b6ad98e68a9e57a383607e3b))
 * Update copyright (year 2020) ([`ab680cf`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ab680cf5cab20326ec4e18709d93d1f770adceb4))
 * Update rabbitmq-components.mk ([`2b31916`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2b319163516a1636d231eb5b7352565da123518c))
@@ -1451,6 +1473,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`26f094a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/26f094a88b01912bafa2d581453cfa52b3b0f590))
 * Stop on errors ([`dd69a6b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dd69a6bed107e6aaff7521a53f861beef9920487))
 * Bump Recon to 2.5.1 ([`2e62823`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2e62823ebad1e3820e6c542f91f32cba9ebb47bd))
 * Update copyright (year 2020) ([`a23a87c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a23a87c51d14ee7bb3c1a42ad7308d26a70ed5a3))
@@ -1487,6 +1510,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`892dd19`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/892dd1955d48ec8258018baeed26ace6696cfdcd))
 * Ensure that framing error is logged ([`5320c8f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5320c8f783b24e4ed64c6a0b1954a1c712cb31b7))
 * Use the new-style return value. ([`66d8c36`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/66d8c36ea43fa4dbfeb6b4f24eddacf298ea0733))
 * Use correct close code and provide error information ([`7675fef`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7675fefed024721e15ef3b080d83c340c2ebc397))
@@ -1513,6 +1537,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`ea8dd15`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ea8dd15df8be08d454526d02582fa4bed8832538))
 * Update rabbitmq-components.mk ([`13ff9f8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/13ff9f85fdfedf915faf4055d2a2277a59ca541b))
 * Update copyright (year 2020) ([`f9feabb`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f9feabb58f7da25c7d9f8f0aa75d3f79f2b75da5))
 * Update rabbitmq-components.mk ([`6363653`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/63636539b4342a4fada6e59499968daaee388215))
@@ -1528,6 +1553,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`210525a`](https://github.com/rabbitmq/rabbitmq-aws/commit/210525a00e1c4ff3d6aff4f14dc2bad0ee018160))
 * Update rabbitmq-components.mk ([`202b89b`](https://github.com/rabbitmq/rabbitmq-aws/commit/202b89b50530fcc6edc4f9157128228d0fcae7e4))
 * Update copyright (year 2020) ([`59fcccf`](https://github.com/rabbitmq/rabbitmq-aws/commit/59fcccf2b725ab94d162e9d9e8cebd0a6a8fbf83))
 * Update rabbitmq-components.mk ([`30a75f1`](https://github.com/rabbitmq/rabbitmq-aws/commit/30a75f1a546c8e9ed09072b8ce7c3f3e557a9556))
@@ -1584,6 +1610,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`db1f4c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/db1f4c278376fc4e8c0617d964b24215c270c73f))
 * Bump Recon to 2.5.1 ([`7d3e801`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7d3e8017c029356a6f9a5c0ec7bb18fd68562076))
 * Test cases for short peer discovery mechanism alias ([`c70bd0a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c70bd0ad1591685ef2575fc03db5d471c6dfafaf))
 * Alias rabbit_peer_discovery_aws as rabbitmq_peer_discovery_aws ([`b4043ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b4043ac7cf1ecf56ba6b015f437ccc13ec524a1f))
@@ -1608,6 +1635,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`fd3205f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fd3205fea71e42f0560c4d2a3082113f16c1a00e))
 * Bump Recon to 2.5.1 ([`7045794`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7045794c9097da5fb95dab09c5434d91bf479da6))
 * Test cases for short peer discovery mechanism alias ([`2c12482`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2c124821f689b6e82c2ae74b2ce2ff8a598c6fa9))
 * Make xref pass ([`3d87dbb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3d87dbbc73a94dde695dc2df4123e3fff05850c6))
@@ -1677,6 +1705,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`57106b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/57106b65be1e9831cbf89474d1e7554f83a21f08))
 * Bump Recon to 2.5.1 ([`0905708`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/090570875da77391ade11543b8ec7c1459c68f3d))
 * Test cases for short peer discovery mechanism alias ([`7757cdd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7757cdd0192a16bef716d9d7d8a7d03a7aa192da))
 * Alias rabbit_peer_discovery_consul as rabbitmq_peer_discovery_consul ([`7e49a9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7e49a9a8ea8acc704105e3debd5843013cb9bb60))
@@ -1832,6 +1861,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Update erlang.mk ([`a38e4f9`](https://github.com/rabbitmq/rabbitmq-common/commit/a38e4f983acdd9eec418c2fd5663b00e2a8fde37))
 * GitHub Actions: Fix mentions of "rabbitmq-cli" ([`93986a0`](https://github.com/rabbitmq/rabbitmq-common/commit/93986a0f828035b760b003d6dd64668b753a933e))
 * GitHub Actions: Trigger rabbitmq-server workflows after a commit ([`6acf819`](https://github.com/rabbitmq/rabbitmq-common/commit/6acf81905746f8458652f9e220783500f1e29141))
 * Bump Recon to 2.5.1 ([`2f5d634`](https://github.com/rabbitmq/rabbitmq-common/commit/2f5d634da45aec88eca9ef23568ac081d195da57))
@@ -2203,6 +2233,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Update erlang.mk ([`84442c437`](https://github.com/rabbitmq/rabbitmq-server/commit/84442c437f22ba4d8f28613cec8393191a1790a6))
+* scripts/rabbitmq-service.bat: Configure Erlang distribution port ([`b806315ab`](https://github.com/rabbitmq/rabbitmq-server/commit/b806315ab13a95a7280bb0087ef1bfd4d3c96749))
 * rabbit_prelaunch: Load configuration before Erlang dist. is started ([`0f8974930`](https://github.com/rabbitmq/rabbitmq-server/commit/0f8974930d0719dc152ef65c7aace87ac1b80e54))
 * rabbit_prelaunch_conf: Style fixes ([`03f1e7a0c`](https://github.com/rabbitmq/rabbitmq-server/commit/03f1e7a0c1dde2e1395e941c912289b485f1b4a2))
 * Stricter setup in the confirms_survive_* tests ([`a3fa9c857`](https://github.com/rabbitmq/rabbitmq-server/commit/a3fa9c857b2c79c4bec8a41db1f1438a91396ebb))
@@ -3524,6 +3556,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`5727e0a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/5727e0a9fdba6356499b02c853ab82e172f5f4cd))
 * Bump Recon to 2.5.1 ([`19f3cf3`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/19f3cf37c1033e9529b2f44f1c42a483d2f769b3))
 * Update copyright (year 2020) ([`a8b2a41`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/a8b2a41d6086c9e1124def293aabd6b36f603f6d))
 * Update rabbitmq-components.mk ([`fd49086`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/fd49086c657b6ffd2507f0b4a0c4be5578da2f6d))
@@ -3591,6 +3624,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`9cb7007`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/9cb700776629f78927d2624db0850814d20aa448))
 * Bump Recon to 2.5.1 ([`93c0065`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/93c00655ee67db75faf19b9c3cc5d10e7c57f7e0))
 * Revert "Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader" ([`166af63`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/166af63541ebb50094eca0bd950ee784a66e20ca))
 * Convert frame reader to `gen_statem` ([`2ebe88c`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/2ebe88c4e510a99a6e44ad359eead326c97ba688))
@@ -3701,6 +3735,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`e2711ac`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e2711ac780459ff2e4cfdc7dbe910461c8bfd3b7))
 * Avoid using erlang:get_stacktrace/0 ([`f7e578c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f7e578cdbef77cf72e275ca2e025043ff7654c10))
 * Bump Recon to 2.5.1 ([`f5ec619`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f5ec61981d05b4f26b366fe0ef3b0c4886893439))
 * rabbit_amqp1_0_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`69bd88f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/69bd88fae54ad743a5c924dd27fb409690c56305))
@@ -3883,6 +3918,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`a32c76c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a32c76c189f095762c5ba5bf564b379685370e3b))
 * Bump Recon to 2.5.1 ([`a7ba5af`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a7ba5af27c0daa4cbef10bd823912ed90774ff40))
 * Update copyright (year 2020) ([`b5dec19`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b5dec19f0fd673889398edaf5db6bdbb5fe4e916))
 * Update rabbitmq-components.mk ([`6762f0e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6762f0e034eabe60d4a75143afbf8341488bf496))
@@ -4201,6 +4237,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`06aa208`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/06aa2082396538f3d4e58b3badd6f438efa83f6c))
 * README updates ([`80e6bf1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/80e6bf16b26e140a940f5062e5becb875cf57637))
 * Cosmetics ([`d230708`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d230708e1d3780cc0c5c5671d048efbcba3bf9f2))
 * Introduce a CLI command for consistent hashing ring inspection ([`c7be3ab`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c7be3abc66cc0420d01b173923e5e48c2836eb54))
@@ -4332,6 +4369,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`2451575`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/24515752c7493ae6fcd6e8e1f3b9cb9bc1e9195b))
 * Update rabbitmq-components.mk ([`66dd56d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/66dd56dd2dc2d8c4dcba7bfdfec1a5ba6bba9fd6))
 * Update copyright (year 2020) ([`f963cd1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f963cd1d3014bab92019b3cd6ee96d59057d5a1f))
 * Update rabbitmq-components.mk ([`9aab30c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9aab30c0da0025eee84621140143ebd6d6bcc997))
@@ -4540,6 +4578,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`7efcf33`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7efcf33573fd503b0471f5f472fef0939e9b394b))
 * Update rabbitmq-components.mk ([`8b18e46`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8b18e46f20294ebd83effecbd062f8f48b69a492))
 * Update copyright (year 2020) ([`123abae`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/123abae3b48e6d5f54e72c619f7a675300ecd482))
 * Update rabbitmq-components.mk ([`9b2d417`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9b2d417e7a8499436aedd5501e07d8196c6c6651))
@@ -4607,6 +4646,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Update erlang.mk ([`4c7cedd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4c7cedd8c9fa1435ab69f8cf594c5e35c266f9f7))
 * Closes #233 ([`fead36c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fead36c11cedc9e61ee5c91d55f4ab87106ee659))
 * Switch to classic OTP supervisor for two modules ([`c6d1f7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c6d1f7a0b74b968e5423588669cae72ce0527392))
 * Bump Recon to 2.5.1 ([`e1f2d3a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e1f2d3a6ea3239ad84f1ae04851951d62e128d1f))
@@ -4799,6 +4839,7 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`444b77a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/444b77afa967f52e13ed5a7b4ddd3e87823a2806))
 * Update rabbitmq-components.mk ([`b6e46f9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b6e46f9c33e5acae20b3d855f7df97c5b9217ec5))
 * Update copyright (year 2020) ([`ad3063d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ad3063dbf62e3db4429813578d9c14146bfed09e))
 * Update rabbitmq-components.mk ([`c12b6d4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c12b6d4829dd00d5dce6ed08a3313076d921c43b))
@@ -4932,6 +4973,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`1064e51`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1064e5131879bd8eaf52c8b940fff13fadffe0ef))
 * Update rabbitmq-components.mk ([`69b7c7d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/69b7c7d147e1753dc68e4d8b191fd6d2c29bd9b3))
 * Update copyright (year 2020) ([`15d147f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/15d147f0bf2ce0554c22aae0f323289b92d18ba5))
 * Update rabbitmq-components.mk ([`287b4a8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/287b4a8adb21e5decd6fae88b80ee219793468e0))
@@ -5001,6 +5043,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`c43a721`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c43a721c8f5633aae2422dcfad901bfbe60bfb5f))
 * Bump Recon to 2.5.1 ([`390b905`](https://github.com/rabbitmq/rabbitmq-shovel/commit/390b905610b7cd7e5272c84091529a351fbb1b20))
 * Fall back to delete-after where src-delete-after is used in a few more places ([`464a366`](https://github.com/rabbitmq/rabbitmq-shovel/commit/464a366ea43f933fb6220b2e6bd96963ca4818a7))
 * Import rabbit_data_coercion:to_binary/1 ([`c654921`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c6549213f7145132dc613edd257101bd710c17b9))
@@ -5113,6 +5156,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`3bf6561`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3bf6561baa0db2b309a23a9ddaafe36bb33b5d45))
 * Use a supervisor flag map here ([`a062c8a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a062c8a209b019eefc0874d7865bb81abcb11b8b))
 * Bump Recon to 2.5.1 ([`ac701ae`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ac701aeeefb15e0ad7ca82cf2a8734b854f8f2c6))
 * python_SUITE: Add more log messages to test_util.py ([`726f31e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/726f31e5cc7148af8d1bbd6c6a9f57471e2ca869))
@@ -5309,6 +5353,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`767872c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/767872ce1ba4b3d39f0c3386e2b2c4772bb9eef1))
 * Update rabbitmq-components.mk ([`d651401`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d65140153856d636e50b7bd90041f1522ed4e69c))
 * Update copyright (year 2020) ([`ba4c042`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ba4c042d5f5a037514acbe0141f3f66c4b9357dd))
 * Update rabbitmq-components.mk ([`e0d8435`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e0d8435be380f615f74c4ddcc5f221ef7be5bcb3))
@@ -5507,6 +5552,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update erlang.mk ([`c99122c4`](https://github.com/rabbitmq/rabbitmq-management/commit/c99122c411c71a4a309a6b737914efec78637050))
 * Change copyright holder from Pivotal to VMware ([`a1671580`](https://github.com/rabbitmq/rabbitmq-management/commit/a167158066c2d3ad4ec969b681dfcd0cf136116d))
 * Make it possible to configure db cache multiplier via rabbitmq.conf ([`c3134fbd`](https://github.com/rabbitmq/rabbitmq-management/commit/c3134fbd0a6d6885f482e0cc0fcb60077cacbe65))
 * Load definitions from rabbitmq.load_definitions via a boot step ([`a0baf507`](https://github.com/rabbitmq/rabbitmq-management/commit/a0baf50743b33ee09d7bdc84d88a3dc08f043506))
@@ -5935,6 +5981,7 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Update erlang.mk ([`1492d6f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1492d6f664a764cb9c8ac54d5c8a019568ba3d25))
 * Build Docker image from latest 3.9 dev release + this PR ([`e74bcc5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e74bcc504c3623a463415463e7c3a20933b6ab15))
 * Add tests for product name & version ([`4337100`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/433710081a6f12a048f891f9f718aa054fff01d2))
 * prometheus_rabbitmq_core_metrics_collector: Expose product info ([`058de20`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/058de2072792705857b70b2daad8239aafcf5987))
@@ -6043,6 +6090,7 @@ Commits since `168734745`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`2fcaed4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2fcaed48eb9a6210511df8c39387d0b6559dd55e))
 * Update rabbitmq-components.mk ([`56ed805`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/56ed805b42b61e9cb2b0b4def0b65a36ceffe2c1))
 * Update copyright (year 2020) ([`1d2757d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1d2757de1ee891a831ee4b3ece0a960fe8e2a7d6))
 * Update rabbitmq-components.mk ([`7661cb0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7661cb0f559e59a868893b6548ed688e6065d914))
@@ -6116,6 +6164,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`96a28d0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/96a28d0eb571bd2e5160189879d2f99305d7c7cc))
 * Bump Recon to 2.5.1 ([`f6d7f7d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6d7f7dbe8b9cdb9974023090901fc7d6e712925))
 * Add warning popup for shovel restart ([`9f34fac`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9f34facc3262a627b8def8b2b4ac9029df7ff25d))
 * Differentiate between shovel restart and deletion ([`5ba8547`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5ba8547734c420ae9ce7bdeb1dfdd984cedca892))
@@ -6198,6 +6247,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`bd5c23f`](https://github.com/rabbitmq/rabbitmq-top/commit/bd5c23f845d9ccedbc26bf22e0819717793a4fa8))
 * Update rabbitmq-components.mk ([`de69737`](https://github.com/rabbitmq/rabbitmq-top/commit/de6973789e0ba6865c6c4a5add0821788c9d36bf))
 * Update copyright (year 2020) ([`594a698`](https://github.com/rabbitmq/rabbitmq-top/commit/594a6981196d6e7c2a124fa75c2c8d9d182eb637))
 * Update rabbitmq-components.mk ([`178c2ac`](https://github.com/rabbitmq/rabbitmq-top/commit/178c2ac227abd7c520273b508508f838a2e225cc))
@@ -6274,6 +6324,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`8983806`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8983806d3e9ac9cc013dec67ab2b7134f6d3e98f))
 * Update rabbitmq-components.mk ([`632a728`](https://github.com/rabbitmq/rabbitmq-tracing/commit/632a72898993a8d4b6ad98e68a9e57a383607e3b))
 * Update copyright (year 2020) ([`ab680cf`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ab680cf5cab20326ec4e18709d93d1f770adceb4))
 * Update rabbitmq-components.mk ([`2b31916`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2b319163516a1636d231eb5b7352565da123518c))
@@ -6350,6 +6401,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`26f094a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/26f094a88b01912bafa2d581453cfa52b3b0f590))
 * Stop on errors ([`dd69a6b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dd69a6bed107e6aaff7521a53f861beef9920487))
 * Bump Recon to 2.5.1 ([`2e62823`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2e62823ebad1e3820e6c542f91f32cba9ebb47bd))
 * Update copyright (year 2020) ([`a23a87c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a23a87c51d14ee7bb3c1a42ad7308d26a70ed5a3))
@@ -6517,6 +6569,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`892dd19`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/892dd1955d48ec8258018baeed26ace6696cfdcd))
 * Ensure that framing error is logged ([`5320c8f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5320c8f783b24e4ed64c6a0b1954a1c712cb31b7))
 * Use the new-style return value. ([`66d8c36`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/66d8c36ea43fa4dbfeb6b4f24eddacf298ea0733))
 * Use correct close code and provide error information ([`7675fef`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7675fefed024721e15ef3b080d83c340c2ebc397))
@@ -6624,6 +6677,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`ea8dd15`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ea8dd15df8be08d454526d02582fa4bed8832538))
 * Update rabbitmq-components.mk ([`13ff9f8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/13ff9f85fdfedf915faf4055d2a2277a59ca541b))
 * Update copyright (year 2020) ([`f9feabb`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f9feabb58f7da25c7d9f8f0aa75d3f79f2b75da5))
 * Update rabbitmq-components.mk ([`6363653`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/63636539b4342a4fada6e59499968daaee388215))
@@ -6683,6 +6737,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`210525a`](https://github.com/rabbitmq/rabbitmq-aws/commit/210525a00e1c4ff3d6aff4f14dc2bad0ee018160))
 * Update rabbitmq-components.mk ([`202b89b`](https://github.com/rabbitmq/rabbitmq-aws/commit/202b89b50530fcc6edc4f9157128228d0fcae7e4))
 * Update copyright (year 2020) ([`59fcccf`](https://github.com/rabbitmq/rabbitmq-aws/commit/59fcccf2b725ab94d162e9d9e8cebd0a6a8fbf83))
 * Update rabbitmq-components.mk ([`30a75f1`](https://github.com/rabbitmq/rabbitmq-aws/commit/30a75f1a546c8e9ed09072b8ce7c3f3e557a9556))
@@ -6848,6 +6903,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update erlang.mk ([`db1f4c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/db1f4c278376fc4e8c0617d964b24215c270c73f))
 * Bump Recon to 2.5.1 ([`7d3e801`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7d3e8017c029356a6f9a5c0ec7bb18fd68562076))
 * Test cases for short peer discovery mechanism alias ([`c70bd0a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c70bd0ad1591685ef2575fc03db5d471c6dfafaf))
 * Alias rabbit_peer_discovery_aws as rabbitmq_peer_discovery_aws ([`b4043ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b4043ac7cf1ecf56ba6b015f437ccc13ec524a1f))
@@ -6936,6 +6992,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`fd3205f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fd3205fea71e42f0560c4d2a3082113f16c1a00e))
 * Bump Recon to 2.5.1 ([`7045794`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7045794c9097da5fb95dab09c5434d91bf479da6))
 * Test cases for short peer discovery mechanism alias ([`2c12482`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2c124821f689b6e82c2ae74b2ce2ff8a598c6fa9))
 * Make xref pass ([`3d87dbb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3d87dbbc73a94dde695dc2df4123e3fff05850c6))
@@ -7085,6 +7142,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`57106b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/57106b65be1e9831cbf89474d1e7554f83a21f08))
 * Bump Recon to 2.5.1 ([`0905708`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/090570875da77391ade11543b8ec7c1459c68f3d))
 * Test cases for short peer discovery mechanism alias ([`7757cdd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7757cdd0192a16bef716d9d7d8a7d03a7aa192da))
 * Alias rabbit_peer_discovery_consul as rabbitmq_peer_discovery_consul ([`7e49a9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7e49a9a8ea8acc704105e3debd5843013cb9bb60))
