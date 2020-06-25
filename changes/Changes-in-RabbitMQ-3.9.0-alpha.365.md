@@ -141,7 +141,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Keep the flag for backwards config compatibility. ([`a514c247c`](https://github.com/rabbitmq/rabbitmq-server/commit/a514c247c3973555f23041ffecd1e7cf92596a94))
 * Fix a typo spotted by @VVD ([`1c0cab5cd`](https://github.com/rabbitmq/rabbitmq-server/commit/1c0cab5cddce5e6757fcfb9e10c2ff918bd4c61d))
+* drop deprecated HiPE compilation ([`c21ca1c51`](https://github.com/rabbitmq/rabbitmq-server/commit/c21ca1c518357901f71b28f22cdee8674fd17b00))
 * Update erlang.mk ([`84442c437`](https://github.com/rabbitmq/rabbitmq-server/commit/84442c437f22ba4d8f28613cec8393191a1790a6))
 * scripts/rabbitmq-service.bat: Configure Erlang distribution port ([`b806315ab`](https://github.com/rabbitmq/rabbitmq-server/commit/b806315ab13a95a7280bb0087ef1bfd4d3c96749))
 * rabbit_prelaunch: Load configuration before Erlang dist. is started ([`0f8974930`](https://github.com/rabbitmq/rabbitmq-server/commit/0f8974930d0719dc152ef65c7aace87ac1b80e54))
@@ -2238,7 +2240,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Keep the flag for backwards config compatibility. ([`a514c247c`](https://github.com/rabbitmq/rabbitmq-server/commit/a514c247c3973555f23041ffecd1e7cf92596a94))
 * Fix a typo spotted by @VVD ([`1c0cab5cd`](https://github.com/rabbitmq/rabbitmq-server/commit/1c0cab5cddce5e6757fcfb9e10c2ff918bd4c61d))
+* drop deprecated HiPE compilation ([`c21ca1c51`](https://github.com/rabbitmq/rabbitmq-server/commit/c21ca1c518357901f71b28f22cdee8674fd17b00))
 * Update erlang.mk ([`84442c437`](https://github.com/rabbitmq/rabbitmq-server/commit/84442c437f22ba4d8f28613cec8393191a1790a6))
 * scripts/rabbitmq-service.bat: Configure Erlang distribution port ([`b806315ab`](https://github.com/rabbitmq/rabbitmq-server/commit/b806315ab13a95a7280bb0087ef1bfd4d3c96749))
 * rabbit_prelaunch: Load configuration before Erlang dist. is started ([`0f8974930`](https://github.com/rabbitmq/rabbitmq-server/commit/0f8974930d0719dc152ef65c7aace87ac1b80e54))
