@@ -4,6 +4,8 @@
 
 Commits since `v3.8.5`:
 
+* Fix a typo spotted by @VVD ([`3ec6db5f6`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec6db5f662f8f2f91f3e61e9f38427695ff8c86))
+* Merge pull request #2389 from rabbitmq/restore-dist-port-configuration-for-windows-service ([`8e93f3b8d`](https://github.com/rabbitmq/rabbitmq-server/commit/8e93f3b8d2af90baf7ea94b16555dd6e6d954da8))
 * Update copyright (year 2020) ([`b3623a574`](https://github.com/rabbitmq/rabbitmq-server/commit/b3623a5747b94299b490ef440cacd90d78681c28))
 * Forward compatibility with 3.9.x events ([`f3ad532b4`](https://github.com/rabbitmq/rabbitmq-server/commit/f3ad532b4cd20fc808b81f86ad907d53d8df4854))
 
@@ -245,6 +247,8 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Fix a typo spotted by @VVD ([`3ec6db5f6`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec6db5f662f8f2f91f3e61e9f38427695ff8c86))
+* Merge pull request #2389 from rabbitmq/restore-dist-port-configuration-for-windows-service ([`8e93f3b8d`](https://github.com/rabbitmq/rabbitmq-server/commit/8e93f3b8d2af90baf7ea94b16555dd6e6d954da8))
 * Update copyright (year 2020) ([`b3623a574`](https://github.com/rabbitmq/rabbitmq-server/commit/b3623a5747b94299b490ef440cacd90d78681c28))
 * Forward compatibility with 3.9.x events ([`f3ad532b4`](https://github.com/rabbitmq/rabbitmq-server/commit/f3ad532b4cd20fc808b81f86ad907d53d8df4854))
 
