@@ -141,6 +141,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Avoid seeding default data if there are configured definitions to load on boot ([`0523b4433`](https://github.com/rabbitmq/rabbitmq-server/commit/0523b4433e3fd5f736788abbe1b326ac8714808e))
+* Export definitions on boot after all plugins have been enabled ([`9aead56e2`](https://github.com/rabbitmq/rabbitmq-server/commit/9aead56e29e5d660623f6a22a9765e7f8c83965b))
+* Makefile: Upgrade Cuttlefish from 2.2.0 to 2.3.0 ([`863535e3e`](https://github.com/rabbitmq/rabbitmq-server/commit/863535e3e8de4ef3cb549c1ce39a6f919e2a5cd6))
 * Keep the flag for backwards config compatibility. ([`a514c247c`](https://github.com/rabbitmq/rabbitmq-server/commit/a514c247c3973555f23041ffecd1e7cf92596a94))
 * Fix a typo spotted by @VVD ([`1c0cab5cd`](https://github.com/rabbitmq/rabbitmq-server/commit/1c0cab5cddce5e6757fcfb9e10c2ff918bd4c61d))
 * drop deprecated HiPE compilation ([`c21ca1c51`](https://github.com/rabbitmq/rabbitmq-server/commit/c21ca1c518357901f71b28f22cdee8674fd17b00))
@@ -2240,6 +2243,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Avoid seeding default data if there are configured definitions to load on boot ([`0523b4433`](https://github.com/rabbitmq/rabbitmq-server/commit/0523b4433e3fd5f736788abbe1b326ac8714808e))
+* Export definitions on boot after all plugins have been enabled ([`9aead56e2`](https://github.com/rabbitmq/rabbitmq-server/commit/9aead56e29e5d660623f6a22a9765e7f8c83965b))
+* Makefile: Upgrade Cuttlefish from 2.2.0 to 2.3.0 ([`863535e3e`](https://github.com/rabbitmq/rabbitmq-server/commit/863535e3e8de4ef3cb549c1ce39a6f919e2a5cd6))
 * Keep the flag for backwards config compatibility. ([`a514c247c`](https://github.com/rabbitmq/rabbitmq-server/commit/a514c247c3973555f23041ffecd1e7cf92596a94))
 * Fix a typo spotted by @VVD ([`1c0cab5cd`](https://github.com/rabbitmq/rabbitmq-server/commit/1c0cab5cddce5e6757fcfb9e10c2ff918bd4c61d))
 * drop deprecated HiPE compilation ([`c21ca1c51`](https://github.com/rabbitmq/rabbitmq-server/commit/c21ca1c518357901f71b28f22cdee8674fd17b00))
