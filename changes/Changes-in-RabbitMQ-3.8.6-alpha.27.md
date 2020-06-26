@@ -4,6 +4,11 @@
 
 Commits since `v3.8.5`:
 
+* rabbit: Use `rabbit_prelaunch` to get context ([`3ba6f59a6`](https://github.com/rabbitmq/rabbitmq-server/commit/3ba6f59a6d6a4831d9265bbc4c55e7aecdcc6766))
+* Fix several type specs ([`ecaadf97a`](https://github.com/rabbitmq/rabbitmq-server/commit/ecaadf97ac393d21857c24adb7ca4e798e042750))
+* rabbitmq-defaults.bat: Allow to override `$CONF_ENV_FILE` ([`9c1b1bff5`](https://github.com/rabbitmq/rabbitmq-server/commit/9c1b1bff544511fa35d07211a7783c41d55eb26a))
+* Merge pull request #2396 from rabbitmq/rabbitmq-server-2384 ([`dad3ac357`](https://github.com/rabbitmq/rabbitmq-server/commit/dad3ac357bb676d40f4a7becd30246d601b45abf))
+* Merge pull request #2393 from rabbitmq/upgrade-cuttlefish ([`9ef2c5b7a`](https://github.com/rabbitmq/rabbitmq-server/commit/9ef2c5b7a13cfb00320e30fed44c7b0435f9e372))
 * Merge pull request #2392 from fenollp/nohipe ([`b24452be4`](https://github.com/rabbitmq/rabbitmq-server/commit/b24452be4a6786181e47ffb2d32a204595ce5b0c))
 * Fix a typo spotted by @VVD ([`3ec6db5f6`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec6db5f662f8f2f91f3e61e9f38427695ff8c86))
 * Merge pull request #2389 from rabbitmq/restore-dist-port-configuration-for-windows-service ([`8e93f3b8d`](https://github.com/rabbitmq/rabbitmq-server/commit/8e93f3b8d2af90baf7ea94b16555dd6e6d954da8))
@@ -248,6 +253,11 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* rabbit: Use `rabbit_prelaunch` to get context ([`3ba6f59a6`](https://github.com/rabbitmq/rabbitmq-server/commit/3ba6f59a6d6a4831d9265bbc4c55e7aecdcc6766))
+* Fix several type specs ([`ecaadf97a`](https://github.com/rabbitmq/rabbitmq-server/commit/ecaadf97ac393d21857c24adb7ca4e798e042750))
+* rabbitmq-defaults.bat: Allow to override `$CONF_ENV_FILE` ([`9c1b1bff5`](https://github.com/rabbitmq/rabbitmq-server/commit/9c1b1bff544511fa35d07211a7783c41d55eb26a))
+* Merge pull request #2396 from rabbitmq/rabbitmq-server-2384 ([`dad3ac357`](https://github.com/rabbitmq/rabbitmq-server/commit/dad3ac357bb676d40f4a7becd30246d601b45abf))
+* Merge pull request #2393 from rabbitmq/upgrade-cuttlefish ([`9ef2c5b7a`](https://github.com/rabbitmq/rabbitmq-server/commit/9ef2c5b7a13cfb00320e30fed44c7b0435f9e372))
 * Merge pull request #2392 from fenollp/nohipe ([`b24452be4`](https://github.com/rabbitmq/rabbitmq-server/commit/b24452be4a6786181e47ffb2d32a204595ce5b0c))
 * Fix a typo spotted by @VVD ([`3ec6db5f6`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec6db5f662f8f2f91f3e61e9f38427695ff8c86))
 * Merge pull request #2389 from rabbitmq/restore-dist-port-configuration-for-windows-service ([`8e93f3b8d`](https://github.com/rabbitmq/rabbitmq-server/commit/8e93f3b8d2af90baf7ea94b16555dd6e6d954da8))
