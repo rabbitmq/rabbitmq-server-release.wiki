@@ -1,5 +1,17 @@
 # Changes since RabbitMQ 3.7.27-rc.1
 
+## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
+
+Commits since `v3.7.27-rc.1`:
+
+* rabbit_nodes_common:make/1: support node parts that are not strings ([`ad4dcee`](https://github.com/rabbitmq/rabbitmq-common/commit/ad4dceecc4cc1e899e53eb6cd300cf36c0bc9e1c))
+
+## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
+
+Commits since `v3.7.27-rc.1`:
+
+* Merge pull request #2276 from rabbitmq/mk-peer-discovery-retries ([`7d4610bee`](https://github.com/rabbitmq/rabbitmq-server/commit/7d4610bee28850227b992641c6bb3bbdf98644bd))
+
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
 
 Commits since `v3.7.26`:
@@ -101,6 +113,7 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* rabbit_nodes_common:make/1: support node parts that are not strings ([`ad4dcee`](https://github.com/rabbitmq/rabbitmq-common/commit/ad4dceecc4cc1e899e53eb6cd300cf36c0bc9e1c))
 * Revert switch to sys:get_log/1 ([`8146339`](https://github.com/rabbitmq/rabbitmq-common/commit/8146339a8fbdd65b83d1dec53c25ceaf5a635ca7))
 * Address deprecation of erlang:get_stacktrace/0 and sys:get_debug/3 ([`4288ee3`](https://github.com/rabbitmq/rabbitmq-common/commit/4288ee3884bf43d3211da0f4e5767c85f3cbcb79))
 * Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`518b2d1`](https://github.com/rabbitmq/rabbitmq-common/commit/518b2d1a65e6a85ebd4f514e19532467a18bdf3f))
@@ -111,6 +124,7 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* Merge pull request #2276 from rabbitmq/mk-peer-discovery-retries ([`7d4610bee`](https://github.com/rabbitmq/rabbitmq-server/commit/7d4610bee28850227b992641c6bb3bbdf98644bd))
 * Merge pull request #2365 from rabbitmq/simple_ha-test-stability ([`c700ff899`](https://github.com/rabbitmq/rabbitmq-server/commit/c700ff899d12d6b2c9ca9e7257266a2522948538))
 * rabbit: Take stacktrace from try/catch instead of erlang:get_stacktrace() ([`dda1be45a`](https://github.com/rabbitmq/rabbitmq-server/commit/dda1be45a73b1622076d202e3f668116e897b958))
 * amqqueue_backward_compatibility_SUITE: Fix initial queue state ([`d6777ac85`](https://github.com/rabbitmq/rabbitmq-server/commit/d6777ac8542b9114885048f6cd21b9df3b0bb6b6))
