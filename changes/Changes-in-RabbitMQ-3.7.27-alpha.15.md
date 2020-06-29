@@ -10,6 +10,7 @@ Commits since `v3.7.27-rc.1`:
 
 Commits since `v3.7.27-rc.1`:
 
+* Clarify that the delay is in ms in these log messages ([`0e94a2e26`](https://github.com/rabbitmq/rabbitmq-server/commit/0e94a2e26ab47b81e1a3dec57ecc306b41db571d))
 * Merge pull request #2276 from rabbitmq/mk-peer-discovery-retries ([`7d4610bee`](https://github.com/rabbitmq/rabbitmq-server/commit/7d4610bee28850227b992641c6bb3bbdf98644bd))
 
 ## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
@@ -124,6 +125,7 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* Clarify that the delay is in ms in these log messages ([`0e94a2e26`](https://github.com/rabbitmq/rabbitmq-server/commit/0e94a2e26ab47b81e1a3dec57ecc306b41db571d))
 * Merge pull request #2276 from rabbitmq/mk-peer-discovery-retries ([`7d4610bee`](https://github.com/rabbitmq/rabbitmq-server/commit/7d4610bee28850227b992641c6bb3bbdf98644bd))
 * Merge pull request #2365 from rabbitmq/simple_ha-test-stability ([`c700ff899`](https://github.com/rabbitmq/rabbitmq-server/commit/c700ff899d12d6b2c9ca9e7257266a2522948538))
 * rabbit: Take stacktrace from try/catch instead of erlang:get_stacktrace() ([`dda1be45a`](https://github.com/rabbitmq/rabbitmq-server/commit/dda1be45a73b1622076d202e3f668116e897b958))
