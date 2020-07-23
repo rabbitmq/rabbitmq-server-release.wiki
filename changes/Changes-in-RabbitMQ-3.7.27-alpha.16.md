@@ -10,103 +10,39 @@ Commits since `v3.7.27-rc.1`:
 
 Commits since `v3.7.27-rc.1`:
 
+* Merge pull request #2402 from rabbitmq/metrics-flakiness ([`b9c8e2de9`](https://github.com/rabbitmq/rabbitmq-server/commit/b9c8e2de93be5323822cf501c6ae3d5d92381820))
+* Increase timeout in dynamic_ha:nodes_policy_should_pick_master_from_its_params ([`df9f61d5d`](https://github.com/rabbitmq/rabbitmq-server/commit/df9f61d5d315e9f420937304bbe5087a38ae1953))
+* synchronized -> synchronised ([`f78cb3d5e`](https://github.com/rabbitmq/rabbitmq-server/commit/f78cb3d5ebd23643a41010ada5db8e8bf81f56bb))
+* Temporarily switch back an unfortunate atom ([`e43a0a95b`](https://github.com/rabbitmq/rabbitmq-server/commit/e43a0a95bf54c45304b9e20b534569a0369e571d))
+* rabbitmq-diagnostics node_health_check is deprecated, remove its test suite ([`f8132f05a`](https://github.com/rabbitmq/rabbitmq-server/commit/f8132f05a2503973a8ee48fee8b5fc98abbd9681))
+* Simplify a flaky test that overlaps with other tests and suites ([`a2c543d8a`](https://github.com/rabbitmq/rabbitmq-server/commit/a2c543d8ac14ec5d5c9fcb0337d6d456cee3910b))
 * Clarify that the delay is in ms in these log messages ([`0e94a2e26`](https://github.com/rabbitmq/rabbitmq-server/commit/0e94a2e26ab47b81e1a3dec57ecc306b41db571d))
 * Merge pull request #2276 from rabbitmq/mk-peer-discovery-retries ([`7d4610bee`](https://github.com/rabbitmq/rabbitmq-server/commit/7d4610bee28850227b992641c6bb3bbdf98644bd))
 
-## [`rabbitmq-amqp1.0-client`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client)
+## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
-Commits since `v3.7.26`:
+Commits since `v3.7.27-rc.1`:
 
-* Update rabbitmq-components.mk ([`f7b50fd`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/f7b50fdcbd2ed0c061e2c93bd7f07ee1eb3cb178))
-* Revert "Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader" ([`01d8311`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/01d83116b1b93ecaa12ad778ad32787c781eab66))
-* Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader ([`826cbb4`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/826cbb45eaba1ca3069217364e8ce45f343e414c))
-* Merge pull request #48 from bougueil/sasl_outcome_failure_codes ([`591147a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/591147acf572a68826c8dd865042b9c4ae309732))
-
-## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
-
-Commits since `v3.7.26`:
-
-* Update rabbitmq-components.mk ([`ede7f28`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ede7f2874d210ee8b35ed6a8008b98ae06680353))
-* Merge pull request #30 from skbenraven/patch-1 ([`026f702`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/026f702744347183e9d36d5567cf5701bd838557))
-
-## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
-
-Commits since `v3.7.26`:
-
-* Update rabbitmq-components.mk ([`48e2bb9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/48e2bb973a3d6c1282822764a336353a05fdacea))
-
-## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
-
-Commits since `v3.7.26`:
-
-* Update rabbitmq-components.mk ([`455e241`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/455e241ed7b98e33cb686add3d9bb0a16acfff2a))
-
-## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
-
-Commits since `v3.7.26`:
-
-* Update rabbitmq-components.mk ([`b5f30ec`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b5f30ecd4b1d22cddb5c69f23cf0e273a60c2c60))
-
-## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
-
-Commits since `v3.7.26`:
-
-* Merge pull request #107 from rabbitmq/mk-handle-internal-exchange-check-timeouts ([`b4ce9ba`](https://github.com/rabbitmq/rabbitmq-federation/commit/b4ce9badfc394f3efa030d95a5c0be6d58a69652))
-* Error handling around command channel ([`468b4ff`](https://github.com/rabbitmq/rabbitmq-federation/commit/468b4ffbfed8ecb8e5730d0367c4aa159376d53d))
-* Update rabbitmq-components.mk ([`55b04cd`](https://github.com/rabbitmq/rabbitmq-federation/commit/55b04cd5237f11d8df8a6d6a535590b0f85ed222))
-
-## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
-
-Commits since `v3.7.26`:
-
-* Update rabbitmq-components.mk ([`c503859`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c5038595d921eed174aa8053cc39c40b4a8537d0))
+* rabbit_amqp1_0_reader: Get rid of erlang:get_stacktrace/0 ([`47abfb5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/47abfb5e91763b3c6490e3cf47953d8b96253565))
+* Avoid using erlang:get_stacktrace/0 ([`224dd22`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/224dd227879c729f5f565ef7b4b5cc019aab38ca))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.7.26`:
+Commits since `v3.7.27-rc.1`:
 
-* Update rabbitmq-components.mk ([`3bdb2bb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3bdb2bb42941cf11795074335cb15e75f610f7e2))
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`c270705`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c27070553f89139df3e9040043c940dd16756ad0))
 
-## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
+## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
-Commits since `v3.7.26`:
+Commits since `v3.7.27-rc.1`:
 
-* Update rabbitmq-components.mk ([`189ec7f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/189ec7f8c0ddd58b0a45671b5caa62c0a4d1090a))
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`ce88c64`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ce88c642af6a0b3169afccc0a1e15bdf0961883f))
 
-## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
+## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.7.26`:
+Commits since `v3.7.27-rc.1`:
 
-* Merge pull request #816 from rabbitmq/rabbitmq-management-815 ([`dd45ceb9`](https://github.com/rabbitmq/rabbitmq-management/commit/dd45ceb9946fdd0d9d6ca637dd493f8ccff24818))
-* rabbit_mgmt_rabbitmqadmin_SUITE: Reset $HOME in end_per_testcase ([`407eb991`](https://github.com/rabbitmq/rabbitmq-management/commit/407eb991d18fc556d423822ca292d47aaab135a8))
-* Update rabbitmq-components.mk ([`937c6ca9`](https://github.com/rabbitmq/rabbitmq-management/commit/937c6ca959498af94723c7627f73a3325afcaed9))
-* Drive by change: reduce cyclomatic complexity highlighted by linter ([`04adac4a`](https://github.com/rabbitmq/rabbitmq-management/commit/04adac4a8d7ce33a6818f9ccfabbf314d9ca1a04))
-* rabbitmqadmin: make --cli-switches take precedence over config file values ([`23013c9d`](https://github.com/rabbitmq/rabbitmq-management/commit/23013c9dd360d7860e44a57f6bc26e19fe547624))
-* Fix export using python 3 ([`c43478b9`](https://github.com/rabbitmq/rabbitmq-management/commit/c43478b9784b19539f9c93fc2474ed4b88790acd))
-
-## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
-
-Commits since `v3.7.26`:
-
-* Update rabbitmq-components.mk ([`32bace4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/32bace43c03f3469e95e19d578e782432709904e))
-
-## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
-
-Commits since `v3.7.26`:
-
-* Update rabbitmq-components.mk ([`395c2b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/395c2b43e7d4bd2d07004a4222d9f2a200c745d8))
-
-## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
-
-Commits since `v3.7.26`:
-
-* Update rabbitmq-components.mk ([`c60db08`](https://github.com/rabbitmq/rabbitmq-aws/commit/c60db08767f07fe9edd1f74c3527bdc477b6fe1b))
-
-## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
-
-Commits since `v3.7.26`:
-
-* Update rabbitmq-components.mk ([`347b9e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/347b9e970030cd9b4928f0eb6ac8025443e31132))
+* Avoid using erlang:get_stacktrace/0 ([`116c4b5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/116c4b5ea2a9ac13056c243fee8cb76e25eed5c4))
 
 # Changes since RabbitMQ 3.7.26
 
@@ -125,6 +61,12 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* Merge pull request #2402 from rabbitmq/metrics-flakiness ([`b9c8e2de9`](https://github.com/rabbitmq/rabbitmq-server/commit/b9c8e2de93be5323822cf501c6ae3d5d92381820))
+* Increase timeout in dynamic_ha:nodes_policy_should_pick_master_from_its_params ([`df9f61d5d`](https://github.com/rabbitmq/rabbitmq-server/commit/df9f61d5d315e9f420937304bbe5087a38ae1953))
+* synchronized -> synchronised ([`f78cb3d5e`](https://github.com/rabbitmq/rabbitmq-server/commit/f78cb3d5ebd23643a41010ada5db8e8bf81f56bb))
+* Temporarily switch back an unfortunate atom ([`e43a0a95b`](https://github.com/rabbitmq/rabbitmq-server/commit/e43a0a95bf54c45304b9e20b534569a0369e571d))
+* rabbitmq-diagnostics node_health_check is deprecated, remove its test suite ([`f8132f05a`](https://github.com/rabbitmq/rabbitmq-server/commit/f8132f05a2503973a8ee48fee8b5fc98abbd9681))
+* Simplify a flaky test that overlaps with other tests and suites ([`a2c543d8a`](https://github.com/rabbitmq/rabbitmq-server/commit/a2c543d8ac14ec5d5c9fcb0337d6d456cee3910b))
 * Clarify that the delay is in ms in these log messages ([`0e94a2e26`](https://github.com/rabbitmq/rabbitmq-server/commit/0e94a2e26ab47b81e1a3dec57ecc306b41db571d))
 * Merge pull request #2276 from rabbitmq/mk-peer-discovery-retries ([`7d4610bee`](https://github.com/rabbitmq/rabbitmq-server/commit/7d4610bee28850227b992641c6bb3bbdf98644bd))
 * Merge pull request #2365 from rabbitmq/simple_ha-test-stability ([`c700ff899`](https://github.com/rabbitmq/rabbitmq-server/commit/c700ff899d12d6b2c9ca9e7257266a2522948538))
@@ -168,6 +110,8 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* rabbit_amqp1_0_reader: Get rid of erlang:get_stacktrace/0 ([`47abfb5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/47abfb5e91763b3c6490e3cf47953d8b96253565))
+* Avoid using erlang:get_stacktrace/0 ([`224dd22`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/224dd227879c729f5f565ef7b4b5cc019aab38ca))
 * Update rabbitmq-components.mk ([`4125003`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/4125003ab6365788eeeffb3403a81c4eb577630d))
 * rabbit_amqp1_0_reader: Use `selected_cipher_suite` instead of `cipher_suite` ([`6b2c803`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6b2c803dcd30ffa41bea873e18bc72d0ec8a88d9))
 
@@ -226,6 +170,7 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`c270705`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c27070553f89139df3e9040043c940dd16756ad0))
 * Update rabbitmq-components.mk ([`3bdb2bb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3bdb2bb42941cf11795074335cb15e75f610f7e2))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
@@ -262,6 +207,7 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* Avoid using erlang:get_stacktrace/0 for improved OTP 23/24 compat ([`ce88c64`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ce88c642af6a0b3169afccc0a1e15bdf0961883f))
 * Update rabbitmq-components.mk ([`0556d3f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0556d3f601957dc3740ea006218c9cb2db8ff74c))
 * Merge pull request #76 from mgrafl/patch-2 ([`0318b27`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0318b27ea40f1853cc32e340a429fcfcfc83317a))
 
@@ -275,6 +221,7 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* Avoid using erlang:get_stacktrace/0 ([`116c4b5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/116c4b5ea2a9ac13056c243fee8cb76e25eed5c4))
 * Update rabbitmq-components.mk ([`63955bc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/63955bcea569a721a5609bdcc61fd12be85a86a3))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
