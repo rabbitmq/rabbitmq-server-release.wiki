@@ -44,6 +44,12 @@ Commits since `v3.7.27-rc.1`:
 
 * Avoid using erlang:get_stacktrace/0 ([`116c4b5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/116c4b5ea2a9ac13056c243fee8cb76e25eed5c4))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.27-rc.1`:
+
+* Add package changelog entries for 3.7.27-rc.2 ([`6650c3d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6650c3d4c11183781cba03958b856720f34d8dd7))
+
 # Changes since RabbitMQ 3.7.26
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -323,6 +329,7 @@ Commits since `v3.7.26`:
 
 Commits since `v3.7.26`:
 
+* Add package changelog entries for 3.7.27-rc.2 ([`6650c3d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6650c3d4c11183781cba03958b856720f34d8dd7))
 * Add package changelog entries for 3.7.27-rc.1 ([`d1df16e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d1df16e3f8163167ca96d2fba3c56fcb70771ede))
 * Update rabbitmq-components.mk ([`bebb403`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bebb40387d77eba131cdbb230c3200e8248205b8))
 * Merge pull request #130 from nicolasbock/watch ([`d75683b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d75683b854948f5f206563d794bfa88d6269f97a))
