@@ -4,6 +4,19 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* GitHub Actions: Default to Erlang 21.3 and 23.0 ([`d64c4a8`](https://github.com/rabbitmq/rabbitmq-common/commit/d64c4a8d85fad65cfb9a7f9794fe356a961c5dd7))
+* Update erlang.mk ([`f8ea8d2`](https://github.com/rabbitmq/rabbitmq-common/commit/f8ea8d27f5168109ab12831d89aca1b2d3aa9800))
+* Bump stdout_formatter to 0.2.4 ([`aafd98f`](https://github.com/rabbitmq/rabbitmq-common/commit/aafd98fa5e9ad3665b3ea59521a74a9826538fa1))
+* Bump sysmon_handler to 1.3.0 ([`fddc0df`](https://github.com/rabbitmq/rabbitmq-common/commit/fddc0dfcff720a5f1222827bab65c3808ac2ac4a))
+* Bump JSX to 2.11.0 ([`d14f629`](https://github.com/rabbitmq/rabbitmq-common/commit/d14f62935fdae3fe925b43ed9f51c2b3c609abb4))
+* Revert drop of Exhibit B on MPL 2.0 ([`cd1f128`](https://github.com/rabbitmq/rabbitmq-common/commit/cd1f128c4397696449316dc1ffc46a12fb320f5d))
+* Update MPL2 license file, drop Exhibit B ([`ecd1bee`](https://github.com/rabbitmq/rabbitmq-common/commit/ecd1bee1354c3d6d5453eef444c396a404e91313))
+* Drive by change: squash a compiler warning ([`93dd706`](https://github.com/rabbitmq/rabbitmq-common/commit/93dd706411305354566b997ec54c80815101cd1d))
+* Initial API bits for marking a node as being drained (or not) ([`ca27aff`](https://github.com/rabbitmq/rabbitmq-common/commit/ca27aff59401d9fcef695eceabf7bb340eb61cc2))
+* Introduce node maintenance state record ([`340b9b3`](https://github.com/rabbitmq/rabbitmq-common/commit/340b9b38671116fbae00c638453b7bab2cbf5e45))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`b569cf6`](https://github.com/rabbitmq/rabbitmq-common/commit/b569cf6642d4f9c773c74878ddcec769eff75bb4))
+* rabbit_env: Give precedence to $RABBITMQ_* prefixed variables in the output of $CONF_ENV_FILE ([`fbc903f`](https://github.com/rabbitmq/rabbitmq-common/commit/fbc903f8954c155f72b4379648143bd1cbb032f3))
+* rabbit_log: Add Logger handler's log/2 API ([`06d19f7`](https://github.com/rabbitmq/rabbitmq-common/commit/06d19f7516a379b89f3644fcac40c72e8c6b91cc))
 * Update erlang.mk ([`a38e4f9`](https://github.com/rabbitmq/rabbitmq-common/commit/a38e4f983acdd9eec418c2fd5663b00e2a8fde37))
 * GitHub Actions: Fix mentions of "rabbitmq-cli" ([`93986a0`](https://github.com/rabbitmq/rabbitmq-common/commit/93986a0f828035b760b003d6dd64668b753a933e))
 * GitHub Actions: Trigger rabbitmq-server workflows after a commit ([`6acf819`](https://github.com/rabbitmq/rabbitmq-common/commit/6acf81905746f8458652f9e220783500f1e29141))
@@ -141,6 +154,80 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* GitHub Actions: Switch from Erlang 22.3 to 23.0 ([`30d3ffb89`](https://github.com/rabbitmq/rabbitmq-server/commit/30d3ffb89a5a27982c45da57f961461cd27cf9a6))
+* GitHub Actions: Terminate 30-CT_SUITE.yaml with a newline ([`013248a3c`](https://github.com/rabbitmq/rabbitmq-server/commit/013248a3c02779216b9665317c0d4c580ea02d64))
+* rabbit_networking: Re-enable Dialyzer in this file ([`27a52f401`](https://github.com/rabbitmq/rabbitmq-server/commit/27a52f401cd17700f86e896f4df356619bbde405))
+* rabbit: Move critical code back to before we mark the node as ready ([`342c36370`](https://github.com/rabbitmq/rabbitmq-server/commit/342c36370ddb08a047e4f6221447f684e6e1ba6e))
+* maintenance_mode_SUITE, queue_master_location_SUITE: Enable `maintenance_mode_status` feature flag ([`8629a1cd3`](https://github.com/rabbitmq/rabbitmq-server/commit/8629a1cd3d59bfff96129e2cbc9b0d7042651675))
+* rabbit_prelaunch_errors, rabbit_core_ff: Fix style consistency ([`b076c739e`](https://github.com/rabbitmq/rabbitmq-server/commit/b076c739ed7dc7c304d9f16b7bedeafea4cc3225))
+* GitHub Actions: Regen workflows ([`f4d0243d6`](https://github.com/rabbitmq/rabbitmq-server/commit/f4d0243d66a619dc7a9aa32117e694362c47457d))
+* GitHub Actions: Regen workflows ([`062315022`](https://github.com/rabbitmq/rabbitmq-server/commit/0623150222ad5d4a9da56a8a618db16b6c2a1976))
+* rabbitmq-diagnostics node_health_check is deprecated, remove its test suite ([`29bb3f71a`](https://github.com/rabbitmq/rabbitmq-server/commit/29bb3f71aafa22c5e0874bf0e39f1142e23b305e))
+* GitHub Actions: Regen workflows ([`a8d756d3b`](https://github.com/rabbitmq/rabbitmq-server/commit/a8d756d3bd3732efa872d4feaf84fd16e70fc27d))
+* rabbit_prelaunch_conf: Integrate application load error to existing message ([`7b8d5937d`](https://github.com/rabbitmq/rabbitmq-server/commit/7b8d5937d3e56018d8989e7a70adad2b9db5ec06))
+* Update erlang.mk ([`6eafd02ad`](https://github.com/rabbitmq/rabbitmq-server/commit/6eafd02ad09e0b25b7df0e5fd3ac37829e9081be))
+* Update rabbitmq-components.mk ([`e8460a644`](https://github.com/rabbitmq/rabbitmq-server/commit/e8460a644d8b21f27ab8a22d55fb73abbb24e6c6))
+* Update rabbitmq-components.mk ([`95feed16e`](https://github.com/rabbitmq/rabbitmq-server/commit/95feed16e88cecb3c57befdcb0be3999e175ba2c))
+* rabbit_prelaunch_conf: log application loading failures ([`0819b0aed`](https://github.com/rabbitmq/rabbitmq-server/commit/0819b0aed3f534fe0ca9fe7c46d61fb6eef003e8))
+* Revert drop of Exhibit B on MPL 2.0 ([`b503b953d`](https://github.com/rabbitmq/rabbitmq-server/commit/b503b953d3103235873535851351bf1f0a0e1fbb))
+* Corrected a typo. ([`a89c93851`](https://github.com/rabbitmq/rabbitmq-server/commit/a89c93851fdee228eb36bced16222fff58084c10))
+* A typo ([`1dc4e9bdb`](https://github.com/rabbitmq/rabbitmq-server/commit/1dc4e9bdb7c01d986f1d39bf50ce2f301c54525a))
+* Improve a couple of error messages ([`8d020c27e`](https://github.com/rabbitmq/rabbitmq-server/commit/8d020c27e06188de75609ddd0e56a98c8c46ef8c))
+* Update MPL2 license file, drop Exhibit B ([`559f5a3bd`](https://github.com/rabbitmq/rabbitmq-server/commit/559f5a3bd4879e7e53e6412f0e5e7ceb087b9875))
+* Catch case where feature flag is not enabled ([`bc75d8ddb`](https://github.com/rabbitmq/rabbitmq-server/commit/bc75d8ddb996bc9cd3e76a5f97a2fb06a839d88f))
+* Correct two minor issues discovered by Dialyzer ([`ac714634b`](https://github.com/rabbitmq/rabbitmq-server/commit/ac714634bd300d306c1b460addc5bf3c978e91a1))
+* Sync license headers with MPL2 in master ([`7689a2e05`](https://github.com/rabbitmq/rabbitmq-server/commit/7689a2e05e9a60d3240b327ec3b70ae6808bd1a1))
+* Hide maintenance mode behind a feature flag ([`21231bb4d`](https://github.com/rabbitmq/rabbitmq-server/commit/21231bb4da7d7ca8ac0e5950aca251273d1476ac))
+* Extract rabbit_networking:stop_ranch_listener_of_protocol/1 ([`f7a9449c6`](https://github.com/rabbitmq/rabbitmq-server/commit/f7a9449c6741de71e83af697220ec2f1bc5cabbd))
+* Be more defensive when computing Ranch ref from protocol name ([`42817a936`](https://github.com/rabbitmq/rabbitmq-server/commit/42817a936533f243a16d8eddfcde8162789d5e6a))
+* Report node maintenance status in 'rabbitmq-diagnostics status' ([`3e24c4070`](https://github.com/rabbitmq/rabbitmq-server/commit/3e24c4070b1bcfef4dc0b112b402c8bbeb22aa54))
+* Make sure MQTT plugin closes its connections when a node is put into maintenance mode ([`1a91b7c38`](https://github.com/rabbitmq/rabbitmq-server/commit/1a91b7c38bd12001b38c4ec66202f10546de1988))
+* More integration tests for maintenance mode ([`bcc6fc87c`](https://github.com/rabbitmq/rabbitmq-server/commit/bcc6fc87c98ba0f79db8546c110d641193d1d753))
+* More integration tests for maintenance mode ([`e06ab7c9b`](https://github.com/rabbitmq/rabbitmq-server/commit/e06ab7c9b59e09d3e2c4a1facf05b98c29124370))
+* Initial integration tests for maintenance mode ([`f1e11b8af`](https://github.com/rabbitmq/rabbitmq-server/commit/f1e11b8af3db1c050541cfd7f98afd7d449072d0))
+* Correctly compute local QQ replica/Ra server name when reviving ([`02d001bff`](https://github.com/rabbitmq/rabbitmq-server/commit/02d001bff7815ffa4bef4595e1b8cac38ee0d159))
+* Ditto ([`235567e7d`](https://github.com/rabbitmq/rabbitmq-server/commit/235567e7d51ee40250860cd539d024895fb3dd56))
+* Strip some trailing whitespace ([`cc91aad6a`](https://github.com/rabbitmq/rabbitmq-server/commit/cc91aad6ac928960d40b4ae347025e3061f50d0f))
+* Node entering maintenance will shut down its local quorum queue replicas ([`017d41c7d`](https://github.com/rabbitmq/rabbitmq-server/commit/017d41c7dec7685af7fa9c9648d5133b1431b1b6))
+* More logging for revival operations ([`e4af96264`](https://github.com/rabbitmq/rabbitmq-server/commit/e4af962641547d215e77c9dcb6e004ff4eb1d942))
+* Unify Ranch ref construction for all listeners ([`f0a44df7f`](https://github.com/rabbitmq/rabbitmq-server/commit/f0a44df7fba9349bf7fdb412acf5555fd5316f69))
+* Maintenance mode: transfer leadership (primary replicas) of local CMQs ([`ac461e9e8`](https://github.com/rabbitmq/rabbitmq-server/commit/ac461e9e8ecb504c42405892fea583f037645cce))
+* Introduce rabbit_maintenance:{drain,revive}/0 ([`4b76ccad8`](https://github.com/rabbitmq/rabbitmq-server/commit/4b76ccad878d32740777ee69c74e2dfd0f994831))
+* Typos ([`a30eb679c`](https://github.com/rabbitmq/rabbitmq-server/commit/a30eb679c3e166156e85ebc8efa2fd5223b475c5))
+* Integrate node maintenance information into queue master locators ([`a96d28085`](https://github.com/rabbitmq/rabbitmq-server/commit/a96d280855a1fb0c0b5e79501b4a9b4da9e838fe))
+* Initial API bits for marking a node as being drained (or not) ([`10dc8b296`](https://github.com/rabbitmq/rabbitmq-server/commit/10dc8b29687e132cee6e8bc910f1b043969d5c1e))
+* Add a table for tracking node maintenance/draining state ([`b6d818136`](https://github.com/rabbitmq/rabbitmq-server/commit/b6d818136e7cc6a03529ec233270fcc559532580))
+* rabbit_maintenance: simplify return values of listener suspension functions ([`c57b82a70`](https://github.com/rabbitmq/rabbitmq-server/commit/c57b82a705dd38cfbf889f649807348e58140700))
+* Introduce rabbit_maintenance:{suspend,resume}_all_client_listeners/2 ([`244bc0a43`](https://github.com/rabbitmq/rabbitmq-server/commit/244bc0a438969e306768c959b508b14732cfe144))
+* Extract a function that computes Ranch listener references ([`029ea3ef5`](https://github.com/rabbitmq/rabbitmq-server/commit/029ea3ef508c2838be9f7b63fa95d5719640658f))
+* tcp_listener_sup: use maps for supervisor flags and child spec ([`e86fa81a3`](https://github.com/rabbitmq/rabbitmq-server/commit/e86fa81a3f90599d03b2f9beaaa56cfb6a4226f1))
+* Introduce rabbit_networking:node_client_listeners/1 ([`902333f10`](https://github.com/rabbitmq/rabbitmq-server/commit/902333f10293fa1d5d1107348e58da719f273bb3))
+* Log a message when listeners are about to be started ([`4b47cf789`](https://github.com/rabbitmq/rabbitmq-server/commit/4b47cf789309339a7fae316991e86241f65314c4))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`4479ceae5`](https://github.com/rabbitmq/rabbitmq-server/commit/4479ceae5a4ce22cfb3473c6336d119297eb6dd3))
+* Correct a comment typo ([`094c2a00a`](https://github.com/rabbitmq/rabbitmq-server/commit/094c2a00ac8fcbe9c173e318d5196c699f2f544d))
+* Move networking boot step to end of startup ([`25e076029`](https://github.com/rabbitmq/rabbitmq-server/commit/25e076029ad26590278857c8a3d756e7224a0094))
+* rabbit_prelaunch_early_logging: Configure `rabbit_log` as a Logger handler ([`788edee31`](https://github.com/rabbitmq/rabbitmq-server/commit/788edee3162f18acb2b2e2a0af900dbd0bc8db2b))
+* Attempt to further de-flake metrics/connection_metric_idemp_test ([`69e5e148a`](https://github.com/rabbitmq/rabbitmq-server/commit/69e5e148ad85ac2e56abb726a11d88a04f485c94))
+* Increase timeout in dynamic_ha:nodes_policy_should_pick_master_from_its_params ([`cd2fee1a5`](https://github.com/rabbitmq/rabbitmq-server/commit/cd2fee1a50fc4d2dd291fb82333f94a5d1c4c0ce))
+* One more definition export/import roundtrip case ([`1550fa452`](https://github.com/rabbitmq/rabbitmq-server/commit/1550fa45263871cff7c831023c48952ae7a449be))
+* Speed up definition import tests ([`4a15f7142`](https://github.com/rabbitmq/rabbitmq-server/commit/4a15f7142d71fad81b156ba7a2c24f48b09ac247))
+* rabbit_definitions: format exchange, queue and binding arguments the same way HTTP API would ([`dc53b2382`](https://github.com/rabbitmq/rabbitmq-server/commit/dc53b23824f611541ae42ad0f6977929308e7e20))
+* Revert 460a432ddb2337dad6a7ca350497a8e2aee5063f ([`dd6915ad8`](https://github.com/rabbitmq/rabbitmq-server/commit/dd6915ad86bc11d02bc1ebec5dd681c2da7d19ca))
+* Expose some message index related functions for salvage tool ([`924df7ff2`](https://github.com/rabbitmq/rabbitmq-server/commit/924df7ff2b3d6f2eca4b7ef301f740a874a82ee3))
+* synchronized -> synchronised ([`7d8c3a28c`](https://github.com/rabbitmq/rabbitmq-server/commit/7d8c3a28cabeb67f69618d418ae9e85d7a0fda07))
+* Temporarily switch back an unfortunate atom ([`f5697b175`](https://github.com/rabbitmq/rabbitmq-server/commit/f5697b175579cfe798e1a00d3dfe00138cdb920c))
+* list_with_minimum_quorum_for_cli: convert readable names to binaries ([`836921dfc`](https://github.com/rabbitmq/rabbitmq-server/commit/836921dfc7763566ecc3134ac49ef396c9873c6a))
+* Exclude exclusive queues from list_local_mirrored_classic_without_synchronised_mirrors ([`811a18c6f`](https://github.com/rabbitmq/rabbitmq-server/commit/811a18c6f0e30a00f46f37b0728027f513b6ee97))
+* Add honeycomb integration for tests ([`19aedf7e9`](https://github.com/rabbitmq/rabbitmq-server/commit/19aedf7e96b1594ce03958738b1ee08517af5872))
+* rabbit_nodes:is_single_node_cluster/0: don't check running node count ([`8fa9c3c64`](https://github.com/rabbitmq/rabbitmq-server/commit/8fa9c3c64adffb3be7ec59c17495447ba7cb9a9b))
+* Format readable name as a binary ([`e697721b2`](https://github.com/rabbitmq/rabbitmq-server/commit/e697721b29c28e4e5ad0408ae4060720130efb9e))
+* Introduce a function that checks if a node is the only one in its cluster ([`8e0362f8b`](https://github.com/rabbitmq/rabbitmq-server/commit/8e0362f8b2a21f6f570ddb3b1e0d444cc8b36877))
+* Re-enable CTL_ERL_ARGS and dist port settings ([`eafa2aa48`](https://github.com/rabbitmq/rabbitmq-server/commit/eafa2aa482ac806055c967e15af0ca554d152810))
+* Clarify that the delay is in ms in these log messages ([`a58da8fad`](https://github.com/rabbitmq/rabbitmq-server/commit/a58da8fad0cdb091436e8c28beb7f68a1c9e370f))
+* Avoid using unfortunate terms in more places ([`4ac0e5f23`](https://github.com/rabbitmq/rabbitmq-server/commit/4ac0e5f235de7522e233a67687535f39fdb62808))
+* Avoid using unfortunate terms in more places ([`0c87fdba5`](https://github.com/rabbitmq/rabbitmq-server/commit/0c87fdba5934022af0ded91647181cecda846746))
+* Avoid using unfortunate terms in more places ([`bd3c18963`](https://github.com/rabbitmq/rabbitmq-server/commit/bd3c18963f68e36ca554cd782e72def1343efae3))
+* Avoid using unfortunate terms in code comments and log messages ([`b76bd6d65`](https://github.com/rabbitmq/rabbitmq-server/commit/b76bd6d6530b53324eb50e31380f7bd462869417))
 * Avoid seeding default data if there are configured definitions to load on boot ([`0523b4433`](https://github.com/rabbitmq/rabbitmq-server/commit/0523b4433e3fd5f736788abbe1b326ac8714808e))
 * Export definitions on boot after all plugins have been enabled ([`9aead56e2`](https://github.com/rabbitmq/rabbitmq-server/commit/9aead56e29e5d660623f6a22a9765e7f8c83965b))
 * Makefile: Upgrade Cuttlefish from 2.2.0 to 2.3.0 ([`863535e3e`](https://github.com/rabbitmq/rabbitmq-server/commit/863535e3e8de4ef3cb549c1ce39a6f919e2a5cd6))
@@ -634,6 +721,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`50091dd`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/50091dd65de84aec3afc9ca6c5a53ac3e781e57f))
+* Update rabbitmq-components.mk ([`cb36c86`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/cb36c8688af43b43e227c757ef8ece5f442528a0))
+* Update rabbitmq-components.mk ([`2b790a3`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/2b790a37d17ff4c5a13da28845cb43ec077181a3))
+* Revert drop of Exhibit B on MPL 2.0 ([`d2aa303`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/d2aa303042d9a827ac4ba0700f73e2b8113c2521))
+* Update MPL2 license file, drop Exhibit B ([`3aeb666`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/3aeb666906c6781d8768c65905dcfd7459728ac5))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`f2d619e`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/f2d619e4317f0f45ee56770717085003d01869ce))
 * Update erlang.mk ([`5727e0a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/5727e0a9fdba6356499b02c853ab82e172f5f4cd))
 * Bump Recon to 2.5.1 ([`19f3cf3`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/19f3cf37c1033e9529b2f44f1c42a483d2f769b3))
 * Update copyright (year 2020) ([`a8b2a41`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/a8b2a41d6086c9e1124def293aabd6b36f603f6d))
@@ -650,6 +743,20 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Switch remaining processes to gen_statem ([`2b950dc`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/2b950dc9dd357d1fb1c01ecb432aeaee8ac1282d))
+* Convert frame reader to `gen_statem` ([`cfc7322`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/cfc732273682ff205fa3e71d63cb82dcac8176bd))
+* Add type specification ([`3de6c17`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3de6c175c550c76e326f0c419a8b3b699af2c09f))
+* Use ssl:sslsocket instead of ssl:socket ([`63f3763`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/63f3763f7eef10ff180880f3bc5c653689cb791f))
+* Corrections for various dialyzer warnings ([`f97c021`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/f97c02100eac55a3b5ddafb22842333010b88c89))
+* First attempt at generating workflows ([`6f1aaee`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/6f1aaee99b6ecf3ad93c53dbf589cc721c0335fe))
+* Update erlang.mk ([`c471b7a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/c471b7a29a366fce7fe2c633c6c8ead272a621ff))
+* Update rabbitmq-components.mk ([`54537f8`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/54537f87307abe3a4714ef84aeddc77e6d4a7fd5))
+* Update rabbitmq-components.mk ([`7464908`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/74649089be5963902ebe0400fab8352ef6e765d9))
+* Revert drop of Exhibit B on MPL 2.0 ([`9fdbc93`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/9fdbc93a6c775b7576c79cafa11f9224ae77676d))
+* Update LICENSE ([`b2163fd`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b2163fd12c53c72c4504faa1470c2c4534a2f08f))
+* Update MPL2 license file, drop Exhibit B ([`c46c8a5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/c46c8a585b51f0679f15b4256c792ec41a468ed2))
+* Remove unused file ([`256af86`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/256af86e723bde8a67f69184839c733faff9229c))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`930401a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/930401a2328b92851d15e8815a3d20f18fcb91f9))
 * Update erlang.mk ([`9cb7007`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/9cb700776629f78927d2624db0850814d20aa448))
 * Bump Recon to 2.5.1 ([`93c0065`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/93c00655ee67db75faf19b9c3cc5d10e7c57f7e0))
 * Revert "Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader" ([`166af63`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/166af63541ebb50094eca0bd950ee784a66e20ca))
@@ -679,6 +786,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`164e5df`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/164e5dfab8e5a767542a63a80664dccdeb13388a))
+* Update rabbitmq-components.mk ([`04af235`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/04af235c2c066e5cafbe87fea03cbde501b26de7))
+* Update rabbitmq-components.mk ([`480627f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/480627f65849e1ac319b6eedd85204d851289f9d))
+* Revert drop of Exhibit B on MPL 2.0 ([`fde873a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fde873a9e01d54f349563cedd638dd2789b88a1b))
+* Update LICENSE ([`c71ed18`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c71ed188220de78298b472d9cb632868638b9623))
+* Update MPL2 license file, drop Exhibit B ([`cf23d62`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cf23d62ffd35f01665b4ed5b850eeb6bec423239))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`99edc7f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/99edc7f06d6c69fbd7b7d93b11b881d014810c15))
 * Update erlang.mk ([`e2711ac`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e2711ac780459ff2e4cfdc7dbe910461c8bfd3b7))
 * Avoid using erlang:get_stacktrace/0 ([`f7e578c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f7e578cdbef77cf72e275ca2e025043ff7654c10))
 * Bump Recon to 2.5.1 ([`f5ec619`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f5ec61981d05b4f26b366fe0ef3b0c4886893439))
@@ -704,6 +818,11 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`c6874fd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c6874fd88cc8c7e4c2e34068fa55f206a35dfd7b))
+* Update rabbitmq-components.mk ([`6f3cfc1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6f3cfc178a2bbd4c323f3f3f1769c6181bc2c940))
+* Update rabbitmq-components.mk ([`f56a22d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f56a22d5b582ccd229bb70a59e9d3ec7fb8fac1f))
+* Update LICENSE ([`8a33e2a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8a33e2ae7ea84d6bb78462acc8a4a7289a8b8d80))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`2ec0d43`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2ec0d4364d8a84f42ae966af6bfc9d4e94844d80))
 * Update README.md ([`9cbb294`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9cbb2940ebc842811e6d6b63f1355b5dbc49872a))
 * Update erlang.mk ([`6c35bc5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6c35bc5d9394ac11d1fb948b815ea50e4a3a83ef))
 * Update rabbitmq-components.mk ([`f53dcdf`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f53dcdf5ade45124b381b404ba6dc477af0f4257))
@@ -725,6 +844,14 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`8551df5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8551df58485a30d7d7a3e8f388a72aa7467020ad))
+* Update rabbitmq-components.mk ([`e010568`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e010568729f2d313a5e5c31d8b4274d662bfb258))
+* Update rabbitmq-components.mk ([`d3c0050`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d3c005033d433bd5b86e4ca79adbdfbba047f0a5))
+* Revert drop of Exhibit B on MPL 2.0 ([`2ffc71e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2ffc71eebac4a0b7f3cb970f9a486d1aae499349))
+* Update LICENSE ([`deb9d98`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/deb9d985cd215332e099996edbdd49a744639e69))
+* Update MPL2 license file, drop Exhibit B ([`a29d177`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a29d17795285862821a502eca515066357e46cd5))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`8fa7d97`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8fa7d979e7dd58e6b1783c3da932f4865a3cc4d5))
+* Handle `undefined` case for AuthzData ([`d19575c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d19575c4ff4eb6df94b8ca506cddbd0b0b6325c0))
 * Update erlang.mk ([`a32c76c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a32c76c189f095762c5ba5bf564b379685370e3b))
 * Bump Recon to 2.5.1 ([`a7ba5af`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a7ba5af27c0daa4cbef10bd823912ed90774ff40))
 * Update copyright (year 2020) ([`b5dec19`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b5dec19f0fd673889398edaf5db6bdbb5fe4e916))
@@ -745,6 +872,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`605d260`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/605d260709ee1c72fde47f53df7565c6e64d031e))
+* Update rabbitmq-components.mk ([`97cf384`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/97cf384d59b5b57405fda303309a5893f0c2fd21))
+* Update rabbitmq-components.mk ([`617ab05`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/617ab0553c30ae28eb5e153e2ac128d03e4dc009))
+* Revert drop of Exhibit B on MPL 2.0 ([`af1ffd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/af1ffd7f225d321576ff08961675ac50f62ec1a9))
+* Update LICENSE ([`728c30a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/728c30ac903294de0889edd7d70aa6e21683ffb6))
+* Update MPL2 license file, drop Exhibit B ([`bc7e6f3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bc7e6f31b241a1711c3184e9c8772af8f1a1a069))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`117dadc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/117dadcbf5d18f8719667821b342ad80df470c15))
 * Update erlang.mk ([`c60b4cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c60b4ccad3e917ebf31d0235aea061972a4b4bd9))
 * Bump Recon to 2.5.1 ([`1ee0119`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1ee01192c6a6fabeda12e682c0572d9095f65628))
 * Travis CI: Update config from rabbitmq-common ([`b863754`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b8637547c99e7d8ebf68dc143934ac4b6033ced5))
@@ -780,6 +914,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`39a9cb4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/39a9cb446187cc13850acaafce03bffe3f1dafc6))
+* Update rabbitmq-components.mk ([`ea705a1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ea705a191f52f322174095d0738b79545d50a037))
+* Update rabbitmq-components.mk ([`8cbe629`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8cbe62987fdf300d158d7e8db02005b522434941))
+* Revert drop of Exhibit B on MPL 2.0 ([`079c2c2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/079c2c2323e8a19c1e6cdc2869f0b85fe187df5e))
+* Update LICENSE ([`d60dd6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d60dd6d0ff34ea5a3d6daa387027ffb804d739fd))
+* Update MPL2 license file, drop Exhibit B ([`e8b91ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e8b91ec4fc91302ed021622b26464b15eb9ea8f8))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`d2c1200`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d2c1200760a5071dbaadfb2b6e29e55a7e87db2a))
 * Update erlang.mk ([`248f9e9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/248f9e9665cab791f7f283b48ceb39d50d307df2))
 * Bump Recon to 2.5.1 ([`526782e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/526782e61c61139a9e0d3d5f5e4d8b7400ef75b9))
 * Update README.md ([`08a6428`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/08a642805ba0c0b30895e00793feb57d09f7d95e))
@@ -816,6 +957,14 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`24d924c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/24d924c2e014b1e6d76f0c02524c420a88b303d5))
+* Update rabbitmq-components.mk ([`9e29620`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9e2962072a71bef30643fd93982c6900240e2e0c))
+* Update rabbitmq-components.mk ([`6f0ef7c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6f0ef7cb7e821e36b23f882c8aadb77d6dd34ad9))
+* Revert drop of Exhibit B on MPL 2.0 ([`16398c6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/16398c69e32c0086f384d23c0ebb578d4984f214))
+* Update LICENSE ([`47a7e33`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/47a7e3358f772bbace67de40917d3fd3b5993a1e))
+* Update MPL2 license file, drop Exhibit B ([`484827f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/484827fa5ddfd75b303ea272eb833d90494d864a))
+* Use new style configuration format in examples ([`0945c0d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0945c0df2d117dfca445af23d4088edad453b353))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`02d5cd7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/02d5cd7cdf5f2814ad28c9632ad81247473ec09f))
 * Update erlang.mk ([`730e273`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/730e2734645ce15d6f2284d49cff275564384e00))
 * Update rabbitmq-components.mk ([`db7cb67`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/db7cb67a8f6483fbbad917f48e2e48b91a95705a))
 * Update copyright (year 2020) ([`8c8ae5f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8c8ae5fbf5f638d8c39f6e0f4459f3c27d6a0992))
@@ -834,6 +983,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`5a5975d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5a5975d5da2ab1e2c3e0626520037f6ecd468aa4))
+* Update rabbitmq-components.mk ([`15d1d28`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/15d1d289643152eac4c5e28d7596f462c5efa3f2))
+* Update rabbitmq-components.mk ([`daa66c1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/daa66c196b7f98decf3ee65067e83a60ba67e64a))
+* Revert drop of Exhibit B on MPL 2.0 ([`40f23cf`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/40f23cfd97b16bb68c8fe5ba327b986928233fd5))
+* Update LICENSE ([`3d9160b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3d9160b2137d3226ec397eb7540e71ceae6e24f8))
+* Update MPL2 license file, drop Exhibit B ([`f8eab3d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f8eab3d7733e73e28d8b937a72caaa8ab9df4b42))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`47ee9f9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/47ee9f9c0904a86261730914b1dc93ca9ce73e75))
 * Update erlang.mk ([`06aa208`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/06aa2082396538f3d4e58b3badd6f438efa83f6c))
 * README updates ([`80e6bf1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/80e6bf16b26e140a940f5062e5becb875cf57637))
 * Cosmetics ([`d230708`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d230708e1d3780cc0c5c5671d048efbcba3bf9f2))
@@ -865,6 +1021,11 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`1ef6435`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1ef6435a040676a54e642bf8e956d370b2bdaea0))
+* Update rabbitmq-components.mk ([`33a13a9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/33a13a99ffe406785035c6489232d4d7fca20967))
+* Update rabbitmq-components.mk ([`a779a6a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a779a6a4482a4a456743c59e717a23d01376772c))
+* Update LICENSE ([`bbec68e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bbec68e0a00f68c6e8e7c1faea400128b907eeb5))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`abfc02f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/abfc02f89ba597a3b3436de1886e6f3728099d11))
 * Update erlang.mk ([`2451575`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/24515752c7493ae6fcd6e8e1f3b9cb9bc1e9195b))
 * Update rabbitmq-components.mk ([`66dd56d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/66dd56dd2dc2d8c4dcba7bfdfec1a5ba6bba9fd6))
 * Update copyright (year 2020) ([`f963cd1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f963cd1d3014bab92019b3cd6ee96d59057d5a1f))
@@ -884,6 +1045,15 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`6fb266a`](https://github.com/rabbitmq/rabbitmq-federation/commit/6fb266ab63cdb693377283392ff2a00a4a3f4f69))
+* Update rabbitmq-components.mk ([`8f68888`](https://github.com/rabbitmq/rabbitmq-federation/commit/8f68888a75fd80c2b0054dcdcb29d44da5cc831a))
+* Update rabbitmq-components.mk ([`fde41b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/fde41b93c4ddf453f85ada6b0fb1e3c8a473e912))
+* Revert drop of Exhibit B on MPL 2.0 ([`1b20a9b`](https://github.com/rabbitmq/rabbitmq-federation/commit/1b20a9b475649bdbd1e74b78aa669b98849649fd))
+* Update LICENSE ([`7e10dd8`](https://github.com/rabbitmq/rabbitmq-federation/commit/7e10dd849b1be70e6eb8949e77d12a9164d872e6))
+* Update MPL2 license file, drop Exhibit B ([`7cf7f92`](https://github.com/rabbitmq/rabbitmq-federation/commit/7cf7f9228978173efe0fe29f668c03a67092e934))
+* Handle more pgroup_name_cluster_id values ([`f0ec32a`](https://github.com/rabbitmq/rabbitmq-federation/commit/f0ec32ac4fcf185f700f34e95dc7102132600e16))
+* Handle cases where rabbitmq_federation.pgroup_name_cluster_id is undefined ([`b9fa36f`](https://github.com/rabbitmq/rabbitmq-federation/commit/b9fa36fa735a5d69581cd0cf35ed4d062d18079a))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`01dd100`](https://github.com/rabbitmq/rabbitmq-federation/commit/01dd100290c36a7937f5c5c5306e75f02c10208c))
 * Update erlang.mk ([`5d8b384`](https://github.com/rabbitmq/rabbitmq-federation/commit/5d8b384ef3e6b2b68e03b03056d5a4378c4aad98))
 * Log effective internal exchange check interval ([`df18dc7`](https://github.com/rabbitmq/rabbitmq-federation/commit/df18dc7cc5725efbea0aa7c2416250c527b87c0d))
 * Handle more failures around one-off connection calls ([`ae02ee2`](https://github.com/rabbitmq/rabbitmq-federation/commit/ae02ee2b4ab4ca239846e8f0dffc40dc20286ecd))
@@ -928,6 +1098,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`8de2c83`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8de2c83f74ba821bc232d0f7655633ce95b74d1f))
+* Update rabbitmq-components.mk ([`9333ed1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9333ed10c48a229e1b3aeae95e04d649120349b8))
+* Update rabbitmq-components.mk ([`9e2e58e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9e2e58e6633a420b636a71ea3a4b25e646797337))
+* Revert drop of Exhibit B on MPL 2.0 ([`c33d90c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c33d90c89b43d4e5a7d4cc575bccdf79cf8917ea))
+* Update LICENSE ([`fa33212`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fa332121663f760e5fdea04413e55d7e717b6597))
+* Update LICENSES.txt for the MPL2 (and VMware) age ([`98522ca`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/98522caa869b1d42f0fb56a173901c814d998b10))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`fceb3f3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fceb3f3b50bb32f14d7e3f6b7a38e414f95718bf))
 * Update erlang.mk ([`7efcf33`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7efcf33573fd503b0471f5f472fef0939e9b394b))
 * Update rabbitmq-components.mk ([`8b18e46`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8b18e46f20294ebd83effecbd062f8f48b69a492))
 * Update copyright (year 2020) ([`123abae`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/123abae3b48e6d5f54e72c619f7a675300ecd482))
@@ -946,6 +1123,19 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`732e694`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/732e6945a7de77c8f89bb92e57ef4231ba75de0f))
+* Update rabbitmq-components.mk ([`2753360`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/27533600e6a6f83a3cd85e004dc767c55f83c98c))
+* Update rabbitmq-components.mk ([`3958f1b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3958f1ba53bf496e54504112bbdc0a6a79fdc9d4))
+* Revert drop of Exhibit B on MPL 2.0 ([`e6e460e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e6e460e4dc75fcb44dc2f4c3f029d587d957f1c9))
+* Update LICENSE ([`dc2a35a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dc2a35ab193182743dee9d663d333d7d1cb2f127))
+* Update MPL2 license file, drop Exhibit B ([`fe1c3ee`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fe1c3ee5c908401b548f3b6329b8120d7146d6e8))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`c7c2dc5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c7c2dc5daa73e3b5a827fe967afb8eab8749c237))
+* Extract rabbit_networking:stop_ranch_listener_of_protocol/1 ([`200aba8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/200aba8c4ef9f9589ceb978895bc56b89a88dfba))
+* Fix mqtt_machine crash bug ([`1062b64`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1062b649b82a7fc093727a1beaa52866a6afb56b))
+* Cosmetics ([`5badf99`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5badf993eaf0a8857c71fba7feb9762a67208ee6))
+* Cosmetics ([`e70bfac`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e70bfaced6a464adb0691aba5903f43603fbe4ea))
+* Make sure MQTT plugin closes its connections when a node is put into maintenance mode ([`30abba5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/30abba5de11345ac0bced2939b53bb8ce5546cc8))
+* Unify Ranch ref construction for all listeners ([`d499c5b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d499c5bf934290c50c37251cc3bbdbaa401e2768))
 * Update erlang.mk ([`4c7cedd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4c7cedd8c9fa1435ab69f8cf594c5e35c266f9f7))
 * Closes #233 ([`fead36c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fead36c11cedc9e61ee5c91d55f4ab87106ee659))
 * Switch to classic OTP supervisor for two modules ([`c6d1f7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c6d1f7a0b74b968e5423588669cae72ce0527392))
@@ -999,6 +1189,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`025203d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/025203db3c06e5011f47ae40e487ea2237d5cc44))
+* Update rabbitmq-components.mk ([`ee5b258`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ee5b258ea1579d299fc4e06bbb6ce2fac2f25184))
+* Update rabbitmq-components.mk ([`9759554`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/975955472b208938a71f8fb42c590ad27b24bd76))
+* Revert drop of Exhibit B on MPL 2.0 ([`a26eb9c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a26eb9c5601671eac9370e2fa784d27e375a9d6a))
+* Update LICENSE ([`196f213`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/196f213557b964f9f943eb3bcf7c683e075b3645))
+* Switch to MPL2 ([`4f7d918`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/4f7d918c6d466762cf65e68d81765da6d3025ab6))
 * Update erlang.mk ([`444b77a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/444b77afa967f52e13ed5a7b4ddd3e87823a2806))
 * Update rabbitmq-components.mk ([`b6e46f9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b6e46f9c33e5acae20b3d855f7df97c5b9217ec5))
 * Update copyright (year 2020) ([`ad3063d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ad3063dbf62e3db4429813578d9c14146bfed09e))
@@ -1016,6 +1212,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`f78bd69`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f78bd693ddeb897f3e217f024c03ba71e934f84b))
+* Update rabbitmq-components.mk ([`79d7b86`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/79d7b8694e802dbeb2d258f2602f83a02677ca4f))
+* Update rabbitmq-components.mk ([`df88336`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/df883360ed0a53995435a412a7c0afb9935e7966))
+* Revert drop of Exhibit B on MPL 2.0 ([`4c4ff35`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4c4ff35e220776323419440e9afb16cafafc547c))
+* Update LICENSE ([`f50ce78`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f50ce784cf20d7f644ac1b2097ceb853be14320f))
+* Switch to MPL2 ([`63aa157`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/63aa157febc7a8ddaca7d6975611ce71aceb048e))
 * Update erlang.mk ([`f1486cf`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f1486cf233b6a4ba54872730018ad0cd2624f1b9))
 * Update rabbitmq-components.mk ([`2f48f90`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2f48f90e87b6acfcde53723c4faf1cb8385f83ea))
 * Update copyright (year 2020) ([`56027c1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/56027c12125f5bfa0d3a12b7c27fefd76c52f674))
@@ -1038,6 +1240,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`e41a8c9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e41a8c99b68ee7779346b6c3f1247470197743b1))
+* Update rabbitmq-components.mk ([`ec9be0b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ec9be0b133f62f26e0a400b0ba0e1879a5a61453))
+* Update rabbitmq-components.mk ([`ed989c2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ed989c2186d0ce178d09f0935384bfeb8e740f8c))
+* Revert drop of Exhibit B on MPL 2.0 ([`0c4fa7a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0c4fa7afd2565b79507caa4955e6b6bc7918ddee))
+* Update LICENSE ([`a61fdd6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a61fdd68f294c179ba7368b49491c95fa582ff8e))
+* Switch to MPL2 ([`d77d731`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d77d731296aee58dae102537aab8b2747499af20))
 * Update erlang.mk ([`1064e51`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1064e5131879bd8eaf52c8b940fff13fadffe0ef))
 * Update rabbitmq-components.mk ([`69b7c7d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/69b7c7d147e1753dc68e4d8b191fd6d2c29bd9b3))
 * Update copyright (year 2020) ([`15d147f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/15d147f0bf2ce0554c22aae0f323289b92d18ba5))
@@ -1057,6 +1265,14 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`379256d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/379256d3f9f444bbf0517ae653adf299ac1f9e74))
+* Update rabbitmq-components.mk ([`627d7a5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/627d7a5311580d37b1b3d6adf9086d60359e3685))
+* Revert drop of Exhibit B on MPL 2.0 ([`3226df6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3226df60cce91a4dcb4ec0f76cd34a3bf244a830))
+* Update LICENSE ([`d5a508f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d5a508ff4e99a4b2fd3d54c72a0d96ac7eb46108))
+* Update MPL2 license file, drop Exhibit B ([`4551f64`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4551f64dfc0204faad6623babc59d309d1a8eced))
+* Add a missing license file ([`9a58fc2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9a58fc2bd7465d090135224a3abe343e336489b4))
+* Switch to MPL2 ([`7a0e177`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7a0e177ab30b213d0a3ca379d9b48b4527a47d44))
+* Log unexpected result from check_vhost_access ([`9133003`](https://github.com/rabbitmq/rabbitmq-shovel/commit/913300330d3674b4d2c2c47f9eb14b64db30a195))
 * Update erlang.mk ([`c43a721`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c43a721c8f5633aae2422dcfad901bfbe60bfb5f))
 * Bump Recon to 2.5.1 ([`390b905`](https://github.com/rabbitmq/rabbitmq-shovel/commit/390b905610b7cd7e5272c84091529a351fbb1b20))
 * Fall back to delete-after where src-delete-after is used in a few more places ([`464a366`](https://github.com/rabbitmq/rabbitmq-shovel/commit/464a366ea43f933fb6220b2e6bd96963ca4818a7))
@@ -1085,6 +1301,15 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`df37306`](https://github.com/rabbitmq/rabbitmq-stomp/commit/df3730625b2eef154c67e747d0e5628482821ab3))
+* Update rabbitmq-components.mk ([`739a93d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/739a93d28249ba94ed9eec2700f06e973bda3c91))
+* Revert drop of Exhibit B on MPL 2.0 ([`c785222`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c78522221746eae540fd086e5c49b76992d364df))
+* Update LICENSE ([`1860993`](https://github.com/rabbitmq/rabbitmq-stomp/commit/18609937b3367ec7637bc28068a03b16f93d656c))
+* Update MPL2 license file, drop Exhibit B ([`a674ba9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a674ba99d9bd2063b53107c5a68b5b7227fc12b8))
+* Switch to MPL2 ([`4c9b771`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4c9b771e5b073cb02622c3707285483f0e62a945))
+* Extract rabbit_networking:stop_ranch_listener_of_protocol/1 ([`47295ee`](https://github.com/rabbitmq/rabbitmq-stomp/commit/47295ee48b52359a36fb3e7635704dd555acb55b))
+* Make sure STOMP plugin closes its connections when a node is put into maintenance mode ([`7ae96b0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7ae96b056da92d9fc8e470bef3aea52181c19211))
+* Unify Ranch ref construction for all listeners ([`b8027e8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b8027e85783b703f83d45b507ed8a4d857f0a36a))
 * Update erlang.mk ([`3bf6561`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3bf6561baa0db2b309a23a9ddaafe36bb33b5d45))
 * Use a supervisor flag map here ([`a062c8a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a062c8a209b019eefc0874d7865bb81abcb11b8b))
 * Bump Recon to 2.5.1 ([`ac701ae`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ac701aeeefb15e0ad7ca82cf2a8734b854f8f2c6))
@@ -1117,6 +1342,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`d25388b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d25388bf300dc04f31e9db60de5f4e6ae6673a6b))
+* Update rabbitmq-components.mk ([`c77bda0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c77bda0ca63553202ad3d1191c7e648478c4ad2a))
+* Update rabbitmq-components.mk ([`b781c69`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b781c69cccc51ed910fc5e9ff3ecc2a84a6b11c4))
+* Revert drop of Exhibit B on MPL 2.0 ([`701528d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/701528d521c59c6410d8743825e75ab6a3af6715))
+* Update MPL2 license file, drop Exhibit B ([`b6ff483`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b6ff483bcbb97be12a9441aa922e411aa5ab0386))
+* Switch to MPL2 ([`69215f1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/69215f171597968b0af382b2c4b71c4aa5208872))
 * Update erlang.mk ([`d10cb55`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d10cb55b0284afe663cc9ef9d590c0bf7754563c))
 * Bump Recon to 2.5.1 ([`2e89d61`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2e89d6106f78d82fa4fd0a753a80f37bd62ac911))
 * Reduce log level when refreshing certificates ([`f136627`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f136627c3bab50232e285630d7d5b3199f571c27))
@@ -1141,6 +1372,15 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`a78d3cc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a78d3cc6ee4d294bfbce90e64177d7421db46930))
+* Update rabbitmq-components.mk ([`e77f5a2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e77f5a257ad00ec9bfab8a026cb8d1e5294f833e))
+* Update rabbitmq-components.mk ([`4bf0141`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4bf0141ea242adf2ddb4b52ec463128a5bf7bd9c))
+* Revert drop of Exhibit B on MPL 2.0 ([`9f10b96`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9f10b96b5d520189a1f5f4ea18e070cd879e3b42))
+* Update MPL2 license file, drop Exhibit B ([`09d09cc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/09d09cc8c87d30ccd035f0cb7eaeb6929b53f76d))
+* Switch to MPL2 ([`c7a3199`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c7a3199197959d35adc09dfa0cc74e7ee32f60a2))
+* Remove an unused import, spotted by @essen ([`1208aad`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1208aad6373a13b67024a89f6967334a11bb9ee9))
+* Unify Ranch ref construction for all listeners ([`47d7a29`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/47d7a29334eab4385a05011fd28c2a665b207719))
+* Use the same Ranch listener ID pattern as in the core ([`06466c8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/06466c8b369064beade2ebc3641209bc3560a901))
 * Update erlang.mk ([`767872c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/767872ce1ba4b3d39f0c3386e2b2c4772bb9eef1))
 * Update rabbitmq-components.mk ([`d651401`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d65140153856d636e50b7bd90041f1522ed4e69c))
 * Update copyright (year 2020) ([`ba4c042`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ba4c042d5f5a037514acbe0141f3f66c4b9357dd))
@@ -1162,6 +1402,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`213448b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/213448b6cf178c153ff5baba90df140bd1711a69))
+* Update rabbitmq-components.mk ([`1115700`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/111570068daad6796e79d9ff7643783945124be1))
+* Update rabbitmq-components.mk ([`db41fe3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/db41fe3ede834706e6c752da44e7f2e1e7312e86))
+* Revert drop of Exhibit B on MPL 2.0 ([`bb42b42`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bb42b423a5e04f14b8c2f23246b6c5e9cad8b764))
+* Update LICENSE ([`f4a29d8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f4a29d86dca4a2cfd9de642b2b13b8084489e748))
+* Update MPL2 license file, drop Exhibit B ([`b2fce86`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b2fce8675fbec59f775f2273210ecc81afa71c80))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`23c229c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/23c229c9560e7375e5ffeb975ea36a4a140c653b))
 * Update erlang.mk ([`1a1cd9a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1a1cd9aadf6d6cb731d7b1eee3715423363ddade))
 * Avoid using erlang:get_stacktrace/0 ([`359e174`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/359e174e2750a773134c7d38e9676f9a9af7eb54))
 * Bump Recon to 2.5.1 ([`9b0d435`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b0d435472a475189a646f6a50897e1e9218a10e))
@@ -1188,6 +1435,20 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* MPL 2 license update for bin/rabbitmqadmin ([`2b3bdc85`](https://github.com/rabbitmq/rabbitmq-management/commit/2b3bdc85d5896a648d6e3774a0431672f3d976e0))
+* Update erlang.mk ([`895b8524`](https://github.com/rabbitmq/rabbitmq-management/commit/895b85247ba58b1a676eb45270c24c89bcf1081b))
+* Update rabbitmq-components.mk ([`8931b3e2`](https://github.com/rabbitmq/rabbitmq-management/commit/8931b3e2dba82b7fc62636918f96892caca37370))
+* Update rabbitmq-components.mk ([`c0e57a65`](https://github.com/rabbitmq/rabbitmq-management/commit/c0e57a65c277d0760366fd3bc12bacdb4fba3955))
+* Revert drop of Exhibit B on MPL 2.0 ([`18bf2970`](https://github.com/rabbitmq/rabbitmq-management/commit/18bf297008266c61886daef4e129b13b6677b516))
+* prevent sending authorization: null header ([`2f8d5923`](https://github.com/rabbitmq/rabbitmq-management/commit/2f8d5923015720156eb6d7fd1b2ca717220732cc))
+* Update LICENSE ([`699f6d5d`](https://github.com/rabbitmq/rabbitmq-management/commit/699f6d5d70ab884c64270e27cb2295139ae77ce5))
+* Update MPL2 license file, drop Exhibit B ([`44f33e0b`](https://github.com/rabbitmq/rabbitmq-management/commit/44f33e0bfd101327ac18735ecc9383ad2768c4ca))
+* Drive by: make connection bandwidth rates easier to read ([`248ca821`](https://github.com/rabbitmq/rabbitmq-management/commit/248ca821fd79f948fe75937e9310481e856f38b7))
+* Debug log vhost access check result ([`25bf7a7f`](https://github.com/rabbitmq/rabbitmq-management/commit/25bf7a7f92f00aa63965804cee21bd498044917f))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`5178fbe7`](https://github.com/rabbitmq/rabbitmq-management/commit/5178fbe79e359ce3b6d181787c8d047c86dcd6b4))
+* Debug log vhost access check result ([`6bcc7550`](https://github.com/rabbitmq/rabbitmq-management/commit/6bcc75505e992c961edb3b80ab856aa9286cf203))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`b5588c83`](https://github.com/rabbitmq/rabbitmq-management/commit/b5588c835e744da50d46451edf19ef4b39d940cf))
+* Changed bytes converter ([`961de914`](https://github.com/rabbitmq/rabbitmq-management/commit/961de9145794c22398bbf169455c709b89afbc8f))
 * Update erlang.mk ([`c99122c4`](https://github.com/rabbitmq/rabbitmq-management/commit/c99122c411c71a4a309a6b737914efec78637050))
 * Change copyright holder from Pivotal to VMware ([`a1671580`](https://github.com/rabbitmq/rabbitmq-management/commit/a167158066c2d3ad4ec969b681dfcd0cf136116d))
 * Make it possible to configure db cache multiplier via rabbitmq.conf ([`c3134fbd`](https://github.com/rabbitmq/rabbitmq-management/commit/c3134fbd0a6d6885f482e0cc0fcb60077cacbe65))
@@ -1289,6 +1550,15 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `168734745`:
 
+* Update erlang.mk ([`e46cc22`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e46cc223f29df960ca8eade9a713f58e82762c6b))
+* Update rabbitmq-components.mk ([`02fb068`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/02fb06844ba5902a7777c566ab2ab1a481ebe69f))
+* Update rabbitmq-components.mk ([`9a701be`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a701bec367cf58c949b818e2a5d6721409cf803))
+* Revert drop of Exhibit B on MPL 2.0 ([`14b0c45`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/14b0c45a34a252875868d7f5b22909c24da4c0da))
+* Update LICENSE ([`a598bcb`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a598bcb34c5c426313702b68f7e4ab6459bff9cb))
+* Fix Erlang cookie when running with Docker Compose on Windows ([`7b5a876`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7b5a8760871da33f53883bec0ab2cae6f409be0d))
+* Switch to MPL2 ([`9a4b26e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a4b26eb3d506544c7c8ca499da563d97f416cd6))
+* Mount .erlang.cookie file ([`c4b04ea`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c4b04ea9bae877ff7d22a7085475965016933d91))
+* Add GitHub templates ([`2bf26ba`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2bf26ba30a21a9960146aff5d5fecf42a83896eb))
 * Add erlang_vm_dist_node_queue_size_bytes to metrics.md ([`f43bedd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f43beddc6805c12d1a162ba805278b65ee768d38))
 * Fix metric name & description in zdbbl graph, Erlang Distribution ([`55562bf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/55562bf681ec48095b1fcb7b323c5687758fc860))
 * Fix specific_erlang_metrics_present_test ([`92c44e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/92c44e6ac1d9a945e666f44261d2eeec4df3dae9))
@@ -1402,6 +1672,11 @@ Commits since `168734745`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`e1c1266`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e1c12661cd176e346c0102de58de82682c84554e))
+* Update rabbitmq-components.mk ([`cea06c2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cea06c2a17900f81131bfa3cadabc5d773b58dfc))
+* Update rabbitmq-components.mk ([`347bbb0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/347bbb0e4205e9c15e4184bffa7086f7a86b25e6))
+* Update LICENSE ([`e4ddb3d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e4ddb3d4ff8230ea52db6c1dcda3b60c43a3dd7c))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`f600a50`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f600a509fbf328a960a95411bcbdfaa2a8f3f7ad))
 * Update erlang.mk ([`2fcaed4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2fcaed48eb9a6210511df8c39387d0b6559dd55e))
 * Update rabbitmq-components.mk ([`56ed805`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/56ed805b42b61e9cb2b0b4def0b65a36ceffe2c1))
 * Update copyright (year 2020) ([`1d2757d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1d2757de1ee891a831ee4b3ece0a960fe8e2a7d6))
@@ -1423,6 +1698,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`33dcbb0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/33dcbb0eb4015791f48bc3d5146ea0bf53d1d9b3))
+* Update rabbitmq-components.mk ([`171bf5a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/171bf5ae5032beb4f6df27d75c03704186fd38f6))
+* Revert drop of Exhibit B on MPL 2.0 ([`269666a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/269666aeeb5487b625cb3a61b3cc686f2cd40c5b))
+* Update LICENSE ([`b7dbbc9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b7dbbc938af7711eb813dae62eb4d3e8c40e2279))
+* Update MPL2 license file, drop Exhibit B ([`442fa8f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/442fa8f44bfa3af07c4153c1b46769642fcf88f7))
+* Switch to MPL2 ([`a078e4a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a078e4a4af094a8aa6dafa1c9477fa7884cf149a))
 * Update erlang.mk ([`96a28d0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/96a28d0eb571bd2e5160189879d2f99305d7c7cc))
 * Bump Recon to 2.5.1 ([`f6d7f7d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6d7f7dbe8b9cdb9974023090901fc7d6e712925))
 * Add warning popup for shovel restart ([`9f34fac`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9f34facc3262a627b8def8b2b4ac9029df7ff25d))
@@ -1445,6 +1726,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`f448513`](https://github.com/rabbitmq/rabbitmq-top/commit/f44851331a214526637af09359dd2fe6e42eca54))
+* Update rabbitmq-components.mk ([`9ce3c82`](https://github.com/rabbitmq/rabbitmq-top/commit/9ce3c82b022e9e8760e322b9d8bafcad392bea90))
+* Update rabbitmq-components.mk ([`ee9420f`](https://github.com/rabbitmq/rabbitmq-top/commit/ee9420f24b754c86bccd4e6dfde2fc86f45a9bbb))
+* Revert drop of Exhibit B on MPL 2.0 ([`bdcef13`](https://github.com/rabbitmq/rabbitmq-top/commit/bdcef130c334af709cd0ae45e26b1f5c736afb37))
+* Cosmetics ([`8687bc3`](https://github.com/rabbitmq/rabbitmq-top/commit/8687bc32d2ecff43c75def344d898a0b1b76e450))
+* Add some missing license headers ([`e481418`](https://github.com/rabbitmq/rabbitmq-top/commit/e481418b339b1547ad8ee126c12f9b8c4a280d0d))
+* Switch to MPL2 ([`ee9400d`](https://github.com/rabbitmq/rabbitmq-top/commit/ee9400d8169c273255a14d2e8c2f6ff82a0719d0))
 * Update erlang.mk ([`bd5c23f`](https://github.com/rabbitmq/rabbitmq-top/commit/bd5c23f845d9ccedbc26bf22e0819717793a4fa8))
 * Update rabbitmq-components.mk ([`de69737`](https://github.com/rabbitmq/rabbitmq-top/commit/de6973789e0ba6865c6c4a5add0821788c9d36bf))
 * Update copyright (year 2020) ([`594a698`](https://github.com/rabbitmq/rabbitmq-top/commit/594a6981196d6e7c2a124fa75c2c8d9d182eb637))
@@ -1463,6 +1751,11 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`367ca1f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/367ca1f4feb92e8f838dd31b5f93b809562b590f))
+* Update rabbitmq-components.mk ([`09d7e6f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/09d7e6f4d10b7be4d397bd9021293d4633818892))
+* Update rabbitmq-components.mk ([`a245945`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a24594534ed889889f36912c6e6d39aa57358f7a))
+* Revert drop of Exhibit B on MPL 2.0 ([`e7e64fa`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e7e64fa7579237801cf245be5aaa394042114e1a))
+* Switch to MPL2 ([`94bc0a8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/94bc0a89be080a61ef5b46e81ddd46cfdf7dd59a))
 * Update erlang.mk ([`8983806`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8983806d3e9ac9cc013dec67ab2b7134f6d3e98f))
 * Update rabbitmq-components.mk ([`632a728`](https://github.com/rabbitmq/rabbitmq-tracing/commit/632a72898993a8d4b6ad98e68a9e57a383607e3b))
 * Update copyright (year 2020) ([`ab680cf`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ab680cf5cab20326ec4e18709d93d1f770adceb4))
@@ -1483,6 +1776,16 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`0dc3151`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0dc3151199e9b835013a4f1c51361e7cc623f152))
+* Update rabbitmq-components.mk ([`a9dddb2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a9dddb2f1bac12e3c153272d7e71c03ef3122d90))
+* Update rabbitmq-components.mk ([`b50a34f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b50a34fa90183a69b104df2e35f9599abd292c8a))
+* Revert drop of Exhibit B on MPL 2.0 ([`c4c544b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c4c544b201a1c2fced6fa16b93b7a34a60b7145a))
+* Update MPL2 license file, drop Exhibit B ([`611f048`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/611f048d411bb118af6f098dd74696e8c7021810))
+* Cosmetics ([`bb665c5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bb665c5bcf9a45401bfc2050a9e3cb2b83d83f46))
+* Switch to MPL2 ([`194acfe`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/194acfe915ef243070436f798cb5e7b4618f09c4))
+* Extract rabbit_networking:stop_ranch_listener_of_protocol/1 ([`15b2ceb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/15b2cebc3565e1dceffafbd7ddf50da194bd992a))
+* Close Web MQTT client connections when the node enters maintenance mode ([`77dcc66`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/77dcc66520e1334a595cb46a4d3b243da993f13c))
+* Unify Ranch ref construction for all listeners ([`d241be7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d241be71bee73b064b37ea0cb4fb13909b64e463))
 * Update erlang.mk ([`26f094a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/26f094a88b01912bafa2d581453cfa52b3b0f590))
 * Stop on errors ([`dd69a6b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dd69a6bed107e6aaff7521a53f861beef9920487))
 * Bump Recon to 2.5.1 ([`2e62823`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2e62823ebad1e3820e6c542f91f32cba9ebb47bd))
@@ -1504,6 +1807,11 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`2c67cb1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2c67cb10d06af1afc567d5f1573e0c9df33c3061))
+* Update rabbitmq-components.mk ([`4129b5f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4129b5f5569adf4dda221081bb42923522211e78))
+* Update rabbitmq-components.mk ([`4a8f57a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4a8f57a26b2f0c6f96e44137286693a7c8201196))
+* Revert drop of Exhibit B on MPL 2.0 ([`523eece`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/523eece5eea96e393807b421e45e45afad5f01fe))
+* Switch to MPL2 ([`37cba53`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/37cba539e5eb9e573fcdef1288e6f0d3fd07a3f3))
 * Update erlang.mk ([`0474121`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/047412198e61de04e17e0956f66c1d370f4dfe4f))
 * Update rabbitmq-components.mk ([`68b6d2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/68b6d2c70c43322a3ba277c23021d04f1a3d06fb))
 * Update copyright (year 2020) ([`cb59131`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cb59131d128989f0196c332f2e92ebeecca664e7))
@@ -1520,6 +1828,15 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`fdd6ed6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fdd6ed6fae790db222cb639d2a5050698368b31c))
+* Update rabbitmq-components.mk ([`6be56fc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6be56fc679f6ddce5d4f00477e9305c11282187d))
+* Update rabbitmq-components.mk ([`fbf2fcd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fbf2fcd483134677f2136cad19ae6e5f657a09ba))
+* Revert drop of Exhibit B on MPL 2.0 ([`1fb2eb6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1fb2eb635229fef42a603f414eed6d4712297249))
+* Update MPL2 license file, drop Exhibit B ([`cf1e9e5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cf1e9e5f5faf35750265ed1b80a29b06f9c20c36))
+* Switch to MPL2 ([`2d1ae40`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2d1ae40fd81df0362478d3d1fdbe7f46d8152cac))
+* Extract rabbit_networking:stop_ranch_listener_of_protocol/1 ([`0f17e5c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0f17e5cdf34efeb37a2418361b04a45df51439c1))
+* Close Web STOMP client connections when the node enters maintenance mode ([`e4b6210`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e4b62101faa4672f45c9cb1b2eba280dbb2d118c))
+* Unify Ranch ref construction for all listeners ([`b9114e0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b9114e05573234e4cc40b21620c42c1460dcc9b0))
 * Update erlang.mk ([`892dd19`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/892dd1955d48ec8258018baeed26ace6696cfdcd))
 * Ensure that framing error is logged ([`5320c8f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5320c8f783b24e4ed64c6a0b1954a1c712cb31b7))
 * Use the new-style return value. ([`66d8c36`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/66d8c36ea43fa4dbfeb6b4f24eddacf298ea0733))
@@ -1547,6 +1864,11 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`fed696a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fed696a5e0476a35718283efbc91e6a624e2be70))
+* Update rabbitmq-components.mk ([`341db92`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/341db928fc06369c9942ead11e853b6860efdc7a))
+* Update rabbitmq-components.mk ([`cde0807`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cde08078a47ba5c4fb6fc6f8367dcfea8aad5a85))
+* Revert drop of Exhibit B on MPL 2.0 ([`298dddb`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/298dddb62767e4c3f773fd4160eadae714eca191))
+* Switch to MPL2 ([`e0d466b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e0d466bffba976f8c8ff9b402c3727bcc9827564))
 * Update erlang.mk ([`ea8dd15`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ea8dd15df8be08d454526d02582fa4bed8832538))
 * Update rabbitmq-components.mk ([`13ff9f8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/13ff9f85fdfedf915faf4055d2a2277a59ca541b))
 * Update copyright (year 2020) ([`f9feabb`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f9feabb58f7da25c7d9f8f0aa75d3f79f2b75da5))
@@ -1563,6 +1885,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`ae17af6`](https://github.com/rabbitmq/rabbitmq-aws/commit/ae17af6a5d3019193a296df898a9e6d8c79bcc87))
+* Update rabbitmq-components.mk ([`08a7589`](https://github.com/rabbitmq/rabbitmq-aws/commit/08a75894d43b7d4fd5ac1a4057aba6feed8d25f9))
+* Update rabbitmq-components.mk ([`c3118bb`](https://github.com/rabbitmq/rabbitmq-aws/commit/c3118bb5231049b25f57de5de930c2fb83e0a7f7))
 * Update erlang.mk ([`210525a`](https://github.com/rabbitmq/rabbitmq-aws/commit/210525a00e1c4ff3d6aff4f14dc2bad0ee018160))
 * Update rabbitmq-components.mk ([`202b89b`](https://github.com/rabbitmq/rabbitmq-aws/commit/202b89b50530fcc6edc4f9157128228d0fcae7e4))
 * Update copyright (year 2020) ([`59fcccf`](https://github.com/rabbitmq/rabbitmq-aws/commit/59fcccf2b725ab94d162e9d9e8cebd0a6a8fbf83))
@@ -1590,6 +1915,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`0b7d7dd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0b7d7ddbbb39ffe9ee8af705194cdc74130c6fd7))
+* Update rabbitmq-components.mk ([`a23cd02`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a23cd022b482c09c2d977396e55af0c4d774193e))
+* Update rabbitmq-components.mk ([`64a7de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/64a7de48b5b9e2ad10d9bf6924346b5a7402ff6b))
+* Revert drop of Exhibit B on MPL 2.0 ([`6e717ae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6e717ae9a182bcb218c4b9ddb1be05e52d65bee7))
+* Update LICENSE ([`01acfdb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/01acfdb4279cd01fd29a46dad4df094c7c8f6192))
+* Update MPL2 license file, drop Exhibit B ([`f960261`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f96026103b8799b3475d4e626e25e4b6a8de951c))
+* Switch to MPL2 ([`32dc9a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/32dc9a7174b6fae9faaeddd35625fa70f77b8d83))
 * Update erlang.mk ([`fdc9e85`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fdc9e85fa7e67259a7b1404fd4f631dc900a8cf1))
 * Bump Recon to 2.5.1 ([`a4d4741`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a4d4741da033a91d2b73e7b01a432642cae37d49))
 * Squash a compiler warning ([`a9f380c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a9f380c0af5cda4b44f0f5ef056b793b6cf770d3))
@@ -1620,6 +1952,15 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* integration_SUITE: Bump timetrap to one hour ([`7313b75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7313b75f604516589457fb8a7ae2f68510a2c5f4))
+* Update erlang.mk ([`cd7e72b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cd7e72b49ec0c2115a8ce514adca07fcbff50ae2))
+* Update rabbitmq-components.mk ([`545b1a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/545b1a936e9e5ceef6ba4f6d3d6e69a465b9ad3b))
+* Update rabbitmq-components.mk ([`76f0b6c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/76f0b6c16cdcc651d56b7b5f54339ba0a91f3902))
+* Revert drop of Exhibit B on MPL 2.0 ([`20ec9c1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/20ec9c1d1ea8fb55af6280b17d861414abcb11ae))
+* Update LICENSE ([`c4401d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c4401d166b9e937ea1b3b100e44a29749c2d3782))
+* Update MPL2 license file, drop Exhibit B ([`551a013`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/551a0130386771001798d4b95271ec0a12274bcc))
+* Correct LICENSE file post the MPL2 transition ([`65f824e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/65f824efe9bd0cd3b55200cd86e81f362daeaeb0))
+* Switch to MPL2 ([`1f26074`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1f26074444137770958d37be5b41196f4a90b161))
 * Update erlang.mk ([`db1f4c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/db1f4c278376fc4e8c0617d964b24215c270c73f))
 * Bump Recon to 2.5.1 ([`7d3e801`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7d3e8017c029356a6f9a5c0ec7bb18fd68562076))
 * Test cases for short peer discovery mechanism alias ([`c70bd0a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c70bd0ad1591685ef2575fc03db5d471c6dfafaf))
@@ -1645,6 +1986,15 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* A typo ([`71d5cbc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/71d5cbced3628bd8abb204b6bc853bc615be7203))
+* READMEs: link to the now open source Cluster Operator for Kubernetes ([`e7111ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e7111ec6354267850a5ce953ef0c9e027f8a2da4))
+* Update erlang.mk ([`359bad2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/359bad267797478385c93a2ce7c78514f24ee6bd))
+* Update rabbitmq-components.mk ([`0d77ee6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0d77ee62f6c2cd967fe27cd2a7c796ba15852c9c))
+* Update rabbitmq-components.mk ([`e42543b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e42543bf4ab42325a3a8379c676e3a6731e8fd60))
+* Revert drop of Exhibit B on MPL 2.0 ([`51fdce2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/51fdce267bd33c35638f099508041956fa39d9d8))
+* Update LICENSE ([`c641439`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c641439ca24f49526d91398b560e904ff642d9db))
+* Update MPL2 license file, drop Exhibit B ([`da08aad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/da08aadb215b50f64e4f79d7413a636a1a4d57f9))
+* Switch to MPL2 ([`e76d73c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e76d73c2e2f7052ff9c125677bf877f7c260d936))
 * Update erlang.mk ([`fd3205f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fd3205fea71e42f0560c4d2a3082113f16c1a00e))
 * Bump Recon to 2.5.1 ([`7045794`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7045794c9097da5fb95dab09c5434d91bf479da6))
 * Test cases for short peer discovery mechanism alias ([`2c12482`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2c124821f689b6e82c2ae74b2ce2ff8a598c6fa9))
@@ -1715,6 +2065,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`8d109b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8d109b94c96b1d9a82af5fd54ae1914b068109c9))
+* Update rabbitmq-components.mk ([`b467224`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b467224a3aa52e9e7c68a391d85410b694b3aeaf))
+* Update rabbitmq-components.mk ([`67fbe47`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/67fbe4710dd7d645ba4e713a24ae1cf303876818))
+* Revert drop of Exhibit B on MPL 2.0 ([`90a375f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/90a375fab864a98e1d916d923f733c3228ca3ba4))
+* Update LICENSE ([`7da8566`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7da856627d1908f16c7f45b9620069c65d1058d0))
+* Update MPL2 license file, drop Exhibit B ([`f55b052`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f55b052fa04e06b08d25ea072769c5447bef7db1))
+* Switch to MPL2 ([`3e8770d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3e8770d0e90a1f30c2540f45daecd0561cb6df39))
 * Update erlang.mk ([`57106b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/57106b65be1e9831cbf89474d1e7554f83a21f08))
 * Bump Recon to 2.5.1 ([`0905708`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/090570875da77391ade11543b8ec7c1459c68f3d))
 * Test cases for short peer discovery mechanism alias ([`7757cdd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7757cdd0192a16bef716d9d7d8a7d03a7aa192da))
@@ -1748,6 +2105,14 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`f954766`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f9547665e04bf969c2a931459cb1f27e5ab18361))
+* Update rabbitmq-components.mk ([`03da862`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/03da862ec9e21644cc4b79bb8d00f435dc739bd1))
+* Update rabbitmq-components.mk ([`cf339f8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cf339f8d83ca7541be123e2ca95b4257dec53bb8))
+* Revert drop of Exhibit B on MPL 2.0 ([`0a302f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0a302f0ac61d3701c0d335bb2f0155f45ae19a8d))
+* Update LICENSE ([`99e2d80`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/99e2d80481f5308f713a2aa7e2cba10025e6d186))
+* Update MPL2 license file, drop Exhibit B ([`c69c44b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c69c44be9f1f96c0300f37d98c53dee83fec8045))
+* Add license files to repo root ([`bf7340e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bf7340ef4671e41d09e594d8e6b3e316138fde34))
+* Switch to MPL2 ([`2cd9624`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2cd9624facea011ab719be1e7833191e2887bcb7))
 * Update erlang.mk ([`504ddea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/504ddea27e1d3a82e3d51a7c453fc8546673ff6a))
 * Bump Recon to 2.5.1 ([`fb6c8b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fb6c8b93197e473683723bb16ddc01a4daf09ca3))
 * Test cases for short peer discovery mechanism alias ([`072f1da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/072f1da71f251d44cfb52f25ba8d84b708b58594))
@@ -1816,6 +2181,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update erlang.mk ([`098a06a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/098a06a1fd6bdeaa866c51ca571e11779fb67885))
+* Update rabbitmq-components.mk ([`9e1858e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e1858e57c550a177fd0b8af774dbf8ab9be721c))
+* Update rabbitmq-components.mk ([`1dc42a1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1dc42a13662237c0d8521af5be086f60e9650cac))
+* Revert drop of Exhibit B on MPL 2.0 ([`e035acd`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e035acdfa7cd5a0591cb38adabea6a2395c2dd7d))
+* Include full MPL 2.0 text into debian/copyright ([`c7ac344`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c7ac34474778a1f63428f099c27ce37e283586d8))
+* Switch to MPL 2.0 ([`858ef57`](https://github.com/rabbitmq/rabbitmq-server-release/commit/858ef574c008e1b372829144fee5e26ee691a0d2))
 * Update erlang.mk ([`92e0902`](https://github.com/rabbitmq/rabbitmq-server-release/commit/92e09023fea397ccf63fa45f4e52dc839c05678d))
 * Sync rabbitmq-components.mk ([`d8b5ced`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d8b5cedbc7d8848a7e02eef11a6cc6384718322f))
 * scripts/rabbitmq-script-wrapper: Don't mess with console redirection ([`9022b9c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9022b9ce0c77006324620893f1b1a5defb48b9c7))
@@ -1871,6 +2242,19 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* GitHub Actions: Default to Erlang 21.3 and 23.0 ([`d64c4a8`](https://github.com/rabbitmq/rabbitmq-common/commit/d64c4a8d85fad65cfb9a7f9794fe356a961c5dd7))
+* Update erlang.mk ([`f8ea8d2`](https://github.com/rabbitmq/rabbitmq-common/commit/f8ea8d27f5168109ab12831d89aca1b2d3aa9800))
+* Bump stdout_formatter to 0.2.4 ([`aafd98f`](https://github.com/rabbitmq/rabbitmq-common/commit/aafd98fa5e9ad3665b3ea59521a74a9826538fa1))
+* Bump sysmon_handler to 1.3.0 ([`fddc0df`](https://github.com/rabbitmq/rabbitmq-common/commit/fddc0dfcff720a5f1222827bab65c3808ac2ac4a))
+* Bump JSX to 2.11.0 ([`d14f629`](https://github.com/rabbitmq/rabbitmq-common/commit/d14f62935fdae3fe925b43ed9f51c2b3c609abb4))
+* Revert drop of Exhibit B on MPL 2.0 ([`cd1f128`](https://github.com/rabbitmq/rabbitmq-common/commit/cd1f128c4397696449316dc1ffc46a12fb320f5d))
+* Update MPL2 license file, drop Exhibit B ([`ecd1bee`](https://github.com/rabbitmq/rabbitmq-common/commit/ecd1bee1354c3d6d5453eef444c396a404e91313))
+* Drive by change: squash a compiler warning ([`93dd706`](https://github.com/rabbitmq/rabbitmq-common/commit/93dd706411305354566b997ec54c80815101cd1d))
+* Initial API bits for marking a node as being drained (or not) ([`ca27aff`](https://github.com/rabbitmq/rabbitmq-common/commit/ca27aff59401d9fcef695eceabf7bb340eb61cc2))
+* Introduce node maintenance state record ([`340b9b3`](https://github.com/rabbitmq/rabbitmq-common/commit/340b9b38671116fbae00c638453b7bab2cbf5e45))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`b569cf6`](https://github.com/rabbitmq/rabbitmq-common/commit/b569cf6642d4f9c773c74878ddcec769eff75bb4))
+* rabbit_env: Give precedence to $RABBITMQ_* prefixed variables in the output of $CONF_ENV_FILE ([`fbc903f`](https://github.com/rabbitmq/rabbitmq-common/commit/fbc903f8954c155f72b4379648143bd1cbb032f3))
+* rabbit_log: Add Logger handler's log/2 API ([`06d19f7`](https://github.com/rabbitmq/rabbitmq-common/commit/06d19f7516a379b89f3644fcac40c72e8c6b91cc))
 * Update erlang.mk ([`a38e4f9`](https://github.com/rabbitmq/rabbitmq-common/commit/a38e4f983acdd9eec418c2fd5663b00e2a8fde37))
 * GitHub Actions: Fix mentions of "rabbitmq-cli" ([`93986a0`](https://github.com/rabbitmq/rabbitmq-common/commit/93986a0f828035b760b003d6dd64668b753a933e))
 * GitHub Actions: Trigger rabbitmq-server workflows after a commit ([`6acf819`](https://github.com/rabbitmq/rabbitmq-common/commit/6acf81905746f8458652f9e220783500f1e29141))
@@ -2243,6 +2627,80 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* GitHub Actions: Switch from Erlang 22.3 to 23.0 ([`30d3ffb89`](https://github.com/rabbitmq/rabbitmq-server/commit/30d3ffb89a5a27982c45da57f961461cd27cf9a6))
+* GitHub Actions: Terminate 30-CT_SUITE.yaml with a newline ([`013248a3c`](https://github.com/rabbitmq/rabbitmq-server/commit/013248a3c02779216b9665317c0d4c580ea02d64))
+* rabbit_networking: Re-enable Dialyzer in this file ([`27a52f401`](https://github.com/rabbitmq/rabbitmq-server/commit/27a52f401cd17700f86e896f4df356619bbde405))
+* rabbit: Move critical code back to before we mark the node as ready ([`342c36370`](https://github.com/rabbitmq/rabbitmq-server/commit/342c36370ddb08a047e4f6221447f684e6e1ba6e))
+* maintenance_mode_SUITE, queue_master_location_SUITE: Enable `maintenance_mode_status` feature flag ([`8629a1cd3`](https://github.com/rabbitmq/rabbitmq-server/commit/8629a1cd3d59bfff96129e2cbc9b0d7042651675))
+* rabbit_prelaunch_errors, rabbit_core_ff: Fix style consistency ([`b076c739e`](https://github.com/rabbitmq/rabbitmq-server/commit/b076c739ed7dc7c304d9f16b7bedeafea4cc3225))
+* GitHub Actions: Regen workflows ([`f4d0243d6`](https://github.com/rabbitmq/rabbitmq-server/commit/f4d0243d66a619dc7a9aa32117e694362c47457d))
+* GitHub Actions: Regen workflows ([`062315022`](https://github.com/rabbitmq/rabbitmq-server/commit/0623150222ad5d4a9da56a8a618db16b6c2a1976))
+* rabbitmq-diagnostics node_health_check is deprecated, remove its test suite ([`29bb3f71a`](https://github.com/rabbitmq/rabbitmq-server/commit/29bb3f71aafa22c5e0874bf0e39f1142e23b305e))
+* GitHub Actions: Regen workflows ([`a8d756d3b`](https://github.com/rabbitmq/rabbitmq-server/commit/a8d756d3bd3732efa872d4feaf84fd16e70fc27d))
+* rabbit_prelaunch_conf: Integrate application load error to existing message ([`7b8d5937d`](https://github.com/rabbitmq/rabbitmq-server/commit/7b8d5937d3e56018d8989e7a70adad2b9db5ec06))
+* Update erlang.mk ([`6eafd02ad`](https://github.com/rabbitmq/rabbitmq-server/commit/6eafd02ad09e0b25b7df0e5fd3ac37829e9081be))
+* Update rabbitmq-components.mk ([`e8460a644`](https://github.com/rabbitmq/rabbitmq-server/commit/e8460a644d8b21f27ab8a22d55fb73abbb24e6c6))
+* Update rabbitmq-components.mk ([`95feed16e`](https://github.com/rabbitmq/rabbitmq-server/commit/95feed16e88cecb3c57befdcb0be3999e175ba2c))
+* rabbit_prelaunch_conf: log application loading failures ([`0819b0aed`](https://github.com/rabbitmq/rabbitmq-server/commit/0819b0aed3f534fe0ca9fe7c46d61fb6eef003e8))
+* Revert drop of Exhibit B on MPL 2.0 ([`b503b953d`](https://github.com/rabbitmq/rabbitmq-server/commit/b503b953d3103235873535851351bf1f0a0e1fbb))
+* Corrected a typo. ([`a89c93851`](https://github.com/rabbitmq/rabbitmq-server/commit/a89c93851fdee228eb36bced16222fff58084c10))
+* A typo ([`1dc4e9bdb`](https://github.com/rabbitmq/rabbitmq-server/commit/1dc4e9bdb7c01d986f1d39bf50ce2f301c54525a))
+* Improve a couple of error messages ([`8d020c27e`](https://github.com/rabbitmq/rabbitmq-server/commit/8d020c27e06188de75609ddd0e56a98c8c46ef8c))
+* Update MPL2 license file, drop Exhibit B ([`559f5a3bd`](https://github.com/rabbitmq/rabbitmq-server/commit/559f5a3bd4879e7e53e6412f0e5e7ceb087b9875))
+* Catch case where feature flag is not enabled ([`bc75d8ddb`](https://github.com/rabbitmq/rabbitmq-server/commit/bc75d8ddb996bc9cd3e76a5f97a2fb06a839d88f))
+* Correct two minor issues discovered by Dialyzer ([`ac714634b`](https://github.com/rabbitmq/rabbitmq-server/commit/ac714634bd300d306c1b460addc5bf3c978e91a1))
+* Sync license headers with MPL2 in master ([`7689a2e05`](https://github.com/rabbitmq/rabbitmq-server/commit/7689a2e05e9a60d3240b327ec3b70ae6808bd1a1))
+* Hide maintenance mode behind a feature flag ([`21231bb4d`](https://github.com/rabbitmq/rabbitmq-server/commit/21231bb4da7d7ca8ac0e5950aca251273d1476ac))
+* Extract rabbit_networking:stop_ranch_listener_of_protocol/1 ([`f7a9449c6`](https://github.com/rabbitmq/rabbitmq-server/commit/f7a9449c6741de71e83af697220ec2f1bc5cabbd))
+* Be more defensive when computing Ranch ref from protocol name ([`42817a936`](https://github.com/rabbitmq/rabbitmq-server/commit/42817a936533f243a16d8eddfcde8162789d5e6a))
+* Report node maintenance status in 'rabbitmq-diagnostics status' ([`3e24c4070`](https://github.com/rabbitmq/rabbitmq-server/commit/3e24c4070b1bcfef4dc0b112b402c8bbeb22aa54))
+* Make sure MQTT plugin closes its connections when a node is put into maintenance mode ([`1a91b7c38`](https://github.com/rabbitmq/rabbitmq-server/commit/1a91b7c38bd12001b38c4ec66202f10546de1988))
+* More integration tests for maintenance mode ([`bcc6fc87c`](https://github.com/rabbitmq/rabbitmq-server/commit/bcc6fc87c98ba0f79db8546c110d641193d1d753))
+* More integration tests for maintenance mode ([`e06ab7c9b`](https://github.com/rabbitmq/rabbitmq-server/commit/e06ab7c9b59e09d3e2c4a1facf05b98c29124370))
+* Initial integration tests for maintenance mode ([`f1e11b8af`](https://github.com/rabbitmq/rabbitmq-server/commit/f1e11b8af3db1c050541cfd7f98afd7d449072d0))
+* Correctly compute local QQ replica/Ra server name when reviving ([`02d001bff`](https://github.com/rabbitmq/rabbitmq-server/commit/02d001bff7815ffa4bef4595e1b8cac38ee0d159))
+* Ditto ([`235567e7d`](https://github.com/rabbitmq/rabbitmq-server/commit/235567e7d51ee40250860cd539d024895fb3dd56))
+* Strip some trailing whitespace ([`cc91aad6a`](https://github.com/rabbitmq/rabbitmq-server/commit/cc91aad6ac928960d40b4ae347025e3061f50d0f))
+* Node entering maintenance will shut down its local quorum queue replicas ([`017d41c7d`](https://github.com/rabbitmq/rabbitmq-server/commit/017d41c7dec7685af7fa9c9648d5133b1431b1b6))
+* More logging for revival operations ([`e4af96264`](https://github.com/rabbitmq/rabbitmq-server/commit/e4af962641547d215e77c9dcb6e004ff4eb1d942))
+* Unify Ranch ref construction for all listeners ([`f0a44df7f`](https://github.com/rabbitmq/rabbitmq-server/commit/f0a44df7fba9349bf7fdb412acf5555fd5316f69))
+* Maintenance mode: transfer leadership (primary replicas) of local CMQs ([`ac461e9e8`](https://github.com/rabbitmq/rabbitmq-server/commit/ac461e9e8ecb504c42405892fea583f037645cce))
+* Introduce rabbit_maintenance:{drain,revive}/0 ([`4b76ccad8`](https://github.com/rabbitmq/rabbitmq-server/commit/4b76ccad878d32740777ee69c74e2dfd0f994831))
+* Typos ([`a30eb679c`](https://github.com/rabbitmq/rabbitmq-server/commit/a30eb679c3e166156e85ebc8efa2fd5223b475c5))
+* Integrate node maintenance information into queue master locators ([`a96d28085`](https://github.com/rabbitmq/rabbitmq-server/commit/a96d280855a1fb0c0b5e79501b4a9b4da9e838fe))
+* Initial API bits for marking a node as being drained (or not) ([`10dc8b296`](https://github.com/rabbitmq/rabbitmq-server/commit/10dc8b29687e132cee6e8bc910f1b043969d5c1e))
+* Add a table for tracking node maintenance/draining state ([`b6d818136`](https://github.com/rabbitmq/rabbitmq-server/commit/b6d818136e7cc6a03529ec233270fcc559532580))
+* rabbit_maintenance: simplify return values of listener suspension functions ([`c57b82a70`](https://github.com/rabbitmq/rabbitmq-server/commit/c57b82a705dd38cfbf889f649807348e58140700))
+* Introduce rabbit_maintenance:{suspend,resume}_all_client_listeners/2 ([`244bc0a43`](https://github.com/rabbitmq/rabbitmq-server/commit/244bc0a438969e306768c959b508b14732cfe144))
+* Extract a function that computes Ranch listener references ([`029ea3ef5`](https://github.com/rabbitmq/rabbitmq-server/commit/029ea3ef508c2838be9f7b63fa95d5719640658f))
+* tcp_listener_sup: use maps for supervisor flags and child spec ([`e86fa81a3`](https://github.com/rabbitmq/rabbitmq-server/commit/e86fa81a3f90599d03b2f9beaaa56cfb6a4226f1))
+* Introduce rabbit_networking:node_client_listeners/1 ([`902333f10`](https://github.com/rabbitmq/rabbitmq-server/commit/902333f10293fa1d5d1107348e58da719f273bb3))
+* Log a message when listeners are about to be started ([`4b47cf789`](https://github.com/rabbitmq/rabbitmq-server/commit/4b47cf789309339a7fae316991e86241f65314c4))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`4479ceae5`](https://github.com/rabbitmq/rabbitmq-server/commit/4479ceae5a4ce22cfb3473c6336d119297eb6dd3))
+* Correct a comment typo ([`094c2a00a`](https://github.com/rabbitmq/rabbitmq-server/commit/094c2a00ac8fcbe9c173e318d5196c699f2f544d))
+* Move networking boot step to end of startup ([`25e076029`](https://github.com/rabbitmq/rabbitmq-server/commit/25e076029ad26590278857c8a3d756e7224a0094))
+* rabbit_prelaunch_early_logging: Configure `rabbit_log` as a Logger handler ([`788edee31`](https://github.com/rabbitmq/rabbitmq-server/commit/788edee3162f18acb2b2e2a0af900dbd0bc8db2b))
+* Attempt to further de-flake metrics/connection_metric_idemp_test ([`69e5e148a`](https://github.com/rabbitmq/rabbitmq-server/commit/69e5e148ad85ac2e56abb726a11d88a04f485c94))
+* Increase timeout in dynamic_ha:nodes_policy_should_pick_master_from_its_params ([`cd2fee1a5`](https://github.com/rabbitmq/rabbitmq-server/commit/cd2fee1a50fc4d2dd291fb82333f94a5d1c4c0ce))
+* One more definition export/import roundtrip case ([`1550fa452`](https://github.com/rabbitmq/rabbitmq-server/commit/1550fa45263871cff7c831023c48952ae7a449be))
+* Speed up definition import tests ([`4a15f7142`](https://github.com/rabbitmq/rabbitmq-server/commit/4a15f7142d71fad81b156ba7a2c24f48b09ac247))
+* rabbit_definitions: format exchange, queue and binding arguments the same way HTTP API would ([`dc53b2382`](https://github.com/rabbitmq/rabbitmq-server/commit/dc53b23824f611541ae42ad0f6977929308e7e20))
+* Revert 460a432ddb2337dad6a7ca350497a8e2aee5063f ([`dd6915ad8`](https://github.com/rabbitmq/rabbitmq-server/commit/dd6915ad86bc11d02bc1ebec5dd681c2da7d19ca))
+* Expose some message index related functions for salvage tool ([`924df7ff2`](https://github.com/rabbitmq/rabbitmq-server/commit/924df7ff2b3d6f2eca4b7ef301f740a874a82ee3))
+* synchronized -> synchronised ([`7d8c3a28c`](https://github.com/rabbitmq/rabbitmq-server/commit/7d8c3a28cabeb67f69618d418ae9e85d7a0fda07))
+* Temporarily switch back an unfortunate atom ([`f5697b175`](https://github.com/rabbitmq/rabbitmq-server/commit/f5697b175579cfe798e1a00d3dfe00138cdb920c))
+* list_with_minimum_quorum_for_cli: convert readable names to binaries ([`836921dfc`](https://github.com/rabbitmq/rabbitmq-server/commit/836921dfc7763566ecc3134ac49ef396c9873c6a))
+* Exclude exclusive queues from list_local_mirrored_classic_without_synchronised_mirrors ([`811a18c6f`](https://github.com/rabbitmq/rabbitmq-server/commit/811a18c6f0e30a00f46f37b0728027f513b6ee97))
+* Add honeycomb integration for tests ([`19aedf7e9`](https://github.com/rabbitmq/rabbitmq-server/commit/19aedf7e96b1594ce03958738b1ee08517af5872))
+* rabbit_nodes:is_single_node_cluster/0: don't check running node count ([`8fa9c3c64`](https://github.com/rabbitmq/rabbitmq-server/commit/8fa9c3c64adffb3be7ec59c17495447ba7cb9a9b))
+* Format readable name as a binary ([`e697721b2`](https://github.com/rabbitmq/rabbitmq-server/commit/e697721b29c28e4e5ad0408ae4060720130efb9e))
+* Introduce a function that checks if a node is the only one in its cluster ([`8e0362f8b`](https://github.com/rabbitmq/rabbitmq-server/commit/8e0362f8b2a21f6f570ddb3b1e0d444cc8b36877))
+* Re-enable CTL_ERL_ARGS and dist port settings ([`eafa2aa48`](https://github.com/rabbitmq/rabbitmq-server/commit/eafa2aa482ac806055c967e15af0ca554d152810))
+* Clarify that the delay is in ms in these log messages ([`a58da8fad`](https://github.com/rabbitmq/rabbitmq-server/commit/a58da8fad0cdb091436e8c28beb7f68a1c9e370f))
+* Avoid using unfortunate terms in more places ([`4ac0e5f23`](https://github.com/rabbitmq/rabbitmq-server/commit/4ac0e5f235de7522e233a67687535f39fdb62808))
+* Avoid using unfortunate terms in more places ([`0c87fdba5`](https://github.com/rabbitmq/rabbitmq-server/commit/0c87fdba5934022af0ded91647181cecda846746))
+* Avoid using unfortunate terms in more places ([`bd3c18963`](https://github.com/rabbitmq/rabbitmq-server/commit/bd3c18963f68e36ca554cd782e72def1343efae3))
+* Avoid using unfortunate terms in code comments and log messages ([`b76bd6d65`](https://github.com/rabbitmq/rabbitmq-server/commit/b76bd6d6530b53324eb50e31380f7bd462869417))
 * Avoid seeding default data if there are configured definitions to load on boot ([`0523b4433`](https://github.com/rabbitmq/rabbitmq-server/commit/0523b4433e3fd5f736788abbe1b326ac8714808e))
 * Export definitions on boot after all plugins have been enabled ([`9aead56e2`](https://github.com/rabbitmq/rabbitmq-server/commit/9aead56e29e5d660623f6a22a9765e7f8c83965b))
 * Makefile: Upgrade Cuttlefish from 2.2.0 to 2.3.0 ([`863535e3e`](https://github.com/rabbitmq/rabbitmq-server/commit/863535e3e8de4ef3cb549c1ce39a6f919e2a5cd6))
@@ -3572,6 +4030,12 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`50091dd`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/50091dd65de84aec3afc9ca6c5a53ac3e781e57f))
+* Update rabbitmq-components.mk ([`cb36c86`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/cb36c8688af43b43e227c757ef8ece5f442528a0))
+* Update rabbitmq-components.mk ([`2b790a3`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/2b790a37d17ff4c5a13da28845cb43ec077181a3))
+* Revert drop of Exhibit B on MPL 2.0 ([`d2aa303`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/d2aa303042d9a827ac4ba0700f73e2b8113c2521))
+* Update MPL2 license file, drop Exhibit B ([`3aeb666`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/3aeb666906c6781d8768c65905dcfd7459728ac5))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`f2d619e`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/f2d619e4317f0f45ee56770717085003d01869ce))
 * Update erlang.mk ([`5727e0a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/5727e0a9fdba6356499b02c853ab82e172f5f4cd))
 * Bump Recon to 2.5.1 ([`19f3cf3`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/19f3cf37c1033e9529b2f44f1c42a483d2f769b3))
 * Update copyright (year 2020) ([`a8b2a41`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common/commit/a8b2a41d6086c9e1124def293aabd6b36f603f6d))
@@ -3640,6 +4104,20 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Switch remaining processes to gen_statem ([`2b950dc`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/2b950dc9dd357d1fb1c01ecb432aeaee8ac1282d))
+* Convert frame reader to `gen_statem` ([`cfc7322`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/cfc732273682ff205fa3e71d63cb82dcac8176bd))
+* Add type specification ([`3de6c17`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/3de6c175c550c76e326f0c419a8b3b699af2c09f))
+* Use ssl:sslsocket instead of ssl:socket ([`63f3763`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/63f3763f7eef10ff180880f3bc5c653689cb791f))
+* Corrections for various dialyzer warnings ([`f97c021`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/f97c02100eac55a3b5ddafb22842333010b88c89))
+* First attempt at generating workflows ([`6f1aaee`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/6f1aaee99b6ecf3ad93c53dbf589cc721c0335fe))
+* Update erlang.mk ([`c471b7a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/c471b7a29a366fce7fe2c633c6c8ead272a621ff))
+* Update rabbitmq-components.mk ([`54537f8`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/54537f87307abe3a4714ef84aeddc77e6d4a7fd5))
+* Update rabbitmq-components.mk ([`7464908`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/74649089be5963902ebe0400fab8352ef6e765d9))
+* Revert drop of Exhibit B on MPL 2.0 ([`9fdbc93`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/9fdbc93a6c775b7576c79cafa11f9224ae77676d))
+* Update LICENSE ([`b2163fd`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/b2163fd12c53c72c4504faa1470c2c4534a2f08f))
+* Update MPL2 license file, drop Exhibit B ([`c46c8a5`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/c46c8a585b51f0679f15b4256c792ec41a468ed2))
+* Remove unused file ([`256af86`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/256af86e723bde8a67f69184839c733faff9229c))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`930401a`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/930401a2328b92851d15e8815a3d20f18fcb91f9))
 * Update erlang.mk ([`9cb7007`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/9cb700776629f78927d2624db0850814d20aa448))
 * Bump Recon to 2.5.1 ([`93c0065`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/93c00655ee67db75faf19b9c3cc5d10e7c57f7e0))
 * Revert "Merge pull request #49 from AntoineGagne/feature/migrate-to-gen-statem-frame-reader" ([`166af63`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/166af63541ebb50094eca0bd950ee784a66e20ca))
@@ -3751,6 +4229,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`164e5df`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/164e5dfab8e5a767542a63a80664dccdeb13388a))
+* Update rabbitmq-components.mk ([`04af235`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/04af235c2c066e5cafbe87fea03cbde501b26de7))
+* Update rabbitmq-components.mk ([`480627f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/480627f65849e1ac319b6eedd85204d851289f9d))
+* Revert drop of Exhibit B on MPL 2.0 ([`fde873a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fde873a9e01d54f349563cedd638dd2789b88a1b))
+* Update LICENSE ([`c71ed18`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c71ed188220de78298b472d9cb632868638b9623))
+* Update MPL2 license file, drop Exhibit B ([`cf23d62`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cf23d62ffd35f01665b4ed5b850eeb6bec423239))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`99edc7f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/99edc7f06d6c69fbd7b7d93b11b881d014810c15))
 * Update erlang.mk ([`e2711ac`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e2711ac780459ff2e4cfdc7dbe910461c8bfd3b7))
 * Avoid using erlang:get_stacktrace/0 ([`f7e578c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f7e578cdbef77cf72e275ca2e025043ff7654c10))
 * Bump Recon to 2.5.1 ([`f5ec619`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f5ec61981d05b4f26b366fe0ef3b0c4886893439))
@@ -3843,6 +4328,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`c6874fd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c6874fd88cc8c7e4c2e34068fa55f206a35dfd7b))
+* Update rabbitmq-components.mk ([`6f3cfc1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6f3cfc178a2bbd4c323f3f3f1769c6181bc2c940))
+* Update rabbitmq-components.mk ([`f56a22d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f56a22d5b582ccd229bb70a59e9d3ec7fb8fac1f))
+* Update LICENSE ([`8a33e2a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8a33e2ae7ea84d6bb78462acc8a4a7289a8b8d80))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`2ec0d43`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2ec0d4364d8a84f42ae966af6bfc9d4e94844d80))
 * Update README.md ([`9cbb294`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9cbb2940ebc842811e6d6b63f1355b5dbc49872a))
 * Update erlang.mk ([`6c35bc5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6c35bc5d9394ac11d1fb948b815ea50e4a3a83ef))
 * Update rabbitmq-components.mk ([`f53dcdf`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f53dcdf5ade45124b381b404ba6dc477af0f4257))
@@ -3934,6 +4424,14 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`8551df5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8551df58485a30d7d7a3e8f388a72aa7467020ad))
+* Update rabbitmq-components.mk ([`e010568`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e010568729f2d313a5e5c31d8b4274d662bfb258))
+* Update rabbitmq-components.mk ([`d3c0050`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d3c005033d433bd5b86e4ca79adbdfbba047f0a5))
+* Revert drop of Exhibit B on MPL 2.0 ([`2ffc71e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2ffc71eebac4a0b7f3cb970f9a486d1aae499349))
+* Update LICENSE ([`deb9d98`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/deb9d985cd215332e099996edbdd49a744639e69))
+* Update MPL2 license file, drop Exhibit B ([`a29d177`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a29d17795285862821a502eca515066357e46cd5))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`8fa7d97`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8fa7d979e7dd58e6b1783c3da932f4865a3cc4d5))
+* Handle `undefined` case for AuthzData ([`d19575c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d19575c4ff4eb6df94b8ca506cddbd0b0b6325c0))
 * Update erlang.mk ([`a32c76c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a32c76c189f095762c5ba5bf564b379685370e3b))
 * Bump Recon to 2.5.1 ([`a7ba5af`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a7ba5af27c0daa4cbef10bd823912ed90774ff40))
 * Update copyright (year 2020) ([`b5dec19`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b5dec19f0fd673889398edaf5db6bdbb5fe4e916))
@@ -4061,6 +4559,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Update erlang.mk ([`605d260`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/605d260709ee1c72fde47f53df7565c6e64d031e))
+* Update rabbitmq-components.mk ([`97cf384`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/97cf384d59b5b57405fda303309a5893f0c2fd21))
+* Update rabbitmq-components.mk ([`617ab05`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/617ab0553c30ae28eb5e153e2ac128d03e4dc009))
+* Revert drop of Exhibit B on MPL 2.0 ([`af1ffd7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/af1ffd7f225d321576ff08961675ac50f62ec1a9))
+* Update LICENSE ([`728c30a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/728c30ac903294de0889edd7d70aa6e21683ffb6))
+* Update MPL2 license file, drop Exhibit B ([`bc7e6f3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bc7e6f31b241a1711c3184e9c8772af8f1a1a069))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`117dadc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/117dadcbf5d18f8719667821b342ad80df470c15))
 * Update erlang.mk ([`c60b4cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c60b4ccad3e917ebf31d0235aea061972a4b4bd9))
 * Bump Recon to 2.5.1 ([`1ee0119`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1ee01192c6a6fabeda12e682c0572d9095f65628))
 * Travis CI: Update config from rabbitmq-common ([`b863754`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b8637547c99e7d8ebf68dc143934ac4b6033ced5))
@@ -4183,6 +4688,14 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`24d924c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/24d924c2e014b1e6d76f0c02524c420a88b303d5))
+* Update rabbitmq-components.mk ([`9e29620`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9e2962072a71bef30643fd93982c6900240e2e0c))
+* Update rabbitmq-components.mk ([`6f0ef7c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6f0ef7cb7e821e36b23f882c8aadb77d6dd34ad9))
+* Revert drop of Exhibit B on MPL 2.0 ([`16398c6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/16398c69e32c0086f384d23c0ebb578d4984f214))
+* Update LICENSE ([`47a7e33`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/47a7e3358f772bbace67de40917d3fd3b5993a1e))
+* Update MPL2 license file, drop Exhibit B ([`484827f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/484827fa5ddfd75b303ea272eb833d90494d864a))
+* Use new style configuration format in examples ([`0945c0d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0945c0df2d117dfca445af23d4088edad453b353))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`02d5cd7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/02d5cd7cdf5f2814ad28c9632ad81247473ec09f))
 * Update erlang.mk ([`730e273`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/730e2734645ce15d6f2284d49cff275564384e00))
 * Update rabbitmq-components.mk ([`db7cb67`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/db7cb67a8f6483fbbad917f48e2e48b91a95705a))
 * Update copyright (year 2020) ([`8c8ae5f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8c8ae5fbf5f638d8c39f6e0f4459f3c27d6a0992))
@@ -4253,6 +4766,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`5a5975d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5a5975d5da2ab1e2c3e0626520037f6ecd468aa4))
+* Update rabbitmq-components.mk ([`15d1d28`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/15d1d289643152eac4c5e28d7596f462c5efa3f2))
+* Update rabbitmq-components.mk ([`daa66c1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/daa66c196b7f98decf3ee65067e83a60ba67e64a))
+* Revert drop of Exhibit B on MPL 2.0 ([`40f23cf`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/40f23cfd97b16bb68c8fe5ba327b986928233fd5))
+* Update LICENSE ([`3d9160b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3d9160b2137d3226ec397eb7540e71ceae6e24f8))
+* Update MPL2 license file, drop Exhibit B ([`f8eab3d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f8eab3d7733e73e28d8b937a72caaa8ab9df4b42))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`47ee9f9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/47ee9f9c0904a86261730914b1dc93ca9ce73e75))
 * Update erlang.mk ([`06aa208`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/06aa2082396538f3d4e58b3badd6f438efa83f6c))
 * README updates ([`80e6bf1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/80e6bf16b26e140a940f5062e5becb875cf57637))
 * Cosmetics ([`d230708`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d230708e1d3780cc0c5c5671d048efbcba3bf9f2))
@@ -4385,6 +4905,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`1ef6435`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1ef6435a040676a54e642bf8e956d370b2bdaea0))
+* Update rabbitmq-components.mk ([`33a13a9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/33a13a99ffe406785035c6489232d4d7fca20967))
+* Update rabbitmq-components.mk ([`a779a6a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a779a6a4482a4a456743c59e717a23d01376772c))
+* Update LICENSE ([`bbec68e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bbec68e0a00f68c6e8e7c1faea400128b907eeb5))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`abfc02f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/abfc02f89ba597a3b3436de1886e6f3728099d11))
 * Update erlang.mk ([`2451575`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/24515752c7493ae6fcd6e8e1f3b9cb9bc1e9195b))
 * Update rabbitmq-components.mk ([`66dd56d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/66dd56dd2dc2d8c4dcba7bfdfec1a5ba6bba9fd6))
 * Update copyright (year 2020) ([`f963cd1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f963cd1d3014bab92019b3cd6ee96d59057d5a1f))
@@ -4466,6 +4991,15 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Update erlang.mk ([`6fb266a`](https://github.com/rabbitmq/rabbitmq-federation/commit/6fb266ab63cdb693377283392ff2a00a4a3f4f69))
+* Update rabbitmq-components.mk ([`8f68888`](https://github.com/rabbitmq/rabbitmq-federation/commit/8f68888a75fd80c2b0054dcdcb29d44da5cc831a))
+* Update rabbitmq-components.mk ([`fde41b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/fde41b93c4ddf453f85ada6b0fb1e3c8a473e912))
+* Revert drop of Exhibit B on MPL 2.0 ([`1b20a9b`](https://github.com/rabbitmq/rabbitmq-federation/commit/1b20a9b475649bdbd1e74b78aa669b98849649fd))
+* Update LICENSE ([`7e10dd8`](https://github.com/rabbitmq/rabbitmq-federation/commit/7e10dd849b1be70e6eb8949e77d12a9164d872e6))
+* Update MPL2 license file, drop Exhibit B ([`7cf7f92`](https://github.com/rabbitmq/rabbitmq-federation/commit/7cf7f9228978173efe0fe29f668c03a67092e934))
+* Handle more pgroup_name_cluster_id values ([`f0ec32a`](https://github.com/rabbitmq/rabbitmq-federation/commit/f0ec32ac4fcf185f700f34e95dc7102132600e16))
+* Handle cases where rabbitmq_federation.pgroup_name_cluster_id is undefined ([`b9fa36f`](https://github.com/rabbitmq/rabbitmq-federation/commit/b9fa36fa735a5d69581cd0cf35ed4d062d18079a))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`01dd100`](https://github.com/rabbitmq/rabbitmq-federation/commit/01dd100290c36a7937f5c5c5306e75f02c10208c))
 * Update erlang.mk ([`5d8b384`](https://github.com/rabbitmq/rabbitmq-federation/commit/5d8b384ef3e6b2b68e03b03056d5a4378c4aad98))
 * Log effective internal exchange check interval ([`df18dc7`](https://github.com/rabbitmq/rabbitmq-federation/commit/df18dc7cc5725efbea0aa7c2416250c527b87c0d))
 * Handle more failures around one-off connection calls ([`ae02ee2`](https://github.com/rabbitmq/rabbitmq-federation/commit/ae02ee2b4ab4ca239846e8f0dffc40dc20286ecd))
@@ -4594,6 +5128,13 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`8de2c83`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8de2c83f74ba821bc232d0f7655633ce95b74d1f))
+* Update rabbitmq-components.mk ([`9333ed1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9333ed10c48a229e1b3aeae95e04d649120349b8))
+* Update rabbitmq-components.mk ([`9e2e58e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9e2e58e6633a420b636a71ea3a4b25e646797337))
+* Revert drop of Exhibit B on MPL 2.0 ([`c33d90c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c33d90c89b43d4e5a7d4cc575bccdf79cf8917ea))
+* Update LICENSE ([`fa33212`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fa332121663f760e5fdea04413e55d7e717b6597))
+* Update LICENSES.txt for the MPL2 (and VMware) age ([`98522ca`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/98522caa869b1d42f0fb56a173901c814d998b10))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`fceb3f3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fceb3f3b50bb32f14d7e3f6b7a38e414f95718bf))
 * Update erlang.mk ([`7efcf33`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7efcf33573fd503b0471f5f472fef0939e9b394b))
 * Update rabbitmq-components.mk ([`8b18e46`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8b18e46f20294ebd83effecbd062f8f48b69a492))
 * Update copyright (year 2020) ([`123abae`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/123abae3b48e6d5f54e72c619f7a675300ecd482))
@@ -4662,6 +5203,19 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.1`:
 
+* Update erlang.mk ([`732e694`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/732e6945a7de77c8f89bb92e57ef4231ba75de0f))
+* Update rabbitmq-components.mk ([`2753360`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/27533600e6a6f83a3cd85e004dc767c55f83c98c))
+* Update rabbitmq-components.mk ([`3958f1b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3958f1ba53bf496e54504112bbdc0a6a79fdc9d4))
+* Revert drop of Exhibit B on MPL 2.0 ([`e6e460e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e6e460e4dc75fcb44dc2f4c3f029d587d957f1c9))
+* Update LICENSE ([`dc2a35a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dc2a35ab193182743dee9d663d333d7d1cb2f127))
+* Update MPL2 license file, drop Exhibit B ([`fe1c3ee`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fe1c3ee5c908401b548f3b6329b8120d7146d6e8))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`c7c2dc5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c7c2dc5daa73e3b5a827fe967afb8eab8749c237))
+* Extract rabbit_networking:stop_ranch_listener_of_protocol/1 ([`200aba8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/200aba8c4ef9f9589ceb978895bc56b89a88dfba))
+* Fix mqtt_machine crash bug ([`1062b64`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1062b649b82a7fc093727a1beaa52866a6afb56b))
+* Cosmetics ([`5badf99`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5badf993eaf0a8857c71fba7feb9762a67208ee6))
+* Cosmetics ([`e70bfac`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e70bfaced6a464adb0691aba5903f43603fbe4ea))
+* Make sure MQTT plugin closes its connections when a node is put into maintenance mode ([`30abba5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/30abba5de11345ac0bced2939b53bb8ce5546cc8))
+* Unify Ranch ref construction for all listeners ([`d499c5b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d499c5bf934290c50c37251cc3bbdbaa401e2768))
 * Update erlang.mk ([`4c7cedd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4c7cedd8c9fa1435ab69f8cf594c5e35c266f9f7))
 * Closes #233 ([`fead36c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fead36c11cedc9e61ee5c91d55f4ab87106ee659))
 * Switch to classic OTP supervisor for two modules ([`c6d1f7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c6d1f7a0b74b968e5423588669cae72ce0527392))
@@ -4855,6 +5409,12 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`025203d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/025203db3c06e5011f47ae40e487ea2237d5cc44))
+* Update rabbitmq-components.mk ([`ee5b258`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ee5b258ea1579d299fc4e06bbb6ce2fac2f25184))
+* Update rabbitmq-components.mk ([`9759554`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/975955472b208938a71f8fb42c590ad27b24bd76))
+* Revert drop of Exhibit B on MPL 2.0 ([`a26eb9c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a26eb9c5601671eac9370e2fa784d27e375a9d6a))
+* Update LICENSE ([`196f213`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/196f213557b964f9f943eb3bcf7c683e075b3645))
+* Switch to MPL2 ([`4f7d918`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/4f7d918c6d466762cf65e68d81765da6d3025ab6))
 * Update erlang.mk ([`444b77a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/444b77afa967f52e13ed5a7b4ddd3e87823a2806))
 * Update rabbitmq-components.mk ([`b6e46f9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b6e46f9c33e5acae20b3d855f7df97c5b9217ec5))
 * Update copyright (year 2020) ([`ad3063d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ad3063dbf62e3db4429813578d9c14146bfed09e))
@@ -4920,6 +5480,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`f78bd69`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f78bd693ddeb897f3e217f024c03ba71e934f84b))
+* Update rabbitmq-components.mk ([`79d7b86`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/79d7b8694e802dbeb2d258f2602f83a02677ca4f))
+* Update rabbitmq-components.mk ([`df88336`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/df883360ed0a53995435a412a7c0afb9935e7966))
+* Revert drop of Exhibit B on MPL 2.0 ([`4c4ff35`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4c4ff35e220776323419440e9afb16cafafc547c))
+* Update LICENSE ([`f50ce78`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f50ce784cf20d7f644ac1b2097ceb853be14320f))
+* Switch to MPL2 ([`63aa157`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/63aa157febc7a8ddaca7d6975611ce71aceb048e))
 * Update erlang.mk ([`f1486cf`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f1486cf233b6a4ba54872730018ad0cd2624f1b9))
 * Update rabbitmq-components.mk ([`2f48f90`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2f48f90e87b6acfcde53723c4faf1cb8385f83ea))
 * Update copyright (year 2020) ([`56027c1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/56027c12125f5bfa0d3a12b7c27fefd76c52f674))
@@ -4989,6 +5555,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`e41a8c9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e41a8c99b68ee7779346b6c3f1247470197743b1))
+* Update rabbitmq-components.mk ([`ec9be0b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ec9be0b133f62f26e0a400b0ba0e1879a5a61453))
+* Update rabbitmq-components.mk ([`ed989c2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ed989c2186d0ce178d09f0935384bfeb8e740f8c))
+* Revert drop of Exhibit B on MPL 2.0 ([`0c4fa7a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0c4fa7afd2565b79507caa4955e6b6bc7918ddee))
+* Update LICENSE ([`a61fdd6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a61fdd68f294c179ba7368b49491c95fa582ff8e))
+* Switch to MPL2 ([`d77d731`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d77d731296aee58dae102537aab8b2747499af20))
 * Update erlang.mk ([`1064e51`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1064e5131879bd8eaf52c8b940fff13fadffe0ef))
 * Update rabbitmq-components.mk ([`69b7c7d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/69b7c7d147e1753dc68e4d8b191fd6d2c29bd9b3))
 * Update copyright (year 2020) ([`15d147f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/15d147f0bf2ce0554c22aae0f323289b92d18ba5))
@@ -5059,6 +5631,14 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`379256d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/379256d3f9f444bbf0517ae653adf299ac1f9e74))
+* Update rabbitmq-components.mk ([`627d7a5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/627d7a5311580d37b1b3d6adf9086d60359e3685))
+* Revert drop of Exhibit B on MPL 2.0 ([`3226df6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3226df60cce91a4dcb4ec0f76cd34a3bf244a830))
+* Update LICENSE ([`d5a508f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d5a508ff4e99a4b2fd3d54c72a0d96ac7eb46108))
+* Update MPL2 license file, drop Exhibit B ([`4551f64`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4551f64dfc0204faad6623babc59d309d1a8eced))
+* Add a missing license file ([`9a58fc2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9a58fc2bd7465d090135224a3abe343e336489b4))
+* Switch to MPL2 ([`7a0e177`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7a0e177ab30b213d0a3ca379d9b48b4527a47d44))
+* Log unexpected result from check_vhost_access ([`9133003`](https://github.com/rabbitmq/rabbitmq-shovel/commit/913300330d3674b4d2c2c47f9eb14b64db30a195))
 * Update erlang.mk ([`c43a721`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c43a721c8f5633aae2422dcfad901bfbe60bfb5f))
 * Bump Recon to 2.5.1 ([`390b905`](https://github.com/rabbitmq/rabbitmq-shovel/commit/390b905610b7cd7e5272c84091529a351fbb1b20))
 * Fall back to delete-after where src-delete-after is used in a few more places ([`464a366`](https://github.com/rabbitmq/rabbitmq-shovel/commit/464a366ea43f933fb6220b2e6bd96963ca4818a7))
@@ -5172,6 +5752,15 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`df37306`](https://github.com/rabbitmq/rabbitmq-stomp/commit/df3730625b2eef154c67e747d0e5628482821ab3))
+* Update rabbitmq-components.mk ([`739a93d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/739a93d28249ba94ed9eec2700f06e973bda3c91))
+* Revert drop of Exhibit B on MPL 2.0 ([`c785222`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c78522221746eae540fd086e5c49b76992d364df))
+* Update LICENSE ([`1860993`](https://github.com/rabbitmq/rabbitmq-stomp/commit/18609937b3367ec7637bc28068a03b16f93d656c))
+* Update MPL2 license file, drop Exhibit B ([`a674ba9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a674ba99d9bd2063b53107c5a68b5b7227fc12b8))
+* Switch to MPL2 ([`4c9b771`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4c9b771e5b073cb02622c3707285483f0e62a945))
+* Extract rabbit_networking:stop_ranch_listener_of_protocol/1 ([`47295ee`](https://github.com/rabbitmq/rabbitmq-stomp/commit/47295ee48b52359a36fb3e7635704dd555acb55b))
+* Make sure STOMP plugin closes its connections when a node is put into maintenance mode ([`7ae96b0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7ae96b056da92d9fc8e470bef3aea52181c19211))
+* Unify Ranch ref construction for all listeners ([`b8027e8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b8027e85783b703f83d45b507ed8a4d857f0a36a))
 * Update erlang.mk ([`3bf6561`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3bf6561baa0db2b309a23a9ddaafe36bb33b5d45))
 * Use a supervisor flag map here ([`a062c8a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a062c8a209b019eefc0874d7865bb81abcb11b8b))
 * Bump Recon to 2.5.1 ([`ac701ae`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ac701aeeefb15e0ad7ca82cf2a8734b854f8f2c6))
@@ -5281,6 +5870,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`d25388b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d25388bf300dc04f31e9db60de5f4e6ae6673a6b))
+* Update rabbitmq-components.mk ([`c77bda0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c77bda0ca63553202ad3d1191c7e648478c4ad2a))
+* Update rabbitmq-components.mk ([`b781c69`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b781c69cccc51ed910fc5e9ff3ecc2a84a6b11c4))
+* Revert drop of Exhibit B on MPL 2.0 ([`701528d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/701528d521c59c6410d8743825e75ab6a3af6715))
+* Update MPL2 license file, drop Exhibit B ([`b6ff483`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b6ff483bcbb97be12a9441aa922e411aa5ab0386))
+* Switch to MPL2 ([`69215f1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/69215f171597968b0af382b2c4b71c4aa5208872))
 * Update erlang.mk ([`d10cb55`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d10cb55b0284afe663cc9ef9d590c0bf7754563c))
 * Bump Recon to 2.5.1 ([`2e89d61`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2e89d6106f78d82fa4fd0a753a80f37bd62ac911))
 * Reduce log level when refreshing certificates ([`f136627`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f136627c3bab50232e285630d7d5b3199f571c27))
@@ -5369,6 +5964,15 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`a78d3cc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a78d3cc6ee4d294bfbce90e64177d7421db46930))
+* Update rabbitmq-components.mk ([`e77f5a2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e77f5a257ad00ec9bfab8a026cb8d1e5294f833e))
+* Update rabbitmq-components.mk ([`4bf0141`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4bf0141ea242adf2ddb4b52ec463128a5bf7bd9c))
+* Revert drop of Exhibit B on MPL 2.0 ([`9f10b96`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9f10b96b5d520189a1f5f4ea18e070cd879e3b42))
+* Update MPL2 license file, drop Exhibit B ([`09d09cc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/09d09cc8c87d30ccd035f0cb7eaeb6929b53f76d))
+* Switch to MPL2 ([`c7a3199`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c7a3199197959d35adc09dfa0cc74e7ee32f60a2))
+* Remove an unused import, spotted by @essen ([`1208aad`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1208aad6373a13b67024a89f6967334a11bb9ee9))
+* Unify Ranch ref construction for all listeners ([`47d7a29`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/47d7a29334eab4385a05011fd28c2a665b207719))
+* Use the same Ranch listener ID pattern as in the core ([`06466c8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/06466c8b369064beade2ebc3641209bc3560a901))
 * Update erlang.mk ([`767872c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/767872ce1ba4b3d39f0c3386e2b2c4772bb9eef1))
 * Update rabbitmq-components.mk ([`d651401`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d65140153856d636e50b7bd90041f1522ed4e69c))
 * Update copyright (year 2020) ([`ba4c042`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ba4c042d5f5a037514acbe0141f3f66c4b9357dd))
@@ -5448,6 +6052,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`213448b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/213448b6cf178c153ff5baba90df140bd1711a69))
+* Update rabbitmq-components.mk ([`1115700`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/111570068daad6796e79d9ff7643783945124be1))
+* Update rabbitmq-components.mk ([`db41fe3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/db41fe3ede834706e6c752da44e7f2e1e7312e86))
+* Revert drop of Exhibit B on MPL 2.0 ([`bb42b42`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bb42b423a5e04f14b8c2f23246b6c5e9cad8b764))
+* Update LICENSE ([`f4a29d8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f4a29d86dca4a2cfd9de642b2b13b8084489e748))
+* Update MPL2 license file, drop Exhibit B ([`b2fce86`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b2fce8675fbec59f775f2273210ecc81afa71c80))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`23c229c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/23c229c9560e7375e5ffeb975ea36a4a140c653b))
 * Update erlang.mk ([`1a1cd9a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1a1cd9aadf6d6cb731d7b1eee3715423363ddade))
 * Avoid using erlang:get_stacktrace/0 ([`359e174`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/359e174e2750a773134c7d38e9676f9a9af7eb54))
 * Bump Recon to 2.5.1 ([`9b0d435`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b0d435472a475189a646f6a50897e1e9218a10e))
@@ -5568,6 +6179,20 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* MPL 2 license update for bin/rabbitmqadmin ([`2b3bdc85`](https://github.com/rabbitmq/rabbitmq-management/commit/2b3bdc85d5896a648d6e3774a0431672f3d976e0))
+* Update erlang.mk ([`895b8524`](https://github.com/rabbitmq/rabbitmq-management/commit/895b85247ba58b1a676eb45270c24c89bcf1081b))
+* Update rabbitmq-components.mk ([`8931b3e2`](https://github.com/rabbitmq/rabbitmq-management/commit/8931b3e2dba82b7fc62636918f96892caca37370))
+* Update rabbitmq-components.mk ([`c0e57a65`](https://github.com/rabbitmq/rabbitmq-management/commit/c0e57a65c277d0760366fd3bc12bacdb4fba3955))
+* Revert drop of Exhibit B on MPL 2.0 ([`18bf2970`](https://github.com/rabbitmq/rabbitmq-management/commit/18bf297008266c61886daef4e129b13b6677b516))
+* prevent sending authorization: null header ([`2f8d5923`](https://github.com/rabbitmq/rabbitmq-management/commit/2f8d5923015720156eb6d7fd1b2ca717220732cc))
+* Update LICENSE ([`699f6d5d`](https://github.com/rabbitmq/rabbitmq-management/commit/699f6d5d70ab884c64270e27cb2295139ae77ce5))
+* Update MPL2 license file, drop Exhibit B ([`44f33e0b`](https://github.com/rabbitmq/rabbitmq-management/commit/44f33e0bfd101327ac18735ecc9383ad2768c4ca))
+* Drive by: make connection bandwidth rates easier to read ([`248ca821`](https://github.com/rabbitmq/rabbitmq-management/commit/248ca821fd79f948fe75937e9310481e856f38b7))
+* Debug log vhost access check result ([`25bf7a7f`](https://github.com/rabbitmq/rabbitmq-management/commit/25bf7a7f92f00aa63965804cee21bd498044917f))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`5178fbe7`](https://github.com/rabbitmq/rabbitmq-management/commit/5178fbe79e359ce3b6d181787c8d047c86dcd6b4))
+* Debug log vhost access check result ([`6bcc7550`](https://github.com/rabbitmq/rabbitmq-management/commit/6bcc75505e992c961edb3b80ab856aa9286cf203))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`b5588c83`](https://github.com/rabbitmq/rabbitmq-management/commit/b5588c835e744da50d46451edf19ef4b39d940cf))
+* Changed bytes converter ([`961de914`](https://github.com/rabbitmq/rabbitmq-management/commit/961de9145794c22398bbf169455c709b89afbc8f))
 * Update erlang.mk ([`c99122c4`](https://github.com/rabbitmq/rabbitmq-management/commit/c99122c411c71a4a309a6b737914efec78637050))
 * Change copyright holder from Pivotal to VMware ([`a1671580`](https://github.com/rabbitmq/rabbitmq-management/commit/a167158066c2d3ad4ec969b681dfcd0cf136116d))
 * Make it possible to configure db cache multiplier via rabbitmq.conf ([`c3134fbd`](https://github.com/rabbitmq/rabbitmq-management/commit/c3134fbd0a6d6885f482e0cc0fcb60077cacbe65))
@@ -5997,6 +6622,15 @@ Commits since `v3.7.4`:
 
 Commits since `168734745`:
 
+* Update erlang.mk ([`e46cc22`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e46cc223f29df960ca8eade9a713f58e82762c6b))
+* Update rabbitmq-components.mk ([`02fb068`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/02fb06844ba5902a7777c566ab2ab1a481ebe69f))
+* Update rabbitmq-components.mk ([`9a701be`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a701bec367cf58c949b818e2a5d6721409cf803))
+* Revert drop of Exhibit B on MPL 2.0 ([`14b0c45`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/14b0c45a34a252875868d7f5b22909c24da4c0da))
+* Update LICENSE ([`a598bcb`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a598bcb34c5c426313702b68f7e4ab6459bff9cb))
+* Fix Erlang cookie when running with Docker Compose on Windows ([`7b5a876`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7b5a8760871da33f53883bec0ab2cae6f409be0d))
+* Switch to MPL2 ([`9a4b26e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9a4b26eb3d506544c7c8ca499da563d97f416cd6))
+* Mount .erlang.cookie file ([`c4b04ea`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c4b04ea9bae877ff7d22a7085475965016933d91))
+* Add GitHub templates ([`2bf26ba`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2bf26ba30a21a9960146aff5d5fecf42a83896eb))
 * Add erlang_vm_dist_node_queue_size_bytes to metrics.md ([`f43bedd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f43beddc6805c12d1a162ba805278b65ee768d38))
 * Fix metric name & description in zdbbl graph, Erlang Distribution ([`55562bf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/55562bf681ec48095b1fcb7b323c5687758fc860))
 * Fix specific_erlang_metrics_present_test ([`92c44e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/92c44e6ac1d9a945e666f44261d2eeec4df3dae9))
@@ -6110,6 +6744,11 @@ Commits since `168734745`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`e1c1266`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e1c12661cd176e346c0102de58de82682c84554e))
+* Update rabbitmq-components.mk ([`cea06c2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cea06c2a17900f81131bfa3cadabc5d773b58dfc))
+* Update rabbitmq-components.mk ([`347bbb0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/347bbb0e4205e9c15e4184bffa7086f7a86b25e6))
+* Update LICENSE ([`e4ddb3d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e4ddb3d4ff8230ea52db6c1dcda3b60c43a3dd7c))
+* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`f600a50`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f600a509fbf328a960a95411bcbdfaa2a8f3f7ad))
 * Update erlang.mk ([`2fcaed4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2fcaed48eb9a6210511df8c39387d0b6559dd55e))
 * Update rabbitmq-components.mk ([`56ed805`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/56ed805b42b61e9cb2b0b4def0b65a36ceffe2c1))
 * Update copyright (year 2020) ([`1d2757d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1d2757de1ee891a831ee4b3ece0a960fe8e2a7d6))
@@ -6184,6 +6823,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`33dcbb0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/33dcbb0eb4015791f48bc3d5146ea0bf53d1d9b3))
+* Update rabbitmq-components.mk ([`171bf5a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/171bf5ae5032beb4f6df27d75c03704186fd38f6))
+* Revert drop of Exhibit B on MPL 2.0 ([`269666a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/269666aeeb5487b625cb3a61b3cc686f2cd40c5b))
+* Update LICENSE ([`b7dbbc9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b7dbbc938af7711eb813dae62eb4d3e8c40e2279))
+* Update MPL2 license file, drop Exhibit B ([`442fa8f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/442fa8f44bfa3af07c4153c1b46769642fcf88f7))
+* Switch to MPL2 ([`a078e4a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a078e4a4af094a8aa6dafa1c9477fa7884cf149a))
 * Update erlang.mk ([`96a28d0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/96a28d0eb571bd2e5160189879d2f99305d7c7cc))
 * Bump Recon to 2.5.1 ([`f6d7f7d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6d7f7dbe8b9cdb9974023090901fc7d6e712925))
 * Add warning popup for shovel restart ([`9f34fac`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9f34facc3262a627b8def8b2b4ac9029df7ff25d))
@@ -6267,6 +6912,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`f448513`](https://github.com/rabbitmq/rabbitmq-top/commit/f44851331a214526637af09359dd2fe6e42eca54))
+* Update rabbitmq-components.mk ([`9ce3c82`](https://github.com/rabbitmq/rabbitmq-top/commit/9ce3c82b022e9e8760e322b9d8bafcad392bea90))
+* Update rabbitmq-components.mk ([`ee9420f`](https://github.com/rabbitmq/rabbitmq-top/commit/ee9420f24b754c86bccd4e6dfde2fc86f45a9bbb))
+* Revert drop of Exhibit B on MPL 2.0 ([`bdcef13`](https://github.com/rabbitmq/rabbitmq-top/commit/bdcef130c334af709cd0ae45e26b1f5c736afb37))
+* Cosmetics ([`8687bc3`](https://github.com/rabbitmq/rabbitmq-top/commit/8687bc32d2ecff43c75def344d898a0b1b76e450))
+* Add some missing license headers ([`e481418`](https://github.com/rabbitmq/rabbitmq-top/commit/e481418b339b1547ad8ee126c12f9b8c4a280d0d))
+* Switch to MPL2 ([`ee9400d`](https://github.com/rabbitmq/rabbitmq-top/commit/ee9400d8169c273255a14d2e8c2f6ff82a0719d0))
 * Update erlang.mk ([`bd5c23f`](https://github.com/rabbitmq/rabbitmq-top/commit/bd5c23f845d9ccedbc26bf22e0819717793a4fa8))
 * Update rabbitmq-components.mk ([`de69737`](https://github.com/rabbitmq/rabbitmq-top/commit/de6973789e0ba6865c6c4a5add0821788c9d36bf))
 * Update copyright (year 2020) ([`594a698`](https://github.com/rabbitmq/rabbitmq-top/commit/594a6981196d6e7c2a124fa75c2c8d9d182eb637))
@@ -6344,6 +6996,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`367ca1f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/367ca1f4feb92e8f838dd31b5f93b809562b590f))
+* Update rabbitmq-components.mk ([`09d7e6f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/09d7e6f4d10b7be4d397bd9021293d4633818892))
+* Update rabbitmq-components.mk ([`a245945`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a24594534ed889889f36912c6e6d39aa57358f7a))
+* Revert drop of Exhibit B on MPL 2.0 ([`e7e64fa`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e7e64fa7579237801cf245be5aaa394042114e1a))
+* Switch to MPL2 ([`94bc0a8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/94bc0a89be080a61ef5b46e81ddd46cfdf7dd59a))
 * Update erlang.mk ([`8983806`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8983806d3e9ac9cc013dec67ab2b7134f6d3e98f))
 * Update rabbitmq-components.mk ([`632a728`](https://github.com/rabbitmq/rabbitmq-tracing/commit/632a72898993a8d4b6ad98e68a9e57a383607e3b))
 * Update copyright (year 2020) ([`ab680cf`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ab680cf5cab20326ec4e18709d93d1f770adceb4))
@@ -6421,6 +7078,16 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`0dc3151`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0dc3151199e9b835013a4f1c51361e7cc623f152))
+* Update rabbitmq-components.mk ([`a9dddb2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a9dddb2f1bac12e3c153272d7e71c03ef3122d90))
+* Update rabbitmq-components.mk ([`b50a34f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b50a34fa90183a69b104df2e35f9599abd292c8a))
+* Revert drop of Exhibit B on MPL 2.0 ([`c4c544b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c4c544b201a1c2fced6fa16b93b7a34a60b7145a))
+* Update MPL2 license file, drop Exhibit B ([`611f048`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/611f048d411bb118af6f098dd74696e8c7021810))
+* Cosmetics ([`bb665c5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bb665c5bcf9a45401bfc2050a9e3cb2b83d83f46))
+* Switch to MPL2 ([`194acfe`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/194acfe915ef243070436f798cb5e7b4618f09c4))
+* Extract rabbit_networking:stop_ranch_listener_of_protocol/1 ([`15b2ceb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/15b2cebc3565e1dceffafbd7ddf50da194bd992a))
+* Close Web MQTT client connections when the node enters maintenance mode ([`77dcc66`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/77dcc66520e1334a595cb46a4d3b243da993f13c))
+* Unify Ranch ref construction for all listeners ([`d241be7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d241be71bee73b064b37ea0cb4fb13909b64e463))
 * Update erlang.mk ([`26f094a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/26f094a88b01912bafa2d581453cfa52b3b0f590))
 * Stop on errors ([`dd69a6b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dd69a6bed107e6aaff7521a53f861beef9920487))
 * Bump Recon to 2.5.1 ([`2e62823`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2e62823ebad1e3820e6c542f91f32cba9ebb47bd))
@@ -6529,6 +7196,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`2c67cb1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2c67cb10d06af1afc567d5f1573e0c9df33c3061))
+* Update rabbitmq-components.mk ([`4129b5f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4129b5f5569adf4dda221081bb42923522211e78))
+* Update rabbitmq-components.mk ([`4a8f57a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4a8f57a26b2f0c6f96e44137286693a7c8201196))
+* Revert drop of Exhibit B on MPL 2.0 ([`523eece`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/523eece5eea96e393807b421e45e45afad5f01fe))
+* Switch to MPL2 ([`37cba53`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/37cba539e5eb9e573fcdef1288e6f0d3fd07a3f3))
 * Update erlang.mk ([`0474121`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/047412198e61de04e17e0956f66c1d370f4dfe4f))
 * Update rabbitmq-components.mk ([`68b6d2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/68b6d2c70c43322a3ba277c23021d04f1a3d06fb))
 * Update copyright (year 2020) ([`cb59131`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cb59131d128989f0196c332f2e92ebeecca664e7))
@@ -6589,6 +7261,15 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`fdd6ed6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fdd6ed6fae790db222cb639d2a5050698368b31c))
+* Update rabbitmq-components.mk ([`6be56fc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6be56fc679f6ddce5d4f00477e9305c11282187d))
+* Update rabbitmq-components.mk ([`fbf2fcd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fbf2fcd483134677f2136cad19ae6e5f657a09ba))
+* Revert drop of Exhibit B on MPL 2.0 ([`1fb2eb6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1fb2eb635229fef42a603f414eed6d4712297249))
+* Update MPL2 license file, drop Exhibit B ([`cf1e9e5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cf1e9e5f5faf35750265ed1b80a29b06f9c20c36))
+* Switch to MPL2 ([`2d1ae40`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2d1ae40fd81df0362478d3d1fdbe7f46d8152cac))
+* Extract rabbit_networking:stop_ranch_listener_of_protocol/1 ([`0f17e5c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0f17e5cdf34efeb37a2418361b04a45df51439c1))
+* Close Web STOMP client connections when the node enters maintenance mode ([`e4b6210`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e4b62101faa4672f45c9cb1b2eba280dbb2d118c))
+* Unify Ranch ref construction for all listeners ([`b9114e0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b9114e05573234e4cc40b21620c42c1460dcc9b0))
 * Update erlang.mk ([`892dd19`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/892dd1955d48ec8258018baeed26ace6696cfdcd))
 * Ensure that framing error is logged ([`5320c8f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5320c8f783b24e4ed64c6a0b1954a1c712cb31b7))
 * Use the new-style return value. ([`66d8c36`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/66d8c36ea43fa4dbfeb6b4f24eddacf298ea0733))
@@ -6697,6 +7378,11 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`fed696a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fed696a5e0476a35718283efbc91e6a624e2be70))
+* Update rabbitmq-components.mk ([`341db92`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/341db928fc06369c9942ead11e853b6860efdc7a))
+* Update rabbitmq-components.mk ([`cde0807`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cde08078a47ba5c4fb6fc6f8367dcfea8aad5a85))
+* Revert drop of Exhibit B on MPL 2.0 ([`298dddb`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/298dddb62767e4c3f773fd4160eadae714eca191))
+* Switch to MPL2 ([`e0d466b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e0d466bffba976f8c8ff9b402c3727bcc9827564))
 * Update erlang.mk ([`ea8dd15`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ea8dd15df8be08d454526d02582fa4bed8832538))
 * Update rabbitmq-components.mk ([`13ff9f8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/13ff9f85fdfedf915faf4055d2a2277a59ca541b))
 * Update copyright (year 2020) ([`f9feabb`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f9feabb58f7da25c7d9f8f0aa75d3f79f2b75da5))
@@ -6757,6 +7443,9 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`ae17af6`](https://github.com/rabbitmq/rabbitmq-aws/commit/ae17af6a5d3019193a296df898a9e6d8c79bcc87))
+* Update rabbitmq-components.mk ([`08a7589`](https://github.com/rabbitmq/rabbitmq-aws/commit/08a75894d43b7d4fd5ac1a4057aba6feed8d25f9))
+* Update rabbitmq-components.mk ([`c3118bb`](https://github.com/rabbitmq/rabbitmq-aws/commit/c3118bb5231049b25f57de5de930c2fb83e0a7f7))
 * Update erlang.mk ([`210525a`](https://github.com/rabbitmq/rabbitmq-aws/commit/210525a00e1c4ff3d6aff4f14dc2bad0ee018160))
 * Update rabbitmq-components.mk ([`202b89b`](https://github.com/rabbitmq/rabbitmq-aws/commit/202b89b50530fcc6edc4f9157128228d0fcae7e4))
 * Update copyright (year 2020) ([`59fcccf`](https://github.com/rabbitmq/rabbitmq-aws/commit/59fcccf2b725ab94d162e9d9e8cebd0a6a8fbf83))
@@ -6839,6 +7528,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`0b7d7dd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0b7d7ddbbb39ffe9ee8af705194cdc74130c6fd7))
+* Update rabbitmq-components.mk ([`a23cd02`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a23cd022b482c09c2d977396e55af0c4d774193e))
+* Update rabbitmq-components.mk ([`64a7de4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/64a7de48b5b9e2ad10d9bf6924346b5a7402ff6b))
+* Revert drop of Exhibit B on MPL 2.0 ([`6e717ae`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6e717ae9a182bcb218c4b9ddb1be05e52d65bee7))
+* Update LICENSE ([`01acfdb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/01acfdb4279cd01fd29a46dad4df094c7c8f6192))
+* Update MPL2 license file, drop Exhibit B ([`f960261`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f96026103b8799b3475d4e626e25e4b6a8de951c))
+* Switch to MPL2 ([`32dc9a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/32dc9a7174b6fae9faaeddd35625fa70f77b8d83))
 * Update erlang.mk ([`fdc9e85`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fdc9e85fa7e67259a7b1404fd4f631dc900a8cf1))
 * Bump Recon to 2.5.1 ([`a4d4741`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a4d4741da033a91d2b73e7b01a432642cae37d49))
 * Squash a compiler warning ([`a9f380c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a9f380c0af5cda4b44f0f5ef056b793b6cf770d3))
@@ -6923,6 +7619,15 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* integration_SUITE: Bump timetrap to one hour ([`7313b75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7313b75f604516589457fb8a7ae2f68510a2c5f4))
+* Update erlang.mk ([`cd7e72b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cd7e72b49ec0c2115a8ce514adca07fcbff50ae2))
+* Update rabbitmq-components.mk ([`545b1a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/545b1a936e9e5ceef6ba4f6d3d6e69a465b9ad3b))
+* Update rabbitmq-components.mk ([`76f0b6c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/76f0b6c16cdcc651d56b7b5f54339ba0a91f3902))
+* Revert drop of Exhibit B on MPL 2.0 ([`20ec9c1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/20ec9c1d1ea8fb55af6280b17d861414abcb11ae))
+* Update LICENSE ([`c4401d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c4401d166b9e937ea1b3b100e44a29749c2d3782))
+* Update MPL2 license file, drop Exhibit B ([`551a013`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/551a0130386771001798d4b95271ec0a12274bcc))
+* Correct LICENSE file post the MPL2 transition ([`65f824e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/65f824efe9bd0cd3b55200cd86e81f362daeaeb0))
+* Switch to MPL2 ([`1f26074`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1f26074444137770958d37be5b41196f4a90b161))
 * Update erlang.mk ([`db1f4c2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/db1f4c278376fc4e8c0617d964b24215c270c73f))
 * Bump Recon to 2.5.1 ([`7d3e801`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7d3e8017c029356a6f9a5c0ec7bb18fd68562076))
 * Test cases for short peer discovery mechanism alias ([`c70bd0a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c70bd0ad1591685ef2575fc03db5d471c6dfafaf))
@@ -7012,6 +7717,15 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* A typo ([`71d5cbc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/71d5cbced3628bd8abb204b6bc853bc615be7203))
+* READMEs: link to the now open source Cluster Operator for Kubernetes ([`e7111ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e7111ec6354267850a5ce953ef0c9e027f8a2da4))
+* Update erlang.mk ([`359bad2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/359bad267797478385c93a2ce7c78514f24ee6bd))
+* Update rabbitmq-components.mk ([`0d77ee6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0d77ee62f6c2cd967fe27cd2a7c796ba15852c9c))
+* Update rabbitmq-components.mk ([`e42543b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e42543bf4ab42325a3a8379c676e3a6731e8fd60))
+* Revert drop of Exhibit B on MPL 2.0 ([`51fdce2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/51fdce267bd33c35638f099508041956fa39d9d8))
+* Update LICENSE ([`c641439`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c641439ca24f49526d91398b560e904ff642d9db))
+* Update MPL2 license file, drop Exhibit B ([`da08aad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/da08aadb215b50f64e4f79d7413a636a1a4d57f9))
+* Switch to MPL2 ([`e76d73c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e76d73c2e2f7052ff9c125677bf877f7c260d936))
 * Update erlang.mk ([`fd3205f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fd3205fea71e42f0560c4d2a3082113f16c1a00e))
 * Bump Recon to 2.5.1 ([`7045794`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7045794c9097da5fb95dab09c5434d91bf479da6))
 * Test cases for short peer discovery mechanism alias ([`2c12482`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2c124821f689b6e82c2ae74b2ce2ff8a598c6fa9))
@@ -7162,6 +7876,13 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`8d109b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8d109b94c96b1d9a82af5fd54ae1914b068109c9))
+* Update rabbitmq-components.mk ([`b467224`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b467224a3aa52e9e7c68a391d85410b694b3aeaf))
+* Update rabbitmq-components.mk ([`67fbe47`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/67fbe4710dd7d645ba4e713a24ae1cf303876818))
+* Revert drop of Exhibit B on MPL 2.0 ([`90a375f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/90a375fab864a98e1d916d923f733c3228ca3ba4))
+* Update LICENSE ([`7da8566`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7da856627d1908f16c7f45b9620069c65d1058d0))
+* Update MPL2 license file, drop Exhibit B ([`f55b052`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f55b052fa04e06b08d25ea072769c5447bef7db1))
+* Switch to MPL2 ([`3e8770d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3e8770d0e90a1f30c2540f45daecd0561cb6df39))
 * Update erlang.mk ([`57106b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/57106b65be1e9831cbf89474d1e7554f83a21f08))
 * Bump Recon to 2.5.1 ([`0905708`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/090570875da77391ade11543b8ec7c1459c68f3d))
 * Test cases for short peer discovery mechanism alias ([`7757cdd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7757cdd0192a16bef716d9d7d8a7d03a7aa192da))
@@ -7263,6 +7984,14 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`f954766`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f9547665e04bf969c2a931459cb1f27e5ab18361))
+* Update rabbitmq-components.mk ([`03da862`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/03da862ec9e21644cc4b79bb8d00f435dc739bd1))
+* Update rabbitmq-components.mk ([`cf339f8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cf339f8d83ca7541be123e2ca95b4257dec53bb8))
+* Revert drop of Exhibit B on MPL 2.0 ([`0a302f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0a302f0ac61d3701c0d335bb2f0155f45ae19a8d))
+* Update LICENSE ([`99e2d80`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/99e2d80481f5308f713a2aa7e2cba10025e6d186))
+* Update MPL2 license file, drop Exhibit B ([`c69c44b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c69c44be9f1f96c0300f37d98c53dee83fec8045))
+* Add license files to repo root ([`bf7340e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bf7340ef4671e41d09e594d8e6b3e316138fde34))
+* Switch to MPL2 ([`2cd9624`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2cd9624facea011ab719be1e7833191e2887bcb7))
 * Update erlang.mk ([`504ddea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/504ddea27e1d3a82e3d51a7c453fc8546673ff6a))
 * Bump Recon to 2.5.1 ([`fb6c8b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fb6c8b93197e473683723bb16ddc01a4daf09ca3))
 * Test cases for short peer discovery mechanism alias ([`072f1da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/072f1da71f251d44cfb52f25ba8d84b708b58594))
@@ -7399,6 +8128,12 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update erlang.mk ([`098a06a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/098a06a1fd6bdeaa866c51ca571e11779fb67885))
+* Update rabbitmq-components.mk ([`9e1858e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e1858e57c550a177fd0b8af774dbf8ab9be721c))
+* Update rabbitmq-components.mk ([`1dc42a1`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1dc42a13662237c0d8521af5be086f60e9650cac))
+* Revert drop of Exhibit B on MPL 2.0 ([`e035acd`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e035acdfa7cd5a0591cb38adabea6a2395c2dd7d))
+* Include full MPL 2.0 text into debian/copyright ([`c7ac344`](https://github.com/rabbitmq/rabbitmq-server-release/commit/c7ac34474778a1f63428f099c27ce37e283586d8))
+* Switch to MPL 2.0 ([`858ef57`](https://github.com/rabbitmq/rabbitmq-server-release/commit/858ef574c008e1b372829144fee5e26ee691a0d2))
 * Update erlang.mk ([`92e0902`](https://github.com/rabbitmq/rabbitmq-server-release/commit/92e09023fea397ccf63fa45f4e52dc839c05678d))
 * Sync rabbitmq-components.mk ([`d8b5ced`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d8b5cedbc7d8848a7e02eef11a6cc6384718322f))
 * scripts/rabbitmq-script-wrapper: Don't mess with console redirection ([`9022b9c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9022b9ce0c77006324620893f1b1a5defb48b9c7))
