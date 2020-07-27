@@ -511,6 +511,7 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* integration_SUITE: Bump timetrap to one hour ([`f7c8a86`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f7c8a86d17769963bb00f2d2fb0b7aa1d4a7d6eb))
 * Update erlang.mk ([`9bfad88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9bfad88e2527616340cc5991c42d924785a9c686))
 * Update rabbitmq-components.mk ([`18c75d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/18c75d42add9a9c6eb74b69ed12ff5d3906dd91c))
 * Revert drop of Exhibit B on MPL 2.0 ([`6ee51d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6ee51d205de33735038bb5655a8269e670a8f892))
@@ -1088,6 +1089,7 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* integration_SUITE: Bump timetrap to one hour ([`f7c8a86`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f7c8a86d17769963bb00f2d2fb0b7aa1d4a7d6eb))
 * Update erlang.mk ([`9bfad88`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9bfad88e2527616340cc5991c42d924785a9c686))
 * Update rabbitmq-components.mk ([`18c75d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/18c75d42add9a9c6eb74b69ed12ff5d3906dd91c))
 * Revert drop of Exhibit B on MPL 2.0 ([`6ee51d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6ee51d205de33735038bb5655a8269e670a8f892))
