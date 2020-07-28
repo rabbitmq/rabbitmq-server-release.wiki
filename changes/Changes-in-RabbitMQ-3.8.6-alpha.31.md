@@ -565,6 +565,12 @@ Commits since `v3.8.5`:
 * Switch to Mozilla Public License 2.0 (MPL 2.0) ([`c53bde0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c53bde0b7296de6704a48ec2fb00681c210e8aec))
 * Update copyright (year 2020) ([`1775e08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1775e08d5f52cbe5efef57b0a0144c5ec58c20d3))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.6-beta.1`:
+
+* Add package changelog entries for 3.8.6-rc.1 ([`bc5c689`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bc5c689b79bba233160d732f0b157ee1a6fa8f92))
+
 # Changes since RabbitMQ 3.8.5
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -1136,6 +1142,7 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Add package changelog entries for 3.8.6-rc.1 ([`bc5c689`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bc5c689b79bba233160d732f0b157ee1a6fa8f92))
 * Add package changelog entries for 3.8.6-beta.1 ([`85a8000`](https://github.com/rabbitmq/rabbitmq-server-release/commit/85a8000b17f1496852e1551889b578f6c5c1f467))
 * Update erlang.mk ([`1459b4c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1459b4cbea7ac0ba636e30322d5b190eb42e9098))
 * Update rabbitmq-components.mk ([`6ec1611`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6ec161116f09e152bd262491d52655d5e90bee76))
