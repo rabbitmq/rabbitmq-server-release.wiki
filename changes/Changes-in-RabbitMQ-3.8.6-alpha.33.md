@@ -4,6 +4,7 @@
 
 Commits since `v3.8.6-rc.1`:
 
+* Bump credentials_obfuscation to 2.1.1 ([`4006d22`](https://github.com/rabbitmq/rabbitmq-common/commit/4006d22c8ac647796dafe9b4d2d57fc4e280aa0e))
 * Bump ra to version 1.1.5 ([`c66cd01`](https://github.com/rabbitmq/rabbitmq-common/commit/c66cd015bcfb85eb3e25d3b7f9d50c2db191ec83))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
@@ -246,6 +247,7 @@ Commits since `v3.8.6-rc.1`:
 
 Commits since `v3.8.5`:
 
+* Bump credentials_obfuscation to 2.1.1 ([`4006d22`](https://github.com/rabbitmq/rabbitmq-common/commit/4006d22c8ac647796dafe9b4d2d57fc4e280aa0e))
 * Bump ra to version 1.1.5 ([`c66cd01`](https://github.com/rabbitmq/rabbitmq-common/commit/c66cd015bcfb85eb3e25d3b7f9d50c2db191ec83))
 * Update erlang.mk ([`4ae7323`](https://github.com/rabbitmq/rabbitmq-common/commit/4ae732310e850712c3d127058b95b921ce7f97db))
 * Bump stdout_formatter to 0.2.4 ([`08c106b`](https://github.com/rabbitmq/rabbitmq-common/commit/08c106bc388a87047cea71cee885f0359cc75317))
