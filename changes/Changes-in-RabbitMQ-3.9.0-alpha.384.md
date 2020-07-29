@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Bump credentials_obfuscation to 2.1.1 ([`cb09bda`](https://github.com/rabbitmq/rabbitmq-common/commit/cb09bdaf1623f717e68afc3ebe42304b12a678cd))
 * GitHub Actions: Default to Erlang 21.3 and 23.0 ([`d64c4a8`](https://github.com/rabbitmq/rabbitmq-common/commit/d64c4a8d85fad65cfb9a7f9794fe356a961c5dd7))
 * Update erlang.mk ([`f8ea8d2`](https://github.com/rabbitmq/rabbitmq-common/commit/f8ea8d27f5168109ab12831d89aca1b2d3aa9800))
 * Bump stdout_formatter to 0.2.4 ([`aafd98f`](https://github.com/rabbitmq/rabbitmq-common/commit/aafd98fa5e9ad3665b3ea59521a74a9826538fa1))
@@ -2242,6 +2243,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Bump credentials_obfuscation to 2.1.1 ([`cb09bda`](https://github.com/rabbitmq/rabbitmq-common/commit/cb09bdaf1623f717e68afc3ebe42304b12a678cd))
 * GitHub Actions: Default to Erlang 21.3 and 23.0 ([`d64c4a8`](https://github.com/rabbitmq/rabbitmq-common/commit/d64c4a8d85fad65cfb9a7f9794fe356a961c5dd7))
 * Update erlang.mk ([`f8ea8d2`](https://github.com/rabbitmq/rabbitmq-common/commit/f8ea8d27f5168109ab12831d89aca1b2d3aa9800))
 * Bump stdout_formatter to 0.2.4 ([`aafd98f`](https://github.com/rabbitmq/rabbitmq-common/commit/aafd98fa5e9ad3665b3ea59521a74a9826538fa1))
