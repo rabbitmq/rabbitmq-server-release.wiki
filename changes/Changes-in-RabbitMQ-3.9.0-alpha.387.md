@@ -158,6 +158,8 @@ Commits since `v3.8.0-rc.1`:
 Commits since `v3.8.0-rc.1`:
 
 * Update rabbitmq-components.mk ([`7fb6f2151`](https://github.com/rabbitmq/rabbitmq-server/commit/7fb6f2151b41d7514ad353851bebcce106fd8429))
+* Fixed typo in doc for list_unresponsive_queues ([`736b5c1b9`](https://github.com/rabbitmq/rabbitmq-server/commit/736b5c1b984b7c26ef62130b1a6db031bf621e16))
+* Fixed typo in doc for list_unresponsive_queues ([`f7d3c4314`](https://github.com/rabbitmq/rabbitmq-server/commit/f7d3c43149e772387ba69549f9a7e0b97d7f03f1))
 * Update rabbitmq-components.mk ([`4d6737e45`](https://github.com/rabbitmq/rabbitmq-server/commit/4d6737e4501cb7a563f4ee4e090e1df580ec101d))
 * GitHub Actions: Switch from Erlang 22.3 to 23.0 ([`30d3ffb89`](https://github.com/rabbitmq/rabbitmq-server/commit/30d3ffb89a5a27982c45da57f961461cd27cf9a6))
 * GitHub Actions: Terminate 30-CT_SUITE.yaml with a newline ([`013248a3c`](https://github.com/rabbitmq/rabbitmq-server/commit/013248a3c02779216b9665317c0d4c580ea02d64))
@@ -2712,6 +2714,8 @@ Commits since `v3.7.4`:
 Commits since `v3.7.4`:
 
 * Update rabbitmq-components.mk ([`7fb6f2151`](https://github.com/rabbitmq/rabbitmq-server/commit/7fb6f2151b41d7514ad353851bebcce106fd8429))
+* Fixed typo in doc for list_unresponsive_queues ([`736b5c1b9`](https://github.com/rabbitmq/rabbitmq-server/commit/736b5c1b984b7c26ef62130b1a6db031bf621e16))
+* Fixed typo in doc for list_unresponsive_queues ([`f7d3c4314`](https://github.com/rabbitmq/rabbitmq-server/commit/f7d3c43149e772387ba69549f9a7e0b97d7f03f1))
 * Update rabbitmq-components.mk ([`4d6737e45`](https://github.com/rabbitmq/rabbitmq-server/commit/4d6737e4501cb7a563f4ee4e090e1df580ec101d))
 * GitHub Actions: Switch from Erlang 22.3 to 23.0 ([`30d3ffb89`](https://github.com/rabbitmq/rabbitmq-server/commit/30d3ffb89a5a27982c45da57f961461cd27cf9a6))
 * GitHub Actions: Terminate 30-CT_SUITE.yaml with a newline ([`013248a3c`](https://github.com/rabbitmq/rabbitmq-server/commit/013248a3c02779216b9665317c0d4c580ea02d64))
