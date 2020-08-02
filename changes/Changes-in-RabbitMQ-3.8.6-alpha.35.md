@@ -145,6 +145,7 @@ Commits since `v3.8.6-rc.2`:
 
 Commits since `v3.8.6-rc.2`:
 
+* Wording changes to follow-up with #834 ([`8218e8e0`](https://github.com/rabbitmq/rabbitmq-management/commit/8218e8e08bc7abc145794a070f12c43270714aa1))
 * Update rabbitmq-components.mk ([`2bce2cb1`](https://github.com/rabbitmq/rabbitmq-management/commit/2bce2cb1d20dd840cd6f89aa3151ea77be197dd9))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
@@ -645,6 +646,7 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Wording changes to follow-up with #834 ([`8218e8e0`](https://github.com/rabbitmq/rabbitmq-management/commit/8218e8e08bc7abc145794a070f12c43270714aa1))
 * Update rabbitmq-components.mk ([`2bce2cb1`](https://github.com/rabbitmq/rabbitmq-management/commit/2bce2cb1d20dd840cd6f89aa3151ea77be197dd9))
 * Update rabbitmq-components.mk ([`ecd31dba`](https://github.com/rabbitmq/rabbitmq-management/commit/ecd31dba2454ce94fb91f129973f5290324778db))
 * Restore shebang in bin/rabbitmqadmin ([`6ebd7db5`](https://github.com/rabbitmq/rabbitmq-management/commit/6ebd7db537562c9e5e36ed97092d11cde0bd0769))
