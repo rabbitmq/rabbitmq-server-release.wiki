@@ -1484,6 +1484,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Wording changes to follow-up with #834 ([`fc8e2e2e`](https://github.com/rabbitmq/rabbitmq-management/commit/fc8e2e2e82ed444c096b4b8b467979eae9e48eee))
+* Update global.js ([`9f1e760c`](https://github.com/rabbitmq/rabbitmq-management/commit/9f1e760cd701f93e466fda9d7dd33e2275c8d01f))
 * Update rabbitmq-components.mk ([`b8b2ab62`](https://github.com/rabbitmq/rabbitmq-management/commit/b8b2ab62d1d8c7dde2da187f96dc3fb84a4d67b4))
 * Update rabbitmq-components.mk ([`a998e34e`](https://github.com/rabbitmq/rabbitmq-management/commit/a998e34e5a792cd9bb648a3fe68ecee0ba77f142))
 * MPL 2 license update for bin/rabbitmqadmin ([`2b3bdc85`](https://github.com/rabbitmq/rabbitmq-management/commit/2b3bdc85d5896a648d6e3774a0431672f3d976e0))
@@ -6309,6 +6311,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Wording changes to follow-up with #834 ([`fc8e2e2e`](https://github.com/rabbitmq/rabbitmq-management/commit/fc8e2e2e82ed444c096b4b8b467979eae9e48eee))
+* Update global.js ([`9f1e760c`](https://github.com/rabbitmq/rabbitmq-management/commit/9f1e760cd701f93e466fda9d7dd33e2275c8d01f))
 * Update rabbitmq-components.mk ([`b8b2ab62`](https://github.com/rabbitmq/rabbitmq-management/commit/b8b2ab62d1d8c7dde2da187f96dc3fb84a4d67b4))
 * Update rabbitmq-components.mk ([`a998e34e`](https://github.com/rabbitmq/rabbitmq-management/commit/a998e34e5a792cd9bb648a3fe68ecee0ba77f142))
 * MPL 2 license update for bin/rabbitmqadmin ([`2b3bdc85`](https://github.com/rabbitmq/rabbitmq-management/commit/2b3bdc85d5896a648d6e3774a0431672f3d976e0))
