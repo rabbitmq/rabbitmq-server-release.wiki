@@ -242,6 +242,7 @@ Commits since `v3.8.6-rc.2`:
 
 Commits since `v3.8.6-rc.2`:
 
+* Add package changelog entries for 3.8.6 ([`8a4c842`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8a4c84243235e958cf6ca332429833a50fe65552))
 * Update rabbitmq-components.mk ([`506de5e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/506de5e3dce1c047a37d519b147e8fb85a6641f2))
 
 # Changes since RabbitMQ 3.8.5
@@ -898,6 +899,7 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.5`:
 
+* Add package changelog entries for 3.8.6 ([`8a4c842`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8a4c84243235e958cf6ca332429833a50fe65552))
 * Update rabbitmq-components.mk ([`506de5e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/506de5e3dce1c047a37d519b147e8fb85a6641f2))
 * Add package changelog entries for 3.8.6-rc.2 ([`baf09af`](https://github.com/rabbitmq/rabbitmq-server-release/commit/baf09aff9ff0a72ff35677967d43703094a45ed1))
 * Update rabbitmq-components.mk ([`8b6ca6d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8b6ca6df0927848f4b728591a9773d41c0731e73))
