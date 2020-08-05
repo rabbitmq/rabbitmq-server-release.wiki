@@ -1406,6 +1406,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* system_SUITE: Adapt to Erlang 24's ssl application ([`88a6b66`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/88a6b6613d9fa7354e46d2153efe4318b67eeae4))
 * Update rabbitmq-components.mk ([`3993e00`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3993e00cdefe591a1fbcc8c6e01cdbc5c0931582))
 * Update rabbitmq-components.mk ([`0ee0ef1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0ee0ef12f100e8012bb89218463914fe57fc2861))
 * Update rabbitmq-components.mk ([`85a902b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/85a902bbf15686c35588f88d5a5ef603ff69c45b))
@@ -6057,6 +6058,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* system_SUITE: Adapt to Erlang 24's ssl application ([`88a6b66`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/88a6b6613d9fa7354e46d2153efe4318b67eeae4))
 * Update rabbitmq-components.mk ([`3993e00`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3993e00cdefe591a1fbcc8c6e01cdbc5c0931582))
 * Update rabbitmq-components.mk ([`0ee0ef1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0ee0ef12f100e8012bb89218463914fe57fc2861))
 * Update rabbitmq-components.mk ([`85a902b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/85a902bbf15686c35588f88d5a5ef603ff69c45b))
