@@ -125,9 +125,9 @@ Commits since `v3.8.6-rc.2`:
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
-Commits since `v3.8.6-rc.2`:
+Commits since `v3.8.6`:
 
-* Update rabbitmq-components.mk ([`209741d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/209741d151a13f8201dfd3b2a8b0d519bc6b0acb))
+* system_SUITE: Adapt to Erlang 24's ssl application ([`0d69522`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0d69522e086b90d7d9de6839a7009ff4e09566ed))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
@@ -589,18 +589,9 @@ Commits since `v3.8.5`:
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
-Commits since `v3.8.5`:
+Commits since `v3.8.6`:
 
-* Update rabbitmq-components.mk ([`209741d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/209741d151a13f8201dfd3b2a8b0d519bc6b0acb))
-* Update rabbitmq-components.mk ([`54a53c6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/54a53c6ce8d7a90a3142fd9e6cc3c88cc532075a))
-* Update erlang.mk ([`d4cbb8d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d4cbb8d38846e232b3bcc3b716afafe6403ebebd))
-* Update rabbitmq-components.mk ([`0202136`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/020213623ed48ddd40d5f6fd11d1f5f939301173))
-* Revert drop of Exhibit B on MPL 2.0 ([`9eaa81c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9eaa81c000a7cdad6164d60fde52270629ad140a))
-* Update rabbitmq-components.mk ([`c8e2c44`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c8e2c44d4c8c919829ee96dce161700c15e521a6))
-* Update LICENSE ([`16a9b15`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/16a9b15efbd890067b52e86ac96f79fb3db3dc0e))
-* Drop Exhibit B from our MPL2 file ([`b89e4ef`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b89e4ef5a42edab84ca8c69bd94000f44e1cb07b))
-* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`266de0a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/266de0a054b43f3d058208bdd1d2eb7e1ae10015))
-* Update copyright (year 2020) ([`b7504eb`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b7504eb5ca0d928375118f68c952ce250043032b))
+* system_SUITE: Adapt to Erlang 24's ssl application ([`0d69522`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0d69522e086b90d7d9de6839a7009ff4e09566ed))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
