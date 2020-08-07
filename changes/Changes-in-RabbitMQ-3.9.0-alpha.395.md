@@ -2101,6 +2101,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Ditto ([`00bff28`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/00bff28e2fc63e012a5ba472fc6cab96f1d03652))
+* GKE example: more README edits ([`bf55e8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bf55e8df402df5a1e6f15d0aef10daacaa3f24ca))
+* Examples: suggest the most basic readinessProbe by default ([`74cb726`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/74cb726eb74c0dfa692c4fe288c97053f4cc1ddb))
 * Cosmetics ([`ece125f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ece125fc9e23858328c66e12c4ac9a392c348e35))
 * examples/gke: README edits ([`cdd0864`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cdd0864e05b3342349f1072c314ed628150a5584))
 * Add missing link ([`57eb8ca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/57eb8ca5a4023626e0156fc77fa5f41b18e51fb5))
@@ -7962,6 +7965,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Ditto ([`00bff28`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/00bff28e2fc63e012a5ba472fc6cab96f1d03652))
+* GKE example: more README edits ([`bf55e8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bf55e8df402df5a1e6f15d0aef10daacaa3f24ca))
+* Examples: suggest the most basic readinessProbe by default ([`74cb726`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/74cb726eb74c0dfa692c4fe288c97053f4cc1ddb))
 * Cosmetics ([`ece125f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ece125fc9e23858328c66e12c4ac9a392c348e35))
 * examples/gke: README edits ([`cdd0864`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cdd0864e05b3342349f1072c314ed628150a5584))
 * Add missing link ([`57eb8ca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/57eb8ca5a4023626e0156fc77fa5f41b18e51fb5))
