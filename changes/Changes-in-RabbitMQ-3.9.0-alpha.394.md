@@ -2101,6 +2101,12 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Cosmetics ([`ece125f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ece125fc9e23858328c66e12c4ac9a392c348e35))
+* examples/gke: README edits ([`cdd0864`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cdd0864e05b3342349f1072c314ed628150a5584))
+* Add missing link ([`57eb8ca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/57eb8ca5a4023626e0156fc77fa5f41b18e51fb5))
+* Remove trailing new-lines ([`ff679e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ff679e18eb9ce68342bd45c6eb59c09141db92e8))
+* Add README ([`dbacc77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dbacc77c56dde6c7921e1713e524d2b550995cea))
+* Add gke examples ([`5bf571d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5bf571d8385a0fe6035dd6890d1e973152d8d97b))
 * Update rabbitmq-components.mk ([`6ee343f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6ee343ff0a20e5da53ddf3b4d76472af8d95e889))
 * Update rabbitmq-components.mk ([`32ee9ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/32ee9ba989a2b6717f546a33a10d15d37ff14ad7))
 * Update rabbitmq-components.mk ([`1cba0dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1cba0dc64aff3b0b424d0365501b24349af23c16))
@@ -7956,6 +7962,12 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Cosmetics ([`ece125f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ece125fc9e23858328c66e12c4ac9a392c348e35))
+* examples/gke: README edits ([`cdd0864`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cdd0864e05b3342349f1072c314ed628150a5584))
+* Add missing link ([`57eb8ca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/57eb8ca5a4023626e0156fc77fa5f41b18e51fb5))
+* Remove trailing new-lines ([`ff679e1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ff679e18eb9ce68342bd45c6eb59c09141db92e8))
+* Add README ([`dbacc77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dbacc77c56dde6c7921e1713e524d2b550995cea))
+* Add gke examples ([`5bf571d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5bf571d8385a0fe6035dd6890d1e973152d8d97b))
 * Update rabbitmq-components.mk ([`6ee343f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6ee343ff0a20e5da53ddf3b4d76472af8d95e889))
 * Update rabbitmq-components.mk ([`32ee9ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/32ee9ba989a2b6717f546a33a10d15d37ff14ad7))
 * Update rabbitmq-components.mk ([`1cba0dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1cba0dc64aff3b0b424d0365501b24349af23c16))
