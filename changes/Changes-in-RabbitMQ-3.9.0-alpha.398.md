@@ -2101,6 +2101,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Examples have graduated to a separate repository ([`e9722cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e9722cb930ded1f011d2c11bbc9cc0d127304db7))
 * GKE example: add links to ToC ([`66f86f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/66f86f44567f4c8ead70e4c2d4f6d6116253814a))
 * Ditto ([`6954fa2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6954fa25deca1361f5db15013de65cf33bf689b5))
 * GKE example: more README edits ([`1e4c626`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1e4c626a9f86fe90a22b2ea286ed8118ba7ae855))
@@ -7968,6 +7969,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* Examples have graduated to a separate repository ([`e9722cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e9722cb930ded1f011d2c11bbc9cc0d127304db7))
 * GKE example: add links to ToC ([`66f86f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/66f86f44567f4c8ead70e4c2d4f6d6116253814a))
 * Ditto ([`6954fa2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6954fa25deca1361f5db15013de65cf33bf689b5))
 * GKE example: more README edits ([`1e4c626`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1e4c626a9f86fe90a22b2ea286ed8118ba7ae855))
