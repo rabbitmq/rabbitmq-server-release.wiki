@@ -2101,6 +2101,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* GKE example: add links to ToC ([`66f86f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/66f86f44567f4c8ead70e4c2d4f6d6116253814a))
+* Ditto ([`6954fa2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6954fa25deca1361f5db15013de65cf33bf689b5))
+* GKE example: more README edits ([`1e4c626`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1e4c626a9f86fe90a22b2ea286ed8118ba7ae855))
 * Ditto ([`00bff28`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/00bff28e2fc63e012a5ba472fc6cab96f1d03652))
 * GKE example: more README edits ([`bf55e8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bf55e8df402df5a1e6f15d0aef10daacaa3f24ca))
 * Examples: suggest the most basic readinessProbe by default ([`74cb726`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/74cb726eb74c0dfa692c4fe288c97053f4cc1ddb))
@@ -7965,6 +7968,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* GKE example: add links to ToC ([`66f86f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/66f86f44567f4c8ead70e4c2d4f6d6116253814a))
+* Ditto ([`6954fa2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6954fa25deca1361f5db15013de65cf33bf689b5))
+* GKE example: more README edits ([`1e4c626`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1e4c626a9f86fe90a22b2ea286ed8118ba7ae855))
 * Ditto ([`00bff28`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/00bff28e2fc63e012a5ba472fc6cab96f1d03652))
 * GKE example: more README edits ([`bf55e8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bf55e8df402df5a1e6f15d0aef10daacaa3f24ca))
 * Examples: suggest the most basic readinessProbe by default ([`74cb726`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/74cb726eb74c0dfa692c4fe288c97053f4cc1ddb))
