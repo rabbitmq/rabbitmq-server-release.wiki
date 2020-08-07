@@ -222,9 +222,10 @@ Commits since `v3.8.6-rc.2`:
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.8.6-rc.2`:
+Commits since `v3.8.6`:
 
-* Update rabbitmq-components.mk ([`6d80940`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6d80940b4592e4bc216b175e043a9793a1b57327))
+* Cosmetics ([`f22299c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f22299cc07eb694beddebe3a5e5f09bc2628cfa3))
+* Merge branch 'gke-examples' ([`d9b36ca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d9b36ca6e07fd981b53f613ff8cf0856c0b1d0d5))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
@@ -837,20 +838,10 @@ Commits since `v3.8.5`:
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.8.5`:
+Commits since `v3.8.6`:
 
-* Update rabbitmq-components.mk ([`6d80940`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6d80940b4592e4bc216b175e043a9793a1b57327))
-* Update rabbitmq-components.mk ([`9776081`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9776081ef72e3138e0451df95ca82c40fa931822))
-* A typo ([`cb00993`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cb009934502a8394a437ed199124603fcced739c))
-* READMEs: link to the now open source Cluster Operator for Kubernetes ([`86b3fbc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/86b3fbcf30bf5394d5fd15c25211c21465706c77))
-* Update erlang.mk ([`47f4749`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/47f47490af3259236aa7425fbf7a3b1633a145bb))
-* Update rabbitmq-components.mk ([`db60f8e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/db60f8e5818c5f051fa8612ecfe90725065a3177))
-* Revert drop of Exhibit B on MPL 2.0 ([`1e55bb3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1e55bb30fdeab41e49615366c53a7948710859c8))
-* Update rabbitmq-components.mk ([`31a354c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/31a354ce3c5e1e2fef0416c4bbd68ee6306591d6))
-* Update LICENSE ([`93156b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/93156b37617f305cd49eb8f8cb1b93b40801337f))
-* Drop Exhibit B from our MPL2 file ([`011c682`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/011c682df9abdbae6aa0340afe63cad4475b372c))
-* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`3827100`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3827100b3f44162f7f7727b56f4dde7dfd36c528))
-* Update copyright (year 2020) ([`705cbb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/705cbb8e4ee455c9d52421031a5b9d90c0936d78))
+* Cosmetics ([`f22299c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f22299cc07eb694beddebe3a5e5f09bc2628cfa3))
+* Merge branch 'gke-examples' ([`d9b36ca`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d9b36ca6e07fd981b53f613ff8cf0856c0b1d0d5))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
