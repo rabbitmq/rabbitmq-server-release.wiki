@@ -224,6 +224,7 @@ Commits since `v3.8.6-rc.2`:
 
 Commits since `v3.8.6`:
 
+* Examples have graduated to a separate repository ([`9a4f930`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9a4f93047735c71ec678527bdfa5541f3cec62bb))
 * Ditto ([`4938720`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/49387201f481645469890c19406043a86eeb8f8f))
 * GKE example: more README edits ([`22d6aa9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/22d6aa926be9e00b6c28c445f5fdb946d6d83fca))
 * Examples: suggest the most basic readinessProbe by default ([`52eb688`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/52eb688ab8a37391eae3ec9b7af37b8be332db2c))
@@ -834,6 +835,7 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.6`:
 
+* Examples have graduated to a separate repository ([`9a4f930`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9a4f93047735c71ec678527bdfa5541f3cec62bb))
 * Ditto ([`4938720`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/49387201f481645469890c19406043a86eeb8f8f))
 * GKE example: more README edits ([`22d6aa9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/22d6aa926be9e00b6c28c445f5fdb946d6d83fca))
 * Examples: suggest the most basic readinessProbe by default ([`52eb688`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/52eb688ab8a37391eae3ec9b7af37b8be332db2c))
