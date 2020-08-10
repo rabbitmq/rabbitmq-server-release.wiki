@@ -2,11 +2,9 @@
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.8.6-rc.2`:
+Commits since `v3.8.6`:
 
-* rabbitmq-components.mk: Update ra to 1.1.6 ([`aef8c7e`](https://github.com/rabbitmq/rabbitmq-common/commit/aef8c7e93ac02e2c3193ae544ee1d0259018791f))
-* rabbitmq-components.mk: Improve top-level DEPS_DIR detection ([`34c580b`](https://github.com/rabbitmq/rabbitmq-common/commit/34c580bebd370257c410f292e2b16398980ff66d))
-* Update method to determine dependency directories ([`0a460ed`](https://github.com/rabbitmq/rabbitmq-common/commit/0a460ede44dd36ca3b571c57e922eaf0214988dc))
+* Merge pull request #407 from rabbitmq/lrb-find-erl-safely ([`49c629b`](https://github.com/rabbitmq/rabbitmq-common/commit/49c629b99a8097497af410103af6592bdde65244))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
@@ -254,24 +252,9 @@ Commits since `v3.8.6-rc.2`:
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.8.5`:
+Commits since `v3.8.6`:
 
-* rabbitmq-components.mk: Update ra to 1.1.6 ([`aef8c7e`](https://github.com/rabbitmq/rabbitmq-common/commit/aef8c7e93ac02e2c3193ae544ee1d0259018791f))
-* rabbitmq-components.mk: Improve top-level DEPS_DIR detection ([`34c580b`](https://github.com/rabbitmq/rabbitmq-common/commit/34c580bebd370257c410f292e2b16398980ff66d))
-* Update method to determine dependency directories ([`0a460ed`](https://github.com/rabbitmq/rabbitmq-common/commit/0a460ede44dd36ca3b571c57e922eaf0214988dc))
-* Bump credentials_obfuscation to 2.1.1 ([`4006d22`](https://github.com/rabbitmq/rabbitmq-common/commit/4006d22c8ac647796dafe9b4d2d57fc4e280aa0e))
-* Bump ra to version 1.1.5 ([`c66cd01`](https://github.com/rabbitmq/rabbitmq-common/commit/c66cd015bcfb85eb3e25d3b7f9d50c2db191ec83))
-* Update erlang.mk ([`4ae7323`](https://github.com/rabbitmq/rabbitmq-common/commit/4ae732310e850712c3d127058b95b921ce7f97db))
-* Bump stdout_formatter to 0.2.4 ([`08c106b`](https://github.com/rabbitmq/rabbitmq-common/commit/08c106bc388a87047cea71cee885f0359cc75317))
-* Revert drop of Exhibit B on MPL 2.0 ([`4810e56`](https://github.com/rabbitmq/rabbitmq-common/commit/4810e56c21007a3bc4aa28d9512a052ac4358f6a))
-* Bump Ra to 1.1.4 ([`115c72b`](https://github.com/rabbitmq/rabbitmq-common/commit/115c72b42ff40cd9c3070f5d8e8442c2e37f417d))
-* Bump sysmon_handler to 1.3.0 ([`bc6301b`](https://github.com/rabbitmq/rabbitmq-common/commit/bc6301b6371b4e21c1a36e9776a46a271d8243cd))
-* Bump JSX to 2.11.0 ([`c4e9dd2`](https://github.com/rabbitmq/rabbitmq-common/commit/c4e9dd221ba61d7bcbf1c7846be28f0a530aeb19))
-* The license is MPL 2.0 now ([`4a8428d`](https://github.com/rabbitmq/rabbitmq-common/commit/4a8428d28b18bfec2335eaf04677f7916a81fa14))
-* Drop Exhibit B from our MPL2 file ([`fb75ea3`](https://github.com/rabbitmq/rabbitmq-common/commit/fb75ea3c62762e755981f984c053274b759f21a1))
-* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`1b7f70d`](https://github.com/rabbitmq/rabbitmq-common/commit/1b7f70d0c4b50ef30eb44be93134ac976b594822))
-* Merge pull request #400 from rabbitmq/add-logger-handler-API-support ([`f34df10`](https://github.com/rabbitmq/rabbitmq-common/commit/f34df10533df1a0dea5a35e60efacb61cc90c3ff))
-* Merge pull request #402 from rabbitmq/prefixed-env-var-takes-precedence-in-CONF_ENV_FILE ([`f27cdac`](https://github.com/rabbitmq/rabbitmq-common/commit/f27cdacf8f426566dda59ebe69aaebb265a923a2))
+* Merge pull request #407 from rabbitmq/lrb-find-erl-safely ([`49c629b`](https://github.com/rabbitmq/rabbitmq-common/commit/49c629b99a8097497af410103af6592bdde65244))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
