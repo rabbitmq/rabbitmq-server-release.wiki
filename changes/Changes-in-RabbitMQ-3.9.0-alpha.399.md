@@ -4,6 +4,8 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbitmq-dist.mk: Package plugins as directories by default ([`4ae5f02`](https://github.com/rabbitmq/rabbitmq-common/commit/4ae5f027648e0bc7c22c2546d1ad0e3c2f868db6))
+* Avoid using os:find_executable to find erl ([`5af38e1`](https://github.com/rabbitmq/rabbitmq-common/commit/5af38e1781339ac718fd3a03871d2517c8f0ae1e))
 * rabbitmq-components.mk: Improve top-level DEPS_DIR detection for rabbit_prelaunch ([`b1c89e1`](https://github.com/rabbitmq/rabbitmq-common/commit/b1c89e1e0fd13be80f5d3030aca54ea5e8ec283d))
 * rabbitmq-components.mk: Improve top-level DEPS_DIR detection ([`9740d03`](https://github.com/rabbitmq/rabbitmq-common/commit/9740d03add95ee11e1dee769c1cc362f64e44ab3))
 * Update method to determine dependency directories ([`1d28908`](https://github.com/rabbitmq/rabbitmq-common/commit/1d28908dfd18d203644a9bead25d30dcb67cf4d9))
@@ -158,6 +160,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* feature_flags_SUITE: Use rabbit_file:recursive_*() to manage test plugin ([`9b905fca3`](https://github.com/rabbitmq/rabbitmq-server/commit/9b905fca3f9e0170d0410f31f8144034bd22e898))
 * Update rabbitmq-components.mk ([`a82711b19`](https://github.com/rabbitmq/rabbitmq-server/commit/a82711b192446c7894ff3d66ab09205d190c8214))
 * Update rabbitmq-components.mk ([`7fb6f2151`](https://github.com/rabbitmq/rabbitmq-server/commit/7fb6f2151b41d7514ad353851bebcce106fd8429))
 * Fixed typo in doc for list_unresponsive_queues ([`736b5c1b9`](https://github.com/rabbitmq/rabbitmq-server/commit/736b5c1b984b7c26ef62130b1a6db031bf621e16))
@@ -2318,6 +2321,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* packaging/generic-unix: Fix the way we path files list to tar(1) ([`545a1ee`](https://github.com/rabbitmq/rabbitmq-server-release/commit/545a1ee68f182e933ceb4bf09d2fe4221f4db3ee))
 * Update rabbitmq-components.mk ([`0d42823`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0d428233fbbc67b226419e19d1350972f873bafc))
 * Update rabbitmq-components.mk ([`1b91df8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1b91df82dbdf56c168477c9b501fce4016788192))
 * Update rabbitmq-components.mk ([`5ebab99`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5ebab992f734bbe7352c550686f48fca15ba6c5d))
@@ -2382,6 +2386,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-dist.mk: Package plugins as directories by default ([`4ae5f02`](https://github.com/rabbitmq/rabbitmq-common/commit/4ae5f027648e0bc7c22c2546d1ad0e3c2f868db6))
+* Avoid using os:find_executable to find erl ([`5af38e1`](https://github.com/rabbitmq/rabbitmq-common/commit/5af38e1781339ac718fd3a03871d2517c8f0ae1e))
 * rabbitmq-components.mk: Improve top-level DEPS_DIR detection for rabbit_prelaunch ([`b1c89e1`](https://github.com/rabbitmq/rabbitmq-common/commit/b1c89e1e0fd13be80f5d3030aca54ea5e8ec283d))
 * rabbitmq-components.mk: Improve top-level DEPS_DIR detection ([`9740d03`](https://github.com/rabbitmq/rabbitmq-common/commit/9740d03add95ee11e1dee769c1cc362f64e44ab3))
 * Update method to determine dependency directories ([`1d28908`](https://github.com/rabbitmq/rabbitmq-common/commit/1d28908dfd18d203644a9bead25d30dcb67cf4d9))
@@ -2771,6 +2777,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* feature_flags_SUITE: Use rabbit_file:recursive_*() to manage test plugin ([`9b905fca3`](https://github.com/rabbitmq/rabbitmq-server/commit/9b905fca3f9e0170d0410f31f8144034bd22e898))
 * Update rabbitmq-components.mk ([`a82711b19`](https://github.com/rabbitmq/rabbitmq-server/commit/a82711b192446c7894ff3d66ab09205d190c8214))
 * Update rabbitmq-components.mk ([`7fb6f2151`](https://github.com/rabbitmq/rabbitmq-server/commit/7fb6f2151b41d7514ad353851bebcce106fd8429))
 * Fixed typo in doc for list_unresponsive_queues ([`736b5c1b9`](https://github.com/rabbitmq/rabbitmq-server/commit/736b5c1b984b7c26ef62130b1a6db031bf621e16))
@@ -8402,6 +8409,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* packaging/generic-unix: Fix the way we path files list to tar(1) ([`545a1ee`](https://github.com/rabbitmq/rabbitmq-server-release/commit/545a1ee68f182e933ceb4bf09d2fe4221f4db3ee))
 * Update rabbitmq-components.mk ([`0d42823`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0d428233fbbc67b226419e19d1350972f873bafc))
 * Update rabbitmq-components.mk ([`1b91df8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1b91df82dbdf56c168477c9b501fce4016788192))
 * Update rabbitmq-components.mk ([`5ebab99`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5ebab992f734bbe7352c550686f48fca15ba6c5d))
