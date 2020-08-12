@@ -8,10 +8,9 @@ Commits since `v3.8.6`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.6-rc.2`:
+Commits since `v3.8.6`:
 
-* Update rabbitmq-components.mk ([`46bf724f1`](https://github.com/rabbitmq/rabbitmq-server/commit/46bf724f1443e62f57a921dd70f602092bd3397b))
-* Merge pull request #2419 from GitHubPang/master-doc-typo ([`bb99e8c21`](https://github.com/rabbitmq/rabbitmq-server/commit/bb99e8c214efde1af4d8757f026d1fc563cba433))
+* Merge pull request #2426 from rabbitmq/fix-queue-args-definitions ([`5dac11ffc`](https://github.com/rabbitmq/rabbitmq-server/commit/5dac11ffca70eda97d0c810cade261b8eb9906cc))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -258,50 +257,9 @@ Commits since `v3.8.6`:
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.5`:
+Commits since `v3.8.6`:
 
-* Update rabbitmq-components.mk ([`46bf724f1`](https://github.com/rabbitmq/rabbitmq-server/commit/46bf724f1443e62f57a921dd70f602092bd3397b))
-* Merge pull request #2419 from GitHubPang/master-doc-typo ([`bb99e8c21`](https://github.com/rabbitmq/rabbitmq-server/commit/bb99e8c214efde1af4d8757f026d1fc563cba433))
-* Update rabbitmq-components.mk ([`c74257dd9`](https://github.com/rabbitmq/rabbitmq-server/commit/c74257dd91a0f72a5a7952637ec2fa8a5a675bcb))
-* Merge pull request #2417 from rabbitmq/mark-node-as-ready-after-it-is ([`63253f0e7`](https://github.com/rabbitmq/rabbitmq-server/commit/63253f0e755ef9295c09002db72f6173f8b2963a))
-* Increase timeout in dynamic_ha:nodes_policy_should_pick_master_from_its_params ([`301108081`](https://github.com/rabbitmq/rabbitmq-server/commit/301108081304435ffaaa20ce4adaae2997c6d034))
-* synchronized -> synchronised ([`a31db7a56`](https://github.com/rabbitmq/rabbitmq-server/commit/a31db7a56c0fdb1f3a93a3d4131f90bf1fa4d11c))
-* Temporarily switch back an unfortunate atom ([`4800783cd`](https://github.com/rabbitmq/rabbitmq-server/commit/4800783cd88c45a0f2888b3b0943d6098b05bbc8))
-* rabbitmq-diagnostics node_health_check is deprecated, remove its test suite ([`309aa3169`](https://github.com/rabbitmq/rabbitmq-server/commit/309aa3169c4efd68540081d5dfae05909dd158b9))
-* Update erlang.mk ([`02e2c9d75`](https://github.com/rabbitmq/rabbitmq-server/commit/02e2c9d7584e1252a35a0d76ddccde33604a3257))
-* Update rabbitmq-components.mk ([`42583e4a6`](https://github.com/rabbitmq/rabbitmq-server/commit/42583e4a6581ca0486226265c22d0c67204647c3))
-* Update rabbitmq-components.mk ([`53bb4ba84`](https://github.com/rabbitmq/rabbitmq-server/commit/53bb4ba8447dec6b6f0ca575a1929ef970e91428))
-* Revert drop of Exhibit B on MPL 2.0 ([`2c4ae27e2`](https://github.com/rabbitmq/rabbitmq-server/commit/2c4ae27e2160b57028a9aa622edf29e097b3bfd6))
-* A typo ([`cf16fba7a`](https://github.com/rabbitmq/rabbitmq-server/commit/cf16fba7a7f71a0e948296fefde00e20ded9ab86))
-* Merge pull request #2415 from GitHubPang/master-fix-typo ([`56d4617be`](https://github.com/rabbitmq/rabbitmq-server/commit/56d4617beac58c4bcf4635795ae0a449138b9f96))
-* Improve a couple of error messages ([`840004edb`](https://github.com/rabbitmq/rabbitmq-server/commit/840004edbd9d13bef52402387f6d7565c0444fad))
-* Drop Exhibit B from our MPL2 file ([`3c56b15af`](https://github.com/rabbitmq/rabbitmq-server/commit/3c56b15af28443e7c0f34be7fde227444d476342))
-* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`105d68667`](https://github.com/rabbitmq/rabbitmq-server/commit/105d68667a98e77da68621e3471d34f790f1d32d))
-* Merge pull request #2406 from rabbitmq/rabbitmq-server-2405 ([`3e9935e67`](https://github.com/rabbitmq/rabbitmq-server/commit/3e9935e674913f5066c136a67b2fabb8fc20a2f1))
-* Correct a comment typo ([`6877fde56`](https://github.com/rabbitmq/rabbitmq-server/commit/6877fde567fdfdc06b356232c1687b7830ab4cc8))
-* Merge pull request #2401 from rabbitmq/redirect-logger-msgs-to-lager ([`0544c833a`](https://github.com/rabbitmq/rabbitmq-server/commit/0544c833abb9fd0e25235ed90c0461633926a67e))
-* Merge pull request #2402 from rabbitmq/metrics-flakiness ([`153710794`](https://github.com/rabbitmq/rabbitmq-server/commit/15371079462661d728174a98ba22faa7545c95a1))
-* One more definition export/import roundtrip case ([`b7a41d8a4`](https://github.com/rabbitmq/rabbitmq-server/commit/b7a41d8a4324f5c42a6e6a40cf8edddc0e71cc4f))
-* Merge pull request #2400 from rabbitmq/mk-resurrect-runtime-parameter-values-as-maps ([`6f79cf997`](https://github.com/rabbitmq/rabbitmq-server/commit/6f79cf997d0be27e083a82edf630f2f32a793274))
-* Merge pull request #2399 from rabbitmq/mk-check-if-node-is-mirror-sync-critical-should-ignore-exclusive-queues ([`f53532f2c`](https://github.com/rabbitmq/rabbitmq-server/commit/f53532f2c3dfe68583ffc15b4afa2191790814c3))
-* Merge pull request #2397 from rabbitmq/rabbitmq-cli-432 ([`39e9e8362`](https://github.com/rabbitmq/rabbitmq-server/commit/39e9e83622dc40e18426a50d435d497e82a7323d))
-* Merge pull request #2395 from rabbitmq/rabbitmq-server-2394 ([`b908f3402`](https://github.com/rabbitmq/rabbitmq-server/commit/b908f340268f81fb90872cd08359abaecb26ca26))
-* Clarify that the delay is in ms in these log messages ([`d49d2aef6`](https://github.com/rabbitmq/rabbitmq-server/commit/d49d2aef69101576b550e6c46c3d1ac8f903dde9))
-* Avoid using unfortunate terms in more places ([`49dbe42cd`](https://github.com/rabbitmq/rabbitmq-server/commit/49dbe42cd0638f6f5844da6f31aa1e26566e07c8))
-* Avoid using unfortunate terms in more places ([`076d243f8`](https://github.com/rabbitmq/rabbitmq-server/commit/076d243f8acdeb20db23c14c0af13b4faa7b9c31))
-* Avoid using unfortunate terms in more places ([`81d5b1edf`](https://github.com/rabbitmq/rabbitmq-server/commit/81d5b1edf3a72e6960368048215b7b02624c42f0))
-* Avoid using unfortunate terms in code comments and log messages ([`694667e7d`](https://github.com/rabbitmq/rabbitmq-server/commit/694667e7dc793d2948bb665eae5c1764160e2fba))
-* rabbit_prelaunch_conf: Style fixes ([`870f89334`](https://github.com/rabbitmq/rabbitmq-server/commit/870f89334d15bffe82df24dff99ce03e13cd9cbb))
-* rabbit: Use `rabbit_prelaunch` to get context ([`3ba6f59a6`](https://github.com/rabbitmq/rabbitmq-server/commit/3ba6f59a6d6a4831d9265bbc4c55e7aecdcc6766))
-* Fix several type specs ([`ecaadf97a`](https://github.com/rabbitmq/rabbitmq-server/commit/ecaadf97ac393d21857c24adb7ca4e798e042750))
-* rabbitmq-defaults.bat: Allow to override `$CONF_ENV_FILE` ([`9c1b1bff5`](https://github.com/rabbitmq/rabbitmq-server/commit/9c1b1bff544511fa35d07211a7783c41d55eb26a))
-* Merge pull request #2396 from rabbitmq/rabbitmq-server-2384 ([`dad3ac357`](https://github.com/rabbitmq/rabbitmq-server/commit/dad3ac357bb676d40f4a7becd30246d601b45abf))
-* Merge pull request #2393 from rabbitmq/upgrade-cuttlefish ([`9ef2c5b7a`](https://github.com/rabbitmq/rabbitmq-server/commit/9ef2c5b7a13cfb00320e30fed44c7b0435f9e372))
-* Merge pull request #2392 from fenollp/nohipe ([`b24452be4`](https://github.com/rabbitmq/rabbitmq-server/commit/b24452be4a6786181e47ffb2d32a204595ce5b0c))
-* Fix a typo spotted by @VVD ([`3ec6db5f6`](https://github.com/rabbitmq/rabbitmq-server/commit/3ec6db5f662f8f2f91f3e61e9f38427695ff8c86))
-* Merge pull request #2389 from rabbitmq/restore-dist-port-configuration-for-windows-service ([`8e93f3b8d`](https://github.com/rabbitmq/rabbitmq-server/commit/8e93f3b8d2af90baf7ea94b16555dd6e6d954da8))
-* Update copyright (year 2020) ([`b3623a574`](https://github.com/rabbitmq/rabbitmq-server/commit/b3623a5747b94299b490ef440cacd90d78681c28))
-* Forward compatibility with 3.9.x events ([`f3ad532b4`](https://github.com/rabbitmq/rabbitmq-server/commit/f3ad532b4cd20fc808b81f86ad907d53d8df4854))
+* Merge pull request #2426 from rabbitmq/fix-queue-args-definitions ([`5dac11ffc`](https://github.com/rabbitmq/rabbitmq-server/commit/5dac11ffca70eda97d0c810cade261b8eb9906cc))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
