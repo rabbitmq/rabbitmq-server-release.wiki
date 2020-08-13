@@ -4,12 +4,15 @@
 
 Commits since `v3.8.6`:
 
+* rabbitmq-dist.mk: Exclude `ebin/dep_built` from plugin packaging ([`8f9aa1b`](https://github.com/rabbitmq/rabbitmq-common/commit/8f9aa1b53473d941df477fb4d7d6f54400d4cc38))
 * Merge pull request #407 from rabbitmq/lrb-find-erl-safely ([`49c629b`](https://github.com/rabbitmq/rabbitmq-common/commit/49c629b99a8097497af410103af6592bdde65244))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.6`:
 
+* feature_flags_SUITE: Use rabbit_file:recursive_*() to manage test plugin ([`826b3da10`](https://github.com/rabbitmq/rabbitmq-server/commit/826b3da1069db3f61cfc52df57faa6b4b8706206))
+* definition_import_SUITE: Skip import_case13 if quorum_queues are unsupported ([`439ff4acf`](https://github.com/rabbitmq/rabbitmq-server/commit/439ff4acf8df012765a1c1e0e855249d294dee3f))
 * Merge pull request #2426 from rabbitmq/fix-queue-args-definitions ([`5dac11ffc`](https://github.com/rabbitmq/rabbitmq-server/commit/5dac11ffca70eda97d0c810cade261b8eb9906cc))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
@@ -253,12 +256,15 @@ Commits since `v3.8.6-rc.2`:
 
 Commits since `v3.8.6`:
 
+* rabbitmq-dist.mk: Exclude `ebin/dep_built` from plugin packaging ([`8f9aa1b`](https://github.com/rabbitmq/rabbitmq-common/commit/8f9aa1b53473d941df477fb4d7d6f54400d4cc38))
 * Merge pull request #407 from rabbitmq/lrb-find-erl-safely ([`49c629b`](https://github.com/rabbitmq/rabbitmq-common/commit/49c629b99a8097497af410103af6592bdde65244))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.6`:
 
+* feature_flags_SUITE: Use rabbit_file:recursive_*() to manage test plugin ([`826b3da10`](https://github.com/rabbitmq/rabbitmq-server/commit/826b3da1069db3f61cfc52df57faa6b4b8706206))
+* definition_import_SUITE: Skip import_case13 if quorum_queues are unsupported ([`439ff4acf`](https://github.com/rabbitmq/rabbitmq-server/commit/439ff4acf8df012765a1c1e0e855249d294dee3f))
 * Merge pull request #2426 from rabbitmq/fix-queue-args-definitions ([`5dac11ffc`](https://github.com/rabbitmq/rabbitmq-server/commit/5dac11ffca70eda97d0c810cade261b8eb9906cc))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
