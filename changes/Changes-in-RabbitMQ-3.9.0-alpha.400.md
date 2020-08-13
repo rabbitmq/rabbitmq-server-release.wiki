@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbitmq-dist.mk: Exclude `ebin/dep_built` from plugin packaging ([`042f273`](https://github.com/rabbitmq/rabbitmq-common/commit/042f273dc2ad0f0ac63b1f785aa0865e0d2d8347))
 * rabbitmq-dist.mk: Package plugins as directories by default ([`4ae5f02`](https://github.com/rabbitmq/rabbitmq-common/commit/4ae5f027648e0bc7c22c2546d1ad0e3c2f868db6))
 * Avoid using os:find_executable to find erl ([`5af38e1`](https://github.com/rabbitmq/rabbitmq-common/commit/5af38e1781339ac718fd3a03871d2517c8f0ae1e))
 * rabbitmq-components.mk: Improve top-level DEPS_DIR detection for rabbit_prelaunch ([`b1c89e1`](https://github.com/rabbitmq/rabbitmq-common/commit/b1c89e1e0fd13be80f5d3030aca54ea5e8ec283d))
@@ -160,6 +161,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* definition_import_SUITE: Skip import_case13 if quorum_queues are unsupported ([`ddd40d8a0`](https://github.com/rabbitmq/rabbitmq-server/commit/ddd40d8a04ec52fd82f30109c1bc9f91f0df0ddc))
+* Add a definition import test for #2426 ([`ff5bbbe51`](https://github.com/rabbitmq/rabbitmq-server/commit/ff5bbbe5141c093eeb20c4d836d1598d1a27aebb))
+* Fix parsing of queue arguments on definitions list ([`ad0c0bd29`](https://github.com/rabbitmq/rabbitmq-server/commit/ad0c0bd294b5f63b3531a22a6082c3592284e644))
 * feature_flags_SUITE: Use rabbit_file:recursive_*() to manage test plugin ([`9b905fca3`](https://github.com/rabbitmq/rabbitmq-server/commit/9b905fca3f9e0170d0410f31f8144034bd22e898))
 * Update rabbitmq-components.mk ([`a82711b19`](https://github.com/rabbitmq/rabbitmq-server/commit/a82711b192446c7894ff3d66ab09205d190c8214))
 * Update rabbitmq-components.mk ([`7fb6f2151`](https://github.com/rabbitmq/rabbitmq-server/commit/7fb6f2151b41d7514ad353851bebcce106fd8429))
@@ -2386,6 +2390,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* rabbitmq-dist.mk: Exclude `ebin/dep_built` from plugin packaging ([`042f273`](https://github.com/rabbitmq/rabbitmq-common/commit/042f273dc2ad0f0ac63b1f785aa0865e0d2d8347))
 * rabbitmq-dist.mk: Package plugins as directories by default ([`4ae5f02`](https://github.com/rabbitmq/rabbitmq-common/commit/4ae5f027648e0bc7c22c2546d1ad0e3c2f868db6))
 * Avoid using os:find_executable to find erl ([`5af38e1`](https://github.com/rabbitmq/rabbitmq-common/commit/5af38e1781339ac718fd3a03871d2517c8f0ae1e))
 * rabbitmq-components.mk: Improve top-level DEPS_DIR detection for rabbit_prelaunch ([`b1c89e1`](https://github.com/rabbitmq/rabbitmq-common/commit/b1c89e1e0fd13be80f5d3030aca54ea5e8ec283d))
@@ -2777,6 +2782,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* definition_import_SUITE: Skip import_case13 if quorum_queues are unsupported ([`ddd40d8a0`](https://github.com/rabbitmq/rabbitmq-server/commit/ddd40d8a04ec52fd82f30109c1bc9f91f0df0ddc))
+* Add a definition import test for #2426 ([`ff5bbbe51`](https://github.com/rabbitmq/rabbitmq-server/commit/ff5bbbe5141c093eeb20c4d836d1598d1a27aebb))
+* Fix parsing of queue arguments on definitions list ([`ad0c0bd29`](https://github.com/rabbitmq/rabbitmq-server/commit/ad0c0bd294b5f63b3531a22a6082c3592284e644))
 * feature_flags_SUITE: Use rabbit_file:recursive_*() to manage test plugin ([`9b905fca3`](https://github.com/rabbitmq/rabbitmq-server/commit/9b905fca3f9e0170d0410f31f8144034bd22e898))
 * Update rabbitmq-components.mk ([`a82711b19`](https://github.com/rabbitmq/rabbitmq-server/commit/a82711b192446c7894ff3d66ab09205d190c8214))
 * Update rabbitmq-components.mk ([`7fb6f2151`](https://github.com/rabbitmq/rabbitmq-server/commit/7fb6f2151b41d7514ad353851bebcce106fd8429))
