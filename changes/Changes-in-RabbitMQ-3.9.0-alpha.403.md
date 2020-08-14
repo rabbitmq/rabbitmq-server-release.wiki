@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Bump credentials_obfuscation to 2.2.0 ([`53caae8`](https://github.com/rabbitmq/rabbitmq-common/commit/53caae848f509ac02bab6208e6b5c9f57f27121a))
 * rabbit_nodes_common: Disable Dialyzer warning for diagnostics_node/1 ([`ee098b4`](https://github.com/rabbitmq/rabbitmq-common/commit/ee098b480726ed1471090d9f0be71195b9cf04dd))
 * rabbit_nodes_common: Handle `noport` return value from net_adm:names/1 ([`72c2e2b`](https://github.com/rabbitmq/rabbitmq-common/commit/72c2e2b4454e0f059fa4dfd259256c45a6a62693))
 * rabbitmq-dist.mk: Exclude `ebin/dep_built` from plugin packaging ([`042f273`](https://github.com/rabbitmq/rabbitmq-common/commit/042f273dc2ad0f0ac63b1f785aa0865e0d2d8347))
@@ -2394,6 +2395,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Bump credentials_obfuscation to 2.2.0 ([`53caae8`](https://github.com/rabbitmq/rabbitmq-common/commit/53caae848f509ac02bab6208e6b5c9f57f27121a))
 * rabbit_nodes_common: Disable Dialyzer warning for diagnostics_node/1 ([`ee098b4`](https://github.com/rabbitmq/rabbitmq-common/commit/ee098b480726ed1471090d9f0be71195b9cf04dd))
 * rabbit_nodes_common: Handle `noport` return value from net_adm:names/1 ([`72c2e2b`](https://github.com/rabbitmq/rabbitmq-common/commit/72c2e2b4454e0f059fa4dfd259256c45a6a62693))
 * rabbitmq-dist.mk: Exclude `ebin/dep_built` from plugin packaging ([`042f273`](https://github.com/rabbitmq/rabbitmq-common/commit/042f273dc2ad0f0ac63b1f785aa0865e0d2d8347))
