@@ -766,6 +766,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Squash a compiler warning introduced in #56 ([`cc574f7`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/cc574f737e9c21067ce71b76ca439fddd81f8e52))
+* Handle detach frame when closed set to false ([`490c315`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/490c315bed18b527ae051bc70384b71eaa5835bc))
 * Update amqp10_client_session.erl ([`4f33027`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/4f33027bcd1dfc2274f0e9876bbeaba0c2901edb))
 * Update rabbitmq-components.mk ([`a920874`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/a92087492bb7372731831fd940f1e6a77ff6a595))
 * Update rabbitmq-components.mk ([`1b44b3c`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/1b44b3cb31e622e4abe989fa2b068adaac3abff6))
@@ -4280,6 +4282,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Squash a compiler warning introduced in #56 ([`cc574f7`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/cc574f737e9c21067ce71b76ca439fddd81f8e52))
+* Handle detach frame when closed set to false ([`490c315`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/490c315bed18b527ae051bc70384b71eaa5835bc))
 * Update amqp10_client_session.erl ([`4f33027`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/4f33027bcd1dfc2274f0e9876bbeaba0c2901edb))
 * Update rabbitmq-components.mk ([`a920874`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/a92087492bb7372731831fd940f1e6a77ff6a595))
 * Update rabbitmq-components.mk ([`1b44b3c`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/1b44b3cb31e622e4abe989fa2b068adaac3abff6))
