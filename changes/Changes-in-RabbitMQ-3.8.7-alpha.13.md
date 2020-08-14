@@ -4,6 +4,9 @@
 
 Commits since `v3.8.6`:
 
+* Bump credentials_obfuscation to 2.2.0 ([`6277d1a`](https://github.com/rabbitmq/rabbitmq-common/commit/6277d1ae0d8f88d8d181c42931127744583d9145))
+* rabbit_nodes_common: Disable Dialyzer warning for diagnostics_node/1 ([`466044e`](https://github.com/rabbitmq/rabbitmq-common/commit/466044eb422206f2ea8ea86bf985a42e5556cc79))
+* rabbit_nodes_common: Handle `noport` return value from net_adm:names/1 ([`4f16eab`](https://github.com/rabbitmq/rabbitmq-common/commit/4f16eab1451b9a19816e39ad72a761484877f03a))
 * rabbitmq-dist.mk: Exclude `ebin/dep_built` from plugin packaging ([`8f9aa1b`](https://github.com/rabbitmq/rabbitmq-common/commit/8f9aa1b53473d941df477fb4d7d6f54400d4cc38))
 * Merge pull request #407 from rabbitmq/lrb-find-erl-safely ([`49c629b`](https://github.com/rabbitmq/rabbitmq-common/commit/49c629b99a8097497af410103af6592bdde65244))
 
@@ -11,6 +14,7 @@ Commits since `v3.8.6`:
 
 Commits since `v3.8.6`:
 
+* Merge pull request #2430 from mnxumalo/fix-getmetadata-function-in-vhost ([`9a5592654`](https://github.com/rabbitmq/rabbitmq-server/commit/9a5592654e993e7e9c238ec53a83a12107068c10))
 * feature_flags_SUITE: Use rabbit_file:recursive_*() to manage test plugin ([`826b3da10`](https://github.com/rabbitmq/rabbitmq-server/commit/826b3da1069db3f61cfc52df57faa6b4b8706206))
 * definition_import_SUITE: Skip import_case13 if quorum_queues are unsupported ([`439ff4acf`](https://github.com/rabbitmq/rabbitmq-server/commit/439ff4acf8df012765a1c1e0e855249d294dee3f))
 * Merge pull request #2426 from rabbitmq/fix-queue-args-definitions ([`5dac11ffc`](https://github.com/rabbitmq/rabbitmq-server/commit/5dac11ffca70eda97d0c810cade261b8eb9906cc))
@@ -25,6 +29,8 @@ Commits since `v3.8.6-rc.2`:
 
 Commits since `v3.8.6`:
 
+* Squash a compiler warning introduced in #56 ([`37c0579`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/37c0579f8cf9536ad1fa17b3da766eb37e8b30a1))
+* Merge pull request #56 from tstorck/handle-detach-55 ([`adf482e`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/adf482e1b9f055fcbafa0d8d645158e9133077f5))
 * Merge pull request #54 from sircinek/remove-ct-pal ([`dcc8d43`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/dcc8d437344909627c011454018de481eea35867))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
@@ -77,9 +83,9 @@ Commits since `v3.8.6-rc.2`:
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
-Commits since `v3.8.6-rc.2`:
+Commits since `v3.8.6`:
 
-* Update rabbitmq-components.mk ([`8ded08a`](https://github.com/rabbitmq/rabbitmq-federation/commit/8ded08a1df2b44d2990952c729171f72b11fabc0))
+* Merge pull request #112 from rabbitmq/mk-coerce-upstream-password-before-encrypting ([`b3f3c57`](https://github.com/rabbitmq/rabbitmq-federation/commit/b3f3c57f4274c6c8aaded8384e6e70d67c95fbe9))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
@@ -256,6 +262,9 @@ Commits since `v3.8.6-rc.2`:
 
 Commits since `v3.8.6`:
 
+* Bump credentials_obfuscation to 2.2.0 ([`6277d1a`](https://github.com/rabbitmq/rabbitmq-common/commit/6277d1ae0d8f88d8d181c42931127744583d9145))
+* rabbit_nodes_common: Disable Dialyzer warning for diagnostics_node/1 ([`466044e`](https://github.com/rabbitmq/rabbitmq-common/commit/466044eb422206f2ea8ea86bf985a42e5556cc79))
+* rabbit_nodes_common: Handle `noport` return value from net_adm:names/1 ([`4f16eab`](https://github.com/rabbitmq/rabbitmq-common/commit/4f16eab1451b9a19816e39ad72a761484877f03a))
 * rabbitmq-dist.mk: Exclude `ebin/dep_built` from plugin packaging ([`8f9aa1b`](https://github.com/rabbitmq/rabbitmq-common/commit/8f9aa1b53473d941df477fb4d7d6f54400d4cc38))
 * Merge pull request #407 from rabbitmq/lrb-find-erl-safely ([`49c629b`](https://github.com/rabbitmq/rabbitmq-common/commit/49c629b99a8097497af410103af6592bdde65244))
 
@@ -263,6 +272,7 @@ Commits since `v3.8.6`:
 
 Commits since `v3.8.6`:
 
+* Merge pull request #2430 from mnxumalo/fix-getmetadata-function-in-vhost ([`9a5592654`](https://github.com/rabbitmq/rabbitmq-server/commit/9a5592654e993e7e9c238ec53a83a12107068c10))
 * feature_flags_SUITE: Use rabbit_file:recursive_*() to manage test plugin ([`826b3da10`](https://github.com/rabbitmq/rabbitmq-server/commit/826b3da1069db3f61cfc52df57faa6b4b8706206))
 * definition_import_SUITE: Skip import_case13 if quorum_queues are unsupported ([`439ff4acf`](https://github.com/rabbitmq/rabbitmq-server/commit/439ff4acf8df012765a1c1e0e855249d294dee3f))
 * Merge pull request #2426 from rabbitmq/fix-queue-args-definitions ([`5dac11ffc`](https://github.com/rabbitmq/rabbitmq-server/commit/5dac11ffca70eda97d0c810cade261b8eb9906cc))
@@ -286,6 +296,8 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.6`:
 
+* Squash a compiler warning introduced in #56 ([`37c0579`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/37c0579f8cf9536ad1fa17b3da766eb37e8b30a1))
+* Merge pull request #56 from tstorck/handle-detach-55 ([`adf482e`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/adf482e1b9f055fcbafa0d8d645158e9133077f5))
 * Merge pull request #54 from sircinek/remove-ct-pal ([`dcc8d43`](https://github.com/rabbitmq/rabbitmq-amqp1.0-client/commit/dcc8d437344909627c011454018de481eea35867))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
@@ -415,20 +427,9 @@ Commits since `v3.8.5`:
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
-Commits since `v3.8.5`:
+Commits since `v3.8.6`:
 
-* Update rabbitmq-components.mk ([`8ded08a`](https://github.com/rabbitmq/rabbitmq-federation/commit/8ded08a1df2b44d2990952c729171f72b11fabc0))
-* Update rabbitmq-components.mk ([`5a248ec`](https://github.com/rabbitmq/rabbitmq-federation/commit/5a248ec801b840b2f87e98f0e806a901643c5788))
-* Update erlang.mk ([`291051a`](https://github.com/rabbitmq/rabbitmq-federation/commit/291051a98a093c42b82d1dc55dc63dbf2211039b))
-* Update rabbitmq-components.mk ([`6b81109`](https://github.com/rabbitmq/rabbitmq-federation/commit/6b81109d6a42a3f62eebf5235988b814a7f8dd61))
-* Revert drop of Exhibit B on MPL 2.0 ([`f0949d2`](https://github.com/rabbitmq/rabbitmq-federation/commit/f0949d2f9a3d975e8f3d09457761a399c01b23fa))
-* Update rabbitmq-components.mk ([`4518643`](https://github.com/rabbitmq/rabbitmq-federation/commit/45186433b09093c9e9072519d035f0927b4c207a))
-* Update LICENSE ([`610069a`](https://github.com/rabbitmq/rabbitmq-federation/commit/610069a386085e0c52471f36a91c33f82bb276cc))
-* Drop Exhibit B from our MPL2 file ([`6e8d5ee`](https://github.com/rabbitmq/rabbitmq-federation/commit/6e8d5ee7d90697350885db510f90ecf3dddf6542))
-* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`baf678f`](https://github.com/rabbitmq/rabbitmq-federation/commit/baf678f97e33e428f3666d395669eedda364c069))
-* Handle more pgroup_name_cluster_id values ([`a6308bc`](https://github.com/rabbitmq/rabbitmq-federation/commit/a6308bc7775985f7c899bd612825603ed5b7e305))
-* Merge branch 'mk-pgroup_name_cluster_id-fallback' ([`49325f1`](https://github.com/rabbitmq/rabbitmq-federation/commit/49325f1ae004990dbdaa99ad3df91aa4f3116049))
-* Merge pull request #107 from rabbitmq/mk-handle-internal-exchange-check-timeouts ([`795d66e`](https://github.com/rabbitmq/rabbitmq-federation/commit/795d66ee951a0040e7c7159302a0155c84bc2da2))
+* Merge pull request #112 from rabbitmq/mk-coerce-upstream-password-before-encrypting ([`b3f3c57`](https://github.com/rabbitmq/rabbitmq-federation/commit/b3f3c57f4274c6c8aaded8384e6e70d67c95fbe9))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
