@@ -1095,6 +1095,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Coerce password to a binary ([`e48d856`](https://github.com/rabbitmq/rabbitmq-federation/commit/e48d856ab015597d544d6c6154598cfd0fb235ab))
 * Update rabbitmq-components.mk ([`70163a7`](https://github.com/rabbitmq/rabbitmq-federation/commit/70163a745ac2e01eeb12367027adfe2444f81bd8))
 * Update rabbitmq-components.mk ([`36bbd89`](https://github.com/rabbitmq/rabbitmq-federation/commit/36bbd890e015ff98e8a84f05db3210093dad8ba9))
 * Update rabbitmq-components.mk ([`2cd8c7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/2cd8c7afc19b1a1d475c1789b1d129e0ef9cc6e5))
@@ -5189,6 +5190,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Coerce password to a binary ([`e48d856`](https://github.com/rabbitmq/rabbitmq-federation/commit/e48d856ab015597d544d6c6154598cfd0fb235ab))
 * Update rabbitmq-components.mk ([`70163a7`](https://github.com/rabbitmq/rabbitmq-federation/commit/70163a745ac2e01eeb12367027adfe2444f81bd8))
 * Update rabbitmq-components.mk ([`36bbd89`](https://github.com/rabbitmq/rabbitmq-federation/commit/36bbd890e015ff98e8a84f05db3210093dad8ba9))
 * Update rabbitmq-components.mk ([`2cd8c7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/2cd8c7afc19b1a1d475c1789b1d129e0ef9cc6e5))
