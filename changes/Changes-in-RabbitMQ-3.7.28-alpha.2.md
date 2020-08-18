@@ -12,6 +12,12 @@ Commits since `v3.7.27`:
 
 * system_SUITE: Adapt to Erlang 24's ssl application ([`456228a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/456228a5620d6217b4e26717f8f9ec96a9b36e89))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.27`:
+
+* Add package changelog entries for 3.7.28 ([`1d21a2f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1d21a2f5de9f2283cc597fc753bfbde49eef585a))
+
 # Changes since RabbitMQ 3.7.27
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -25,3 +31,9 @@ Commits since `v3.7.27`:
 Commits since `v3.7.27`:
 
 * system_SUITE: Adapt to Erlang 24's ssl application ([`456228a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/456228a5620d6217b4e26717f8f9ec96a9b36e89))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.7.27`:
+
+* Add package changelog entries for 3.7.28 ([`1d21a2f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1d21a2f5de9f2283cc597fc753bfbde49eef585a))
