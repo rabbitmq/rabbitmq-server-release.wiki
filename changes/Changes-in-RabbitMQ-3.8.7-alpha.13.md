@@ -249,6 +249,12 @@ Commits since `v3.8.6-rc.2`:
 
 * Update rabbitmq-components.mk ([`4f5296d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4f5296d0a48f4bf877592c06b0ec0cb8335c3598))
 
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.7`:
+
+* Merge pull request #134 from rabbitmq/lrb-add-licensefinder-workarounds ([`5dc1195`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5dc1195b9936915b9a4eb1adadab142dd9212290))
+
 # Changes since RabbitMQ 3.8.7
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
@@ -813,3 +819,9 @@ Commits since `v3.8.5`:
 * Drop Exhibit B from our MPL2 file ([`98cdcf1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/98cdcf1073156f9c601e2ffd49e91728a838f6e7))
 * Switch to Mozilla Public License 2.0 (MPL 2.0) ([`c53bde0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c53bde0b7296de6704a48ec2fb00681c210e8aec))
 * Update copyright (year 2020) ([`1775e08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1775e08d5f52cbe5efef57b0a0144c5ec58c20d3))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.7`:
+
+* Merge pull request #134 from rabbitmq/lrb-add-licensefinder-workarounds ([`5dc1195`](https://github.com/rabbitmq/rabbitmq-server-release/commit/5dc1195b9936915b9a4eb1adadab142dd9212290))
