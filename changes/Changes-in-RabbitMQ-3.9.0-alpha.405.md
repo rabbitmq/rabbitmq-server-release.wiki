@@ -1523,6 +1523,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* fix zero time formatted as empty string ([`bc198330`](https://github.com/rabbitmq/rabbitmq-management/commit/bc198330dfc4d812ae3778b792c56a3f2634440f))
 * Update rabbitmq-components.mk ([`ae0fddcd`](https://github.com/rabbitmq/rabbitmq-management/commit/ae0fddcd7d9aa0c003cc74f7ea2c1fc5fd9bba0a))
 * Wording changes to follow-up with #834 ([`fc8e2e2e`](https://github.com/rabbitmq/rabbitmq-management/commit/fc8e2e2e82ed444c096b4b8b467979eae9e48eee))
 * Update global.js ([`9f1e760c`](https://github.com/rabbitmq/rabbitmq-management/commit/9f1e760cd701f93e466fda9d7dd33e2275c8d01f))
@@ -2332,6 +2333,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add files to specify license info ([`da33870`](https://github.com/rabbitmq/rabbitmq-server-release/commit/da33870e56bc4802cb58c544c8a70ef6cbe00ca4))
 * packaging/generic-unix: Fix the way we path files list to tar(1) ([`545a1ee`](https://github.com/rabbitmq/rabbitmq-server-release/commit/545a1ee68f182e933ceb4bf09d2fe4221f4db3ee))
 * Update rabbitmq-components.mk ([`0d42823`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0d428233fbbc67b226419e19d1350972f873bafc))
 * Update rabbitmq-components.mk ([`1b91df8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1b91df82dbdf56c168477c9b501fce4016788192))
@@ -6419,6 +6421,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* fix zero time formatted as empty string ([`bc198330`](https://github.com/rabbitmq/rabbitmq-management/commit/bc198330dfc4d812ae3778b792c56a3f2634440f))
 * Update rabbitmq-components.mk ([`ae0fddcd`](https://github.com/rabbitmq/rabbitmq-management/commit/ae0fddcd7d9aa0c003cc74f7ea2c1fc5fd9bba0a))
 * Wording changes to follow-up with #834 ([`fc8e2e2e`](https://github.com/rabbitmq/rabbitmq-management/commit/fc8e2e2e82ed444c096b4b8b467979eae9e48eee))
 * Update global.js ([`9f1e760c`](https://github.com/rabbitmq/rabbitmq-management/commit/9f1e760cd701f93e466fda9d7dd33e2275c8d01f))
@@ -8431,6 +8434,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Add files to specify license info ([`da33870`](https://github.com/rabbitmq/rabbitmq-server-release/commit/da33870e56bc4802cb58c544c8a70ef6cbe00ca4))
 * packaging/generic-unix: Fix the way we path files list to tar(1) ([`545a1ee`](https://github.com/rabbitmq/rabbitmq-server-release/commit/545a1ee68f182e933ceb4bf09d2fe4221f4db3ee))
 * Update rabbitmq-components.mk ([`0d42823`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0d428233fbbc67b226419e19d1350972f873bafc))
 * Update rabbitmq-components.mk ([`1b91df8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1b91df82dbdf56c168477c9b501fce4016788192))
