@@ -164,6 +164,10 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update peer_discovery_dns suite ([`352f90f22`](https://github.com/rabbitmq/rabbitmq-server/commit/352f90f22c68b5f76e8a1e4041cd4237bc1ea1e1))
+* cuttlefish 2.4.1 ([`2c77467c7`](https://github.com/rabbitmq/rabbitmq-server/commit/2c77467c73cd8a1f749df056ab330f168d41c1eb))
+* Bump cuttlefish ([`784ff332e`](https://github.com/rabbitmq/rabbitmq-server/commit/784ff332e9102c4a6131f70e76e6f2dfcee55106))
+* rabbitmq.conf.example: mention how to disable non-TLS listeners ([`bddc9a2f6`](https://github.com/rabbitmq/rabbitmq-server/commit/bddc9a2f658a0bf6034a0527161f155fd5439b53))
 * Fix bug in get_metadata function in vhost.erl module. ([`5d538afc6`](https://github.com/rabbitmq/rabbitmq-server/commit/5d538afc6ca768a2a8610464de3bc99b6ea99a89))
 * definition_import_SUITE: Skip import_case13 if quorum_queues are unsupported ([`ddd40d8a0`](https://github.com/rabbitmq/rabbitmq-server/commit/ddd40d8a04ec52fd82f30109c1bc9f91f0df0ddc))
 * Add a definition import test for #2426 ([`ff5bbbe51`](https://github.com/rabbitmq/rabbitmq-server/commit/ff5bbbe5141c093eeb20c4d836d1598d1a27aebb))
@@ -2794,6 +2798,10 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Update peer_discovery_dns suite ([`352f90f22`](https://github.com/rabbitmq/rabbitmq-server/commit/352f90f22c68b5f76e8a1e4041cd4237bc1ea1e1))
+* cuttlefish 2.4.1 ([`2c77467c7`](https://github.com/rabbitmq/rabbitmq-server/commit/2c77467c73cd8a1f749df056ab330f168d41c1eb))
+* Bump cuttlefish ([`784ff332e`](https://github.com/rabbitmq/rabbitmq-server/commit/784ff332e9102c4a6131f70e76e6f2dfcee55106))
+* rabbitmq.conf.example: mention how to disable non-TLS listeners ([`bddc9a2f6`](https://github.com/rabbitmq/rabbitmq-server/commit/bddc9a2f658a0bf6034a0527161f155fd5439b53))
 * Fix bug in get_metadata function in vhost.erl module. ([`5d538afc6`](https://github.com/rabbitmq/rabbitmq-server/commit/5d538afc6ca768a2a8610464de3bc99b6ea99a89))
 * definition_import_SUITE: Skip import_case13 if quorum_queues are unsupported ([`ddd40d8a0`](https://github.com/rabbitmq/rabbitmq-server/commit/ddd40d8a04ec52fd82f30109c1bc9f91f0df0ddc))
 * Add a definition import test for #2426 ([`ff5bbbe51`](https://github.com/rabbitmq/rabbitmq-server/commit/ff5bbbe5141c093eeb20c4d836d1598d1a27aebb))
