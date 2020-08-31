@@ -1889,6 +1889,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Fix typo ([`832a2f1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/832a2f1f949e10ad580e4f693bd9a4e8fa493ecf))
 * Update rabbitmq-components.mk ([`4c9d593`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4c9d5930da1cb79f13a8aef72ad6dc19517c92ee))
 * Update rabbitmq-components.mk ([`f67be8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f67be8dd0a4daea47744135b30fb0d69c4a3a142))
 * Update rabbitmq-components.mk ([`75a28e7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/75a28e76cd7fa427eeea43068a13c71a7ebcfc0c))
@@ -2258,6 +2259,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Update gun and eetcd deps ([`feb33bf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/feb33bf1ae09b18d5004f53c942763f1c3bc2b87))
 * Update rabbitmq-components.mk ([`0074980`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/00749809c8d79b6f08ab8788332d6cddfa42dcc6))
 * Update rabbitmq-components.mk ([`427527a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/427527ae381a9f08c5eff494a24455e08145bca6))
 * Update rabbitmq-components.mk ([`8d4fd5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8d4fd5d9896bc10b8e6856cfd22dc2af02e1f9b5))
@@ -7349,6 +7351,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Fix typo ([`832a2f1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/832a2f1f949e10ad580e4f693bd9a4e8fa493ecf))
 * Update rabbitmq-components.mk ([`4c9d593`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4c9d5930da1cb79f13a8aef72ad6dc19517c92ee))
 * Update rabbitmq-components.mk ([`f67be8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f67be8dd0a4daea47744135b30fb0d69c4a3a142))
 * Update rabbitmq-components.mk ([`75a28e7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/75a28e76cd7fa427eeea43068a13c71a7ebcfc0c))
@@ -8295,6 +8298,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.0`:
 
+* Update gun and eetcd deps ([`feb33bf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/feb33bf1ae09b18d5004f53c942763f1c3bc2b87))
 * Update rabbitmq-components.mk ([`0074980`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/00749809c8d79b6f08ab8788332d6cddfa42dcc6))
 * Update rabbitmq-components.mk ([`427527a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/427527ae381a9f08c5eff494a24455e08145bca6))
 * Update rabbitmq-components.mk ([`8d4fd5d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8d4fd5d9896bc10b8e6856cfd22dc2af02e1f9b5))
