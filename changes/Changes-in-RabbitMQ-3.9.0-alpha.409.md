@@ -959,6 +959,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Simplify post_process_payload_keycloak ([`ccd5e34`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ccd5e34505e017175e367320cc665d59e6a2cd3d))
 * Update rabbitmq-components.mk ([`a608edf`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a608edfd427f8c579f6f6dddf2cbba20a00af856))
 * Update rabbitmq-components.mk ([`4dc6b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/4dc6b245c09df832262ed8b34d71caa79f09e123))
 * Update rabbitmq-components.mk ([`abbeaa2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/abbeaa20cf70c08df5a6a352f6a670604b27662d))
