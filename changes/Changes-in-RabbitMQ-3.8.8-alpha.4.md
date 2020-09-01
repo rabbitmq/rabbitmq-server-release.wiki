@@ -57,9 +57,9 @@ Commits since `v3.8.6-rc.2`:
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
-Commits since `v3.8.6-rc.2`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`8f1b505`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8f1b505511917a814b5ea9eae82d0c96f263e640))
+* Merge pull request #52 from SimonAlling/simplify-post_process_payload_keycloak ([`db21cc3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/db21cc346aac944a8ab276cf6f862f2a1ea9b54c))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
@@ -359,19 +359,9 @@ Commits since `v3.8.5`:
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
-Commits since `v3.8.5`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`8f1b505`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8f1b505511917a814b5ea9eae82d0c96f263e640))
-* Update rabbitmq-components.mk ([`aa503bb`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/aa503bbba10d0705bddc7185a16bac183399920b))
-* Update erlang.mk ([`b84ed60`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b84ed60dcd148ca4998f55809be7afb20bd0c98e))
-* Update rabbitmq-components.mk ([`6ecb493`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6ecb493bb877328966c78660646bbf789cc58c08))
-* Revert drop of Exhibit B on MPL 2.0 ([`ab9698e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ab9698e98066ae8c4f12421d3fe8a5a7a67f02f0))
-* Update rabbitmq-components.mk ([`a1f8675`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a1f8675aa30b450f7050c4346a47f8b4f399c1bc))
-* Update LICENSE ([`728629b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/728629bcc24d17324352e80fea44d4393af6aa80))
-* Update license information in the README ([`ca8bfab`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ca8bfabdc49b2786681a96303935174c208804a4))
-* Drop Exhibit B from our MPL2 file ([`dc0768a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dc0768ab6b6ee401e833f2034a226ad24b75346f))
-* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`59eed5a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/59eed5afd10c21c70edc49535cdfd9ec3c75c4f9))
-* Update copyright (year 2020) ([`fdc3c92`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fdc3c920f2bb49c8f213550fba2ea3f4f32d4e80))
+* Merge pull request #52 from SimonAlling/simplify-post_process_payload_keycloak ([`db21cc3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/db21cc346aac944a8ab276cf6f862f2a1ea9b54c))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
