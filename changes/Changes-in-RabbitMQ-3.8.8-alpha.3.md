@@ -2,22 +2,20 @@
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.8.6`:
+Commits since `v3.8.7`:
 
-* Bump credentials_obfuscation to 2.2.0 ([`6277d1a`](https://github.com/rabbitmq/rabbitmq-common/commit/6277d1ae0d8f88d8d181c42931127744583d9145))
-* rabbit_nodes_common: Disable Dialyzer warning for diagnostics_node/1 ([`466044e`](https://github.com/rabbitmq/rabbitmq-common/commit/466044eb422206f2ea8ea86bf985a42e5556cc79))
-* rabbit_nodes_common: Handle `noport` return value from net_adm:names/1 ([`4f16eab`](https://github.com/rabbitmq/rabbitmq-common/commit/4f16eab1451b9a19816e39ad72a761484877f03a))
-* rabbitmq-dist.mk: Exclude `ebin/dep_built` from plugin packaging ([`8f9aa1b`](https://github.com/rabbitmq/rabbitmq-common/commit/8f9aa1b53473d941df477fb4d7d6f54400d4cc38))
-* Merge pull request #407 from rabbitmq/lrb-find-erl-safely ([`49c629b`](https://github.com/rabbitmq/rabbitmq-common/commit/49c629b99a8097497af410103af6592bdde65244))
+* Merge pull request #399 from rabbitmq/rabbitmq-server-2321 ([`79b7e14`](https://github.com/rabbitmq/rabbitmq-common/commit/79b7e14eb69f40c5b6d66bebfee86f5d8e8f7de9))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.6`:
+Commits since `v3.8.7`:
 
-* Merge pull request #2430 from mnxumalo/fix-getmetadata-function-in-vhost ([`9a5592654`](https://github.com/rabbitmq/rabbitmq-server/commit/9a5592654e993e7e9c238ec53a83a12107068c10))
-* feature_flags_SUITE: Use rabbit_file:recursive_*() to manage test plugin ([`826b3da10`](https://github.com/rabbitmq/rabbitmq-server/commit/826b3da1069db3f61cfc52df57faa6b4b8706206))
-* definition_import_SUITE: Skip import_case13 if quorum_queues are unsupported ([`439ff4acf`](https://github.com/rabbitmq/rabbitmq-server/commit/439ff4acf8df012765a1c1e0e855249d294dee3f))
-* Merge pull request #2426 from rabbitmq/fix-queue-args-definitions ([`5dac11ffc`](https://github.com/rabbitmq/rabbitmq-server/commit/5dac11ffca70eda97d0c810cade261b8eb9906cc))
+* Merge pull request #2435 from rabbitmq/mk-peer-discovery-dns-tests ([`5b71ef103`](https://github.com/rabbitmq/rabbitmq-server/commit/5b71ef1033f0f338a302e2d18bf7f8e194cc5316))
+* Merge pull request #2433 from rabbitmq/lrb-cuttlefish-2.4.1 ([`a6711f216`](https://github.com/rabbitmq/rabbitmq-server/commit/a6711f21633a0b607f933c8d9f9e11324a88dc2f))
+* rabbitmq.conf.example: mention how to disable non-TLS listeners ([`198d39e12`](https://github.com/rabbitmq/rabbitmq-server/commit/198d39e1299580169040a42fe23e950bf9882f47))
+* Merge pull request #2432 from rabbitmq/lrb-cuttlefish-2.4.0 ([`263a5ea2c`](https://github.com/rabbitmq/rabbitmq-server/commit/263a5ea2cac35e25edc73bcafc9d9b602ab65bd3))
+* Merge pull request #2413 from rabbitmq/rabbitmq-server-2349-2 ([`9d4c36d22`](https://github.com/rabbitmq/rabbitmq-server/commit/9d4c36d225fc974bdb86e91152ea4f6ed538d3c2))
+* Merge pull request #2349 from rabbitmq/rabbitmq-server-2321 ([`7e4c36594`](https://github.com/rabbitmq/rabbitmq-server/commit/7e4c36594f811938d05dddcd7a0e864b39de6798))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -95,9 +93,9 @@ Commits since `v3.8.6-rc.2`:
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.8.6-rc.2`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`f799bfa`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f799bfa60d6d557e565b53f98d8352dbaa1ced7b))
+* Merge pull request #234 from rabbitmq/rabbitmq-server-2321 ([`70fd934`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/70fd934560fe76b7e1dd70d84aff7d390dcae3b7))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
@@ -125,9 +123,9 @@ Commits since `v3.8.6-rc.2`:
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
-Commits since `v3.8.6-rc.2`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`9f523c8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9f523c87c1aeef557f3e8f0d5f33c70621a45e8f))
+* Merge pull request #149 from rabbitmq/rabbitmq-server-2321 ([`d888d62`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d888d624fa46049443be558baac9975a16d41800))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
@@ -137,9 +135,9 @@ Commits since `v3.8.6`:
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
-Commits since `v3.8.6-rc.2`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`8b695b9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8b695b97c92e04cc70e91c2b0e79e9b177e75dc8))
+* Merge pull request #43 from rabbitmq/rabbitmq-server-2321 ([`5e1d385`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5e1d385647dd9ab72beefc321646856a49316efa))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
@@ -149,10 +147,9 @@ Commits since `v3.8.6-rc.2`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.8.6-rc.2`:
+Commits since `v3.8.7`:
 
-* Wording changes to follow-up with #834 ([`8218e8e0`](https://github.com/rabbitmq/rabbitmq-management/commit/8218e8e08bc7abc145794a070f12c43270714aa1))
-* Update rabbitmq-components.mk ([`2bce2cb1`](https://github.com/rabbitmq/rabbitmq-management/commit/2bce2cb1d20dd840cd6f89aa3151ea77be197dd9))
+* Merge pull request #837 from luos/fix-display-of-0-time-interval ([`62fbcc0f`](https://github.com/rabbitmq/rabbitmq-management/commit/62fbcc0f7d665f5a86d452eb5ee8b4e33c4fcec2))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
@@ -186,9 +183,9 @@ Commits since `v3.8.6-rc.2`:
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
-Commits since `v3.8.6-rc.2`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`bcd6f48`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bcd6f488349ffe490acc18af2b0da41ca0f62bfc))
+* Merge pull request #67 from rabbitmq/rabbitmq-server-2321 ([`c494bf1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c494bf115a5d48a885e89609c993d47d3cb85968))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
@@ -198,9 +195,9 @@ Commits since `v3.8.6-rc.2`:
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
-Commits since `v3.8.6-rc.2`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`8c2cdfc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8c2cdfc7c0bb02259024ef7597ca8286b8bcbae7))
+* Merge pull request #125 from rabbitmq/rabbitmq-server-2321 ([`3b19c1c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3b19c1ccffa259a4e10e95b33ff180da48efd618))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
@@ -259,22 +256,20 @@ Commits since `v3.8.7`:
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.8.6`:
+Commits since `v3.8.7`:
 
-* Bump credentials_obfuscation to 2.2.0 ([`6277d1a`](https://github.com/rabbitmq/rabbitmq-common/commit/6277d1ae0d8f88d8d181c42931127744583d9145))
-* rabbit_nodes_common: Disable Dialyzer warning for diagnostics_node/1 ([`466044e`](https://github.com/rabbitmq/rabbitmq-common/commit/466044eb422206f2ea8ea86bf985a42e5556cc79))
-* rabbit_nodes_common: Handle `noport` return value from net_adm:names/1 ([`4f16eab`](https://github.com/rabbitmq/rabbitmq-common/commit/4f16eab1451b9a19816e39ad72a761484877f03a))
-* rabbitmq-dist.mk: Exclude `ebin/dep_built` from plugin packaging ([`8f9aa1b`](https://github.com/rabbitmq/rabbitmq-common/commit/8f9aa1b53473d941df477fb4d7d6f54400d4cc38))
-* Merge pull request #407 from rabbitmq/lrb-find-erl-safely ([`49c629b`](https://github.com/rabbitmq/rabbitmq-common/commit/49c629b99a8097497af410103af6592bdde65244))
+* Merge pull request #399 from rabbitmq/rabbitmq-server-2321 ([`79b7e14`](https://github.com/rabbitmq/rabbitmq-common/commit/79b7e14eb69f40c5b6d66bebfee86f5d8e8f7de9))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.6`:
+Commits since `v3.8.7`:
 
-* Merge pull request #2430 from mnxumalo/fix-getmetadata-function-in-vhost ([`9a5592654`](https://github.com/rabbitmq/rabbitmq-server/commit/9a5592654e993e7e9c238ec53a83a12107068c10))
-* feature_flags_SUITE: Use rabbit_file:recursive_*() to manage test plugin ([`826b3da10`](https://github.com/rabbitmq/rabbitmq-server/commit/826b3da1069db3f61cfc52df57faa6b4b8706206))
-* definition_import_SUITE: Skip import_case13 if quorum_queues are unsupported ([`439ff4acf`](https://github.com/rabbitmq/rabbitmq-server/commit/439ff4acf8df012765a1c1e0e855249d294dee3f))
-* Merge pull request #2426 from rabbitmq/fix-queue-args-definitions ([`5dac11ffc`](https://github.com/rabbitmq/rabbitmq-server/commit/5dac11ffca70eda97d0c810cade261b8eb9906cc))
+* Merge pull request #2435 from rabbitmq/mk-peer-discovery-dns-tests ([`5b71ef103`](https://github.com/rabbitmq/rabbitmq-server/commit/5b71ef1033f0f338a302e2d18bf7f8e194cc5316))
+* Merge pull request #2433 from rabbitmq/lrb-cuttlefish-2.4.1 ([`a6711f216`](https://github.com/rabbitmq/rabbitmq-server/commit/a6711f21633a0b607f933c8d9f9e11324a88dc2f))
+* rabbitmq.conf.example: mention how to disable non-TLS listeners ([`198d39e12`](https://github.com/rabbitmq/rabbitmq-server/commit/198d39e1299580169040a42fe23e950bf9882f47))
+* Merge pull request #2432 from rabbitmq/lrb-cuttlefish-2.4.0 ([`263a5ea2c`](https://github.com/rabbitmq/rabbitmq-server/commit/263a5ea2cac35e25edc73bcafc9d9b602ab65bd3))
+* Merge pull request #2413 from rabbitmq/rabbitmq-server-2349-2 ([`9d4c36d22`](https://github.com/rabbitmq/rabbitmq-server/commit/9d4c36d225fc974bdb86e91152ea4f6ed538d3c2))
+* Merge pull request #2349 from rabbitmq/rabbitmq-server-2321 ([`7e4c36594`](https://github.com/rabbitmq/rabbitmq-server/commit/7e4c36594f811938d05dddcd7a0e864b39de6798))
 
 ## [`rabbitmq-amqp1.0-common`](https://github.com/rabbitmq/rabbitmq-amqp1.0-common)
 
@@ -447,21 +442,9 @@ Commits since `v3.8.5`:
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.8.5`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`f799bfa`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f799bfa60d6d557e565b53f98d8352dbaa1ced7b))
-* Update rabbitmq-components.mk ([`58dec3e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/58dec3ef9f7cb4207eae59ac87206b3b1906684b))
-* Update erlang.mk ([`36c08ee`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/36c08ee7b9dd5147d116126ea7b9a40666f46f2d))
-* Update rabbitmq-components.mk ([`083b0be`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/083b0be370b75c0a8684e4cf077245f12fbc8a1a))
-* Revert drop of Exhibit B on MPL 2.0 ([`d95ce5c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d95ce5cf2354c51d49a795a20b6960e93c5467da))
-* Update rabbitmq-components.mk ([`b49712e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b49712e30281d6dbef5d11d3e01556cef7a43466))
-* Update LICENSE ([`295285c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/295285c412f398105e0ab59083e5dcf51c3a6990))
-* Drop Exhibit B from our MPL2 file ([`328f4ef`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/328f4ef31dcce63a2197e6e151420c28b1afaa36))
-* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`52007b3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/52007b3bf0ca6ee4abdeef296e581f69aace3422))
-* Merge pull request #235 from rabbitmq/mqtt_machine_bug ([`8557c0e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8557c0e0ecec2f1ba4e6db9a9d46832a1f8fe5c7))
-* Closes #233 ([`6f8bbc2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6f8bbc2ae9274ae977d2ba9d3ae6a0bfc0b3e2c5))
-* Switch to classic OTP supervisor for two modules ([`4749308`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4749308e02f112f5faaf7f6621e9aa8a2d2a2960))
-* Update copyright (year 2020) ([`ad6fe53`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ad6fe5349148560f2e71079c16c9cb0606ebff4d))
+* Merge pull request #234 from rabbitmq/rabbitmq-server-2321 ([`70fd934`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/70fd934560fe76b7e1dd70d84aff7d390dcae3b7))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
@@ -524,19 +507,9 @@ Commits since `v3.8.5`:
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
-Commits since `v3.8.5`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`9f523c8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9f523c87c1aeef557f3e8f0d5f33c70621a45e8f))
-* Update rabbitmq-components.mk ([`7fcd218`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7fcd218d09353d58277fa8a772c4e6a30a8892d1))
-* Update erlang.mk ([`6714700`](https://github.com/rabbitmq/rabbitmq-stomp/commit/67147003213500d1798a0d40e1a7ecea5cab3f15))
-* Update rabbitmq-components.mk ([`7f09e51`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7f09e517e7302b6d493c4ed4a416dfc445679364))
-* Revert drop of Exhibit B on MPL 2.0 ([`acdc44c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/acdc44cb64dd7677c79822739d1168c7c5dfe05b))
-* Update rabbitmq-components.mk ([`4e89427`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4e89427b440365175d2f5837172a4e8c1f1c3626))
-* Update LICENSE ([`8dc600f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8dc600fde7ede852af5c7bc184f02f996f0976ed))
-* Drop Exhibit B from our MPL2 file ([`ca7b44e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ca7b44eeefe4aa1dadaec77cda7f1829521ff1e1))
-* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`8473d3e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8473d3eb3af01ad865ce02e571531810096d1c5e))
-* Use a supervisor flag map here ([`cea1699`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cea16998ccb1c7a874c0181ee0157988fe31a7a2))
-* Update copyright (year 2020) ([`e7a008d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e7a008d2a0a51a6a32ee2f031f847d73f7d0d787))
+* Merge pull request #149 from rabbitmq/rabbitmq-server-2321 ([`d888d62`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d888d624fa46049443be558baac9975a16d41800))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
@@ -546,18 +519,9 @@ Commits since `v3.8.6`:
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
-Commits since `v3.8.5`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`8b695b9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8b695b97c92e04cc70e91c2b0e79e9b177e75dc8))
-* Update rabbitmq-components.mk ([`d51e717`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d51e7172a24e45e71500511acc6fef1a848ead09))
-* Update erlang.mk ([`bc23d72`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bc23d72363c40a53455721495dd1f0a4724ed94f))
-* Update rabbitmq-components.mk ([`3290b86`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3290b86442747cfa868b97ee63b04cfbc325fc07))
-* Revert drop of Exhibit B on MPL 2.0 ([`a1a504a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a1a504a34c9b42b71a5fd56e46c7ef9be7f505f8))
-* Update rabbitmq-components.mk ([`092d617`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/092d617b83987788e4f2d64d3cebd97d265ec79e))
-* Update LICENSE ([`6ac4dd3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6ac4dd35dbafa3b296b8db77e2da37a49775bcb2))
-* Drop Exhibit B from our MPL2 file ([`5887a96`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5887a96ebe4c062fe42be8179b1ce3d9ab24ca54))
-* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`a2990b5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a2990b5c6b9f9c7a4e30ab32d6f27ebf004daf99))
-* Update copyright (year 2020) ([`762d129`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/762d129fa8c45088a15a65dd9eec6e095db2eaad))
+* Merge pull request #43 from rabbitmq/rabbitmq-server-2321 ([`5e1d385`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5e1d385647dd9ab72beefc321646856a49316efa))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
@@ -576,24 +540,9 @@ Commits since `v3.8.5`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.8.5`:
+Commits since `v3.8.7`:
 
-* Wording changes to follow-up with #834 ([`8218e8e0`](https://github.com/rabbitmq/rabbitmq-management/commit/8218e8e08bc7abc145794a070f12c43270714aa1))
-* Update rabbitmq-components.mk ([`2bce2cb1`](https://github.com/rabbitmq/rabbitmq-management/commit/2bce2cb1d20dd840cd6f89aa3151ea77be197dd9))
-* Update rabbitmq-components.mk ([`ecd31dba`](https://github.com/rabbitmq/rabbitmq-management/commit/ecd31dba2454ce94fb91f129973f5290324778db))
-* Restore shebang in bin/rabbitmqadmin ([`6ebd7db5`](https://github.com/rabbitmq/rabbitmq-management/commit/6ebd7db537562c9e5e36ed97092d11cde0bd0769))
-* Update erlang.mk ([`6bcc858b`](https://github.com/rabbitmq/rabbitmq-management/commit/6bcc858b3f0480de1c8b6d6a1fb0a55aeeda8d4f))
-* Update rabbitmq-components.mk ([`aac9377b`](https://github.com/rabbitmq/rabbitmq-management/commit/aac9377b3b26e76b74ee632316104260cac29797))
-* Revert drop of Exhibit B on MPL 2.0 ([`d7be420d`](https://github.com/rabbitmq/rabbitmq-management/commit/d7be420d2309fde6ccd5ac6c5530538502040c43))
-* Update rabbitmq-components.mk ([`e38ad736`](https://github.com/rabbitmq/rabbitmq-management/commit/e38ad73687bb59dd44b270c1e3f77f758bf7cda1))
-* Merge pull request #833 from furkhat/master ([`86bdc4a6`](https://github.com/rabbitmq/rabbitmq-management/commit/86bdc4a69e90b12bbe4f97a590bd78c8bd33efe1))
-* Update LICENSE ([`2adf347e`](https://github.com/rabbitmq/rabbitmq-management/commit/2adf347e3853eb4e59326596a639e50a37554eb6))
-* Drop Exhibit B from our MPL2 file ([`949b2cd8`](https://github.com/rabbitmq/rabbitmq-management/commit/949b2cd856a163781c9972e2d6a139676cc666fd))
-* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`2263d2fa`](https://github.com/rabbitmq/rabbitmq-management/commit/2263d2fa9ab5418d23c1c166b6fdd1fab9ce381f))
-* Merge branch 'seadog007-master' ([`ea864fb9`](https://github.com/rabbitmq/rabbitmq-management/commit/ea864fb90281e908b29bbf5c0b01122317d0f0bb))
-* Merge pull request #831 from rabbitmq/rabbitmq-auth-backend-http-100-2 ([`1eb2debb`](https://github.com/rabbitmq/rabbitmq-management/commit/1eb2debb7b6784861160291c3eef3588c0dcde55))
-* Change copyright holder from Pivotal to VMware ([`158d40ed`](https://github.com/rabbitmq/rabbitmq-management/commit/158d40ed4f2f91f84f582445db53ee4460561cca))
-* Update copyright (year 2020) ([`a40b020e`](https://github.com/rabbitmq/rabbitmq-management/commit/a40b020e3dd64b6ff2ef6bd893358f5ce1130360))
+* Merge pull request #837 from luos/fix-display-of-0-time-interval ([`62fbcc0f`](https://github.com/rabbitmq/rabbitmq-management/commit/62fbcc0f7d665f5a86d452eb5ee8b4e33c4fcec2))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
@@ -676,19 +625,9 @@ Commits since `v3.8.5`:
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
-Commits since `v3.8.5`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`bcd6f48`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bcd6f488349ffe490acc18af2b0da41ca0f62bfc))
-* Update rabbitmq-components.mk ([`527d064`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/527d064b6866a047d313cc584db6e816b788b40d))
-* Update erlang.mk ([`8134959`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/81349597e3ec789caf4b0c188e6fef7d75797601))
-* Update rabbitmq-components.mk ([`f886dc1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f886dc171717a769887c741af0af69f449a2000a))
-* Revert drop of Exhibit B on MPL 2.0 ([`24a4ce5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/24a4ce5a4d61884b1050c26c8d6adfbdeecd88a5))
-* Update rabbitmq-components.mk ([`1070d74`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1070d743bd48eb5cc1b55de13e0882d04420e88d))
-* Update LICENSE ([`b8dbbef`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b8dbbef12fb5f4939335f2078f61b12a2044608a))
-* Drop Exhibit B from our MPL2 file ([`d378098`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d3780982a2943f371a8f8882158ae83ad2e7932b))
-* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`63d08c9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/63d08c9c19a3639f4db60c05ab135bc9beb97e21))
-* Merge pull request #65 from rabbitmq/rabbitmq-web-mqtt-64 ([`e997e95`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e997e9584159a4a0dfd5093eace905b607ee8df6))
-* Update copyright (year 2020) ([`93d3711`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/93d3711c3a085a3dcb20f59d236a5c34b8d74ab4))
+* Merge pull request #67 from rabbitmq/rabbitmq-server-2321 ([`c494bf1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c494bf115a5d48a885e89609c993d47d3cb85968))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
@@ -706,18 +645,9 @@ Commits since `v3.8.5`:
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
-Commits since `v3.8.5`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`8c2cdfc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8c2cdfc7c0bb02259024ef7597ca8286b8bcbae7))
-* Update rabbitmq-components.mk ([`f9f57e0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f9f57e0b3e7b8458376b900424de3950c377bad6))
-* Update erlang.mk ([`5722482`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5722482a2381ae6be877b1ef982ced2f5867f6ed))
-* Update rabbitmq-components.mk ([`8eeae62`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8eeae624c9a899854e11fd4fc2b07e91b3a71b9f))
-* Revert drop of Exhibit B on MPL 2.0 ([`7b18945`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7b189453b0cb16e690557b2894a93b580ee923b1))
-* Update rabbitmq-components.mk ([`2a00ac6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2a00ac63e9c042a3ae3e253093c6a4ceed2e5cd1))
-* Update LICENSE ([`2259744`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2259744751afbe6797d093801229dd97f3cd0155))
-* Drop Exhibit B from our MPL2 file ([`7abcfdc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7abcfdc14bb95cc3cccae9673a81c898ccc0d9cd))
-* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`c9eb59b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c9eb59b2b3b80459e5c7731e127ea48d605e9f0f))
-* Merge pull request #123 from rabbitmq/rabbitmq-web-stomp-121-followup ([`56040d2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/56040d2ba51fe9024f88d1929c2d5007aef5679e))
+* Merge pull request #125 from rabbitmq/rabbitmq-server-2321 ([`3b19c1c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3b19c1ccffa259a4e10e95b33ff180da48efd618))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
