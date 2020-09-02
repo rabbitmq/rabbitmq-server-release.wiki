@@ -10,6 +10,8 @@ Commits since `v3.8.7`:
 
 Commits since `v3.8.7`:
 
+* Merge pull request #2439 from rabbitmq/rabbitmq-mqtt-revert-233-changes ([`d38886e44`](https://github.com/rabbitmq/rabbitmq-server/commit/d38886e4424ae5d081474de1624ee911d34bb721))
+* README: link to Kubernetes Cluster Operator ([`aafaa60f1`](https://github.com/rabbitmq/rabbitmq-server/commit/aafaa60f1523ce8e0ed81b5e45e44b7b77df789d))
 * Merge pull request #2435 from rabbitmq/mk-peer-discovery-dns-tests ([`5b71ef103`](https://github.com/rabbitmq/rabbitmq-server/commit/5b71ef1033f0f338a302e2d18bf7f8e194cc5316))
 * Merge pull request #2433 from rabbitmq/lrb-cuttlefish-2.4.1 ([`a6711f216`](https://github.com/rabbitmq/rabbitmq-server/commit/a6711f21633a0b607f933c8d9f9e11324a88dc2f))
 * rabbitmq.conf.example: mention how to disable non-TLS listeners ([`198d39e12`](https://github.com/rabbitmq/rabbitmq-server/commit/198d39e1299580169040a42fe23e950bf9882f47))
@@ -95,6 +97,7 @@ Commits since `v3.8.6-rc.2`:
 
 Commits since `v3.8.7`:
 
+* Merge pull request #239 from rabbitmq/rabbitmq-mqtt-revert-233-changes ([`593d06e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/593d06e92db183cd930d32d3a5d15437244180c5))
 * Merge pull request #234 from rabbitmq/rabbitmq-server-2321 ([`70fd934`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/70fd934560fe76b7e1dd70d84aff7d390dcae3b7))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
@@ -141,9 +144,9 @@ Commits since `v3.8.7`:
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.8.6-rc.2`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`5235134`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5235134912c62b3464042bec6efc1c0c48674ae8))
+* Merge branch 'lrb-add-multicall-timeout-to-force-event-refresh' ([`6b0ce37`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6b0ce37e3cd6b656e81faa4a28c745232c4b863d))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
@@ -264,6 +267,8 @@ Commits since `v3.8.7`:
 
 Commits since `v3.8.7`:
 
+* Merge pull request #2439 from rabbitmq/rabbitmq-mqtt-revert-233-changes ([`d38886e44`](https://github.com/rabbitmq/rabbitmq-server/commit/d38886e4424ae5d081474de1624ee911d34bb721))
+* README: link to Kubernetes Cluster Operator ([`aafaa60f1`](https://github.com/rabbitmq/rabbitmq-server/commit/aafaa60f1523ce8e0ed81b5e45e44b7b77df789d))
 * Merge pull request #2435 from rabbitmq/mk-peer-discovery-dns-tests ([`5b71ef103`](https://github.com/rabbitmq/rabbitmq-server/commit/5b71ef1033f0f338a302e2d18bf7f8e194cc5316))
 * Merge pull request #2433 from rabbitmq/lrb-cuttlefish-2.4.1 ([`a6711f216`](https://github.com/rabbitmq/rabbitmq-server/commit/a6711f21633a0b607f933c8d9f9e11324a88dc2f))
 * rabbitmq.conf.example: mention how to disable non-TLS listeners ([`198d39e12`](https://github.com/rabbitmq/rabbitmq-server/commit/198d39e1299580169040a42fe23e950bf9882f47))
@@ -434,6 +439,7 @@ Commits since `v3.8.5`:
 
 Commits since `v3.8.7`:
 
+* Merge pull request #239 from rabbitmq/rabbitmq-mqtt-revert-233-changes ([`593d06e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/593d06e92db183cd930d32d3a5d15437244180c5))
 * Merge pull request #234 from rabbitmq/rabbitmq-server-2321 ([`70fd934`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/70fd934560fe76b7e1dd70d84aff7d390dcae3b7))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
@@ -515,18 +521,9 @@ Commits since `v3.8.7`:
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.8.5`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`5235134`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5235134912c62b3464042bec6efc1c0c48674ae8))
-* Update rabbitmq-components.mk ([`f89252e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f89252e147f48d89c7574e2309daf332bd767615))
-* Update erlang.mk ([`e902590`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e9025908cdcd4fc17a264a4f59f11efd4876693b))
-* Update rabbitmq-components.mk ([`03df3e1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/03df3e16b26e9016b8888c4b679f9508a794d831))
-* Revert drop of Exhibit B on MPL 2.0 ([`dddedc3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dddedc3051616164dd720f659868f0d3b99d3900))
-* Update rabbitmq-components.mk ([`6935ce3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6935ce3d6398aa7ec899b38800e6ec014787128a))
-* Update LICENSE ([`7e19d5e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7e19d5ec79df776c71b1af151f840e203f9d3b58))
-* Drop Exhibit B from our MPL2 file ([`a3a7cbd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a3a7cbd41df80b5e800eb376cda6d623505c2bf1))
-* Switch to Mozilla Public License 2.0 (MPL 2.0) ([`6d71304`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6d7130456a6b93292358f90e37d55f9d417db18b))
-* Update copyright (year 2020) ([`7ddf66f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7ddf66f939e26e0134a9f84d2db97bbfc10e9c6b))
+* Merge branch 'lrb-add-multicall-timeout-to-force-event-refresh' ([`6b0ce37`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6b0ce37e3cd6b656e81faa4a28c745232c4b863d))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
