@@ -210,9 +210,9 @@ Commits since `v3.8.6-rc.2`:
 
 ## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
 
-Commits since `v3.8.6-rc.2`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`0320d99`](https://github.com/rabbitmq/rabbitmq-aws/commit/0320d9991cff2932d83ca3b624091c4eac87c9d5))
+* Merge pull request #4 from rabbitmq/lrb-remove-fixed-version ([`19215d2`](https://github.com/rabbitmq/rabbitmq-aws/commit/19215d2247f5547fa9ad855e5248b0a6c372f011))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
@@ -652,14 +652,9 @@ Commits since `v3.8.5`:
 
 ## [`rabbitmq-aws`](https://github.com/rabbitmq/rabbitmq-aws)
 
-Commits since `v3.8.5`:
+Commits since `v3.8.7`:
 
-* Update rabbitmq-components.mk ([`0320d99`](https://github.com/rabbitmq/rabbitmq-aws/commit/0320d9991cff2932d83ca3b624091c4eac87c9d5))
-* Update rabbitmq-components.mk ([`095e37d`](https://github.com/rabbitmq/rabbitmq-aws/commit/095e37d0e3ca26f28a333cfdc4c8e563097a4267))
-* Update erlang.mk ([`80864e2`](https://github.com/rabbitmq/rabbitmq-aws/commit/80864e2fd3d7630d6f0807bd65f483c530043a18))
-* Update rabbitmq-components.mk ([`f4aeab3`](https://github.com/rabbitmq/rabbitmq-aws/commit/f4aeab303c13826f3205e19dc70e89fbf0d9674b))
-* Update rabbitmq-components.mk ([`161fd41`](https://github.com/rabbitmq/rabbitmq-aws/commit/161fd41bf06d5b25da39f299d10b6b998b300e3e))
-* Update copyright (year 2020) ([`e1ed3dc`](https://github.com/rabbitmq/rabbitmq-aws/commit/e1ed3dc2b867d71cbdca43ebb8f431a6f58d9638))
+* Merge pull request #4 from rabbitmq/lrb-remove-fixed-version ([`19215d2`](https://github.com/rabbitmq/rabbitmq-aws/commit/19215d2247f5547fa9ad855e5248b0a6c372f011))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
