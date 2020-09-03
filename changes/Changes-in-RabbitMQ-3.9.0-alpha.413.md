@@ -1648,6 +1648,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Extract user limits FF tests into its own group ([`74fbfbe6`](https://github.com/rabbitmq/rabbitmq-management/commit/74fbfbe6fcb449b141245ebfd2e4f4e5935e5a46))
 * Use await_condition in this timing-sensitive test ([`5b8ca1ab`](https://github.com/rabbitmq/rabbitmq-management/commit/5b8ca1ab5e47a8f475b7159653c353aa4fd6db13))
 * Refer to running nodes using rabbit_nodes:all_running/0 ([`c5bf412f`](https://github.com/rabbitmq/rabbitmq-management/commit/c5bf412f6fc647c501e76817057502dafdf40756))
 * Wording ([`fd033f45`](https://github.com/rabbitmq/rabbitmq-management/commit/fd033f4548fc4b73b691b423cf8484270d2e8ee0))
@@ -6684,6 +6685,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Extract user limits FF tests into its own group ([`74fbfbe6`](https://github.com/rabbitmq/rabbitmq-management/commit/74fbfbe6fcb449b141245ebfd2e4f4e5935e5a46))
 * Use await_condition in this timing-sensitive test ([`5b8ca1ab`](https://github.com/rabbitmq/rabbitmq-management/commit/5b8ca1ab5e47a8f475b7159653c353aa4fd6db13))
 * Refer to running nodes using rabbit_nodes:all_running/0 ([`c5bf412f`](https://github.com/rabbitmq/rabbitmq-management/commit/c5bf412f6fc647c501e76817057502dafdf40756))
 * Wording ([`fd033f45`](https://github.com/rabbitmq/rabbitmq-management/commit/fd033f4548fc4b73b691b423cf8484270d2e8ee0))
