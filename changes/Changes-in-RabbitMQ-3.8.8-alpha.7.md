@@ -4,12 +4,17 @@
 
 Commits since `v3.8.7`:
 
+* Merge branch 'lrb-add-multicall-timeout-to-force-event-refresh' ([`f84c304`](https://github.com/rabbitmq/rabbitmq-common/commit/f84c304b4771a56e95248b4299311081a290d484))
 * Merge pull request #399 from rabbitmq/rabbitmq-server-2321 ([`79b7e14`](https://github.com/rabbitmq/rabbitmq-common/commit/79b7e14eb69f40c5b6d66bebfee86f5d8e8f7de9))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.7`:
 
+* Run dead lettering test cases sequentially ([`59819c181`](https://github.com/rabbitmq/rabbitmq-server/commit/59819c18182005b494cf1eefcb7c8c00e32b2f1a))
+* maintenance_mode_SUITE, queue_master_location_SUITE: Enable `maintenance_mode_status` feature flag ([`5279ee725`](https://github.com/rabbitmq/rabbitmq-server/commit/5279ee725639831cef869867555802c49171dcf4))
+* Manually backport c6a5fb6ae5c61275ac994d0c57377e386d88228a ([`1684cf7ef`](https://github.com/rabbitmq/rabbitmq-server/commit/1684cf7ef4905aeed3625819b3cfa189852675ed))
+* Add timeout to rpc:multicall usage ([`0a63f080c`](https://github.com/rabbitmq/rabbitmq-server/commit/0a63f080c689f4db348e4d306fd10428499cb14e))
 * Merge pull request #2439 from rabbitmq/rabbitmq-mqtt-revert-233-changes ([`d38886e44`](https://github.com/rabbitmq/rabbitmq-server/commit/d38886e4424ae5d081474de1624ee911d34bb721))
 * README: link to Kubernetes Cluster Operator ([`aafaa60f1`](https://github.com/rabbitmq/rabbitmq-server/commit/aafaa60f1523ce8e0ed81b5e45e44b7b77df789d))
 * Merge pull request #2435 from rabbitmq/mk-peer-discovery-dns-tests ([`5b71ef103`](https://github.com/rabbitmq/rabbitmq-server/commit/5b71ef1033f0f338a302e2d18bf7f8e194cc5316))
@@ -261,12 +266,17 @@ Commits since `v3.8.7`:
 
 Commits since `v3.8.7`:
 
+* Merge branch 'lrb-add-multicall-timeout-to-force-event-refresh' ([`f84c304`](https://github.com/rabbitmq/rabbitmq-common/commit/f84c304b4771a56e95248b4299311081a290d484))
 * Merge pull request #399 from rabbitmq/rabbitmq-server-2321 ([`79b7e14`](https://github.com/rabbitmq/rabbitmq-common/commit/79b7e14eb69f40c5b6d66bebfee86f5d8e8f7de9))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.7`:
 
+* Run dead lettering test cases sequentially ([`59819c181`](https://github.com/rabbitmq/rabbitmq-server/commit/59819c18182005b494cf1eefcb7c8c00e32b2f1a))
+* maintenance_mode_SUITE, queue_master_location_SUITE: Enable `maintenance_mode_status` feature flag ([`5279ee725`](https://github.com/rabbitmq/rabbitmq-server/commit/5279ee725639831cef869867555802c49171dcf4))
+* Manually backport c6a5fb6ae5c61275ac994d0c57377e386d88228a ([`1684cf7ef`](https://github.com/rabbitmq/rabbitmq-server/commit/1684cf7ef4905aeed3625819b3cfa189852675ed))
+* Add timeout to rpc:multicall usage ([`0a63f080c`](https://github.com/rabbitmq/rabbitmq-server/commit/0a63f080c689f4db348e4d306fd10428499cb14e))
 * Merge pull request #2439 from rabbitmq/rabbitmq-mqtt-revert-233-changes ([`d38886e44`](https://github.com/rabbitmq/rabbitmq-server/commit/d38886e4424ae5d081474de1624ee911d34bb721))
 * README: link to Kubernetes Cluster Operator ([`aafaa60f1`](https://github.com/rabbitmq/rabbitmq-server/commit/aafaa60f1523ce8e0ed81b5e45e44b7b77df789d))
 * Merge pull request #2435 from rabbitmq/mk-peer-discovery-dns-tests ([`5b71ef103`](https://github.com/rabbitmq/rabbitmq-server/commit/5b71ef1033f0f338a302e2d18bf7f8e194cc5316))
