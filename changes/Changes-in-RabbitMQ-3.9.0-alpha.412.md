@@ -187,6 +187,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Run dead lettering test cases sequentially ([`4b8c24ae2`](https://github.com/rabbitmq/rabbitmq-server/commit/4b8c24ae29275bae9a582ce3d5bacd2adb116810))
 * per_vhost_connection_limit_SUITE: Use rabbit_connection_tracking:clear_tracked_connection_tables_for_this_node/0 ([`693be55f8`](https://github.com/rabbitmq/rabbitmq-server/commit/693be55f88e4cb603a002f08daf6710ed6f3fdf5))
 * Revert "tcp_listener_sup: use maps for supervisor flags and child spec" ([`e840eb23a`](https://github.com/rabbitmq/rabbitmq-server/commit/e840eb23a14dadc26b248d5727dc9d676c121739))
 * 'make dialyze' passes past the per-user limit changes ([`af25e92c3`](https://github.com/rabbitmq/rabbitmq-server/commit/af25e92c33a0c3c9afe8aa8f8df7f43f80d88cd0))
@@ -2955,6 +2956,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Run dead lettering test cases sequentially ([`4b8c24ae2`](https://github.com/rabbitmq/rabbitmq-server/commit/4b8c24ae29275bae9a582ce3d5bacd2adb116810))
 * per_vhost_connection_limit_SUITE: Use rabbit_connection_tracking:clear_tracked_connection_tables_for_this_node/0 ([`693be55f8`](https://github.com/rabbitmq/rabbitmq-server/commit/693be55f88e4cb603a002f08daf6710ed6f3fdf5))
 * Revert "tcp_listener_sup: use maps for supervisor flags and child spec" ([`e840eb23a`](https://github.com/rabbitmq/rabbitmq-server/commit/e840eb23a14dadc26b248d5727dc9d676c121739))
 * 'make dialyze' passes past the per-user limit changes ([`af25e92c3`](https://github.com/rabbitmq/rabbitmq-server/commit/af25e92c33a0c3c9afe8aa8f8df7f43f80d88cd0))
