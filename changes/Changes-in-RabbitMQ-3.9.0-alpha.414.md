@@ -1648,6 +1648,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Fix destructuring assignment. ([`7e32540a`](https://github.com/rabbitmq/rabbitmq-management/commit/7e32540a2a3c6eb417115f675c963b8bda501b31))
+* Make healthchecks failures return an HTTP 500 instead of 200. ([`eefa7700`](https://github.com/rabbitmq/rabbitmq-management/commit/eefa7700f049849b8cdc80f335c20fdac7f3ebd7))
 * Extract user limits FF tests into its own group ([`74fbfbe6`](https://github.com/rabbitmq/rabbitmq-management/commit/74fbfbe6fcb449b141245ebfd2e4f4e5935e5a46))
 * Use await_condition in this timing-sensitive test ([`5b8ca1ab`](https://github.com/rabbitmq/rabbitmq-management/commit/5b8ca1ab5e47a8f475b7159653c353aa4fd6db13))
 * Refer to running nodes using rabbit_nodes:all_running/0 ([`c5bf412f`](https://github.com/rabbitmq/rabbitmq-management/commit/c5bf412f6fc647c501e76817057502dafdf40756))
@@ -6685,6 +6687,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Fix destructuring assignment. ([`7e32540a`](https://github.com/rabbitmq/rabbitmq-management/commit/7e32540a2a3c6eb417115f675c963b8bda501b31))
+* Make healthchecks failures return an HTTP 500 instead of 200. ([`eefa7700`](https://github.com/rabbitmq/rabbitmq-management/commit/eefa7700f049849b8cdc80f335c20fdac7f3ebd7))
 * Extract user limits FF tests into its own group ([`74fbfbe6`](https://github.com/rabbitmq/rabbitmq-management/commit/74fbfbe6fcb449b141245ebfd2e4f4e5935e5a46))
 * Use await_condition in this timing-sensitive test ([`5b8ca1ab`](https://github.com/rabbitmq/rabbitmq-management/commit/5b8ca1ab5e47a8f475b7159653c353aa4fd6db13))
 * Refer to running nodes using rabbit_nodes:all_running/0 ([`c5bf412f`](https://github.com/rabbitmq/rabbitmq-management/commit/c5bf412f6fc647c501e76817057502dafdf40756))
