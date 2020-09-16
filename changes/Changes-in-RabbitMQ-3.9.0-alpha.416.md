@@ -1067,6 +1067,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add support for using extra scopes standalone ([`1d9aea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1d9aea49dfbe5d6318b388dc4b73910e89dcf905))
 * Simplify post_process_payload_keycloak ([`ccd5e34`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ccd5e34505e017175e367320cc665d59e6a2cd3d))
 * Update rabbitmq-components.mk ([`a608edf`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a608edfd427f8c579f6f6dddf2cbba20a00af856))
 * Update rabbitmq-components.mk ([`4dc6b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/4dc6b245c09df832262ed8b34d71caa79f09e123))
@@ -1211,6 +1212,20 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Remove timer ([`1488dc5`](https://github.com/rabbitmq/rabbitmq-federation/commit/1488dc51ce8c769d41e0ff6120879c95e2bdad84))
+* Give links more time to initialize [for CI] ([`bfa0487`](https://github.com/rabbitmq/rabbitmq-federation/commit/bfa0487f00dd3b085e238f4ef8e01cc8112329c5))
+* await_bindings for a limited amount of time ([`582e35f`](https://github.com/rabbitmq/rabbitmq-federation/commit/582e35f8f67b6ed9f9c245bc4b08bd1331cf9ac3))
+* Use await_binding, add vhost support ([`da7362a`](https://github.com/rabbitmq/rabbitmq-federation/commit/da7362a3b580ce47e402e335ec03fa029c879a27))
+* Log payloads received in exchange federation tests ([`68d6a4b`](https://github.com/rabbitmq/rabbitmq-federation/commit/68d6a4b68665a342c9d6b637353b69fa1a9f1439))
+* More exchange federation test massaging ([`a217b09`](https://github.com/rabbitmq/rabbitmq-federation/commit/a217b09d1f491115e943b800dc51b1fadb152435))
+* More selective assertions on link status ([`e6c4f2c`](https://github.com/rabbitmq/rabbitmq-federation/commit/e6c4f2c2e761232a886f2b3e295ae8cea2c135d3))
+* Begin splitting test groups to reduce the amount of shared state ([`9815c1f`](https://github.com/rabbitmq/rabbitmq-federation/commit/9815c1fa8c96b96de0288ffb7682c8c1f3c84682))
+* Compile ([`ba45b9a`](https://github.com/rabbitmq/rabbitmq-federation/commit/ba45b9a65a93ba8b0b5f94c9dfc9ed36d06cfc5a))
+* Make this test clean up its resources at the end ([`a607dca`](https://github.com/rabbitmq/rabbitmq-federation/commit/a607dca122b9328887ca9609eddea1e339489ef8))
+* Take virtual host into account when detecting binding propagation cycles ([`82ffd3f`](https://github.com/rabbitmq/rabbitmq-federation/commit/82ffd3fbfe3b198bb958b237c618fd2e6ce39991))
+* A WIP integration test for multi-hop intra-cluster exchange federation ([`e5b3efc`](https://github.com/rabbitmq/rabbitmq-federation/commit/e5b3efcb66070b149c0140ae338c5a47a29ff201))
+* Use a combination of cluster name and virtual host when detecting cycles ([`3672d89`](https://github.com/rabbitmq/rabbitmq-federation/commit/3672d89354e4a900ad2af8ed31a7b1eae355077c))
+* Extract cycle detection node identifier function ([`6cc2df7`](https://github.com/rabbitmq/rabbitmq-federation/commit/6cc2df7b119054d5f7b65366df15d85e3fde69ae))
 * Coerce password to a binary ([`e48d856`](https://github.com/rabbitmq/rabbitmq-federation/commit/e48d856ab015597d544d6c6154598cfd0fb235ab))
 * Update rabbitmq-components.mk ([`70163a7`](https://github.com/rabbitmq/rabbitmq-federation/commit/70163a745ac2e01eeb12367027adfe2444f81bd8))
 * Update rabbitmq-components.mk ([`36bbd89`](https://github.com/rabbitmq/rabbitmq-federation/commit/36bbd890e015ff98e8a84f05db3210093dad8ba9))
@@ -5452,6 +5467,20 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Remove timer ([`1488dc5`](https://github.com/rabbitmq/rabbitmq-federation/commit/1488dc51ce8c769d41e0ff6120879c95e2bdad84))
+* Give links more time to initialize [for CI] ([`bfa0487`](https://github.com/rabbitmq/rabbitmq-federation/commit/bfa0487f00dd3b085e238f4ef8e01cc8112329c5))
+* await_bindings for a limited amount of time ([`582e35f`](https://github.com/rabbitmq/rabbitmq-federation/commit/582e35f8f67b6ed9f9c245bc4b08bd1331cf9ac3))
+* Use await_binding, add vhost support ([`da7362a`](https://github.com/rabbitmq/rabbitmq-federation/commit/da7362a3b580ce47e402e335ec03fa029c879a27))
+* Log payloads received in exchange federation tests ([`68d6a4b`](https://github.com/rabbitmq/rabbitmq-federation/commit/68d6a4b68665a342c9d6b637353b69fa1a9f1439))
+* More exchange federation test massaging ([`a217b09`](https://github.com/rabbitmq/rabbitmq-federation/commit/a217b09d1f491115e943b800dc51b1fadb152435))
+* More selective assertions on link status ([`e6c4f2c`](https://github.com/rabbitmq/rabbitmq-federation/commit/e6c4f2c2e761232a886f2b3e295ae8cea2c135d3))
+* Begin splitting test groups to reduce the amount of shared state ([`9815c1f`](https://github.com/rabbitmq/rabbitmq-federation/commit/9815c1fa8c96b96de0288ffb7682c8c1f3c84682))
+* Compile ([`ba45b9a`](https://github.com/rabbitmq/rabbitmq-federation/commit/ba45b9a65a93ba8b0b5f94c9dfc9ed36d06cfc5a))
+* Make this test clean up its resources at the end ([`a607dca`](https://github.com/rabbitmq/rabbitmq-federation/commit/a607dca122b9328887ca9609eddea1e339489ef8))
+* Take virtual host into account when detecting binding propagation cycles ([`82ffd3f`](https://github.com/rabbitmq/rabbitmq-federation/commit/82ffd3fbfe3b198bb958b237c618fd2e6ce39991))
+* A WIP integration test for multi-hop intra-cluster exchange federation ([`e5b3efc`](https://github.com/rabbitmq/rabbitmq-federation/commit/e5b3efcb66070b149c0140ae338c5a47a29ff201))
+* Use a combination of cluster name and virtual host when detecting cycles ([`3672d89`](https://github.com/rabbitmq/rabbitmq-federation/commit/3672d89354e4a900ad2af8ed31a7b1eae355077c))
+* Extract cycle detection node identifier function ([`6cc2df7`](https://github.com/rabbitmq/rabbitmq-federation/commit/6cc2df7b119054d5f7b65366df15d85e3fde69ae))
 * Coerce password to a binary ([`e48d856`](https://github.com/rabbitmq/rabbitmq-federation/commit/e48d856ab015597d544d6c6154598cfd0fb235ab))
 * Update rabbitmq-components.mk ([`70163a7`](https://github.com/rabbitmq/rabbitmq-federation/commit/70163a745ac2e01eeb12367027adfe2444f81bd8))
 * Update rabbitmq-components.mk ([`36bbd89`](https://github.com/rabbitmq/rabbitmq-federation/commit/36bbd890e015ff98e8a84f05db3210093dad8ba9))
