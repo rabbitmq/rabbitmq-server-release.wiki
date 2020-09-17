@@ -1212,6 +1212,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Revert "Remove timer" ([`3b02f81`](https://github.com/rabbitmq/rabbitmq-federation/commit/3b02f815fffc447215341049045e86b7672c17d9))
 * Remove timer ([`1488dc5`](https://github.com/rabbitmq/rabbitmq-federation/commit/1488dc51ce8c769d41e0ff6120879c95e2bdad84))
 * Give links more time to initialize [for CI] ([`bfa0487`](https://github.com/rabbitmq/rabbitmq-federation/commit/bfa0487f00dd3b085e238f4ef8e01cc8112329c5))
 * await_bindings for a limited amount of time ([`582e35f`](https://github.com/rabbitmq/rabbitmq-federation/commit/582e35f8f67b6ed9f9c245bc4b08bd1331cf9ac3))
@@ -5467,6 +5468,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Revert "Remove timer" ([`3b02f81`](https://github.com/rabbitmq/rabbitmq-federation/commit/3b02f815fffc447215341049045e86b7672c17d9))
 * Remove timer ([`1488dc5`](https://github.com/rabbitmq/rabbitmq-federation/commit/1488dc51ce8c769d41e0ff6120879c95e2bdad84))
 * Give links more time to initialize [for CI] ([`bfa0487`](https://github.com/rabbitmq/rabbitmq-federation/commit/bfa0487f00dd3b085e238f4ef8e01cc8112329c5))
 * await_bindings for a limited amount of time ([`582e35f`](https://github.com/rabbitmq/rabbitmq-federation/commit/582e35f8f67b6ed9f9c245bc4b08bd1331cf9ac3))
