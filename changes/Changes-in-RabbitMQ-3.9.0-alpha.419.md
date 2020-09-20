@@ -2274,6 +2274,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* formatting ([`c17b4d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c17b4d41c7c371e564eb4111e3c2d43a072687de))
+* Change Reason Messages Parameters ([`47d13fe`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/47d13fec9b9d44e3df2886f7fb5973e6d185b68f))
 * Examples have graduated to a separate repository ([`e9722cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e9722cb930ded1f011d2c11bbc9cc0d127304db7))
 * GKE example: add links to ToC ([`66f86f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/66f86f44567f4c8ead70e4c2d4f6d6116253814a))
 * Ditto ([`6954fa2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6954fa25deca1361f5db15013de65cf33bf689b5))
@@ -8316,6 +8318,8 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.0`:
 
+* formatting ([`c17b4d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c17b4d41c7c371e564eb4111e3c2d43a072687de))
+* Change Reason Messages Parameters ([`47d13fe`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/47d13fec9b9d44e3df2886f7fb5973e6d185b68f))
 * Examples have graduated to a separate repository ([`e9722cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e9722cb930ded1f011d2c11bbc9cc0d127304db7))
 * GKE example: add links to ToC ([`66f86f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/66f86f44567f4c8ead70e4c2d4f6d6116253814a))
 * Ditto ([`6954fa2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6954fa25deca1361f5db15013de65cf33bf689b5))
