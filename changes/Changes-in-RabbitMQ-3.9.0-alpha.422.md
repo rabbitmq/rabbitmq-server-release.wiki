@@ -1251,6 +1251,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* exchange_SUITE: Fix format string ([`5094a3b`](https://github.com/rabbitmq/rabbitmq-federation/commit/5094a3bf30aca6ad213daffa21300feddb5a91cc))
 * Revert "Remove timer" ([`3b02f81`](https://github.com/rabbitmq/rabbitmq-federation/commit/3b02f815fffc447215341049045e86b7672c17d9))
 * Remove timer ([`1488dc5`](https://github.com/rabbitmq/rabbitmq-federation/commit/1488dc51ce8c769d41e0ff6120879c95e2bdad84))
 * Give links more time to initialize [for CI] ([`bfa0487`](https://github.com/rabbitmq/rabbitmq-federation/commit/bfa0487f00dd3b085e238f4ef8e01cc8112329c5))
@@ -1706,6 +1707,8 @@ Commits since `v3.8.0-rc.1`:
 
 * Fix destructuring assignment. ([`7e32540a`](https://github.com/rabbitmq/rabbitmq-management/commit/7e32540a2a3c6eb417115f675c963b8bda501b31))
 * Make healthchecks failures return an HTTP 500 instead of 200. ([`eefa7700`](https://github.com/rabbitmq/rabbitmq-management/commit/eefa7700f049849b8cdc80f335c20fdac7f3ebd7))
+* Allow QQs to use expired/queue ttl ([`25d36a4b`](https://github.com/rabbitmq/rabbitmq-management/commit/25d36a4bfbb9b5433f4f722b77f859785aa09d10))
+* Allow quorum queues to use reject-publish ([`e749b057`](https://github.com/rabbitmq/rabbitmq-management/commit/e749b057f0737fe1353663cbb9aa0015d8c51d84))
 * Extract user limits FF tests into its own group ([`74fbfbe6`](https://github.com/rabbitmq/rabbitmq-management/commit/74fbfbe6fcb449b141245ebfd2e4f4e5935e5a46))
 * Use await_condition in this timing-sensitive test ([`5b8ca1ab`](https://github.com/rabbitmq/rabbitmq-management/commit/5b8ca1ab5e47a8f475b7159653c353aa4fd6db13))
 * Refer to running nodes using rabbit_nodes:all_running/0 ([`c5bf412f`](https://github.com/rabbitmq/rabbitmq-management/commit/c5bf412f6fc647c501e76817057502dafdf40756))
@@ -5549,6 +5552,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* exchange_SUITE: Fix format string ([`5094a3b`](https://github.com/rabbitmq/rabbitmq-federation/commit/5094a3bf30aca6ad213daffa21300feddb5a91cc))
 * Revert "Remove timer" ([`3b02f81`](https://github.com/rabbitmq/rabbitmq-federation/commit/3b02f815fffc447215341049045e86b7672c17d9))
 * Remove timer ([`1488dc5`](https://github.com/rabbitmq/rabbitmq-federation/commit/1488dc51ce8c769d41e0ff6120879c95e2bdad84))
 * Give links more time to initialize [for CI] ([`bfa0487`](https://github.com/rabbitmq/rabbitmq-federation/commit/bfa0487f00dd3b085e238f4ef8e01cc8112329c5))
@@ -6802,6 +6806,8 @@ Commits since `v3.7.4`:
 
 * Fix destructuring assignment. ([`7e32540a`](https://github.com/rabbitmq/rabbitmq-management/commit/7e32540a2a3c6eb417115f675c963b8bda501b31))
 * Make healthchecks failures return an HTTP 500 instead of 200. ([`eefa7700`](https://github.com/rabbitmq/rabbitmq-management/commit/eefa7700f049849b8cdc80f335c20fdac7f3ebd7))
+* Allow QQs to use expired/queue ttl ([`25d36a4b`](https://github.com/rabbitmq/rabbitmq-management/commit/25d36a4bfbb9b5433f4f722b77f859785aa09d10))
+* Allow quorum queues to use reject-publish ([`e749b057`](https://github.com/rabbitmq/rabbitmq-management/commit/e749b057f0737fe1353663cbb9aa0015d8c51d84))
 * Extract user limits FF tests into its own group ([`74fbfbe6`](https://github.com/rabbitmq/rabbitmq-management/commit/74fbfbe6fcb449b141245ebfd2e4f4e5935e5a46))
 * Use await_condition in this timing-sensitive test ([`5b8ca1ab`](https://github.com/rabbitmq/rabbitmq-management/commit/5b8ca1ab5e47a8f475b7159653c353aa4fd6db13))
 * Refer to running nodes using rabbit_nodes:all_running/0 ([`c5bf412f`](https://github.com/rabbitmq/rabbitmq-management/commit/c5bf412f6fc647c501e76817057502dafdf40756))
