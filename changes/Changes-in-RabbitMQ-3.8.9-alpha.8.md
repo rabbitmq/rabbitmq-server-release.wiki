@@ -87,6 +87,7 @@ Commits since `v3.8.8`:
 
 Commits since `v3.8.8`:
 
+* exchange_SUITE: Fix format string ([`01b977b`](https://github.com/rabbitmq/rabbitmq-federation/commit/01b977b899024a21abc4054eb7c11d0ddc3aa938))
 * Update rabbitmq-components.mk ([`dd24477`](https://github.com/rabbitmq/rabbitmq-federation/commit/dd244776efed0719dc7d865ac7397a6425b2f6fd))
 * Merge pull request #115 from rabbitmq/rabbitmq-federation-114 ([`4118a03`](https://github.com/rabbitmq/rabbitmq-federation/commit/4118a03ccbed0dbc0fc2ffd16319959d67caaebd))
 * Merge pull request #117 from rabbitmq/lrb-restore-timer-rabbitmq-federation-113 ([`3b8c598`](https://github.com/rabbitmq/rabbitmq-federation/commit/3b8c598599741a61753b37ddf2bf9b348b35daff))
@@ -345,6 +346,7 @@ Commits since `v3.8.8`:
 
 Commits since `v3.8.8`:
 
+* exchange_SUITE: Fix format string ([`01b977b`](https://github.com/rabbitmq/rabbitmq-federation/commit/01b977b899024a21abc4054eb7c11d0ddc3aa938))
 * Update rabbitmq-components.mk ([`dd24477`](https://github.com/rabbitmq/rabbitmq-federation/commit/dd244776efed0719dc7d865ac7397a6425b2f6fd))
 * Merge pull request #115 from rabbitmq/rabbitmq-federation-114 ([`4118a03`](https://github.com/rabbitmq/rabbitmq-federation/commit/4118a03ccbed0dbc0fc2ffd16319959d67caaebd))
 * Merge pull request #117 from rabbitmq/lrb-restore-timer-rabbitmq-federation-113 ([`3b8c598`](https://github.com/rabbitmq/rabbitmq-federation/commit/3b8c598599741a61753b37ddf2bf9b348b35daff))
