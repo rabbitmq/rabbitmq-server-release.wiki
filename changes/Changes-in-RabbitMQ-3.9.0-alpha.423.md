@@ -187,6 +187,9 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* rabbit_fifo: type the messages lqueue ([`d2e61d4b6`](https://github.com/rabbitmq/rabbitmq-server/commit/d2e61d4b6a693defa5c29d62c8c9f3b2346e318d))
+* Test invariant: peek must not drain the queue ([`6a43f14c4`](https://github.com/rabbitmq/rabbitmq-server/commit/6a43f14c4ece18f4a29dcfa87a7335ac1eee060c))
+* Quorum Queue Peek command ([`df084aabb`](https://github.com/rabbitmq/rabbitmq-server/commit/df084aabb81132ed05ee539fb7eb32fdd863ccbe))
 * Skip another mixed versions test ([`88c3e89fc`](https://github.com/rabbitmq/rabbitmq-server/commit/88c3e89fc1bf7d437cd60d469537a5c3b495a456))
 * per_user_connection_channel_limit_SUITE: Wait for channel/connection to terminate ([`f95bb4a4b`](https://github.com/rabbitmq/rabbitmq-server/commit/f95bb4a4b1468a05c69202a2e0e03d063bc248de))
 * quorum_queue_SUITE set lower aten poll interval ([`3038f6e6e`](https://github.com/rabbitmq/rabbitmq-server/commit/3038f6e6eb3a3393420bad857582f0208caffa78))
@@ -3020,6 +3023,9 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* rabbit_fifo: type the messages lqueue ([`d2e61d4b6`](https://github.com/rabbitmq/rabbitmq-server/commit/d2e61d4b6a693defa5c29d62c8c9f3b2346e318d))
+* Test invariant: peek must not drain the queue ([`6a43f14c4`](https://github.com/rabbitmq/rabbitmq-server/commit/6a43f14c4ece18f4a29dcfa87a7335ac1eee060c))
+* Quorum Queue Peek command ([`df084aabb`](https://github.com/rabbitmq/rabbitmq-server/commit/df084aabb81132ed05ee539fb7eb32fdd863ccbe))
 * Skip another mixed versions test ([`88c3e89fc`](https://github.com/rabbitmq/rabbitmq-server/commit/88c3e89fc1bf7d437cd60d469537a5c3b495a456))
 * per_user_connection_channel_limit_SUITE: Wait for channel/connection to terminate ([`f95bb4a4b`](https://github.com/rabbitmq/rabbitmq-server/commit/f95bb4a4b1468a05c69202a2e0e03d063bc248de))
 * quorum_queue_SUITE set lower aten poll interval ([`3038f6e6e`](https://github.com/rabbitmq/rabbitmq-server/commit/3038f6e6eb3a3393420bad857582f0208caffa78))
