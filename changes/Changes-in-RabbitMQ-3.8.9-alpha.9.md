@@ -157,6 +157,7 @@ Commits since `v3.8.8`:
 
 Commits since `v3.8.8`:
 
+* Merge pull request #848 from rabbitmq/rabbitmq-management-839 ([`d387334d`](https://github.com/rabbitmq/rabbitmq-management/commit/d387334d73b14ec556a5d2da1d988144bc8c3bb5))
 * Update rabbitmq-components.mk ([`05867467`](https://github.com/rabbitmq/rabbitmq-management/commit/058674670bafc71646aca479079b868edcb41419))
 * Merge pull request #841 from coderanger/patch-1 ([`d45f241f`](https://github.com/rabbitmq/rabbitmq-management/commit/d45f241f372b310fc4a27c526e62461d5f0cfdb6))
 
@@ -416,6 +417,7 @@ Commits since `v3.8.8`:
 
 Commits since `v3.8.8`:
 
+* Merge pull request #848 from rabbitmq/rabbitmq-management-839 ([`d387334d`](https://github.com/rabbitmq/rabbitmq-management/commit/d387334d73b14ec556a5d2da1d988144bc8c3bb5))
 * Update rabbitmq-components.mk ([`05867467`](https://github.com/rabbitmq/rabbitmq-management/commit/058674670bafc71646aca479079b868edcb41419))
 * Merge pull request #841 from coderanger/patch-1 ([`d45f241f`](https://github.com/rabbitmq/rabbitmq-management/commit/d45f241f372b310fc4a27c526e62461d5f0cfdb6))
 
