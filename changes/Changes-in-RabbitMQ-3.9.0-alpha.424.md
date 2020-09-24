@@ -1708,6 +1708,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Change error to something more verbose. ([`f7627b39`](https://github.com/rabbitmq/rabbitmq-management/commit/f7627b3991195739717d2a39088e5ae1a9c36fba))
+* Respond with a Bad Request when client provides double-encoded JSON ([`316aec45`](https://github.com/rabbitmq/rabbitmq-management/commit/316aec456785fe21a672fe77cb25e54755c8c150))
 * Fix destructuring assignment. ([`7e32540a`](https://github.com/rabbitmq/rabbitmq-management/commit/7e32540a2a3c6eb417115f675c963b8bda501b31))
 * Make healthchecks failures return an HTTP 500 instead of 200. ([`eefa7700`](https://github.com/rabbitmq/rabbitmq-management/commit/eefa7700f049849b8cdc80f335c20fdac7f3ebd7))
 * Allow QQs to use expired/queue ttl ([`25d36a4b`](https://github.com/rabbitmq/rabbitmq-management/commit/25d36a4bfbb9b5433f4f722b77f859785aa09d10))
@@ -6810,6 +6812,8 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Change error to something more verbose. ([`f7627b39`](https://github.com/rabbitmq/rabbitmq-management/commit/f7627b3991195739717d2a39088e5ae1a9c36fba))
+* Respond with a Bad Request when client provides double-encoded JSON ([`316aec45`](https://github.com/rabbitmq/rabbitmq-management/commit/316aec456785fe21a672fe77cb25e54755c8c150))
 * Fix destructuring assignment. ([`7e32540a`](https://github.com/rabbitmq/rabbitmq-management/commit/7e32540a2a3c6eb417115f675c963b8bda501b31))
 * Make healthchecks failures return an HTTP 500 instead of 200. ([`eefa7700`](https://github.com/rabbitmq/rabbitmq-management/commit/eefa7700f049849b8cdc80f335c20fdac7f3ebd7))
 * Allow QQs to use expired/queue ttl ([`25d36a4b`](https://github.com/rabbitmq/rabbitmq-management/commit/25d36a4bfbb9b5433f4f722b77f859785aa09d10))
