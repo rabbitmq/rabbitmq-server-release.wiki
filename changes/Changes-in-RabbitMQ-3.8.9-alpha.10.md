@@ -16,6 +16,8 @@ Commits since `v3.8.8`:
 
 Commits since `v3.8.8`:
 
+* Make maintenance mode tests that involve QQs conditional ([`1068e3eda`](https://github.com/rabbitmq/rabbitmq-server/commit/1068e3eda4bc43168c4053dd60be9ddafcf584c1))
+* Erlang 21.3 is no longer supported, drop the CI badge ([`c6d8abfaa`](https://github.com/rabbitmq/rabbitmq-server/commit/c6d8abfaad3a87f00219e22776f7dd0bc76f9d6e))
 * Update rabbitmq-components.mk ([`3698d29c6`](https://github.com/rabbitmq/rabbitmq-server/commit/3698d29c6bd7287b90c6e748312b83bac867d77b))
 * Merge pull request #2450 from rabbitmq/aten-poll-interval ([`1d736f32c`](https://github.com/rabbitmq/rabbitmq-server/commit/1d736f32cb2f01b49d8cb079bbdec4553e374297))
 * Merge pull request #2449 from rabbitmq/lrb-revert-unintentional-assertion ([`8390ef4e9`](https://github.com/rabbitmq/rabbitmq-server/commit/8390ef4e9d3eb568d44fab33ff11d4ae16d2b5bb))
@@ -276,6 +278,8 @@ Commits since `v3.8.8`:
 
 Commits since `v3.8.8`:
 
+* Make maintenance mode tests that involve QQs conditional ([`1068e3eda`](https://github.com/rabbitmq/rabbitmq-server/commit/1068e3eda4bc43168c4053dd60be9ddafcf584c1))
+* Erlang 21.3 is no longer supported, drop the CI badge ([`c6d8abfaa`](https://github.com/rabbitmq/rabbitmq-server/commit/c6d8abfaad3a87f00219e22776f7dd0bc76f9d6e))
 * Update rabbitmq-components.mk ([`3698d29c6`](https://github.com/rabbitmq/rabbitmq-server/commit/3698d29c6bd7287b90c6e748312b83bac867d77b))
 * Merge pull request #2450 from rabbitmq/aten-poll-interval ([`1d736f32c`](https://github.com/rabbitmq/rabbitmq-server/commit/1d736f32cb2f01b49d8cb079bbdec4553e374297))
 * Merge pull request #2449 from rabbitmq/lrb-revert-unintentional-assertion ([`8390ef4e9`](https://github.com/rabbitmq/rabbitmq-server/commit/8390ef4e9d3eb568d44fab33ff11d4ae16d2b5bb))
