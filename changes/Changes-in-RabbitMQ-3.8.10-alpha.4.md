@@ -4,6 +4,7 @@
 
 Commits since `v3.8.9`:
 
+* Merge pull request #416 from nicocaille/master ([`dea70e4`](https://github.com/rabbitmq/rabbitmq-common/commit/dea70e476999a2136883e1b4df89827811863e80))
 * Merge pull request #412 from rabbitmq/lrb-update-mix_task_archive_deps ([`c159e40`](https://github.com/rabbitmq/rabbitmq-common/commit/c159e406c056cbdc584ce7886c78c5717d26d760))
 * Merge branch 'Ayanda-D-rabbitmq-per-user-connection-channel-limits' ([`3bbe26f`](https://github.com/rabbitmq/rabbitmq-common/commit/3bbe26fed31b2c13348f4533a5499813db77c3ba))
 * rpc module calls can return a {badrpc, term()} ([`04c9531`](https://github.com/rabbitmq/rabbitmq-common/commit/04c95318379ef5a2c0ef6cb6df2aeafd1a67464d))
@@ -12,6 +13,9 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Set lower poll_interval in quroum_queue_SUITE ([`59006c424`](https://github.com/rabbitmq/rabbitmq-server/commit/59006c424f63e0e76f46c090efbc760e3480e01d))
+* Merge pull request #2462 from rabbitmq/rabbitmq-management-844 ([`5d7e3eba0`](https://github.com/rabbitmq/rabbitmq-server/commit/5d7e3eba09c283d6554df81f872d552923d2bf9e))
+* Workaround for dialyzer error ([`88f934d32`](https://github.com/rabbitmq/rabbitmq-server/commit/88f934d3283ea9ca2a3a4b0d9e3931251fed0c8c))
 * Revert "Merge pull request #2441 from rabbitmq/erlang-22" ([`df1425741`](https://github.com/rabbitmq/rabbitmq-server/commit/df1425741b0218f0923dcf11ac9eba16538eb693))
 * Merge pull request #2456 from rabbitmq/lrb-fix-syslog-logging ([`d39aa4eed`](https://github.com/rabbitmq/rabbitmq-server/commit/d39aa4eedf8e970f4d1a4e83694cb0c029ff936e))
 * Merge pull request #2451 from rabbitmq/qq-consumer-priorities ([`1575085e1`](https://github.com/rabbitmq/rabbitmq-server/commit/1575085e1e96e58b9db4b1aecf15e20fd6d5c056))
@@ -69,6 +73,7 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Correct upstream URIs in this test ([`05fed55`](https://github.com/rabbitmq/rabbitmq-federation/commit/05fed55e272a87f0949c609df41e353fb8fb7593))
 * Merge pull request #118 from rabbitmq/queue-suite-flake ([`ba92e10`](https://github.com/rabbitmq/rabbitmq-federation/commit/ba92e108b143608944bd763bb3669079e5848254))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
@@ -81,6 +86,7 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Merge pull request #854 from rabbitmq/rabbitmq-management-844 ([`77fdf56e`](https://github.com/rabbitmq/rabbitmq-management/commit/77fdf56e5f7d8d17e687f1b62ca9d6592e13f495))
 * Restore the pre 23.1 behavour of lists:sublist/3 ([`4d148c84`](https://github.com/rabbitmq/rabbitmq-management/commit/4d148c8441e2384f369a90508760dcf099f024e2))
 * Extract user limits FF tests into its own group ([`f40ea674`](https://github.com/rabbitmq/rabbitmq-management/commit/f40ea67421eb5c2282bb6be96a9cf277ab6f4195))
 * Use await_condition in this timing-sensitive test ([`9bb0995f`](https://github.com/rabbitmq/rabbitmq-management/commit/9bb0995f337e5510552610895472b9154ea06f99))
@@ -103,6 +109,14 @@ Commits since `v3.8.9`:
 Commits since `v3.8.9`:
 
 * Merge pull request #40 from rabbitmq/rabbitmq-peer-discovery-aws-39 ([`720b193`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/720b1933044b913613273ba038a3a9c8bf0d77e2))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.9`:
+
+* Debian: Bump minimum required Elixir to 1.10.4 ([`86685cd`](https://github.com/rabbitmq/rabbitmq-server-release/commit/86685cd1d0814d7bc8423e2e1bea6310fee22ecd))
+* Small changes to follow name and quote style. ([`dd55dc3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/dd55dc31936d845e691a7995dd5846739b1ceb43))
+* Capture and return rabbitmq-plugins exit code in rabbitmq-script-wrapper ([`160094e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/160094eb297a678985adab01acecc2dfe8a8928b))
 
 # Changes since RabbitMQ 3.8.9
 
@@ -110,6 +124,7 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Merge pull request #416 from nicocaille/master ([`dea70e4`](https://github.com/rabbitmq/rabbitmq-common/commit/dea70e476999a2136883e1b4df89827811863e80))
 * Merge pull request #412 from rabbitmq/lrb-update-mix_task_archive_deps ([`c159e40`](https://github.com/rabbitmq/rabbitmq-common/commit/c159e406c056cbdc584ce7886c78c5717d26d760))
 * Merge branch 'Ayanda-D-rabbitmq-per-user-connection-channel-limits' ([`3bbe26f`](https://github.com/rabbitmq/rabbitmq-common/commit/3bbe26fed31b2c13348f4533a5499813db77c3ba))
 * rpc module calls can return a {badrpc, term()} ([`04c9531`](https://github.com/rabbitmq/rabbitmq-common/commit/04c95318379ef5a2c0ef6cb6df2aeafd1a67464d))
@@ -118,6 +133,9 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Set lower poll_interval in quroum_queue_SUITE ([`59006c424`](https://github.com/rabbitmq/rabbitmq-server/commit/59006c424f63e0e76f46c090efbc760e3480e01d))
+* Merge pull request #2462 from rabbitmq/rabbitmq-management-844 ([`5d7e3eba0`](https://github.com/rabbitmq/rabbitmq-server/commit/5d7e3eba09c283d6554df81f872d552923d2bf9e))
+* Workaround for dialyzer error ([`88f934d32`](https://github.com/rabbitmq/rabbitmq-server/commit/88f934d3283ea9ca2a3a4b0d9e3931251fed0c8c))
 * Revert "Merge pull request #2441 from rabbitmq/erlang-22" ([`df1425741`](https://github.com/rabbitmq/rabbitmq-server/commit/df1425741b0218f0923dcf11ac9eba16538eb693))
 * Merge pull request #2456 from rabbitmq/lrb-fix-syslog-logging ([`d39aa4eed`](https://github.com/rabbitmq/rabbitmq-server/commit/d39aa4eedf8e970f4d1a4e83694cb0c029ff936e))
 * Merge pull request #2451 from rabbitmq/qq-consumer-priorities ([`1575085e1`](https://github.com/rabbitmq/rabbitmq-server/commit/1575085e1e96e58b9db4b1aecf15e20fd6d5c056))
@@ -175,6 +193,7 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Correct upstream URIs in this test ([`05fed55`](https://github.com/rabbitmq/rabbitmq-federation/commit/05fed55e272a87f0949c609df41e353fb8fb7593))
 * Merge pull request #118 from rabbitmq/queue-suite-flake ([`ba92e10`](https://github.com/rabbitmq/rabbitmq-federation/commit/ba92e108b143608944bd763bb3669079e5848254))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
@@ -187,6 +206,7 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Merge pull request #854 from rabbitmq/rabbitmq-management-844 ([`77fdf56e`](https://github.com/rabbitmq/rabbitmq-management/commit/77fdf56e5f7d8d17e687f1b62ca9d6592e13f495))
 * Restore the pre 23.1 behavour of lists:sublist/3 ([`4d148c84`](https://github.com/rabbitmq/rabbitmq-management/commit/4d148c8441e2384f369a90508760dcf099f024e2))
 * Extract user limits FF tests into its own group ([`f40ea674`](https://github.com/rabbitmq/rabbitmq-management/commit/f40ea67421eb5c2282bb6be96a9cf277ab6f4195))
 * Use await_condition in this timing-sensitive test ([`9bb0995f`](https://github.com/rabbitmq/rabbitmq-management/commit/9bb0995f337e5510552610895472b9154ea06f99))
@@ -209,3 +229,11 @@ Commits since `v3.8.9`:
 Commits since `v3.8.9`:
 
 * Merge pull request #40 from rabbitmq/rabbitmq-peer-discovery-aws-39 ([`720b193`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/720b1933044b913613273ba038a3a9c8bf0d77e2))
+
+## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
+
+Commits since `v3.8.9`:
+
+* Debian: Bump minimum required Elixir to 1.10.4 ([`86685cd`](https://github.com/rabbitmq/rabbitmq-server-release/commit/86685cd1d0814d7bc8423e2e1bea6310fee22ecd))
+* Small changes to follow name and quote style. ([`dd55dc3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/dd55dc31936d845e691a7995dd5846739b1ceb43))
+* Capture and return rabbitmq-plugins exit code in rabbitmq-script-wrapper ([`160094e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/160094eb297a678985adab01acecc2dfe8a8928b))
