@@ -1831,6 +1831,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Add gen_server:call to PID on closing connection request ([`0a19821f`](https://github.com/rabbitmq/rabbitmq-management/commit/0a19821f55acdf0f8fcebc429ce372730ff69749))
 * rabbit_mgmt_http_health_checks_SUITE: Remove trailing whitespaces ([`55feba3c`](https://github.com/rabbitmq/rabbitmq-management/commit/55feba3c89c5ff4aba5366d565b5dc6a94aaebdc))
 * rabbit_mgmt_http_health_checks_SUITE: Don't import unused functions ([`1e350c88`](https://github.com/rabbitmq/rabbitmq-management/commit/1e350c88e7ca93ff91a2e265c112c26c9ba05083))
 * rabbit_mgmt_http_health_checks_SUITE: Pay attention to rabbit_ct_broker_helpers:enable_feature_flag() return value ([`18b0779f`](https://github.com/rabbitmq/rabbitmq-management/commit/18b0779fd3a25a0740a70863dbe265151836e4a8))
@@ -7080,6 +7081,7 @@ Commits since `v3.7.0`:
 
 Commits since `v3.7.4`:
 
+* Add gen_server:call to PID on closing connection request ([`0a19821f`](https://github.com/rabbitmq/rabbitmq-management/commit/0a19821f55acdf0f8fcebc429ce372730ff69749))
 * rabbit_mgmt_http_health_checks_SUITE: Remove trailing whitespaces ([`55feba3c`](https://github.com/rabbitmq/rabbitmq-management/commit/55feba3c89c5ff4aba5366d565b5dc6a94aaebdc))
 * rabbit_mgmt_http_health_checks_SUITE: Don't import unused functions ([`1e350c88`](https://github.com/rabbitmq/rabbitmq-management/commit/1e350c88e7ca93ff91a2e265c112c26c9ba05083))
 * rabbit_mgmt_http_health_checks_SUITE: Pay attention to rabbit_ct_broker_helpers:enable_feature_flag() return value ([`18b0779f`](https://github.com/rabbitmq/rabbitmq-management/commit/18b0779fd3a25a0740a70863dbe265151836e4a8))
