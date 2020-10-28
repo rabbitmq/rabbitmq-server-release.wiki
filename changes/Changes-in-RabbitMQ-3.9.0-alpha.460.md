@@ -218,6 +218,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Improved wording ([`d9a1355df`](https://github.com/rabbitmq/rabbitmq-server/commit/d9a1355dfac8b8426608e43605291e3766f0977c))
 * Rename process group to non_amqp_connection ([`016a714b6`](https://github.com/rabbitmq/rabbitmq-server/commit/016a714b607eb7b7620ab9142d3195dbe45bc071))
 * Add comments on force_event_refresh handling ([`2a0126c96`](https://github.com/rabbitmq/rabbitmq-server/commit/2a0126c9644b198d7521ba2b90d990ec1de34c5b))
 * Add rabbit_external_connections process group ([`4f58002b5`](https://github.com/rabbitmq/rabbitmq-server/commit/4f58002b519b08830352c036a4481694e01bd047))
@@ -3257,6 +3258,7 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* Improved wording ([`d9a1355df`](https://github.com/rabbitmq/rabbitmq-server/commit/d9a1355dfac8b8426608e43605291e3766f0977c))
 * Rename process group to non_amqp_connection ([`016a714b6`](https://github.com/rabbitmq/rabbitmq-server/commit/016a714b607eb7b7620ab9142d3195dbe45bc071))
 * Add comments on force_event_refresh handling ([`2a0126c96`](https://github.com/rabbitmq/rabbitmq-server/commit/2a0126c9644b198d7521ba2b90d990ec1de34c5b))
 * Add rabbit_external_connections process group ([`4f58002b5`](https://github.com/rabbitmq/rabbitmq-server/commit/4f58002b519b08830352c036a4481694e01bd047))
