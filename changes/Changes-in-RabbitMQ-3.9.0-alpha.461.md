@@ -1253,6 +1253,8 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* Coerce extracted username to a binary, more logging ([`71f88aa`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/71f88aa571c362d6165c2498d372cde7bc3e1b5c))
+* Improved wording ([`a86bed0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a86bed0fdc3487bf062ea9b7869d4f889748b50b))
 * Update rabbitmq-components.mk ([`7dfa12e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7dfa12e8b3f79bb4fea12a8d3c2aafe49779896d))
 * Update rabbitmq-components.mk ([`eb4e631`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/eb4e63103745a8afcfc6b40b783b92fd51e53af6))
 * Update rabbitmq-components.mk ([`c7267b0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c7267b06d87bc552883f974b56a67f7b3f9c93aa))
@@ -5491,6 +5493,8 @@ Commits since `v3.7.1`:
 
 Commits since `v3.7.0`:
 
+* Coerce extracted username to a binary, more logging ([`71f88aa`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/71f88aa571c362d6165c2498d372cde7bc3e1b5c))
+* Improved wording ([`a86bed0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a86bed0fdc3487bf062ea9b7869d4f889748b50b))
 * Update rabbitmq-components.mk ([`7dfa12e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7dfa12e8b3f79bb4fea12a8d3c2aafe49779896d))
 * Update rabbitmq-components.mk ([`eb4e631`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/eb4e63103745a8afcfc6b40b783b92fd51e53af6))
 * Update rabbitmq-components.mk ([`c7267b0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c7267b06d87bc552883f974b56a67f7b3f9c93aa))
