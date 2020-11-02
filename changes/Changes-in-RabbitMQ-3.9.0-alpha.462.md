@@ -4,6 +4,7 @@
 
 Commits since `v3.8.0-rc.1`:
 
+* Part of rabbitmq/rabbitmq-auth-mechanism-ssl#12 ([`741e009`](https://github.com/rabbitmq/rabbitmq-common/commit/741e0092d59c784cf5cbb234d183544ee2db779e))
 * Remove a (now) unused delegate ([`5cb5414`](https://github.com/rabbitmq/rabbitmq-common/commit/5cb54148ba82e1e8eb86355826aaaf4ab0c402ec))
 * Remove code to guess thread pool size ([`72c83dd`](https://github.com/rabbitmq/rabbitmq-common/commit/72c83dd0e9cdd5d86b3a3a0b63879ae3b3867ac6))
 * Update Cowboy to 2.8.0 ([`d6203ac`](https://github.com/rabbitmq/rabbitmq-common/commit/d6203ace52e4b102885f9efeebc433ac6eb60c9d))
@@ -218,6 +219,13 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.8.0-rc.1`:
 
+* quorum_queue_SUITE: Wait for the two queues to start in restart_all_types/1 ([`b9e83d5a2`](https://github.com/rabbitmq/rabbitmq-server/commit/b9e83d5a2b244c4a15b36e6ca1e5f28101d92af7))
+* publisher_confirms_parallel_SUITE: Don't run `confirm_minority` in parallel ([`80406d914`](https://github.com/rabbitmq/rabbitmq-server/commit/80406d91428326e8c4dcad039901b8eebc07bd2f))
+* rabbit_stream_queue_SUITE: Increase timeout in receive_batch/3 ([`a0f2e347a`](https://github.com/rabbitmq/rabbitmq-server/commit/a0f2e347ac6cbc3ce0b6e6d0643aecc1664a7cb9))
+* Fix unknown type specs ([`a5b2add13`](https://github.com/rabbitmq/rabbitmq-server/commit/a5b2add13dad99d6fa66ce3244ce4d2e6e5e468a))
+* rabbit_variable_queue: Ensure modified state is not discarded in ifold ([`3215357d9`](https://github.com/rabbitmq/rabbitmq-server/commit/3215357d971a04a425bcc287bf9e4f57a8198f7f))
+* Make it possible to extract username from certificate SANs ([`13b2b0f52`](https://github.com/rabbitmq/rabbitmq-server/commit/13b2b0f522499b6d2fa48c1349213418500ba6c4))
+* Add missing 'byte' type to amqp 0.9.1 record conversion ([`4c7a176d2`](https://github.com/rabbitmq/rabbitmq-server/commit/4c7a176d22cd271e6bc1bdbcd73bc0eb8c943551))
 * Improved wording ([`d9a1355df`](https://github.com/rabbitmq/rabbitmq-server/commit/d9a1355dfac8b8426608e43605291e3766f0977c))
 * Rename process group to non_amqp_connection ([`016a714b6`](https://github.com/rabbitmq/rabbitmq-server/commit/016a714b607eb7b7620ab9142d3195dbe45bc071))
 * Add comments on force_event_refresh handling ([`2a0126c96`](https://github.com/rabbitmq/rabbitmq-server/commit/2a0126c9644b198d7521ba2b90d990ec1de34c5b))
@@ -2811,6 +2819,7 @@ Commits since `v3.8.0-rc.1`:
 
 Commits since `v3.7.4`:
 
+* Part of rabbitmq/rabbitmq-auth-mechanism-ssl#12 ([`741e009`](https://github.com/rabbitmq/rabbitmq-common/commit/741e0092d59c784cf5cbb234d183544ee2db779e))
 * Remove a (now) unused delegate ([`5cb5414`](https://github.com/rabbitmq/rabbitmq-common/commit/5cb54148ba82e1e8eb86355826aaaf4ab0c402ec))
 * Remove code to guess thread pool size ([`72c83dd`](https://github.com/rabbitmq/rabbitmq-common/commit/72c83dd0e9cdd5d86b3a3a0b63879ae3b3867ac6))
 * Update Cowboy to 2.8.0 ([`d6203ac`](https://github.com/rabbitmq/rabbitmq-common/commit/d6203ace52e4b102885f9efeebc433ac6eb60c9d))
@@ -3260,6 +3269,13 @@ Commits since `v3.7.4`:
 
 Commits since `v3.7.4`:
 
+* quorum_queue_SUITE: Wait for the two queues to start in restart_all_types/1 ([`b9e83d5a2`](https://github.com/rabbitmq/rabbitmq-server/commit/b9e83d5a2b244c4a15b36e6ca1e5f28101d92af7))
+* publisher_confirms_parallel_SUITE: Don't run `confirm_minority` in parallel ([`80406d914`](https://github.com/rabbitmq/rabbitmq-server/commit/80406d91428326e8c4dcad039901b8eebc07bd2f))
+* rabbit_stream_queue_SUITE: Increase timeout in receive_batch/3 ([`a0f2e347a`](https://github.com/rabbitmq/rabbitmq-server/commit/a0f2e347ac6cbc3ce0b6e6d0643aecc1664a7cb9))
+* Fix unknown type specs ([`a5b2add13`](https://github.com/rabbitmq/rabbitmq-server/commit/a5b2add13dad99d6fa66ce3244ce4d2e6e5e468a))
+* rabbit_variable_queue: Ensure modified state is not discarded in ifold ([`3215357d9`](https://github.com/rabbitmq/rabbitmq-server/commit/3215357d971a04a425bcc287bf9e4f57a8198f7f))
+* Make it possible to extract username from certificate SANs ([`13b2b0f52`](https://github.com/rabbitmq/rabbitmq-server/commit/13b2b0f522499b6d2fa48c1349213418500ba6c4))
+* Add missing 'byte' type to amqp 0.9.1 record conversion ([`4c7a176d2`](https://github.com/rabbitmq/rabbitmq-server/commit/4c7a176d22cd271e6bc1bdbcd73bc0eb8c943551))
 * Improved wording ([`d9a1355df`](https://github.com/rabbitmq/rabbitmq-server/commit/d9a1355dfac8b8426608e43605291e3766f0977c))
 * Rename process group to non_amqp_connection ([`016a714b6`](https://github.com/rabbitmq/rabbitmq-server/commit/016a714b607eb7b7620ab9142d3195dbe45bc071))
 * Add comments on force_event_refresh handling ([`2a0126c96`](https://github.com/rabbitmq/rabbitmq-server/commit/2a0126c9644b198d7521ba2b90d990ec1de34c5b))
