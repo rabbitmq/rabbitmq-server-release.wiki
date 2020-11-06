@@ -4,6 +4,7 @@
 
 Commits since `v3.8.9`:
 
+* Merge pull request #422 from rabbitmq/mk-rabbitmq-auth-mechanism-ssl-12 ([`fb35602`](https://github.com/rabbitmq/rabbitmq-common/commit/fb35602affbda499a560441315e1c233ddb10d30))
 * Merge pull request #420 from rabbitmq/rabbitmq-server-2473 ([`d35c8fd`](https://github.com/rabbitmq/rabbitmq-common/commit/d35c8fdbfa33e47bbb4981a5628aa84a12666277))
 * rabbit_env: Fix parsing of $CONF_ENV_FILE output ([`d59db9e`](https://github.com/rabbitmq/rabbitmq-common/commit/d59db9e033a58e1e7cd23ccf4499c4d190f17ede))
 * Update Cowboy to 2.8.0 ([`bcf498a`](https://github.com/rabbitmq/rabbitmq-common/commit/bcf498a5e740388aa431498e30ecba71d4f4d7f6))
@@ -18,6 +19,12 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Merge pull request #2494 from rabbitmq/rabbitmq-server-2493 ([`bb1f9974b`](https://github.com/rabbitmq/rabbitmq-server/commit/bb1f9974ba2d6de2cef2974e2ece01facbc642b5))
+* Merge pull request #2489 from rabbitmq/rabbitmq-server-2488 ([`333a4959a`](https://github.com/rabbitmq/rabbitmq-server/commit/333a4959adeeda95e4932b41c6d3b6327b76eaa7))
+* publisher_confirms_parallel_SUITE: Don't run `confirm_minority` in parallel ([`cdcf30380`](https://github.com/rabbitmq/rabbitmq-server/commit/cdcf303804586424aaa9c553ca310f4281bb79f5))
+* Merge pull request #2491 from rabbitmq/dialyzer-type-fixes ([`6e52eea1a`](https://github.com/rabbitmq/rabbitmq-server/commit/6e52eea1ac24957f877b708ac3049db62e3e7f0d))
+* Merge pull request #2487 from rabbitmq/mk-rabbitmq-auth-mechanism-ssl-12 ([`c79c58858`](https://github.com/rabbitmq/rabbitmq-server/commit/c79c588588049d0ef8a2f6538b5a9f6ff74fd657))
+* Improved wording ([`b484b4dcf`](https://github.com/rabbitmq/rabbitmq-server/commit/b484b4dcf7cb158b52288c979c8a2a5eea2790a3))
 * Merge pull request #2478 from rabbitmq/rabbitmq-server-2473 ([`6e95b371b`](https://github.com/rabbitmq/rabbitmq-server/commit/6e95b371b3e58d25674950d2142abd15f814b472))
 * Switch per_user suite to query feature flag ([`1581dd113`](https://github.com/rabbitmq/rabbitmq-server/commit/1581dd113059a0e4546c9bdb366e41df23040a7c))
 * Ignore some tests when for mixed versions ([`b160c4019`](https://github.com/rabbitmq/rabbitmq-server/commit/b160c40195e323f40f102e5bccd6b714d7032a1e))
@@ -132,6 +139,7 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Merge pull request #13 from rabbitmq/mk-rabbitmq-auth-mechanism-ssl-12 ([`9388a78`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9388a7866985c43526ee6b4e54f6c2ec47db15b6))
 * Update rabbitmq-components.mk ([`aa121d1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/aa121d19595de16a712002c720ee73296d5f8622))
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
@@ -365,6 +373,7 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Merge pull request #422 from rabbitmq/mk-rabbitmq-auth-mechanism-ssl-12 ([`fb35602`](https://github.com/rabbitmq/rabbitmq-common/commit/fb35602affbda499a560441315e1c233ddb10d30))
 * Merge pull request #420 from rabbitmq/rabbitmq-server-2473 ([`d35c8fd`](https://github.com/rabbitmq/rabbitmq-common/commit/d35c8fdbfa33e47bbb4981a5628aa84a12666277))
 * rabbit_env: Fix parsing of $CONF_ENV_FILE output ([`d59db9e`](https://github.com/rabbitmq/rabbitmq-common/commit/d59db9e033a58e1e7cd23ccf4499c4d190f17ede))
 * Update Cowboy to 2.8.0 ([`bcf498a`](https://github.com/rabbitmq/rabbitmq-common/commit/bcf498a5e740388aa431498e30ecba71d4f4d7f6))
@@ -379,6 +388,12 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Merge pull request #2494 from rabbitmq/rabbitmq-server-2493 ([`bb1f9974b`](https://github.com/rabbitmq/rabbitmq-server/commit/bb1f9974ba2d6de2cef2974e2ece01facbc642b5))
+* Merge pull request #2489 from rabbitmq/rabbitmq-server-2488 ([`333a4959a`](https://github.com/rabbitmq/rabbitmq-server/commit/333a4959adeeda95e4932b41c6d3b6327b76eaa7))
+* publisher_confirms_parallel_SUITE: Don't run `confirm_minority` in parallel ([`cdcf30380`](https://github.com/rabbitmq/rabbitmq-server/commit/cdcf303804586424aaa9c553ca310f4281bb79f5))
+* Merge pull request #2491 from rabbitmq/dialyzer-type-fixes ([`6e52eea1a`](https://github.com/rabbitmq/rabbitmq-server/commit/6e52eea1ac24957f877b708ac3049db62e3e7f0d))
+* Merge pull request #2487 from rabbitmq/mk-rabbitmq-auth-mechanism-ssl-12 ([`c79c58858`](https://github.com/rabbitmq/rabbitmq-server/commit/c79c588588049d0ef8a2f6538b5a9f6ff74fd657))
+* Improved wording ([`b484b4dcf`](https://github.com/rabbitmq/rabbitmq-server/commit/b484b4dcf7cb158b52288c979c8a2a5eea2790a3))
 * Merge pull request #2478 from rabbitmq/rabbitmq-server-2473 ([`6e95b371b`](https://github.com/rabbitmq/rabbitmq-server/commit/6e95b371b3e58d25674950d2142abd15f814b472))
 * Switch per_user suite to query feature flag ([`1581dd113`](https://github.com/rabbitmq/rabbitmq-server/commit/1581dd113059a0e4546c9bdb366e41df23040a7c))
 * Ignore some tests when for mixed versions ([`b160c4019`](https://github.com/rabbitmq/rabbitmq-server/commit/b160c40195e323f40f102e5bccd6b714d7032a1e))
@@ -493,6 +508,7 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Merge pull request #13 from rabbitmq/mk-rabbitmq-auth-mechanism-ssl-12 ([`9388a78`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9388a7866985c43526ee6b4e54f6c2ec47db15b6))
 * Update rabbitmq-components.mk ([`aa121d1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/aa121d19595de16a712002c720ee73296d5f8622))
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
