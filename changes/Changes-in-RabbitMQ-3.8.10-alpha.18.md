@@ -360,6 +360,7 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Add package changelog entries for 3.8.10-beta.1 ([`12a7681`](https://github.com/rabbitmq/rabbitmq-server-release/commit/12a7681f406757443f262e5849e3aa30a699d66f))
 * RPM: Use same build & runtime dependencies for all RPM-based distributions ([`3235212`](https://github.com/rabbitmq/rabbitmq-server-release/commit/323521236a16000a5992c35a9f743babf307a5d6))
 * RPM: Do not depend on `epmd` ([`719f64d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/719f64d7dbb5c6415904d1e1538fbba928aecc96))
 * Update rabbitmq-components.mk ([`1d1aafb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1d1aafb58ae8ada4bc1f8adfe02763a5c8d74a04))
@@ -729,6 +730,7 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Add package changelog entries for 3.8.10-beta.1 ([`12a7681`](https://github.com/rabbitmq/rabbitmq-server-release/commit/12a7681f406757443f262e5849e3aa30a699d66f))
 * RPM: Use same build & runtime dependencies for all RPM-based distributions ([`3235212`](https://github.com/rabbitmq/rabbitmq-server-release/commit/323521236a16000a5992c35a9f743babf307a5d6))
 * RPM: Do not depend on `epmd` ([`719f64d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/719f64d7dbb5c6415904d1e1538fbba928aecc96))
 * Update rabbitmq-components.mk ([`1d1aafb`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1d1aafb58ae8ada4bc1f8adfe02763a5c8d74a04))
