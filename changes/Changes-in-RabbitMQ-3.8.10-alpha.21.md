@@ -144,9 +144,12 @@ Commits since `v3.8.9`:
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
 
-Commits since `v3.8.9`:
+Commits since `v3.8.10-beta.1`:
 
-* Update rabbitmq-components.mk ([`44ef6c5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/44ef6c54094513f1b4c07931b4ebf8ae94b3141d))
+* rabbit_exchange_type_consistent_hash_SUITE: Bump wait_for_confirms to 5 minutes ([`33ec353`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/33ec353fe904b3eaa75f6f63ab140d23a64d9fae))
+* rabbit_exchange_type_consistent_hash_SUITE: Use ?assertEqual instead of matching ([`f225eb1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f225eb1d8ecc1bfda46a7650fda1676d445bf5b3))
+* rabbit_exchange_type_consistent_hash_SUITE: Wait for confirms for 60 seconds ([`887ddef`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/887ddefb8b04aa6f4f621562835281005ec65279))
+* Merge pull request #50 from rabbitmq/lrb-confirm-timeout-is-seconds ([`37c5072`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/37c5072e587023b4ec2863c37438dc6257013fb9))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
@@ -169,9 +172,9 @@ Commits since `v3.8.9`:
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
-Commits since `v3.8.9`:
+Commits since `v3.8.10-beta.1`:
 
-* Update rabbitmq-components.mk ([`7decd52`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7decd529504d850964d73f74ec12c9c905ad78ce))
+* Merge pull request #21 from rabbitmq/lrb-confirm-timeout-is-seconds ([`605c41c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/605c41c4ef0eb96674a17a6a6ab74672c2d187a9))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
@@ -236,33 +239,9 @@ Commits since `v3.8.9`:
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.8.9`:
+Commits since `v3.8.10-beta.1`:
 
-* rabbit_mgmt_http_health_checks_SUITE: Remove trailing whitespaces ([`f0ae7ca6`](https://github.com/rabbitmq/rabbitmq-management/commit/f0ae7ca6ef53112314ab448c2f1b45afb6862ca4))
-* rabbit_mgmt_http_health_checks_SUITE: Don't import unused functions ([`1897a5b9`](https://github.com/rabbitmq/rabbitmq-management/commit/1897a5b9d38c37f033b00259b6826412ae3c71a3))
-* rabbit_mgmt_http_health_checks_SUITE: Pay attention to rabbit_ct_broker_helpers:enable_feature_flag() return value ([`f9ccb4a6`](https://github.com/rabbitmq/rabbitmq-management/commit/f9ccb4a6dc4c027d5cd642e6075dbe8a7d7f91eb))
-* Update rabbitmq-components.mk ([`8e7cf563`](https://github.com/rabbitmq/rabbitmq-management/commit/8e7cf563bb034b01a0a90f32c8694aefa7fc2dc3))
-* Merge pull request #859 from rabbitmq/rabbitmq-management-857 ([`129cd699`](https://github.com/rabbitmq/rabbitmq-management/commit/129cd6997058925145bcee886f469efde558b76e))
-* Merge pull request #858 from rabbitmq/document-health-checks ([`cd91b095`](https://github.com/rabbitmq/rabbitmq-management/commit/cd91b0951cbf2df3dd27d9fb9409170e5923a879))
-* Merge pull request #856 from rabbitmq/rabbitmq-management-855 ([`97c64a48`](https://github.com/rabbitmq/rabbitmq-management/commit/97c64a48defe8324d01a8f9c241be5d8a5061b10))
-* Merge pull request #838 from rabbitmq/auth-attempt-metrics ([`cee032cc`](https://github.com/rabbitmq/rabbitmq-management/commit/cee032cc20f5b006a16253cdc5b0f0560d550b0b))
-* Merge pull request #854 from rabbitmq/rabbitmq-management-844 ([`77fdf56e`](https://github.com/rabbitmq/rabbitmq-management/commit/77fdf56e5f7d8d17e687f1b62ca9d6592e13f495))
-* Restore the pre 23.1 behavour of lists:sublist/3 ([`4d148c84`](https://github.com/rabbitmq/rabbitmq-management/commit/4d148c8441e2384f369a90508760dcf099f024e2))
-* Extract user limits FF tests into its own group ([`f40ea674`](https://github.com/rabbitmq/rabbitmq-management/commit/f40ea67421eb5c2282bb6be96a9cf277ab6f4195))
-* Use await_condition in this timing-sensitive test ([`9bb0995f`](https://github.com/rabbitmq/rabbitmq-management/commit/9bb0995f337e5510552610895472b9154ea06f99))
-* Refer to running nodes using rabbit_nodes:all_running/0 ([`13bbbdcc`](https://github.com/rabbitmq/rabbitmq-management/commit/13bbbdcc1f1127049dabc3c59cfe7dcce1c0bc25))
-* Wording ([`825897e7`](https://github.com/rabbitmq/rabbitmq-management/commit/825897e7fbfe9c3bd02a466530ee085bfaa6c04c))
-* Naming and cosmetics ([`54899b4c`](https://github.com/rabbitmq/rabbitmq-management/commit/54899b4c31bdf2074d09ede5d0aabc7a768a855b))
-* Avoid using deprecated http_uri:encode/1 ([`8742bdba`](https://github.com/rabbitmq/rabbitmq-management/commit/8742bdbadebf15cf83b26febb0207cd190bbba93))
-* Per-user limits preload users select list ([`a54b09a0`](https://github.com/rabbitmq/rabbitmq-management/commit/a54b09a03999964e7162c95c35a31ca463aaf56c))
-* Per user-limits API documentation ([`b6f3c17e`](https://github.com/rabbitmq/rabbitmq-management/commit/b6f3c17ea649361599600fc074b2a52e04908125))
-* Per user-limits tests ([`2697d68c`](https://github.com/rabbitmq/rabbitmq-management/commit/2697d68ca2016801d857a07bb8d630da81f5cfba))
-* Per user-limits dispatcher & route handlers ([`734d0135`](https://github.com/rabbitmq/rabbitmq-management/commit/734d013598a65f4b1e6f17cfce3163c92471401a))
-* Per user-limits frontend UI ([`67bbfbd5`](https://github.com/rabbitmq/rabbitmq-management/commit/67bbfbd5cb76f71fd9b2a03d15c74e7b4b4ca34b))
-* New field limits for internal_user record ([`c6c1a062`](https://github.com/rabbitmq/rabbitmq-management/commit/c6c1a0628cc56a484ac879c34981d7ed76d81f1b))
-* Extract user limits FF tests into its own group ([`551bcd0f`](https://github.com/rabbitmq/rabbitmq-management/commit/551bcd0f87250223ff14c58a6964dfe4e3f321ff))
-* Merge pull request #828 from rabbitmq/qq-reject-publish ([`ed35c4f3`](https://github.com/rabbitmq/rabbitmq-management/commit/ed35c4f32f6dcc8e19e938cf8ff8de1cd9101301))
-* Merge pull request #850 from rabbitmq/mk-dialyzer-fixes ([`e9786d46`](https://github.com/rabbitmq/rabbitmq-management/commit/e9786d46976ca7258831ede37d68398190e34821))
+* Merge pull request #864 from rabbitmq/lrb-confirm-timeout-is-seconds ([`a751554d`](https://github.com/rabbitmq/rabbitmq-management/commit/a751554d7067ee23ae4814be57caa5d10cc5e603))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
@@ -516,6 +495,10 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* rabbit_exchange_type_consistent_hash_SUITE: Bump wait_for_confirms to 5 minutes ([`33ec353`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/33ec353fe904b3eaa75f6f63ab140d23a64d9fae))
+* rabbit_exchange_type_consistent_hash_SUITE: Use ?assertEqual instead of matching ([`f225eb1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f225eb1d8ecc1bfda46a7650fda1676d445bf5b3))
+* rabbit_exchange_type_consistent_hash_SUITE: Wait for confirms for 60 seconds ([`887ddef`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/887ddefb8b04aa6f4f621562835281005ec65279))
+* Merge pull request #50 from rabbitmq/lrb-confirm-timeout-is-seconds ([`37c5072`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/37c5072e587023b4ec2863c37438dc6257013fb9))
 * Update rabbitmq-components.mk ([`44ef6c5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/44ef6c54094513f1b4c07931b4ebf8ae94b3141d))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
@@ -541,6 +524,7 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Merge pull request #21 from rabbitmq/lrb-confirm-timeout-is-seconds ([`605c41c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/605c41c4ef0eb96674a17a6a6ab74672c2d187a9))
 * Update rabbitmq-components.mk ([`7decd52`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7decd529504d850964d73f74ec12c9c905ad78ce))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
@@ -608,6 +592,7 @@ Commits since `v3.8.9`:
 
 Commits since `v3.8.9`:
 
+* Merge pull request #864 from rabbitmq/lrb-confirm-timeout-is-seconds ([`a751554d`](https://github.com/rabbitmq/rabbitmq-management/commit/a751554d7067ee23ae4814be57caa5d10cc5e603))
 * rabbit_mgmt_http_health_checks_SUITE: Remove trailing whitespaces ([`f0ae7ca6`](https://github.com/rabbitmq/rabbitmq-management/commit/f0ae7ca6ef53112314ab448c2f1b45afb6862ca4))
 * rabbit_mgmt_http_health_checks_SUITE: Don't import unused functions ([`1897a5b9`](https://github.com/rabbitmq/rabbitmq-management/commit/1897a5b9d38c37f033b00259b6826412ae3c71a3))
 * rabbit_mgmt_http_health_checks_SUITE: Pay attention to rabbit_ct_broker_helpers:enable_feature_flag() return value ([`f9ccb4a6`](https://github.com/rabbitmq/rabbitmq-management/commit/f9ccb4a6dc4c027d5cd642e6075dbe8a7d7f91eb))
