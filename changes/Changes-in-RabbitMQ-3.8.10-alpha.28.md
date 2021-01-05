@@ -4,6 +4,9 @@
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-common/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-common/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-common/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-common/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-common/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-common/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -60,6 +63,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-server/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-server/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-server/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-server/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-server/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-server/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -116,6 +122,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -172,6 +181,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -228,6 +240,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -284,6 +299,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -340,6 +358,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -396,6 +417,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -452,6 +476,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -508,6 +535,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -564,6 +594,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-federation/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-federation/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-federation/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-federation/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-federation/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-federation/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -620,6 +653,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -676,6 +712,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -732,6 +771,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-management/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-management/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-management/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-management/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-management/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-management/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -788,6 +830,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -844,6 +889,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -900,6 +948,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -956,6 +1007,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1012,6 +1066,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1068,6 +1125,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1124,6 +1184,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1180,6 +1243,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1236,6 +1302,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1292,6 +1361,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1348,6 +1420,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-sharding/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1404,6 +1479,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-shovel/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1460,6 +1538,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1516,6 +1597,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-stomp/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1572,6 +1656,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-top/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-top/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-top/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-top/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-top/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-top/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1628,6 +1715,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-tracing/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1684,6 +1774,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1740,6 +1833,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1796,6 +1892,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1852,6 +1951,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1908,6 +2010,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -1964,6 +2069,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2020,6 +2128,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-server-release/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2078,6 +2189,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-common/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-common/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-common/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-common/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-common/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-common/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2134,6 +2248,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-server/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-server/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-server/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-server/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-server/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-server/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2190,6 +2307,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2246,6 +2366,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2302,6 +2425,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2358,6 +2484,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2414,6 +2543,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2470,6 +2602,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2526,6 +2661,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2582,6 +2720,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2638,6 +2779,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-federation/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-federation/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-federation/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-federation/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-federation/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-federation/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2694,6 +2838,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2750,6 +2897,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2806,6 +2956,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-management/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-management/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-management/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-management/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-management/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-management/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2862,6 +3015,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2918,6 +3074,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -2974,6 +3133,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3030,6 +3192,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3086,6 +3251,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3142,6 +3310,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3198,6 +3369,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3254,6 +3428,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3310,6 +3487,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3366,6 +3546,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3422,6 +3605,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-sharding/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3478,6 +3664,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-shovel/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3534,6 +3723,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3590,6 +3782,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-stomp/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3646,6 +3841,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-top/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-top/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-top/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-top/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-top/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-top/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3702,6 +3900,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-tracing/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3758,6 +3959,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3814,6 +4018,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3870,6 +4077,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3926,6 +4136,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -3982,6 +4195,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -4038,6 +4254,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
@@ -4094,6 +4313,9 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Restore a portion of the packaging directory ([`bee9bf751`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bee9bf75189a7ffb2c94c0c0cd130c315cd9fc7a))
+* Remove the packaging directory ([`8b01ad41d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8b01ad41d6173300464657757edac0310ef8b641))
+* Merge pull request #2693 from rabbitmq/mqtt-machine-opt ([`1a1aaaf2c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1a1aaaf2cba303dadd6ee2c511ebb97a6b195ff0))
 * Merge pull request #2692 from rabbitmq/mqtt-machine-opt ([`9653d5006`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9653d50065cdb7fa96097704ad2d5a3d0de178e5))
 * Bump credentials_obfuscation version ([`72fabc895`](https://github.com/rabbitmq/rabbitmq-server-release/commit/72fabc8956ebfba9a84f2aec33c9a47c810f088b))
 * Merge pull request #2686 from rabbitmq/bypass-pem-cache ([`7cdc886d7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7cdc886d7d49ed245e8c1146115b5a013cfaf63f))
