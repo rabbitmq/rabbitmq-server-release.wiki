@@ -1,300 +1,226 @@
-# Changes since RabbitMQ 3.8.10-rc.1
+# Changes since RabbitMQ 3.8.10-rc.5
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-common/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-common/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-common/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-common/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-server/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-server/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-server/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-server/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-federation/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-federation/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-federation/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-federation/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-management/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-management/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-management/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-management/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-top/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-top/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-top/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-top/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
-Commits since `v3.8.10-rc.1`:
+Commits since `v3.8.10-rc.5`:
 
-* Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
-* Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
-* Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 
 # Changes since RabbitMQ base-for-tanzu-rabbitmq-2020.12-additions
 
@@ -302,6 +228,7 @@ Commits since `v3.8.10-rc.1`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-common/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-common/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-common/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-common/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -364,6 +291,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-server/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-server/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-server/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-server/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -426,6 +354,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -488,6 +417,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -550,6 +480,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -612,6 +543,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -674,6 +606,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -736,6 +669,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -798,6 +732,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -860,6 +795,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -922,6 +858,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-federation/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-federation/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-federation/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-federation/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -984,6 +921,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1046,6 +984,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1108,6 +1047,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-management/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-management/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-management/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-management/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1170,6 +1110,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1232,6 +1173,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1294,6 +1236,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1356,6 +1299,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1418,6 +1362,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1480,6 +1425,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1542,6 +1488,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1604,6 +1551,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1666,6 +1614,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1728,6 +1677,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1790,6 +1740,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1852,6 +1803,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1914,6 +1866,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -1976,6 +1929,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -2038,6 +1992,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-top/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-top/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-top/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-top/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -2100,6 +2055,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -2162,6 +2118,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -2224,6 +2181,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -2286,6 +2244,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -2348,6 +2307,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -2410,6 +2370,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -2472,6 +2433,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
@@ -2534,6 +2496,7 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
 * Merge pull request #2656 from rabbitmq/run-plugins-boot-steps-during-rabbit-start ([`edf91223d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/edf91223de34ed630b35d7b5e1c33e39b1e3ff15))
 * Merge pull request #2708 from rabbitmq/rabbitmq-shovel-2655 ([`b67b8424e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b67b8424ea5f00cd1d00824c72de235134b61528))
 * Merge pull request #2707 from rabbitmq/mk-remove-ranch-dependency-from-common ([`301b6b13c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/301b6b13ccf4a91321d6ebba24d49349d8e3ce62))
