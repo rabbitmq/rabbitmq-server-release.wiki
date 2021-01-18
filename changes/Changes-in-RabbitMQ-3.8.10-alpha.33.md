@@ -1,300 +1,263 @@
-# Changes since RabbitMQ 3.8.10-rc.5
+# Changes since RabbitMQ 3.8.10-rc.6
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-common/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-common/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-common/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-common/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-common/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-server/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-server/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-server/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-server/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-server/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-federation/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-federation/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-federation/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-federation/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-federation/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-management/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-management/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-management/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-management/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-management/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-sharding/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-top/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-top/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-top/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-top/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-top/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
-Commits since `v3.8.10-rc.5`:
+Commits since `v3.8.10-rc.6`:
 
-* Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
-* Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
-* MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 
 # Changes since RabbitMQ base-for-tanzu-rabbitmq-2020.12-additions
 
@@ -302,6 +265,8 @@ Commits since `v3.8.10-rc.5`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-common/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-common/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-common/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-common/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-common/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -367,6 +332,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-server/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-server/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-server/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-server/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-server/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -432,6 +399,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -497,6 +466,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -562,6 +533,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -627,6 +600,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -692,6 +667,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -757,6 +734,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -822,6 +801,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -887,6 +868,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -952,6 +935,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-federation/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-federation/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-federation/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-federation/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-federation/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1017,6 +1002,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1082,6 +1069,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1147,6 +1136,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-management/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-management/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-management/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-management/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-management/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1212,6 +1203,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1277,6 +1270,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1342,6 +1337,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1407,6 +1404,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1472,6 +1471,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1537,6 +1538,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1602,6 +1605,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1667,6 +1672,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1732,6 +1739,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1797,6 +1806,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1862,6 +1873,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-sharding/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1927,6 +1940,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -1992,6 +2007,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -2057,6 +2074,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -2122,6 +2141,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-top/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-top/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-top/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-top/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-top/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -2187,6 +2208,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -2252,6 +2275,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -2317,6 +2342,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -2382,6 +2409,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -2447,6 +2476,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -2512,6 +2543,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -2577,6 +2610,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
@@ -2642,6 +2677,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
+* Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
 * Make sure legacy rabbit_management_load_definitions step does not block boot ([`3470ffb9a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3470ffb9a551e83251b8049082ca7f83d7c12341))
 * Merge pull request #2680 from rabbitmq/rabbitmq-managenet-2615 ([`4dd818145`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4dd8181458e3707b5bfd58a5666576484fc94e60))
 * MQTT auth_SUITE: synchronise concurrent setup with the test ([`370643ac7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/370643ac72b7fa0468d4e55c89c95cd524764592))
