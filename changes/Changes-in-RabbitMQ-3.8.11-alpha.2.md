@@ -4,6 +4,8 @@
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-common/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-common/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-common/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-common/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-common/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -12,6 +14,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-server/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-server/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-server/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-server/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-server/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -20,6 +24,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -28,6 +34,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -36,6 +44,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -44,6 +54,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -52,6 +64,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -60,6 +74,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -68,6 +84,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -76,6 +94,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -84,6 +104,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-federation/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-federation/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-federation/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-federation/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-federation/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -92,6 +114,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -100,6 +124,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -108,6 +134,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-management/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-management/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-management/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-management/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-management/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -116,6 +144,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -124,6 +154,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -132,6 +164,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -140,6 +174,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -148,6 +184,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -156,6 +194,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -164,6 +204,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -172,6 +214,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -180,6 +224,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -188,6 +234,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -196,6 +244,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -204,6 +254,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -212,6 +264,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -220,6 +274,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -228,6 +284,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-top/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-top/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-top/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-top/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-top/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -236,6 +294,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -244,6 +304,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -252,6 +314,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -260,6 +324,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -268,6 +334,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -276,6 +344,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -284,6 +354,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -292,6 +364,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `v3.8.10-rc.6`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -302,6 +376,8 @@ Commits since `v3.8.10-rc.6`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-common/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-common/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-common/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-common/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-common/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -370,6 +446,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-server/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-server/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-server/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-server/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-server/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -438,6 +516,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -506,6 +586,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -574,6 +656,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -642,6 +726,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -710,6 +796,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -778,6 +866,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -846,6 +936,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -914,6 +1006,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -982,6 +1076,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-federation/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-federation/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-federation/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-federation/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-federation/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -1050,6 +1146,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -1118,6 +1216,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -1186,6 +1286,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-management/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-management/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-management/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-management/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-management/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -1254,6 +1356,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -1322,6 +1426,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -1390,6 +1496,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -1458,6 +1566,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -1526,6 +1636,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -1594,6 +1706,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -1662,6 +1776,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -1730,6 +1846,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -1798,6 +1916,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -1866,6 +1986,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -1934,6 +2056,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -2002,6 +2126,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -2070,6 +2196,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -2138,6 +2266,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -2206,6 +2336,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-top/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-top/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-top/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-top/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-top/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -2274,6 +2406,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -2342,6 +2476,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -2410,6 +2546,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -2478,6 +2616,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -2546,6 +2686,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -2614,6 +2756,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -2682,6 +2826,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
@@ -2750,6 +2896,8 @@ Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
 Commits since `base-for-tanzu-rabbitmq-2020.12-additions`:
 
+* Merge pull request #2731 from rabbitmq/rabbitmq-server-2730 ([`1f29d9042`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1f29d90421e2de8c1ec35f552cc3e3bcdb1e159f))
+* Prometheus metric collector: correct wording in labels ([`1a09f952d`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1a09f952d183e99d4a320fdf74a78b2db9ffb570))
 * Merge pull request #2728 from rabbitmq/qq-bug-fix-service-queue-conv ([`59cf23f9b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/59cf23f9bd0b196f057ed9c61283fbde2f206c0c))
 * Handle a 'noport' clause here ([`7a7eaf086`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7a7eaf086db2e1146697bad9e8389246bb61cb37))
 * Merge pull request #2722 from rabbitmq/rabbitmq_epmd_wait ([`2b9d1d175`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2b9d1d175192d3cdc09d9abeddfd13bdbccc5974))
