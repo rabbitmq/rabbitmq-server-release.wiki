@@ -4,6 +4,7 @@
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-common/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-common/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-common/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-common/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -12,6 +13,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-server/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-server/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-server/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-server/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -20,6 +22,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -28,6 +31,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -36,6 +40,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -44,6 +49,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -52,6 +58,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -60,6 +67,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -68,6 +76,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -76,6 +85,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -84,6 +94,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-federation/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-federation/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-federation/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-federation/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -92,6 +103,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -100,6 +112,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -108,6 +121,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-management/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-management/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-management/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-management/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -116,6 +130,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -124,6 +139,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -132,6 +148,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -140,6 +157,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -148,6 +166,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -156,6 +175,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -164,6 +184,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -172,6 +193,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -180,6 +202,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -188,6 +211,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -196,6 +220,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-sharding/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-sharding/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -204,6 +229,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-shovel/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-shovel/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -212,6 +238,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -220,6 +247,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-stomp/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-stomp/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -228,6 +256,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-top/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-top/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-top/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-top/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -236,6 +265,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-tracing/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-tracing/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -244,6 +274,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -252,6 +283,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -260,6 +292,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -268,6 +301,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -276,6 +310,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -284,6 +319,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -292,6 +328,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-server-release/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-server-release/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-server-release/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -302,6 +339,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-common/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-common/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-common/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-common/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -310,6 +348,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-server/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-server/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-server/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-server/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -318,6 +357,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -326,6 +366,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -334,6 +375,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -342,6 +384,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -350,6 +393,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -358,6 +402,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -366,6 +411,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -374,6 +420,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -382,6 +429,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-federation/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-federation/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-federation/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-federation/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -390,6 +438,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -398,6 +447,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -406,6 +456,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-management/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-management/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-management/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-management/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -414,6 +465,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -422,6 +474,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -430,6 +483,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -438,6 +492,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -446,6 +501,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -454,6 +510,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -462,6 +519,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -470,6 +528,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -478,6 +537,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -486,6 +546,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -494,6 +555,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-sharding/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-sharding/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -502,6 +564,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-shovel/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-shovel/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -510,6 +573,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -518,6 +582,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-stomp/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-stomp/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -526,6 +591,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-top/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-top/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-top/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-top/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -534,6 +600,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-tracing/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-tracing/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -542,6 +609,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -550,6 +618,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -558,6 +627,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -566,6 +636,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -574,6 +645,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -582,6 +654,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
@@ -590,6 +663,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2741 from rabbitmq/single-auth-attempts-declarations-on-per-object_2740 ([`4e38dcbd5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/4e38dcbd535ce37e73bdf9a5840afd34aa50c5b0))
 * Bump (c) year ([`627cb7389`](https://github.com/rabbitmq/rabbitmq-server-release/commit/627cb73899d26ae657ba40f83c4342718230fe31))
 * Merge branch 'tomyouyou-vm_memuse' into master ([`dc3455b53`](https://github.com/rabbitmq/rabbitmq-server-release/commit/dc3455b5304ad443c53860fe0f858e30f2b22050))
 * Sync README with master ([`493926194`](https://github.com/rabbitmq/rabbitmq-server-release/commit/493926194acf158bb5e93a18cc0910ac9549cb45))
