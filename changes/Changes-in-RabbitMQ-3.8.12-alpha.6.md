@@ -4,222 +4,259 @@
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-common/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-common/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-server/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-server/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-federation/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-management/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-management/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-top/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-top/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
 Commits since `v3.8.12-rc.1`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 
 # Changes since RabbitMQ 3.8.11
@@ -228,6 +265,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-common/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-common/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-common/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-common/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -251,6 +289,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-server/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-server/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-server/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-server/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -274,6 +313,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -297,6 +337,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -320,6 +361,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -343,6 +385,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -366,6 +409,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -389,6 +433,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -412,6 +457,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -435,6 +481,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -458,6 +505,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-federation/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-federation/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-federation/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -481,6 +529,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -504,6 +553,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -527,6 +577,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-management/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-management/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-management/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-management/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -550,6 +601,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -573,6 +625,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -596,6 +649,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -619,6 +673,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -642,6 +697,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -665,6 +721,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -688,6 +745,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -711,6 +769,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -734,6 +793,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -757,6 +817,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -780,6 +841,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -803,6 +865,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -826,6 +889,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -849,6 +913,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -872,6 +937,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-top/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-top/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-top/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-top/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -895,6 +961,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -918,6 +985,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -941,6 +1009,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -964,6 +1033,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -987,6 +1057,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -1010,6 +1081,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -1033,6 +1105,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
@@ -1056,6 +1129,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9417080c364d8fc4f52017493267e107b5a018f9))
 * Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
 * More reliable drain and revive command assertions ([`76e8c8e8f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/76e8c8e8f37300be058fdca918f3a65169f7b157))
 * Refactor this test in attempt to help a scoping issue on Concourse ([`b5583160a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b5583160a561841e1a927b3bbfd7b9d7949b4719))
