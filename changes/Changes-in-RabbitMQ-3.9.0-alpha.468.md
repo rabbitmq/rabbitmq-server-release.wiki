@@ -4,6 +4,11 @@
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-common/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-common/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-common/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-common/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-common/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-common/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-common/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-common/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -75,6 +80,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-server/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-server/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-server/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-server/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-server/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-server/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-server/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-server/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -146,6 +156,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -217,6 +232,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -288,6 +308,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -359,6 +384,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -430,6 +460,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -501,6 +536,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -572,6 +612,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -643,6 +688,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -714,6 +764,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-federation/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-federation/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-federation/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-federation/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-federation/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-federation/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-federation/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-federation/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -785,6 +840,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -856,6 +916,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -927,6 +992,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-management/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-management/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-management/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-management/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-management/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -998,6 +1068,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -1069,6 +1144,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -1140,6 +1220,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -1211,6 +1296,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -1282,6 +1372,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -1353,6 +1448,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -1424,6 +1524,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -1495,6 +1600,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -1566,6 +1676,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -1637,6 +1752,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -1708,6 +1828,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-sharding/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -1779,6 +1904,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-shovel/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -1850,6 +1980,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -1921,6 +2056,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-stomp/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -1992,6 +2132,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stream/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stream/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stream/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-stream/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-stream/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-stream/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-stream/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-stream/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -2063,6 +2208,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -2134,6 +2284,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -2205,6 +2360,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-top/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-top/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-top/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-top/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-top/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-top/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-top/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-top/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -2276,6 +2436,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-tracing/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -2347,6 +2512,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -2418,6 +2588,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -2489,6 +2664,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -2560,6 +2740,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -2631,6 +2816,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -2702,6 +2892,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -2773,6 +2968,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-server-release/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -2846,6 +3046,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-common/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-common/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-common/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-common/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-common/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-common/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-common/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-common/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -2917,6 +3122,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-server/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-server/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-server/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-server/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-server/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-server/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-server/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-server/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -2988,6 +3198,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -3059,6 +3274,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -3130,6 +3350,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -3201,6 +3426,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -3272,6 +3502,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -3343,6 +3578,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -3414,6 +3654,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -3485,6 +3730,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -3556,6 +3806,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-federation/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-federation/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-federation/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-federation/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-federation/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-federation/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-federation/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-federation/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -3627,6 +3882,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -3698,6 +3958,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -3769,6 +4034,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-management/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-management/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-management/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-management/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-management/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -3840,6 +4110,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -3911,6 +4186,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -3982,6 +4262,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -4053,6 +4338,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -4124,6 +4414,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -4195,6 +4490,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -4266,6 +4566,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -4337,6 +4642,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -4408,6 +4718,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -4479,6 +4794,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -4550,6 +4870,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-sharding/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -4621,6 +4946,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-shovel/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -4692,6 +5022,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -4763,6 +5098,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-stomp/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -4834,6 +5174,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stream/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stream/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stream/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-stream/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-stream/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-stream/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-stream/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-stream/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -4905,6 +5250,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -4976,6 +5326,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -5047,6 +5402,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-top/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-top/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-top/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-top/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-top/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-top/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-top/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-top/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -5118,6 +5478,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-tracing/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -5189,6 +5554,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -5260,6 +5630,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -5331,6 +5706,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -5402,6 +5782,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -5473,6 +5858,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -5544,6 +5934,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
@@ -5615,6 +6010,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
+* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
+* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
+* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-server-release/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
+* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
 * Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
 * Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
 * Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-server-release/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
