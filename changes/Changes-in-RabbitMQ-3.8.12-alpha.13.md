@@ -1,596 +1,226 @@
-# Changes since RabbitMQ 3.8.12-rc.1
+# Changes since RabbitMQ 3.8.12-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-common/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-common/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-common/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-common/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-common/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-common/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-common/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-common/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-common/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-common/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-common/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-common/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-server/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-server/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-server/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-server/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-server/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-server/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-server/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-server/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-server/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-server/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-server/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-server/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-federation/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-federation/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-federation/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-federation/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-federation/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-federation/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-federation/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-federation/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-federation/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-federation/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-management/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-management/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-management/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-management/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-management/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-management/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-management/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-management/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-management/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-management/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-management/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-management/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-sharding/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-sharding/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-sharding/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-shovel/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-shovel/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-shovel/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-stomp/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-stomp/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-stomp/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-top/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-top/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-top/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-top/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-top/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-top/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-top/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-top/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-top/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-top/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-top/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-top/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-tracing/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-tracing/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-tracing/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
-Commits since `v3.8.12-rc.1`:
+Commits since `v3.8.12-rc.2`:
 
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-server-release/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
-* Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-server-release/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
-* Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2286a99888300d8814edfff65bd7f923809098e0))
-* Merge pull request #2806 from rabbitmq/rabbitmq-server-2805 ([`921544e57`](https://github.com/rabbitmq/rabbitmq-server-release/commit/921544e573f5f41883446b540082f487b097bae3))
-* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
-* Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
-* Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
-* Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
-* Merge pull request #2797 from rabbitmq/rabbitmq-server-2795 ([`ae6420722`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ae642072251bf156e48b95bdda30493620ed344c))
-* Skip aes_ige256 in config value encryption/decryption tests ([`9417080c3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9417080c364d8fc4f52017493267e107b5a018f9))
-* Merge pull request #2792 from rabbitmq/mk-bump-cache-gen-server-call-timeout ([`1bd420d71`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1bd420d716582a0bb5db79e06066afbbfddbb63f))
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 # Changes since RabbitMQ 3.8.11
 
@@ -598,6 +228,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-common/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-common/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-common/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-common/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -631,6 +262,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-server/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-server/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-server/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-server/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -664,6 +296,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -697,6 +330,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -730,6 +364,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -763,6 +398,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -796,6 +432,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -829,6 +466,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -862,6 +500,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -895,6 +534,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -928,6 +568,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-federation/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-federation/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-federation/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-federation/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -961,6 +602,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -994,6 +636,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1027,6 +670,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-management/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-management/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-management/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-management/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1060,6 +704,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1093,6 +738,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1126,6 +772,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1159,6 +806,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1192,6 +840,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1225,6 +874,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1258,6 +908,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1291,6 +942,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1324,6 +976,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1357,6 +1010,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1390,6 +1044,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-sharding/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-sharding/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1423,6 +1078,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-shovel/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-shovel/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1456,6 +1112,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1489,6 +1146,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-stomp/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-stomp/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1522,6 +1180,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-top/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-top/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-top/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-top/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1555,6 +1214,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-tracing/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-tracing/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1588,6 +1248,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1621,6 +1282,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1654,6 +1316,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1687,6 +1350,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1720,6 +1384,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1753,6 +1418,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2286a99888300d8814edfff65bd7f923809098e0))
@@ -1786,6 +1452,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-server-release/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-server-release/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
 * Skip QQ-specific tests in mixed version mode ([`2286a9988`](https://github.com/rabbitmq/rabbitmq-server-release/commit/2286a99888300d8814edfff65bd7f923809098e0))
