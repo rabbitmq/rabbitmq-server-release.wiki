@@ -4,6 +4,7 @@
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-common/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-common/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-common/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-common/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -15,6 +16,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-server/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-server/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-server/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-server/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -26,6 +28,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -37,6 +40,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -48,6 +52,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -59,6 +64,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -70,6 +76,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -81,6 +88,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -92,6 +100,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -103,6 +112,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -114,6 +124,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-federation/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-federation/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-federation/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -125,6 +136,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -136,6 +148,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -147,6 +160,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-management/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-management/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-management/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-management/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -158,6 +172,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -169,6 +184,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -180,6 +196,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -191,6 +208,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -202,6 +220,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -213,6 +232,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -224,6 +244,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -235,6 +256,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -246,6 +268,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -257,6 +280,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -268,6 +292,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -279,6 +304,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -290,6 +316,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -301,6 +328,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -312,6 +340,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-top/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-top/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-top/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-top/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -323,6 +352,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -334,6 +364,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -345,6 +376,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -356,6 +388,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -367,6 +400,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -378,6 +412,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -389,6 +424,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -400,6 +436,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.12-rc.1`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -413,6 +450,7 @@ Commits since `v3.8.12-rc.1`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-common/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-common/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-common/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-common/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -441,6 +479,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-server/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-server/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-server/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-server/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -469,6 +508,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -497,6 +537,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -525,6 +566,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -553,6 +595,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -581,6 +624,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -609,6 +653,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -637,6 +682,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -665,6 +711,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -693,6 +740,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-federation/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-federation/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-federation/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -721,6 +769,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -749,6 +798,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -777,6 +827,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-management/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-management/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-management/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-management/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -805,6 +856,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -833,6 +885,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -861,6 +914,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -889,6 +943,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -917,6 +972,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -945,6 +1001,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -973,6 +1030,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1001,6 +1059,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1029,6 +1088,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1057,6 +1117,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1085,6 +1146,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1113,6 +1175,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1141,6 +1204,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1169,6 +1233,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1197,6 +1262,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-top/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-top/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-top/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-top/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1225,6 +1291,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1253,6 +1320,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1281,6 +1349,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1309,6 +1378,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1337,6 +1407,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1365,6 +1436,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1393,6 +1465,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
@@ -1421,6 +1494,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2803 from carlhoerberg/default-no-busy-wait ([`b7dc696c3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b7dc696c3aefed9e241b6e34890944a7d5cfcecc))
 * Merge pull request #2802 from rabbitmq/rabbitmq-server-2798 ([`b4504dc9e`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b4504dc9e441c0b1b7567b08858eac330f9e27cb))
 * Import runtime parameters after the topology ([`d9260bb3c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d9260bb3cc1a6a038c81af9165388ab396f1b40d))
 * Merge pull request #2801 from rabbitmq/rabbitmq-server-2796 ([`7f7bb7b17`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7f7bb7b171abbefaeb405d0d0bc980902838de1b))
