@@ -4,6 +4,11 @@
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-common/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-common/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-common/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-common/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-common/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-common/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-common/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-common/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -27,6 +32,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-common/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-common/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-common/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-common/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-common/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-common/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-common/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -80,6 +86,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-server/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-server/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-server/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-server/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-server/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-server/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-server/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-server/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -103,6 +114,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-server/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-server/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-server/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-server/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-server/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-server/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-server/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -156,6 +168,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -179,6 +196,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -232,6 +250,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -255,6 +278,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -308,6 +332,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -331,6 +360,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -384,6 +414,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -407,6 +442,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -460,6 +496,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -483,6 +524,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -536,6 +578,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -559,6 +606,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -612,6 +660,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -635,6 +688,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -688,6 +742,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -711,6 +770,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -764,6 +824,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-federation/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-federation/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-federation/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-federation/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-federation/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-federation/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-federation/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-federation/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -787,6 +852,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-federation/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-federation/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-federation/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-federation/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-federation/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-federation/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-federation/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -840,6 +906,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -863,6 +934,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -916,6 +988,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -939,6 +1016,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -992,6 +1070,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-management/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-management/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -1015,6 +1098,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-management/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-management/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-management/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-management/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-management/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-management/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-management/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -1068,6 +1152,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -1091,6 +1180,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -1144,6 +1234,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -1167,6 +1262,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -1220,6 +1316,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -1243,6 +1344,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -1296,6 +1398,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -1319,6 +1426,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -1372,6 +1480,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -1395,6 +1508,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -1448,6 +1562,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -1471,6 +1590,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -1524,6 +1644,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -1547,6 +1672,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -1600,6 +1726,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -1623,6 +1754,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -1676,6 +1808,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -1699,6 +1836,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -1752,6 +1890,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -1775,6 +1918,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -1828,6 +1972,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -1851,6 +2000,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -1904,6 +2054,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -1927,6 +2082,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -1980,6 +2136,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -2003,6 +2164,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -2056,6 +2218,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -2079,6 +2246,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -2132,6 +2300,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stream/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stream/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stream/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-stream/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-stream/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stream/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stream/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stream/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -2155,6 +2328,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-stream/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-stream/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-stream/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-stream/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-stream/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-stream/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-stream/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -2208,6 +2382,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -2231,6 +2410,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -2284,6 +2464,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -2307,6 +2492,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -2360,6 +2546,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-top/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-top/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-top/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-top/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-top/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-top/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-top/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-top/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -2383,6 +2574,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-top/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-top/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-top/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-top/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-top/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-top/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-top/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -2436,6 +2628,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -2459,6 +2656,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -2512,6 +2710,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -2535,6 +2738,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -2588,6 +2792,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -2611,6 +2820,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -2664,6 +2874,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -2687,6 +2902,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -2740,6 +2956,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -2763,6 +2984,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -2816,6 +3038,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -2839,6 +3066,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -2892,6 +3120,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -2915,6 +3148,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -2968,6 +3202,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -2991,6 +3230,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -3046,6 +3286,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-common/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-common/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-common/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-common/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-common/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-common/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-common/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-common/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -3069,6 +3314,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-common/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-common/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-common/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-common/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-common/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-common/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-common/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -3122,6 +3368,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-server/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-server/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-server/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-server/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-server/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-server/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-server/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-server/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -3145,6 +3396,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-server/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-server/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-server/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-server/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-server/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-server/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-server/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -3198,6 +3450,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -3221,6 +3478,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -3274,6 +3532,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -3297,6 +3560,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -3350,6 +3614,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -3373,6 +3642,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -3426,6 +3696,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -3449,6 +3724,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -3502,6 +3778,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -3525,6 +3806,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -3578,6 +3860,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -3601,6 +3888,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -3654,6 +3942,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -3677,6 +3970,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -3730,6 +4024,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -3753,6 +4052,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -3806,6 +4106,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-federation/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-federation/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-federation/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-federation/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-federation/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-federation/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-federation/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-federation/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -3829,6 +4134,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-federation/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-federation/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-federation/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-federation/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-federation/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-federation/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-federation/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -3882,6 +4188,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -3905,6 +4216,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -3958,6 +4270,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -3981,6 +4298,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -4034,6 +4352,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-management/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-management/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -4057,6 +4380,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-management/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-management/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-management/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-management/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-management/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-management/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-management/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -4110,6 +4434,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -4133,6 +4462,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -4186,6 +4516,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -4209,6 +4544,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -4262,6 +4598,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -4285,6 +4626,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -4338,6 +4680,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -4361,6 +4708,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -4414,6 +4762,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -4437,6 +4790,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -4490,6 +4844,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -4513,6 +4872,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -4566,6 +4926,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -4589,6 +4954,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -4642,6 +5008,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -4665,6 +5036,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -4718,6 +5090,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -4741,6 +5118,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -4794,6 +5172,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -4817,6 +5200,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -4870,6 +5254,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -4893,6 +5282,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -4946,6 +5336,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -4969,6 +5364,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -5022,6 +5418,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -5045,6 +5446,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -5098,6 +5500,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -5121,6 +5528,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -5174,6 +5582,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stream/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stream/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stream/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-stream/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-stream/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stream/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stream/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stream/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -5197,6 +5610,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-stream/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-stream/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-stream/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-stream/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-stream/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-stream/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-stream/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -5250,6 +5664,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -5273,6 +5692,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -5326,6 +5746,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -5349,6 +5774,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -5402,6 +5828,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-top/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-top/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-top/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-top/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-top/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-top/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-top/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-top/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -5425,6 +5856,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-top/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-top/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-top/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-top/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-top/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-top/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-top/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -5478,6 +5910,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -5501,6 +5938,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -5554,6 +5992,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -5577,6 +6020,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -5630,6 +6074,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -5653,6 +6102,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -5706,6 +6156,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -5729,6 +6184,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -5782,6 +6238,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -5805,6 +6266,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -5858,6 +6320,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -5881,6 +6348,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -5934,6 +6402,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -5957,6 +6430,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e305a71a3353922c7350375b41eb352a0066fca3))
@@ -6010,6 +6484,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
+* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
+* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
+* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
+* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
 * x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
 * Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-server-release/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
 * Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-server-release/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
@@ -6033,6 +6512,7 @@ Commits since `v3.8.10`:
 * Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-server-release/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
 * Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
 * Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
+* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-server-release/commit/bfaea09df9f146f13a536e08d30a606172aea830))
 * New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
 * Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
 * Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-server-release/commit/e305a71a3353922c7350375b41eb352a0066fca3))
