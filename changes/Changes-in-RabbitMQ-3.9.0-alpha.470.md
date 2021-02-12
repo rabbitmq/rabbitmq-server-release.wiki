@@ -4,6 +4,9 @@
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-common/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-common/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-common/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-common/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-common/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-common/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -86,6 +89,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-server/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-server/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-server/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-server/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-server/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-server/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -168,6 +174,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -250,6 +259,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -332,6 +344,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -414,6 +429,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -496,6 +514,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -578,6 +599,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -660,6 +684,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -742,6 +769,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -824,6 +854,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-federation/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-federation/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-federation/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-federation/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-federation/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-federation/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -906,6 +939,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -988,6 +1024,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -1070,6 +1109,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-management/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-management/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-management/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -1152,6 +1194,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -1234,6 +1279,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -1316,6 +1364,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -1398,6 +1449,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -1480,6 +1534,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -1562,6 +1619,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -1644,6 +1704,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -1726,6 +1789,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -1808,6 +1874,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -1890,6 +1959,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -1972,6 +2044,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-sharding/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -2054,6 +2129,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-shovel/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -2136,6 +2214,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -2218,6 +2299,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-stomp/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -2300,6 +2384,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-stream/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-stream/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-stream/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stream/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stream/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stream/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -2382,6 +2469,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -2464,6 +2554,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -2546,6 +2639,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-top/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-top/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-top/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-top/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-top/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-top/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -2628,6 +2724,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-tracing/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -2710,6 +2809,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -2792,6 +2894,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -2874,6 +2979,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -2956,6 +3064,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -3038,6 +3149,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -3120,6 +3234,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -3202,6 +3319,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-server-release/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-server-release/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -3286,6 +3406,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-common/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-common/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-common/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-common/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-common/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-common/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -3368,6 +3491,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-server/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-server/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-server/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-server/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-server/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-server/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -3450,6 +3576,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -3532,6 +3661,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -3614,6 +3746,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -3696,6 +3831,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -3778,6 +3916,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -3860,6 +4001,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -3942,6 +4086,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -4024,6 +4171,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -4106,6 +4256,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-federation/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-federation/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-federation/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-federation/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-federation/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-federation/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -4188,6 +4341,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -4270,6 +4426,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -4352,6 +4511,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-management/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-management/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-management/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -4434,6 +4596,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -4516,6 +4681,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -4598,6 +4766,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -4680,6 +4851,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -4762,6 +4936,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -4844,6 +5021,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -4926,6 +5106,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -5008,6 +5191,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -5090,6 +5276,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -5172,6 +5361,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -5254,6 +5446,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-sharding/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -5336,6 +5531,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-shovel/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -5418,6 +5616,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -5500,6 +5701,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-stomp/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -5582,6 +5786,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-stream/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-stream/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-stream/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stream/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stream/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stream/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -5664,6 +5871,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -5746,6 +5956,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -5828,6 +6041,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-top/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-top/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-top/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-top/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-top/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-top/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -5910,6 +6126,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-tracing/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -5992,6 +6211,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -6074,6 +6296,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -6156,6 +6381,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -6238,6 +6466,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -6320,6 +6551,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -6402,6 +6636,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
@@ -6484,6 +6721,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-server-release/commit/66badb9492b224c0b3f22988d415a70158550d04))
+* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-server-release/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
+* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
 * Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-server-release/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
 * Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-server-release/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
