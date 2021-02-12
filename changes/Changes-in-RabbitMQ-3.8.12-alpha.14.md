@@ -4,222 +4,259 @@
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-common/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-common/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-server/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-server/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-federation/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-federation/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-management/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-management/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-top/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-top/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 ## [`rabbitmq-server-release`](https://github.com/rabbitmq/rabbitmq-server-release)
 
 Commits since `v3.8.12-rc.2`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 
 # Changes since RabbitMQ 3.8.11
@@ -228,6 +265,7 @@ Commits since `v3.8.12-rc.2`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-common/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-common/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-common/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-common/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -262,6 +300,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-server/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-server/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-server/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-server/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -296,6 +335,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -330,6 +370,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -364,6 +405,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -398,6 +440,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -432,6 +475,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -466,6 +510,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -500,6 +545,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -534,6 +580,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -568,6 +615,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-federation/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-federation/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-federation/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-federation/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -602,6 +650,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -636,6 +685,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -670,6 +720,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-management/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-management/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-management/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-management/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -704,6 +755,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -738,6 +790,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -772,6 +825,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -806,6 +860,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -840,6 +895,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -874,6 +930,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -908,6 +965,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -942,6 +1000,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -976,6 +1035,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -1010,6 +1070,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -1044,6 +1105,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-sharding/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-sharding/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -1078,6 +1140,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-shovel/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-shovel/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -1112,6 +1175,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -1146,6 +1210,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-stomp/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-stomp/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -1180,6 +1245,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-top/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-top/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-top/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-top/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -1214,6 +1280,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-tracing/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-tracing/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -1248,6 +1315,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -1282,6 +1350,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -1316,6 +1385,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -1350,6 +1420,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -1384,6 +1455,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -1418,6 +1490,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
@@ -1452,6 +1525,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* LDAP plugin: handle undefined app env values, pass Dialyzer ([`7a7bcc395`](https://github.com/rabbitmq/rabbitmq-server-release/commit/7a7bcc395e8dc4296a1c752978fc22a60939b84b))
 * Correct a duplicate snippet name ([`ee51c413c`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ee51c413cf021f22c6cd70bbf3cd22b2121e1939))
 * .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`497ccce51`](https://github.com/rabbitmq/rabbitmq-server-release/commit/497ccce51f6e53275f119f9645f4aa86170581ae))
 * Split a test that uses stream queues into its own group ([`df21acb62`](https://github.com/rabbitmq/rabbitmq-server-release/commit/df21acb62ed58dc6a8f5261ee3404d83d71358e8))
