@@ -4,6 +4,7 @@
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-common/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-common/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-common/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-common/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -13,6 +14,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-server/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-server/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-server/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-server/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -22,6 +24,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -31,6 +34,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -40,6 +44,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -49,6 +54,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -58,6 +64,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -67,6 +74,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -76,6 +84,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -85,6 +94,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -94,6 +104,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-federation/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-federation/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-federation/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-federation/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -103,6 +114,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -112,6 +124,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -121,6 +134,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-management/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-management/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-management/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-management/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -130,6 +144,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -139,6 +154,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -148,6 +164,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -157,6 +174,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -166,6 +184,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -175,6 +194,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -184,6 +204,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -193,6 +214,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -202,6 +224,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -211,6 +234,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -220,6 +244,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-sharding/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -229,6 +254,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-shovel/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -238,6 +264,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -247,6 +274,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-stomp/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -256,6 +284,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-top/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-top/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-top/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-top/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -265,6 +294,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-tracing/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -274,6 +304,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -283,6 +314,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -292,6 +324,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -301,6 +334,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -310,6 +344,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -319,6 +354,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -328,6 +364,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.12-rc.3`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-server-release/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -339,6 +376,7 @@ Commits since `v3.8.12-rc.3`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-common/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-common/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-common/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-common/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -378,6 +416,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-server/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-server/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-server/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-server/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -417,6 +456,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -456,6 +496,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -495,6 +536,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -534,6 +576,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -573,6 +616,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -612,6 +656,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -651,6 +696,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -690,6 +736,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -729,6 +776,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-federation/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-federation/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-federation/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-federation/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -768,6 +816,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -807,6 +856,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -846,6 +896,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-management/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-management/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-management/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-management/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -885,6 +936,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -924,6 +976,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -963,6 +1016,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1002,6 +1056,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1041,6 +1096,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1080,6 +1136,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1119,6 +1176,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1158,6 +1216,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1197,6 +1256,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1236,6 +1296,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1275,6 +1336,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-sharding/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1314,6 +1376,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-shovel/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1353,6 +1416,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1392,6 +1456,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-stomp/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1431,6 +1496,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-top/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-top/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-top/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-top/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1470,6 +1536,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-tracing/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1509,6 +1576,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1548,6 +1616,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1587,6 +1656,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1626,6 +1696,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1665,6 +1736,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1704,6 +1776,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
@@ -1743,6 +1816,7 @@ Commits since `v3.8.11`:
 
 Commits since `v3.8.11`:
 
+* Merge pull request #2820 from rabbitmq/fix_old_link ([`16cee5368`](https://github.com/rabbitmq/rabbitmq-server-release/commit/16cee5368bbe427550ade1ab015987b438443db8))
 * Correct TLS settings not compatible with TLSv1.3 ([`0b511fbb2`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0b511fbb2b2cd3596d66275a7039778de6cf86a0))
 * rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`50790a1c7`](https://github.com/rabbitmq/rabbitmq-server-release/commit/50790a1c720607fa0a4aeaa7fb25ebd3fe5130e7))
 * Bump (c) year ([`8673cddf4`](https://github.com/rabbitmq/rabbitmq-server-release/commit/8673cddf4edfb5f1418b8f6bbe6ad3b78d686662))
