@@ -4,6 +4,7 @@
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-common/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-common/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-common/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-common/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -22,6 +23,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-server/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-server/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-server/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-server/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -40,6 +42,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -58,6 +61,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -76,6 +80,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -94,6 +99,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -112,6 +118,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -130,6 +137,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -148,6 +156,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -166,6 +175,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -184,6 +194,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-federation/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-federation/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-federation/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-federation/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -202,6 +213,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -220,6 +232,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -238,6 +251,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-management/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-management/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-management/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-management/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -256,6 +270,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -274,6 +289,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -292,6 +308,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -310,6 +327,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -328,6 +346,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -346,6 +365,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -364,6 +384,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -382,6 +403,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -400,6 +422,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -418,6 +441,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -436,6 +460,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-sharding/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -454,6 +479,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-shovel/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -472,6 +498,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -490,6 +517,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-stomp/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -508,6 +536,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-top/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-top/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-top/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-top/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -526,6 +555,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-tracing/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -544,6 +574,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -562,6 +593,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -580,6 +612,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -598,6 +631,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -616,6 +650,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -634,6 +669,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -652,6 +688,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-server-release/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -672,6 +709,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-common/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-common/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-common/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-common/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -690,6 +728,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-server/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-server/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-server/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-server/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -708,6 +747,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -726,6 +766,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -744,6 +785,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -762,6 +804,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -780,6 +823,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -798,6 +842,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -816,6 +861,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -834,6 +880,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -852,6 +899,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-federation/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-federation/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-federation/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-federation/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -870,6 +918,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -888,6 +937,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -906,6 +956,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-management/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-management/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-management/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-management/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -924,6 +975,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -942,6 +994,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -960,6 +1013,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -978,6 +1032,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -996,6 +1051,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1014,6 +1070,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1032,6 +1089,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1050,6 +1108,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1068,6 +1127,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1086,6 +1146,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1104,6 +1165,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-sharding/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1122,6 +1184,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-shovel/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1140,6 +1203,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1158,6 +1222,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-stomp/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1176,6 +1241,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-top/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-top/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-top/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-top/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1194,6 +1260,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-tracing/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1212,6 +1279,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1230,6 +1298,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1248,6 +1317,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1266,6 +1336,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1284,6 +1355,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1302,6 +1374,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f377715519dbb7e043030610ffaa3b881961507f))
@@ -1320,6 +1393,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Merge pull request #2829 from rabbitmq/mk-opt-out-of-separate-channel-use ([`0719ab8d8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/0719ab8d85c3bd06c2ee8e184cf2a8a5c37d9585))
 * Ditto for ERTS_MINIMUM ([`b78f45260`](https://github.com/rabbitmq/rabbitmq-server-release/commit/b78f45260f9563f539846b872cc8e2114dfd98b7))
 * Bump validated Erlang/OTP version minimum to 22.3 ([`36d669377`](https://github.com/rabbitmq/rabbitmq-server-release/commit/36d6693776543c602dd30f08d509ae50ae6c6f28))
 * Use new crypto API cipher name here ([`f37771551`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f377715519dbb7e043030610ffaa3b881961507f))
