@@ -4,6 +4,7 @@
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-common/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-common/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-common/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-common/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -168,6 +169,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-server/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-server/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-server/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-server/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -332,6 +334,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -496,6 +499,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -660,6 +664,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -824,6 +829,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -988,6 +994,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -1152,6 +1159,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -1316,6 +1324,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -1480,6 +1489,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -1644,6 +1654,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-federation/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-federation/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-federation/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-federation/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -1808,6 +1819,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -1972,6 +1984,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -2136,6 +2149,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-management/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-management/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-management/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-management/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -2300,6 +2314,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -2464,6 +2479,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -2628,6 +2644,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -2792,6 +2809,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -2956,6 +2974,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -3120,6 +3139,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -3284,6 +3304,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -3448,6 +3469,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -3612,6 +3634,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -3776,6 +3799,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -3940,6 +3964,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-sharding/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -4104,6 +4129,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-shovel/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -4268,6 +4294,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -4432,6 +4459,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-stomp/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -4596,6 +4624,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-top/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-top/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-top/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-top/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -4760,6 +4789,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-tracing/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -4924,6 +4954,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -5088,6 +5119,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -5252,6 +5284,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -5416,6 +5449,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -5580,6 +5614,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -5744,6 +5779,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -5908,6 +5944,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.13-beta.1`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -6074,6 +6111,7 @@ Commits since `v3.8.13-beta.1`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-common/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-common/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-common/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-common/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -6252,6 +6290,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-server/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-server/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-server/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-server/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -6430,6 +6469,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -6608,6 +6648,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -6786,6 +6827,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -6964,6 +7006,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -7142,6 +7185,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -7320,6 +7364,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -7498,6 +7543,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -7676,6 +7722,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -7854,6 +7901,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-federation/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-federation/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-federation/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-federation/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -8032,6 +8080,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -8210,6 +8259,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -8388,6 +8438,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-management/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-management/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-management/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-management/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -8566,6 +8617,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -8744,6 +8796,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -8922,6 +8975,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -9100,6 +9154,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -9278,6 +9333,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -9456,6 +9512,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -9634,6 +9691,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -9812,6 +9870,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -9990,6 +10049,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -10168,6 +10228,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -10346,6 +10407,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-sharding/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -10524,6 +10586,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-shovel/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -10702,6 +10765,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -10880,6 +10944,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-stomp/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -11058,6 +11123,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-top/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-top/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-top/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-top/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -11236,6 +11302,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-tracing/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -11414,6 +11481,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -11592,6 +11660,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -11770,6 +11839,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -11948,6 +12018,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -12126,6 +12197,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -12304,6 +12376,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
@@ -12482,6 +12555,7 @@ Commits since `v3.8.12`:
 
 Commits since `v3.8.12`:
 
+* Update heartbeat timeout docs in rabbitmq.conf.example ([`22b1c91bf`](https://github.com/rabbitmq/rabbitmq-server-release/commit/22b1c91bf2f41c88434e6cae63c89a972aaffa64))
 * Merge pull request #2849 from rabbitmq/rabbitmq-server-2848 ([`d802f4dac`](https://github.com/rabbitmq/rabbitmq-server-release/commit/d802f4dac7aed6b407a98321f3c13d333ba674ee))
 * Merge pull request #2838 from rabbitmq/rabbitmq-server-2837 ([`f8ede7e19`](https://github.com/rabbitmq/rabbitmq-server-release/commit/f8ede7e1947516b8525da557d09b7923cff69036))
 * Wait for metrics to refresh before this assertion ([`ed9124bb8`](https://github.com/rabbitmq/rabbitmq-server-release/commit/ed9124bb8d6ba24be184e1a4dc8cdfb7858e2dca))
