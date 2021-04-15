@@ -4,6 +4,10 @@
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-common/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-common/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-common/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-common/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-common/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-common/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-common/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -77,6 +81,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-server/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-server/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-server/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-server/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-server/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-server/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-server/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -150,6 +158,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -223,6 +235,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -296,6 +312,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -369,6 +389,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -442,6 +466,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -515,6 +543,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -588,6 +620,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -661,6 +697,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -734,6 +774,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-federation/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-federation/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-federation/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-federation/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-federation/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-federation/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -807,6 +851,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -880,6 +928,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -953,6 +1005,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-management/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-management/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-management/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-management/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-management/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-management/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-management/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -1026,6 +1082,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -1099,6 +1159,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -1172,6 +1236,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -1245,6 +1313,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -1318,6 +1390,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -1391,6 +1467,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -1464,6 +1544,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -1537,6 +1621,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -1610,6 +1698,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -1683,6 +1775,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -1756,6 +1852,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-sharding/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -1829,6 +1929,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-shovel/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -1902,6 +2006,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -1975,6 +2083,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-stomp/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -2048,6 +2160,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-top/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-top/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-top/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-top/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-top/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-top/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-top/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -2121,6 +2237,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-tracing/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -2194,6 +2314,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -2267,6 +2391,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -2340,6 +2468,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -2413,6 +2545,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -2486,6 +2622,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -2559,6 +2699,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -2632,6 +2776,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq//commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq//commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq//commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq//commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq//commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq//commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq//commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -2707,6 +2855,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-common/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-common/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-common/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-common/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-common/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-common/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-common/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -2780,6 +2932,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-server/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-server/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-server/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-server/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-server/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-server/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-server/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -2853,6 +3009,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -2926,6 +3086,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -2999,6 +3163,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -3072,6 +3240,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -3145,6 +3317,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -3218,6 +3394,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -3291,6 +3471,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -3364,6 +3548,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -3437,6 +3625,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-federation/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-federation/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-federation/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-federation/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-federation/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-federation/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -3510,6 +3702,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -3583,6 +3779,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -3656,6 +3856,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-management/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-management/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-management/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-management/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-management/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-management/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-management/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -3729,6 +3933,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -3802,6 +4010,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -3875,6 +4087,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -3948,6 +4164,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -4021,6 +4241,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -4094,6 +4318,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -4167,6 +4395,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -4240,6 +4472,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -4313,6 +4549,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -4386,6 +4626,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -4459,6 +4703,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-sharding/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -4532,6 +4780,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-shovel/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -4605,6 +4857,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -4678,6 +4934,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-stomp/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -4751,6 +5011,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-top/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-top/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-top/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-top/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-top/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-top/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-top/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -4824,6 +5088,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-tracing/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -4897,6 +5165,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -4970,6 +5242,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -5043,6 +5319,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -5116,6 +5396,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -5189,6 +5473,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -5262,6 +5550,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
@@ -5335,6 +5627,10 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq//commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
+* Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq//commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
+* binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq//commit/84d546f8da885d4ea22ef2971b27b52866eec774))
+* Merge pull request #2968 from rabbitmq/longer-qq-names ([`b87d664f9`](https://github.com/rabbitmq//commit/b87d664f90d88be15ce0242eb72c82107d4f4a36))
 * Add more VM memory monitor tests, pass Dialyzer ([`57ec1f876`](https://github.com/rabbitmq//commit/57ec1f8768f0252fcea6545156d7c88cc50a5d05))
 * Update vm_memory_high_watermark/0 type ([`39c9eeefc`](https://github.com/rabbitmq//commit/39c9eeefcf32b54a5debef844903e182ed77de06))
 * Merge pull request #2966 from rabbitmq/mk-one-more-relative-high-vm-memory-watermark-value-format ([`fb95e1236`](https://github.com/rabbitmq//commit/fb95e12368be6fd43a3bb14ea49053326ee6c06e))
