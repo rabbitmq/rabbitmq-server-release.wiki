@@ -4,6 +4,13 @@
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-common/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-common/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-common/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-common/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-common/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-common/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-common/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-common/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-common/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-common/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -109,6 +116,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-server/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-server/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-server/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-server/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-server/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-server/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-server/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-server/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-server/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-server/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -214,6 +228,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -319,6 +340,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -424,6 +452,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -529,6 +564,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -634,6 +676,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -739,6 +788,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -844,6 +900,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -949,6 +1012,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -1054,6 +1124,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-federation/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-federation/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-federation/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-federation/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-federation/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-federation/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-federation/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-federation/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-federation/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-federation/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -1159,6 +1236,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -1264,6 +1348,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -1369,6 +1460,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-management/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-management/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-management/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-management/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-management/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-management/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-management/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-management/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-management/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-management/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -1474,6 +1572,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -1579,6 +1684,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -1684,6 +1796,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -1789,6 +1908,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -1894,6 +2020,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -1999,6 +2132,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -2104,6 +2244,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -2209,6 +2356,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -2314,6 +2468,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -2419,6 +2580,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -2524,6 +2692,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-sharding/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-sharding/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -2629,6 +2804,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-shovel/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-shovel/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -2734,6 +2916,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -2839,6 +3028,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-stomp/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-stomp/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -2944,6 +3140,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-top/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-top/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-top/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-top/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-top/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-top/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-top/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-top/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-top/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-top/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -3049,6 +3252,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-tracing/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-tracing/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -3154,6 +3364,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -3259,6 +3476,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -3364,6 +3588,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -3469,6 +3700,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -3574,6 +3812,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -3679,6 +3924,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -3784,6 +4036,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq//commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq//commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq//commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq//commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq//commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq//commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq//commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq//commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq//commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq//commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -3891,6 +4150,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-common/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-common/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-common/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-common/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-common/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-common/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-common/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-common/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-common/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-common/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -3996,6 +4262,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-server/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-server/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-server/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-server/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-server/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-server/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-server/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-server/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-server/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-server/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -4101,6 +4374,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -4206,6 +4486,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -4311,6 +4598,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -4416,6 +4710,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -4521,6 +4822,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -4626,6 +4934,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -4731,6 +5046,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -4836,6 +5158,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -4941,6 +5270,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-federation/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-federation/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-federation/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-federation/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-federation/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-federation/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-federation/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-federation/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-federation/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-federation/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -5046,6 +5382,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -5151,6 +5494,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -5256,6 +5606,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-management/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-management/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-management/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-management/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-management/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-management/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-management/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-management/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-management/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-management/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -5361,6 +5718,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -5466,6 +5830,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -5571,6 +5942,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -5676,6 +6054,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -5781,6 +6166,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -5886,6 +6278,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -5991,6 +6390,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -6096,6 +6502,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -6201,6 +6614,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -6306,6 +6726,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -6411,6 +6838,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-sharding/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-sharding/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -6516,6 +6950,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-shovel/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-shovel/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -6621,6 +7062,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -6726,6 +7174,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-stomp/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-stomp/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -6831,6 +7286,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-top/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-top/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-top/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-top/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-top/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-top/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-top/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-top/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-top/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-top/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -6936,6 +7398,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-tracing/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-tracing/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -7041,6 +7510,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -7146,6 +7622,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -7251,6 +7734,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -7356,6 +7846,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -7461,6 +7958,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -7566,6 +8070,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c8272227ceb0a556cd349f16369fb590d18841af))
@@ -7671,6 +8182,13 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq//commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
+* rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq//commit/092377da786e1a4c94c198449152515e588a1280))
+* Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq//commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
+* Merge pull request #2984 from rabbitmq/rabbitmq-server-2983 ([`364cb63f4`](https://github.com/rabbitmq//commit/364cb63f4433fc1f66a0873d8a4c37f343b7f68c))
+* Squash a warning that breaks CI compilation ([`5fd6033a2`](https://github.com/rabbitmq//commit/5fd6033a23553183ab44b24c34194770634c01ef))
+* Merge pull request #2980 from skapin/patch-1 ([`baa262996`](https://github.com/rabbitmq//commit/baa2629961b5e87efbf0d16721dd0beef417a8c5))
+* Merge pull request #2982 from rabbitmq/mk-correctly-parse-tag-lists ([`926f8e88d`](https://github.com/rabbitmq//commit/926f8e88d92c9a40d8214d867f43d24e42f5698e))
 * rabbit_fifo: fix failing tests ([`b807b6238`](https://github.com/rabbitmq//commit/b807b62385e83b87ec0c11817f98d18593e1b20f))
 * Merge pull request #2976 from rabbitmq/qq-in-memory-limit-bug-fix ([`21d82e973`](https://github.com/rabbitmq//commit/21d82e973a642581e3b752e79a5ff81b9a8ec869))
 * Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`c8272227c`](https://github.com/rabbitmq//commit/c8272227ceb0a556cd349f16369fb590d18841af))
