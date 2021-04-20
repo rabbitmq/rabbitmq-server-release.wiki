@@ -4,6 +4,12 @@
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-common/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-common/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-common/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-common/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-common/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-common/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-common/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-common/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-common/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -116,6 +122,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-server/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-server/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-server/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-server/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-server/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-server/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-server/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-server/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-server/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -228,6 +240,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -340,6 +358,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -452,6 +476,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -564,6 +594,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -676,6 +712,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -788,6 +830,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -900,6 +948,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -1012,6 +1066,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -1124,6 +1184,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-federation/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-federation/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-federation/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-federation/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-federation/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-federation/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-federation/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-federation/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-federation/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -1236,6 +1302,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -1348,6 +1420,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -1460,6 +1538,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-management/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-management/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-management/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-management/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-management/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-management/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-management/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-management/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-management/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -1572,6 +1656,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -1684,6 +1774,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -1796,6 +1892,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -1908,6 +2010,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -2020,6 +2128,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -2132,6 +2246,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -2244,6 +2364,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -2356,6 +2482,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -2468,6 +2600,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -2580,6 +2718,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -2692,6 +2836,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -2804,6 +2954,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -2916,6 +3072,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -3028,6 +3190,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -3140,6 +3308,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-top/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-top/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-top/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-top/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-top/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-top/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-top/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-top/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-top/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -3252,6 +3426,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -3364,6 +3544,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -3476,6 +3662,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -3588,6 +3780,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -3700,6 +3898,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -3812,6 +4016,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -3924,6 +4134,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -4036,6 +4252,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq//commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq//commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq//commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq//commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq//commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq//commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq//commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq//commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq//commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -4150,6 +4372,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-common/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-common/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-common/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-common/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-common/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-common/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-common/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-common/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-common/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -4262,6 +4490,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-server/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-server/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-server/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-server/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-server/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-server/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-server/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-server/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-server/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -4374,6 +4608,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -4486,6 +4726,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -4598,6 +4844,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -4710,6 +4962,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -4822,6 +5080,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -4934,6 +5198,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -5046,6 +5316,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -5158,6 +5434,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -5270,6 +5552,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-federation/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-federation/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-federation/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-federation/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-federation/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-federation/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-federation/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-federation/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-federation/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -5382,6 +5670,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -5494,6 +5788,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -5606,6 +5906,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-management/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-management/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-management/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-management/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-management/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-management/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-management/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-management/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-management/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -5718,6 +6024,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -5830,6 +6142,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -5942,6 +6260,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -6054,6 +6378,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -6166,6 +6496,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -6278,6 +6614,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -6390,6 +6732,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -6502,6 +6850,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -6614,6 +6968,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -6726,6 +7086,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -6838,6 +7204,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -6950,6 +7322,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -7062,6 +7440,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -7174,6 +7558,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -7286,6 +7676,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-top/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-top/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-top/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-top/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-top/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-top/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-top/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-top/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-top/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -7398,6 +7794,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -7510,6 +7912,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -7622,6 +8030,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -7734,6 +8148,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -7846,6 +8266,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -7958,6 +8384,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -8070,6 +8502,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
@@ -8182,6 +8620,12 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq//commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
+* Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq//commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
+* Add rabbitmq_peer_discovery_common tests to bazel ([`e67e85965`](https://github.com/rabbitmq//commit/e67e8596513ef9bbe4856950757e1e64010e0c5b))
+* Test rabbitmq_mqtt with bazel ([`d9ed2f705`](https://github.com/rabbitmq//commit/d9ed2f705ac2e5f0e4086f6b6f631c534c703777))
+* Mark feature_flags_SUITE case flaky in bazel ([`8254a4899`](https://github.com/rabbitmq//commit/8254a4899c3c91aadd7b3f651bf88a47c040db5f))
+* Refactor and dedupe .bazel file content ([`9e5f5f67b`](https://github.com/rabbitmq//commit/9e5f5f67b7d06b4117c5bcae8d3a79d0423d6d1e))
 * Pass Dialyzer ([`f8f25e76b`](https://github.com/rabbitmq//commit/f8f25e76b65caeae06c35c99759e8a0d9294fefc))
 * rabbit_common: pass Dialyzer ([`092377da7`](https://github.com/rabbitmq//commit/092377da786e1a4c94c198449152515e588a1280))
 * Remove a leftover comment ([`dd933f9b6`](https://github.com/rabbitmq//commit/dd933f9b66b0375bf0d22db630774c937a7055b9))
