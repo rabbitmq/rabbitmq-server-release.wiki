@@ -4,222 +4,259 @@
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-common/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-server/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-server/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-federation/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-top/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-top/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 ## [``](https://github.com/rabbitmq/)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq//commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq//commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 
 # Changes since RabbitMQ 3.8.14
@@ -228,6 +265,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-common/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-common/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-common/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -347,6 +385,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-server/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-server/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-server/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-server/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -466,6 +505,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -585,6 +625,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -704,6 +745,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -823,6 +865,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -942,6 +985,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -1061,6 +1105,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -1180,6 +1225,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -1299,6 +1345,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -1418,6 +1465,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-federation/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-federation/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-federation/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -1537,6 +1585,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -1656,6 +1705,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -1775,6 +1825,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-management/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-management/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -1894,6 +1945,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -2013,6 +2065,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -2132,6 +2185,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -2251,6 +2305,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -2370,6 +2425,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -2489,6 +2545,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -2608,6 +2665,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -2727,6 +2785,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -2846,6 +2905,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -2965,6 +3025,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -3084,6 +3145,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -3203,6 +3265,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -3322,6 +3385,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -3441,6 +3505,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -3560,6 +3625,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-top/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-top/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-top/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-top/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -3679,6 +3745,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -3798,6 +3865,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -3917,6 +3985,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -4036,6 +4105,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -4155,6 +4225,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -4274,6 +4345,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -4393,6 +4465,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
@@ -4512,6 +4585,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq//commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq//commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq//commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
 * Add rabbitmq_peer_discovery_etcd tests to bazel ([`e025f4e4a`](https://github.com/rabbitmq//commit/e025f4e4ab22b34438b710d4b9ebff7ec754cfa0))
