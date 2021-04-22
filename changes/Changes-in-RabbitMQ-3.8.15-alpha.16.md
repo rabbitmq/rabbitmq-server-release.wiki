@@ -4,260 +4,334 @@
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-common/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-common/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-common/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-server/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-server/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-server/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-server/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-federation/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-federation/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-management/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-top/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-top/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-top/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-top/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 ## [``](https://github.com/rabbitmq/)
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq//commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq//commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq//commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq//commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 
 # Changes since RabbitMQ 3.8.14
 
@@ -265,6 +339,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-common/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-common/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-common/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -308,6 +383,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-common/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-common/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-common/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-common/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-common/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-common/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-common/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -385,6 +461,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-server/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-server/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-server/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-server/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -428,6 +505,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-server/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-server/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-server/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-server/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-server/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-server/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-server/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -505,6 +583,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -548,6 +627,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -625,6 +705,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -668,6 +749,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -745,6 +827,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -788,6 +871,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -865,6 +949,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -908,6 +993,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -985,6 +1071,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -1028,6 +1115,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -1105,6 +1193,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -1148,6 +1237,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -1225,6 +1315,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -1268,6 +1359,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -1345,6 +1437,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -1388,6 +1481,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -1465,6 +1559,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-federation/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-federation/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -1508,6 +1603,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-federation/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-federation/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-federation/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-federation/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-federation/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-federation/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -1585,6 +1681,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -1628,6 +1725,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -1705,6 +1803,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -1748,6 +1847,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -1825,6 +1925,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-management/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -1868,6 +1969,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-management/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-management/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-management/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-management/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-management/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-management/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-management/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -1945,6 +2047,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -1988,6 +2091,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -2065,6 +2169,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -2108,6 +2213,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -2185,6 +2291,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -2228,6 +2335,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -2305,6 +2413,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -2348,6 +2457,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -2425,6 +2535,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -2468,6 +2579,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -2545,6 +2657,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -2588,6 +2701,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -2665,6 +2779,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -2708,6 +2823,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -2785,6 +2901,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -2828,6 +2945,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -2905,6 +3023,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -2948,6 +3067,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -3025,6 +3145,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -3068,6 +3189,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -3145,6 +3267,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -3188,6 +3311,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-sharding/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -3265,6 +3389,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -3308,6 +3433,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-shovel/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -3385,6 +3511,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -3428,6 +3555,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -3505,6 +3633,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -3548,6 +3677,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-stomp/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -3625,6 +3755,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-top/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-top/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-top/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-top/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -3668,6 +3799,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-top/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-top/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-top/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-top/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-top/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-top/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-top/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -3745,6 +3877,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -3788,6 +3921,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-tracing/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -3865,6 +3999,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -3908,6 +4043,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -3985,6 +4121,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -4028,6 +4165,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -4105,6 +4243,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -4148,6 +4287,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -4225,6 +4365,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -4268,6 +4409,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -4345,6 +4487,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -4388,6 +4531,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -4465,6 +4609,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -4508,6 +4653,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/84d546f8da885d4ea22ef2971b27b52866eec774))
@@ -4585,6 +4731,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq//commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq//commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq//commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
 * Add rabbitmq_peer_discovery_k8s tests to bazel ([`9d5879b11`](https://github.com/rabbitmq//commit/9d5879b11fa50c63a77b405d47fd7cfef2cfca70))
@@ -4628,6 +4775,7 @@ Commits since `v3.8.14`:
 * Turn down parallel buildbuddy jobs ([`dce11ed02`](https://github.com/rabbitmq//commit/dce11ed028bf4dac892cd87873fcbdaf62c74051))
 * Fixup previous commit ([`76d515f51`](https://github.com/rabbitmq//commit/76d515f51d0243b74c59f57a062779fbc3f5dc90))
 * Add rabbitmq_event_exchange to bazel ([`a27875499`](https://github.com/rabbitmq//commit/a278754996713958815073178e896081ef391d4b))
+* handle bump reduce memory use in mirrors ([`3d92907be`](https://github.com/rabbitmq//commit/3d92907be11bcbbd5d3389786f6eff4c93e69e53))
 * Ignore deps/rabbitmq_cli/sbin ([`52e1559d2`](https://github.com/rabbitmq//commit/52e1559d2aca865344bebb1b35fb28e88af76c98))
 * Don't binary_to_atom/1 when driving on Erlang 22 ([`a3c9910f9`](https://github.com/rabbitmq//commit/a3c9910f915f38a3ceea73bf4901a0c4c00b2d9d))
 * binary_to_atom/1 is not available in Erlang 22.3 ([`84d546f8d`](https://github.com/rabbitmq//commit/84d546f8da885d4ea22ef2971b27b52866eec774))
