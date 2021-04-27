@@ -4,6 +4,7 @@
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-common/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-common/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-common/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -13,6 +14,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-server/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-server/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-server/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-server/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -22,6 +24,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -31,6 +34,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -40,6 +44,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -49,6 +54,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -58,6 +64,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -67,6 +74,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -76,6 +84,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -85,6 +94,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -94,6 +104,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-federation/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-federation/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -103,6 +114,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -112,6 +124,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -121,6 +134,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-management/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -130,6 +144,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -139,6 +154,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -148,6 +164,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -157,6 +174,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -166,6 +184,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -175,6 +194,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -184,6 +204,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -193,6 +214,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -202,6 +224,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -211,6 +234,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -220,6 +244,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-sharding/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -229,6 +254,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-shovel/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -238,6 +264,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -247,6 +274,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-stomp/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -256,6 +284,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-top/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-top/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-top/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-top/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -265,6 +294,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-tracing/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -274,6 +304,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -283,6 +314,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -292,6 +324,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -301,6 +334,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -310,6 +344,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -319,6 +354,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -328,6 +364,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq//commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq//commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq//commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq//commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -339,6 +376,7 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-common/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-common/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-common/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -461,6 +499,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-server/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-server/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-server/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-server/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -583,6 +622,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -705,6 +745,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -827,6 +868,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -949,6 +991,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -1071,6 +1114,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -1193,6 +1237,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -1315,6 +1360,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -1437,6 +1483,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -1559,6 +1606,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-federation/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-federation/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -1681,6 +1729,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -1803,6 +1852,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -1925,6 +1975,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-management/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -2047,6 +2098,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -2169,6 +2221,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -2291,6 +2344,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -2413,6 +2467,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -2535,6 +2590,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -2657,6 +2713,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -2779,6 +2836,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -2901,6 +2959,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -3023,6 +3082,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -3145,6 +3205,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -3267,6 +3328,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-sharding/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -3389,6 +3451,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-shovel/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -3511,6 +3574,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -3633,6 +3697,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-stomp/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -3755,6 +3820,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-top/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-top/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-top/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-top/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -3877,6 +3943,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-tracing/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -3999,6 +4066,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -4121,6 +4189,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -4243,6 +4312,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -4365,6 +4435,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -4487,6 +4558,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -4609,6 +4681,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
@@ -4731,6 +4804,7 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq//commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq//commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq//commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
 * Merge pull request #2985 from rabbitmq/mk-decode-other-name-as-directory-string ([`3fd1883db`](https://github.com/rabbitmq//commit/3fd1883db57ee872f2f1de9ea7ade7e622b4025b))
