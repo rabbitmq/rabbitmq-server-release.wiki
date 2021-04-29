@@ -4,6 +4,9 @@
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-common/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-common/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-common/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-common/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-common/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -14,6 +17,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-server/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-server/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-server/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-server/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-server/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-server/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -24,6 +30,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -34,6 +43,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -44,6 +56,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -54,6 +69,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -64,6 +82,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -74,6 +95,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -84,6 +108,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -94,6 +121,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -104,6 +134,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-federation/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-federation/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-federation/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-federation/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -114,6 +147,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -124,6 +160,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -134,6 +173,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-management/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-management/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-management/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-management/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -144,6 +186,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -154,6 +199,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -164,6 +212,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -174,6 +225,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -184,6 +238,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -194,6 +251,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -204,6 +264,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -214,6 +277,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -224,6 +290,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -234,6 +303,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -244,6 +316,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-sharding/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-sharding/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -254,6 +329,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-shovel/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-shovel/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -264,6 +342,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -274,6 +355,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-stomp/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-stomp/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -284,6 +368,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-top/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-top/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-top/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-top/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-top/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-top/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -294,6 +381,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-tracing/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-tracing/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -304,6 +394,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -314,6 +407,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -324,6 +420,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -334,6 +433,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -344,6 +446,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -354,6 +459,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -364,6 +472,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.15-rc.2`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq//commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq//commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq//commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq//commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq//commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq//commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -376,6 +487,9 @@ Commits since `v3.8.15-rc.2`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-common/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-common/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-common/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-common/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-common/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -499,6 +613,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-server/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-server/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-server/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-server/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-server/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-server/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -622,6 +739,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -745,6 +865,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -868,6 +991,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -991,6 +1117,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -1114,6 +1243,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -1237,6 +1369,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -1360,6 +1495,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -1483,6 +1621,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -1606,6 +1747,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-federation/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-federation/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-federation/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-federation/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -1729,6 +1873,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -1852,6 +1999,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -1975,6 +2125,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-management/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-management/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-management/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-management/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -2098,6 +2251,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -2221,6 +2377,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -2344,6 +2503,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -2467,6 +2629,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -2590,6 +2755,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -2713,6 +2881,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -2836,6 +3007,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -2959,6 +3133,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -3082,6 +3259,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -3205,6 +3385,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -3328,6 +3511,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-sharding/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-sharding/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -3451,6 +3637,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-shovel/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-shovel/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -3574,6 +3763,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -3697,6 +3889,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-stomp/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-stomp/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -3820,6 +4015,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-top/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-top/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-top/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-top/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-top/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-top/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -3943,6 +4141,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-tracing/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-tracing/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -4066,6 +4267,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -4189,6 +4393,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -4312,6 +4519,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -4435,6 +4645,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -4558,6 +4771,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -4681,6 +4897,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
@@ -4804,6 +5023,9 @@ Commits since `v3.8.14`:
 
 Commits since `v3.8.14`:
 
+* Merge pull request #3011 from rabbitmq/autoack-clarification ([`f90b4be94`](https://github.com/rabbitmq//commit/f90b4be949f4d4a0c552c3f5d75aa8cedcc518a0))
+* Merge pull request #3007 from rabbitmq/mk-policy-event-formatting ([`ff53ed6ec`](https://github.com/rabbitmq//commit/ff53ed6ecfb3d03a1930f92d8624b348ca84c310))
+* Merge pull request #3006 from rabbitmq/mk-emit-policy-update-event-after-schema-db-changes ([`89b4d62ba`](https://github.com/rabbitmq//commit/89b4d62ba56e7eaf7fa9634d53c5526755ff40e2))
 * Merge pull request #2993 from rabbitmq/rebalance-ignore-drained ([`81bf8f358`](https://github.com/rabbitmq//commit/81bf8f358442951b19427d6e01423086f1f1765b))
 * Merge pull request #2990 from rabbitmq/consumer-timeout-default ([`f6df03cf3`](https://github.com/rabbitmq//commit/f6df03cf3278cee9720fee652934ae15801f7d25))
 * Merge pull request #2989 from Ayanda-D/channel-interceptor-amqp-errors ([`ef370c782`](https://github.com/rabbitmq//commit/ef370c7825bc53bd539be6add8fba756bf2d1cb7))
