@@ -4,6 +4,7 @@
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-common/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-common/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-common/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-common/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -41,6 +42,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-server/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-server/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-server/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-server/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -78,6 +80,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -115,6 +118,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -152,6 +156,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -189,6 +194,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -226,6 +232,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -263,6 +270,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -300,6 +308,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -337,6 +346,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -374,6 +384,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-federation/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-federation/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -411,6 +422,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -448,6 +460,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -485,6 +498,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-management/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-management/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-management/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-management/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -522,6 +536,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -559,6 +574,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -596,6 +612,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -633,6 +650,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -670,6 +688,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -707,6 +726,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -744,6 +764,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -781,6 +802,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -818,6 +840,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -855,6 +878,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -892,6 +916,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -929,6 +954,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -966,6 +992,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1003,6 +1030,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1040,6 +1068,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-top/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-top/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-top/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-top/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1077,6 +1106,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1114,6 +1144,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1151,6 +1182,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1188,6 +1220,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1225,6 +1258,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1262,6 +1296,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1299,6 +1334,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1336,6 +1372,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq//commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq//commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq//commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq//commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1375,6 +1412,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-common/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-common/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-common/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-common/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1412,6 +1450,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-server/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-server/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-server/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-server/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1449,6 +1488,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1486,6 +1526,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1523,6 +1564,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1560,6 +1602,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1597,6 +1640,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1634,6 +1678,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1671,6 +1716,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1708,6 +1754,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1745,6 +1792,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-federation/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-federation/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1782,6 +1830,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1819,6 +1868,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1856,6 +1906,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-management/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-management/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-management/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-management/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1893,6 +1944,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1930,6 +1982,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -1967,6 +2020,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2004,6 +2058,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2041,6 +2096,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2078,6 +2134,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2115,6 +2172,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2152,6 +2210,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2189,6 +2248,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2226,6 +2286,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2263,6 +2324,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2300,6 +2362,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2337,6 +2400,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2374,6 +2438,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2411,6 +2476,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-top/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-top/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-top/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-top/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2448,6 +2514,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2485,6 +2552,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2522,6 +2590,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2559,6 +2628,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2596,6 +2666,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2633,6 +2704,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2670,6 +2742,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
@@ -2707,6 +2780,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq//commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq//commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq//commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
 * Ignore rabbit_log return value in one more place ([`f6e78e745`](https://github.com/rabbitmq//commit/f6e78e7450003d4f5b8d0afcfb55cded4be5061f))
