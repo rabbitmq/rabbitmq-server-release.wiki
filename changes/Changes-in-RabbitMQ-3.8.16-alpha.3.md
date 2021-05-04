@@ -4,6 +4,7 @@
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-common/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-common/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-common/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-common/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -42,6 +43,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-server/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-server/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-server/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-server/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -80,6 +82,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -118,6 +121,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -156,6 +160,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -194,6 +199,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -232,6 +238,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -270,6 +277,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -308,6 +316,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -346,6 +355,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -384,6 +394,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-federation/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-federation/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-federation/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -422,6 +433,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -460,6 +472,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -498,6 +511,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-management/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-management/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-management/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-management/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -536,6 +550,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -574,6 +589,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -612,6 +628,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -650,6 +667,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -688,6 +706,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -726,6 +745,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -764,6 +784,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -802,6 +823,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -840,6 +862,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -878,6 +901,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -916,6 +940,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -954,6 +979,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -992,6 +1018,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1030,6 +1057,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1068,6 +1096,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-top/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-top/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-top/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-top/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1106,6 +1135,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1144,6 +1174,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1182,6 +1213,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1220,6 +1252,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1258,6 +1291,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1296,6 +1330,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1334,6 +1369,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1372,6 +1408,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq//commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq//commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq//commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq//commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1412,6 +1449,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-common/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-common/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-common/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-common/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1450,6 +1488,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-server/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-server/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-server/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-server/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1488,6 +1527,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1526,6 +1566,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1564,6 +1605,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1602,6 +1644,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1640,6 +1683,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1678,6 +1722,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1716,6 +1761,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1754,6 +1800,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1792,6 +1839,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-federation/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-federation/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-federation/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1830,6 +1878,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1868,6 +1917,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1906,6 +1956,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-management/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-management/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-management/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-management/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1944,6 +1995,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -1982,6 +2034,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2020,6 +2073,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2058,6 +2112,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2096,6 +2151,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2134,6 +2190,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2172,6 +2229,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2210,6 +2268,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2248,6 +2307,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2286,6 +2346,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2324,6 +2385,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2362,6 +2424,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2400,6 +2463,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2438,6 +2502,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2476,6 +2541,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-top/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-top/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-top/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-top/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2514,6 +2580,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2552,6 +2619,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2590,6 +2658,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2628,6 +2697,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2666,6 +2736,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2704,6 +2775,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2742,6 +2814,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
@@ -2780,6 +2853,7 @@ Commits since `v3.8.15`:
 
 Commits since `v3.8.15`:
 
+* Merge pull request #3024 from luos/fix-stuck-mgmt-connections ([`afd0d815f`](https://github.com/rabbitmq//commit/afd0d815f3771209174fd53b8b3a4afc637dca48))
 * Remove the integration_SUITE from peer discovery aws ([`691f7295a`](https://github.com/rabbitmq//commit/691f7295ab56e8c80cf85ee1093c9fa315bb7fc3))
 * Erlang/OTP 23.2 ships erts 11.1 ([`17aacfb7a`](https://github.com/rabbitmq//commit/17aacfb7a022c0b3427648d938c9341a3ca7ea08))
 * Bump minimum required Erlang/OTP version to 23.2 ([`44e834a4a`](https://github.com/rabbitmq//commit/44e834a4a767d92b87ba6656b4c574d6aa9e8108))
