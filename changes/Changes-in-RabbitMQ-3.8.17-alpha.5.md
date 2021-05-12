@@ -4,6 +4,7 @@
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-common/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-common/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-common/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-common/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -34,6 +35,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-server/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-server/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-server/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-server/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -64,6 +66,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -94,6 +97,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -124,6 +128,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -154,6 +159,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -184,6 +190,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -214,6 +221,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -244,6 +252,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -274,6 +283,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -304,6 +314,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-federation/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-federation/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-federation/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-federation/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -334,6 +345,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -364,6 +376,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -394,6 +407,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-management/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-management/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-management/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-management/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -424,6 +438,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -454,6 +469,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -484,6 +500,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -514,6 +531,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -544,6 +562,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -574,6 +593,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -604,6 +624,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -634,6 +655,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -664,6 +686,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -694,6 +717,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -724,6 +748,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-sharding/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-sharding/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -754,6 +779,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-shovel/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-shovel/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -784,6 +810,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -814,6 +841,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-stomp/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-stomp/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -844,6 +872,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-top/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-top/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-top/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-top/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -874,6 +903,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-tracing/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-tracing/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -904,6 +934,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -934,6 +965,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -964,6 +996,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -994,6 +1027,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1024,6 +1058,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1054,6 +1089,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1084,6 +1120,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq//commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq//commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq//commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq//commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1116,6 +1153,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-common/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-common/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-common/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-common/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1146,6 +1184,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-server/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-server/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-server/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-server/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1176,6 +1215,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1206,6 +1246,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1236,6 +1277,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1266,6 +1308,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1296,6 +1339,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1326,6 +1370,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1356,6 +1401,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1386,6 +1432,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1416,6 +1463,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-federation/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-federation/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-federation/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-federation/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1446,6 +1494,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1476,6 +1525,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1506,6 +1556,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-management/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-management/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-management/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-management/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1536,6 +1587,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1566,6 +1618,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1596,6 +1649,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1626,6 +1680,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1656,6 +1711,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1686,6 +1742,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1716,6 +1773,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1746,6 +1804,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1776,6 +1835,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1806,6 +1866,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1836,6 +1897,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-sharding/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-sharding/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1866,6 +1928,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-shovel/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-shovel/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1896,6 +1959,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1926,6 +1990,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-stomp/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-stomp/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1956,6 +2021,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-top/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-top/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-top/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-top/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -1986,6 +2052,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-tracing/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-tracing/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -2016,6 +2083,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -2046,6 +2114,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -2076,6 +2145,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -2106,6 +2176,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -2136,6 +2207,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -2166,6 +2238,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
@@ -2196,6 +2269,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq//commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq//commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq//commit/751b52b43c5e30e9142763128799755adfa9065a))
 * Fix and refactor amqp_client bazel tests ([`27dab8398`](https://github.com/rabbitmq//commit/27dab8398c48e878c1aad0516d5ab54aae4efaac))
