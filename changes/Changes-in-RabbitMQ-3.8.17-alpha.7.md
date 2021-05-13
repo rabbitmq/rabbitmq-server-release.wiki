@@ -4,6 +4,16 @@
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-common/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-common/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-common/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-common/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-common/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-common/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-common/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-common/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-common/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-common/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-common/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-common/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-common/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -35,6 +45,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-server/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-server/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-server/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-server/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-server/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-server/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-server/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-server/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-server/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-server/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-server/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-server/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-server/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -66,6 +86,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -97,6 +127,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -128,6 +168,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -159,6 +209,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -190,6 +250,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -221,6 +291,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -252,6 +332,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -283,6 +373,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -314,6 +414,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-federation/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-federation/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-federation/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-federation/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-federation/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-federation/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-federation/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-federation/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-federation/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-federation/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-federation/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-federation/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-federation/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -345,6 +455,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -376,6 +496,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -407,6 +537,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-management/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-management/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-management/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-management/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-management/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-management/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-management/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-management/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-management/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-management/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-management/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -438,6 +578,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -469,6 +619,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -500,6 +660,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -531,6 +701,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -562,6 +742,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -593,6 +783,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -624,6 +824,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -655,6 +865,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -686,6 +906,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -717,6 +947,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -748,6 +988,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-sharding/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-sharding/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-sharding/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -779,6 +1029,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-shovel/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-shovel/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-shovel/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -810,6 +1070,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -841,6 +1111,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-stomp/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-stomp/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-stomp/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -872,6 +1152,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-top/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-top/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-top/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-top/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-top/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-top/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-top/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-top/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-top/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-top/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-top/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-top/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-top/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -903,6 +1193,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-tracing/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-tracing/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-tracing/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -934,6 +1234,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -965,6 +1275,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -996,6 +1316,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1027,6 +1357,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1058,6 +1398,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1089,6 +1439,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1120,6 +1480,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq//commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq//commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq//commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq//commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq//commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq//commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq//commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq//commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq//commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq//commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq//commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq//commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq//commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1153,6 +1523,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-common/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-common/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-common/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-common/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-common/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-common/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-common/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-common/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-common/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-common/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-common/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-common/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-common/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1184,6 +1564,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-server/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-server/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-server/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-server/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-server/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-server/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-server/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-server/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-server/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-server/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-server/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-server/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-server/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1215,6 +1605,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1246,6 +1646,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1277,6 +1687,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1308,6 +1728,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1339,6 +1769,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1370,6 +1810,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1401,6 +1851,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1432,6 +1892,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1463,6 +1933,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-federation/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-federation/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-federation/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-federation/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-federation/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-federation/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-federation/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-federation/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-federation/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-federation/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-federation/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-federation/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-federation/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1494,6 +1974,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1525,6 +2015,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1556,6 +2056,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-management/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-management/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-management/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-management/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-management/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-management/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-management/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-management/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-management/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-management/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-management/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1587,6 +2097,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1618,6 +2138,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1649,6 +2179,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1680,6 +2220,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1711,6 +2261,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1742,6 +2302,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1773,6 +2343,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1804,6 +2384,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1835,6 +2425,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1866,6 +2466,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1897,6 +2507,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-sharding/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-sharding/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-sharding/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1928,6 +2548,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-shovel/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-shovel/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-shovel/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1959,6 +2589,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -1990,6 +2630,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-stomp/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-stomp/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-stomp/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -2021,6 +2671,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-top/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-top/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-top/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-top/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-top/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-top/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-top/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-top/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-top/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-top/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-top/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-top/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-top/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -2052,6 +2712,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-tracing/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-tracing/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-tracing/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -2083,6 +2753,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -2114,6 +2794,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -2145,6 +2835,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -2176,6 +2876,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -2207,6 +2917,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -2238,6 +2958,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/751b52b43c5e30e9142763128799755adfa9065a))
@@ -2269,6 +2999,16 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq//commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
+* Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq//commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
+* Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq//commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
+* Bazel file refactoring ([`63fce73a7`](https://github.com/rabbitmq//commit/63fce73a7e7a501625f1fb4351f1e71a4f3ca4c1))
+* Refactor rabbitmq_federation bazel ([`0ca3b689f`](https://github.com/rabbitmq//commit/0ca3b689fedee7b5782c2fd7edae34b0c4c63cb8))
+* Refactor rabbitmq_event_exchange bazel ([`ea2aa3a75`](https://github.com/rabbitmq//commit/ea2aa3a75c966b645e2a16392b7b569ddbd2925f))
+* Refactor rabbitmq_consistent_hash_exchange bazel ([`19a89c006`](https://github.com/rabbitmq//commit/19a89c006da443e8f3ae4d4474f14e4cf500b2b5))
+* Refactor rabbitmq_auth_backend_oauth2 bazel ([`36ef3f29a`](https://github.com/rabbitmq//commit/36ef3f29a84bceaa82b93538de7d30ed3858c859))
+* Bazel file refactoring ([`0e9969d62`](https://github.com/rabbitmq//commit/0e9969d620286574bdda6d7f33c19c2613f13ac1))
+* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`73d2f7090`](https://github.com/rabbitmq//commit/73d2f709020e2274e60f6d9d5a5b329d993708a3))
 * Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`52a7d06cc`](https://github.com/rabbitmq//commit/52a7d06cce26df5f734b20c8c99250209b27052b))
 * Merge pull request #3034 from rabbitmq/mk-change-delivery-acknowledgement-timeout-error-message ([`6c708920d`](https://github.com/rabbitmq//commit/6c708920d50f819eb4902a47f17d48c8db3c1d78))
 * Merge pull request #3033 from rabbitmq/mk-higher-consumer-timeout-default ([`751b52b43`](https://github.com/rabbitmq//commit/751b52b43c5e30e9142763128799755adfa9065a))
