@@ -4,6 +4,10 @@
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-common/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-common/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-common/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-common/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-common/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-common/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-common/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -46,6 +50,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-server/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-server/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-server/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-server/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-server/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-server/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-server/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -88,6 +96,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -130,6 +142,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -172,6 +188,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -214,6 +234,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -256,6 +280,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -298,6 +326,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -340,6 +372,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -382,6 +418,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -424,6 +464,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-federation/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-federation/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-federation/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-federation/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-federation/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-federation/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -466,6 +510,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -508,6 +556,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -550,6 +602,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-management/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-management/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-management/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-management/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-management/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -592,6 +648,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -634,6 +694,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -676,6 +740,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -718,6 +786,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -760,6 +832,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -802,6 +878,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -844,6 +924,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -886,6 +970,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -928,6 +1016,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -970,6 +1062,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1012,6 +1108,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1054,6 +1154,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1096,6 +1200,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1138,6 +1246,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1180,6 +1292,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-top/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-top/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-top/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-top/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-top/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-top/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-top/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1222,6 +1338,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1264,6 +1384,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1306,6 +1430,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1348,6 +1476,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1390,6 +1522,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1432,6 +1568,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1474,6 +1614,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1516,6 +1660,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq//commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq//commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq//commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq//commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq//commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq//commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq//commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1560,6 +1708,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-common/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-common/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-common/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-common/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-common/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-common/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-common/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1602,6 +1754,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-server/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-server/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-server/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-server/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-server/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-server/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-server/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1644,6 +1800,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1686,6 +1846,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1728,6 +1892,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1770,6 +1938,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1812,6 +1984,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1854,6 +2030,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1896,6 +2076,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1938,6 +2122,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -1980,6 +2168,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-federation/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-federation/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-federation/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-federation/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-federation/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-federation/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2022,6 +2214,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2064,6 +2260,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2106,6 +2306,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-management/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-management/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-management/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-management/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-management/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2148,6 +2352,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2190,6 +2398,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2232,6 +2444,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2274,6 +2490,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2316,6 +2536,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2358,6 +2582,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2400,6 +2628,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2442,6 +2674,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2484,6 +2720,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2526,6 +2766,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2568,6 +2812,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2610,6 +2858,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2652,6 +2904,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2694,6 +2950,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2736,6 +2996,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-top/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-top/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-top/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-top/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-top/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-top/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-top/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2778,6 +3042,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2820,6 +3088,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2862,6 +3134,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2904,6 +3180,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2946,6 +3226,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -2988,6 +3272,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -3030,6 +3318,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
@@ -3072,6 +3364,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq//commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
+* Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq//commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
+* Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq//commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
+* drive-by bazel formatting ([`7783c9f7e`](https://github.com/rabbitmq//commit/7783c9f7e37c7f43fa2b5cbf9ba758259ba76038))
 * Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq//commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq//commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq//commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
