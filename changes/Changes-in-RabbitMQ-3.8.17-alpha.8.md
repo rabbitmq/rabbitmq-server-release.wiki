@@ -4,6 +4,7 @@
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-common/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-common/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-common/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-common/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -45,6 +46,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-server/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-server/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-server/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-server/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -86,6 +88,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -127,6 +130,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -168,6 +172,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -209,6 +214,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -250,6 +256,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -291,6 +298,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -332,6 +340,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -373,6 +382,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -414,6 +424,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-federation/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-federation/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-federation/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-federation/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -455,6 +466,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -496,6 +508,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -537,6 +550,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-management/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-management/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -578,6 +592,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -619,6 +634,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -660,6 +676,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -701,6 +718,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -742,6 +760,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -783,6 +802,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -824,6 +844,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -865,6 +886,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -906,6 +928,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -947,6 +970,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -988,6 +1012,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1029,6 +1054,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1070,6 +1096,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1111,6 +1138,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1152,6 +1180,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-top/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-top/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-top/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-top/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1193,6 +1222,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1234,6 +1264,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1275,6 +1306,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1316,6 +1348,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1357,6 +1390,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1398,6 +1432,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1439,6 +1474,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1480,6 +1516,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq//commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq//commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq//commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq//commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1523,6 +1560,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-common/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-common/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-common/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-common/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1564,6 +1602,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-server/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-server/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-server/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-server/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1605,6 +1644,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1646,6 +1686,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1687,6 +1728,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1728,6 +1770,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1769,6 +1812,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1810,6 +1854,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1851,6 +1896,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1892,6 +1938,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1933,6 +1980,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-federation/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-federation/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-federation/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-federation/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -1974,6 +2022,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2015,6 +2064,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2056,6 +2106,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-management/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-management/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2097,6 +2148,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2138,6 +2190,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2179,6 +2232,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2220,6 +2274,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2261,6 +2316,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2302,6 +2358,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2343,6 +2400,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2384,6 +2442,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2425,6 +2484,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2466,6 +2526,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2507,6 +2568,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2548,6 +2610,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2589,6 +2652,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2630,6 +2694,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2671,6 +2736,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-top/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-top/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-top/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-top/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2712,6 +2778,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2753,6 +2820,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2794,6 +2862,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2835,6 +2904,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2876,6 +2946,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2917,6 +2988,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2958,6 +3030,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
@@ -2999,6 +3072,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3039 from rabbitmq/mk-management-cowboy-opts-listener-shadowing ([`96529e07e`](https://github.com/rabbitmq//commit/96529e07e4937d116437772d4261a206a09e1703))
 * Additional compiler flag normalization under bazel ([`c01d9ef3d`](https://github.com/rabbitmq//commit/c01d9ef3d2e472e0da7b2a3f18fe66c4a5edb101))
 * Normalize compiler opts for rabbit test_util.erl ([`d1fa98f8d`](https://github.com/rabbitmq//commit/d1fa98f8d2318036ce329bce22a895c640f7ec4d))
 * Futher bazel file refactoring and deduplication ([`e592451b4`](https://github.com/rabbitmq//commit/e592451b4d6a68569a21b91e4e4505a3b1cc0e31))
