@@ -4,6 +4,14 @@
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-common/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-common/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-common/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-common/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-common/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-common/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-common/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-common/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-common/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-common/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-common/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -54,6 +62,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-server/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-server/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-server/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-server/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-server/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-server/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-server/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-server/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-server/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-server/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-server/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -104,6 +120,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -154,6 +178,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -204,6 +236,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -254,6 +294,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -304,6 +352,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -354,6 +410,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -404,6 +468,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -454,6 +526,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -504,6 +584,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-federation/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-federation/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-federation/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-federation/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-federation/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-federation/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-federation/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-federation/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-federation/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-federation/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-federation/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -554,6 +642,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -604,6 +700,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -654,6 +758,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-management/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-management/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-management/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-management/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-management/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-management/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-management/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-management/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-management/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-management/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-management/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -704,6 +816,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -754,6 +874,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -804,6 +932,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -854,6 +990,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -904,6 +1048,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -954,6 +1106,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1004,6 +1164,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1054,6 +1222,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1104,6 +1280,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1154,6 +1338,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1204,6 +1396,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-sharding/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1254,6 +1454,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-shovel/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1304,6 +1512,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1354,6 +1570,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1404,6 +1628,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-top/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-top/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-top/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-top/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-top/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-top/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-top/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-top/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-top/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-top/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-top/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1454,6 +1686,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-tracing/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1504,6 +1744,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1554,6 +1802,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1604,6 +1860,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1654,6 +1918,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1704,6 +1976,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1754,6 +2034,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1804,6 +2092,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq//commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq//commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq//commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq//commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq//commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq//commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq//commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq//commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq//commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq//commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq//commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1856,6 +2152,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-common/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-common/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-common/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-common/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-common/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-common/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-common/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-common/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-common/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-common/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-common/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1906,6 +2210,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-server/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-server/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-server/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-server/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-server/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-server/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-server/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-server/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-server/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-server/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-server/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -1956,6 +2268,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2006,6 +2326,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2056,6 +2384,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2106,6 +2442,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2156,6 +2500,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2206,6 +2558,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2256,6 +2616,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2306,6 +2674,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2356,6 +2732,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-federation/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-federation/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-federation/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-federation/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-federation/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-federation/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-federation/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-federation/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-federation/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-federation/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-federation/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2406,6 +2790,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2456,6 +2848,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2506,6 +2906,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-management/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-management/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-management/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-management/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-management/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-management/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-management/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-management/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-management/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-management/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-management/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2556,6 +2964,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2606,6 +3022,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2656,6 +3080,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2706,6 +3138,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2756,6 +3196,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2806,6 +3254,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2856,6 +3312,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2906,6 +3370,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -2956,6 +3428,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -3006,6 +3486,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -3056,6 +3544,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-sharding/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -3106,6 +3602,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-shovel/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -3156,6 +3660,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -3206,6 +3718,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -3256,6 +3776,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-top/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-top/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-top/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-top/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-top/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-top/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-top/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-top/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-top/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-top/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-top/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -3306,6 +3834,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-tracing/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -3356,6 +3892,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -3406,6 +3950,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -3456,6 +4008,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -3506,6 +4066,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -3556,6 +4124,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -3606,6 +4182,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ce097f28b722651cc027edf601787b7e827cfa78))
@@ -3656,6 +4240,14 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq//commit/252eb995d3785639c9435f060f69bb2f123eefff))
+* Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq//commit/e6484d21c60b97a62019ef9814232817765be1c6))
+* Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq//commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
+* Fix amqp10_common compilation in bazel ([`efc4cfef8`](https://github.com/rabbitmq//commit/efc4cfef89e0699158a55f9191901b49f0c3fad4))
+* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`b711b56bc`](https://github.com/rabbitmq//commit/b711b56bc6e9359e63eea416325523b1d065cf61))
+* Fix call to deprecated function ([`1180513ec`](https://github.com/rabbitmq//commit/1180513ec91f4abfd6c3e5fb403ff5f34ed199a2))
+* Add basic xref for deps/rabbit ([`a684e023d`](https://github.com/rabbitmq//commit/a684e023d4d255dfbe6d98cd5aeae210fbaae190))
+* Increase max parallelization on buildbuddy ([`6b887e3a2`](https://github.com/rabbitmq//commit/6b887e3a2f39dc148208dd4230945ce8909d091a))
 * Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq//commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
 * Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq//commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
 * Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq//commit/ce097f28b722651cc027edf601787b7e827cfa78))
