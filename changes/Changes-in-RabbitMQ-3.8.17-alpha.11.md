@@ -4,6 +4,10 @@
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-common/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-common/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-common/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-common/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-common/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-common/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-common/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -50,6 +54,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-server/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-server/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-server/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-server/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-server/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-server/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-server/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -96,6 +104,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -142,6 +154,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -188,6 +204,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -234,6 +254,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -280,6 +304,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -326,6 +354,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -372,6 +404,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -418,6 +454,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -464,6 +504,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-federation/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-federation/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-federation/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-federation/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-federation/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-federation/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -510,6 +554,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -556,6 +604,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -602,6 +654,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-management/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-management/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-management/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-management/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-management/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-management/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-management/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -648,6 +704,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -694,6 +754,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -740,6 +804,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -786,6 +854,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -832,6 +904,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -878,6 +954,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -924,6 +1004,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -970,6 +1054,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1016,6 +1104,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1062,6 +1154,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1108,6 +1204,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-sharding/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1154,6 +1254,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-shovel/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1200,6 +1304,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1246,6 +1354,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-stomp/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1292,6 +1404,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-top/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-top/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-top/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-top/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-top/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-top/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-top/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1338,6 +1454,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-tracing/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1384,6 +1504,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1430,6 +1554,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1476,6 +1604,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1522,6 +1654,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1568,6 +1704,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1614,6 +1754,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1660,6 +1804,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq//commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq//commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq//commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq//commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq//commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq//commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq//commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1708,6 +1856,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-common/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-common/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-common/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-common/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-common/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-common/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-common/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1754,6 +1906,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-server/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-server/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-server/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-server/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-server/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-server/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-server/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1800,6 +1956,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1846,6 +2006,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1892,6 +2056,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1938,6 +2106,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -1984,6 +2156,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2030,6 +2206,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2076,6 +2256,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2122,6 +2306,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2168,6 +2356,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-federation/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-federation/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-federation/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-federation/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-federation/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-federation/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2214,6 +2406,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2260,6 +2456,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2306,6 +2506,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-management/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-management/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-management/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-management/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-management/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-management/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-management/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2352,6 +2556,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2398,6 +2606,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2444,6 +2656,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2490,6 +2706,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2536,6 +2756,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2582,6 +2806,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2628,6 +2856,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2674,6 +2906,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2720,6 +2956,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2766,6 +3006,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2812,6 +3056,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-sharding/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2858,6 +3106,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-shovel/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2904,6 +3156,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2950,6 +3206,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-stomp/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -2996,6 +3256,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-top/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-top/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-top/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-top/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-top/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-top/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-top/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -3042,6 +3306,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-tracing/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -3088,6 +3356,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -3134,6 +3406,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -3180,6 +3456,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -3226,6 +3506,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -3272,6 +3556,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -3318,6 +3606,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
@@ -3364,6 +3656,10 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3044 from rabbitmq/mk-higher-mqtt-leader-election-operation-timeout ([`d8790ef20`](https://github.com/rabbitmq//commit/d8790ef204c350e195afcf44172fe038d3b69dbe))
+* Turn off warnings as errors for lager dependency in bazel ([`ed93a69f2`](https://github.com/rabbitmq//commit/ed93a69f266eb3757dfe4ee69fc2c7bf0c1760e5))
+* Turn off warnings as errors for gun dependency in bazel ([`ce097f28b`](https://github.com/rabbitmq//commit/ce097f28b722651cc027edf601787b7e827cfa78))
+* Add Erlang 24 testing to GitHub Actions ([`018c7a556`](https://github.com/rabbitmq//commit/018c7a55675f608d8086029ef741cf91904a9b39))
 * Merge pull request #3040 from luos/revert-external-stats-restart-intensity ([`2c1813705`](https://github.com/rabbitmq//commit/2c1813705180e5e819d18ed4d1a9b7912a1e381c))
 * Fix bats shell testing in RBE ([`0c1009c94`](https://github.com/rabbitmq//commit/0c1009c94861d5c157776c3d40e2b7a7266498e3))
 * Run the "bats" tests for deps/rabbit in bazel ([`f6ee39de3`](https://github.com/rabbitmq//commit/f6ee39de36bd2dafecc598e563e6038f769ba579))
