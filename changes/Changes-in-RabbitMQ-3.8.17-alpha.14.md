@@ -4,6 +4,8 @@
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-common/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-common/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-common/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-common/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-common/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -62,6 +64,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-server/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-server/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-server/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-server/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-server/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -120,6 +124,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -178,6 +184,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -236,6 +244,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -294,6 +304,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -352,6 +364,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -410,6 +424,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -468,6 +484,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -526,6 +544,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -584,6 +604,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-federation/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-federation/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-federation/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-federation/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-federation/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -642,6 +664,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -700,6 +724,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -758,6 +784,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-management/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-management/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-management/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-management/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-management/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -816,6 +844,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -874,6 +904,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -932,6 +964,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -990,6 +1024,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1048,6 +1084,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1106,6 +1144,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1164,6 +1204,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1222,6 +1264,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1280,6 +1324,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1338,6 +1384,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1396,6 +1444,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-sharding/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1454,6 +1504,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-shovel/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1512,6 +1564,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1570,6 +1624,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1628,6 +1684,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-top/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-top/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-top/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-top/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-top/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1686,6 +1744,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-tracing/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1744,6 +1804,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1802,6 +1864,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1860,6 +1924,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1918,6 +1984,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -1976,6 +2044,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2034,6 +2104,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2092,6 +2164,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq//commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq//commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq//commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq//commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq//commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2152,6 +2226,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-common/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-common/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-common/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-common/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-common/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2210,6 +2286,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-server/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-server/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-server/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-server/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-server/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2268,6 +2346,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2326,6 +2406,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2384,6 +2466,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2442,6 +2526,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2500,6 +2586,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2558,6 +2646,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2616,6 +2706,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2674,6 +2766,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2732,6 +2826,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-federation/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-federation/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-federation/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-federation/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-federation/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2790,6 +2886,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2848,6 +2946,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2906,6 +3006,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-management/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-management/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-management/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-management/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-management/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -2964,6 +3066,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3022,6 +3126,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3080,6 +3186,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3138,6 +3246,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3196,6 +3306,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3254,6 +3366,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3312,6 +3426,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3370,6 +3486,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3428,6 +3546,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3486,6 +3606,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3544,6 +3666,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-sharding/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3602,6 +3726,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-shovel/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3660,6 +3786,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3718,6 +3846,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-stomp/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3776,6 +3906,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-top/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-top/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-top/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-top/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-top/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3834,6 +3966,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-tracing/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3892,6 +4026,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -3950,6 +4086,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -4008,6 +4146,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -4066,6 +4206,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -4124,6 +4266,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -4182,6 +4326,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
@@ -4240,6 +4386,8 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3056 from rabbitmq/rabbit-prelaunch-gc ([`53593c17c`](https://github.com/rabbitmq//commit/53593c17c4aefb41129b6987c230a6626999b406))
+* Replace a few more leftover MPLv1.1 license headers ([`fac5300ce`](https://github.com/rabbitmq//commit/fac5300ce662817eb47435eb066fe13714833ca4))
 * Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`252eb995d`](https://github.com/rabbitmq//commit/252eb995d3785639c9435f060f69bb2f123eefff))
 * Update license to MPL v2.0 ([`e6484d21c`](https://github.com/rabbitmq//commit/e6484d21c60b97a62019ef9814232817765be1c6))
 * Ignore xref warnings for two deprecated calls ([`82d3371cb`](https://github.com/rabbitmq//commit/82d3371cb46972eb8c3d19b4d497dff5e4875303))
