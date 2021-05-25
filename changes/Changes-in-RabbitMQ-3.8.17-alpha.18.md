@@ -4,6 +4,13 @@
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-common/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-common/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-common/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-common/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-common/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-common/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-common/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-common/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-common/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-common/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -69,6 +76,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-server/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-server/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-server/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-server/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-server/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-server/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-server/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-server/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-server/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-server/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -134,6 +148,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -199,6 +220,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -264,6 +292,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -329,6 +364,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -394,6 +436,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -459,6 +508,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -524,6 +580,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -589,6 +652,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -654,6 +724,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-federation/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-federation/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-federation/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-federation/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-federation/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-federation/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-federation/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-federation/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-federation/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -719,6 +796,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -784,6 +868,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -849,6 +940,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-management/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-management/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-management/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-management/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-management/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-management/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-management/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-management/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-management/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-management/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -914,6 +1012,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -979,6 +1084,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1044,6 +1156,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1109,6 +1228,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1174,6 +1300,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1239,6 +1372,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1304,6 +1444,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1369,6 +1516,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1434,6 +1588,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1499,6 +1660,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1564,6 +1732,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-sharding/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-sharding/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-sharding/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1629,6 +1804,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-shovel/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-shovel/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-shovel/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1694,6 +1876,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1759,6 +1948,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-stomp/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-stomp/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-stomp/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1824,6 +2020,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-top/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-top/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-top/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-top/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-top/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-top/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-top/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-top/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-top/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-top/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1889,6 +2092,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-tracing/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-tracing/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-tracing/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -1954,6 +2164,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2019,6 +2236,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2084,6 +2308,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2149,6 +2380,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2214,6 +2452,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2279,6 +2524,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2344,6 +2596,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq//commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq//commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq//commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq//commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq//commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq//commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq//commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq//commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq//commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq//commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2411,6 +2670,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-common/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-common/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-common/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-common/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-common/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-common/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-common/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-common/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-common/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-common/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2476,6 +2742,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-server/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-server/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-server/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-server/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-server/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-server/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-server/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-server/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-server/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-server/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2541,6 +2814,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2606,6 +2886,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2671,6 +2958,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2736,6 +3030,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2801,6 +3102,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2866,6 +3174,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2931,6 +3246,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -2996,6 +3318,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3061,6 +3390,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-federation/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-federation/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-federation/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-federation/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-federation/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-federation/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-federation/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-federation/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-federation/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3126,6 +3462,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3191,6 +3534,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3256,6 +3606,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-management/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-management/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-management/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-management/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-management/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-management/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-management/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-management/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-management/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-management/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3321,6 +3678,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3386,6 +3750,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3451,6 +3822,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3516,6 +3894,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3581,6 +3966,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3646,6 +4038,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3711,6 +4110,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3776,6 +4182,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3841,6 +4254,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3906,6 +4326,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -3971,6 +4398,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-sharding/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-sharding/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-sharding/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -4036,6 +4470,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-shovel/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-shovel/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-shovel/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -4101,6 +4542,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -4166,6 +4614,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-stomp/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-stomp/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-stomp/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -4231,6 +4686,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-top/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-top/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-top/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-top/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-top/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-top/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-top/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-top/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-top/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-top/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -4296,6 +4758,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-tracing/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-tracing/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-tracing/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -4361,6 +4830,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -4426,6 +4902,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -4491,6 +4974,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -4556,6 +5046,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -4621,6 +5118,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -4686,6 +5190,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
@@ -4751,6 +5262,13 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq//commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
+* Allow plugin selection when running //:broker from bazel ([`579afd173`](https://github.com/rabbitmq//commit/579afd17349f8ef032ea5c163f5daf6e5a59541b))
+* Fixup xref for rabbitmq_aws ([`2979a3d5c`](https://github.com/rabbitmq//commit/2979a3d5c8430372f4dc1ddc3f08cad145402f17))
+* Add xref for remaining tier-1 plugins ([`9ffdc92b2`](https://github.com/rabbitmq//commit/9ffdc92b2c9cde4bc2bfa12cca4dc4cdd9661cdb))
+* Perform xref checks on many tier-1 plugins ([`5d4d127b2`](https://github.com/rabbitmq//commit/5d4d127b247e92af4fe3cb8f6334a8245e3605f2))
+* Replace deprecated function calls in amqp10_client ([`add4f1b41`](https://github.com/rabbitmq//commit/add4f1b41ce2c480455ec1e20a50dd32fd51f872))
+* Fix rabbitmq-components.mk path when publishing to hex pm ([`52113a519`](https://github.com/rabbitmq//commit/52113a5192d2b07936049f052324f38134956e4e))
 * Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`bb4d904af`](https://github.com/rabbitmq//commit/bb4d904af94bb018307d6c54b645abb12a4b9963))
 * Ditto ([`2bca956c3`](https://github.com/rabbitmq//commit/2bca956c365da372e67c60c6755a0229ccc22828))
 * Correct a few more more Lager-on-Erlang 24 unused return value warnings ([`bd6e7692e`](https://github.com/rabbitmq//commit/bd6e7692ecfce444c381f5852e3d4415f22974d1))
