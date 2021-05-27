@@ -4,6 +4,9 @@
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-common/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-common/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-common/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-common/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-common/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-common/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -78,6 +81,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-server/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-server/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-server/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-server/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-server/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-server/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -152,6 +158,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -226,6 +235,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -300,6 +312,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -374,6 +389,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -448,6 +466,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -522,6 +543,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -596,6 +620,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -670,6 +697,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -744,6 +774,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-federation/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-federation/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-federation/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-federation/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-federation/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-federation/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -818,6 +851,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -892,6 +928,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -966,6 +1005,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-management/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-management/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-management/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-management/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-management/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-management/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -1040,6 +1082,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -1114,6 +1159,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -1188,6 +1236,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -1262,6 +1313,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -1336,6 +1390,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -1410,6 +1467,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -1484,6 +1544,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -1558,6 +1621,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -1632,6 +1698,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -1706,6 +1775,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -1780,6 +1852,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-sharding/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-sharding/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-sharding/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -1854,6 +1929,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-shovel/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-shovel/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-shovel/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -1928,6 +2006,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -2002,6 +2083,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-stomp/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-stomp/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-stomp/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -2076,6 +2160,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-top/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-top/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-top/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-top/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-top/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-top/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -2150,6 +2237,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-tracing/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-tracing/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-tracing/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -2224,6 +2314,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -2298,6 +2391,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -2372,6 +2468,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -2446,6 +2545,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -2520,6 +2622,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -2594,6 +2699,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -2668,6 +2776,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq//commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq//commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq//commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq//commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq//commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq//commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -2744,6 +2855,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-common/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-common/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-common/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-common/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-common/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-common/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -2818,6 +2932,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-server/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-server/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-server/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-server/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-server/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-server/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -2892,6 +3009,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -2966,6 +3086,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -3040,6 +3163,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -3114,6 +3240,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -3188,6 +3317,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -3262,6 +3394,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -3336,6 +3471,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -3410,6 +3548,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -3484,6 +3625,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-federation/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-federation/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-federation/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-federation/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-federation/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-federation/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -3558,6 +3702,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -3632,6 +3779,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -3706,6 +3856,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-management/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-management/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-management/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-management/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-management/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-management/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -3780,6 +3933,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -3854,6 +4010,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -3928,6 +4087,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -4002,6 +4164,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -4076,6 +4241,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -4150,6 +4318,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -4224,6 +4395,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -4298,6 +4472,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -4372,6 +4549,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -4446,6 +4626,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -4520,6 +4703,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-sharding/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-sharding/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-sharding/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -4594,6 +4780,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-shovel/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-shovel/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-shovel/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -4668,6 +4857,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -4742,6 +4934,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-stomp/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-stomp/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-stomp/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -4816,6 +5011,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-top/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-top/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-top/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-top/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-top/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-top/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -4890,6 +5088,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-tracing/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-tracing/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-tracing/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -4964,6 +5165,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -5038,6 +5242,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -5112,6 +5319,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -5186,6 +5396,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -5260,6 +5473,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -5334,6 +5550,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
@@ -5408,6 +5627,9 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3068 from rabbitmq/mk-segment-entry-count-fallback-during-3.6-upgrade ([`7b126e491`](https://github.com/rabbitmq//commit/7b126e491bf37cada131ee65af61842af533456f))
+* Merge pull request #2954 from rabbitmq/new-segment-entry-count-default ([`af3d64dbe`](https://github.com/rabbitmq//commit/af3d64dbe4d854bf3647c7601a930ddcd9a1a182))
+* Expose some message index related functions for salvage tool ([`05a4ce935`](https://github.com/rabbitmq//commit/05a4ce935fdd0ee2c6589814026ad0b148af7e1f))
 * Merge pull request #3067 from rabbitmq/mk-sync-tables-with-retries-in-exchange-plugins ([`88f90a28b`](https://github.com/rabbitmq//commit/88f90a28b2cb6519fc91af9f209fdd34bf641dd9))
 * Merge pull request #3066 from rabbitmq/rabbitmq-queues-grow-doc-update ([`021dd09ea`](https://github.com/rabbitmq//commit/021dd09ea7324766e9b2b3430a8f046295bc53a8))
 * Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`b50e3c06c`](https://github.com/rabbitmq//commit/b50e3c06c8c9296a331d6f3a216e256bb4a21552))
