@@ -4,6 +4,7 @@
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-common/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-common/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-common/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-common/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -702,6 +703,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-server/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-server/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-server/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-server/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -1400,6 +1402,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -2098,6 +2101,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -2796,6 +2800,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -3494,6 +3499,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -4192,6 +4198,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -4890,6 +4897,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -5588,6 +5596,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -6286,6 +6295,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -6984,6 +6994,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-federation/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-federation/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-federation/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -7682,6 +7693,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -8380,6 +8392,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -9078,6 +9091,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -9776,6 +9790,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -10474,6 +10489,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -11172,6 +11188,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -11870,6 +11887,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -12568,6 +12586,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -13266,6 +13285,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -13964,6 +13984,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -14662,6 +14683,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -15360,6 +15382,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -16058,6 +16081,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -16756,6 +16780,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -17454,6 +17479,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -18152,6 +18178,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -18850,6 +18877,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -19548,6 +19576,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stream/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stream/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -20246,6 +20275,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -20944,6 +20974,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -21642,6 +21673,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-top/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-top/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-top/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-top/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -22340,6 +22372,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -23038,6 +23071,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -23736,6 +23770,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -24434,6 +24469,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -25132,6 +25168,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -25830,6 +25867,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -26528,6 +26566,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -27226,6 +27265,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq//commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq//commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq//commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq//commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -27926,6 +27966,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-common/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-common/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-common/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-common/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -28624,6 +28665,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-server/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-server/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-server/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-server/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -29322,6 +29364,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -30020,6 +30063,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -30718,6 +30762,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -31416,6 +31461,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -32114,6 +32160,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -32812,6 +32859,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -33510,6 +33558,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -34208,6 +34257,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -34906,6 +34956,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-federation/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-federation/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-federation/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -35604,6 +35655,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -36302,6 +36354,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -37000,6 +37053,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -37698,6 +37752,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -38396,6 +38451,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -39094,6 +39150,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -39792,6 +39849,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -40490,6 +40548,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -41188,6 +41247,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -41886,6 +41946,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -42584,6 +42645,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -43282,6 +43344,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -43980,6 +44043,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -44678,6 +44742,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -45376,6 +45441,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -46074,6 +46140,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -46772,6 +46839,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -47470,6 +47538,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stream/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stream/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -48168,6 +48237,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -48866,6 +48936,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -49564,6 +49635,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-top/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-top/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-top/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-top/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -50262,6 +50334,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -50960,6 +51033,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -51658,6 +51732,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -52356,6 +52431,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -53054,6 +53130,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -53752,6 +53829,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -54450,6 +54528,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -55148,6 +55227,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq//commit/761af0a7a0705192d2667364ca1626b539541ca6))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq//commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq//commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq//commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
