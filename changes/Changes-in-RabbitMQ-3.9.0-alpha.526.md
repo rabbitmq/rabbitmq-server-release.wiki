@@ -4,7 +4,15 @@
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-common/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-common/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-common/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-common/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-common/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-common/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-common/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-common/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-common/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-common/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-common/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-common/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -703,7 +711,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-server/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-server/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-server/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-server/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-server/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-server/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-server/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-server/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-server/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-server/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-server/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-server/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -1402,7 +1418,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -2101,7 +2125,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -2800,7 +2832,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -3499,7 +3539,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -4198,7 +4246,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -4897,7 +4953,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -5596,7 +5660,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -6295,7 +6367,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -6994,7 +7074,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-federation/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-federation/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-federation/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-federation/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-federation/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-federation/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-federation/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-federation/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-federation/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -7693,7 +7781,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -8392,7 +8488,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -9091,7 +9195,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-management/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -9790,7 +9902,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -10489,7 +10609,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -11188,7 +11316,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -11887,7 +12023,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -12586,7 +12730,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -13285,7 +13437,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -13984,7 +14144,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -14683,7 +14851,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -15382,7 +15558,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -16081,7 +16265,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -16780,7 +16972,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -17479,7 +17679,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -18178,7 +18386,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -18877,7 +19093,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -19576,7 +19800,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stream/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-stream/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stream/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stream/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stream/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stream/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stream/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stream/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stream/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -20275,7 +20507,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -20974,7 +21214,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -21673,7 +21921,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-top/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-top/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-top/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-top/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-top/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-top/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-top/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-top/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-top/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-top/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-top/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-top/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -22372,7 +22628,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -23071,7 +23335,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -23770,7 +24042,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -24469,7 +24749,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -25168,7 +25456,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -25867,7 +26163,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -26566,7 +26870,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -27265,7 +27577,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq//commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq//commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq//commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq//commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq//commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq//commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq//commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq//commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq//commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq//commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq//commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq//commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -27966,7 +28286,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-common/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-common/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-common/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-common/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-common/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-common/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-common/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-common/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-common/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-common/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-common/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-common/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -28665,7 +28993,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-server/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-server/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-server/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-server/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-server/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-server/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-server/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-server/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-server/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-server/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-server/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-server/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -29364,7 +29700,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -30063,7 +30407,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -30762,7 +31114,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -31461,7 +31821,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -32160,7 +32528,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -32859,7 +33235,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -33558,7 +33942,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -34257,7 +34649,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -34956,7 +35356,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-federation/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-federation/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-federation/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-federation/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-federation/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-federation/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-federation/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-federation/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-federation/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -35655,7 +36063,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -36354,7 +36770,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -37053,7 +37477,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-management/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -37752,7 +38184,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -38451,7 +38891,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -39150,7 +39598,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -39849,7 +40305,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -40548,7 +41012,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -41247,7 +41719,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -41946,7 +42426,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -42645,7 +43133,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -43344,7 +43840,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -44043,7 +44547,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -44742,7 +45254,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -45441,7 +45961,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -46140,7 +46668,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -46839,7 +47375,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -47538,7 +48082,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stream/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-stream/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stream/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stream/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stream/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stream/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stream/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stream/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stream/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -48237,7 +48789,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -48936,7 +49496,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -49635,7 +50203,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-top/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-top/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-top/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-top/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-top/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-top/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-top/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-top/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-top/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-top/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-top/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-top/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -50334,7 +50910,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -51033,7 +51617,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -51732,7 +52324,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -52431,7 +53031,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -53130,7 +53738,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -53829,7 +54445,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -54528,7 +55152,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
@@ -55227,7 +55859,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq//commit/2a217f0e61f329862c1f03a37c160e1337149044))
+* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq//commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq//commit/761af0a7a0705192d2667364ca1626b539541ca6))
+* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq//commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
+* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq//commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
+* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq//commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
+* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq//commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq//commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
+* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq//commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq//commit/6acee761e04fa2086240214e789a16f1a0786c4f))
 * make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq//commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
 * Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq//commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
