@@ -4,6 +4,8 @@
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-common/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-common/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-common/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-common/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-common/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -711,6 +713,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-server/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-server/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-server/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-server/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-server/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -1418,6 +1422,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -2125,6 +2131,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -2832,6 +2840,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -3539,6 +3549,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -4246,6 +4258,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -4953,6 +4967,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -5660,6 +5676,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -6367,6 +6385,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -7074,6 +7094,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-federation/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-federation/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-federation/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -7781,6 +7803,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -8488,6 +8512,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -9195,6 +9221,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-management/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -9902,6 +9930,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -10609,6 +10639,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -11316,6 +11348,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -12023,6 +12057,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -12730,6 +12766,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -13437,6 +13475,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -14144,6 +14184,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -14851,6 +14893,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -15558,6 +15602,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -16265,6 +16311,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -16972,6 +17020,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -17679,6 +17729,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -18386,6 +18438,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -19093,6 +19147,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -19800,6 +19856,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stream/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stream/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -20507,6 +20565,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -21214,6 +21274,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -21921,6 +21983,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-top/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-top/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-top/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-top/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-top/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -22628,6 +22692,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -23335,6 +23401,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -24042,6 +24110,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -24749,6 +24819,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -25456,6 +25528,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -26163,6 +26237,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -26870,6 +26946,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -27577,6 +27655,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq//commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq//commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq//commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq//commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq//commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -28286,6 +28366,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-common/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-common/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-common/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-common/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-common/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -28993,6 +29075,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-server/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-server/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-server/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-server/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-server/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -29700,6 +29784,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -30407,6 +30493,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -31114,6 +31202,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -31821,6 +31911,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -32528,6 +32620,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -33235,6 +33329,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -33942,6 +34038,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -34649,6 +34747,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -35356,6 +35456,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-federation/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-federation/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-federation/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-federation/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -36063,6 +36165,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -36770,6 +36874,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -37477,6 +37583,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-management/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -38184,6 +38292,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -38891,6 +39001,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -39598,6 +39710,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -40305,6 +40419,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -41012,6 +41128,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -41719,6 +41837,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -42426,6 +42546,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -43133,6 +43255,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -43840,6 +43964,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -44547,6 +44673,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -45254,6 +45382,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -45961,6 +46091,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -46668,6 +46800,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -47375,6 +47509,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -48082,6 +48218,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stream/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stream/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -48789,6 +48927,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -49496,6 +49636,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -50203,6 +50345,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-top/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-top/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-top/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-top/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-top/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -50910,6 +51054,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -51617,6 +51763,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -52324,6 +52472,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -53031,6 +53181,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -53738,6 +53890,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -54445,6 +54599,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -55152,6 +55308,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/761af0a7a0705192d2667364ca1626b539541ca6))
@@ -55859,6 +56017,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq//commit/d948097106627309462f597bc0136de544061777))
+* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq//commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq//commit/2a217f0e61f329862c1f03a37c160e1337149044))
 * Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq//commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
 * Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq//commit/761af0a7a0705192d2667364ca1626b539541ca6))
