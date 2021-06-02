@@ -4,6 +4,8 @@
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-common/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-common/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-common/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-common/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-common/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -713,6 +715,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-server/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-server/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-server/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-server/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-server/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -1422,6 +1426,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -2131,6 +2137,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -2840,6 +2848,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -3549,6 +3559,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -4258,6 +4270,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -4967,6 +4981,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -5676,6 +5692,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -6385,6 +6403,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -7094,6 +7114,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-federation/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-federation/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-federation/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-federation/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-federation/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -7803,6 +7825,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -8512,6 +8536,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -9221,6 +9247,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-management/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -9930,6 +9958,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -10639,6 +10669,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -11348,6 +11380,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -12057,6 +12091,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -12766,6 +12802,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -13475,6 +13513,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -14184,6 +14224,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -14893,6 +14935,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -15602,6 +15646,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -16311,6 +16357,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -17020,6 +17068,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -17729,6 +17779,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -18438,6 +18490,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -19147,6 +19201,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -19856,6 +19912,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stream/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stream/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stream/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -20565,6 +20623,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -21274,6 +21334,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -21983,6 +22045,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-top/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-top/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-top/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-top/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-top/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -22692,6 +22756,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -23401,6 +23467,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -24110,6 +24178,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -24819,6 +24889,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -25528,6 +25600,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -26237,6 +26311,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -26946,6 +27022,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -27655,6 +27733,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq//commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq//commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq//commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq//commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq//commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -28366,6 +28446,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-common/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-common/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-common/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-common/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-common/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -29075,6 +29157,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-server/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-server/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-server/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-server/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-server/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -29784,6 +29868,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -30493,6 +30579,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -31202,6 +31290,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -31911,6 +32001,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -32620,6 +32712,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -33329,6 +33423,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -34038,6 +34134,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -34747,6 +34845,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -35456,6 +35556,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-federation/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-federation/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-federation/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-federation/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-federation/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -36165,6 +36267,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -36874,6 +36978,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -37583,6 +37689,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-management/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -38292,6 +38400,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -39001,6 +39111,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -39710,6 +39822,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -40419,6 +40533,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -41128,6 +41244,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -41837,6 +41955,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -42546,6 +42666,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -43255,6 +43377,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -43964,6 +44088,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -44673,6 +44799,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -45382,6 +45510,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -46091,6 +46221,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -46800,6 +46932,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -47509,6 +47643,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -48218,6 +48354,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stream/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stream/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stream/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -48927,6 +49065,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -49636,6 +49776,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -50345,6 +50487,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-top/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-top/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-top/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-top/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-top/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -51054,6 +51198,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -51763,6 +51909,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -52472,6 +52620,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -53181,6 +53331,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -53890,6 +54042,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -54599,6 +54753,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -55308,6 +55464,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2a217f0e61f329862c1f03a37c160e1337149044))
@@ -56017,6 +56175,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq//commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
+* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq//commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq//commit/d948097106627309462f597bc0136de544061777))
 * Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq//commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
 * mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq//commit/2a217f0e61f329862c1f03a37c160e1337149044))
