@@ -4,6 +4,10 @@
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-common/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-common/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-common/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-common/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-common/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-common/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-common/commit/d948097106627309462f597bc0136de544061777))
@@ -15,6 +19,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-common/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-common/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-common/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-common/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-common/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-common/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-common/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -715,6 +720,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-server/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-server/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-server/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-server/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-server/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-server/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-server/commit/d948097106627309462f597bc0136de544061777))
@@ -726,6 +735,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-server/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-server/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-server/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-server/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-server/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-server/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-server/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -1426,6 +1436,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d948097106627309462f597bc0136de544061777))
@@ -1437,6 +1451,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -2137,6 +2152,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d948097106627309462f597bc0136de544061777))
@@ -2148,6 +2167,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -2848,6 +2868,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d948097106627309462f597bc0136de544061777))
@@ -2859,6 +2883,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -3559,6 +3584,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d948097106627309462f597bc0136de544061777))
@@ -3570,6 +3599,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -4270,6 +4300,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d948097106627309462f597bc0136de544061777))
@@ -4281,6 +4315,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -4981,6 +5016,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d948097106627309462f597bc0136de544061777))
@@ -4992,6 +5031,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -5692,6 +5732,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d948097106627309462f597bc0136de544061777))
@@ -5703,6 +5747,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -6403,6 +6448,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d948097106627309462f597bc0136de544061777))
@@ -6414,6 +6463,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -7114,6 +7164,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-federation/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-federation/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-federation/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-federation/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-federation/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-federation/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-federation/commit/d948097106627309462f597bc0136de544061777))
@@ -7125,6 +7179,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-federation/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-federation/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-federation/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-federation/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-federation/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-federation/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -7825,6 +7880,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d948097106627309462f597bc0136de544061777))
@@ -7836,6 +7895,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -8536,6 +8596,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d948097106627309462f597bc0136de544061777))
@@ -8547,6 +8611,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -9247,6 +9312,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-management/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-management/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-management/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-management/commit/d948097106627309462f597bc0136de544061777))
@@ -9258,6 +9327,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-management/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -9958,6 +10028,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d948097106627309462f597bc0136de544061777))
@@ -9969,6 +10043,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -10669,6 +10744,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d948097106627309462f597bc0136de544061777))
@@ -10680,6 +10759,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -11380,6 +11460,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d948097106627309462f597bc0136de544061777))
@@ -11391,6 +11475,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -12091,6 +12176,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d948097106627309462f597bc0136de544061777))
@@ -12102,6 +12191,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -12802,6 +12892,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d948097106627309462f597bc0136de544061777))
@@ -12813,6 +12907,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -13513,6 +13608,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d948097106627309462f597bc0136de544061777))
@@ -13524,6 +13623,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -14224,6 +14324,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d948097106627309462f597bc0136de544061777))
@@ -14235,6 +14339,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -14935,6 +15040,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d948097106627309462f597bc0136de544061777))
@@ -14946,6 +15055,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -15646,6 +15756,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d948097106627309462f597bc0136de544061777))
@@ -15657,6 +15771,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -16357,6 +16472,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d948097106627309462f597bc0136de544061777))
@@ -16368,6 +16487,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -17068,6 +17188,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-sharding/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-sharding/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d948097106627309462f597bc0136de544061777))
@@ -17079,6 +17203,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-sharding/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -17779,6 +17904,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-shovel/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-shovel/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d948097106627309462f597bc0136de544061777))
@@ -17790,6 +17919,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-shovel/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -18490,6 +18620,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d948097106627309462f597bc0136de544061777))
@@ -18501,6 +18635,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -19201,6 +19336,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-stomp/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-stomp/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d948097106627309462f597bc0136de544061777))
@@ -19212,6 +19351,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-stomp/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -19912,6 +20052,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stream/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-stream/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-stream/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-stream/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stream/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stream/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream/commit/d948097106627309462f597bc0136de544061777))
@@ -19923,6 +20067,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stream/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stream/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stream/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-stream/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stream/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stream/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -20623,6 +20768,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d948097106627309462f597bc0136de544061777))
@@ -20634,6 +20783,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -21334,6 +21484,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d948097106627309462f597bc0136de544061777))
@@ -21345,6 +21499,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -22045,6 +22200,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-top/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-top/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-top/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-top/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-top/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-top/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-top/commit/d948097106627309462f597bc0136de544061777))
@@ -22056,6 +22215,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-top/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-top/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-top/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-top/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-top/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-top/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-top/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -22756,6 +22916,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-tracing/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-tracing/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d948097106627309462f597bc0136de544061777))
@@ -22767,6 +22931,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-tracing/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -23467,6 +23632,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d948097106627309462f597bc0136de544061777))
@@ -23478,6 +23647,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -24178,6 +24348,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d948097106627309462f597bc0136de544061777))
@@ -24189,6 +24363,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -24889,6 +25064,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d948097106627309462f597bc0136de544061777))
@@ -24900,6 +25079,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -25600,6 +25780,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d948097106627309462f597bc0136de544061777))
@@ -25611,6 +25795,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -26311,6 +26496,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d948097106627309462f597bc0136de544061777))
@@ -26322,6 +26511,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -27022,6 +27212,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d948097106627309462f597bc0136de544061777))
@@ -27033,6 +27227,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -27733,6 +27928,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq//commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq//commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq//commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq//commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq//commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq//commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq//commit/d948097106627309462f597bc0136de544061777))
@@ -27744,6 +27943,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq//commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq//commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq//commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq//commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq//commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq//commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq//commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -28446,6 +28646,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-common/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-common/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-common/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-common/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-common/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-common/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-common/commit/d948097106627309462f597bc0136de544061777))
@@ -28457,6 +28661,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-common/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-common/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-common/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-common/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-common/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-common/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-common/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -29157,6 +29362,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-server/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-server/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-server/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-server/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-server/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-server/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-server/commit/d948097106627309462f597bc0136de544061777))
@@ -29168,6 +29377,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-server/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-server/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-server/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-server/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-server/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-server/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-server/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -29868,6 +30078,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d948097106627309462f597bc0136de544061777))
@@ -29879,6 +30093,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -30579,6 +30794,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d948097106627309462f597bc0136de544061777))
@@ -30590,6 +30809,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -31290,6 +31510,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d948097106627309462f597bc0136de544061777))
@@ -31301,6 +31525,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -32001,6 +32226,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d948097106627309462f597bc0136de544061777))
@@ -32012,6 +32241,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -32712,6 +32942,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d948097106627309462f597bc0136de544061777))
@@ -32723,6 +32957,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -33423,6 +33658,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d948097106627309462f597bc0136de544061777))
@@ -33434,6 +33673,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -34134,6 +34374,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d948097106627309462f597bc0136de544061777))
@@ -34145,6 +34389,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -34845,6 +35090,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d948097106627309462f597bc0136de544061777))
@@ -34856,6 +35105,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -35556,6 +35806,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-federation/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-federation/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-federation/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-federation/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-federation/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-federation/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-federation/commit/d948097106627309462f597bc0136de544061777))
@@ -35567,6 +35821,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-federation/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-federation/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-federation/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-federation/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-federation/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-federation/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-federation/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -36267,6 +36522,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d948097106627309462f597bc0136de544061777))
@@ -36278,6 +36537,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -36978,6 +37238,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d948097106627309462f597bc0136de544061777))
@@ -36989,6 +37253,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -37689,6 +37954,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-management/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-management/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-management/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-management/commit/d948097106627309462f597bc0136de544061777))
@@ -37700,6 +37969,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-management/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -38400,6 +38670,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d948097106627309462f597bc0136de544061777))
@@ -38411,6 +38685,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -39111,6 +39386,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d948097106627309462f597bc0136de544061777))
@@ -39122,6 +39401,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -39822,6 +40102,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d948097106627309462f597bc0136de544061777))
@@ -39833,6 +40117,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -40533,6 +40818,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d948097106627309462f597bc0136de544061777))
@@ -40544,6 +40833,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -41244,6 +41534,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d948097106627309462f597bc0136de544061777))
@@ -41255,6 +41549,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -41955,6 +42250,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d948097106627309462f597bc0136de544061777))
@@ -41966,6 +42265,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -42666,6 +42966,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d948097106627309462f597bc0136de544061777))
@@ -42677,6 +42981,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -43377,6 +43682,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d948097106627309462f597bc0136de544061777))
@@ -43388,6 +43697,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -44088,6 +44398,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d948097106627309462f597bc0136de544061777))
@@ -44099,6 +44413,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -44799,6 +45114,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d948097106627309462f597bc0136de544061777))
@@ -44810,6 +45129,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -45510,6 +45830,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-sharding/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-sharding/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d948097106627309462f597bc0136de544061777))
@@ -45521,6 +45845,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-sharding/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -46221,6 +46546,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-shovel/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-shovel/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d948097106627309462f597bc0136de544061777))
@@ -46232,6 +46561,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-shovel/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -46932,6 +47262,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d948097106627309462f597bc0136de544061777))
@@ -46943,6 +47277,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -47643,6 +47978,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-stomp/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-stomp/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d948097106627309462f597bc0136de544061777))
@@ -47654,6 +47993,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-stomp/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -48354,6 +48694,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stream/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-stream/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-stream/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-stream/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stream/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stream/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream/commit/d948097106627309462f597bc0136de544061777))
@@ -48365,6 +48709,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stream/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stream/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stream/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-stream/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stream/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stream/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -49065,6 +49410,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/d948097106627309462f597bc0136de544061777))
@@ -49076,6 +49425,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -49776,6 +50126,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d948097106627309462f597bc0136de544061777))
@@ -49787,6 +50141,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -50487,6 +50842,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-top/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-top/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-top/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-top/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-top/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-top/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-top/commit/d948097106627309462f597bc0136de544061777))
@@ -50498,6 +50857,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-top/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-top/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-top/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-top/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-top/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-top/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-top/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -51198,6 +51558,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-tracing/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-tracing/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d948097106627309462f597bc0136de544061777))
@@ -51209,6 +51573,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-tracing/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -51909,6 +52274,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d948097106627309462f597bc0136de544061777))
@@ -51920,6 +52289,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -52620,6 +52990,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d948097106627309462f597bc0136de544061777))
@@ -52631,6 +53005,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -53331,6 +53706,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d948097106627309462f597bc0136de544061777))
@@ -53342,6 +53721,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -54042,6 +54422,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d948097106627309462f597bc0136de544061777))
@@ -54053,6 +54437,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -54753,6 +55138,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d948097106627309462f597bc0136de544061777))
@@ -54764,6 +55153,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -55464,6 +55854,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d948097106627309462f597bc0136de544061777))
@@ -55475,6 +55869,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
@@ -56175,6 +56570,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq//commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
+* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq//commit/453e1cb386654136a61eda66f6263ac14a2670de))
+* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq//commit/67e5b54908d379eda07c6f194b865d789e01a901))
+* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq//commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
 * Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq//commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
 * Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq//commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
 * Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq//commit/d948097106627309462f597bc0136de544061777))
@@ -56186,6 +56585,7 @@ Commits since `v3.8.10`:
 * Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq//commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
 * Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq//commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
 * Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq//commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
+* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq//commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
 * dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq//commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
 * Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq//commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
 * Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq//commit/6acee761e04fa2086240214e789a16f1a0786c4f))
