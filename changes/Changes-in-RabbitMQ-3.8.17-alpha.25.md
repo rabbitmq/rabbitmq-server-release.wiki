@@ -1,485 +1,226 @@
-# Changes since RabbitMQ 3.8.17-rc.1
+# Changes since RabbitMQ 3.8.17-rc.2
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-common/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-common/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-common/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-common/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-common/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-common/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-common/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-common/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-common/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-server/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-server/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-server/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-server/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-server/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-server/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-server/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-server/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-server/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-federation/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-federation/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-federation/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-federation/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-federation/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-federation/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-federation/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-federation/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-federation/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-management/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-management/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-management/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-management/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-management/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-management/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-management/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-management/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-management/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-sharding/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-sharding/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-sharding/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-shovel/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-shovel/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-shovel/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-stomp/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-stomp/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-stomp/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-top/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-top/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-top/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-top/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-top/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-top/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-top/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-top/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-top/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-tracing/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-tracing/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-tracing/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 ## [``](https://github.com/rabbitmq/)
 
-Commits since `v3.8.17-rc.1`:
+Commits since `v3.8.17-rc.2`:
 
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq//commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq//commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq//commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
-* Merge pull request #3078 from rabbitmq/rabbitmq-server-3072 ([`b3f57e3cc`](https://github.com/rabbitmq//commit/b3f57e3cc717b68f2cf21b1104f038bd0c91d8c0))
-* Merge pull request #3076 from rabbitmq/web-mqtt-fd-limit ([`af842dee0`](https://github.com/rabbitmq//commit/af842dee0f040e2fad6ec828c6d484c7552112a1))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`f2333666d`](https://github.com/rabbitmq//commit/f2333666d54f7c887ef134a17c1f58b9083b6f33))
-* Fix rabbitmq_prelaunch xref ([`2b653137e`](https://github.com/rabbitmq//commit/2b653137e9ad919a496180f7c91e9e3e783ddc0c))
-* Merge branch 'bazel-dialyze' ([`19ff89fde`](https://github.com/rabbitmq//commit/19ff89fde685945303b2e994cbe57e190bf0407e))
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq//commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 
 # Changes since RabbitMQ 3.8.16
 
@@ -487,6 +228,7 @@ Commits since `v3.8.17-rc.1`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-common/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-common/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-common/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-common/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -572,6 +314,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-server/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-server/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-server/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-server/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -657,6 +400,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -742,6 +486,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -827,6 +572,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -912,6 +658,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -997,6 +744,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -1082,6 +830,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -1167,6 +916,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -1252,6 +1002,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -1337,6 +1088,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-federation/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-federation/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-federation/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-federation/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -1422,6 +1174,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -1507,6 +1260,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -1592,6 +1346,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-management/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-management/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-management/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-management/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -1677,6 +1432,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -1762,6 +1518,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -1847,6 +1604,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -1932,6 +1690,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -2017,6 +1776,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -2102,6 +1862,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -2187,6 +1948,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -2272,6 +2034,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -2357,6 +2120,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -2442,6 +2206,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -2527,6 +2292,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-sharding/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-sharding/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -2612,6 +2378,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-shovel/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-shovel/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -2697,6 +2464,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -2782,6 +2550,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-stomp/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-stomp/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -2867,6 +2636,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-top/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-top/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-top/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-top/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -2952,6 +2722,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-tracing/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-tracing/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -3037,6 +2808,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -3122,6 +2894,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -3207,6 +2980,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -3292,6 +3066,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -3377,6 +3152,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -3462,6 +3238,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
@@ -3547,6 +3324,7 @@ Commits since `v3.8.16`:
 
 Commits since `v3.8.16`:
 
+* Merge pull request #3085 from luos/improve-federation-performance ([`06932b9fc`](https://github.com/rabbitmq//commit/06932b9fcbc7e94873bb64aaae86e82465c651ad))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`22b1cc874`](https://github.com/rabbitmq//commit/22b1cc87489dc7101761fa84e8a4a43b7356fd4c))
 * Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`db7a11d45`](https://github.com/rabbitmq//commit/db7a11d4515c3e5b4b45d253bcf38d2a1036b622))
 * Attempt to make rabbitmq_amqp1_0 tests less flaky ([`3a1fe1820`](https://github.com/rabbitmq//commit/3a1fe182006c721db461ab4f910c23ec2772ef58))
