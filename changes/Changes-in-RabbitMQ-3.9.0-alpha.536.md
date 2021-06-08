@@ -4,11 +4,14 @@
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-common/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-common/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-common/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-common/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-common/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-common/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-common/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-common/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-common/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-common/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-common/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -728,11 +731,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-server/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-server/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-server/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-server/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-server/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-server/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-server/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-server/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-server/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-server/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-server/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -1452,11 +1458,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -2176,11 +2185,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -2900,11 +2912,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -3624,11 +3639,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -4348,11 +4366,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -5072,11 +5093,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -5796,11 +5820,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -6520,11 +6547,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -7244,11 +7274,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-federation/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-federation/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-federation/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-federation/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-federation/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-federation/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-federation/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-federation/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-federation/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-federation/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-federation/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -7968,11 +8001,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -8692,11 +8728,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -9416,11 +9455,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-management/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-management/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-management/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-management/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-management/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-management/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-management/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -10140,11 +10182,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -10864,11 +10909,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -11588,11 +11636,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -12312,11 +12363,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -13036,11 +13090,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -13760,11 +13817,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -14484,11 +14544,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -15208,11 +15271,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -15932,11 +15998,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -16656,11 +16725,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -17380,11 +17452,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-sharding/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-sharding/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -18104,11 +18179,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-shovel/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-shovel/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -18828,11 +18906,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -19552,11 +19633,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stomp/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-stomp/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -20276,11 +20360,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stream/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stream/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stream/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-stream/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-stream/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-stream/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-stream/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-stream/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-stream/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-stream/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stream/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -21000,11 +21087,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -21724,11 +21814,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -22448,11 +22541,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-top/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-top/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-top/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-top/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-top/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-top/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-top/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-top/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-top/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-top/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-top/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -23172,11 +23268,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-tracing/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-tracing/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -23896,11 +23995,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -24620,11 +24722,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -25344,11 +25449,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -26068,11 +26176,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -26792,11 +26903,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -27516,11 +27630,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -28240,11 +28357,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq//commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq//commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq//commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq//commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq//commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq//commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq//commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq//commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq//commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq//commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq//commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -28966,11 +29086,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-common/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-common/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-common/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-common/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-common/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-common/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-common/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-common/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-common/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-common/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-common/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -29690,11 +29813,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-server/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-server/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-server/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-server/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-server/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-server/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-server/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-server/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-server/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-server/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-server/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -30414,11 +30540,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -31138,11 +31267,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -31862,11 +31994,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -32586,11 +32721,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -33310,11 +33448,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -34034,11 +34175,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -34758,11 +34902,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -35482,11 +35629,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -36206,11 +36356,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-federation/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-federation/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-federation/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-federation/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-federation/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-federation/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-federation/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-federation/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-federation/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-federation/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-federation/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -36930,11 +37083,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -37654,11 +37810,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -38378,11 +38537,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-management/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-management/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-management/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-management/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-management/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-management/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-management/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -39102,11 +39264,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -39826,11 +39991,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -40550,11 +40718,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -41274,11 +41445,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -41998,11 +42172,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -42722,11 +42899,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -43446,11 +43626,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -44170,11 +44353,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -44894,11 +45080,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -45618,11 +45807,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -46342,11 +46534,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-sharding/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-sharding/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -47066,11 +47261,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-shovel/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-shovel/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -47790,11 +47988,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -48514,11 +48715,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stomp/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-stomp/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -49238,11 +49442,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stream/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stream/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stream/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-stream/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-stream/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-stream/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-stream/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-stream/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-stream/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-stream/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stream/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -49962,11 +50169,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -50686,11 +50896,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -51410,11 +51623,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-top/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-top/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-top/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-top/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-top/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-top/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-top/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-top/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-top/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-top/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-top/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -52134,11 +52350,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-tracing/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-tracing/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -52858,11 +53077,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -53582,11 +53804,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -54306,11 +54531,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -55030,11 +55258,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -55754,11 +55985,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -56478,11 +56712,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
@@ -57202,11 +57439,14 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq//commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
+* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq//commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq//commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
 * Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq//commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
 * Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq//commit/c04d214375f7a7e11ab15f8f4860710576095376))
 * Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq//commit/f967929640e0b96b11c448122eb08bed33a1773e))
 * Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq//commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
+* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq//commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
 * Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq//commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
 * Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq//commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
 * Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq//commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
