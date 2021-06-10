@@ -4,6 +4,7 @@
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-common/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-common/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-common/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-common/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -735,6 +736,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-server/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-server/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-server/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-server/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -1466,6 +1468,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -2197,6 +2200,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -2928,6 +2932,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -3659,6 +3664,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -4390,6 +4396,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -5121,6 +5128,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -5852,6 +5860,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -6583,6 +6592,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -7314,6 +7324,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-federation/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-federation/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-federation/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-federation/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -8045,6 +8056,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -8776,6 +8788,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -9507,6 +9520,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -10238,6 +10252,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -10969,6 +10984,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -11700,6 +11716,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -12431,6 +12448,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -13162,6 +13180,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -13893,6 +13912,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -14624,6 +14644,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -15355,6 +15376,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -16086,6 +16108,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -16817,6 +16840,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -17548,6 +17572,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -18279,6 +18304,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -19010,6 +19036,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -19741,6 +19768,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -20472,6 +20500,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stream/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stream/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -21203,6 +21232,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -21934,6 +21964,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -22665,6 +22696,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-top/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-top/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-top/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-top/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -23396,6 +23428,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -24127,6 +24160,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -24858,6 +24892,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -25589,6 +25624,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -26320,6 +26356,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -27051,6 +27088,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -27782,6 +27820,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -28513,6 +28552,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq//commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq//commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq//commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq//commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -29246,6 +29286,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-common/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-common/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-common/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-common/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -29977,6 +30018,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-server/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-server/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-server/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-server/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -30708,6 +30750,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -31439,6 +31482,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -32170,6 +32214,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -32901,6 +32946,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -33632,6 +33678,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -34363,6 +34410,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -35094,6 +35142,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -35825,6 +35874,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -36556,6 +36606,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-federation/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-federation/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-federation/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-federation/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -37287,6 +37338,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -38018,6 +38070,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -38749,6 +38802,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -39480,6 +39534,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -40211,6 +40266,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -40942,6 +40998,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -41673,6 +41730,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -42404,6 +42462,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -43135,6 +43194,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -43866,6 +43926,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -44597,6 +44658,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -45328,6 +45390,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -46059,6 +46122,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -46790,6 +46854,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -47521,6 +47586,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -48252,6 +48318,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -48983,6 +49050,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -49714,6 +49782,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stream/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stream/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -50445,6 +50514,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -51176,6 +51246,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -51907,6 +51978,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-top/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-top/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-top/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-top/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -52638,6 +52710,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -53369,6 +53442,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -54100,6 +54174,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -54831,6 +54906,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -55562,6 +55638,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -56293,6 +56370,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -57024,6 +57102,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
@@ -57755,6 +57834,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq//commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq//commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq//commit/ab795c1232fea281de9b8204238284f8c534e7bf))
 * Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq//commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
