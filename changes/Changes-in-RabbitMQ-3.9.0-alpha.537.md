@@ -4,6 +4,10 @@
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-common/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-common/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-common/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-common/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-common/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-common/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-common/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -731,6 +735,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-server/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-server/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-server/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-server/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-server/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-server/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-server/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -1458,6 +1466,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -2185,6 +2197,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -2912,6 +2928,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -3639,6 +3659,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -4366,6 +4390,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -5093,6 +5121,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -5820,6 +5852,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -6547,6 +6583,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -7274,6 +7314,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-federation/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-federation/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-federation/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-federation/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-federation/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-federation/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-federation/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -8001,6 +8045,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -8728,6 +8776,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -9455,6 +9507,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-management/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -10182,6 +10238,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -10909,6 +10969,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -11636,6 +11700,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -12363,6 +12431,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -13090,6 +13162,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -13817,6 +13893,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -14544,6 +14624,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -15271,6 +15355,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -15998,6 +16086,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -16725,6 +16817,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -17452,6 +17548,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-sharding/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-sharding/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -18179,6 +18279,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-shovel/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-shovel/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -18906,6 +19010,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -19633,6 +19741,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-stomp/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stomp/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -20360,6 +20472,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stream/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-stream/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stream/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stream/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stream/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -21087,6 +21203,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -21814,6 +21934,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -22541,6 +22665,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-top/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-top/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-top/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-top/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-top/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-top/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-top/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -23268,6 +23396,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-tracing/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-tracing/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -23995,6 +24127,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -24722,6 +24858,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -25449,6 +25589,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -26176,6 +26320,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -26903,6 +27051,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -27630,6 +27782,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -28357,6 +28513,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq//commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq//commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq//commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq//commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq//commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq//commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq//commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -29086,6 +29246,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-common/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-common/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-common/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-common/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-common/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-common/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-common/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -29813,6 +29977,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-server/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-server/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-server/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-server/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-server/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-server/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-server/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -30540,6 +30708,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -31267,6 +31439,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -31994,6 +32170,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -32721,6 +32901,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -33448,6 +33632,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -34175,6 +34363,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -34902,6 +35094,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -35629,6 +35825,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -36356,6 +36556,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-federation/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-federation/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-federation/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-federation/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-federation/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-federation/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-federation/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -37083,6 +37287,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -37810,6 +38018,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -38537,6 +38749,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-management/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -39264,6 +39480,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -39991,6 +40211,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -40718,6 +40942,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -41445,6 +41673,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -42172,6 +42404,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -42899,6 +43135,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -43626,6 +43866,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -44353,6 +44597,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -45080,6 +45328,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -45807,6 +46059,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -46534,6 +46790,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-sharding/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-sharding/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -47261,6 +47521,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-shovel/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-shovel/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -47988,6 +48252,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -48715,6 +48983,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-stomp/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stomp/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -49442,6 +49714,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stream/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-stream/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stream/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stream/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stream/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -50169,6 +50445,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -50896,6 +51176,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -51623,6 +51907,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-top/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-top/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-top/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-top/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-top/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-top/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-top/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -52350,6 +52638,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-tracing/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-tracing/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -53077,6 +53369,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -53804,6 +54100,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -54531,6 +54831,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -55258,6 +55562,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -55985,6 +56293,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -56712,6 +57024,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
@@ -57439,6 +57755,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq//commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
+* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq//commit/ab795c1232fea281de9b8204238284f8c534e7bf))
+* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq//commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
+* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq//commit/37f5744833333ebffd67f2f9c31733f9bea55246))
 * Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq//commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
 * Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq//commit/935f57b608f57d028cc81cde66e93d314d9a315d))
 * Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq//commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
