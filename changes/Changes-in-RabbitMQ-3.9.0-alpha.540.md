@@ -4,6 +4,7 @@
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-common/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-common/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -742,6 +743,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-server/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-server/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-server/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-server/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -1480,6 +1482,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -2218,6 +2221,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -2956,6 +2960,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -3694,6 +3699,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -4432,6 +4438,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -5170,6 +5177,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -5908,6 +5916,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -6646,6 +6655,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -7384,6 +7394,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-federation/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-federation/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -8122,6 +8133,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -8860,6 +8872,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -9598,6 +9611,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -10336,6 +10350,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -11074,6 +11089,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -11812,6 +11828,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -12550,6 +12567,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -13288,6 +13306,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -14026,6 +14045,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -14764,6 +14784,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -15502,6 +15523,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -16240,6 +16262,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -16978,6 +17001,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -17716,6 +17740,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -18454,6 +18479,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -19192,6 +19218,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -19930,6 +19957,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -20668,6 +20696,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stream/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -21406,6 +21435,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -22144,6 +22174,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -22882,6 +22913,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-top/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-top/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-top/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-top/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -23620,6 +23652,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -24358,6 +24391,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -25096,6 +25130,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -25834,6 +25869,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -26572,6 +26608,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -27310,6 +27347,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -28048,6 +28086,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -28786,6 +28825,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq//commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq//commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq//commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq//commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -29526,6 +29566,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-common/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-common/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -30264,6 +30305,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-server/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-server/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-server/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-server/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -31002,6 +31044,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -31740,6 +31783,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -32478,6 +32522,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -33216,6 +33261,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -33954,6 +34000,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -34692,6 +34739,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -35430,6 +35478,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -36168,6 +36217,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -36906,6 +36956,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-federation/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-federation/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -37644,6 +37695,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -38382,6 +38434,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -39120,6 +39173,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -39858,6 +39912,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -40596,6 +40651,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -41334,6 +41390,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -42072,6 +42129,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -42810,6 +42868,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -43548,6 +43607,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -44286,6 +44346,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -45024,6 +45085,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -45762,6 +45824,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -46500,6 +46563,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -47238,6 +47302,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -47976,6 +48041,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -48714,6 +48780,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -49452,6 +49519,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -50190,6 +50258,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stream/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -50928,6 +50997,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -51666,6 +51736,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -52404,6 +52475,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-top/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-top/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-top/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-top/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -53142,6 +53214,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -53880,6 +53953,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -54618,6 +54692,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -55356,6 +55431,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -56094,6 +56170,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -56832,6 +56909,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -57570,6 +57648,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
@@ -58308,6 +58387,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq//commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq//commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq//commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
 * Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq//commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
