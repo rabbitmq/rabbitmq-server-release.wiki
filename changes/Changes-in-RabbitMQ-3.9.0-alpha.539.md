@@ -4,6 +4,12 @@
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-common/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-common/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-common/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-common/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-common/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-common/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-common/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -736,6 +742,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-server/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-server/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-server/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-server/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-server/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-server/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-server/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-server/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-server/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -1468,6 +1480,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -2200,6 +2218,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -2932,6 +2956,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -3664,6 +3694,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -4396,6 +4432,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -5128,6 +5170,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -5860,6 +5908,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -6592,6 +6646,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -7324,6 +7384,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-federation/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-federation/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-federation/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-federation/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-federation/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-federation/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-federation/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -8056,6 +8122,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -8788,6 +8860,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -9520,6 +9598,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-management/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-management/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-management/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -10252,6 +10336,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -10984,6 +11074,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -11716,6 +11812,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -12448,6 +12550,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -13180,6 +13288,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -13912,6 +14026,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -14644,6 +14764,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -15376,6 +15502,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -16108,6 +16240,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -16840,6 +16978,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -17572,6 +17716,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -18304,6 +18454,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -19036,6 +19192,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -19768,6 +19930,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -20500,6 +20668,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stream/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-stream/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-stream/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-stream/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stream/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -21232,6 +21406,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -21964,6 +22144,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -22696,6 +22882,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-top/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-top/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-top/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-top/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-top/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-top/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-top/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-top/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-top/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -23428,6 +23620,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -24160,6 +24358,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -24892,6 +25096,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -25624,6 +25834,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -26356,6 +26572,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -27088,6 +27310,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -27820,6 +28048,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -28552,6 +28786,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq//commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq//commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq//commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq//commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq//commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq//commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq//commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq//commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq//commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -29286,6 +29526,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-common/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-common/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-common/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-common/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-common/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-common/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-common/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -30018,6 +30264,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-server/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-server/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-server/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-server/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-server/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-server/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-server/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-server/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-server/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -30750,6 +31002,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -31482,6 +31740,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -32214,6 +32478,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -32946,6 +33216,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -33678,6 +33954,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -34410,6 +34692,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -35142,6 +35430,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -35874,6 +36168,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -36606,6 +36906,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-federation/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-federation/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-federation/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-federation/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-federation/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-federation/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-federation/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -37338,6 +37644,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -38070,6 +38382,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -38802,6 +39120,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-management/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-management/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-management/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -39534,6 +39858,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -40266,6 +40596,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -40998,6 +41334,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -41730,6 +42072,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -42462,6 +42810,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -43194,6 +43548,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -43926,6 +44286,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -44658,6 +45024,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -45390,6 +45762,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -46122,6 +46500,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -46854,6 +47238,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-sharding/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -47586,6 +47976,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-shovel/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -48318,6 +48714,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -49050,6 +49452,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stomp/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -49782,6 +50190,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stream/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-stream/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-stream/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-stream/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stream/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -50514,6 +50928,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -51246,6 +51666,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -51978,6 +52404,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-top/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-top/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-top/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-top/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-top/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-top/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-top/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-top/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-top/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -52710,6 +53142,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-tracing/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -53442,6 +53880,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -54174,6 +54618,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -54906,6 +55356,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -55638,6 +56094,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -56370,6 +56832,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -57102,6 +57570,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
@@ -57834,6 +58308,12 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq//commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
+* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq//commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
+* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq//commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
+* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq//commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
+* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq//commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
+* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq//commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
 * Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq//commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
 * Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq//commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
 * OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq//commit/ab795c1232fea281de9b8204238284f8c534e7bf))
