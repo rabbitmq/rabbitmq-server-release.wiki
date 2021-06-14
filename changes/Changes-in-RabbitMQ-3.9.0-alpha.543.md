@@ -4,6 +4,11 @@
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-common/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-common/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-common/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-common/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-common/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-common/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -743,6 +748,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-server/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-server/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-server/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-server/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-server/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-server/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-server/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -1482,6 +1492,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -2221,6 +2236,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -2960,6 +2980,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -3699,6 +3724,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -4438,6 +4468,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -5177,6 +5212,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -5916,6 +5956,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -6655,6 +6700,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -7394,6 +7444,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-federation/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-federation/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-federation/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-federation/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-federation/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-federation/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -8133,6 +8188,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -8872,6 +8932,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -9611,6 +9676,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -10350,6 +10420,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -11089,6 +11164,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -11828,6 +11908,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -12567,6 +12652,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -13306,6 +13396,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -14045,6 +14140,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -14784,6 +14884,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -15523,6 +15628,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -16262,6 +16372,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -17001,6 +17116,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -17740,6 +17860,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-sharding/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -18479,6 +18604,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-shovel/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -19218,6 +19348,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -19957,6 +20092,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stomp/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -20696,6 +20836,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stream/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stream/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stream/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stream/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stream/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -21435,6 +21580,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -22174,6 +22324,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -22913,6 +23068,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-top/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-top/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-top/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-top/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-top/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-top/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-top/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-top/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -23652,6 +23812,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-tracing/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -24391,6 +24556,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -25130,6 +25300,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -25869,6 +26044,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -26608,6 +26788,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -27347,6 +27532,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -28086,6 +28276,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -28825,6 +29020,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq//commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq//commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq//commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq//commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq//commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq//commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq//commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq//commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -29566,6 +29766,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-common/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-common/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-common/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-common/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-common/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-common/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -30305,6 +30510,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-server/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-server/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-server/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-server/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-server/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-server/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-server/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -31044,6 +31254,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -31783,6 +31998,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -32522,6 +32742,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -33261,6 +33486,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -34000,6 +34230,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -34739,6 +34974,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -35478,6 +35718,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -36217,6 +36462,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -36956,6 +37206,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-federation/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-federation/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-federation/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-federation/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-federation/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-federation/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -37695,6 +37950,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -38434,6 +38694,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -39173,6 +39438,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -39912,6 +40182,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -40651,6 +40926,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -41390,6 +41670,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -42129,6 +42414,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -42868,6 +43158,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -43607,6 +43902,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -44346,6 +44646,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -45085,6 +45390,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -45824,6 +46134,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -46563,6 +46878,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -47302,6 +47622,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-sharding/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -48041,6 +48366,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-shovel/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -48780,6 +49110,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -49519,6 +49854,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stomp/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -50258,6 +50598,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stream/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stream/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stream/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stream/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stream/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -50997,6 +51342,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -51736,6 +52086,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -52475,6 +52830,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-top/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-top/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-top/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-top/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-top/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-top/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-top/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-top/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -53214,6 +53574,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-tracing/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -53953,6 +54318,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -54692,6 +55062,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -55431,6 +55806,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -56170,6 +56550,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -56909,6 +57294,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -57648,6 +58038,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -58387,6 +58782,11 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq//commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq//commit/159e71111e44bd129dfb18bd8117e891035b68a3))
+* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq//commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
+* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq//commit/2826225cdeab52892a0c744f264cae3d46762b2f))
+* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq//commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq//commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq//commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq//commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
