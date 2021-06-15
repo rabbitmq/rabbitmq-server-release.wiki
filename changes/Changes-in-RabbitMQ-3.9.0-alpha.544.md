@@ -4,11 +4,15 @@
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-common/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-common/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-common/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-common/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-common/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-common/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-common/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-common/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-common/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-common/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -190,6 +194,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-common/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-common/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-common/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-common/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-common/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-common/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-common/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -748,11 +753,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-server/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-server/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-server/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-server/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-server/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-server/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-server/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-server/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-server/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-server/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-server/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -934,6 +943,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-server/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-server/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-server/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-server/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-server/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-server/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-server/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -1492,11 +1502,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -1678,6 +1692,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -2236,11 +2251,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -2422,6 +2441,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -2980,11 +3000,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -3166,6 +3190,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -3724,11 +3749,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -3910,6 +3939,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -4468,11 +4498,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -4654,6 +4688,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -5212,11 +5247,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -5398,6 +5437,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -5956,11 +5996,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -6142,6 +6186,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -6700,11 +6745,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -6886,6 +6935,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -7444,11 +7494,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-federation/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-federation/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-federation/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-federation/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-federation/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-federation/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-federation/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-federation/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-federation/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -7630,6 +7684,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-federation/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-federation/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-federation/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-federation/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-federation/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-federation/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-federation/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -8188,11 +8243,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -8374,6 +8433,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -8932,11 +8992,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -9118,6 +9182,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -9676,11 +9741,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-management/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-management/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -9862,6 +9931,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-management/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-management/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-management/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-management/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-management/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-management/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-management/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -10420,11 +10490,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -10606,6 +10680,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -11164,11 +11239,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -11350,6 +11429,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -11908,11 +11988,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -12094,6 +12178,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -12652,11 +12737,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -12838,6 +12927,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -13396,11 +13486,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -13582,6 +13676,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -14140,11 +14235,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -14326,6 +14425,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -14884,11 +14984,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -15070,6 +15174,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -15628,11 +15733,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -15814,6 +15923,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -16372,11 +16482,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -16558,6 +16672,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -17116,11 +17231,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -17302,6 +17421,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -17860,11 +17980,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-sharding/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-sharding/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -18046,6 +18170,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-sharding/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-sharding/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-sharding/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -18604,11 +18729,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-shovel/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-shovel/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -18790,6 +18919,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-shovel/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-shovel/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-shovel/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -19348,11 +19478,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -19534,6 +19668,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -20092,11 +20227,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stomp/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-stomp/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -20278,6 +20417,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-stomp/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-stomp/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-stomp/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -20836,11 +20976,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stream/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stream/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stream/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-stream/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stream/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stream/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stream/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stream/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-stream/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -21022,6 +21166,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-stream/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-stream/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-stream/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-stream/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-stream/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-stream/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-stream/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -21580,11 +21725,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -21766,6 +21915,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -22324,11 +22474,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -22510,6 +22664,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -23068,11 +23223,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-top/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-top/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-top/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-top/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-top/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-top/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-top/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-top/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-top/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-top/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-top/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-top/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -23254,6 +23413,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-top/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-top/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-top/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-top/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-top/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-top/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-top/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -23812,11 +23972,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-tracing/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-tracing/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -23998,6 +24162,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-tracing/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-tracing/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-tracing/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -24556,11 +24721,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -24742,6 +24911,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -25300,11 +25470,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -25486,6 +25660,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -26044,11 +26219,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -26230,6 +26409,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -26788,11 +26968,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -26974,6 +27158,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -27532,11 +27717,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -27718,6 +27907,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -28276,11 +28466,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -28462,6 +28656,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -29020,11 +29215,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq//commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq//commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq//commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq//commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq//commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq//commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq//commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq//commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq//commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq//commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq//commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq//commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -29206,6 +29405,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq//commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq//commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq//commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq//commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq//commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq//commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq//commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -29766,11 +29966,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-common/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-common/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-common/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-common/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-common/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-common/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-common/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-common/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-common/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-common/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -29952,6 +30156,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-common/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-common/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-common/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-common/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-common/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-common/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-common/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -30510,11 +30715,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-server/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-server/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-server/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-server/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-server/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-server/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-server/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-server/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-server/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-server/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-server/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-server/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -30696,6 +30905,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-server/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-server/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-server/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-server/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-server/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-server/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-server/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -31254,11 +31464,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -31440,6 +31654,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -31998,11 +32213,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -32184,6 +32403,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -32742,11 +32962,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -32928,6 +33152,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -33486,11 +33711,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -33672,6 +33901,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -34230,11 +34460,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -34416,6 +34650,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -34974,11 +35209,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -35160,6 +35399,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -35718,11 +35958,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -35904,6 +36148,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -36462,11 +36707,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -36648,6 +36897,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -37206,11 +37456,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-federation/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-federation/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-federation/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-federation/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-federation/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-federation/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-federation/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-federation/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-federation/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-federation/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -37392,6 +37646,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-federation/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-federation/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-federation/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-federation/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-federation/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-federation/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-federation/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -37950,11 +38205,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -38136,6 +38395,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -38694,11 +38954,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -38880,6 +39144,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -39438,11 +39703,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-management/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-management/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -39624,6 +39893,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-management/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-management/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-management/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-management/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-management/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-management/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-management/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -40182,11 +40452,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -40368,6 +40642,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -40926,11 +41201,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -41112,6 +41391,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -41670,11 +41950,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -41856,6 +42140,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -42414,11 +42699,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -42600,6 +42889,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -43158,11 +43448,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -43344,6 +43638,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -43902,11 +44197,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -44088,6 +44387,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -44646,11 +44946,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -44832,6 +45136,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -45390,11 +45695,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -45576,6 +45885,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -46134,11 +46444,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -46320,6 +46634,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -46878,11 +47193,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -47064,6 +47383,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -47622,11 +47942,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-sharding/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-sharding/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -47808,6 +48132,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-sharding/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-sharding/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-sharding/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -48366,11 +48691,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-shovel/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-shovel/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -48552,6 +48881,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-shovel/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-shovel/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-shovel/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -49110,11 +49440,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -49296,6 +49630,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -49854,11 +50189,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stomp/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-stomp/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -50040,6 +50379,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-stomp/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-stomp/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-stomp/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -50598,11 +50938,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stream/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stream/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stream/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-stream/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stream/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stream/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stream/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stream/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-stream/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -50784,6 +51128,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-stream/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-stream/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-stream/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-stream/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-stream/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-stream/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-stream/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -51342,11 +51687,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -51528,6 +51877,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -52086,11 +52436,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -52272,6 +52626,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -52830,11 +53185,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-top/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-top/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-top/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-top/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-top/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-top/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-top/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-top/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-top/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-top/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-top/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-top/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -53016,6 +53375,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-top/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-top/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-top/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-top/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-top/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-top/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-top/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -53574,11 +53934,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-tracing/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-tracing/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -53760,6 +54124,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-tracing/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-tracing/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-tracing/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -54318,11 +54683,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -54504,6 +54873,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -55062,11 +55432,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -55248,6 +55622,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -55806,11 +56181,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -55992,6 +56371,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -56550,11 +56930,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -56736,6 +57120,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -57294,11 +57679,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -57480,6 +57869,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -58038,11 +58428,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -58224,6 +58618,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
@@ -58782,11 +59177,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq//commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
+* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq//commit/7e5163690d27ead3f5f16da127c64609df8a0067))
 * Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq//commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
+* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq//commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
 * When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq//commit/159e71111e44bd129dfb18bd8117e891035b68a3))
 * rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq//commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
 * Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq//commit/2826225cdeab52892a0c744f264cae3d46762b2f))
 * Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq//commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
+* Stream common library ([`38f474688`](https://github.com/rabbitmq//commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
 * Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq//commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
 * Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq//commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
 * Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq//commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
@@ -58968,6 +59367,7 @@ Commits since `v3.8.10`:
 * Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq//commit/441550c58b256536e89ce41876a1c739fc097e92))
 * erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq//commit/715b417aceca1b775592399534f9cf43eac6624a))
 * Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq//commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
+* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq//commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
 * Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq//commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
 * Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq//commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
 * Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq//commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
