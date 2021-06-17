@@ -4,6 +4,9 @@
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-common/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-common/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-common/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-common/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-common/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-common/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -754,6 +757,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-server/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-server/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-server/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-server/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-server/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-server/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -1504,6 +1510,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -2254,6 +2263,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -3004,6 +3016,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -3754,6 +3769,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -4504,6 +4522,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -5254,6 +5275,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -6004,6 +6028,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -6754,6 +6781,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -7504,6 +7534,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-federation/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-federation/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-federation/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-federation/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-federation/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-federation/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -8254,6 +8287,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -9004,6 +9040,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -9754,6 +9793,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-management/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-management/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-management/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -10504,6 +10546,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -11254,6 +11299,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -12004,6 +12052,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -12754,6 +12805,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -13504,6 +13558,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -14254,6 +14311,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -15004,6 +15064,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -15754,6 +15817,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -16504,6 +16570,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -17254,6 +17323,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -18004,6 +18076,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-sharding/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -18754,6 +18829,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-shovel/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -19504,6 +19582,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -20254,6 +20335,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stomp/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -21004,6 +21088,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stream/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-stream/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-stream/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-stream/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stream/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stream/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -21754,6 +21841,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -22504,6 +22594,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -23254,6 +23347,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-top/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-top/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-top/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-top/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-top/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-top/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -24004,6 +24100,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-tracing/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -24754,6 +24853,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -25504,6 +25606,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -26254,6 +26359,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -27004,6 +27112,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -27754,6 +27865,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -28504,6 +28618,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -29254,6 +29371,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq//commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq//commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq//commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq//commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq//commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq//commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -30006,6 +30126,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-common/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-common/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-common/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-common/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-common/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-common/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -30756,6 +30879,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-server/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-server/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-server/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-server/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-server/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-server/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -31506,6 +31632,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -32256,6 +32385,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -33006,6 +33138,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -33756,6 +33891,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -34506,6 +34644,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -35256,6 +35397,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -36006,6 +36150,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -36756,6 +36903,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -37506,6 +37656,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-federation/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-federation/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-federation/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-federation/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-federation/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-federation/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -38256,6 +38409,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -39006,6 +39162,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -39756,6 +39915,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-management/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-management/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-management/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -40506,6 +40668,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -41256,6 +41421,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -42006,6 +42174,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -42756,6 +42927,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -43506,6 +43680,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -44256,6 +44433,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -45006,6 +45186,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -45756,6 +45939,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -46506,6 +46692,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -47256,6 +47445,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -48006,6 +48198,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-sharding/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -48756,6 +48951,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-shovel/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -49506,6 +49704,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -50256,6 +50457,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stomp/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -51006,6 +51210,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stream/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-stream/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-stream/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-stream/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stream/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stream/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -51756,6 +51963,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -52506,6 +52716,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -53256,6 +53469,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-top/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-top/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-top/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-top/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-top/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-top/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -54006,6 +54222,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-tracing/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -54756,6 +54975,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -55506,6 +55728,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -56256,6 +56481,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -57006,6 +57234,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -57756,6 +57987,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -58506,6 +58740,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
@@ -59256,6 +59493,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq//commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
+* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq//commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
+* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq//commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
 * Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq//commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
 * Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq//commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
 * Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq//commit/7e5163690d27ead3f5f16da127c64609df8a0067))
