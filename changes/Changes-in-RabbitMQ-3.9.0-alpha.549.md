@@ -4,6 +4,7 @@
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-common/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-common/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-common/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-common/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -759,6 +760,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-server/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-server/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-server/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-server/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -1514,6 +1516,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -2269,6 +2272,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -3024,6 +3028,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -3779,6 +3784,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -4534,6 +4540,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -5289,6 +5296,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -6044,6 +6052,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -6799,6 +6808,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -7554,6 +7564,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-federation/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-federation/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-federation/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-federation/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -8309,6 +8320,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -9064,6 +9076,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -9819,6 +9832,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -10574,6 +10588,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -11329,6 +11344,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -12084,6 +12100,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -12839,6 +12856,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -13594,6 +13612,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -14349,6 +14368,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -15104,6 +15124,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -15859,6 +15880,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -16614,6 +16636,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -17369,6 +17392,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -18124,6 +18148,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-sharding/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-sharding/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -18879,6 +18904,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-shovel/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-shovel/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -19634,6 +19660,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -20389,6 +20416,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stomp/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stomp/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -21144,6 +21172,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stream/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stream/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stream/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -21899,6 +21928,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -22654,6 +22684,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -23409,6 +23440,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-top/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-top/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-top/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-top/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -24164,6 +24196,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-tracing/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-tracing/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -24919,6 +24952,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -25674,6 +25708,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -26429,6 +26464,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -27184,6 +27220,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -27939,6 +27976,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -28694,6 +28732,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -29449,6 +29488,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq//commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq//commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq//commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq//commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -30206,6 +30246,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-common/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-common/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-common/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-common/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -30961,6 +31002,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-server/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-server/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-server/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-server/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -31716,6 +31758,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -32471,6 +32514,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -33226,6 +33270,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -33981,6 +34026,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -34736,6 +34782,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -35491,6 +35538,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -36246,6 +36294,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -37001,6 +37050,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -37756,6 +37806,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-federation/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-federation/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-federation/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-federation/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -38511,6 +38562,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -39266,6 +39318,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -40021,6 +40074,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -40776,6 +40830,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -41531,6 +41586,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -42286,6 +42342,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -43041,6 +43098,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -43796,6 +43854,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -44551,6 +44610,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -45306,6 +45366,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -46061,6 +46122,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -46816,6 +46878,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -47571,6 +47634,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -48326,6 +48390,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-sharding/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-sharding/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -49081,6 +49146,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-shovel/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-shovel/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -49836,6 +49902,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -50591,6 +50658,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stomp/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stomp/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -51346,6 +51414,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stream/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stream/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stream/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -52101,6 +52170,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -52856,6 +52926,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -53611,6 +53682,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-top/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-top/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-top/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-top/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -54366,6 +54438,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-tracing/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-tracing/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -55121,6 +55194,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -55876,6 +55950,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -56631,6 +56706,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -57386,6 +57462,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -58141,6 +58218,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -58896,6 +58974,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
@@ -59651,6 +59730,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq//commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq//commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq//commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
 * Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq//commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
