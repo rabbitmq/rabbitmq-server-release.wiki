@@ -4,6 +4,8 @@
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-common/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-common/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-common/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-common/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-common/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -760,6 +762,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-server/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-server/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-server/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-server/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-server/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -1516,6 +1520,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -2272,6 +2278,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -3028,6 +3036,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -3784,6 +3794,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -4540,6 +4552,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -5296,6 +5310,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -6052,6 +6068,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -6808,6 +6826,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -7564,6 +7584,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-federation/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-federation/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-federation/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-federation/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-federation/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -8320,6 +8342,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -9076,6 +9100,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -9832,6 +9858,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -10588,6 +10616,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -11344,6 +11374,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -12100,6 +12132,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -12856,6 +12890,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -13612,6 +13648,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -14368,6 +14406,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -15124,6 +15164,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -15880,6 +15922,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -16636,6 +16680,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -17392,6 +17438,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -18148,6 +18196,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-sharding/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -18904,6 +18954,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-shovel/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -19660,6 +19712,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -20416,6 +20470,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stomp/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -21172,6 +21228,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stream/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stream/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stream/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stream/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -21928,6 +21986,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -22684,6 +22744,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -23440,6 +23502,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-top/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-top/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-top/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-top/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-top/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -24196,6 +24260,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-tracing/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -24952,6 +25018,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -25708,6 +25776,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -26464,6 +26534,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -27220,6 +27292,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -27976,6 +28050,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -28732,6 +28808,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -29488,6 +29566,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq//commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq//commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq//commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq//commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq//commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -30246,6 +30326,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-common/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-common/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-common/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-common/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-common/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -31002,6 +31084,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-server/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-server/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-server/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-server/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-server/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -31758,6 +31842,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -32514,6 +32600,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -33270,6 +33358,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -34026,6 +34116,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -34782,6 +34874,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -35538,6 +35632,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -36294,6 +36390,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -37050,6 +37148,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -37806,6 +37906,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-federation/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-federation/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-federation/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-federation/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-federation/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -38562,6 +38664,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -39318,6 +39422,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -40074,6 +40180,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -40830,6 +40938,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -41586,6 +41696,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -42342,6 +42454,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -43098,6 +43212,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -43854,6 +43970,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -44610,6 +44728,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -45366,6 +45486,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -46122,6 +46244,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -46878,6 +47002,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -47634,6 +47760,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -48390,6 +48518,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-sharding/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -49146,6 +49276,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-shovel/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -49902,6 +50034,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -50658,6 +50792,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stomp/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -51414,6 +51550,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stream/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stream/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stream/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stream/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -52170,6 +52308,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -52926,6 +53066,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -53682,6 +53824,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-top/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-top/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-top/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-top/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-top/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -54438,6 +54582,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-tracing/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -55194,6 +55340,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -55950,6 +56098,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -56706,6 +56856,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -57462,6 +57614,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -58218,6 +58372,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -58974,6 +59130,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
@@ -59730,6 +59888,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* More man page massaging ([`55bed418f`](https://github.com/rabbitmq//commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
+* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq//commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq//commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
 * No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq//commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
 * Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq//commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
