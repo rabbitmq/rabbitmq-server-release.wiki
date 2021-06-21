@@ -4,6 +4,10 @@
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-common/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-common/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-common/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-common/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-common/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-common/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-common/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -762,6 +766,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-server/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-server/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-server/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-server/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-server/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-server/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-server/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -1520,6 +1528,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -2278,6 +2290,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -3036,6 +3052,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -3794,6 +3814,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -4552,6 +4576,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -5310,6 +5338,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -6068,6 +6100,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -6826,6 +6862,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -7584,6 +7624,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-federation/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-federation/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-federation/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-federation/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-federation/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-federation/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -8342,6 +8386,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -9100,6 +9148,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -9858,6 +9910,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-management/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -10616,6 +10672,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -11374,6 +11434,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -12132,6 +12196,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -12890,6 +12958,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -13648,6 +13720,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -14406,6 +14482,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -15164,6 +15244,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -15922,6 +16006,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -16680,6 +16768,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -17438,6 +17530,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -18196,6 +18292,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-sharding/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -18954,6 +19054,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-shovel/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -19712,6 +19816,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -20470,6 +20578,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stomp/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -21228,6 +21340,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stream/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stream/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stream/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-stream/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stream/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stream/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -21986,6 +22102,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -22744,6 +22864,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -23502,6 +23626,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-top/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-top/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-top/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-top/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-top/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-top/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-top/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -24260,6 +24388,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-tracing/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -25018,6 +25150,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -25776,6 +25912,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -26534,6 +26674,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -27292,6 +27436,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -28050,6 +28198,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -28808,6 +28960,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -29566,6 +29722,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq//commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq//commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq//commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq//commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq//commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq//commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq//commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -30326,6 +30486,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-common/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-common/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-common/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-common/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-common/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-common/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-common/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -31084,6 +31248,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-server/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-server/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-server/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-server/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-server/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-server/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-server/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -31842,6 +32010,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -32600,6 +32772,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -33358,6 +33534,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -34116,6 +34296,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -34874,6 +35058,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -35632,6 +35820,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -36390,6 +36582,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -37148,6 +37344,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -37906,6 +38106,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-federation/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-federation/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-federation/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-federation/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-federation/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-federation/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -38664,6 +38868,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -39422,6 +39630,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -40180,6 +40392,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-management/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -40938,6 +41154,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -41696,6 +41916,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -42454,6 +42678,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -43212,6 +43440,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -43970,6 +44202,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -44728,6 +44964,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -45486,6 +45726,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -46244,6 +46488,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -47002,6 +47250,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -47760,6 +48012,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -48518,6 +48774,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-sharding/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -49276,6 +49536,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-shovel/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -50034,6 +50298,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -50792,6 +51060,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stomp/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -51550,6 +51822,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stream/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stream/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stream/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-stream/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stream/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stream/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -52308,6 +52584,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -53066,6 +53346,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -53824,6 +54108,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-top/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-top/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-top/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-top/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-top/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-top/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-top/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -54582,6 +54870,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-tracing/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -55340,6 +55632,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -56098,6 +56394,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -56856,6 +57156,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -57614,6 +57918,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -58372,6 +58680,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -59130,6 +59442,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
@@ -59888,6 +60204,10 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq//commit/33119c9b5e176ace0087e9f38323f86201263f70))
+* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq//commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
+* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq//commit/51df93b45fb05f935456f09b88e7554e0b36317f))
+* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq//commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
 * More man page massaging ([`55bed418f`](https://github.com/rabbitmq//commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
 * Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq//commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
 * Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq//commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
