@@ -4,6 +4,8 @@
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-common/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-common/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-common/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-common/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-common/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -766,6 +768,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-server/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-server/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-server/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-server/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-server/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -1528,6 +1532,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -2290,6 +2296,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -3052,6 +3060,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -3814,6 +3824,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -4576,6 +4588,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -5338,6 +5352,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -6100,6 +6116,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -6862,6 +6880,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -7624,6 +7644,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-federation/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-federation/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-federation/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-federation/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -8386,6 +8408,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -9148,6 +9172,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -9910,6 +9936,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-management/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-management/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -10672,6 +10700,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -11434,6 +11464,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -12196,6 +12228,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -12958,6 +12992,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -13720,6 +13756,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -14482,6 +14520,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -15244,6 +15284,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -16006,6 +16048,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -16768,6 +16812,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -17530,6 +17576,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -18292,6 +18340,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-sharding/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -19054,6 +19104,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-shovel/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -19816,6 +19868,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -20578,6 +20632,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stomp/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -21340,6 +21396,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-stream/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-stream/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stream/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stream/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stream/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -22102,6 +22160,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -22864,6 +22924,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -23626,6 +23688,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-top/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-top/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-top/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-top/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-top/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -24388,6 +24452,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-tracing/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -25150,6 +25216,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -25912,6 +25980,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -26674,6 +26744,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -27436,6 +27508,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -28198,6 +28272,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -28960,6 +29036,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -29722,6 +29800,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq//commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq//commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq//commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq//commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq//commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -30486,6 +30566,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-common/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-common/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-common/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-common/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-common/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -31248,6 +31330,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-server/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-server/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-server/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-server/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-server/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -32010,6 +32094,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -32772,6 +32858,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -33534,6 +33622,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -34296,6 +34386,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -35058,6 +35150,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -35820,6 +35914,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -36582,6 +36678,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -37344,6 +37442,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -38106,6 +38206,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-federation/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-federation/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-federation/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-federation/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-federation/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -38868,6 +38970,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -39630,6 +39734,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -40392,6 +40498,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-management/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-management/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -41154,6 +41262,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -41916,6 +42026,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -42678,6 +42790,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -43440,6 +43554,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -44202,6 +44318,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -44964,6 +45082,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -45726,6 +45846,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -46488,6 +46610,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -47250,6 +47374,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -48012,6 +48138,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -48774,6 +48902,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-sharding/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -49536,6 +49666,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-shovel/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -50298,6 +50430,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -51060,6 +51194,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stomp/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -51822,6 +51958,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-stream/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-stream/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stream/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stream/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stream/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -52584,6 +52722,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -53346,6 +53486,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -54108,6 +54250,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-top/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-top/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-top/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-top/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-top/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -54870,6 +55014,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-tracing/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -55632,6 +55778,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -56394,6 +56542,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -57156,6 +57306,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -57918,6 +58070,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -58680,6 +58834,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -59442,6 +59598,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
@@ -60204,6 +60362,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq//commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
+* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq//commit/629f60aa58601f76136d9de7f5e24b3d36245820))
 * Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq//commit/33119c9b5e176ace0087e9f38323f86201263f70))
 * Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq//commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
 * Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq//commit/51df93b45fb05f935456f09b88e7554e0b36317f))
