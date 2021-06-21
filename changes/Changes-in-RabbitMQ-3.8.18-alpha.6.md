@@ -4,6 +4,9 @@
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-common/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-common/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-common/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-common/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-common/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-common/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -26,6 +29,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-server/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-server/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-server/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-server/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-server/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-server/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -48,6 +54,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -70,6 +79,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -92,6 +104,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -114,6 +129,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -136,6 +154,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -158,6 +179,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -180,6 +204,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -202,6 +229,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -224,6 +254,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-federation/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-federation/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-federation/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-federation/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-federation/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-federation/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -246,6 +279,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -268,6 +304,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -290,6 +329,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-management/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-management/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-management/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -312,6 +354,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -334,6 +379,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -356,6 +404,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -378,6 +429,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -400,6 +454,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -422,6 +479,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -444,6 +504,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -466,6 +529,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -488,6 +554,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -510,6 +579,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -532,6 +604,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -554,6 +629,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -576,6 +654,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -598,6 +679,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -620,6 +704,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-top/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-top/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-top/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-top/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-top/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-top/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -642,6 +729,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -664,6 +754,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -686,6 +779,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -708,6 +804,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -730,6 +829,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -752,6 +854,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -774,6 +879,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -796,6 +904,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq//commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq//commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq//commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq//commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq//commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq//commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -820,6 +931,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-common/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-common/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-common/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-common/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-common/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-common/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -853,6 +967,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-server/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-server/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-server/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-server/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-server/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-server/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -886,6 +1003,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -919,6 +1039,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -952,6 +1075,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -985,6 +1111,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1018,6 +1147,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1051,6 +1183,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1084,6 +1219,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1117,6 +1255,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1150,6 +1291,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-federation/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-federation/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-federation/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-federation/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-federation/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-federation/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1183,6 +1327,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1216,6 +1363,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1249,6 +1399,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-management/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-management/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-management/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1282,6 +1435,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1315,6 +1471,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1348,6 +1507,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1381,6 +1543,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1414,6 +1579,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1447,6 +1615,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1480,6 +1651,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1513,6 +1687,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1546,6 +1723,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1579,6 +1759,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1612,6 +1795,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1645,6 +1831,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1678,6 +1867,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1711,6 +1903,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1744,6 +1939,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-top/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-top/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-top/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-top/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-top/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-top/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1777,6 +1975,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1810,6 +2011,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1843,6 +2047,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1876,6 +2083,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1909,6 +2119,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1942,6 +2155,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -1975,6 +2191,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
@@ -2008,6 +2227,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq//commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
+* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq//commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
+* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq//commit/0a0c894519c362fb947845b190e170d230d19344))
 * Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq//commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
 * Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq//commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
 * Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq//commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
