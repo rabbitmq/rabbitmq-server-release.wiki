@@ -4,6 +4,7 @@
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-common/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-common/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-common/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-common/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -29,6 +30,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-server/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-server/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-server/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-server/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -54,6 +56,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -79,6 +82,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -104,6 +108,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -129,6 +134,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -154,6 +160,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -179,6 +186,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -204,6 +212,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -229,6 +238,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -254,6 +264,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-federation/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-federation/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-federation/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-federation/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -279,6 +290,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -304,6 +316,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -329,6 +342,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-management/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-management/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -354,6 +368,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -379,6 +394,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -404,6 +420,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -429,6 +446,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -454,6 +472,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -479,6 +498,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -504,6 +524,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -529,6 +550,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -554,6 +576,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -579,6 +602,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -604,6 +628,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-sharding/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -629,6 +654,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-shovel/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -654,6 +680,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -679,6 +706,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-stomp/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -704,6 +732,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-top/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-top/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-top/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-top/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -729,6 +758,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-tracing/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -754,6 +784,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -779,6 +810,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -804,6 +836,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -829,6 +862,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -854,6 +888,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -879,6 +914,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -904,6 +940,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.18-beta.1`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq//commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq//commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq//commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq//commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -931,6 +968,7 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-common/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-common/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-common/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-common/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -967,6 +1005,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-server/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-server/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-server/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-server/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1003,6 +1042,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1039,6 +1079,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1075,6 +1116,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1111,6 +1153,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1147,6 +1190,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1183,6 +1227,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1219,6 +1264,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1255,6 +1301,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1291,6 +1338,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-federation/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-federation/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-federation/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-federation/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1327,6 +1375,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1363,6 +1412,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1399,6 +1449,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-management/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-management/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1435,6 +1486,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1471,6 +1523,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1507,6 +1560,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1543,6 +1597,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1579,6 +1634,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1615,6 +1671,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1651,6 +1708,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1687,6 +1745,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1723,6 +1782,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1759,6 +1819,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1795,6 +1856,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-sharding/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1831,6 +1893,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-shovel/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1867,6 +1930,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1903,6 +1967,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-stomp/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1939,6 +2004,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-top/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-top/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-top/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-top/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -1975,6 +2041,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-tracing/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -2011,6 +2078,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -2047,6 +2115,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -2083,6 +2152,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -2119,6 +2189,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -2155,6 +2226,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -2191,6 +2263,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0a0c894519c362fb947845b190e170d230d19344))
@@ -2227,6 +2300,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq//commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq//commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq//commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
 * Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq//commit/0a0c894519c362fb947845b190e170d230d19344))
