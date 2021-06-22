@@ -4,6 +4,8 @@
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-common/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-common/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-common/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-common/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-common/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -772,6 +774,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-server/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-server/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-server/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-server/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-server/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -1540,6 +1544,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -2308,6 +2314,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -3076,6 +3084,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -3844,6 +3854,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -4612,6 +4624,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -5380,6 +5394,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -6148,6 +6164,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -6916,6 +6934,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -7684,6 +7704,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-federation/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-federation/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-federation/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-federation/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-federation/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -8452,6 +8474,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -9220,6 +9244,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -9988,6 +10014,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-management/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-management/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-management/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-management/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-management/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -10756,6 +10784,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -11524,6 +11554,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -12292,6 +12324,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -13060,6 +13094,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -13828,6 +13864,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -14596,6 +14634,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -15364,6 +15404,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -16132,6 +16174,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -16900,6 +16944,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -17668,6 +17714,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -18436,6 +18484,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-sharding/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-sharding/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -19204,6 +19254,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-shovel/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -19972,6 +20024,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -20740,6 +20794,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-stomp/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -21508,6 +21564,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-stream/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-stream/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-stream/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-stream/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-stream/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -22276,6 +22334,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -23044,6 +23104,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -23812,6 +23874,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-top/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-top/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-top/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-top/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-top/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -24580,6 +24644,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-tracing/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-tracing/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -25348,6 +25414,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -26116,6 +26184,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -26884,6 +26954,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -27652,6 +27724,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -28420,6 +28494,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -29188,6 +29264,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -29956,6 +30034,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq//commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq//commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq//commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq//commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq//commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -30726,6 +30806,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-common/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-common/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-common/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-common/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-common/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -31494,6 +31576,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-server/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-server/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-server/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-server/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-server/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -32262,6 +32346,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -33030,6 +33116,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -33798,6 +33886,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -34566,6 +34656,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -35334,6 +35426,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -36102,6 +36196,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -36870,6 +36966,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -37638,6 +37736,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -38406,6 +38506,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-federation/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-federation/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-federation/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-federation/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-federation/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -39174,6 +39276,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -39942,6 +40046,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -40710,6 +40816,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-management/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-management/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-management/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-management/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-management/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -41478,6 +41586,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -42246,6 +42356,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -43014,6 +43126,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -43782,6 +43896,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -44550,6 +44666,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -45318,6 +45436,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -46086,6 +46206,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -46854,6 +46976,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -47622,6 +47746,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -48390,6 +48516,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -49158,6 +49286,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-sharding/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-sharding/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -49926,6 +50056,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-shovel/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-shovel/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -50694,6 +50826,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -51462,6 +51596,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-stomp/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-stomp/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -52230,6 +52366,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-stream/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-stream/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-stream/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-stream/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-stream/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -52998,6 +53136,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -53766,6 +53906,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -54534,6 +54676,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-top/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-top/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-top/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-top/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-top/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -55302,6 +55446,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-tracing/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-tracing/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -56070,6 +56216,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -56838,6 +56986,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -57606,6 +57756,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -58374,6 +58526,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -59142,6 +59296,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -59910,6 +60066,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
@@ -60678,6 +60836,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq//commit/99e085e2ec0082126d94151784ee2db27b016f67))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq//commit/57555f7da08424f5226e0fa862b381e355341a48))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq//commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
 * Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq//commit/223745dddb4329096bd4de5b47227f7cc86b0753))
 * Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq//commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
