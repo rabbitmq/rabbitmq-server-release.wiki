@@ -1,966 +1,263 @@
-# Changes since RabbitMQ 3.8.18-beta.1
+# Changes since RabbitMQ 3.8.18-rc.1
 
 ## [`rabbitmq-common`](https://github.com/rabbitmq/rabbitmq-common)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-common/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-common/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-common/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-common/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-common/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-common/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-common/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-common/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-common/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-common/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-common/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-common/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-common/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-common/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-common/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-common/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-common/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-common/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-common/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-common/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-common/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-common/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-common/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-server/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-server/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-server/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-server/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-server/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-server/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-server/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-server/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-server/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-server/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-server/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-server/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-server/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-server/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-server/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-server/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-server/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-server/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-server/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-server/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-server/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-server/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-server/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-federation/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-federation/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-federation/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-federation/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-federation/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-federation/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-federation/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-federation/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-federation/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-federation/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-federation/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-federation/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-federation/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-federation/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-federation/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-federation/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-federation/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-federation/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-federation/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-federation/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-federation/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-federation/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-federation/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-management/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-management/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-management/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-management/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-management/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-management/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-management/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-management/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-management/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-management/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-management/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-management/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-management/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-management/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-management/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-management/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-management/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-management/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-management/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-management/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-management/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-sharding/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-sharding/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-sharding/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-sharding/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-sharding/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-sharding/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-shovel/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-shovel/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-shovel/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-shovel/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-shovel/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-shovel/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-stomp/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-stomp/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-stomp/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-stomp/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-stomp/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-stomp/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-top/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-top/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-top/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-top/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-top/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-top/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-top/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-top/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-top/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-top/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-top/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-top/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-top/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-top/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-top/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-top/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-top/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-top/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-top/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-top/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-top/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-top/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-top/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-tracing/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-tracing/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-tracing/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-tracing/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-tracing/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-tracing/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 ## [``](https://github.com/rabbitmq/)
 
-Commits since `v3.8.18-beta.1`:
+Commits since `v3.8.18-rc.1`:
 
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq//commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
-* Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq//commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
-* Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq//commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
-* Mark additional suites as flaky in bazel ([`0a0c89451`](https://github.com/rabbitmq//commit/0a0c894519c362fb947845b190e170d230d19344))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`c1e6af211`](https://github.com/rabbitmq//commit/c1e6af21119c256f9f48c5a9158ed57177e50b70))
-* Skip pgp verification for openssl archive in OCI images ([`cc77214a1`](https://github.com/rabbitmq//commit/cc77214a1f137a5b51aac124b75507e64d0d0c23))
-* Shard the clustering_management_SUITE by group ([`a5f30153b`](https://github.com/rabbitmq//commit/a5f30153b4c84d4882336dbe7eddc7845ef11f7f))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`2687d9650`](https://github.com/rabbitmq//commit/2687d96500453e1f46a0b7de3347929db60e0612))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`9b3128f15`](https://github.com/rabbitmq//commit/9b3128f15ed20b72d571c2a7e12f13cffdbb9c30))
-* Explain ([`2387022e8`](https://github.com/rabbitmq//commit/2387022e8c4dd5b163e8451f5702f1b8ee032a83))
-* Reduce flakiness in rabbitmq_queues_cli_integration_SUITE ([`a9d8816c6`](https://github.com/rabbitmq//commit/a9d8816c6a6e74c34ee3b1c2bd4ef5383924b13b))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`08beb82e9`](https://github.com/rabbitmq//commit/08beb82e9ab8923ded88ece2800cd80971e2bd05))
-* Bump out of date deps in bazel build ([`aa5bfd683`](https://github.com/rabbitmq//commit/aa5bfd68398d2ba41c945251c2e8b260c7a81096))
-* More man page massaging ([`fa63b03a9`](https://github.com/rabbitmq//commit/fa63b03a960517ff91ff7c7e8734395923fdeb14))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`fadd1a4d1`](https://github.com/rabbitmq//commit/fadd1a4d1509d146cc954ce5ae89094c299027f8))
-* Merge pull request #3117 from tropikhajma/master ([`9345bfec9`](https://github.com/rabbitmq//commit/9345bfec95781d42c4a8187ea30a5a09f0e925cb))
-* No longer fail fast across Erlang version matrix in Actions ([`962135148`](https://github.com/rabbitmq//commit/962135148750a819b0ca0403c399684181f214bc))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`3aa51f9de`](https://github.com/rabbitmq//commit/3aa51f9dedc3a6a0ac9b2be58ee187f72fe5c63a))
-* Update a rabbitmqctl(8) example ([`254c87048`](https://github.com/rabbitmq//commit/254c87048860087c0f77075477fc392a638169c2))
-* Merge pull request #3021 from rabbitmq/fix-double-registration-management-ipv4v6 ([`f223c47d0`](https://github.com/rabbitmq//commit/f223c47d0e9e7b37541e57fae6014d835628e200))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e1d09002`](https://github.com/rabbitmq//commit/5e1d09002ee4680b973eedf15f58aa1bde91582b))
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq//commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq//commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
 # Changes since RabbitMQ 3.8.17
 
@@ -968,6 +265,9 @@ Commits since `v3.8.18-beta.1`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-common/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-common/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-common/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-common/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-common/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-common/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1005,6 +305,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-server/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-server/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-server/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-server/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-server/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-server/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1042,6 +345,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1079,6 +385,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1116,6 +425,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1153,6 +465,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1190,6 +505,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1227,6 +545,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1264,6 +585,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1301,6 +625,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1338,6 +665,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-federation/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-federation/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-federation/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-federation/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-federation/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-federation/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1375,6 +705,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1412,6 +745,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1449,6 +785,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-management/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-management/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-management/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-management/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1486,6 +825,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1523,6 +865,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1560,6 +905,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1597,6 +945,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1634,6 +985,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1671,6 +1025,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1708,6 +1065,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1745,6 +1105,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1782,6 +1145,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1819,6 +1185,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1856,6 +1225,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-sharding/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1893,6 +1265,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-shovel/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1930,6 +1305,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -1967,6 +1345,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-stomp/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -2004,6 +1385,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-top/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-top/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-top/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-top/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-top/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-top/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -2041,6 +1425,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-tracing/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -2078,6 +1465,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -2115,6 +1505,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -2152,6 +1545,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -2189,6 +1585,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -2226,6 +1625,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -2263,6 +1665,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
@@ -2300,6 +1705,9 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq//commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
+* Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq//commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
+* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq//commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
 * Default all `rabbitmq_integration_suite` to flaky in bazel ([`28e117f21`](https://github.com/rabbitmq//commit/28e117f21ac1f24f51ee7024560a679027e44ccc))
 * Adjustments for the way @bazel-erlang shards tests ([`cf76e47f0`](https://github.com/rabbitmq//commit/cf76e47f0b6ea5ee762907a2f549aae05899092a))
 * Mark clustering_management_SUITE as flaky in bazel ([`cefef4c81`](https://github.com/rabbitmq//commit/cefef4c81dcfa2627b62945ad360f1ea39407394))
