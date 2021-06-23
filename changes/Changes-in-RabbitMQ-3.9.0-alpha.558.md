@@ -4,240 +4,351 @@
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-common/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-common/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-common/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-common/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-server`](https://github.com/rabbitmq/rabbitmq-server)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-server/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-server/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-server/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-server/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-amqp1.0`](https://github.com/rabbitmq/rabbitmq-amqp1.0)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-auth-backend-cache`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-auth-backend-http`](https://github.com/rabbitmq/rabbitmq-auth-backend-http)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-auth-backend-ldap`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-auth-backend-oauth2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-auth-mechanism-ssl`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-consistent-hash-exchange`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-event-exchange`](https://github.com/rabbitmq/rabbitmq-event-exchange)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-federation`](https://github.com/rabbitmq/rabbitmq-federation)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-federation/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-federation/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-federation/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-federation-management`](https://github.com/rabbitmq/rabbitmq-federation-management)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-jms-topic-exchange`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-management`](https://github.com/rabbitmq/rabbitmq-management)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-management/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-management-agent`](https://github.com/rabbitmq/rabbitmq-management-agent)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-mqtt`](https://github.com/rabbitmq/rabbitmq-mqtt)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-peer-discovery-aws`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-peer-discovery-common`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-peer-discovery-consul`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-peer-discovery-etcd`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-peer-discovery-k8s`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-prometheus`](https://github.com/rabbitmq/rabbitmq-prometheus)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-random-exchange`](https://github.com/rabbitmq/rabbitmq-random-exchange)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-recent-history-exchange`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-sharding`](https://github.com/rabbitmq/rabbitmq-sharding)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-sharding/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-shovel`](https://github.com/rabbitmq/rabbitmq-shovel)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-shovel/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-shovel-management`](https://github.com/rabbitmq/rabbitmq-shovel-management)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-stomp`](https://github.com/rabbitmq/rabbitmq-stomp)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-stomp/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-stream`](https://github.com/rabbitmq/rabbitmq-stream)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-stream/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-stream/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-stream/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-stream/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-stream-management`](https://github.com/rabbitmq/rabbitmq-stream-management)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
-
-## [`rabbitmq-stream-prometheus`](https://github.com/rabbitmq/rabbitmq-stream-prometheus)
-
-Commits since `v3.9.0-beta.1`:
-
-* Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-top/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-top/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-top/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-top/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-tracing`](https://github.com/rabbitmq/rabbitmq-tracing)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-tracing/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-trust-store`](https://github.com/rabbitmq/rabbitmq-trust-store)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-web-dispatch`](https://github.com/rabbitmq/rabbitmq-web-dispatch)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-web-mqtt`](https://github.com/rabbitmq/rabbitmq-web-mqtt)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-web-mqtt-examples`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-web-stomp`](https://github.com/rabbitmq/rabbitmq-web-stomp)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [`rabbitmq-web-stomp-examples`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 ## [``](https://github.com/rabbitmq/)
 
 Commits since `v3.9.0-beta.1`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq//commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq//commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq//commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq//commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 
 # Changes since RabbitMQ 3.8.10
@@ -246,6 +357,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-common/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-common/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-common/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-common/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-common/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-common/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -1017,6 +1131,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-server/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-server/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-server/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-server/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-server/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-server/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -1788,6 +1905,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -2559,6 +2679,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -3330,6 +3453,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -4101,6 +4227,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -4872,6 +5001,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -5643,6 +5775,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -6414,6 +6549,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -7185,6 +7323,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -7956,6 +8097,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-federation/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-federation/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-federation/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-federation/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-federation/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -8727,6 +8871,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -9498,6 +9645,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -10269,6 +10419,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-management/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-management/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-management/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -11040,6 +11193,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -11811,6 +11967,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -12582,6 +12741,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -13353,6 +13515,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -14124,6 +14289,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -14895,6 +15063,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -15666,6 +15837,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -16437,6 +16611,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -17208,6 +17385,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -17979,6 +18159,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -18750,6 +18933,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-sharding/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-sharding/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -19521,6 +19707,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-shovel/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-shovel/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -20292,6 +20481,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -21063,6 +21255,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-stomp/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-stomp/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -21834,6 +22029,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-stream/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-stream/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-stream/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-stream/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-stream/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-stream/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -22605,6 +22803,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -23372,781 +23573,13 @@ Commits since `v3.8.10`:
 * Fix typo ([`788354d99`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/788354d99f288726b852aa10976e76c3def53aef))
 * Add stream prometheus plugin ([`bf72683eb`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/bf72683eb2663e06e9de828330e7846f03bf5a3e))
 
-## [`rabbitmq-stream-prometheus`](https://github.com/rabbitmq/rabbitmq-stream-prometheus)
-
-Commits since `v3.8.10`:
-
-* Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
-* Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/99e085e2ec0082126d94151784ee2db27b016f67))
-* Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/57555f7da08424f5226e0fa862b381e355341a48))
-* Default all `rabbitmq_integration_suite` to flaky in bazel ([`03d1ecc08`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/03d1ecc08ea448d83bd2ca93fda692f65b5b26b3))
-* Adjustments for the way @bazel-erlang shards tests ([`223745ddd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/223745dddb4329096bd4de5b47227f7cc86b0753))
-* Mark clustering_management_SUITE as flaky in bazel ([`f7e0d4e2d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f7e0d4e2d0744ed4d5dd0569bc962873d2e20108))
-* Mark additional suites as flaky in bazel ([`3d15af9de`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3d15af9deb875eb8a6ebbcb6056896faef8de0ff))
-* Mark //deps/rabbitmq_mqtt:java_SUITE as flaky in bazel ([`716a73bc8`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/716a73bc8634a70336ff1aa4328f6c56d9da0df0))
-* Skip pgp verification for openssl archive in OCI images ([`629f60aa5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/629f60aa58601f76136d9de7f5e24b3d36245820))
-* Suggest --incompatible_strict_action_env in Bazel readme ([`33119c9b5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/33119c9b5e176ace0087e9f38323f86201263f70))
-* Correct //deps/rabbitmq_peer_discovery_etcd:system_SUITE setup ([`5ab5d96b9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5ab5d96b9744d8842330c36bd6ca8628e6987534))
-* Merge pull request #3122 from dentarg/federation-upstreams/escape_consumer-tag ([`51df93b45`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/51df93b45fb05f935456f09b88e7554e0b36317f))
-* Bring rabbit:logger_SUITE online in bazel and bump mismatched deps ([`2fdd2c265`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2fdd2c26535b5b5332ca5bf341362beccedc0336))
-* More man page massaging ([`55bed418f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/55bed418f88cd2f8db88aaee99fcebe088d72497))
-* Minor man page updates post rabbitmq/rabbitmq-website#1209 ([`a8465abfa`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a8465abfa22516a6b46c3eda6a01a2bf2444a636))
-* Merge pull request #3117 from tropikhajma/master ([`75aa4e7da`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/75aa4e7da3f442d24a8c6b1bdba46fdbc8aa1644))
-* No longer fail fast across Erlang version matrix in Actions ([`99408a4f5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/99408a4f512e2fe4278f39a9bdcaef010fd5aa7a))
-* Skip some tests that are not mixed version compatible ([`34ff7b890`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/34ff7b890daf0963b57a41b33faa448c1be4154d))
-* Mark additional suites as flaky ([`08911faee`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/08911faeed3caa9ea68d3b889ec65f0515a674cc))
-* Ignore dynamic_qq test that isn't mixed version compatible ([`73c55c34c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/73c55c34c681da54589e9d9f6f806d8f00d2c4f1))
-* Merge pull request #3107 from rabbitmq/queue-federation-mixed-bug ([`0ec7c7042`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0ec7c7042e3fd5eb32781fa36070c29927dd824e))
-* Mark quorum queue test as non-mixed-version compatible ([`f670d14ad`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f670d14adeb1cf15e4324cef3a7c2e3aa89adcdf))
-* Update a rabbitmqctl(8) example ([`0572156d7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0572156d74893ea0f362d8b187e4ba10eeea984e))
-* Remove dependency from rabbit_common ([`7e5163690`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7e5163690d27ead3f5f16da127c64609df8a0067))
-* Fetch rabbitmq-ct[-client]-helpers via git ([`5e55948cd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5e55948cdee414b6ab3d4bff10572a459293f7b7))
-* Fixup bazel compilation for rabbitmq_stream_common ([`a3bffb4d1`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a3bffb4d189d9e5195ba565f5bf332d22982d76f))
-* When policy changes, emit internal events for individual objects ([`159e71111`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/159e71111e44bd129dfb18bd8117e891035b68a3))
-* rabbit_policy: naming ([`58b33029b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/58b33029bc22edc1bfe3b0d7c5817314a6687246))
-* Drive-by change: speed up two tests in rabbit_mgmt_rabbitmqadmin_SUITE ([`2826225cd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2826225cdeab52892a0c744f264cae3d46762b2f))
-* Second attempt at upgrading JSX to 3.1 ([`300196ea4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/300196ea4e9143600c3cf2d6eb482d20deb68edb))
-* Stream common library ([`38f474688`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/38f474688fb2ee7038ab7340a992a8a5e0aaca2d))
-* Revert "Bump jsx to 3.1.0" ([`2da9d1c2d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2da9d1c2d6f3139c202069afabdc1c5c33aad1d4))
-* Bump observer_cli to 1.6.2 ([`e186f5118`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e186f511878f0eee9c3f6b92db47e56c81bdc7cb))
-* Bump jsx to 3.1.0 ([`179e1b8d3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/179e1b8d39a2ce2536d2a5eb41f3b1f24e51af53))
-* Revert "Merge pull request #3090 from johanrhodin/patch-1" ([`8c03f5197`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8c03f5197229de4ac16ce613b83bbe4590b02e52))
-* Categorize connection log messages ([`1cca0f1e4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1cca0f1e4c1969896ae0d748bbd6953c60a95a01))
-* Fix recovery when terms are accidentally empty ([`1e0ac8efc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1e0ac8efc9e2efdc0c2d7b1be53152dcac18133a))
-* Close client connections that don't follow authentication protocol ([`fcc8dbeab`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fcc8dbeab6be5f5e75803e9ced7b3f7944f02af4))
-* Remove correlation ID from commit_offset ([`dcd65572a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/dcd65572a02533ee58647ec5c23d7f9169d78b4f))
-* Depend on erlang-jose ref with fix for potatosalad/erlang-jose#113 ([`604fbfac3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/604fbfac3aad7e6c8f76eab444b4184e7f4209b6))
-* OAuth 2 system_SUITE: squash some erlc warnings ([`ab795c123`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ab795c1232fea281de9b8204238284f8c534e7bf))
-* Update rabbitmq.conf.example ([`ec23d34b4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ec23d34b489043084c1cce721ecbcfc99a1e0b90))
-* Add rabbitmq_auth_backend_oauth2 system_SUITE to bazel ([`37f574483`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/37f5744833333ebffd67f2f9c31733f9bea55246))
-* Update scripts/bazel/rabbitmq-run.sh to match the Makefile version ([`b16274b4a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b16274b4ab84d1606ee29fd0d68d2fb4c121f936))
-* Chunk selector option in offset reader ([`935f57b60`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/935f57b608f57d028cc81cde66e93d314d9a315d))
-* Don't run policy tests in parallel ([`437d8aa8c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/437d8aa8c5d9ba9e532a9f318b90591679b6804e))
-* Use --incompatible_strict_action_env in bazel ([`df34efe14`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/df34efe14745dc3bfb3d3922aa853e1bcdd70791))
-* Policy values take precedence over stream args ([`c04d21437`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c04d214375f7a7e11ab15f8f4860710576095376))
-* Remove redundant policy setting ([`f96792964`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f967929640e0b96b11c448122eb08bed33a1773e))
-* Apply policy in rabbit_queue_type ([`7407a5a10`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7407a5a100a2bdb13b739d8af41552c468cc75fc))
-* "handle_method(#'queue.delete'{},_)" can not process the case "{error,{exit, _, _}}" ([`8a0d797a3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8a0d797a3b2f53d3a20f08c774bdf528b66dddd4))
-* Handle last_stream_member more gently in CLI ([`49a70a0f9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/49a70a0f9f7ab674bd0c08caa46a6b9812995096))
-* Improve performance of federation ([`f17a97082`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f17a97082c7d98855cb33f87a766fd70ce2ea773))
-* Mark rabbitmq_amqp1_0 system_SUITE flaky in bazel ([`1ed7da198`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1ed7da1988c8d4580dd1054c4b1d52b76b8b3890))
-* Revert "Attempt to make rabbitmq_amqp1_0 tests less flaky" ([`453e1cb38`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/453e1cb386654136a61eda66f6263ac14a2670de))
-* Attempt to make rabbitmq_amqp1_0 tests less flaky ([`67e5b5490`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/67e5b54908d379eda07c6f194b865d789e01a901))
-* Remove randomized startup delays ([`0876746d5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0876746d5f94ad914e560d5ad0162741d88b3c29))
-* Allow `bazel run rabbitmq-diagnostics` ([`ad8c6f8f6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ad8c6f8f64a6f8f6f0ae9d624e522735ee9cfdb9))
-* Emit consumer creation events for all consumers ([`eb96ac9b6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/eb96ac9b6958e379656cb1f488e455ea37c9bdee))
-* Be more defensive when emitting consumer events for a queue with SAC ([`8f234dd8a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8f234dd8a8729c31c03dc0ce7849e6dc9f2d33c2))
-* Add missing link in Web-MQTT example ([`d94809710`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d948097106627309462f597bc0136de544061777))
-* Make Web-MQTT obtain/release a FD via file_handle_cache ([`e20c62486`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e20c62486b7ab6d49a7bd48b04f78aa7b2b72035))
-* mark rabbitmq_trust_store:system_SUITE as flaky for both groups ([`2a217f0e6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2a217f0e61f329862c1f03a37c160e1337149044))
-* Add dialyze for remaning tier-1 plugins ([`30f9a95b9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/30f9a95b9ffd167f4f7a93cdca89b0694d772ffa))
-* Extract publishing IDs from batch publishing ([`761af0a7a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/761af0a7a0705192d2667364ca1626b539541ca6))
-* Add dialyze for rabbitmq_amqp1_0 ([`e5d477dc6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e5d477dc66c1eee0249bb02f3ebf9a5df265e65b))
-* Add dialyze for amqp10_common ([`3899b316d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3899b316dab5e4f0bf765990a741c5bbfdd26861))
-* Add dialyze for amqp10_client ([`f6c3ccc42`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f6c3ccc42f98216907323a71e4c621b0a15a2de8))
-* Add dialyze for amqp_client ([`0ed5f325b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0ed5f325b470a9e8d834a07c90fbd2c26373d09f))
-* Fix properties binary construction ([`65c9dae53`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/65c9dae53f26003ffe33df1d8c98be1a6508619e))
-* dialyze rabbit ([`f9d114ad7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f9d114ad759431d3938bd8742bfc0b832dd2a54d))
-* Use dialyzer on rabbit_common ([`fe2e2cfe7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fe2e2cfe7885459948e614b7212ba268131f1a5c))
-* Handle cases where virtual host config file does not yet exist ([`6acee761e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6acee761e04fa2086240214e789a16f1a0786c4f))
-* make rabbit_stream_SUITE more reliable ([`f36751aa6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f36751aa6df22751ad7a9a4cc6d0d6551becc097))
-* Reference osiris as a github repo in bazel ([`cca9a4548`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cca9a45480eadceb4bd506e68e7dba535128d7e3))
-* Replace rabbitmq_stream test helper with common version ([`f25181500`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f2518150021b2c469d0aeaeb184ab92fa96aa356))
-* Render TLS info for stream connections in management UI ([`e471d802c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e471d802c89cef90c5945ee2e84eacf826b00a34))
-* Expose TLS info for stream connections (CLI, REST API) ([`2ab5cb22c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2ab5cb22ca43b510c88cdc3cb9c786cf5aeaff82))
-* {consistent_hash,recent_history}_exchange plugins: add retries to schema sync ([`7f0d9fa1e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7f0d9fa1e7a3dbac95eaba8c187c7ef747215b36))
-* Make it possible to `bazel run rabbitmq-plugins` ([`92173c151`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/92173c151436129e688828114d5827fed5413575))
-* Correct help text for rabbitmq-queue grow command ([`9bcd51c2a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9bcd51c2a5828e80c4d8c3e38ac1508c5d52740e))
-* Return TLS port in stream connection properties ([`5a6dbef37`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5a6dbef372e2ef940dbcf83714c91c49d00cf07b))
-* Add stream.advertised_tls_port setting ([`69ad6969e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/69ad6969e6f00e138504102486362890bf37c40d))
-* Mark //deps/rabbitmq_federation:queue_SUITE as flaky in bazel ([`1af7d7e6c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1af7d7e6c20449f288303bed759f6abe5ea7db83))
-* Allow plugin selection when running //:broker from bazel ([`95cad1b2a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/95cad1b2aafa682bf6fa85591c96937a59eb4adc))
-* Test multiple chunks ([`05bd6dd83`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/05bd6dd8380ce8cf7649054bd5464adf982e0d92))
-* Use a different PGP keyserver for OpenSSL PGP keys ([`c0b4fef31`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c0b4fef3108ccf8398f1646714baa3b21e51171c))
-* Add xref for remaining tier-1 plugins ([`a6f70b8dd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a6f70b8dda48d0481591ea2789eef5462127bcce))
-* Fix rabbitmq-components.mk path when publishing to hex pm ([`e02132ee0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e02132ee0f8a5d27e077ca242154e22ca08897d7))
-* Fix comment ([`b7a2e9a79`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b7a2e9a792f233b05871db974a597f40dbb1642c))
-* rebase fixes ([`4a9d8115f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4a9d8115f85f09520fb8d38a219b0c8cff47a754))
-* Clarify x-max-age options in management ui ([`4112cc6f7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4112cc6f77a0d5425b2ea4614faddc2b9290fff8))
-* Mark //deps/rabbitmq_prometheus:rabbit_prometheus_http_SUITE flaky ([`a3dbdecb8`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a3dbdecb8cfc4e72d58e1c6e160ad4abc4c7bdbc))
-* Use ssl option when initialising data reader ([`3fefa8e8d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3fefa8e8d43ea90bbee0548978dc75d08cd42c52))
-* Add stream TLS test ([`8f5415086`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8f541508676c78f22306d4f3e3b041616cc26eee))
-* TLS support for streams ([`b2a7884a4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b2a7884a450e6be4258d1f39cea2765eddd8a63d))
-* quorum_queue_SUITE restructure tests ([`1ea7bf551`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1ea7bf55198c40d315ca9eedf518e9db76b48c41))
-* Fix test_gc_consumers test ([`080b0771c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/080b0771cf86cfc8f953a2d63d5604c6a6ead1b9))
-* Add consumer offset_lag to rabbitmq-stream CLI command & Management ([`f8b4e1e29`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f8b4e1e29865709b5d34571fc936d4431f77f721))
-* quorum_queue_SUITE only configure dist proxy when needed ([`355b1cbe2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/355b1cbe214217c89027bab0d5368a480912148e))
-* Send advertised host and port in open ([`8f8e08a9a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8f8e08a9a95673aa3529d8f9aa1a2c73744fb525))
-* Perform xref checks on many tier-1 plugins ([`98e71c45d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/98e71c45d819819d4688351dba4232b6bd5d6379))
-* Update systemd dependency ([`3b9359a41`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3b9359a41ff059f6dd8e73d7cb88d988bf0a2974))
-* Make rabbit_prelaunch GC before returning ([`79d576f27`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/79d576f276fb644a770006f83dbc3249cd0b145c))
-* Declare support for elixir 1.12 ([`e540761a2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e540761a2cebf1c1183cd36c10173bdec7310d06))
-* Log heartbets at debug; remove newlines ([`6c38b42ad`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6c38b42ad699515597b15802697d8e192b14db5d))
-* Replace deprecated function calls in amqp10_client ([`3715616af`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3715616afbdeb9b67541c478634b8799832813bd))
-* Correct type spec for infer_extra_bcc/1 ([`cb694ef55`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cb694ef55abd70a9ac1e218dda498cee51a1d4a7))
-* Rename max-segment-size to stream-max-segment-size-bytes ([`c30e013d7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c30e013d7a3c84df996cf8e2fbc3e126aa3e217a))
-* Replace a few more leftover MPLv1.1 license headers ([`040f8cc91`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/040f8cc912f9871e5874dde72d7bff6bfcfb3d1c))
-* Mark //deps/rabbit:rabbit_stream_queue_SUITE-cluster_size_3 flaky ([`6e895d892`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6e895d892a611d447e9dcf75a44d88e24df11199))
-* Mark rabbitmq_trust_store:system_SUITE-http_provider_tests as flaky ([`df6524700`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/df6524700625d1b7e77e220a3419745786d963aa))
-* Remove unused function ([`aa9f01d4b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/aa9f01d4bfa20e88da2f2a3421044edaf154b17e))
-* Ignore xref warnings for two deprecated calls ([`a931a74b8`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a931a74b8436d287a49de672b032b243cfc2244d))
-* Set stream plugin default port to 5552 ([`c42930acb`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c42930acb0bf1fa80cdd6bb68dba98da3a2dc3ca))
-* Mark rabbitmq_shovel:dynamic_SUITE as flaky in bazel ([`11f1cf6db`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/11f1cf6dbe58d63b392293fce3dfdee94c7b7ffb))
-* Fix call to deprecated function ([`9053d96ca`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9053d96ca0ffc515f36a138c3d46d20530a3c6b3))
-* Make stream consumer arg parsing return error ([`ef52b9239`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ef52b92390e97ba471abb09ec47c6f73e8bfaaf0))
-* Add basic xref for deps/rabbit ([`667f5e0a2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/667f5e0a220a8fa7859e524faeebd2abbb529a12))
-* Fix stream protocol open origin ([`c15805b47`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c15805b472a4bee0f5b5928bd7ef632aa3d2608c))
-* Add subscription properties to stream protocol ([`7adac7a71`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7adac7a71b4cf17b2f5cd3c53fdf44e3b408dfe1))
-* Fix stream x-stream-offset regression ([`a96670b6c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a96670b6c6c6b79f78930d12460d12866d21f364))
-* Fix some logging statements in stream plugin ([`0b73c9337`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0b73c9337cb9293ae42b2dc234305cdec88450d1))
-* Handle connection closing when dispatching stream messages ([`d9b752398`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d9b7523987f989f2031cf54933dc9d90246d1fcb))
-* Shard the clustering_management_SUITE by group ([`0b5376092`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0b537609294bdc45d7134bb3ea0d249b18f6df9c))
-* Increase max parallelization on buildbuddy ([`54a5fa77b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/54a5fa77b9b874e1ae8d144236a43630473b4e13))
-* Make it possible for queues to have extra BCC targets specified as options ([`38c15d691`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/38c15d691db380a9872a6b993308c2a6c33bd006))
-* Trigger event on stream consumer cancellation ([`7145a1a2a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7145a1a2ad1a34faeb63e32cb9287ae53cdf610b))
-* Add stream consumer properties to list command ([`194198a45`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/194198a450412ff4c9d4eb6296b22e66c175b60b))
-* Fix stream test suite ([`67546a60c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/67546a60ca9b3ef3a57ec46919e7227e57715379))
-* Add stream subscription properties to metrics ([`77b99a2ef`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/77b99a2efd46f3151dd4f9cd8a883f0214be55ff))
-* Use ~0p to print map on one line ([`7a32a4483`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7a32a4483f28b70938c570b321d20283b692cdc1))
-* MQTT: use consistent Ra operation timeout values ([`a755dca8e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a755dca8e95a37a55e71bcd5570dff5b7aca9b95))
-* Add rabbit_stream_core_SUITE to bazel ([`5d06930b8`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5d06930b8d35de6551ff0e1587597f1b49a4798e))
-* Stream: tweak type and tidy up ([`90a8c1145`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/90a8c114507a5fe525fa7e2744170099cc9e55af))
-* Support properties in stream subscription ([`28f3de7f2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/28f3de7f2a62d09f4a4ff47ca399be73264e43cf))
-* Fix additional Erlang 24 compiler warnings ([`29ddca78a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/29ddca78aa5b3ace9b305a11926352aafc012285))
-* fix tests ([`79502ef66`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/79502ef6638707c9289650b5190cb50aed77f599))
-* rabbit_stream_core: remove duplicate clause ([`312690315`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/312690315d97a2d0d431ca8225a14f2a2d92bdce))
-* remove unused function ([`a5cc3b28e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a5cc3b28e4187ff9e04cc93c50bcd967191d90f5))
-* stream plugin: use core module in test suite ([`b21966cf8`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b21966cf86553fe055e74d8ddb92c01a0ec752e2))
-* Extract stream protocol framing and binary generation into a separate module. ([`a1ce34c1b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a1ce34c1b8fc9f212c91dbe0bb49bfc1e0cf8457))
-* Turn off warnings as errors for gun dependency in bazel ([`62eabccfc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/62eabccfc02ceb07992967d899022e04cd4fa9cd))
-* Fix for a compiler warning in Erlang 24 ([`4f3b06888`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4f3b0688867040e9840ed042e1979da098e9b5e8))
-* Add Erlang 24 testing to GitHub Actions ([`687a7474b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/687a7474be89a456d4de8c7c809333725a1da514))
-* Bump JUnit in stream-related Java test suite ([`e5101c2bf`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e5101c2bfdd5ecba34920d118ca4d854253ca614))
-* CQ: don't deliver right before acking in the index ([`3ef858746`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3ef858746ceba1e27167264351d8450f5fc780b4))
-* revert restart intensity of external stats process ([`37a4c270b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/37a4c270b19008f2e07a10c2927810f76e3d66a5))
-* Fix bats shell testing in RBE ([`e506e24a2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e506e24a2d2efc85a01a6d9bd7cc6ac7a44af449))
-* Run the "bats" tests for deps/rabbit in bazel ([`6d59d5d59`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6d59d5d597bff704678328f5e4552aad0e9e43ee))
-* drive-by bazel formatting ([`7d7e6eafe`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7d7e6eafec53ca58c511f5787e0bdaacda777e83))
-* Avoid a badmatch when advanced Cowboy options are set for HTTPS/TLS listener ([`4f9be8f9e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4f9be8f9ebf58a416b96a4b6ed917b0630de2d6c))
-* Make init callbacks of queue types return {ok, State} ([`75b11bea5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/75b11bea5b4c284696b4fe41796e3838579f4112))
-* Catch deliver errors in rabbit_queue_type ([`acddc0ea9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/acddc0ea9d4595cede41f2835b1ac0a41980a6e6))
-* Report stream coordinator unavailable as an amqp error ([`733f5fb36`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/733f5fb36752ab20481d789be8ebbf803b74d963))
-* Additional compiler flag normalization under bazel ([`f965cf8dd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f965cf8dde4c1a9df1a281799a12a1469411f38f))
-* Bump actions/checkout from 2 to 2.3.4 ([`cf871f377`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cf871f377c101c233af1f42d72ebfd2d5f86e99a))
-* Introduce amqqueue:set_options/2 ([`13a31a49f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/13a31a49f3ce68d450e171a8b6d95e6c0704ee32))
-* More rabbit_amqqueue:list_* functions ([`6d8a3ff7b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6d8a3ff7b0412713c0211a3150672d5790a80b5b))
-* Mention delivery ack timeout configurability ([`6cd4d62ce`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6cd4d62cefccaff8355cf373b2091ebd7a5ab0a1))
-* Bump consumer acknowledgement timeout default to 30 minutes ([`2793f5ee9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2793f5ee9be3828995a9f92863ee5d3d01725cac))
-* Normalize compiler opts for rabbit test_util.erl ([`39198413e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/39198413e3ce22e41b915306618953cac0402cad))
-* Futher bazel file refactoring and deduplication ([`e6df6615e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e6df6615e1872c068f03f340cc85e0b0a0fd5595))
-* Rename variable ([`5a5042521`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5a5042521d78644fc84be5e2f127c5479aa4fe62))
-* Bazel file refactoring ([`c13c2af61`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c13c2af6145cd4a0d13238e85f9a5680e470fb62))
-* Refactor rabbitmq_federation bazel ([`6edf06dcd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6edf06dcdd062c41dd42d16068638340bef092ab))
-* Refactor rabbitmq_event_exchange bazel ([`4cbea85b6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4cbea85b6014daa78c07916315081d479782fe00))
-* Refactor rabbitmq_consistent_hash_exchange bazel ([`a57f62eaf`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a57f62eafa767e208ebabffd48d00fc9bbee8697))
-* Refactor rabbitmq_auth_backend_oauth2 bazel ([`ec5954fe9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ec5954fe9cb9fd047ff51de6a19d5e7a4d04cbc4))
-* Set segment_entry_count per vhost and use a better default ([`d9344b2b5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d9344b2b580865b9cf556c0d785dd628e0610ec7))
-* Bazel file refactoring ([`d194341cb`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d194341cb813592566d50e468469f34f2129ebc1))
-* Refactor rabbitmq_auth_backend_cache BUILD.bazel ([`6e7755664`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6e7755664f3b4bf87286e8ae15560eea731f54e5))
-* Add rabbit_common to the deps in rabbitmq_integration_suite macro ([`418cffc9f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/418cffc9f3f1857b4401a7c7dbb630b0361eb4f2))
-* Fix and refactor amqp_client bazel tests ([`50adab56b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/50adab56ba04529c7c3857bd73b6c95f2ec5b830))
-* Bazel file refactoring for rabbit ([`13793e039`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/13793e039bb37e969db35fc1821cdb07b1342b4c))
-* Introduce vhost:is_tagged_with/2 ([`ef1afa44c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ef1afa44c4929152f67ca97d2f80613e739b32ef))
-* Add rabbitmq_web_stomp_examples to bazel ([`139915103`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/139915103080f557afd91be4559496cd818d64bf))
-* Add rabbitmq_web_stomp to bazel ([`f543a37c0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f543a37c041c7ddf3067b1d038e3afe52ea80d11))
-* Add rabbitmq_web_mqtt_examples to bazel ([`82c1000af`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/82c1000afb4cdb36dec418e92f2ff452c9ffa69e))
-* Add rabbitmq_web_mqtt to bazel ([`c3f491786`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c3f491786f53ff5cc3a409d2c6de99c9c7f06bde))
-* Add rabbitmq_web_dispatch tests to bazel ([`3ee3a6565`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3ee3a6565db12757041ccbbf6063482c4d37c34a))
-* Add rabbitmq_trust_store to bazel ([`3d6230432`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3d6230432a4dbcaea83e304d0dc49ba457353fce))
-* Add rabbitmq_tracing to bazel ([`59f0076b0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/59f0076b0bfb752abd543fcb52943b4555300a6f))
-* Add rabbitmq_top to bazel ([`6f6d57f9c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6f6d57f9c2fb81a4231e72bbefa5beea8de7e509))
-* Add rabbitmq_stream_prometheus to bazel ([`600de98fd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/600de98fd849ed271c4f01c8d9e847b592f7a6cd))
-* Fix stream prometheus test suite ([`bb1d3c60e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/bb1d3c60ea784d0aea317bc9226fad5a7ee66867))
-* Exclude test suite metrics in stream prometheus test suite ([`f8f8b4b06`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f8f8b4b0694320546052f2c95d269214db6cf568))
-* Add rabbitmq_stream_management to bazel ([`bd97a28fb`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/bd97a28fb9a95021108150d84507c76581fc06de))
-* Add rabbitmq_stream to bazel ([`a9159834e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a9159834e7db39fffa3c9a1a918a104ff4588707))
-* Refactor rabbitmq_stomp bazel build file ([`4c4b156da`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4c4b156dafaf60928ab01d0d0dd9633029c1b213))
-* Add rabbitmq_shovel_management to bazel ([`de362a506`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/de362a5063e09faa8947078e6a39e48a97d463cd))
-* Use only allowed characters for aws ecs cluster names ([`7d28b1c01`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7d28b1c019fc681d927d4ed827e848714e3ac43a))
-* Use non-conflicting aws resource names in integration suite ([`73e3196e1`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/73e3196e1f32f32fca1d75da96acc2bc6aa07e59))
-* Also tag the OCI image with the git sha ([`5729dec49`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5729dec49b189a4e6b801803863d372741c3cb4a))
-* Escape username before displaying it ([`5d15ffc5e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5d15ffc5ebfd9818fae488fc05d1f120ab02703c))
-* Fixup rabbitmq_shovel + bazel ([`2f3f3c126`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2f3f3c1266912a9e26d0c33dfabef9d101e121bd))
-* Add rabbitmq_shovel to bazel ([`64eb6bab6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/64eb6bab6b55f2c1e390c25a3e28cf75f91cc528))
-* Add rabbitmq_sharding to bazel ([`266c3a8b7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/266c3a8b746d70ff7d4c0b99862346b73bfa6fb6))
-* Add rabbitmq_recent_history_exchange to bazel ([`f4941c0f3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f4941c0f37c9ff8e3b770d4cc2193c0df0eb07f2))
-* Add rabbitmq_random_exchange to bazel ([`7ac4a1e35`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7ac4a1e355fab907fd1d85360318ae5612b756da))
-* buildifier formatting ([`b39cd342f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b39cd342f20f43377bccbdf683dff586e9691efe))
-* Add rabbitmq_prometheus to bazel ([`d61aa6903`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d61aa69039457b0c1aa4641150ea33aee3fa0818))
-* Add rabbitmq_peer_discovery_aws to bazel ([`999bed402`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/999bed402c8c6011898ccf6de7ba90c64ac59f87))
-* Give a unique name to the job in the aws specific workflow ([`03ba20535`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/03ba205353a6e29498717be4663198e3326ce509))
-* Add a github actions workflow for aws peer discovery ([`b51ff01db`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b51ff01db89c96cede1361d3151cfd7505ea6b12))
-* Use Amazon ECS to test rabbitmq_peer_discovery_aws ([`60ba1fffc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/60ba1fffcd7911585d8cc5a9625702bf94da1e31))
-* Test autoscaled ec2 instance clustering via make/shell ([`aefa431b0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/aefa431b08cf1f7c292d732ec8c62644acc7d276))
-* Test tagged ec2 instance clustering via make/shell ([`22c4d358e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/22c4d358eb93f86d2ae39f5715a50df10e6362a8))
-* link to the connection to avoid stuck unacked messages when using get messages ([`272eb6796`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/272eb6796300b1d9db871f9b75fec7fc0ae750f2))
-* Remove the integration_SUITE from peer discovery aws ([`441550c58`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/441550c58b256536e89ce41876a1c739fc097e92))
-* erts 11.1 ships with Erlang/OTP 23.2 ([`715b417ac`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/715b417aceca1b775592399534f9cf43eac6624a))
-* Support relative time based offset specs ([`464bf69cc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/464bf69cc410aa2b1046fbd3200e032ba717eee9))
-* Only register the first web-dispatch listener ([`9eaea139e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9eaea139e3be9703a1a8a600c6c902c0f304c5f9))
-* Propagate advertised host and port to client ([`787b46e3a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/787b46e3a1ac1517969d9a8b4d0fd26b442c7216))
-* Mark the rabbitmq_cli suite flaky in bazel ([`c5eb1ab72`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c5eb1ab7258b4a47376a56efadf3b32bb58b3229))
-* Update status command module name, references #3014 ([`09cae9252`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/09cae9252fd664f6e885ff23ec81ba61196a5a7a))
-* Make it possible to update virtual host tags ([`a5373d71d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a5373d71d6ac5b72160e949b896c3be4d5d55597))
-* Introduce functions that update virtual host metadata ([`6539ad7fb`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6539ad7fb1ddcb53a1f44270e9b65d1b362c1f47))
-* Disallow removal of the last stream member ([`bcac37d44`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/bcac37d4428c3a513a2bde2949b6b0d58fd20ab4))
-* Move stream_status command to streams ([`2998234f4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2998234f4851407fd7e2aaad6826737870dfea1f))
-* Remove "requeue false" ([`c6902ac49`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c6902ac49f79dcf949d33d61601fe99494812d12))
-* More accurate ack mode description in the UI ([`95ef9fb69`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/95ef9fb69398e5c928836d8e652db6b53f78d817))
-* Convert policy event keys to atoms ([`fc7501c30`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fc7501c3091c08b2f5cd8df8dae5d93ef0331799))
-* Reduce log output ([`62df3b7eb`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/62df3b7ebcdaf9712f9705d222d89d91b5bb1f4d))
-* Emit an internal event about policy change last ([`57a410653`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/57a4106531f6615c84f40766fa96979cae783245))
-* Use stream leader to query offset ([`e3c4c9a47`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e3c4c9a4713b7b1906d13eb697060642bf9b706f))
-* streams: improve stream_status command ([`37275c411`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/37275c41154567a6ae401db1d61a3fd353b0b71a))
-* Move messages from stream queues on the UI ([`de8dd5fb6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/de8dd5fb69b1f03f5011143a11edd5c1308c0363))
-* Make tracking status more generic ([`4b71c3492`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4b71c349273b5bab6c413c8511fce062f68a5598))
-* Report offset and offset type in tracking status ([`d963e036d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d963e036de8f16dd93c0b2fe0e8a68082e607d02))
-* Streams: safer replica addition ([`a827275a4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a827275a4325b1de6dbb02d5e76ad3b761d2fc41))
-* Adapt stream code to osiris tracking types introduction ([`e4307b618`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e4307b6180781c51ec4f951a37bea14424ef4026))
-* Use = separator for stream offset STOMP ([`f5341878b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f5341878bc713ff81a33aa0c7e0dc60f80926ee3))
-* Support streams in STOMP plugin ([`065b92114`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/065b92114dce48acd41dbfb4f5bbeba1bf322951))
-* Tag docker image with branch name ([`56f3efab7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/56f3efab713214609e24e2b61f8352ca6b1450ac))
-* Revert "Increase ra:members/1 timeout to 60s" ([`76e060474`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/76e060474b3f15281413658b0809f23a228b3118))
-* Merge pull request #2973 from luos/mirror-sync-reduce-memory-use ([`d62ebea69`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d62ebea692d51af892327d30a95f06774fb18448))
-* Set a default for consumer_timeout ([`55176066c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/55176066cfcf465aa103e67e610ce18149a48d6d))
-* Merge pull request #2973 from luos/mirror-sync-reduce-memory-use ([`19a2678c2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/19a2678c2bd3fd2e6e0282b1230deea845705cb4))
-* Change consistent to a dirty read ([`d20336467`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d2033646780185a9bb4015c34f1c12c2b08d2e73))
-* Increase ra:members/1 timeout to 60s ([`510230302`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/510230302e0adf657b3f6f7c849962ae9796ca2a))
-* Capture and log crashes on the stream coordinator machine ([`eabdd8cdc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/eabdd8cdc1ad27e23c00b1826146d4a4c4f60304))
-* Set a default for consumer_timeout ([`2ab05b8ff`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2ab05b8ff583694ae708b1f4f2e2826f89c476b6))
-* Ignore drained nodes when rebalancing ([`1c13bb00f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1c13bb00f1be450c678cadebba8dd4d76cb1386f))
-* Block stream publishing on disk alarm ([`39f8be929`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/39f8be929d0be0c7dd7c9301cd8138bc21c62d25))
-* Allow #amqp_error{} responses in channel interceptors ([`d78e14ad3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d78e14ad3bbbc079f231a6812dd63e87195b0d8d))
-* Allow for more ASN.1 string (sub)types ([`60a9a8994`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/60a9a899401a4c2522b0a1395996d64ba2949bb2))
-* Decode other name using 'OTP-PUB-KEY':decode/2 ([`73eb9b56e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/73eb9b56ecf872d3dd8cbffbbc339776df7678ba))
-* SAN of type otherName: strip two leading characters ([`e15f2b46f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e15f2b46f36829d85de95bdf28f5a59c78c4fcf4))
-* Add rabbitmq_peer_discovery_k8s tests to bazel ([`a17dde45b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a17dde45bc309509046615a30f371fd775f66c06))
-* Add rabbitmq_peer_discovery_etcd tests to bazel ([`fa83d4227`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fa83d422727cb94688294b2945dcc87a63d4e064))
-* Drop some Erlang 21-specific code ([`1d794a5f9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1d794a5f95a9893168aa41418a901d9ffec6bfb0))
-* Pass Dialyzer ([`158750173`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/15875017337efb7affa862034c3389bd5b3aa6b2))
-* rabbit_common: pass Dialyzer ([`81f3005b9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/81f3005b95b5c85db19fcca853db15c92047bbc1))
-* rabbit_env: Fix Bourne shell concatenated literal parsing ([`6936f2d8a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6936f2d8a981b86cb1dae14852134b5ce7137d03))
-* Add rabbitmq_peer_discovery_common tests to bazel ([`3ba2622dd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3ba2622ddabcb6371801f01b956d7ef37441013a))
-* Remove a leftover comment ([`d518475f6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d518475f6e6541771ae09344c07f16ff1d055bde))
-* Test rabbitmq_mqtt with bazel ([`36321ee12`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/36321ee126bd4d53db54932fd3132e8a2c95edd0))
-* x.509 certificate auth mechanism: support (some) SANS of type otherName ([`21a6b1ba0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/21a6b1ba05bbe80d0c29b5a40965a159e6607f78))
-* Update README.md ([`49a369442`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/49a3694427a455e2d798f8f3ac774ac32c67ca25))
-* Squash a warning that breaks CI compilation ([`f948c73d5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f948c73d576bf4b059a59a49f7846bab65fec874))
-* Remove stream plugin instructions ([`5d218b85c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5d218b85cf9eda0a5b0b6458ec34643993b89af9))
-* Cosmetics ([`bb8464d42`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/bb8464d425f1f3f52532155b176461ea82fd26ae))
-* Correct parse tags provided as a list ([`d147a08ae`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d147a08aee2a3ddf2da266bd951aed8716b24b13))
-* Set correct field for extra scope and improve doc ([`05cb5f8fa`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/05cb5f8fa686834d6a6fde3afcc8756e5493ba6f))
-* rabbit_fifo: fix failing tests ([`ac6b4ddc3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ac6b4ddc3afba282b690cb52e91e7780f75691db))
-* Mark feature_flags_SUITE case flaky in bazel ([`33e95a03b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/33e95a03b3f96cf029987ee81a389ce3bfcae074))
-* buildifier ([`50e4e17c9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/50e4e17c9339b9ae62283994a45fe4d282694265))
-* Refactor and dedupe .bazel file content ([`072a1c046`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/072a1c04628a8290777a2b304dc9c70dc61cb016))
-* Make a smaller subset of the rabbit feature_flags_SUITE "exclusive" ([`964126152`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9641261524af2c2264944e3096e2b5b442ce7db5))
-* Mark rabbit_stream_queue_SUITE-cluster_size_3_1 as flaky ([`273622bea`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/273622bea93a135d5d6d165fa7e54de01e44e4e7))
-* Add rabbitmq_management_agent suites to bazel ([`b0beaf1b6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b0beaf1b6eda8cffd4698a75d76923473b676d93))
-* Add rabbitmq_management tests to bazel ([`ef250e3c1`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ef250e3c1c227a426624ca952ef77f85e1382f79))
-* QQ: ensure that messages are delivered in order ([`b35c29d7b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b35c29d7b2703389dcc9130690f0bf98d1f3b217))
-* amqp_network_connection:handshake/3: handle socket send failures ([`5d009304f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5d009304fd23eb409807ce5a19641fb0df53f6e4))
-* Try to use less disk for some tests in GitHub Actions ([`ff1bd0074`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ff1bd0074d7a4182ae2d093cf5ec9d0e89cc2ada))
-* Bump Bazel RBE docker image ([`7eb1bdf38`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7eb1bdf38a3d0c2168885026a72b4ebf0ba41aec))
-* Add missing groups in rabbit_stream_queue_SUITE ([`ba017d743`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ba017d743a5f2a0e5ca2fb2b2a17a5a1bbf3f87b))
-* Add rabbitmq_stomp to bazel ([`e4aceb53a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e4aceb53a0b8f5420edea76189f8bb5b810ecb35))
-* Add rabbitmq_jms_topic_exchange to bazel ([`011a90780`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/011a907805ad598d6932e0047077af6e66c6619d))
-* Clean up comments ([`87f119417`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/87f11941723ad94205ed650c2ffdfe2ccaa55103))
-* shard the dynamic_ha_SUITE by testcase to pinpoint flakes ([`b859246a9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b859246a9a4ef2eb62ad3d8940907a7030fc81b7))
-* Attempt to make exclusive tagged test run more efficient ([`25046a23b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/25046a23b813f82ad5e4b1f1de8db6a0d69d5860))
-* Add rabbitmq_federation_management to bazel ([`f66f60bc3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f66f60bc38fdf7d16b5f31c65e73adfb60c2c52f))
-* rabbit_fifo: add smallest raft index to overview ([`c97545719`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c975457199f80ad9ef2291756a075927b770f473))
-* Catch exception when remote node is up but rabbit app is stopped ([`2f1f7c528`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2f1f7c5288d6c4ba9dccafbd769ecad3981bf79a))
-* Hide consumer capacity for stream queues ([`1c696a3b9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1c696a3b9e67dbcd96dd4c0c0911384c3373eb36))
-* Report number of consumers for stream queues ([`7427efde6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7427efde60a413cf52c9dbbbed3db541061d0458))
-* Report number of readers for stream queues ([`d325daf05`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d325daf052d40f2b8976e421df9ad18fd75f72a9))
-* Hide message body stats for stream queues ([`6ae0dfcb7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6ae0dfcb70bea4af4c2e11c7176670bd98df4a01))
-* Report stream writer memory on queue stats ([`b5f38b0f0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b5f38b0f0fd402571b5c781ddd848dd37fc1d1f4))
-* Adjust stream status format ([`4ff23ba69`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4ff23ba6998cd6a5e29e6cee5ea9622979f93833))
-* CLI command to for stream details ([`310a48322`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/310a483221604811781205d42f8c96bd846add31))
-* Make streams compatible with osiris API changes ([`9bd02b351`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9bd02b351014492844b38e2691dbabb57f1863b1))
-* Shard rabbitmq_federation:queue_SUITE by group ([`afbedd654`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/afbedd654e1c469c36d792f4cd47ac46425840e0))
-* Makefile: Don't copy `rabbit/ebin` when running "make install" on Windows ([`63689dd65`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/63689dd65887648dfcdc0032d6d995f024ad9ffa))
-* Makefile: Use `core_native_path` on filenames passed to Erlang ([`cc433b72c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cc433b72cb88d753ec6e472d418e05eab4c0a15b))
-* Use {MIX,HEX}_HOME variables to prepare offline cache ([`6b337b49c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6b337b49c7f7c500e128cce60d8086a1c972c491))
-* Logging: Fix Cuttlefish schema mappings ([`f49bb000d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f49bb000d19ac30b3ef42d0e20d7d360fd3c29fd))
-* rabbit_env: Fix arguments to the ?LOG_DEBUG format string ([`3d1db4b67`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3d1db4b676642166b60091c7069c98158aafcfc9))
-* binary_to_atom/1 is not available in Erlang 22.3 ([`3eee69abf`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3eee69abf4582991c227a771ef59f98255de8dda))
-* Add rabbitmq_federation to bazel ([`078c897d2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/078c897d2a6547b4026f3044e722e9d1b7cb8092))
-* Stream coord: increase sleep on certain failures ([`ad7c0ef50`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ad7c0ef502a3854ec79f10228cd776a4d2ab13fe))
-* Force a faster coordinator tick to flush data quicker ([`bfdc1a46d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/bfdc1a46dac478e3f28e8b10ead4b66284fbe0df))
-* Adjust timeouts for feature flags suite ([`1cb2a0f40`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1cb2a0f40368ae1bde8c28089adb5f8697be99ea))
-* Mark portions of the peer_discovery_classic_config_SUITE flaky ([`4078ce17f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4078ce17f3c32beabd0db3a99072d1d018212478))
-* Be more selective when marking the feature_flags_SUITE exclusive ([`0dffb0356`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0dffb0356bfaa1ccbcb98fc693ebf693883f9f0e))
-* Use pinned container images for bazel build ([`01ae46cbc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/01ae46cbc8aa5d9b5427662be7eaeddb246f7867))
-* Allow quorum queue names to exceed atom max chars ([`432edb11f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/432edb11fc8969e9ec7481e2dc44764e1b536b85))
-* Mark quorum_queue_SUITE-clustered-cluster_size_2 as flaky ([`85f9e5f99`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/85f9e5f994b32bd50543cf2eba72256ae2a878af))
-* Fix the lack of systemd in certain bazel tests ([`738c8c32e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/738c8c32eeecc7c9ad3a782f3bcbb83a8733384f))
-* Add more VM memory monitor tests, pass Dialyzer ([`7f98bc3d1`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7f98bc3d1c1baef45a6919af526b48482d8a4111))
-* Update vm_memory_high_watermark/0 type ([`19b104a22`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/19b104a22fc089a00617d171b432a372aeacd7dc))
-* High VM watermark: support {relative, N} values set via advanced.config ([`30cbbba16`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/30cbbba167a0e55500cb9a6222d58e981abdcc23))
-* Cosmetics ([`9ac71aff6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9ac71aff660d4382d9cc3153e1636c47fd551de3))
-* Handle {absolute, N} free disk space limit values ([`350bbed4f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/350bbed4fb4dfece676f7450a7834a330fc97c56))
-* CLI: format infinity high VM memory watermark in status ([`7aa0fd621`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7aa0fd6215aa0211bfe36fcb3de786f11550a7fb))
-* CLI: handle {:relative, val} cases when formatting memory watermark ([`8566524d3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8566524d3c48352144ee3c3395567cc17f45c5fd))
-* Normalize amqp10_client bazel build file ([`02ef37210`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/02ef37210fd2b7238b613a683680064b9ec91158))
-* Turn down parallel buildbuddy jobs ([`e6748dfbe`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e6748dfbe22735635c1d64a1ad1edf72da991cf7))
-* Fixup previous commit ([`80e98a431`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/80e98a431f2a61bdd3af2746700a8132cfeec156))
-* Add rabbitmq_event_exchange to bazel ([`c131a0350`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c131a0350351171dedbd0e0f1026b34421ff90d4))
-* Fix rabbit -> systemd dependency in bazel ([`16e96f601`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/16e96f6010e88d1791084e2a6a346a708864b90f))
-* Handle "undefined" PID when writing osiris tracking ([`c70de74c5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c70de74c5e63ba18c6dac3a14be5a20a34207cf1))
-* Handle closed osiris reader when dispatching chunk ([`88154a72d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/88154a72d0501a5ab06bbf7450e5a81bb682a65e))
-* Add rabbitmq_peer_discovery_common to bazel ([`bb2f7b6ec`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/bb2f7b6ecabec940c0cfb3b291572457810ef000))
-* Mark feature_flags_SUITE-clustering as flaky in bazel ([`088f49b06`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/088f49b06e07c91d4d11fb37f247a853c55d5159))
-* Doc: Fix all errors reported by edoc ([`127295227`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/127295227c622b31feab4dbb2f07c705b5be041f))
-* Systemd: Use erlang-systemd to notify systemd of service status ([`4992b0cc9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4992b0cc9fd8af31b5c52fedde2c389d0ff1b68f))
-* Correctly provide log arguments here ([`e2893f44d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e2893f44db081ce378d134e012536293c7c5589d))
-* Update a couple of AWS-related license headers ([`ee6b9e4d1`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ee6b9e4d1018c8b2c3aef7a4e9edd4f500f73839))
-* Add rabbitmq_consistent_hash_exchange to bazel ([`3ecb291d7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3ecb291d7586e012d4c6e0e99ab9f8738f99cb1a))
-* fix a typo in a config name ([`8dfd6ea87`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8dfd6ea87c35598e1fa15aec16f35fb0e7f85388))
-* Handle creation of stream with different parameters ([`23aee072e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/23aee072eb046d53b00d3d5ff6b5804f24a194f8))
-* Test sharding and flaky annotations ([`3644ed58e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3644ed58eeeed67c770d8c7c2f156f369d3bdbac))
-* Adopt change of suite_name -> name in ct_suite from @bazel-erlang ([`78bb20f0a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/78bb20f0aa99635790141f96a8227b9befc97331))
-* Resolve a rebase artifact ([`c4d1a914e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c4d1a914e515a104840c42939c8ac11a77580f09))
-* address review feedback ([`0b3d10f77`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0b3d10f771347b3c50507617a554b60e6527df21))
-* address review feedback ([`0afa9ebbe`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0afa9ebbe809c2a925471cd0a775562814a08bde))
-* address review feedback ([`6a515871c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6a515871c173a5db4e73c54b053caa6489a32bcd))
-* address review feedback ([`5fe7abad8`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5fe7abad88e3844842d4a9ee6f67e3c733438f78))
-* introduce the IMDS abbreviation ([`108e09ecd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/108e09ecdbc45cb58f0edec3a7ca54ecc279c6b8))
-* added section on IMDS version to the readme ([`249fc9a46`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/249fc9a465105f6995442763b0af7b68dd3e0070))
-* address review feedback ([`28f41b195`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/28f41b195831f602cd51244ce0f7775bb1fc3e77))
-* address review feedback ([`9634f8205`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9634f8205aad2a702ccb1d375f588812c1f580fd))
-* address review feedback ([`ff7896120`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ff78961206c416caaf934ae862c4a93bf113f1a6))
-* address review feedback ([`01abc4751`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/01abc4751e8a54a92eb98fe49880380eb8514c4b))
-* update doc on `aws.prefer_imdsv2` flag ([`b4d73f088`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b4d73f08891b23d8a62f57264defd74fc6535bb6))
-* update parse 4xx responses from instance metadata service ([`dd051ca8f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/dd051ca8fb4ffe9adb63f9abea3cc030c58e0c19))
-* Support rabbit_peer_discovery_aws to work with instance metadata service v2 (IMDSv2). ([`3aeeed5f5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3aeeed5f577f450a2d2c5895c4e1bc49bfef5871))
-* Use a more typical unit test suite name here ([`0a416929d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0a416929d3ac643a4f1f9a5ab21cdfa9d21c4022))
-* Remove an unused function ([`4aa8995f3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4aa8995f3be19feb0da18640f4f1075e35c5705b))
-* Add rabbitmq_aws tests to bazel ([`4104882f2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4104882f2dcf8415daee90f04ceea9e184ff0f39))
-* Adjust rabbitmq_amqp1_0 dotnet tests to run in bazel rbe ([`b581c4e63`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b581c4e6391111c6a806b85314be82c556e73405))
-* Update build status badge in README ([`833222291`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/83322229154a85f6a05355c61543b97f3378db11))
-* Naming ([`483366970`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/48336697040a9eaca6883d18e3888bf6b6c46004))
-* A typo ([`143a435c0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/143a435c034d32a4fab4fed33f949e4c28cd7280))
-* AMQP 1.0 binary parser: treat arrays with extra or missing input as fatal errors ([`3e91cc356`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3e91cc3562403d1466e683f84f55ac8caf3a593c))
-* Bump timeouts for peer discovery suite ([`57cc5bfb3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/57cc5bfb3c44a65aef25f2d23d4bb9bda487c712))
-* Increase rabbit_stream_queue_SUITE timetrap ([`9021e9552`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9021e95520a20a261b9f6bc0aead75287ba5d687))
-* Fix bazel rbe for amqp10_client system_SUITE ([`cfd7a3ed3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cfd7a3ed34a0bdd79e112c62733ea3c17d2a73f7))
-* Increase timeout for bazel exclusive tests ([`be7d9d5a8`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/be7d9d5a89723e5a918dd105b34eeb0a8d0bf94f))
-* 2nd attempt "Run "exclusive" bazel tests in GitHub Actions" ([`ecb0ad5bc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ecb0ad5bce96eb26af0cbbdf4a7b956b40359bb8))
-* Run "exclusive" bazel tests in GitHub Actions ([`256104f13`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/256104f1321f2e4cd9d741792e9f9adc76385fa4))
-* Add deps/rabbitmq_auth_mechanism_ssl to bazel build ([`763d6c963`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/763d6c9638df15f1833415ecf5f095fc363862aa))
-* Add new configuration variable to BUILD.bazel ([`c33debc7a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c33debc7aaafb5dd885b1ef08f484ffc38094982))
-* Add queue_index_segment_entry_count configuration ([`5213c327b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5213c327b49b6f61b375d0ae0cf7dd1abfe851c0))
-* unit_log_management_SUITE: Use $RABBITMQ_LOGS to configure logging ([`b3b4b89bc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b3b4b89bc2c770478f20983bb745ce3593f83f16))
-* Bump erlef/setup-beam from v1 to v1.7 ([`7a939175e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7a939175e66df8d72ce6ed60a4622a0d3bedc188))
-* Bump (c) year in README.md ([`c1c504efd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c1c504efdc6d1ddda1227828a08020d7f98b4c95))
-* Maintain dependencies for GitHub Actions ([`ec0c1bd43`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ec0c1bd4302980f121ae7eb561ae51c7edbb0376))
-* Build & push container image on every commit ([`0adcc2015`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0adcc201532bf8c1eebc68da7a667851a2cb24c5))
-* Attempt to avoid incomplete build results in buildbuddy ([`1b1d519f1`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1b1d519f13bd50361e6ce9367f3ede173f02b4dc))
-* Logging: Add journald support ([`846b9d9d9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/846b9d9d9a6ad462f975b71067c52d791d9a4fa8))
-* Add the rabbitmq_auth_backend_oauth2 suite ([`bf314a77c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/bf314a77ce6a941aae4251f247d0a33bd5f81e4d))
-* Mark the eager_sync_SUITE/eager_sync test case as flaky ([`3cc571cf2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3cc571cf262169c56193bf0d39d5b2b2eaf42226))
-* Shard the eager_sync_SUITE by case ([`e88f6f8aa`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e88f6f8aa0dea93fd01d7b2191dfe6b9d258ce77))
-* Logging: Allow to set timezone in rfc3339- and format-string-based time formats ([`be5b6176c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/be5b6176c3ec934a3a1fc764027c11644c43d8c8))
-* Test that proxy dest address is picked up in all plugins ([`271beebe5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/271beebe5260f85c23fdc9703ee8393a0bea7397))
-* Update proxy protocol test cases ([`eecb32591`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/eecb3259104dc901062ad1c861e88891e60e83eb))
-* get destination address from PROXY protocol ([`3401393f2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3401393f23df211a7fe98f45daf6f1dd9ace36d8))
-* Increase test timeout until we have more workers ([`d290b354c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d290b354c855a4ba83e09d74370a8812964de0ed))
-* Adopt enhancements from @bazel-erlang ([`ba4078845`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ba4078845c2e08da9fd58a5545da44cd8a26b9f1))
-* Make buildbuddy builds public ([`6037406b4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6037406b46036f9f0c5826f21109b61c013cf14c))
-* Update rabbit PROJECT_ENV bazel equivalent ([`0c01c82f3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0c01c82f320165a87a4d9d9abc5e05c6a0f1a705))
-* config_schema_SUITE: Stop testing log configuration ([`3fd440244`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3fd44024469da16a580fecd02b05091c507a5be1))
-* Handle 4 reserved bytes in osiris chunk ([`5eb6f561d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5eb6f561dbf6581ae6dcdee5321d7dfe804522bf))
-* Logging: Add configuration variables to set various formats ([`fe410938f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fe410938fcc31c6150a8bcb4e0ca47e04645173f))
-* Remove extra spaces in the RABBITMQ_PLUGINS_DIR during tests ([`f06295140`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f06295140b7af665f258981d2244ab1fbeb3bce5))
-* type fix in stream coordinator ([`4fcda40d6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4fcda40d622ea008bcd8fee266020533ec26b090))
-* Fix self-referencing recursive make variable ([`759deff14`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/759deff1483ae6ca7948803683455e948e157d6a))
-* Remove unused GitHub Actions workflow files ([`518b6a33c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/518b6a33c1f9d116c2321dd2bc91c276fd59443f))
-* erlang.mk: Update to add support for Rebar lock file version 1.2.0 ([`829d14e1a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/829d14e1a1c4073cba406a602afdb6a2b870c81e))
-* Use master branches of the rabbitmq-ct*-helpers ([`2ef283755`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2ef283755bf84bfd2f36bd2bcbe8abc9e9f3533f))
-* Add a partial Bazel build (#2938) ([`18e663cb7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/18e663cb7b10f0d95b0664ca0ede2776e03da1be))
-* Add rabbitmq_aws tests to bazel ([`20fc9d12f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/20fc9d12fe2ec95ab2f9743dee9638cd5e409e3e))
-* Adjust rabbitmq_amqp1_0 dotnet tests to run in bazel rbe ([`7a7cf7422`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7a7cf742294895b469bb0e07388d82696e64a3fc))
-* Update build status badge in README ([`3c7e0be08`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3c7e0be08093c68e00a7e13e168816d4d61170aa))
-* address review feedback ([`51666bd3a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/51666bd3a56c51a4a0a4d52ce109fc08f777b6c2))
-* address review feedback ([`d91ee1c4c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d91ee1c4cb58831431a9676dd0ad4715da4a9359))
-* address review feedback ([`e8a62b35b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e8a62b35b1570cebda7fdb13dfe30658e891e56a))
-* address review feedback ([`8ac4ac7c6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8ac4ac7c6b4c13b2854d33b5f209951e9a4d2d23))
-* introduce the IMDS abbreviation ([`9de95c9b6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9de95c9b636b63ae5f11088397e24557bdf7d2cd))
-* added section on IMDS version to the readme ([`14e06f91e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/14e06f91e806c74c933d754a84c77e91bf240106))
-* address review feedback ([`1ae148734`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1ae148734a885c5609450b0d36acab1f1c884de4))
-* Bump timeouts for peer discovery suite ([`e2fd14b99`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e2fd14b996ff3445315f0b41e78380be4876581c))
-* Naming ([`87170e299`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/87170e2995c97936eac378d06ff7869ac5c56ec2))
-* A typo ([`a19db0c28`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a19db0c2852301d8a03678aee6cd49581fc193df))
-* AMQP 1.0 binary parser: treat arrays with extra or missing input as fatal errors ([`87c9633c3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/87c9633c39e42e3c9426f1c47ae4c8080fd0b260))
-* address review feedback ([`e36f7ac29`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e36f7ac29159333ee5e605424a07436719142781))
-* address review feedback ([`927efa0f2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/927efa0f20f923257b65ebe7c1793d73e2c68fd1))
-* address review feedback ([`e63d24a5a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e63d24a5a9b35bb71137224d9cffc3b740e0d9b0))
-* Increase rabbit_stream_queue_SUITE timetrap ([`b57624295`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b576242952510f5a577d21ab62fe98ab52bd51b5))
-* Fix bazel rbe for amqp10_client system_SUITE ([`446eba804`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/446eba8049196f7dfdd71d20be1fecdcbc30b097))
-* Increase timeout for bazel exclusive tests ([`c86f6c504`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c86f6c504b6916f23c1b7a67c8bf11a6010779b0))
-* 2nd attempt "Run "exclusive" bazel tests in GitHub Actions" ([`d02fcc876`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d02fcc876696eaec021b69e68ad92dbd34baf958))
-* Run "exclusive" bazel tests in GitHub Actions ([`378ba32d7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/378ba32d72855dc70dfcd43dba860144540b6bfe))
-* Add deps/rabbitmq_auth_mechanism_ssl to bazel build ([`2f1711315`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2f1711315471252ec48764080d25ccb38be8b98c))
-* Add new configuration variable to BUILD.bazel ([`3cab7d59a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3cab7d59a64ceb1f10eb0153cb001b17d71474b4))
-* Add queue_index_segment_entry_count configuration ([`9063bcbd5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9063bcbd5c141627d1f8f5aa70cf7b78b9cdcb56))
-* unit_log_management_SUITE: Use $RABBITMQ_LOGS to configure logging ([`95f9e92ca`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/95f9e92caa894d4345b7fe730200afd99ef04df7))
-* update doc on `aws.prefer_imdsv2` flag ([`65d2b06ee`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/65d2b06eebbd197576aa5edb960cc694116642f6))
-* update parse 4xx responses from instance metadata service ([`74206c698`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/74206c698d6b361e107bf4c0cc6bd619024aef70))
-* Bump erlef/setup-beam from v1 to v1.7 ([`1e7de47cf`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1e7de47cf2f2084a24028fcd4c877faf9a0dad96))
-* Support rabbit_peer_discovery_aws to work with instance metadata service v2 (IMDSv2). ([`4e7eeb430`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4e7eeb43098425c27d9649f676ccd69298be9499))
-* Bump (c) year in README.md ([`a334b711a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a334b711ad37493cdccdd141079c4af974a9b054))
-* Maintain dependencies for GitHub Actions ([`f7a36f9f8`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f7a36f9f87853077b49a4bc54e23a24c71f9384c))
-* Build & push container image on every commit ([`0befef897`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0befef897c748045e979fc53e0f431494f5a3ac0))
-* Attempt to avoid incomplete build results in buildbuddy ([`e2e346c56`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e2e346c560b1eb3c97f0950047fbfe7eb012cc77))
-* Add the rabbitmq_auth_backend_oauth2 suite ([`64f6c18cb`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/64f6c18cb82b802de67eafc0533b86e4378897a1))
-* Mark the eager_sync_SUITE/eager_sync test case as flaky ([`e94649a39`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e94649a3987e1abe26d457c3958fa1f8af146047))
-* Shard the eager_sync_SUITE by case ([`0caeb65d0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0caeb65d04014f2118546b6b285748f10bab7c7d))
-* Logging: Add journald support ([`91583a0c0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/91583a0c0e2cfa9152509e04fe08c0f833fdc178))
-* Logging: Allow to set timezone in rfc3339- and format-string-based time formats ([`571b97513`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/571b97513f5f3cca1be961f790ff6fb320a36a9d))
-* Increase test timeout until we have more workers ([`ef094088e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ef094088e0d6435a17f440d44520fd1ea4385bfe))
-* Test that proxy dest address is picked up in all plugins ([`681cb78b0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/681cb78b0d70eef1a9c4b94c2171d6cb88510df8))
-* Adopt enhancements from @bazel-erlang ([`128785b86`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/128785b863058e8160dfddd3fbcc4896bc01c20c))
-* Make buildbuddy builds public ([`49726c794`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/49726c794e55c722679340a8e7016ddfb73701b5))
-* Update proxy protocol test cases ([`330b820a0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/330b820a0f61420d45a55fed5aab302f38e3743b))
-* get destination address from PROXY protocol ([`aac99700e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/aac99700e790e73d81b81bc9c056e29b8e900848))
-* Update rabbit PROJECT_ENV bazel equivalent ([`7b6af92ad`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7b6af92adf73a78a62b76d3daead9193c0229ac9))
-* config_schema_SUITE: Stop testing log configuration ([`2f648da11`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2f648da118735072d02c8ae0e853794e69e9fc51))
-* Handle 4 reserved bytes in osiris chunk ([`3b69f4b63`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3b69f4b63030cb684b12ca1195694452fc93965f))
-* Logging: Add configuration variables to set various formats ([`aca638abb`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/aca638abbbefb9493a7e60db66ccd8fddff69ef3))
-* Remove extra spaces in the RABBITMQ_PLUGINS_DIR during tests ([`768a87980`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/768a87980d5c09047082f95b0737b0fc7d729075))
-* type fix in stream coordinator ([`ca1afe522`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ca1afe5223a148a5bc50ccf5a48f85eaaf2f6bbb))
-* Fix self-referencing recursive make variable ([`0e7b537af`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0e7b537af74f95d51b57818d1025eb0f946244df))
-* Remove unused GitHub Actions workflow files ([`ea54e2e33`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ea54e2e3306158a1560169a857cdc6485b94a831))
-* erlang.mk: Update to add support for Rebar lock file version 1.2.0 ([`80845dec4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/80845dec418d3d6f5bff0eb7c30f4c17d6376625))
-* Use master branches of the rabbitmq-ct*-helpers ([`ed69ceca9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ed69ceca98135d9fd0e99f51813c875e518a5cf1))
-* Add a partial Bazel build (#2938) ([`388654c54`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/388654c5422409ccb7f26bf9e267d9aff4a52ba0))
-* Fix variable match ([`e98b34309`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e98b343095c163da7732eda1aaad9a9f20054664))
-* Fix integration tests to wait until ra cluster is ready ([`a1caff2a8`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a1caff2a863c009d13e5f9362d86a64406962c8b))
-* Increase startup delay range in peer_discovery_classic_config_SUITE ([`1ead01081`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1ead01081a3815b76f771bed94a3ebd65d39c189))
-* rabbitmq.conf.example: mention pause_minority ([`2eac4debb`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2eac4debbf96b6eb632e143f51fc545eb8ae4abe))
-* Restore retry in peer_discovery_classic_config_SUITE ([`3c0c0901b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3c0c0901b1f2124d088a471b30fdee9cf3169243))
-* Fix Makefile for feature_flags_SUITE_data/my_plugin ([`c313f36b5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c313f36b579ba3d96c287c485bd414f97c597803))
-* rabbit_prelaunch_errors: Handle exception stacktraces with args list ([`f3f5606f2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f3f5606f2273c17b04fdda3d255265e7cbe6a143))
-* Fixup the behavior of rabbit_mnesia:is_virgin_node/0 ([`008e47ef3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/008e47ef3cec9a3a77346c75837bc60d2d880d1f))
-* Revisit what drain and revive do when their feature flag is not enabled ([`647b2ad45`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/647b2ad45300a682012842c2f3f8513719884bf3))
-* Update rabbitmq-diagnostics {drain, revive} tests ([`6ad235cc6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6ad235cc64582c16e46273b0d6da6c547d4bad24))
-* fix rabbit_fifo_int_SUITE ([`8d8b67bb3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8d8b67bb34792436a3a77b3d042fffe1614b64fb))
-* CLI tools: bump dependencies ([`43ab84a24`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/43ab84a248441ccf8ace6605d0413916ed61e048))
-* CLI tools: gitignore ./sbin ([`6843bb681`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6843bb681e340b56ce0cd13ce1726f23144bfb01))
-* Reinstate the `prepare-dist` tasks for rabbitmq components ([`b62c5499c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b62c5499cefa2f57d8516f3948543383d8387d4b))
-* Update rabbitmq_auth_mechanism_ssl docs ([`db420ef93`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/db420ef933e0a5c257a8da23d1844d126e62b627))
-* AMQP 1.0: make stream tests enable feature flag ([`3e851f290`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3e851f290e2dda54e6c40cbba75bbbf836572554))
-* Only fetch the monorepo once in rabbitmq-components.mk ([`a025ff71e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a025ff71ea557f0364873b4ac3258fe8ab846f45))
-* Fix Grafana dashboards when importing from URL ([`1e5708b0c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1e5708b0c5b6bd851cc442b13d4c66023e5fc1ca))
-* Use "quorum_queues" for QQ Ra system ([`8eac876bc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8eac876bc8f0f74373a119490f0405413fc55cca))
-* MQTT ra systems changes ([`62677cbac`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/62677cbacf8caf53d245da40a8681ae1b251fb42))
-* fixes ([`75cea7841`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/75cea784154926d9f645d647cea39d16b03b4c46))
-* ra systems wip ([`f6f02a5d2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f6f02a5d2dd8e2ff5e00f8623744635fc0b1e922))
-* Stacktrace arity can be an argument list in some cases ([`246f50598`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/246f50598bed8b4e4d27b690b2a62752e997a0df))
-* STOMP: remove a flaky Python test already covered in Erlang ([`1587e080b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1587e080b9df60a7038474b321f9a7f25c34ede9))
-* Remove duplicate rabbitmq-components.mk and erlang.mk files ([`a63f169fc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a63f169fcbd443802d20ec8c88ed4ca298d19e3b))
-* Add the rabbitmq-streams command ([`ba8fd1c12`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ba8fd1c125b671cb9245bf4b04c7f55f248e507f))
-* Use the standard domain for quorum queue doc guides ([`4bceae0c2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4bceae0c2122d0090a60db22f044965a564938a3))
-* Rename policies to unsupported_policies in capabilities/0 ([`9c1766df4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9c1766df43cb521d48734a26c7cb50726c1b5944))
-* Ranch max connection is per connection supervisor in Ranch 2.0 ([`68bec4c94`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/68bec4c945bacbb9a12084ed1076c0dbfae5151e))
-* rabbit_prelaunch_logging: $RABBITMQ_LOGS doesn't override log level ([`9fd2d68e7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9fd2d68e7a19537a7300304bc530c5bdc78f1997))
-* fix missing Ra deps updates ([`d6e96c238`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d6e96c238c92878111ec011df61ef75b7ad8bd6c))
-* Make ranch parameter `num_conns_sups` configurable ([`a41ece395`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a41ece3950fa6e20d41fabf8a71b41542f129f3e))
-* Update rabbitmq-components.mk ([`52f745dcd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/52f745dcde06cb2cb8ff8e1ab469396a0165ee07))
-* dockerignore deps ([`4421c3680`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4421c3680ed6d1856bf66825d1be719c176cdfd9))
-* Filter out stream queues from rebalance command ([`75e37ce1d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/75e37ce1db94caa9cc42cfbb5d654a0b124c97b8))
-* Run most stream tests in parallel ([`9b3b5d48e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9b3b5d48ec44317d06514d506d471a1b064cc1c0))
-* AMQP 1.0 plugin: upgrade .NET test dependency ([`a57b8e354`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a57b8e354d3860fb8de51bb1f4d65a553a10cc1a))
-* Stream coordinator bug fix ([`cbf010760`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cbf0107605d2f53f19449425e34e12920f69a909))
-* rabbitmq_sharding README updates ([`f3969f57a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f3969f57a3e5e2d3bf65e9531fc849ae7ba82ae7))
-* Mgmt agent: format stream queue type ([`6c66d814d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6c66d814d700067dbab8055fa4011956da4fdb37))
-* Add logging to config decryption test ([`9d83e0c5d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9d83e0c5d9e1f57680c17d2ae7ff762ae8d2a4a8))
-* Adjust secondary umbrella fetch ([`9ad183716`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9ad1837168c6fad5502b29f328f19d4e8c8fe2b2))
-* Update dotnet SDK version for dockerimages ([`4922c32e7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4922c32e7c18044090c64b63d9152ac9dc49a578))
-* erl_interface is required in OTP-24+ ([`314eb3f4d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/314eb3f4d7bc62f3e73acacdd971fa3fee0779d9))
-* stream coordinator fall back to consistent query ([`eb91d50fd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/eb91d50fd4632ceeb68ab14ef8886331c65d2b09))
-* STOMP: upgrade Python suite(s) to stomp.py 6.x ([`ca201bbd7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ca201bbd7d03475a6a626c0ca9109ef69fe86cd1))
-* STOMP: add a runner to transactions.py ([`6598dafe9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6598dafe90793744d8f8eba14f1fa2a9e8800bcd))
-* Make 'rabbitmq-queues await_online_quorum_plus_one' a no-op for single node clusters ([`2fcb28263`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2fcb282633ded4538b87a269ce2a2c060891ca5f))
-* Sync rabbitmq-components.mk in a few more places ([`8b203e316`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8b203e316eea38c0b6f2ccd138309222aac57688))
-* Check PID on leader lookup in stream plugin ([`e46216b5a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e46216b5a8b28de40a3fed06662e208682a7a3c2))
-* Stream coordinator: handle commands for unknown streams ([`3a26cf865`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3a26cf8654f6b025a5020807bdb3f910267feaa8))
-* Throw resource error when no local stream member ([`170920810`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/170920810583d3b15c2ea743a9cc0fb7b637c111))
-* Use right map fields to compute streams info ([`e19aca807`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e19aca8075d8e341f9bbe92208ddf85cd81109e1))
-* Adapt stream plugin after coordinator refactoring ([`e80db9d46`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e80db9d46afa2df4049399bd273d3091088c8b71))
-* Stream Coordinator: primitive backoff ([`7fa3f6b6e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7fa3f6b6e1fa6c4499fe74520006aae0a0f0d632))
-* Move stream coordinator unit tests into ct suite ([`bb3e0a767`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/bb3e0a76742d44bb310a162c29faaa2ea4c08cc8))
-* Stream Coordinator refactor ([`9fb2e6d2d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9fb2e6d2ddacd1a493d5501ee29ec6925461d479))
-* Add ADDITIONAL_PLUGINS variable ([`d5e3bdd62`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d5e3bdd623dadbb32c9f830d4b84bb62cc5a547d))
-* erlang_ls config file for better dev experience ([`8d4800a0e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8d4800a0e74ce40272cd755dc49fdceaebca5d02))
-* Squash a compiler warning introduced in #2878 ([`2517aec97`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2517aec971353ec4d1a69a4fd66664043100013a))
-* STOMP: continue modernizing stomp.py test suites ([`32814fb66`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/32814fb66447943e8f1a6c13192064ff4f411f0b))
-* STOMP: stomp.py suite cosmetics ([`bc769343b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/bc769343bb92e36d320ee2684703896d9e97b03e))
-* STOMP: further stomp.py suite modernization steps ([`a5cd08394`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a5cd08394e26fcd854eeb4c3eb0a2ca6fdf0631b))
-* Rename a STOMP test suite ([`17cb24deb`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/17cb24deb460217ff372da0409b42387e30f0d63))
-* MQTT: correct a typo in mqtt_machine ([`91964db0e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/91964db0e6d47bf55d0a4246c2c4c872788b3f6d))
-* STOMP: run Python tests on Python 3 ([`0801b61e8`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0801b61e8f4d0e8ffa45db03d59e22b7e35bad89))
-* Avoid unnecessary network calls ([`18ba5b803`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/18ba5b803f524ece790fe276e63bb9d8227c0c29))
-* Drop trailing newlines from logged messages where possible ([`97ff62d3b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/97ff62d3b24c92ee6850c1935a8e36dae9d01856))
-* Use Cuttlefish master for now ([`b67c03095`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b67c030953588dd7fb19c092cd1c8b382449ffbe))
-* rabbitmq_peer_discovery_{common,consul}: Switch to Logger macros ([`086720019`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0867200195f81d40091474f3fd07efe34e6f6d33))
-* Switch from Lager to the new Erlang Logger API for logging ([`cdcf60274`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cdcf602749a34674d9eb285df1e31fe9c4aebb89))
-* Squash two more warnings on Erlang 24 ([`a7387b9a1`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a7387b9a1ffe7d0e8133ae34c50307eef5978db4))
-* This message arguably belongs to the channel category ([`cca6b2272`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cca6b227204ef8c8c10f8c37e7915773075eb59b))
-* rabbitmq-diagnostics remote_shell: squash a compiler warning ([`d7e133674`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d7e1336741b7919ea40007dc405bce31213c00e0))
-* Make start-cluster work when run in the top-level ([`5ac24dd2b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5ac24dd2be572b8c3607faae8cdac58399b7cb43))
-* Naming ([`570eb509c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/570eb509c2c6c7bcd3fb1eae7628539bc57d6c04))
-* STOMP: modernize Python test suite ([`3c38b4222`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3c38b422267d479482c841fe03d2495f1e5ae627))
-* Update ranch supervisor structure on list/0 command ([`e0d567828`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e0d567828f41646a19a2e67d280c9fdab207825f))
-* Delete unused var ([`d1c68ca8b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d1c68ca8b99bc02b4a5d6f15b3cd9fffc8f6f2ae))
-* Update ranch supervisor structure on list/0 command ([`9a0fe95e9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9a0fe95e94461008a90efcdada86ccdaec0dc4c1))
-* Update ranch supervisor name ([`fec1505c2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fec1505c2e1265ba40fb68f9870e713ca2ffb216))
-* Make this test more agnostic to stacktrace shape ([`1fc6675a4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1fc6675a422f97feae02420a963c4dd8d95c3e99))
-* Replace cryto:hmac/3 by crypto:mac/4 ([`7f14d2ae8`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7f14d2ae8d87a28880328345151655b052a2df3a))
-* Update to ranch 2.0 ([`61f7b2a72`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/61f7b2a7237eb359f215d63d8aa2276d978663c6))
-* Fix colors for node names that include digits in Grafana dashboards ([`c18ad7a5b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c18ad7a5b66b8aadb6f2b7a553e44de61c390860))
-* Cuttlefish 2.7.0 for Erlang 24 compatibility ([`3eee3eecf`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3eee3eecff2e9059c53bd9986accd2a1d2c07800))
-* Remove two now unused functions ([`8f2e4edcd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8f2e4edcdfa1071fbda08742e2ee83dbd78b1184))
-* Sync rabbitmq-components.mk ([`a31068747`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a310687478ebb72337d96c2722810f5e0fc013b0))
-* Remove federation_up/0 check ([`b9836cc3b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b9836cc3b2ea225b0a1a734790151ce8422f608a))
-* Await for links to start/fail to start on test suite ([`00510fe84`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/00510fe84b80a7a5fa1264faf48048bf4953d2b0))
-* Revert "Make rabbit_log:log/2 return 'ok' unconditionally" ([`fd8695942`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fd86959429eb42dae40ec3dc51aab2fa51125aec))
-* Make rabbit_log:log/2 return 'ok' unconditionally ([`01c4ca2aa`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/01c4ca2aa919922bb1da921674a87d1b96ec0528))
-* Revert "Squash one more Erlang 24 warning" ([`8920f05a1`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8920f05a15413586ddda7e5626b412fb02511cf9))
-* Squash one more Erlang 24 warning ([`fb4f88e7d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fb4f88e7dd5ade4097225c08024b07c14be31643))
-* Drive-by: squash an Erlang 24-specific warning ([`fab351134`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fab351134af91c0f835a615dada2129de294e43b))
-* Drive-by: squash an Erlang 24-specific warning ([`3a169cc9d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3a169cc9df14b925a0ebf33741f7e58b79345c72))
-* Bump Lager to 3.9.1 ([`b6c4831e7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b6c4831e75beddee591d8400386367bb6cc7614d))
-* Use scope on pg groups and skip `go` call from the app ([`ac4313665`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ac43136653a9a49d07e96372bd51f1496b59fbc1))
-* Retry if we could not start links because the plugin wasn't yet running ([`3a73dadb6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3a73dadb611e25e2afe905914e80cd0c610df829))
-* Synchronize federation_up/0 logic for both link types ([`be11d6087`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/be11d6087ddcd18239be1f1bb2be0bfd33ba8921))
-* pg2 => pg for OTP 24 compatibility ([`ad47eba2f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ad47eba2fac2db66938280255ef2e05e0662f0e1))
-* Clean up rabbit_fifo_usage table on queue.delete ([`82512ce20`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/82512ce2062fa3b289504bf2171efede45ea1cd7))
-* Erlang client: drop some Erlang 19-specific code ([`f6093d618`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f6093d618d7c7c560b906eb9cb0516292ca95e78))
-* Require Erlang/OTP 23 for RabbitMQ 3.9 ([`ea41934d9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ea41934d9c70687d693bcfb7893e7129ce9324b0))
-* Remove Erlang 22 from GitHub Actions ([`b0d036e3b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b0d036e3b4ee12355824c3c16c20b29a56f91e83))
-* Use scope on pg groups and skip `go` call from the app ([`e01ea1209`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e01ea1209714b857e154f53212c049d449c3d994))
-* Retry if we could not start links because the plugin wasn't yet running ([`28db7f6fe`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/28db7f6feebb4767ad226983373755cdefcb9cba))
-* Synchronize federation_up/0 logic for both link types ([`f97f6eb1b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f97f6eb1b3cf8b20745f970212dc4b5ad78e79e4))
-* pg2 => pg for OTP 24 compatibility ([`98724eff0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/98724eff09adb765d407a9f6787bdd774508879e))
-* Erlang client: drop some Erlang 19-specific code ([`d76234f0b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d76234f0b1863eff7ee331d0692d4bf6144f1800))
-* Require Erlang/OTP 23 for RabbitMQ 3.9 ([`48371a885`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/48371a885917654040d1dc9a7331964c0e884f02))
-* Cosmetics ([`0d29cbb11`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0d29cbb11637449b3ed8aa79b14e922c0d4d7c25))
-* Remove Erlang 22 from GitHub Actions ([`cd2b9577e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cd2b9577e2965070debedbaeb51a4bc31c8e5c8d))
-* Add rabbitmq-diagnostics remote_shell ([`5c829ff59`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5c829ff599f1e50292744d21935d66a395fa232e))
-* Remove an stdout log entry ([`3127a2f5d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3127a2f5d6105c660286c3fa6618ce246fedf639))
-* Restore Erlang 22.3 compatibility for direct reply-to ([`4ab0c2e44`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4ab0c2e44f10f7813ccc1203f5bd4d460cef5438))
-* Replace Async threads warning with Dirty I/O ([`a0aa8139b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a0aa8139b10a8de859674910bcdecad2dc76cbeb))
-* Bump observer_cli to 1.6.1 ([`66ac1bf5e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/66ac1bf5e957f5009b42803f543dfcab4f26a9d2))
-* Only export RABBITMQ_NODE_PORT when it is not the default ([`934fd3242`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/934fd32420d256a070115df90132b5a81b088c7a))
-* Stop logging unblock client access unconditionally ([`195283f7c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/195283f7c448095b968c08414ed8423cfefeb862))
-* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`d9f09d695`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d9f09d695ebd182a0a104940e5711474e2457176))
-* Update heartbeat timeout docs in rabbitmq.conf.example ([`ffcc59023`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ffcc590238949786534aa49762e263a95694e894))
-* Correct a child spec typo ([`b981cead3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b981cead371b9863b5d157dab2c34287c067831a))
-* Regular supervisor is sufficient here ([`8cbf5a37c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8cbf5a37c3e2fbb591f996b50797a1e6b670d33a))
-* Extract a constant ([`c01706a75`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c01706a758fa0253d5e21e9eb2e1ea9e36481a3a))
-* Cosmetics ([`42b50aaf7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/42b50aaf70ccf1bf252be0555e178ab0a871bd5d))
-* OTP 24 compat: switch management and management_agent to use pg ([`99ab1eda3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/99ab1eda31e7b90a0b32cc26b85d2374e603214c))
-* Add comment ([`15ebf7c87`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/15ebf7c87ab8d0a865183fba4844be1181c4744e))
-* Use unsigned ints in stream protocol, when appropriate ([`68478c5fc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/68478c5fc2be0752897bdf5d82fc475281f1119f))
-* Move most packaging goal implementations to rabbitmq-packaging ([`10f37817d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/10f37817d3b74ea6074192ad594550be87b6a7a9))
-* Revert "Remove directories used by the server release pipeline" ([`81e088448`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/81e0884483ebb5600440c9e67f5ffc22b2b1fd8a))
-* Start constants at 1 for stream plugin ([`076bb22bd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/076bb22bd0172dafc7dc79e16ab31ac6854801dc))
-* Use port 5551 for streams when starting cluster ([`f53c5dc99`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f53c5dc998147bac15ef61cde7d0808889725e95))
-* Use MSB in keys to distinguish requests/responses ([`ad0a2cd1b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ad0a2cd1b9225b6e476e49b2e4a8e1749efc380a))
-* Restore Erlang 22.3 compatibility for direct reply-to ([`ae28b77a4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ae28b77a4d948c7f040a1f3b4ad7072cb391a598))
-* Replace Async threads warning with Dirty I/O ([`39e146345`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/39e14634529acdd04bcf6ae8c135ab48efca7e27))
-* Bump observer_cli to 1.6.1 ([`d7304aa03`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d7304aa03949b7647d43229e087e9aa4190ab2a5))
-* Only export RABBITMQ_NODE_PORT when it is not the default ([`cc2d46a30`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cc2d46a30ded0ef68f16a8f024fcf164739cfaaa))
-* Stop logging unblock client access unconditionally ([`97117f86d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/97117f86dd108a8f68128e14aa50bc9e5570a837))
-* Allow rabbitmq to run in a larger cluster composed of also non-rabbitmq nodes ([`cf039f9a5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cf039f9a54d7ee9ae81a1bb792e5036183ab2cd5))
-* Update heartbeat timeout docs in rabbitmq.conf.example ([`1f0475120`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1f0475120dc44ead6204ac7443ec41e34230cfab))
-* Correct a child spec typo ([`9e0b637ea`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9e0b637ea0c0ff6082707b8b710d36f54bf474d4))
-* Regular supervisor is sufficient here ([`f6d2369a3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f6d2369a3748581adb912cee02d6d381f2679359))
-* Extract a constant ([`ddf2dd6a1`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ddf2dd6a12929a0d3c40084c7cdcb8b9e3082ca1))
-* Cosmetics ([`85629e70d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/85629e70daf82015b91f2b78e5fa8939f2bc33b4))
-* OTP 24 compat: switch management and management_agent to use pg ([`70ca7083f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/70ca7083faa6aff85008eccb29ad6c3f04aae425))
-* Add comment ([`26566c10e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/26566c10e20d5eda90445c68508f10a13dbf47bc))
-* Use unsigned ints in stream protocol, when appropriate ([`a807027ad`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a807027adfc6f061dcac5b73fd982596f5b92d65))
-* Start constants at 1 for stream plugin ([`9f0bec8de`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9f0bec8def6c43c13fc654262dd0ed671b924982))
-* Use port 5551 for streams when starting cluster ([`7b1f7692c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7b1f7692c71e1fffc24a5652d9ebc47f72ad2d67))
-* Move most packaging goal implementations to rabbitmq-packaging ([`a3cfac323`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a3cfac3232ac84369f6b58cb51322e3517ea1559))
-* Use MSB in keys to distinguish requests/responses ([`768a61792`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/768a61792ef253667181442ef56ce7a88e7c75e6))
-* Revert "Remove directories used by the server release pipeline" ([`36fef6b5b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/36fef6b5b74b22c33c7d37f3cd0464bfa0adebce))
-* Adaptation to Lager 3.9 ([`4b98a0db7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4b98a0db7e865c1c132db447fe3a8874ad90198c))
-* Upgrade Lager to 3.9.0 for OTP 24 compatibility ([`8fe3df934`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8fe3df934350a8821a50bfe595ba685af98bf9a9))
-* Be more defensive when removing federated queue links ([`3430906ad`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3430906ad8c1109b5a9739b058ac957d4a9a8b3b))
-* Set stream plugin default port to 5551 ([`b39f4a6d1`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b39f4a6d1ddde52f48bd367e616bc8482f15f95e))
-* Add route and partitions command to stream plugin ([`d70b55aa0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d70b55aa0ce51cfae0664cc8d22ae207d3b99cab))
-* Clean up rabbit_fifo_usage table on queue.delete ([`a147cc487`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a147cc487751e878973d9a6db92fa8181bbda76d))
-* Small code enhancements ([`6778c1fea`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6778c1fea3227c3fba9bc495d53648fea739eb20))
-* rabbit_env: Use consistent style ([`561d2e660`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/561d2e660decb29a2b86c52e72137865542a51fb))
-* rabbitmq_stream_management: Ignore more dirs created by `gmake dist` ([`ba6059b1e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ba6059b1eb1756c5daa0968a3f9ccb5777342c0c))
-* mk/rabbitmq-run.mk: Compute rabbitmq_stream TCP port based on $(RABBITMQ_NODE_PORT) ([`a45e87e57`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a45e87e57bf28f6ad11d70ceb52425ef3637b97f))
-* rabbit_env: pass Dialyzer again ([`98b46b2ff`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/98b46b2ffb0c81ea7a3f6d37c69345046bfd9172))
-* rabbit_env: remove one more direct call to os:list_env_vars/0 ([`7e93cc8d3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7e93cc8d3bf7d86f5fec24d83419c894b762c08c))
-* Try ignore_xref ([`26b676f02`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/26b676f021083d45a821f175444493bd7533741e))
-* Pass xref on OTP 22 and 23 ([`cdd0c1662`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cdd0c1662ced577758d3b287a5e7666970b8fc9e))
-* os:list_env_vars/0 was renamed to os:env/0 in OTP 24 ([`752f16abf`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/752f16abf7f7c0c20222eb4d6f38aee2be090a89))
-* Squash a warning on OTP 24 ([`5f72779d5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5f72779d576fffaf6f13290e0005511a3576d805))
-* As of Lager 3.8.2, Lager has a log_root default ([`cd1a27149`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cd1a271499e0cb336bb1551e4e16e3f69d8db96d))
-* OTP 22 compatibility ([`046db4be9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/046db4be92c6789affcc168512a5b053259eaa32))
-* Consumer utilization => consumer capacity in Prometheus metrics ([`7ea841f5e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7ea841f5e9511502139a349c6b98686647cb8539))
-* Improve UI help hint for consumer capacity ([`b04d1cc3d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b04d1cc3db1fc8571ce0c422cfb5caac8ab23d6d))
-* Whitelist consumer_capacity in 'rabbitmqctl list_queues' ([`93721bfa2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/93721bfa2d71d91df1ab689a7438cafc90d0aadc))
-* Adapt to the types used by string:lexemes/2 ([`f183ee460`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f183ee460910d54908a562c84b9c23631eafe823))
-* Correctly use string:lexemes/2 ([`7ba2bde26`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7ba2bde260d76ed007f041d9fd04724ca2d0188e))
-* Revisit type signatures that tripped up Dialyzer ([`33d8ac4f7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/33d8ac4f79fbe470ab836e9dd57e91c9c45ab4f9))
-* Fall back to v1 direct reply-to encoding ([`a11f98ccd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a11f98ccd8d3d71a9ad215820c4152151c1b28b1))
-* Limit direct reply-to identifier length growth ([`00b7a8419`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/00b7a841911d095912011810d1e0a1c6d4ee63b7))
-* Extract direct reply-to PID encoding into a new module ([`129a57dce`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/129a57dcef045b40a30e3db9090d0bffa2ab8f75))
-* Rename consumer_utilisation to consumer_capacity ([`930c78795`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/930c78795cdbfa0dc84f4bbab2655b024743a594))
-* Bump observer_cli to 1.6.0 ([`f73e851f9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f73e851f9c202bbb9c533674f7ca8273b61457a4))
-* Bump Lager to 3.8.2 for OTP 24 compatibility ([`a5098b28a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a5098b28a7b5a920dfa04b880c30d04efa4a90b5))
-* Fix the docker image for use with uncompressed plugins ([`e76f0e0bb`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e76f0e0bb4a87e8c6def60b19f8eec54327ac833))
-* Adjust the version and tag selection mechanism for `make docker-image` ([`7c63b8e4f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7c63b8e4fb1e90f6e3991958824f9f90f1c1dd50))
-* `make docker-image` no longer pushes the image by default ([`15e6beea2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/15e6beea2aa2aeb0d6d31776802f2a854e20a8a8))
-* Remove directories used by the server release pipeline ([`b1eaf8c9e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b1eaf8c9e20bfe7068cafcccf73f7117fc0e196b))
-* Remove redundant SOURCE_DIST_FILE ([`9d798dedc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9d798dedc19589fa680cc0a80af381e74468d901))
-* Build the docker image, don't just echo ([`4f0973620`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4f0973620d3b9f886f5a4d664b32f03926f44f17))
-* Fix OPENSSL_PGP_KEY_IDS ENV in Dockerfile ([`a937c6c7c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a937c6c7c7dc00f08a7138058cbfd2356c274070))
-* Use same docker config as the official rabbitmq image ([`aacec68c3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/aacec68c34da28e0b93ceaa70b4ba6aa0a6de385))
-* Revert "Remove the packaging directory" ([`d04131533`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d0413153360ed8c707f08ed6a27d72680aedc594))
-* Log Shovel restart events ([`9f089071d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9f089071d279087d4e1265a029f6383745a9c62e))
-* No global response code for metadata in stream protocol ([`047e87137`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/047e87137c03243264439b61b80140255b9996e4))
-* Fix stream protocol documentation after review ([`969686118`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/96968611813750c54edec1092354d0268fd72daf))
-* Destructure in the function head ([`2a5ee5b40`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2a5ee5b407267e0437dbef9fde8ca96555f75794))
-* Remove a clause that would never match ([`0d615080f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0d615080f2be6a6ba942d3e27f3dca7b0448c1b2))
-* Bindings in Erlang use CamelCase ([`2273797d3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/2273797d3641552360e0db64061c2ff961dd8ad8))
-* cuttlefish:unvalid/1 expects a string ([`7a4b0783c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7a4b0783c86427dce3ec6ff365f0408d2e2108ec))
-* Make the tests green ([`53fc8ebbe`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/53fc8ebbe087887680dfa3f4f509508fc9af797f))
-* Mention stream protocol responses can have extra info ([`b61be1e40`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b61be1e40934a9b856bed67ac322b15eae3b9113))
-* WIP: cuttlefish support for oauth2 plugin ([`c729e1511`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c729e151120fc4694ddc26e1d47d58b961a45af9))
-* Don't crash on rabbit_net:setopts ([`4fe0b2f24`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4fe0b2f24a9abe0370d60beca2bab7563a2cc703))
-* Fix conserve_resources alarm handling ([`cdac51788`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cdac5178845ca1472faf5432cf9510a0b8defdc1))
-* Fix notify_decorators and policy notifications ([`8592291af`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8592291afade52091eaa6860febe9ef5b42c490c))
-* Add a single channel mode-specific test ([`d0506cc22`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d0506cc22570a9bba6822721ee43d72ff4e49caa))
-* Make it possible to use a single channel for message transfers and commands ([`a9dd03bdf`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a9dd03bdf55e4ca8ab77620f86afe518af29bb9f))
-* Select applicable policies from exclusion list ([`0e63a7d79`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0e63a7d79c9da3d4e62550137c0ad82b51fdc5fd))
-* Ditto for ERTS_MINIMUM ([`f37b3ca5d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f37b3ca5d0f8ca87aa3478df37a79d354d91611c))
-* Bump validated Erlang/OTP version minimum to 22.3 ([`fda5c0745`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fda5c0745c42b43f4b2a8aac3d186393bd85b288))
-* Enable jwks_http to run embedded without requiring a separate OTP application ([`543e8aa3a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/543e8aa3a358ba9fd3f57913a84497b430669bc6))
-* Add federation support for quorum queues ([`699cd1ab2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/699cd1ab29a86c70a930d589041a78f5b3bc338e))
-* Move jwks_http modules into the test folder ([`68dd52e57`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/68dd52e5778a1389d3266874a7ed8c71436e53bd))
-* rabbit_looking_glass: add an xref ignore ([`7af5802a0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7af5802a0e5aeea143fc23552ea964209c7162a8))
-* Bump Cuttlefish to 2.6.0 ([`f58a8370c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f58a8370c897ce4e47a10b12586a5917dc44907b))
-* Correct a health check unit validation message ([`a71771b8c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/a71771b8c12c8226ea7c6397ff6dc24e093cdda6))
-* fix search field for values containing spaces ([`8d1afe42e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8d1afe42e122abfe44eb5385ffbbc4ee591a6adf))
-* Ignore commonly used profiling file names ([`775459f5b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/775459f5b96e870b2a9892e397457d4fed574841))
-* Don't filter out lz4 and looking_glass from dependency list ([`88bf1ba75`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/88bf1ba75491741a29705fb1b2a3ba644ccb2f77))
-* Use an up-to-date Looking Glass repo name ([`b7f01c102`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b7f01c102bfefa38bd5d6e0055b9892c49abb1a8))
-* Make it possible to start Looking Glass without starting tracing ([`5c84cf80a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5c84cf80ab2b513f861ce04982614ac3141a865d))
-* fix old link ([`742295583`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/742295583e9a6a053717e30d18307c144ed93e07))
-* Correct TLS settings not compatible with TLSv1.3 ([`d52f8da76`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d52f8da763cc7249d08361482ba8f15887856842))
-* rabbitmq.conf.example: clarify TLS settings incompatible with TLSv1.3 ([`6d4c00573`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6d4c0057319e5167deb2cc4e01d069de50b93a04))
-* Bump (c) year ([`17526987c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/17526987c66e35bad7aae435ab3c6d8574fdc979))
-* Bump (c) year ([`47ce58027`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/47ce580272bd3f7c9a77c48891f250d540b7df94))
-* Document TLSv1.3-specific cipher suites in rabbitmq.conf.example ([`36262814f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/36262814fe6f60236bb9bb6c487030e13061ab6e))
-* More TLS-related edits in rabbitmq.conf.example ([`0e4436ff3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0e4436ff370b0e0583b0eb25ec35d4f01ef6a81c))
-* Drive-by change: correctly format connection name ([`b6f7a5848`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b6f7a5848749a94414716c966dcfab0b53c89fa2))
-* fix space ([`68120f346`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/68120f3467ec526e9c2a606da9046b72068ef5dc))
-* Add tls info ([`1ac2e22f5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1ac2e22f54bc81016f4190721ada9fc71ab55ee5))
-* Add tls info ([`b6635ab52`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b6635ab52ee6b3b534378f8bd8c971b60333263e))
-* LDAP plugin: handle undefined app env values, pass Dialyzer ([`66badb949`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/66badb9492b224c0b3f22988d415a70158550d04))
-* Correct a duplicate snippet name ([`cd683de43`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/cd683de43694a73dbf110fcd8509c1fde6b1bd6e))
-* Add logging to stream subscription ([`8868ad97b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8868ad97b3b0940cec8ffa568de7096fb99da21a))
-* .NET test suite: target netcoreapp3.1, use .NET Core SDK 3.1.x for now ([`1af2600a4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1af2600a4c4ee4189e2dfa0b40c8061470b22b31))
-* Split a test that uses stream queues into its own group ([`1d078cf77`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1d078cf7773f79cd3782b5c7fc97b1039c3d804f))
-* Skip QQ-specific tests in mixed version mode ([`9e0bc7584`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9e0bc7584412e2dc63835bf2526eb0c16d231860))
-* New configuration settings for TLS ([`8ea212a6b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8ea212a6b66dbfb00e7bb07bce087660ac7babd3))
-* Disable Erlang busy wait by default ([`413bfe7b3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/413bfe7b3737f65a9bd396276380e6d896eded99))
-* x-arg validation fixes, improved error reporting for queue declaration ([`8e250ae7c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8e250ae7c44e4d6a4925a5b026d813d55029cc26))
-* Make it possible to specify optional queue arguments for dynamic Shovels ([`927a9ddb5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/927a9ddb52dab71ab5c2592bb6f07bfc90ad4615))
-* Drive-by change: improve wording used by 'rabbitmq-queues rebalance' ([`68c04358a`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/68c04358a5e092d019ad9b6699a9f2010f6221c5))
-* Avoid unintentional matching here ([`686d46203`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/686d4620350c6fee2100ce0fba3c3a8bf86c3b49))
-* Handle queue deletions in the middle of leadership transfers ([`f177a12cc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f177a12cca2ca54ed33e20d582cd720a30567d43))
-* Set correct offset metrics on stream consumer creation ([`d63756ed6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d63756ed67700eaddd7e416bb03a5b3164ab4ee6))
-* Use new crypto API cipher name here ([`ad20bfbc4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ad20bfbc406863d774e66c97ce8659d27f64272b))
-* Import runtime parameters after the topology ([`83e3f75f0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/83e3f75f010f5392c541405776a7c6b8302c372f))
-* Don't consider exclusive classic queues to be mirrored ([`e7a3f30fd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e7a3f30fd5a1df4e7c8dbd3d1c65c94ad846a915))
-* Exclude aes_ige256 in one more test suite ([`0939cec51`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0939cec51a78abef9d74e8fe9ed64811e71abcb1))
-* Skip aes_ige256 in config value encryption/decryption tests ([`caddfd379`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/caddfd3791a5cb97eff0a9f14822470183c42b68))
-* Use credentials_obfuscation master in RabbitMQ master ([`e5def7f61`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e5def7f61239a6060045315c2da41033b153c245))
-* Add inet_tcp_metrics Grafana dashboard & cluster example ([`6adb2449b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6adb2449b4ec7f68763560c34cb10e2bd0bbb6e5))
-* Document JWKS support ([`91add59b9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/91add59b9a68b4b47587a36c80efed37f9a584eb))
-* JWKS tests ([`1a3d68be3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1a3d68be376729fccdeaeb8968a97c9bd12a74e5))
-* Bump (c) year in header files ([`b11a79ccc`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b11a79cccfa859d83580d7adad46fc35eb80c22d))
-* Bump gen_server:call timeuts for rabbitmq_auth_backend_cache operations ([`f43157326`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f431573268673b208953a6257d44c0067d3f0d6d))
-* Support fetching JWT signing keys from JWKS endpoint ([`480f7eaad`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/480f7eaadf0a79e3656af684533ab2ed50ded92d))
-* Refactor this test in attempt to help a scoping issue on Concourse ([`83ae131de`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/83ae131dea242b3194840459367d9907dc9f9cdc))
-* Update link to the reference docs ([`8b9c1ba29`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/8b9c1ba2970c4de613ce0cdfa7574587467f8061))
-* Bump JOSE dependency to 1.11 ([`4aa149b1b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/4aa149b1b2434cec52c0d31932951ea6488cbf13))
-* Correct a type spec ([`6cb015933`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6cb015933b96c85f4bc9acca4ec99e42aa626be3))
-* Use await_condition/2 in these tests ([`e735025b2`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e735025b2c2a762d35fcb5e1d3bbbd4ee99157bf))
-* Wording ([`3f6a42e82`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3f6a42e82b1ba896b89bdee514a2e62f05d121b8))
-* Use a record here ([`394d36ab7`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/394d36ab76d2a2b63c3f3f3e45394f8a180a99f0))
-* Compile ([`0d5aa1b0f`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/0d5aa1b0f321028ae92acdcc1e8721e02d3d0f29))
-* Implement `is_unresponsive` for stream queues ([`bfaea09df`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/bfaea09df9f146f13a536e08d30a606172aea830))
-* New command: `rabbitmqctl close_all_user_connections` ([`ea1f4a355`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ea1f4a355ad4b5197414dbe06f1a1c8e921b3c5d))
-* Avoid federation crashes for non-classic queue types ([`6220b454c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6220b454cbe4cd0c2673737f8eec33ee492a6073))
-* Add a .gitignore to rabbitmq_stream_prometheus ([`e305a71a3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e305a71a3353922c7350375b41eb352a0066fca3))
-* Wording ([`20984b9a0`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/20984b9a075d3b66a4dd843c44fa4427fd9d675a))
-* Check whether the file is readable ([`ecd2d738c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ecd2d738c04961625dc3a7a8f16e48e597ea7785))
-* Remove a leftover binding ([`589352c31`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/589352c31a40d7a80825776130dc547b0a90b5bf))
-* Check whether the file is readable ([`e1dc4daf6`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/e1dc4daf604d5a95c2181ec90f35616e324f4292))
-* Remove a log line related to CMQ leader transfer ([`7cc2c7889`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7cc2c7889d1a6ee36f6a8aafbb983d86874bbe38))
-* Add stream prometheus plugin to plugins.mk ([`d1a2f03ab`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d1a2f03abfdc398641647022a1b97e74ceff1501))
-* Naming ([`210a032eb`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/210a032eb8373eb8dad40a6f32fec65b48a5f61d))
-* Fix unused variable ([`9048bc0c3`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9048bc0c365c8fed0fd22717ce30e16c1d5eaaf8))
-* Be extra defensive when fetching initial quorum group size ([`1a8975bb8`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1a8975bb806ee6504ee7926790946fcfa94bf5d2))
-* Correctly fetch 'rabbit.quorum_cluster_size' ([`93388d55b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/93388d55bd554d1ac257082bdd981e110d2ef4fa))
-* Fix capture of `application:get_env` return value ([`dd986b17d`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/dd986b17d95a6d4bc6eb28c3a54da7bd181f8f57))
-* WIP: close_all_user_connections command ([`5a967affd`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5a967affdd71f71370334c46f7e93e1288af6fde))
-* Set default cluster size to 3 ([`477f542ad`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/477f542ad291d1b8a2f42a7bc5186b3ef501d2c6))
-* Fix default cluster size config name ([`c3cc5568b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c3cc5568b2455547ad5f125fc7591ca1e8a1f4aa))
-* Disable stream failure test ([`3de198845`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3de198845fa28f59b9520d92d1579911af652734))
-* Don't perform CMQ leadership transfer when entering maintenance mode ([`c7b9c3935`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c7b9c393527fa69633383b856700a6d151c27e3d))
-* Add stream prometheus plugin to GH actions ([`fe230cdbb`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/fe230cdbbc4681fe8531adad04aa4705647d6c67))
-* Remove unnecessary file ([`994f0755b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/994f0755b374b4f9dab4c5f3820193bc1017dcfb))
-* Fix stream prometheus tests ([`f50b8e357`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f50b8e3575c923e33e3678861b65fe499ad0306c))
-* Improve a log message ([`3a44bca80`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/3a44bca8035269e3a86bc6f5d6da09bae1dbf9e7))
-* Less intrusive CMQ leadership transfer ([`bc87b9a1b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/bc87b9a1bb54ff3ebc938c6b7a29523d2122437f))
-* rabbit_amqqueue:maybe_rebalance/4: only consider nodes not under maintenance ([`c15024844`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/c15024844d26a6d16b5f40b5727213e0a11372d5))
-* Synchronously add mirrors when transferring ownership ([`429f87913`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/429f87913e1f81a635777c6ae8a8168c57764b9c))
-* Resolve DNS until first success ([`5d0aecd81`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5d0aecd819334286f720b9270cdfb42fb82a27f9))
-* Filter out gauges from per-object metrics ([`d100f4092`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/d100f40927e7895557e55c7520867e664e0c7d6d))
-* Always show aggregated auth_attempts, add detailed when per object enabled ([`f3f3e8aae`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f3f3e8aae9cae828fc85205616608e1f7a75e904))
-* Single auth_attempts declarations when per-object metrics enabled ([`5a6e3f235`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/5a6e3f235b880f753a017515014bac6e993f87a4))
-* Bump (c) year ([`52479099e`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/52479099ecc9807097ad0af70b6c5d54cb5031e7))
-* More README edits ([`279c768ff`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/279c768ff1f8f064531a90b99fcf80682e487c82))
-* List more prominent doc guides in README ([`00a4b4e89`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/00a4b4e89fcbf83b428b3e7c3bd3f982434d8763))
-* Disable stream failure test until coordinator is fixed ([`ce7851b47`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ce7851b470cc8ede4e781f2606c320e1ec801a03))
-* Refactor #2733 a bit more ([`f9e2996b5`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f9e2996b518614ba3a48d13d4407f0a5cc78ef27))
-* Use slightly more idiomatic Erlang ([`9176944c9`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/9176944c95c876c10b7cef9ba04f4fbccf737d57))
-* Add help tooltip for consumers channel column ([`1e583abd4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/1e583abd43b56cb95bdc25c11df92cd68cdc0059))
-* 'get_memory_use(ratio)' will have an exception when MemoryLimit is 'infinity' ([`ae173f11b`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/ae173f11bb643ef18e4ef867c494b017881cb995))
-* Prometheus metric collector: correct wording in labels ([`24cab9881`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/24cab9881af59ecc217a09762c690ef16decb0a9))
-* Avoid double resolving client hostname ([`42f326c12`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/42f326c125b36e02e035fee4477b27646275674a))
-* Adapt consumer link in queue details page ([`b88ad3d26`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b88ad3d265c5281818d52055d4622771d93c95b9))
-* Report stream consumers as regular consumers in management ([`78b723d7c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/78b723d7c30d462e33fc4a9b07d237b8d29e9db3))
-* rabbit_fifo: handle unhandled commands ([`6d1f3a160`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/6d1f3a160be772e1d53ab431f6b47540d912141c))
-* Fix crash bug in QQ state conversion ([`f2418cfe4`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/f2418cfe4ca634753c5db518c1bd034ce6cfe771))
-* Test stream prometheus ([`7a2415acf`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/7a2415acfbd97bf509eb1eb97e98c37b51d10018))
-* Start test suite for stream prometheus ([`b3b77897c`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/b3b77897cd3495fb35abeae278d3c231f23aadf5))
-* Fix typo ([`788354d99`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/788354d99f288726b852aa10976e76c3def53aef))
-* Add stream prometheus plugin ([`bf72683eb`](https://github.com/rabbitmq/rabbitmq-stream-prometheus/commit/bf72683eb2663e06e9de828330e7846f03bf5a3e))
-
 ## [`rabbitmq-top`](https://github.com/rabbitmq/rabbitmq-top)
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-top/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-top/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-top/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-top/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-top/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-top/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -24918,6 +24351,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-tracing/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-tracing/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -25689,6 +25125,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -26460,6 +25899,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -27231,6 +26673,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -28002,6 +27447,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -28773,6 +28221,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -29544,6 +28995,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/57555f7da08424f5226e0fa862b381e355341a48))
@@ -30315,6 +29769,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq//commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
+* Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq//commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
+* Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq//commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
 * Use the v3.9.x branch for rabbitmq-ct-helpers ([`6625393c3`](https://github.com/rabbitmq//commit/6625393c3a78de397b4d4debbb832b0f5571e794))
 * Fix test for rabbitmq-ct-helpers change ([`99e085e2e`](https://github.com/rabbitmq//commit/99e085e2ec0082126d94151784ee2db27b016f67))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`57555f7da`](https://github.com/rabbitmq//commit/57555f7da08424f5226e0fa862b381e355341a48))
