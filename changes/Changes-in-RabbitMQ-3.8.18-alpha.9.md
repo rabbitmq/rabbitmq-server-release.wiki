@@ -4,6 +4,14 @@
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-common/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-common/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-common/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-common/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-common/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-common/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-common/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-common/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-common/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-common/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -11,6 +19,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-server/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-server/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-server/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-server/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-server/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-server/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-server/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-server/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-server/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-server/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -18,6 +34,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -25,6 +49,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -32,6 +64,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -39,6 +79,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -46,6 +94,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -53,6 +109,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -60,6 +124,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -67,6 +139,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -74,6 +154,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-federation/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-federation/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-federation/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-federation/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-federation/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-federation/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-federation/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-federation/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-federation/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-federation/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -81,6 +169,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -88,6 +184,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -95,6 +199,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-management/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-management/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-management/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-management/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-management/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-management/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-management/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-management/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-management/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -102,6 +214,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -109,6 +229,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -116,6 +244,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -123,6 +259,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -130,6 +274,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -137,6 +289,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -144,6 +304,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -151,6 +319,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -158,6 +334,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -165,6 +349,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -172,6 +364,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-sharding/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -179,6 +379,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-shovel/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -186,6 +394,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -193,6 +409,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-stomp/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -200,6 +424,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-top/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-top/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-top/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-top/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-top/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-top/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-top/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-top/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-top/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-top/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -207,6 +439,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-tracing/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -214,6 +454,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -221,6 +469,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -228,6 +484,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -235,6 +499,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -242,6 +514,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -249,6 +529,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -256,6 +544,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq//commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq//commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq//commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq//commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq//commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq//commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq//commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq//commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq//commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq//commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 
@@ -265,6 +561,14 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-common/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-common/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-common/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-common/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-common/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-common/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-common/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-common/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-common/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-common/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-common/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -305,6 +609,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-server/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-server/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-server/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-server/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-server/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-server/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-server/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-server/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-server/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-server/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-server/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -345,6 +657,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -385,6 +705,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -425,6 +753,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -465,6 +801,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -505,6 +849,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -545,6 +897,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -585,6 +945,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -625,6 +993,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -665,6 +1041,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-federation/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-federation/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-federation/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-federation/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-federation/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-federation/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-federation/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-federation/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-federation/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-federation/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-federation/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -705,6 +1089,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -745,6 +1137,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -785,6 +1185,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-management/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-management/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-management/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-management/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-management/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-management/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-management/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-management/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-management/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-management/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -825,6 +1233,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -865,6 +1281,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -905,6 +1329,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -945,6 +1377,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -985,6 +1425,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1025,6 +1473,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1065,6 +1521,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1105,6 +1569,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1145,6 +1617,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1185,6 +1665,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1225,6 +1713,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-sharding/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-sharding/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-sharding/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1265,6 +1761,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-shovel/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-shovel/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-shovel/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1305,6 +1809,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1345,6 +1857,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-stomp/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-stomp/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-stomp/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1385,6 +1905,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-top/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-top/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-top/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-top/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-top/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-top/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-top/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-top/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-top/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-top/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-top/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1425,6 +1953,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-tracing/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-tracing/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-tracing/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1465,6 +2001,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1505,6 +2049,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1545,6 +2097,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1585,6 +2145,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1625,6 +2193,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1665,6 +2241,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
@@ -1705,6 +2289,14 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq//commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq//commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
+* Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq//commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
+* Use gen_batch_server from hex.pm ([`7ac119f86`](https://github.com/rabbitmq//commit/7ac119f865a4e28dfd304d8e72d4083236345383))
+* Remove osiris references in bazel ([`d21cba0b4`](https://github.com/rabbitmq//commit/d21cba0b4c0d6e06970811872e61acbaec010794))
+* Squash a Lager warning on Erlang 24 ([`688585b06`](https://github.com/rabbitmq//commit/688585b06b97255aeef71efcaad1215dfdd3603a))
+* Merge branch 'SzumiecM-master' ([`d93398b12`](https://github.com/rabbitmq//commit/d93398b120a6b3a7b120f2ce40b83857024c1356))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`c6592303f`](https://github.com/rabbitmq//commit/c6592303f2c338a279b7c0a4f5e3d53f4f84effa))
 * Fix "ERROR: erl_interface is a mandatory application" in OCI build ([`ebdf2ab19`](https://github.com/rabbitmq//commit/ebdf2ab19d02e74dcca8806054acb0fe9ac9af5a))
 * Fix test for rabbitmq-ct-helpers change ([`9b966f04b`](https://github.com/rabbitmq//commit/9b966f04bb992095ab8e927eb8c0f301d232a5c4))
 * Merge pull request #3124 from rabbitmq/docker-image-erlang-24 ([`a543c7b85`](https://github.com/rabbitmq//commit/a543c7b85e9375d07c3957c58559f1ea412d0a30))
