@@ -4,6 +4,13 @@
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-common/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-common/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-common/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-common/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-common/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-common/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-common/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-common/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-common/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-common/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -13,6 +20,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-server/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-server/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-server/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-server/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-server/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-server/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-server/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-server/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-server/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-server/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -22,6 +36,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -31,6 +52,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -40,6 +68,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -49,6 +84,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -58,6 +100,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -67,6 +116,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -76,6 +132,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -85,6 +148,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -94,6 +164,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-federation/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-federation/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-federation/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-federation/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-federation/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-federation/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-federation/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-federation/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-federation/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -103,6 +180,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -112,6 +196,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -121,6 +212,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-management/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-management/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-management/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-management/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -130,6 +228,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -139,6 +244,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -148,6 +260,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -157,6 +276,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -166,6 +292,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -175,6 +308,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -184,6 +324,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -193,6 +340,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -202,6 +356,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -211,6 +372,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -220,6 +388,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-sharding/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-sharding/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-sharding/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -229,6 +404,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-shovel/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-shovel/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-shovel/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -238,6 +420,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -247,6 +436,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-stomp/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-stomp/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-stomp/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -256,6 +452,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-stream/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-stream/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-stream/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-stream/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-stream/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-stream/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-stream/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-stream/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-stream/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-stream/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -265,6 +468,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -274,6 +484,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-top/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-top/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-top/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-top/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-top/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-top/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-top/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-top/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-top/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-top/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -283,6 +500,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-tracing/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-tracing/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-tracing/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -292,6 +516,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -301,6 +532,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -310,6 +548,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -319,6 +564,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -328,6 +580,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -337,6 +596,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -346,6 +612,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq//commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq//commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq//commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq//commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq//commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq//commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq//commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq//commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq//commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq//commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -357,6 +630,13 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-common/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-common/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-common/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-common/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-common/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-common/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-common/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-common/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-common/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-common/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -1131,6 +1411,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-server/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-server/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-server/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-server/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-server/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-server/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-server/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-server/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-server/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-server/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -1905,6 +2192,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -2679,6 +2973,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -3453,6 +3754,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -4227,6 +4535,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -5001,6 +5316,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -5775,6 +6097,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -6549,6 +6878,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -7323,6 +7659,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -8097,6 +8440,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-federation/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-federation/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-federation/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-federation/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-federation/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-federation/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-federation/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-federation/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-federation/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-federation/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -8871,6 +9221,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -9645,6 +10002,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -10419,6 +10783,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-management/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-management/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-management/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-management/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -11193,6 +11564,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -11967,6 +12345,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -12741,6 +13126,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -13515,6 +13907,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -14289,6 +14688,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -15063,6 +15469,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -15837,6 +16250,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -16611,6 +17031,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -17385,6 +17812,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -18159,6 +18593,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -18933,6 +19374,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-sharding/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-sharding/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-sharding/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-sharding/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-sharding/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -19707,6 +20155,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-shovel/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-shovel/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-shovel/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-shovel/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-shovel/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -20481,6 +20936,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -21255,6 +21717,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-stomp/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-stomp/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-stomp/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-stomp/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-stomp/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -22029,6 +22498,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-stream/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-stream/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-stream/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-stream/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-stream/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-stream/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-stream/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-stream/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-stream/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-stream/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -22803,6 +23279,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -23577,6 +24060,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-top/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-top/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-top/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-top/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-top/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-top/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-top/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-top/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-top/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-top/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -24351,6 +24841,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-tracing/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-tracing/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-tracing/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-tracing/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-tracing/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -25125,6 +25622,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -25899,6 +26403,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -26673,6 +27184,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -27447,6 +27965,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -28221,6 +28746,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -28995,6 +29527,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
@@ -29769,6 +30308,13 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq//commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
+* Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq//commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
+* Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq//commit/e26dbb783b19b49b9c3a55b186731448a281df74))
+* Use gen_batch_server from hex.pm ([`7eb8bc1c3`](https://github.com/rabbitmq//commit/7eb8bc1c327343e738ae5ba6d64900dcff5bfe55))
+* Sync osiris make/bazel build ([`092251035`](https://github.com/rabbitmq//commit/09225103576c2dc5a791c1a8decf5cb37e10832f))
+* Revert "Default all `rabbitmq_integration_suite` to flaky in bazel" ([`44d6f109b`](https://github.com/rabbitmq//commit/44d6f109b47b3a489bb23f19864ee8a193fc0e3a))
+* Pin seshat dep to 0.1.0 ([`b5724312f`](https://github.com/rabbitmq//commit/b5724312f61bfe844cfc3445805dffca3bb5b676))
 * Remove rabbitmq_stream_prometheus plugin ([`749249cd5`](https://github.com/rabbitmq//commit/749249cd5326b15bb4ab2921b4eafdc94c8244ba))
 * Global counters per protocol + protocol AND queue_type ([`db2b0f028`](https://github.com/rabbitmq//commit/db2b0f0289f1111a78acd34b1b1fec3727e6aecf))
 * Add make target for cleaning deps of deps, like ra, osiris, etc. ([`fb35b2b24`](https://github.com/rabbitmq//commit/fb35b2b2468ec296d5e24c5c9e7657c083492d23))
