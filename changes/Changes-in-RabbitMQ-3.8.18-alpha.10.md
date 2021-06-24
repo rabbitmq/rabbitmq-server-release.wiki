@@ -4,6 +4,8 @@
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-common/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-common/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-common/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-common/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-common/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -19,6 +21,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-server/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-server/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-server/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-server/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-server/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -34,6 +38,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -49,6 +55,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -64,6 +72,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -79,6 +89,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -94,6 +106,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -109,6 +123,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -124,6 +140,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -139,6 +157,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -154,6 +174,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-federation/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-federation/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-federation/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-federation/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-federation/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -169,6 +191,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -184,6 +208,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -199,6 +225,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-management/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-management/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-management/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-management/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -214,6 +242,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -229,6 +259,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -244,6 +276,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -259,6 +293,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -274,6 +310,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -289,6 +327,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -304,6 +344,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -319,6 +361,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -334,6 +378,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -349,6 +395,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -364,6 +412,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -379,6 +429,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -394,6 +446,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -409,6 +463,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -424,6 +480,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-top/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-top/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-top/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-top/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-top/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -439,6 +497,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -454,6 +514,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -469,6 +531,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -484,6 +548,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -499,6 +565,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -514,6 +582,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -529,6 +599,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -544,6 +616,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq//commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq//commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq//commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq//commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq//commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -561,6 +635,8 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-common/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-common/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-common/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-common/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-common/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -609,6 +685,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-server/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-server/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-server/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-server/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-server/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -657,6 +735,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -705,6 +785,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -753,6 +835,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -801,6 +885,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -849,6 +935,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -897,6 +985,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -945,6 +1035,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -993,6 +1085,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1041,6 +1135,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-federation/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-federation/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-federation/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-federation/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-federation/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1089,6 +1185,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1137,6 +1235,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1185,6 +1285,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-management/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-management/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-management/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-management/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1233,6 +1335,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1281,6 +1385,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1329,6 +1435,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1377,6 +1485,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1425,6 +1535,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1473,6 +1585,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1521,6 +1635,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1569,6 +1685,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1617,6 +1735,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1665,6 +1785,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1713,6 +1835,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1761,6 +1885,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1809,6 +1935,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1857,6 +1985,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1905,6 +2035,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-top/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-top/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-top/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-top/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-top/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -1953,6 +2085,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -2001,6 +2135,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -2049,6 +2185,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -2097,6 +2235,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -2145,6 +2285,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -2193,6 +2335,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -2241,6 +2385,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
@@ -2289,6 +2435,8 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq//commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
+* Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq//commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq//commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`c09a7b670`](https://github.com/rabbitmq//commit/c09a7b67094de12c3566b87f9a306b092723c8b1))
 * Additional flaky test adjustments in bazel ([`9b8a0ec00`](https://github.com/rabbitmq//commit/9b8a0ec004c26e96726a74614d8aa969b53237a5))
