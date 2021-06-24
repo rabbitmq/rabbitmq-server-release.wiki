@@ -4,6 +4,9 @@
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-common/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-common/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-common/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-common/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-common/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-common/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -20,6 +23,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-server/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-server/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-server/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-server/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-server/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-server/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -36,6 +42,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -52,6 +61,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -68,6 +80,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -84,6 +99,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -100,6 +118,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -116,6 +137,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -132,6 +156,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -148,6 +175,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -164,6 +194,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-federation/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-federation/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-federation/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-federation/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-federation/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-federation/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -180,6 +213,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -196,6 +232,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -212,6 +251,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-management/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -228,6 +270,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -244,6 +289,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -260,6 +308,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -276,6 +327,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -292,6 +346,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -308,6 +365,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -324,6 +384,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -340,6 +403,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -356,6 +422,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -372,6 +441,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -388,6 +460,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-sharding/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -404,6 +479,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-shovel/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -420,6 +498,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -436,6 +517,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-stomp/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -452,6 +536,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-stream/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-stream/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-stream/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-stream/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-stream/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-stream/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -468,6 +555,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -484,6 +574,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-top/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-top/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-top/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-top/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-top/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-top/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -500,6 +593,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-tracing/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -516,6 +612,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -532,6 +631,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -548,6 +650,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -564,6 +669,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -580,6 +688,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -596,6 +707,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -612,6 +726,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq//commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq//commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq//commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq//commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq//commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq//commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -630,6 +747,9 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-common/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-common/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-common/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-common/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-common/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-common/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -1411,6 +1531,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-server/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-server/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-server/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-server/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-server/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-server/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -2192,6 +2315,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -2973,6 +3099,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -3754,6 +3883,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -4535,6 +4667,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -5316,6 +5451,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -6097,6 +6235,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -6878,6 +7019,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -7659,6 +7803,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -8440,6 +8587,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-federation/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-federation/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-federation/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-federation/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-federation/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-federation/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -9221,6 +9371,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -10002,6 +10155,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -10783,6 +10939,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-management/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -11564,6 +11723,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -12345,6 +12507,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -13126,6 +13291,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -13907,6 +14075,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -14688,6 +14859,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -15469,6 +15643,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -16250,6 +16427,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -17031,6 +17211,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -17812,6 +17995,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -18593,6 +18779,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -19374,6 +19563,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-sharding/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -20155,6 +20347,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-shovel/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -20936,6 +21131,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -21717,6 +21915,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-stomp/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -22498,6 +22699,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-stream/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-stream/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-stream/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-stream/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-stream/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-stream/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -23279,6 +23483,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -24060,6 +24267,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-top/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-top/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-top/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-top/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-top/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-top/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -24841,6 +25051,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-tracing/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -25622,6 +25835,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -26403,6 +26619,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -27184,6 +27403,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -27965,6 +28187,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -28746,6 +28971,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -29527,6 +29755,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e26dbb783b19b49b9c3a55b186731448a281df74))
@@ -30308,6 +30539,9 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq//commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
+* Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq//commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
+* Marking of flaky tests ([`87dd57be2`](https://github.com/rabbitmq//commit/87dd57be254977c4ec6fec68e5e36741048c40f2))
 * Mark deps/rabbitmq_stream:commands_SUITE as flaky ([`17c50a264`](https://github.com/rabbitmq//commit/17c50a26474f6d1c846e489dc8e4163770da5bed))
 * Fixup deps/rabbitmq_management/BUILD.bazel ([`38c390ae1`](https://github.com/rabbitmq//commit/38c390ae1a41ebd9ea9e3c43b3affb97940d05f6))
 * Additional flaky test adjustments in bazel ([`e26dbb783`](https://github.com/rabbitmq//commit/e26dbb783b19b49b9c3a55b186731448a281df74))
