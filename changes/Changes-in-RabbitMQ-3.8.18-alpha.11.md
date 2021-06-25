@@ -4,6 +4,7 @@
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-common/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-common/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-common/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-common/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -21,6 +22,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-server/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-server/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-server/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-server/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -38,6 +40,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -55,6 +58,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -72,6 +76,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -89,6 +94,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -106,6 +112,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -123,6 +130,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -140,6 +148,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -157,6 +166,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -174,6 +184,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-federation/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-federation/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-federation/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-federation/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -191,6 +202,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -208,6 +220,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -225,6 +238,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-management/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-management/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-management/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -242,6 +256,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -259,6 +274,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -276,6 +292,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -293,6 +310,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -310,6 +328,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -327,6 +346,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -344,6 +364,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -361,6 +382,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -378,6 +400,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -395,6 +418,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -412,6 +436,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -429,6 +454,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -446,6 +472,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -463,6 +490,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -480,6 +508,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-top/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-top/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-top/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-top/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -497,6 +526,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -514,6 +544,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -531,6 +562,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -548,6 +580,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -565,6 +598,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -582,6 +616,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -599,6 +634,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -616,6 +652,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.18-rc.1`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq//commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq//commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq//commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq//commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -635,6 +672,7 @@ Commits since `v3.8.18-rc.1`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-common/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-common/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-common/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-common/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -685,6 +723,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-server/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-server/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-server/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-server/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -735,6 +774,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -785,6 +825,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -835,6 +876,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -885,6 +927,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -935,6 +978,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -985,6 +1029,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1035,6 +1080,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1085,6 +1131,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1135,6 +1182,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-federation/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-federation/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-federation/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-federation/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1185,6 +1233,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1235,6 +1284,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1285,6 +1335,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-management/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-management/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-management/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1335,6 +1386,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1385,6 +1437,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1435,6 +1488,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1485,6 +1539,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1535,6 +1590,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1585,6 +1641,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1635,6 +1692,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1685,6 +1743,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1735,6 +1794,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1785,6 +1845,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1835,6 +1896,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-sharding/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-sharding/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1885,6 +1947,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-shovel/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-shovel/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1935,6 +1998,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -1985,6 +2049,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-stomp/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-stomp/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -2035,6 +2100,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-top/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-top/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-top/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-top/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -2085,6 +2151,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-tracing/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-tracing/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -2135,6 +2202,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -2185,6 +2253,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -2235,6 +2304,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -2285,6 +2355,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -2335,6 +2406,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -2385,6 +2457,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
@@ -2435,6 +2508,7 @@ Commits since `v3.8.17`:
 
 Commits since `v3.8.17`:
 
+* Startup banner wording: SSL => TLS ([`2f3987e74`](https://github.com/rabbitmq//commit/2f3987e74017f653ae43803c2dce56fc5a96b015))
 * Remove stray ; ([`e875f1dec`](https://github.com/rabbitmq//commit/e875f1decfa2d2757a18d209dc36359d0bc4cbe4))
 * Print Erlang and SSL library on boot, right under the logo ([`441bcebd2`](https://github.com/rabbitmq//commit/441bcebd288016b50ac2a13f37cbd12b83723a05))
 * Marking of flaky tests ([`d99c82f6d`](https://github.com/rabbitmq//commit/d99c82f6d4365a46e5e77f556d9177815f88f855))
