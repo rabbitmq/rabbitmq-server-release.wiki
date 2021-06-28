@@ -4,6 +4,7 @@
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-common/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-common/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-common/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-common/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -36,6 +37,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-server/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-server/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-server/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-server/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -68,6 +70,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -100,6 +103,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -132,6 +136,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -164,6 +169,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -196,6 +202,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -228,6 +235,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -260,6 +268,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -292,6 +301,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -324,6 +334,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-federation/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-federation/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-federation/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-federation/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -356,6 +367,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -388,6 +400,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -420,6 +433,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-management/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -452,6 +466,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -484,6 +499,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -516,6 +532,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -548,6 +565,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -580,6 +598,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -612,6 +631,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -644,6 +664,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -676,6 +697,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -708,6 +730,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -740,6 +763,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -772,6 +796,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -804,6 +829,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -836,6 +862,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -868,6 +895,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -900,6 +928,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stream/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-stream/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-stream/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-stream/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -932,6 +961,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -964,6 +994,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-top/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-top/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-top/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-top/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -996,6 +1027,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -1028,6 +1060,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -1060,6 +1093,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -1092,6 +1126,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -1124,6 +1159,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -1156,6 +1192,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -1188,6 +1225,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -1220,6 +1258,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq//commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq//commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq//commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq//commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -1254,6 +1293,7 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-common/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-common/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-common/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-common/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -2051,6 +2091,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-server/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-server/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-server/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-server/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -2848,6 +2889,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -3645,6 +3687,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -4442,6 +4485,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -5239,6 +5283,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -6036,6 +6081,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -6833,6 +6879,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -7630,6 +7677,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -8427,6 +8475,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -9224,6 +9273,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-federation/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-federation/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-federation/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-federation/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -10021,6 +10071,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -10818,6 +10869,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -11615,6 +11667,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-management/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -12412,6 +12465,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -13209,6 +13263,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -14006,6 +14061,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -14803,6 +14859,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -15600,6 +15657,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -16397,6 +16455,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -17194,6 +17253,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -17991,6 +18051,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -18788,6 +18849,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -19585,6 +19647,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -20382,6 +20445,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-sharding/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -21179,6 +21243,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-shovel/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -21976,6 +22041,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -22773,6 +22839,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-stomp/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -23570,6 +23637,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stream/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-stream/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-stream/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-stream/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -24367,6 +24435,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -25164,6 +25233,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-top/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-top/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-top/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-top/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -25961,6 +26031,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-tracing/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -26758,6 +26829,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -27555,6 +27627,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -28352,6 +28425,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -29149,6 +29223,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -29946,6 +30021,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -30743,6 +30819,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
@@ -31540,6 +31617,7 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq//commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq//commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq//commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
 * Add behaviour declaration for rabbit_stream_metrics_gc ([`7e2c81fd1`](https://github.com/rabbitmq//commit/7e2c81fd10f4c683ff0116b09734a93d42a7b525))
