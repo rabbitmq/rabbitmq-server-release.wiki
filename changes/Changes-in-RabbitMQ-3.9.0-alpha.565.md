@@ -4,6 +4,8 @@
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-common/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-common/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-common/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-common/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-common/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -37,6 +39,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-server/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-server/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-server/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-server/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-server/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -70,6 +74,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -103,6 +109,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -136,6 +144,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -169,6 +179,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -202,6 +214,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -235,6 +249,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -268,6 +284,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -301,6 +319,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -334,6 +354,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-federation/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-federation/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-federation/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-federation/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-federation/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -367,6 +389,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -400,6 +424,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -433,6 +459,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -466,6 +494,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -499,6 +529,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -532,6 +564,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -565,6 +599,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -598,6 +634,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -631,6 +669,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -664,6 +704,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -697,6 +739,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -730,6 +774,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -763,6 +809,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -796,6 +844,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -829,6 +879,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -862,6 +914,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -895,6 +949,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -928,6 +984,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-stream/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-stream/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stream/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-stream/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-stream/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -961,6 +1019,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -994,6 +1054,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-top/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-top/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-top/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-top/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-top/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -1027,6 +1089,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -1060,6 +1124,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -1093,6 +1159,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -1126,6 +1194,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -1159,6 +1229,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -1192,6 +1264,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -1225,6 +1299,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -1258,6 +1334,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq//commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq//commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq//commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq//commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq//commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -1293,6 +1371,8 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-common/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-common/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-common/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-common/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-common/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -2091,6 +2171,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-server/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-server/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-server/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-server/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-server/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -2889,6 +2971,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -3687,6 +3771,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -4485,6 +4571,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -5283,6 +5371,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -6081,6 +6171,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -6879,6 +6971,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -7677,6 +7771,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -8475,6 +8571,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -9273,6 +9371,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-federation/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-federation/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-federation/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-federation/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-federation/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -10071,6 +10171,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -10869,6 +10971,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -11667,6 +11771,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -12465,6 +12571,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -13263,6 +13371,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -14061,6 +14171,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -14859,6 +14971,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -15657,6 +15771,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -16455,6 +16571,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -17253,6 +17371,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -18051,6 +18171,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -18849,6 +18971,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -19647,6 +19771,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -20445,6 +20571,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-sharding/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-sharding/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-sharding/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -21243,6 +21371,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-shovel/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-shovel/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-shovel/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -22041,6 +22171,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -22839,6 +22971,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-stomp/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stomp/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-stomp/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -23637,6 +23771,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-stream/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-stream/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stream/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-stream/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-stream/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -24435,6 +24571,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -25233,6 +25371,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-top/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-top/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-top/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-top/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-top/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -26031,6 +26171,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-tracing/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-tracing/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-tracing/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -26829,6 +26971,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -27627,6 +27771,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -28425,6 +28571,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -29223,6 +29371,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -30021,6 +30171,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -30819,6 +30971,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
@@ -31617,6 +31771,8 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Reduce priority_queue_SUITE to single node tests ([`9376b06dc`](https://github.com/rabbitmq//commit/9376b06dc55c318c6012ec1c97723eb0c85ce080))
+* Ignore *.lock files ([`b321476d7`](https://github.com/rabbitmq//commit/b321476d77a1c6d4aa1ce1d7f3f2f785e3f47818))
 * Merge pull request #3152 from rabbitmq/rabbitmq-server-3149 ([`27bcf97a5`](https://github.com/rabbitmq//commit/27bcf97a5542913dd3fb59684117610e36cabe2e))
 * Fix heartbeater exception exit ([`6bf01491c`](https://github.com/rabbitmq//commit/6bf01491c5870f02667591b5598da0d0326fb721))
 * Convert rabbit_stream_reader into state machine ([`10c802eb0`](https://github.com/rabbitmq//commit/10c802eb0a2e4d1f939911cd8aebbdb24f03cec0))
