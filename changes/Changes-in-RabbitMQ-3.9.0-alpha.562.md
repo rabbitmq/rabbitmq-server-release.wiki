@@ -4,6 +4,15 @@
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-common/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-common/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-common/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-common/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-common/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-common/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-common/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-common/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-common/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-common/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-common/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-common/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -24,6 +33,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-server/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-server/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-server/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-server/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-server/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-server/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-server/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-server/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-server/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-server/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-server/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-server/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -44,6 +62,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -64,6 +91,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -84,6 +120,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -104,6 +149,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -124,6 +178,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -144,6 +207,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -164,6 +236,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -184,6 +265,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -204,6 +294,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-federation/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-federation/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-federation/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-federation/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-federation/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-federation/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-federation/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-federation/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-federation/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-federation/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-federation/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-federation/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -224,6 +323,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -244,6 +352,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -264,6 +381,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-management/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-management/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-management/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-management/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-management/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-management/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-management/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-management/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-management/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-management/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -284,6 +410,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -304,6 +439,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -324,6 +468,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -344,6 +497,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -364,6 +526,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -384,6 +555,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -404,6 +584,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -424,6 +613,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -444,6 +642,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -464,6 +671,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -484,6 +700,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-sharding/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -504,6 +729,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-shovel/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -524,6 +758,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -544,6 +787,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-stomp/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -564,6 +816,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-stream/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-stream/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-stream/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-stream/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-stream/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-stream/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-stream/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-stream/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-stream/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-stream/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-stream/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-stream/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -584,6 +845,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -604,6 +874,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-top/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-top/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-top/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-top/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-top/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-top/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-top/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-top/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-top/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-top/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-top/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-top/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -624,6 +903,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-tracing/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -644,6 +932,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -664,6 +961,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -684,6 +990,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -704,6 +1019,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -724,6 +1048,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -744,6 +1077,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -764,6 +1106,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.9.0-beta.1`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq//commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq//commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq//commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq//commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq//commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq//commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq//commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq//commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq//commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq//commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq//commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq//commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -786,6 +1137,15 @@ Commits since `v3.9.0-beta.1`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-common/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-common/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-common/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-common/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-common/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-common/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-common/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-common/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-common/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-common/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-common/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-common/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -1571,6 +1931,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-server/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-server/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-server/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-server/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-server/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-server/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-server/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-server/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-server/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-server/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-server/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-server/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -2356,6 +2725,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-amqp1.0/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -3141,6 +3519,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-cache/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -3926,6 +4313,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-http/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -4711,6 +5107,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-ldap/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -5496,6 +5901,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-backend-oauth2/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -6281,6 +6695,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-auth-mechanism-ssl/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -7066,6 +7489,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-consistent-hash-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -7851,6 +8283,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-event-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -8636,6 +9077,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-federation/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-federation/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-federation/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-federation/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-federation/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-federation/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-federation/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-federation/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-federation/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-federation/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-federation/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-federation/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -9421,6 +9871,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-federation-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -10206,6 +10665,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-jms-topic-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -10991,6 +11459,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-management/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-management/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-management/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-management/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-management/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-management/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-management/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-management/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-management/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-management/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -11776,6 +12253,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-management-agent/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -12561,6 +13047,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-mqtt/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -13346,6 +13841,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-aws/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -14131,6 +14635,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-common/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -14916,6 +15429,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-consul/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -15701,6 +16223,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-etcd/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -16486,6 +17017,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-peer-discovery-k8s/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -17271,6 +17811,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-prometheus/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -18056,6 +18605,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-random-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -18841,6 +19399,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-recent-history-exchange/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -19626,6 +20193,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-sharding/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-sharding/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-sharding/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-sharding/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-sharding/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-sharding/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-sharding/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-sharding/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-sharding/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-sharding/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-sharding/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -20411,6 +20987,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-shovel/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-shovel/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-shovel/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-shovel/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-shovel/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-shovel/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-shovel/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-shovel/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-shovel/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-shovel/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-shovel/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -21196,6 +21781,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-shovel-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -21981,6 +22575,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-stomp/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-stomp/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-stomp/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-stomp/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-stomp/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-stomp/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-stomp/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-stomp/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-stomp/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-stomp/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-stomp/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -22766,6 +23369,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-stream/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-stream/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-stream/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-stream/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-stream/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-stream/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-stream/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-stream/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-stream/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-stream/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-stream/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-stream/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -23551,6 +24163,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-stream-management/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -24336,6 +24957,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-top/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-top/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-top/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-top/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-top/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-top/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-top/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-top/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-top/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-top/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-top/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-top/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -25121,6 +25751,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-tracing/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-tracing/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-tracing/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-tracing/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-tracing/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-tracing/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-tracing/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-tracing/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-tracing/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-tracing/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-tracing/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -25906,6 +26545,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-trust-store/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -26691,6 +27339,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-dispatch/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -27476,6 +28133,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-mqtt/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -28261,6 +28927,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-mqtt-examples/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -29046,6 +29721,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-stomp/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -29831,6 +30515,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq/rabbitmq-web-stomp-examples/commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
@@ -30616,6 +31309,15 @@ Commits since `v3.8.10`:
 
 Commits since `v3.8.10`:
 
+* Mark rabbitmq_stream_management suite not mixed version compatible ([`306d134d4`](https://github.com/rabbitmq//commit/306d134d4b00733c99be60485046013bc6a8fcc9))
+* Update flaky setting for rabbit_stream_queue_SUITE ([`b02075e94`](https://github.com/rabbitmq//commit/b02075e94770db66ad9ebda4d0c14f360ab1c25b))
+* Fix RABBITMQ_IMAGE reference in aws peer discovery workflow ([`088116f4f`](https://github.com/rabbitmq//commit/088116f4fb8c7c27c27f586f224c683ec9069ef5))
+* Mark additonal suites flaky ([`298415938`](https://github.com/rabbitmq//commit/298415938c2d8cc0d6d6825dab812d40f4dccb11))
+* Mark dynamic_ha_SUITE as flaky ([`890f455f2`](https://github.com/rabbitmq//commit/890f455f2f18d1648301555a15ba1c7a185ccc2b))
+* Update additional test skipping for 3.8/3.9 mixed versions ([`60891916a`](https://github.com/rabbitmq//commit/60891916a6a512dd9143f7e47a71be523e122c50))
+* Merge pull request #3143 from rabbitmq/oci-matrix ([`f7ffbc155`](https://github.com/rabbitmq//commit/f7ffbc1550541f50f8180f0a5265ecc92f1edd21))
+* Startup banner wording: SSL => TLS ([`5d95c1a8e`](https://github.com/rabbitmq//commit/5d95c1a8ec3d262ee9a4ad97f954bbd0bbffe0a8))
+* Use emu_flavor in commercial startup log too ([`c8b80ab93`](https://github.com/rabbitmq//commit/c8b80ab93987b0480f930ad36272716d25f87c00))
 * Print Erlang and SSL library on boot, right under the logo ([`2e0e03282`](https://github.com/rabbitmq//commit/2e0e03282a7d7ff881566b980162212920c0fe7a))
 * Mark //deps/rabbit:rabbitmqctl_integration_SUITE as flaky ([`cf3e8d89f`](https://github.com/rabbitmq//commit/cf3e8d89f081a532ba9c1ee48be2711052e54550))
 * Mark //deps/rabbit:dynamic_qq_SUITE as flaky ([`6dfe1c3ad`](https://github.com/rabbitmq//commit/6dfe1c3ad6d1649fa9310b4dcf5d52d4c6defebc))
